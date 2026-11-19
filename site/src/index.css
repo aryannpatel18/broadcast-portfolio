@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* Tokens: docs/design-brief.md. Dark is the default. */
+:root {
+  --studio: #0b1426;
+  --panel: #f4f1ea;
+  --ink: #f4f1ea;
+  --panel-ink: #0b1426;
+  --live: #ff4b1f;
+  --steel: #8a97ad;
+  --rule: #1f2b44;
+  color-scheme: dark;
+}
+:root[data-theme="light"] {
+  --studio: #f4f1ea;
+  --panel: #0b1426;
+  --ink: #0b1426;
+  --panel-ink: #f4f1ea;
+  --live: #d93a10;
+  --steel: #5a6578;
+  --rule: #d9d3c4;
+  color-scheme: light;
+}
+
+@theme {
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-body: "Barlow", system-ui, sans-serif;
+  --color-studio: var(--studio);
+  --color-panel: var(--panel);
+  --color-ink: var(--ink);
+  --color-panel-ink: var(--panel-ink);
+  --color-live: var(--live);
+  --color-steel: var(--steel);
+  --color-rule: var(--rule);
+}
+
+html { background: var(--studio); }
+body {
+  margin: 0;
+  background: var(--studio);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--live); color: #fff; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--live); outline-offset: 3px; }
+
+.display { font-family: var(--font-display); font-weight: 900; text-transform: uppercase; letter-spacing: 0.01em; line-height: 0.92; }
+.num { font-family: var(--font-display); font-variant-numeric: tabular-nums; font-weight: 800; }
+
+/* Strap: slanted right end (12 degrees) */
+.strap { clip-path: polygon(0 0, 100% 0, calc(100% - 0.21em * 4) 100%, 0 100%); }
+.slant-l { clip-path: polygon(0.8rem 0, 100% 0, 100% 100%, 0 100%); }
+
+/* Motion: all under 400ms, off under reduced motion or ?static */
+@keyframes wipe { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes rise { from { transform: translateY(14px); opacity: 0; } to { transform: none; opacity: 1; } }
+.anim-wipe { animation: wipe 220ms cubic-bezier(.2,.7,.2,1) both; }
+.anim-rise { animation: rise 180ms ease-out both; }
+@keyframes tick { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.ticker-track { animation: tick 60s linear infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .anim-wipe, .anim-rise, .ticker-track { animation: none !important; }
+}
+.static .anim-wipe, .static .anim-rise, .static .ticker-track { animation: none !important; }

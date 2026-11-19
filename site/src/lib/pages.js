@@ -1,0 +1,11 @@
+// One list of pages: feeds the nav, the routes and the Home index.
+export const PAGES = [
+  { path: "/", title: "Home", nav: false },
+  { path: "/graphics", title: "Graphics package", blurb: "On-air templates filled with real data, each in a 16:9 frame." },
+  { path: "/storylines", title: "Stat storylines", blurb: "Talking points found in the data, with sample sizes." },
+  { path: "/pre-match", title: "Pre-match notes", blurb: "A commentator's notes pack for the sample match." },
+  { path: "/live", title: "Live notes", blurb: "The sample match replayed ball by ball, with the notes as they would be written." },
+  { path: "/wpl", title: "WPL", blurb: "A feature on the Women's Premier League." },
+  { path: "/about", title: "About", blurb: "Former Baroda U-14 cricketer turned data analyst." },
+  { path: "/contact", title: "Contact", blurb: "Get in touch." },
+];

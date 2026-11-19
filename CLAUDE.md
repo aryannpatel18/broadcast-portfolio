@@ -1,0 +1,128 @@
+# Cricket broadcast portfolio
+
+## Goal
+Portfolio site for **Aryan Patel** (former Baroda U-14 cricketer), aimed at **broadcasters (JioStar, Sony), production companies and stats teams**.
+It shows that Aryan can produce on-air numbers: graphics, storylines, pre-match notes and live notes, all built from ball-by-ball data.
+
+This is the sister of the performance site (`F:\Portfolio\cricket-portfolio`, aimed at franchises). **Never modify anything in that folder.**
+Its accuracy rules were copied here (see Data rules). The look is deliberately different; the quality bar is the same.
+
+**Accuracy is the top priority.** Aryan's earlier Cricsheet site had wrong stats.
+
+## Status (19 Nov 2026)
+- **Plan approved.** Data stage built: `refresh.py`, `data/pipeline.py`, `data/validate.py` run end to end.
+  13,769 matches, 17 competitions, 11,105 players, **data through 2026-11-02**. Git repo initialised, nothing committed.
+- **Sample match (confirmed by Aryan, 19 Nov 2026):** New Zealand v India, 5th T20I, Seddon Park, Hamilton, 1 Nov 2026
+  (id 1539436). Used for the pre-match notes pack and live-match notes.
+- **Waiting on Aryan:** check the 3 scorecards printed by validate.py on ESPNcricinfo (see CHECK_MATCHES in validate.py);
+  confirm the two name fixes in `data/name_fixes.csv` (Aqib Ilyas / Aaqib Sulehri is the less certain one).
+- **Site scaffold built (19 Nov 2026):** `site/` Vite 6 + React + Tailwind 4 + react-router. Header score bug ("data through"),
+  theme toggle, nav, footer ticker (latest 12 matches), Home hero from `sampleMatch.json`, placeholder pages for the rest.
+  Exports: `site/scripts/export_meta.py` via `data.mjs` (`npm run data`); `npm run refresh` runs refresh.py. `.htaccess` in public/.
+  Dev server config in `.claude/launch.json` ("site"). Checked at desktop and 375px: no console errors, no horizontal scroll.
+- **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
+  Graphics package, Storylines, WPL, About/Contact.
+
+## Folder structure
+```
+refresh.py              one command: download -> pipeline -> validate -> export; prints what's new
+data/
+  .venv/                Python 3.12 venv (pandas, pyarrow, requests)
+  competitions.py       one list: competition key, Cricsheet zip, gender, format, season rule, team renames
+  raw/<comp>/           extracted Cricsheet csv2 files (<id>.csv + <id>_info.csv); git-ignored
+  zips/                 downloaded zips + cache.json (ETag/Last-Modified); git-ignored
+  manifest.json         match ids + latest date per competition from the last refresh (for "what's new")
+  pipeline.py           raw -> processed; every accuracy rule commented [RULE n]; hard checks fail the build
+  validate.py           cross-checks every limited-overs result + prints the 3 check scorecards
+  check_names.py        lists ball-file names with no registry id (to fill name_fixes.csv)
+  name_fixes.csv        reviewed spelling fixes: ball-file name -> registry name, with evidence
+  over_exceptions.csv   reviewed source overs with 2+ extra legal balls (kept as recorded)
+  source_gaps_reviewed.csv  reviewed matches where Cricsheet's ball data disagrees with its own result
+  processed/            matches, deliveries_<comp>, super_overs, players (.parquet); summary.json;
+                        source_gaps.csv, unresolved_names.csv, validate_output.txt; git-ignored
+analysis/<piece>/       analysis.py, findings.md, outputs/*.csv (one folder per storyline / notes pack)
+site/                   React + Vite + Tailwind v4 (static)
+  scripts/              export_*.py -> src/data/*.json; data.mjs runs them all
+  src/data/             generated JSON; never edit by hand (meta.json holds "data through")
+  public/graphics/      graphics exported from F:\cricket-analyst (see Graphics slot)
+  public/.htaccess      Hostinger: SPA fallback, caching, 404
+```
+
+## Commands (`npm run refresh` comes with the site)
+- `data\.venv\Scripts\python refresh.py` (or `npm run refresh` in `site/`) from the project root: downloads the latest zips,
+  rebuilds processed data, runs validate.py (stops on any failed check), re-exports the site JSON, then prints per competition:
+  matches added, new match list, latest match date, and the overall "data through" date. It never builds or deploys the site.
+- `refresh.py --offline`: skip the download, rebuild from what's in `data/raw/`.
+- `site/`: `npm run dev` (http://localhost:5173), `npm run build` (vite build + prerender one HTML per route), output `site/dist/` -> Hostinger `public_html/`.
+
+## Data source
+Cricsheet csv2 ("Ashwin" format) zips from https://cricsheet.org/downloads/ (`<base>_csv2.zip`; `_male`/`_female` variants).
+Competitions: IPL `ipl`, WPL `wpl`, T20Is `t20s_male` / `t20s_female`, ODIs `odis_male` / `odis_female`, Tests `tests_male` / `tests_female`,
+BBL `bbl`, WBBL `wbb`, SA20 `sat`, The Hundred `hnd_male` / `hnd_female`, CPL `cpl`, WCPL `wcl`, MLC `mlc`, ILT20 `ilt`.
+- Cricsheet withholds Afghanistan matches (and the APL). Say so on the site wherever international totals appear.
+- Cricsheet coverage of older matches is incomplete, so **career totals are "in Cricsheet data", never "career"**, unless checked against an official record.
+  Milestone notes must say this.
+- Downloaded files are untrusted: extract each zip into its own fresh folder; run Python that reads them with `-I`.
+
+## Data rules (copied from cricket-portfolio/data/pipeline.py, extended for all formats)
+- **[RULE 1] Balls faced:** no-balls count as balls faced; wides don't (Law 17, ESPNcricinfo).
+- **[RULE 2] Batter runs:** `runs_off_bat` only. Wides, byes, leg-byes, no-ball penalty and penalty runs are never batter runs.
+- **[RULE 3] Bowler runs conceded:** off the bat + all wide runs + the no-ball penalty. Byes, leg-byes and penalty runs are not the bowler's.
+- **[RULE 4] Legal balls only** for overs and economy. Real 7-ball overs (umpire miscounts) are warned about, not "fixed"; 8+ legal balls = parsing bug, build fails.
+- **[RULE 5] Super overs excluded** by default (kept in `super_overs.parquet`). In limited-overs matches they are innings > 2.
+  **Not in Tests or other multi-day matches**, which have innings 3 and 4: the super-over flag is `innings > 2 AND match_type not in (Test, MDM)`.
+- **[RULE 6] Wickets:** run outs, retired hurt/out/not out, obstructing the field, timed out and handled the ball are not bowler wickets.
+  Retired hurt and retired not out are not wickets at all.
+- **[RULE 7] One player ID everywhere:** players keyed on the Cricsheet registry id across seasons **and competitions**; display name = latest name used.
+- **Ball strings** are read as text ("0.10" is the 10th delivery, not 0.1).
+- **Totals check:** runs_off_bat + all extras = total runs on every ball; at most 10 wickets per innings. The build fails, it doesn't write bad data.
+- **Never mix** men's and women's numbers, or formats (T20 / ODI / Test), in one stat. Franchise leagues and T20Is can be combined only when labelled.
+- **Competition is part of every team key.** Same-named teams in different leagues are different teams. Franchise renames per league in `competitions.py`.
+- **Seasons:** single-year leagues (IPL, WPL, Hundred, MLC, CPL) use match year; cross-year leagues (BBL, WBBL, SA20, ILT20) and internationals keep Cricsheet's label (e.g. 2025/26).
+- **Phases:** T20 = powerplay 1-6, middle 7-15, death 16-20. ODI = 1-10, 11-40, 41-50. The Hundred: Cricsheet stores it as
+  20 "overs" of 5 balls (`balls_per_over` = 5 in the info file), so phases are sets 1-5 (powerplay, first 25 balls), 6-15, 16-20 (last 25).
+  Overs are displayed as sets.balls with the match's own balls_per_over. Tests have no phases.
+- **Chase targets** come from the match info (`target_runs`, `target_overs`), so D/L and reduced-overs matches are right.
+- **[RULE 7] in practice:** names are matched to ids **within each match's registry** (the old pipeline used one global
+  name->id map, which breaks when two players share a scorecard name across competitions). A few ball files spell a player
+  differently from the registry: reviewed fixes live in `name_fixes.csv`. Names still unmatched get a provisional id
+  `unreg:<comp>:<name>` (never a guessed identity), are listed in `processed/unresolved_names.csv` and printed each refresh
+  (now: 7 associate women's T20I players).
+- **Hard checks (pipeline.py):** extras components = extras; super-over innings found = those listed in the info file;
+  at most one extra legal ball per over (2+ only if in `over_exceptions.csv`); at most 10 wickets per innings; no missing ids;
+  no match id in two competitions.
+- **Cross-checks (validate.py)** on every limited-overs match: target = innings-1 total + 1 (full-length chases without D/L),
+  run margins, wicket margins. 346 reduced chases have no D/L method in Cricsheet, so their target isn't checked.
+  18 matches disagree because of Cricsheet's own ball data (reviewed, `source_gaps_reviewed.csv`). Every mismatch goes to
+  `processed/source_gaps.csv`; **exports leave those matches out of team-total and result stats.** A refresh stops if a
+  check match mismatches or more than 10 new mismatches appear at once.
+- **Validated** against ESPNcricinfo (by Aryan, pending): NZ v India 5th T20I 1 Nov 2026 (1539436), IPL 2026 final
+  GT v RCB (1535465), SA v Aus 3rd Test Cape Town Oct 2026 (1525661). validate.py prints them with Cricinfo links.
+  ESPNcricinfo blocks automated access (403): Aryan checks by hand. Don't try to get around it.
+
+## Working rules
+- **Every number on the site comes from data**, via the export scripts and generated JSON. Never type a stat by hand, including in copy.
+  Text that quotes a number is generated from the JSON (template strings), so it changes when the data does.
+- **"Data through <latest match date>"** is shown on every page (footer and Home), from `src/data/meta.json`.
+- **Sample sizes next to every number.** Small samples are flagged.
+- **Check claims against the data before writing them.**
+- **Each piece:** analysis -> findings.md -> **stop for Aryan's review** -> then build the page. Same for design: brief first, then build.
+- **After site changes:** test at 375px, the console and reduced motion; send desktop and mobile screenshots.
+- **No broadcaster footage, stills, logos or score-bug look-alikes of a real channel** on the public site.
+
+## Graphics slot (from F:\cricket-analyst)
+- Pitch maps, beehives and wagon wheels exported from Aryan's tagging tool go in `site/public/graphics/<slug>.(svg|png)` with an entry in
+  `site/src/data/graphics.json` (title, match, date, balls tagged, source = "tagged by Aryan from video", alt text).
+- **Plots only:** drawn from the tags, never a video frame or thumbnail (the source videos are broadcast footage).
+- Line/length/shot data is Aryan's own tagging, not Cricsheet: labelled as such, with the number of balls tagged.
+- Until exports exist, the slot shows an empty labelled frame ("Graphic from tagged video: coming"), never a fake plot.
+
+## Design direction: "on air" (brief approved as proposed, 19 Nov 2026: `docs/design-brief.md` is the spec)
+Barlow Condensed 800/900 display + Barlow body; tokens --studio #0B1426, --panel #F4F1EA, --live #FF4B1F (light #D93A10),
+--steel; dark default with light toggle; hero line "On-air numbers, from ball one."
+Broadcast-graphics feel: bold, punchy, TV-style; clearly different from the performance site's calm Plex look.
+- Light-on-dark "studio" base with bone-white graphic panels; one hot accent; team colours only as chips and stripes.
+- Heavy condensed display type for straps and big numbers, a plain sans for reading, tabular figures for all numbers.
+- Signature shapes: slanted strap ends, lower-third bars, a score bug, a ticker; graphics sit in a 16:9 frame option.
+- Motion = graphic wipes and number roll-ups, all under 400ms, all off under reduced motion or `?static`.
+- Banned (same as the performance site): gradient blobs, glassmorphism, emoji or pictographic symbols, icon-in-circle card grids, purple, drop shadows, generic hero copy.

@@ -1,0 +1,37 @@
+{
+ "matchId": 1539436,
+ "label": "5th T20I",
+ "event": "India tour of New Zealand",
+ "venue": "Seddon Park, Hamilton",
+ "city": "Hamilton",
+ "date": "2026-11-01",
+ "result": "New Zealand won by 7 wickets",
+ "innings": [
+  {
+   "team": "India",
+   "runs": 191,
+   "wickets": 8,
+   "overs": "20"
+  },
+  {
+   "team": "New Zealand",
+   "runs": 195,
+   "wickets": 3,
+   "overs": "18"
+  }
+ ],
+ "topScorer": {
+  "name": "TL Seifert",
+  "team": "New Zealand",
+  "runs": 93,
+  "balls": 50,
+  "sr": 186.0
+ },
+ "bestBowler": {
+  "name": "AF Milne",
+  "team": "New Zealand",
+  "wickets": 4,
+  "runs": 19,
+  "overs": "4"
+ }
+}

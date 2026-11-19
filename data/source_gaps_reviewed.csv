@@ -1,0 +1,19 @@
+match_id,check,reason
+1457218,target,"Cricsheet target disagrees with its own innings-1 ball total (full-length chase, no D/L, no penalty runs in the data); reviewed 19 Nov 2026: target 169 vs innings-1 total 166 + 1"
+1138202,target,"Cricsheet target disagrees with its own innings-1 ball total (full-length chase, no D/L, no penalty runs in the data); reviewed 19 Nov 2026: target 130 vs innings-1 total 124 + 1"
+1318395,target,"Cricsheet target disagrees with its own innings-1 ball total (full-length chase, no D/L, no penalty runs in the data); reviewed 19 Nov 2026: target 63 vs innings-1 total 63 + 1"
+1494140,target,"Cricsheet target disagrees with its own innings-1 ball total (full-length chase, no D/L, no penalty runs in the data); reviewed 19 Nov 2026: target 143 vs innings-1 total 143 + 1"
+1386128,target,"Cricsheet target disagrees with its own innings-1 ball total (full-length chase, no D/L, no penalty runs in the data); reviewed 19 Nov 2026: target 164 vs innings-1 total 158 + 1"
+1495657,margin_runs,Cricsheet run margin disagrees with the two ball-data totals (no penalty runs recorded); reviewed 19 Nov 2026: won by 46 runs vs 178 - 133
+1318396,margin_runs,Cricsheet run margin disagrees with the two ball-data totals (no penalty runs recorded); reviewed 19 Nov 2026: won by 102 runs vs 184 - 81
+1506668,margin_runs,Cricsheet run margin disagrees with the two ball-data totals (no penalty runs recorded); reviewed 19 Nov 2026: won by 12 runs vs 101 - 90
+1536405,margin_runs,Cricsheet run margin disagrees with the two ball-data totals (no penalty runs recorded); reviewed 19 Nov 2026: won by 83 runs vs 137 - 53
+1486776,margin_runs,Cricsheet run margin disagrees with the two ball-data totals (no penalty runs recorded); reviewed 19 Nov 2026: won by 16 runs vs 236 - 210
+1379758,margin_runs,Cricsheet run margin disagrees with the two ball-data totals (no penalty runs recorded); reviewed 19 Nov 2026: won by 116 runs vs 329 - 208
+1269656,margin_runs,Cricsheet run margin disagrees with the two ball-data totals (no penalty runs recorded); reviewed 19 Nov 2026: won by 24 runs vs 180 - 151
+1386128,margin_runs,Cricsheet run margin disagrees with the two ball-data totals (no penalty runs recorded); reviewed 19 Nov 2026: won by 35 runs vs 158 - 128
+1491604,margin_wkts,Cricsheet wicket margin disagrees with the ball data (chase short of target or wicket count differs); reviewed 19 Nov 2026: won by 8 wkts: 222/4 chasing 218
+1150537,margin_wkts,Cricsheet wicket margin disagrees with the ball data (chase short of target or wicket count differs); reviewed 19 Nov 2026: won by 7 wkts: 127/3 chasing 134
+1150538,margin_wkts,Cricsheet wicket margin disagrees with the ball data (chase short of target or wicket count differs); reviewed 19 Nov 2026: won by 9 wkts: 89/1 chasing 94
+1318383,margin_wkts,Cricsheet wicket margin disagrees with the ball data (chase short of target or wicket count differs); reviewed 19 Nov 2026: won by 7 wkts: 88/3 chasing 89
+1420222,margin_wkts,Cricsheet wicket margin disagrees with the ball data (chase short of target or wicket count differs); reviewed 19 Nov 2026: won by 9 wkts: 229/1 chasing 233

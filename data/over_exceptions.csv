@@ -1,0 +1,2 @@
+match_id,innings,over,legal_balls,evidence
+1384544,2,3,8,"Thailand v Netherlands women's ODI, 7 Jul 2023: Cricsheet's ball file lists 8 legal deliveries (2.1 to 2.9 with one wide) by P Maya. Parsed correctly; kept as recorded, not 'fixed'."

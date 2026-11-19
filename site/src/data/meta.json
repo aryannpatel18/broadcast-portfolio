@@ -1,0 +1,183 @@
+{
+ "dataThrough": "2026-11-02",
+ "nMatches": 13769,
+ "nPlayers": 11105,
+ "competitions": [
+  {
+   "key": "t20i_m",
+   "name": "Men's T20Is",
+   "matches": 3649,
+   "latest": "2026-11-01"
+  },
+  {
+   "key": "t20i_w",
+   "name": "Women's T20Is",
+   "matches": 2200,
+   "latest": "2026-10-25"
+  },
+  {
+   "key": "odi_m",
+   "name": "Men's ODIs",
+   "matches": 2617,
+   "latest": "2026-11-02"
+  },
+  {
+   "key": "odi_w",
+   "name": "Women's ODIs",
+   "matches": 620,
+   "latest": "2026-10-28"
+  },
+  {
+   "key": "test_m",
+   "name": "Men's Tests",
+   "matches": 899,
+   "latest": "2026-10-28"
+  },
+  {
+   "key": "test_w",
+   "name": "Women's Tests",
+   "matches": 24,
+   "latest": "2026-07-10"
+  },
+  {
+   "key": "ipl",
+   "name": "IPL",
+   "matches": 1243,
+   "latest": "2026-05-31"
+  },
+  {
+   "key": "wpl",
+   "name": "WPL",
+   "matches": 88,
+   "latest": "2026-02-05"
+  },
+  {
+   "key": "bbl",
+   "name": "BBL",
+   "matches": 662,
+   "latest": "2026-01-25"
+  },
+  {
+   "key": "wbbl",
+   "name": "WBBL",
+   "matches": 527,
+   "latest": "2026-11-02"
+  },
+  {
+   "key": "sa20",
+   "name": "SA20",
+   "matches": 130,
+   "latest": "2026-01-25"
+  },
+  {
+   "key": "hundred_m",
+   "name": "The Hundred (men)",
+   "matches": 201,
+   "latest": "2026-08-16"
+  },
+  {
+   "key": "hundred_w",
+   "name": "The Hundred (women)",
+   "matches": 188,
+   "latest": "2026-08-16"
+  },
+  {
+   "key": "cpl",
+   "name": "CPL",
+   "matches": 445,
+   "latest": "2026-09-20"
+  },
+  {
+   "key": "wcpl",
+   "name": "WCPL",
+   "matches": 33,
+   "latest": "2026-09-17"
+  },
+  {
+   "key": "mlc",
+   "name": "MLC",
+   "matches": 109,
+   "latest": "2026-07-18"
+  },
+  {
+   "key": "ilt20",
+   "name": "ILT20",
+   "matches": 134,
+   "latest": "2026-01-04"
+  }
+ ],
+ "ticker": [
+  {
+   "date": "2026-11-02",
+   "comp": "Men's ODIs",
+   "teams": "Oman v Netherlands",
+   "result": "Netherlands won by 7 wickets"
+  },
+  {
+   "date": "2026-11-02",
+   "comp": "WBBL",
+   "teams": "Perth Scorchers v Melbourne Stars",
+   "result": "Perth Scorchers won by 15 runs"
+  },
+  {
+   "date": "2026-11-01",
+   "comp": "Men's ODIs",
+   "teams": "Ireland v Namibia",
+   "result": "Namibia won by 5 wickets"
+  },
+  {
+   "date": "2026-11-01",
+   "comp": "WBBL",
+   "teams": "Sydney Sixers v Hobart Hurricanes",
+   "result": "Sydney Sixers won by 87 runs"
+  },
+  {
+   "date": "2026-11-01",
+   "comp": "WBBL",
+   "teams": "Brisbane Heat v Sydney Thunder",
+   "result": "Sydney Thunder won by 6 wickets"
+  },
+  {
+   "date": "2026-11-01",
+   "comp": "Men's T20Is",
+   "teams": "India v New Zealand",
+   "result": "New Zealand won by 7 wickets"
+  },
+  {
+   "date": "2026-10-31",
+   "comp": "Men's ODIs",
+   "teams": "Netherlands v United Arab Emirates",
+   "result": "United Arab Emirates won by 5 wickets"
+  },
+  {
+   "date": "2026-10-31",
+   "comp": "Men's ODIs",
+   "teams": "Sri Lanka v Pakistan",
+   "result": "Pakistan won by 3 wickets"
+  },
+  {
+   "date": "2026-10-31",
+   "comp": "WBBL",
+   "teams": "Melbourne Renegades v Perth Scorchers",
+   "result": "Perth Scorchers won by 9 wickets"
+  },
+  {
+   "date": "2026-10-31",
+   "comp": "WBBL",
+   "teams": "Adelaide Strikers v Melbourne Stars",
+   "result": "Adelaide Strikers won by 21 runs"
+  },
+  {
+   "date": "2026-10-30",
+   "comp": "Men's ODIs",
+   "teams": "Ireland v Namibia",
+   "result": "Ireland won by 130 runs"
+  },
+  {
+   "date": "2026-10-30",
+   "comp": "WBBL",
+   "teams": "Brisbane Heat v Sydney Sixers",
+   "result": "Sydney Sixers won by 4 wickets"
+  }
+ ]
+}

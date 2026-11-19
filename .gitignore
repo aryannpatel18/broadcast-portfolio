@@ -1,0 +1,16 @@
+# Python
+data/.venv/
+__pycache__/
+*.pyc
+
+# Data (rebuilt by refresh.py)
+data/zips/
+data/raw/
+data/processed/
+data/_staging/
+
+# Site
+node_modules/
+site/dist/
+.env
+.env.*
