@@ -1,5 +1,20 @@
 # Live-match notes: findings (for Aryan's review)
 
+## Update 20 Nov 2026 (Aryan's answers applied; page built at /live)
+- Chase line on air: "Teams in this spot have won W of N chases (P%)."; method in small print under it.
+- Headline par = full-member par (644 matches); ground par second, with its sample.
+- New note types: boundaries v series average at the same over (series innings that reached that over), dot % in the
+  current spell v the bowler's series dot %, official milestones from data/career_totals.csv only (official total at
+  an as-of date BEFORE the match + data matches after it; "to verify").
+- NOT added: "spell v his career economy (official totals only)". career_totals.csv holds matches/runs/wickets, not
+  runs conceded or balls bowled, so there is no official economy to compare with. Needs two more columns per bowler.
+- ON-AIR RULE applied: no line depends on an unchecked career count. Milne's note is now "4-19: the best figures of the
+  series (previous best 4-21)"; six notes are series-context ("first six he has conceded in 30 balls this series").
+- No official milestone was crossed in this match (only rows with an as-of date before 1 Nov count).
+- Every over's note now: 22 series/match notes (coverage clear), 16 par / chase lines. None unchecked-career.
+
+The original findings follow for the record (some wording below is superseded by the update above).
+
 **Match:** New Zealand v India, 5th T20I, Seddon Park, Hamilton, 1 Nov 2026 (id 1539436). Data through 2 Nov 2026.
 **Script:** `analysis.py` -> `outputs/overs.json` (all 38 overs, every candidate note kept) and `outputs/overs.csv`.
 

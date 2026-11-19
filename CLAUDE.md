@@ -47,6 +47,10 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   Remaining bowlers for this scope: `analysis/coverage/outputs/type_needs_scoped.csv`.
   **All other teams (BBL, SA20, ILT20, other internationals) are left for later**; their pace v spin stays "partial".
 - **Print:** checked by printing with headless Edge (`--print-to-pdf`): Test pack = 5 A4 pages.
+- **Live notes page (/live, 20 Nov 2026):** `analysis/live_notes/analysis.py` -> overs.json -> `site/scripts/export_live.py`
+  -> `src/data/live.json`. Scrubber, score bug, lower-third note per over, worm v par, chase look-up line.
+  ON-AIR RULE (Aryan): no line may depend on an unchecked career count; use series/match context or career_totals.csv.
+  Chase line wording: "Teams in this spot have won W of N chases (P%)." Headline par = full-member T20Is since 2019.
 - **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
   Graphics package, Storylines, WPL, About/Contact.
 

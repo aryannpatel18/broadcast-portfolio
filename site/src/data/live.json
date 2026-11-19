@@ -1,0 +1,1277 @@
+{
+ "meta": {
+  "match": 1539436,
+  "teams": [
+   "India",
+   "New Zealand"
+  ],
+  "venue": "Seddon Park, Hamilton",
+  "date": "2026-11-01",
+  "event": "India tour of New Zealand",
+  "match_no": 5,
+  "result": "New Zealand won by 7 wickets",
+  "data_through": "2026-11-02",
+  "history_matches_used": 3648,
+  "history_through": "2026-10-30",
+  "par_method": "Headline par: average score at the end of each over in men's T20Is between full members since 2019 (644 matches). Second line: the same at this ground (14 matches).",
+  "chase_method": "Past full-member men's T20I chases since 2019 (604 with no D/L or reduced overs) at the same over, needing within +-8 runs (+-16 if fewer than 25 match) with wickets lost within +-1. A count of what happened before, not a prediction."
+ },
+ "overs": [
+  {
+   "innings": 1,
+   "over": 1,
+   "team": "India",
+   "score": "2/0",
+   "runs": 2,
+   "wkts": 0,
+   "run_rate": 2.0,
+   "par": {
+    "full_members": {
+     "avg": 6.5,
+     "n": 644,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 6.7,
+     "n": 14
+    }
+   },
+   "note": {
+    "text": "India 2/0 after 1: 4 below par (6.5).",
+    "sample": "par: 644 full-member T20Is since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 1,
+   "over": 2,
+   "team": "India",
+   "score": "5/1",
+   "runs": 5,
+   "wkts": 1,
+   "run_rate": 2.5,
+   "par": {
+    "full_members": {
+     "avg": 13.9,
+     "n": 643,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 14.8,
+     "n": 14
+    }
+   },
+   "note": {
+    "text": "India 5/1 after 2: 9 below par (13.9).",
+    "sample": "par: 643 full-member T20Is since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 1,
+   "over": 3,
+   "team": "India",
+   "score": "19/1",
+   "runs": 19,
+   "wkts": 1,
+   "run_rate": 6.33,
+   "par": {
+    "full_members": {
+     "avg": 22.5,
+     "n": 642,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 22.9,
+     "n": 14
+    }
+   },
+   "note": {
+    "text": "Ishan Kishan hits JA Duffy for six: the first six he has conceded in 30 balls this series.",
+    "sample": "30 balls in the series",
+    "priority": 8,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 1,
+   "over": 4,
+   "team": "India",
+   "score": "21/2",
+   "runs": 21,
+   "wkts": 2,
+   "run_rate": 5.25,
+   "par": {
+    "full_members": {
+     "avg": 31.2,
+     "n": 639,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 33.4,
+     "n": 14
+    }
+   },
+   "note": {
+    "text": "AF Milne: 75% dot balls in this spell (12 balls), against 43% in the series.",
+    "sample": "54 series balls",
+    "priority": 4,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 1,
+   "over": 5,
+   "team": "India",
+   "score": "37/2",
+   "runs": 37,
+   "wkts": 2,
+   "run_rate": 7.4,
+   "par": {
+    "full_members": {
+     "avg": 40.0,
+     "n": 637,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 41.5,
+     "n": 14
+    }
+   },
+   "note": {
+    "text": "India have hit 5 boundaries after 5 overs, against a series average of 8.6 at this point.",
+    "sample": "8 series innings that reached over 5",
+    "priority": 3,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 1,
+   "over": 6,
+   "team": "India",
+   "score": "50/2",
+   "runs": 50,
+   "wkts": 2,
+   "run_rate": 8.33,
+   "par": {
+    "full_members": {
+     "avg": 48.8,
+     "n": 634,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 51.0,
+     "n": 14
+    }
+   },
+   "note": {
+    "text": "Powerplay: 50/2, against an average of 68.8 in the 8 powerplays of this series.",
+    "sample": "8 innings",
+    "priority": 5,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 1,
+   "over": 7,
+   "team": "India",
+   "score": "61/2",
+   "runs": 61,
+   "wkts": 2,
+   "run_rate": 8.71,
+   "par": {
+    "full_members": {
+     "avg": 55.9,
+     "n": 634,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 58.9,
+     "n": 14
+    }
+   },
+   "note": {
+    "text": "India have hit 8 boundaries after 7 overs, against a series average of 11.4 at this point.",
+    "sample": "8 series innings that reached over 7",
+    "priority": 3,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 1,
+   "over": 8,
+   "team": "India",
+   "score": "72/2",
+   "runs": 72,
+   "wkts": 2,
+   "run_rate": 9.0,
+   "par": {
+    "full_members": {
+     "avg": 63.5,
+     "n": 632,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 67.5,
+     "n": 14
+    }
+   },
+   "note": {
+    "text": "50 partnership for the 3rd wicket off 25 balls. Best 3rd-wicket stand in the series before today: 59.",
+    "sample": "4 series games",
+    "priority": 7,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 1,
+   "over": 9,
+   "team": "India",
+   "score": "84/2",
+   "runs": 84,
+   "wkts": 2,
+   "run_rate": 9.33,
+   "par": {
+    "full_members": {
+     "avg": 71.2,
+     "n": 629,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 75.1,
+     "n": 14
+    }
+   },
+   "note": {
+    "text": "Ishan Kishan reaches 50 off 28 balls (series best: 15).",
+    "sample": "9 fifties in the series",
+    "priority": 6,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 1,
+   "over": 10,
+   "team": "India",
+   "score": "111/2",
+   "runs": 111,
+   "wkts": 2,
+   "run_rate": 11.1,
+   "par": {
+    "full_members": {
+     "avg": 79.3,
+     "n": 626,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 84.3,
+     "n": 14
+    }
+   },
+   "note": {
+    "text": "India 111/2 after 10: 32 above par (79.3).",
+    "sample": "par: 626 full-member T20Is since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 1,
+   "over": 11,
+   "team": "India",
+   "score": "116/3",
+   "runs": 116,
+   "wkts": 3,
+   "run_rate": 10.55,
+   "par": {
+    "full_members": {
+     "avg": 87.4,
+     "n": 623,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 93.5,
+     "n": 14
+    }
+   },
+   "note": {
+    "text": "India 116/3 after 11: 29 above par (87.4).",
+    "sample": "par: 623 full-member T20Is since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 1,
+   "over": 12,
+   "team": "India",
+   "score": "123/4",
+   "runs": 123,
+   "wkts": 4,
+   "run_rate": 10.25,
+   "par": {
+    "full_members": {
+     "avg": 95.4,
+     "n": 619,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 100.9,
+     "n": 14
+    }
+   },
+   "note": {
+    "text": "SS Iyer reaches 50 off 22 balls (series best: 15).",
+    "sample": "10 fifties in the series",
+    "priority": 6,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 1,
+   "over": 13,
+   "team": "India",
+   "score": "129/4",
+   "runs": 129,
+   "wkts": 4,
+   "run_rate": 9.92,
+   "par": {
+    "full_members": {
+     "avg": 103.9,
+     "n": 616,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 108.2,
+     "n": 14
+    }
+   },
+   "note": {
+    "text": "India 129/4 after 13: 25 above par (103.9).",
+    "sample": "par: 616 full-member T20Is since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 1,
+   "over": 14,
+   "team": "India",
+   "score": "134/5",
+   "runs": 134,
+   "wkts": 5,
+   "run_rate": 9.57,
+   "par": {
+    "full_members": {
+     "avg": 112.2,
+     "n": 610,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 116.6,
+     "n": 14
+    }
+   },
+   "note": {
+    "text": "NG Smith: 46% dot balls in this spell (13 balls), against 27% in the series.",
+    "sample": "55 series balls",
+    "priority": 4,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 1,
+   "over": 15,
+   "team": "India",
+   "score": "144/5",
+   "runs": 144,
+   "wkts": 5,
+   "run_rate": 9.6,
+   "par": {
+    "full_members": {
+     "avg": 120.9,
+     "n": 610,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 125.4,
+     "n": 14
+    }
+   },
+   "note": {
+    "text": "India 144/5 after 15: 23 above par (120.9).",
+    "sample": "par: 610 full-member T20Is since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 1,
+   "over": 16,
+   "team": "India",
+   "score": "152/5",
+   "runs": 152,
+   "wkts": 5,
+   "run_rate": 9.5,
+   "par": {
+    "full_members": {
+     "avg": 130.4,
+     "n": 603,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 135.4,
+     "n": 14
+    }
+   },
+   "note": {
+    "text": "India 152/5 after 16: 22 above par (130.4).",
+    "sample": "par: 603 full-member T20Is since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 1,
+   "over": 17,
+   "team": "India",
+   "score": "161/5",
+   "runs": 161,
+   "wkts": 5,
+   "run_rate": 9.47,
+   "par": {
+    "full_members": {
+     "avg": 140.1,
+     "n": 601,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 145.5,
+     "n": 14
+    }
+   },
+   "note": {
+    "text": "India 161/5 after 17: 21 above par (140.1).",
+    "sample": "par: 601 full-member T20Is since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 1,
+   "over": 18,
+   "team": "India",
+   "score": "172/5",
+   "runs": 172,
+   "wkts": 5,
+   "run_rate": 9.56,
+   "par": {
+    "full_members": {
+     "avg": 149.9,
+     "n": 597,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 157.4,
+     "n": 14
+    }
+   },
+   "note": {
+    "text": "India 172/5 after 18: 22 above par (149.9).",
+    "sample": "par: 597 full-member T20Is since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 1,
+   "over": 19,
+   "team": "India",
+   "score": "184/6",
+   "runs": 184,
+   "wkts": 6,
+   "run_rate": 9.68,
+   "par": {
+    "full_members": {
+     "avg": 159.8,
+     "n": 593,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 174.3,
+     "n": 13
+    }
+   },
+   "note": {
+    "text": "India 184/6 after 19: 24 above par (159.8).",
+    "sample": "par: 593 full-member T20Is since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 1,
+   "over": 20,
+   "team": "India",
+   "score": "191/8",
+   "runs": 191,
+   "wkts": 8,
+   "run_rate": 9.55,
+   "par": {
+    "full_members": {
+     "avg": 171.9,
+     "n": 577,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 187.4,
+     "n": 13
+    }
+   },
+   "note": {
+    "text": "AF Milne 4-19 (4 ov): the best figures of the series (previous best 4-21).",
+    "sample": "4 series games + today",
+    "priority": 8,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 2,
+   "over": 1,
+   "team": "New Zealand",
+   "score": "6/0",
+   "runs": 6,
+   "wkts": 0,
+   "run_rate": 6.0,
+   "par": {
+    "full_members": {
+     "avg": 6.6,
+     "n": 583,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 7.9,
+     "n": 14
+    }
+   },
+   "target": 192,
+   "required": 186,
+   "balls_left": 114,
+   "req_rate": 9.79,
+   "chase": {
+    "n": 83,
+    "won": 23,
+    "pct": 28,
+    "line": "Teams in this spot have won 23 of 83 chases (28%).",
+    "method": "Full-member men's T20I chases since 2019 (no D/L) after 1 overs, needing 178-194, 0-1 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Teams in this spot have won 23 of 83 chases (28%).",
+    "sample": "Full-member men's T20I chases since 2019 (no D/L) after 1 overs, needing 178-194, 0-1 down. A count of past results, not a prediction.",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 2,
+   "over": 2,
+   "team": "New Zealand",
+   "score": "10/1",
+   "runs": 10,
+   "wkts": 1,
+   "run_rate": 5.0,
+   "par": {
+    "full_members": {
+     "avg": 14.3,
+     "n": 583,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 16.0,
+     "n": 14
+    }
+   },
+   "target": 192,
+   "required": 182,
+   "balls_left": 108,
+   "req_rate": 10.11,
+   "chase": {
+    "n": 78,
+    "won": 24,
+    "pct": 31,
+    "line": "Teams in this spot have won 24 of 78 chases (31%).",
+    "method": "Full-member men's T20I chases since 2019 (no D/L) after 2 overs, needing 174-190, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Teams in this spot have won 24 of 78 chases (31%).",
+    "sample": "Full-member men's T20I chases since 2019 (no D/L) after 2 overs, needing 174-190, 0-2 down. A count of past results, not a prediction.",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 2,
+   "over": 3,
+   "team": "New Zealand",
+   "score": "15/1",
+   "runs": 15,
+   "wkts": 1,
+   "run_rate": 5.0,
+   "par": {
+    "full_members": {
+     "avg": 22.9,
+     "n": 583,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 25.6,
+     "n": 14
+    }
+   },
+   "target": 192,
+   "required": 177,
+   "balls_left": 102,
+   "req_rate": 10.41,
+   "chase": {
+    "n": 77,
+    "won": 25,
+    "pct": 32,
+    "line": "Teams in this spot have won 25 of 77 chases (32%).",
+    "method": "Full-member men's T20I chases since 2019 (no D/L) after 3 overs, needing 169-185, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "B Kumar: 58% dot balls in this spell (12 balls), against 21% in the series.",
+    "sample": "75 series balls",
+    "priority": 4,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 2,
+   "over": 4,
+   "team": "New Zealand",
+   "score": "25/1",
+   "runs": 25,
+   "wkts": 1,
+   "run_rate": 6.25,
+   "par": {
+    "full_members": {
+     "avg": 31.6,
+     "n": 583,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 33.4,
+     "n": 14
+    }
+   },
+   "target": 192,
+   "required": 167,
+   "balls_left": 96,
+   "req_rate": 10.44,
+   "chase": {
+    "n": 69,
+    "won": 20,
+    "pct": 29,
+    "line": "Teams in this spot have won 20 of 69 chases (29%).",
+    "method": "Full-member men's T20I chases since 2019 (no D/L) after 4 overs, needing 159-175, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Arshdeep Singh: 50% dot balls in this spell (12 balls), against 32% in the series.",
+    "sample": "96 series balls",
+    "priority": 4,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 2,
+   "over": 5,
+   "team": "New Zealand",
+   "score": "39/1",
+   "runs": 39,
+   "wkts": 1,
+   "run_rate": 7.8,
+   "par": {
+    "full_members": {
+     "avg": 40.5,
+     "n": 582,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 44.1,
+     "n": 14
+    }
+   },
+   "target": 192,
+   "required": 153,
+   "balls_left": 90,
+   "req_rate": 10.2,
+   "chase": {
+    "n": 76,
+    "won": 25,
+    "pct": 33,
+    "line": "Teams in this spot have won 25 of 76 chases (33%).",
+    "method": "Full-member men's T20I chases since 2019 (no D/L) after 5 overs, needing 145-161, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "New Zealand have hit 5 boundaries after 5 overs, against a series average of 8.6 at this point.",
+    "sample": "8 series innings that reached over 5",
+    "priority": 3,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 2,
+   "over": 6,
+   "team": "New Zealand",
+   "score": "59/1",
+   "runs": 59,
+   "wkts": 1,
+   "run_rate": 9.83,
+   "par": {
+    "full_members": {
+     "avg": 49.0,
+     "n": 582,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 51.8,
+     "n": 14
+    }
+   },
+   "target": 192,
+   "required": 133,
+   "balls_left": 84,
+   "req_rate": 9.5,
+   "chase": {
+    "n": 82,
+    "won": 39,
+    "pct": 48,
+    "line": "Teams in this spot have won 39 of 82 chases (48%).",
+    "method": "Full-member men's T20I chases since 2019 (no D/L) after 6 overs, needing 125-141, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "50 partnership for the 2nd wicket off 27 balls. Best 2nd-wicket stand in the series before today: 86.",
+    "sample": "4 series games",
+    "priority": 7,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 2,
+   "over": 7,
+   "team": "New Zealand",
+   "score": "70/1",
+   "runs": 70,
+   "wkts": 1,
+   "run_rate": 10.0,
+   "par": {
+    "full_members": {
+     "avg": 56.4,
+     "n": 581,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 60.0,
+     "n": 14
+    }
+   },
+   "target": 192,
+   "required": 122,
+   "balls_left": 78,
+   "req_rate": 9.38,
+   "chase": {
+    "n": 79,
+    "won": 35,
+    "pct": 44,
+    "line": "Teams in this spot have won 35 of 79 chases (44%).",
+    "method": "Full-member men's T20I chases since 2019 (no D/L) after 7 overs, needing 114-130, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Teams in this spot have won 35 of 79 chases (44%).",
+    "sample": "Full-member men's T20I chases since 2019 (no D/L) after 7 overs, needing 114-130, 0-2 down. A count of past results, not a prediction.",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 2,
+   "over": 8,
+   "team": "New Zealand",
+   "score": "81/1",
+   "runs": 81,
+   "wkts": 1,
+   "run_rate": 10.12,
+   "par": {
+    "full_members": {
+     "avg": 63.8,
+     "n": 580,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 68.5,
+     "n": 14
+    }
+   },
+   "target": 192,
+   "required": 111,
+   "balls_left": 72,
+   "req_rate": 9.25,
+   "chase": {
+    "n": 66,
+    "won": 28,
+    "pct": 42,
+    "line": "Teams in this spot have won 28 of 66 chases (42%).",
+    "method": "Full-member men's T20I chases since 2019 (no D/L) after 8 overs, needing 103-119, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Teams in this spot have won 28 of 66 chases (42%).",
+    "sample": "Full-member men's T20I chases since 2019 (no D/L) after 8 overs, needing 103-119, 0-2 down. A count of past results, not a prediction.",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 2,
+   "over": 9,
+   "team": "New Zealand",
+   "score": "84/2",
+   "runs": 84,
+   "wkts": 2,
+   "run_rate": 9.33,
+   "par": {
+    "full_members": {
+     "avg": 71.8,
+     "n": 580,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 76.1,
+     "n": 14
+    }
+   },
+   "target": 192,
+   "required": 108,
+   "balls_left": 66,
+   "req_rate": 9.82,
+   "chase": {
+    "n": 84,
+    "won": 36,
+    "pct": 43,
+    "line": "Teams in this spot have won 36 of 84 chases (43%).",
+    "method": "Full-member men's T20I chases since 2019 (no D/L) after 9 overs, needing 100-116, 1-3 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Teams in this spot have won 36 of 84 chases (43%).",
+    "sample": "Full-member men's T20I chases since 2019 (no D/L) after 9 overs, needing 100-116, 1-3 down. A count of past results, not a prediction.",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 2,
+   "over": 10,
+   "team": "New Zealand",
+   "score": "96/2",
+   "runs": 96,
+   "wkts": 2,
+   "run_rate": 9.6,
+   "par": {
+    "full_members": {
+     "avg": 79.7,
+     "n": 579,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 84.9,
+     "n": 13
+    }
+   },
+   "target": 192,
+   "required": 96,
+   "balls_left": 60,
+   "req_rate": 9.6,
+   "chase": {
+    "n": 78,
+    "won": 37,
+    "pct": 47,
+    "line": "Teams in this spot have won 37 of 78 chases (47%).",
+    "method": "Full-member men's T20I chases since 2019 (no D/L) after 10 overs, needing 88-104, 1-3 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "TL Seifert reaches 50 off 34 balls (series best: 15).",
+    "sample": "11 fifties in the series",
+    "priority": 6,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 2,
+   "over": 11,
+   "team": "New Zealand",
+   "score": "109/2",
+   "runs": 109,
+   "wkts": 2,
+   "run_rate": 9.91,
+   "par": {
+    "full_members": {
+     "avg": 87.4,
+     "n": 574,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 91.0,
+     "n": 13
+    }
+   },
+   "target": 192,
+   "required": 83,
+   "balls_left": 54,
+   "req_rate": 9.22,
+   "chase": {
+    "n": 64,
+    "won": 38,
+    "pct": 59,
+    "line": "Teams in this spot have won 38 of 64 chases (59%).",
+    "method": "Full-member men's T20I chases since 2019 (no D/L) after 11 overs, needing 75-91, 1-3 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Teams in this spot have won 38 of 64 chases (59%).",
+    "sample": "Full-member men's T20I chases since 2019 (no D/L) after 11 overs, needing 75-91, 1-3 down. A count of past results, not a prediction.",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 2,
+   "over": 12,
+   "team": "New Zealand",
+   "score": "120/2",
+   "runs": 120,
+   "wkts": 2,
+   "run_rate": 10.0,
+   "par": {
+    "full_members": {
+     "avg": 95.5,
+     "n": 568,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 98.5,
+     "n": 13
+    }
+   },
+   "target": 192,
+   "required": 72,
+   "balls_left": 48,
+   "req_rate": 9.0,
+   "chase": {
+    "n": 70,
+    "won": 51,
+    "pct": 73,
+    "line": "Teams in this spot have won 51 of 70 chases (73%).",
+    "method": "Full-member men's T20I chases since 2019 (no D/L) after 12 overs, needing 64-80, 1-3 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Teams in this spot have won 51 of 70 chases (73%).",
+    "sample": "Full-member men's T20I chases since 2019 (no D/L) after 12 overs, needing 64-80, 1-3 down. A count of past results, not a prediction.",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 2,
+   "over": 13,
+   "team": "New Zealand",
+   "score": "138/2",
+   "runs": 138,
+   "wkts": 2,
+   "run_rate": 10.62,
+   "par": {
+    "full_members": {
+     "avg": 103.4,
+     "n": 562,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 106.3,
+     "n": 13
+    }
+   },
+   "target": 192,
+   "required": 54,
+   "balls_left": 42,
+   "req_rate": 7.71,
+   "chase": {
+    "n": 79,
+    "won": 66,
+    "pct": 84,
+    "line": "Teams in this spot have won 66 of 79 chases (84%).",
+    "method": "Full-member men's T20I chases since 2019 (no D/L) after 13 overs, needing 46-62, 1-3 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "50 partnership for the 3rd wicket off 25 balls. Best 3rd-wicket stand in the series before today: 59.",
+    "sample": "4 series games",
+    "priority": 7,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 2,
+   "over": 14,
+   "team": "New Zealand",
+   "score": "150/2",
+   "runs": 150,
+   "wkts": 2,
+   "run_rate": 10.71,
+   "par": {
+    "full_members": {
+     "avg": 111.9,
+     "n": 555,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 115.9,
+     "n": 13
+    }
+   },
+   "target": 192,
+   "required": 42,
+   "balls_left": 36,
+   "req_rate": 7.0,
+   "chase": {
+    "n": 64,
+    "won": 59,
+    "pct": 92,
+    "line": "Teams in this spot have won 59 of 64 chases (92%).",
+    "method": "Full-member men's T20I chases since 2019 (no D/L) after 14 overs, needing 34-50, 1-3 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "New Zealand have hit 23 boundaries after 14 overs, against a series average of 19.2 at this point.",
+    "sample": "8 series innings that reached over 14",
+    "priority": 3,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 2,
+   "over": 15,
+   "team": "New Zealand",
+   "score": "163/2",
+   "runs": 163,
+   "wkts": 2,
+   "run_rate": 10.87,
+   "par": {
+    "full_members": {
+     "avg": 120.2,
+     "n": 535,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 125.6,
+     "n": 13
+    }
+   },
+   "target": 192,
+   "required": 29,
+   "balls_left": 30,
+   "req_rate": 5.8,
+   "chase": {
+    "n": 63,
+    "won": 60,
+    "pct": 95,
+    "line": "Teams in this spot have won 60 of 63 chases (95%).",
+    "method": "Full-member men's T20I chases since 2019 (no D/L) after 15 overs, needing 21-37, 1-3 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "New Zealand have hit 25 boundaries after 15 overs, against a series average of 17.7 at this point.",
+    "sample": "7 series innings that reached over 15",
+    "priority": 3,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 2,
+   "over": 16,
+   "team": "New Zealand",
+   "score": "170/3",
+   "runs": 170,
+   "wkts": 3,
+   "run_rate": 10.62,
+   "par": {
+    "full_members": {
+     "avg": 128.6,
+     "n": 518,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 135.5,
+     "n": 13
+    }
+   },
+   "target": 192,
+   "required": 22,
+   "balls_left": 24,
+   "req_rate": 5.5,
+   "chase": {
+    "n": 74,
+    "won": 69,
+    "pct": 93,
+    "line": "Teams in this spot have won 69 of 74 chases (93%).",
+    "method": "Full-member men's T20I chases since 2019 (no D/L) after 16 overs, needing 14-30, 2-4 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "New Zealand have hit 26 boundaries after 16 overs, against a series average of 19.4 at this point.",
+    "sample": "7 series innings that reached over 16",
+    "priority": 3,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 2,
+   "over": 17,
+   "team": "New Zealand",
+   "score": "185/3",
+   "runs": 185,
+   "wkts": 3,
+   "run_rate": 10.88,
+   "par": {
+    "full_members": {
+     "avg": 136.8,
+     "n": 486,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 147.0,
+     "n": 11
+    }
+   },
+   "target": 192,
+   "required": 7,
+   "balls_left": 18,
+   "req_rate": 2.33,
+   "chase": {
+    "n": 56,
+    "won": 56,
+    "pct": 100,
+    "line": "Teams in this spot have won 56 of 56 chases (100%).",
+    "method": "Full-member men's T20I chases since 2019 (no D/L) after 17 overs, needing 0-15, 2-4 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "GD Phillips reaches 50 off 29 balls (series best: 15).",
+    "sample": "12 fifties in the series",
+    "priority": 6,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "to_verify": false
+   }
+  },
+  {
+   "innings": 2,
+   "over": 18,
+   "team": "New Zealand",
+   "score": "195/3",
+   "runs": 195,
+   "wkts": 3,
+   "run_rate": 10.83,
+   "par": {
+    "full_members": {
+     "avg": 145.9,
+     "n": 441,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 155.5,
+     "n": 11
+    }
+   },
+   "target": 192,
+   "required": -3,
+   "balls_left": 12,
+   "req_rate": null,
+   "chase": null,
+   "note": {
+    "text": "New Zealand win with 12 balls to spare: 195/3 chasing 192.",
+    "sample": "this match",
+    "priority": 10,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "to_verify": false
+   }
+  }
+ ]
+}
