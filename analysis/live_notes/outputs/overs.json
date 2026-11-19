@@ -1,0 +1,1083 @@
+{
+ "meta": {
+  "match": 1539436,
+  "teams": [
+   "India",
+   "New Zealand"
+  ],
+  "venue": "Seddon Park, Hamilton",
+  "date": "2026-11-01",
+  "data_through": "2026-11-02",
+  "history_matches_used": 3648,
+  "history_through": "2026-10-30",
+  "par_samples": {
+   "venue_matches": 14,
+   "full_member_matches": 644,
+   "full_member_chases": 604
+  }
+ },
+ "overs": [
+  {
+   "innings": 1,
+   "over": 1,
+   "team": "India",
+   "score": "2/0",
+   "runs": 2,
+   "wkts": 0,
+   "run_rate": 2.0,
+   "par_venue": {
+    "avg": 6.7,
+    "n": 14
+   },
+   "par_full_members": {
+    "avg": 6.5,
+    "n": 644,
+    "since": "2019"
+   },
+   "note": {
+    "text": "India 2/0 after 1: 5 behind the average at this ground (6.7, 14 first innings).",
+    "sample": "14 first innings here",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 1,
+   "over": 2,
+   "team": "India",
+   "score": "5/1",
+   "runs": 5,
+   "wkts": 1,
+   "run_rate": 2.5,
+   "par_venue": {
+    "avg": 14.8,
+    "n": 14
+   },
+   "par_full_members": {
+    "avg": 13.9,
+    "n": 643,
+    "since": "2019"
+   },
+   "note": {
+    "text": "India 5/1 after 2: 10 behind the average at this ground (14.8, 14 first innings).",
+    "sample": "14 first innings here",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 1,
+   "over": 3,
+   "team": "India",
+   "score": "19/1",
+   "runs": 19,
+   "wkts": 1,
+   "run_rate": 6.33,
+   "par_venue": {
+    "avg": 22.9,
+    "n": 14
+   },
+   "par_full_members": {
+    "avg": 22.5,
+    "n": 642,
+    "since": "2019"
+   },
+   "note": {
+    "text": "India 19/1 after 3: 4 behind the average at this ground (22.9, 14 first innings).",
+    "sample": "14 first innings here",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 1,
+   "over": 4,
+   "team": "India",
+   "score": "21/2",
+   "runs": 21,
+   "wkts": 2,
+   "run_rate": 5.25,
+   "par_venue": {
+    "avg": 33.4,
+    "n": 14
+   },
+   "par_full_members": {
+    "avg": 31.2,
+    "n": 639,
+    "since": "2019"
+   },
+   "note": {
+    "text": "India 21/2 after 4: 12 behind the average at this ground (33.4, 14 first innings).",
+    "sample": "14 first innings here",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 1,
+   "over": 5,
+   "team": "India",
+   "score": "37/2",
+   "runs": 37,
+   "wkts": 2,
+   "run_rate": 7.4,
+   "par_venue": {
+    "avg": 41.5,
+    "n": 14
+   },
+   "par_full_members": {
+    "avg": 40.0,
+    "n": 637,
+    "since": "2019"
+   },
+   "note": {
+    "text": "India 37/2 after 5: 4 behind the average at this ground (41.5, 14 first innings).",
+    "sample": "14 first innings here",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 1,
+   "over": 6,
+   "team": "India",
+   "score": "50/2",
+   "runs": 50,
+   "wkts": 2,
+   "run_rate": 8.33,
+   "par_venue": {
+    "avg": 51.0,
+    "n": 14
+   },
+   "par_full_members": {
+    "avg": 48.8,
+    "n": 634,
+    "since": "2019"
+   },
+   "note": {
+    "text": "Powerplay: 50/2, against an average of 68.8 in the 8 powerplays of this series so far.",
+    "sample": "8 innings",
+    "priority": 5,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 1,
+   "over": 7,
+   "team": "India",
+   "score": "61/2",
+   "runs": 61,
+   "wkts": 2,
+   "run_rate": 8.71,
+   "par_venue": {
+    "avg": 58.9,
+    "n": 14
+   },
+   "par_full_members": {
+    "avg": 55.9,
+    "n": 634,
+    "since": "2019"
+   },
+   "note": {
+    "text": "India 61/2 after 7: 2 ahead of the average at this ground (58.9, 14 first innings).",
+    "sample": "14 first innings here",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 1,
+   "over": 8,
+   "team": "India",
+   "score": "72/2",
+   "runs": 72,
+   "wkts": 2,
+   "run_rate": 9.0,
+   "par_venue": {
+    "avg": 67.5,
+    "n": 14
+   },
+   "par_full_members": {
+    "avg": 63.5,
+    "n": 632,
+    "since": "2019"
+   },
+   "note": {
+    "text": "50 partnership for the 3rd wicket off 25 balls. The best 3rd-wicket stand in the series before today was 59.",
+    "sample": "4 series games",
+    "priority": 7,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 1,
+   "over": 9,
+   "team": "India",
+   "score": "84/2",
+   "runs": 84,
+   "wkts": 2,
+   "run_rate": 9.33,
+   "par_venue": {
+    "avg": 75.1,
+    "n": 14
+   },
+   "par_full_members": {
+    "avg": 71.2,
+    "n": 629,
+    "since": "2019"
+   },
+   "note": {
+    "text": "Ishan Kishan reaches 50 off 28 balls.",
+    "sample": "this match",
+    "priority": 6,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 1,
+   "over": 10,
+   "team": "India",
+   "score": "111/2",
+   "runs": 111,
+   "wkts": 2,
+   "run_rate": 11.1,
+   "par_venue": {
+    "avg": 84.3,
+    "n": 14
+   },
+   "par_full_members": {
+    "avg": 79.3,
+    "n": 626,
+    "since": "2019"
+   },
+   "note": {
+    "text": "India 111/2 after 10: 27 ahead of the average at this ground (84.3, 14 first innings).",
+    "sample": "14 first innings here",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 1,
+   "over": 11,
+   "team": "India",
+   "score": "116/3",
+   "runs": 116,
+   "wkts": 3,
+   "run_rate": 10.55,
+   "par_venue": {
+    "avg": 93.5,
+    "n": 14
+   },
+   "par_full_members": {
+    "avg": 87.4,
+    "n": 623,
+    "since": "2019"
+   },
+   "note": {
+    "text": "India 116/3 after 11: 22 ahead of the average at this ground (93.5, 14 first innings).",
+    "sample": "14 first innings here",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 1,
+   "over": 12,
+   "team": "India",
+   "score": "123/4",
+   "runs": 123,
+   "wkts": 4,
+   "run_rate": 10.25,
+   "par_venue": {
+    "avg": 100.9,
+    "n": 14
+   },
+   "par_full_members": {
+    "avg": 95.4,
+    "n": 619,
+    "since": "2019"
+   },
+   "note": {
+    "text": "SS Iyer reaches 50 off 22 balls.",
+    "sample": "this match",
+    "priority": 6,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 1,
+   "over": 13,
+   "team": "India",
+   "score": "129/4",
+   "runs": 129,
+   "wkts": 4,
+   "run_rate": 9.92,
+   "par_venue": {
+    "avg": 108.2,
+    "n": 14
+   },
+   "par_full_members": {
+    "avg": 103.9,
+    "n": 616,
+    "since": "2019"
+   },
+   "note": {
+    "text": "India 129/4 after 13: 21 ahead of the average at this ground (108.2, 14 first innings).",
+    "sample": "14 first innings here",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 1,
+   "over": 14,
+   "team": "India",
+   "score": "134/5",
+   "runs": 134,
+   "wkts": 5,
+   "run_rate": 9.57,
+   "par_venue": {
+    "avg": 116.6,
+    "n": 14
+   },
+   "par_full_members": {
+    "avg": 112.2,
+    "n": 610,
+    "since": "2019"
+   },
+   "note": {
+    "text": "India 134/5 after 14: 17 ahead of the average at this ground (116.6, 14 first innings).",
+    "sample": "14 first innings here",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 1,
+   "over": 15,
+   "team": "India",
+   "score": "144/5",
+   "runs": 144,
+   "wkts": 5,
+   "run_rate": 9.6,
+   "par_venue": {
+    "avg": 125.4,
+    "n": 14
+   },
+   "par_full_members": {
+    "avg": 120.9,
+    "n": 610,
+    "since": "2019"
+   },
+   "note": {
+    "text": "India 144/5 after 15: 19 ahead of the average at this ground (125.4, 14 first innings).",
+    "sample": "14 first innings here",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 1,
+   "over": 16,
+   "team": "India",
+   "score": "152/5",
+   "runs": 152,
+   "wkts": 5,
+   "run_rate": 9.5,
+   "par_venue": {
+    "avg": 135.4,
+    "n": 14
+   },
+   "par_full_members": {
+    "avg": 130.4,
+    "n": 603,
+    "since": "2019"
+   },
+   "note": {
+    "text": "India 152/5 after 16: 17 ahead of the average at this ground (135.4, 14 first innings).",
+    "sample": "14 first innings here",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 1,
+   "over": 17,
+   "team": "India",
+   "score": "161/5",
+   "runs": 161,
+   "wkts": 5,
+   "run_rate": 9.47,
+   "par_venue": {
+    "avg": 145.5,
+    "n": 14
+   },
+   "par_full_members": {
+    "avg": 140.1,
+    "n": 601,
+    "since": "2019"
+   },
+   "note": {
+    "text": "India 161/5 after 17: 16 ahead of the average at this ground (145.5, 14 first innings).",
+    "sample": "14 first innings here",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 1,
+   "over": 18,
+   "team": "India",
+   "score": "172/5",
+   "runs": 172,
+   "wkts": 5,
+   "run_rate": 9.56,
+   "par_venue": {
+    "avg": 157.4,
+    "n": 14
+   },
+   "par_full_members": {
+    "avg": 149.9,
+    "n": 597,
+    "since": "2019"
+   },
+   "note": {
+    "text": "India 172/5 after 18: 15 ahead of the average at this ground (157.4, 14 first innings).",
+    "sample": "14 first innings here",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 1,
+   "over": 19,
+   "team": "India",
+   "score": "184/6",
+   "runs": 184,
+   "wkts": 6,
+   "run_rate": 9.68,
+   "par_venue": {
+    "avg": 174.3,
+    "n": 13
+   },
+   "par_full_members": {
+    "avg": 159.8,
+    "n": 593,
+    "since": "2019"
+   },
+   "note": {
+    "text": "India 184/6 after 19: 10 ahead of the average at this ground (174.3, 13 first innings).",
+    "sample": "13 first innings here",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 1,
+   "over": 20,
+   "team": "India",
+   "score": "191/8",
+   "runs": 191,
+   "wkts": 8,
+   "run_rate": 9.55,
+   "par_venue": {
+    "avg": 187.4,
+    "n": 13
+   },
+   "par_full_members": {
+    "avg": 171.9,
+    "n": 577,
+    "since": "2019"
+   },
+   "note": {
+    "text": "AF Milne takes his 4th 4-wicket haul in T20Is (in the data since 2010): 4-19 off 4 overs.",
+    "sample": "T20Is in the data since 2010",
+    "priority": 8,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 2,
+   "over": 1,
+   "team": "New Zealand",
+   "score": "6/0",
+   "runs": 6,
+   "wkts": 0,
+   "run_rate": 6.0,
+   "required": 186,
+   "balls_left": 114,
+   "req_rate": 9.79,
+   "chase_lookup": {
+    "similar": 83,
+    "won": 23,
+    "pct": 27.7,
+    "window": "over 1, needing 178-194, 0-1 down"
+   },
+   "venue_successful_chases_at_this_over": {
+    "avg": 7.2,
+    "n": 5
+   },
+   "note": {
+    "text": "Of 83 full-member T20I chases since 2019 in a similar spot (over 1, needing 178-194, 0-1 down), 23 were won (27.7%).",
+    "sample": "83 chases",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 2,
+   "over": 2,
+   "team": "New Zealand",
+   "score": "10/1",
+   "runs": 10,
+   "wkts": 1,
+   "run_rate": 5.0,
+   "required": 182,
+   "balls_left": 108,
+   "req_rate": 10.11,
+   "chase_lookup": {
+    "similar": 78,
+    "won": 24,
+    "pct": 30.8,
+    "window": "over 2, needing 174-190, 0-2 down"
+   },
+   "venue_successful_chases_at_this_over": {
+    "avg": 18.6,
+    "n": 5
+   },
+   "note": {
+    "text": "Of 78 full-member T20I chases since 2019 in a similar spot (over 2, needing 174-190, 0-2 down), 24 were won (30.8%).",
+    "sample": "78 chases",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 2,
+   "over": 3,
+   "team": "New Zealand",
+   "score": "15/1",
+   "runs": 15,
+   "wkts": 1,
+   "run_rate": 5.0,
+   "required": 177,
+   "balls_left": 102,
+   "req_rate": 10.41,
+   "chase_lookup": {
+    "similar": 77,
+    "won": 25,
+    "pct": 32.5,
+    "window": "over 3, needing 169-185, 0-2 down"
+   },
+   "venue_successful_chases_at_this_over": {
+    "avg": 28.6,
+    "n": 5
+   },
+   "note": {
+    "text": "Of 77 full-member T20I chases since 2019 in a similar spot (over 3, needing 169-185, 0-2 down), 25 were won (32.5%).",
+    "sample": "77 chases",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 2,
+   "over": 4,
+   "team": "New Zealand",
+   "score": "25/1",
+   "runs": 25,
+   "wkts": 1,
+   "run_rate": 6.25,
+   "required": 167,
+   "balls_left": 96,
+   "req_rate": 10.44,
+   "chase_lookup": {
+    "similar": 69,
+    "won": 20,
+    "pct": 29.0,
+    "window": "over 4, needing 159-175, 0-2 down"
+   },
+   "venue_successful_chases_at_this_over": {
+    "avg": 34.6,
+    "n": 5
+   },
+   "note": {
+    "text": "Of 69 full-member T20I chases since 2019 in a similar spot (over 4, needing 159-175, 0-2 down), 20 were won (29.0%).",
+    "sample": "69 chases",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 2,
+   "over": 5,
+   "team": "New Zealand",
+   "score": "39/1",
+   "runs": 39,
+   "wkts": 1,
+   "run_rate": 7.8,
+   "required": 153,
+   "balls_left": 90,
+   "req_rate": 10.2,
+   "chase_lookup": {
+    "similar": 76,
+    "won": 25,
+    "pct": 32.9,
+    "window": "over 5, needing 145-161, 0-2 down"
+   },
+   "venue_successful_chases_at_this_over": {
+    "avg": 46.0,
+    "n": 5
+   },
+   "note": {
+    "text": "Of 76 full-member T20I chases since 2019 in a similar spot (over 5, needing 145-161, 0-2 down), 25 were won (32.9%).",
+    "sample": "76 chases",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 2,
+   "over": 6,
+   "team": "New Zealand",
+   "score": "59/1",
+   "runs": 59,
+   "wkts": 1,
+   "run_rate": 9.83,
+   "required": 133,
+   "balls_left": 84,
+   "req_rate": 9.5,
+   "chase_lookup": {
+    "similar": 82,
+    "won": 39,
+    "pct": 47.6,
+    "window": "over 6, needing 125-141, 0-2 down"
+   },
+   "venue_successful_chases_at_this_over": {
+    "avg": 53.2,
+    "n": 5
+   },
+   "note": {
+    "text": "50 partnership for the 2nd wicket off 27 balls. The best 2nd-wicket stand in the series before today was 86.",
+    "sample": "4 series games",
+    "priority": 7,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "other_candidates": [
+     "Powerplay: 59/1, against an average of 68.8 in the 8 powerplays of this series so far."
+    ]
+   }
+  },
+  {
+   "innings": 2,
+   "over": 7,
+   "team": "New Zealand",
+   "score": "70/1",
+   "runs": 70,
+   "wkts": 1,
+   "run_rate": 10.0,
+   "required": 122,
+   "balls_left": 78,
+   "req_rate": 9.38,
+   "chase_lookup": {
+    "similar": 79,
+    "won": 35,
+    "pct": 44.3,
+    "window": "over 7, needing 114-130, 0-2 down"
+   },
+   "venue_successful_chases_at_this_over": {
+    "avg": 63.8,
+    "n": 5
+   },
+   "note": {
+    "text": "Of 79 full-member T20I chases since 2019 in a similar spot (over 7, needing 114-130, 0-2 down), 35 were won (44.3%).",
+    "sample": "79 chases",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 2,
+   "over": 8,
+   "team": "New Zealand",
+   "score": "81/1",
+   "runs": 81,
+   "wkts": 1,
+   "run_rate": 10.12,
+   "required": 111,
+   "balls_left": 72,
+   "req_rate": 9.25,
+   "chase_lookup": {
+    "similar": 66,
+    "won": 28,
+    "pct": 42.4,
+    "window": "over 8, needing 103-119, 0-2 down"
+   },
+   "venue_successful_chases_at_this_over": {
+    "avg": 73.2,
+    "n": 5
+   },
+   "note": {
+    "text": "Of 66 full-member T20I chases since 2019 in a similar spot (over 8, needing 103-119, 0-2 down), 28 were won (42.4%).",
+    "sample": "66 chases",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 2,
+   "over": 9,
+   "team": "New Zealand",
+   "score": "84/2",
+   "runs": 84,
+   "wkts": 2,
+   "run_rate": 9.33,
+   "required": 108,
+   "balls_left": 66,
+   "req_rate": 9.82,
+   "chase_lookup": {
+    "similar": 84,
+    "won": 36,
+    "pct": 42.9,
+    "window": "over 9, needing 100-116, 1-3 down"
+   },
+   "venue_successful_chases_at_this_over": {
+    "avg": 83.0,
+    "n": 5
+   },
+   "note": {
+    "text": "Of 84 full-member T20I chases since 2019 in a similar spot (over 9, needing 100-116, 1-3 down), 36 were won (42.9%).",
+    "sample": "84 chases",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 2,
+   "over": 10,
+   "team": "New Zealand",
+   "score": "96/2",
+   "runs": 96,
+   "wkts": 2,
+   "run_rate": 9.6,
+   "required": 96,
+   "balls_left": 60,
+   "req_rate": 9.6,
+   "chase_lookup": {
+    "similar": 78,
+    "won": 37,
+    "pct": 47.4,
+    "window": "over 10, needing 88-104, 1-3 down"
+   },
+   "venue_successful_chases_at_this_over": {
+    "avg": 95.2,
+    "n": 4
+   },
+   "note": {
+    "text": "TL Seifert reaches 50 off 34 balls.",
+    "sample": "this match",
+    "priority": 6,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 2,
+   "over": 11,
+   "team": "New Zealand",
+   "score": "109/2",
+   "runs": 109,
+   "wkts": 2,
+   "run_rate": 9.91,
+   "required": 83,
+   "balls_left": 54,
+   "req_rate": 9.22,
+   "chase_lookup": {
+    "similar": 64,
+    "won": 38,
+    "pct": 59.4,
+    "window": "over 11, needing 75-91, 1-3 down"
+   },
+   "venue_successful_chases_at_this_over": {
+    "avg": 102.5,
+    "n": 4
+   },
+   "note": {
+    "text": "Of 64 full-member T20I chases since 2019 in a similar spot (over 11, needing 75-91, 1-3 down), 38 were won (59.4%).",
+    "sample": "64 chases",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 2,
+   "over": 12,
+   "team": "New Zealand",
+   "score": "120/2",
+   "runs": 120,
+   "wkts": 2,
+   "run_rate": 10.0,
+   "required": 72,
+   "balls_left": 48,
+   "req_rate": 9.0,
+   "chase_lookup": {
+    "similar": 70,
+    "won": 51,
+    "pct": 72.9,
+    "window": "over 12, needing 64-80, 1-3 down"
+   },
+   "venue_successful_chases_at_this_over": {
+    "avg": 112.8,
+    "n": 4
+   },
+   "note": {
+    "text": "Of 70 full-member T20I chases since 2019 in a similar spot (over 12, needing 64-80, 1-3 down), 51 were won (72.9%).",
+    "sample": "70 chases",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 2,
+   "over": 13,
+   "team": "New Zealand",
+   "score": "138/2",
+   "runs": 138,
+   "wkts": 2,
+   "run_rate": 10.62,
+   "required": 54,
+   "balls_left": 42,
+   "req_rate": 7.71,
+   "chase_lookup": {
+    "similar": 79,
+    "won": 66,
+    "pct": 83.5,
+    "window": "over 13, needing 46-62, 1-3 down"
+   },
+   "venue_successful_chases_at_this_over": {
+    "avg": 123.8,
+    "n": 4
+   },
+   "note": {
+    "text": "50 partnership for the 3rd wicket off 25 balls. The best 3rd-wicket stand in the series before today was 59.",
+    "sample": "4 series games",
+    "priority": 7,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 2,
+   "over": 14,
+   "team": "New Zealand",
+   "score": "150/2",
+   "runs": 150,
+   "wkts": 2,
+   "run_rate": 10.71,
+   "required": 42,
+   "balls_left": 36,
+   "req_rate": 7.0,
+   "chase_lookup": {
+    "similar": 64,
+    "won": 59,
+    "pct": 92.2,
+    "window": "over 14, needing 34-50, 1-3 down"
+   },
+   "venue_successful_chases_at_this_over": {
+    "avg": 132.5,
+    "n": 4
+   },
+   "note": {
+    "text": "Of 64 full-member T20I chases since 2019 in a similar spot (over 14, needing 34-50, 1-3 down), 59 were won (92.2%).",
+    "sample": "64 chases",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 2,
+   "over": 15,
+   "team": "New Zealand",
+   "score": "163/2",
+   "runs": 163,
+   "wkts": 2,
+   "run_rate": 10.87,
+   "required": 29,
+   "balls_left": 30,
+   "req_rate": 5.8,
+   "chase_lookup": {
+    "similar": 63,
+    "won": 60,
+    "pct": 95.2,
+    "window": "over 15, needing 21-37, 1-3 down"
+   },
+   "venue_successful_chases_at_this_over": {
+    "avg": 146.5,
+    "n": 4
+   },
+   "note": {
+    "text": "Of 63 full-member T20I chases since 2019 in a similar spot (over 15, needing 21-37, 1-3 down), 60 were won (95.2%).",
+    "sample": "63 chases",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 2,
+   "over": 16,
+   "team": "New Zealand",
+   "score": "170/3",
+   "runs": 170,
+   "wkts": 3,
+   "run_rate": 10.62,
+   "required": 22,
+   "balls_left": 24,
+   "req_rate": 5.5,
+   "chase_lookup": {
+    "similar": 74,
+    "won": 69,
+    "pct": 93.2,
+    "window": "over 16, needing 14-30, 2-4 down"
+   },
+   "venue_successful_chases_at_this_over": {
+    "avg": 155.5,
+    "n": 4
+   },
+   "note": {
+    "text": "Of 74 full-member T20I chases since 2019 in a similar spot (over 16, needing 14-30, 2-4 down), 69 were won (93.2%).",
+    "sample": "74 chases",
+    "priority": 1,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Sep 2025 to Nov 2026",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 2,
+   "over": 17,
+   "team": "New Zealand",
+   "score": "185/3",
+   "runs": 185,
+   "wkts": 3,
+   "run_rate": 10.88,
+   "required": 7,
+   "balls_left": 18,
+   "req_rate": 2.33,
+   "chase_lookup": {
+    "similar": 56,
+    "won": 56,
+    "pct": 100.0,
+    "window": "over 17, needing -1-15, 2-4 down"
+   },
+   "venue_successful_chases_at_this_over": {
+    "avg": 160.7,
+    "n": 3
+   },
+   "note": {
+    "text": "GD Phillips reaches 50 off 29 balls.",
+    "sample": "this match",
+    "priority": 6,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "other_candidates": []
+   }
+  },
+  {
+   "innings": 2,
+   "over": 18,
+   "team": "New Zealand",
+   "score": "195/3",
+   "runs": 195,
+   "wkts": 3,
+   "run_rate": 10.83,
+   "required": -3,
+   "balls_left": 12,
+   "req_rate": null,
+   "chase_lookup": {
+    "similar": 0,
+    "won": 0,
+    "pct": null,
+    "window": "chase complete"
+   },
+   "venue_successful_chases_at_this_over": {
+    "avg": null,
+    "n": 0
+   },
+   "note": {
+    "text": "New Zealand win with 12 balls to spare: 195/3 chasing 192.",
+    "sample": "this match",
+    "priority": 10,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "other_candidates": []
+   }
+  }
+ ]
+}

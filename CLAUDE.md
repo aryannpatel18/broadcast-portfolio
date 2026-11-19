@@ -40,8 +40,12 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   "unchecked" is shown on the page.
 - **Verify:** `analysis/verify/<slug>.md` per published pack (every milestone and fact, Cricinfo link). A pack shows
   "Verified by Aryan" only when `verified` = yes in `data/published_packs.csv`.
-- **Bowler types:** 371 rows now (+112 from Wikipedia infoboxes, 20 Nov). Still below 90% of balls for 49 of 52
-  fixture teams (`analysis/coverage/type_needs.py`); ~250 bowlers left (BBL, ILT20, women's T20I/Test, men's Test).
+- **Bowler types (scope set by Aryan, 20 Nov 2026):** only teams in the 3 published packs + the next 10 India men/women
+  fixtures, to 90%+ of balls. URLs must come from a search (exact URL), never built from names. 394 rows now.
+  Done (90%+): ODI India 91%, ODI Sri Lanka 96%, T20I India 99%, Test Australia 91%. Still short: T20I Sri Lanka 84%,
+  Test India 73%, Test New Zealand 61%, ODI women India 69% / South Africa 89%, Test women India 28% / SA 25%.
+  Remaining bowlers for this scope: `analysis/coverage/outputs/type_needs_scoped.csv`.
+  **All other teams (BBL, SA20, ILT20, other internationals) are left for later**; their pace v spin stays "partial".
 - **Print:** checked by printing with headless Edge (`--print-to-pdf`): Test pack = 5 A4 pages.
 - **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
   Graphics package, Storylines, WPL, About/Contact.
