@@ -1,6 +1,7 @@
 // One list of pages: feeds the nav, the routes and the Home index.
 export const PAGES = [
   { path: "/", title: "Home", nav: false },
+  { path: "/upcoming", title: "Upcoming", blurb: "Notes packs for every confirmed fixture, with the unusual facts worth saying on air." },
   { path: "/graphics", title: "Graphics package", blurb: "On-air templates filled with real data, each in a 16:9 frame." },
   { path: "/storylines", title: "Stat storylines", blurb: "Talking points found in the data, with sample sizes." },
   { path: "/pre-match", title: "Pre-match notes", blurb: "A commentator's notes pack for the sample match." },

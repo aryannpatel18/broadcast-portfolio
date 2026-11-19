@@ -1,0 +1,657 @@
+{
+ "slug": "2027-02-05-sri-lanka-v-england-3rd-t20i",
+ "published": false,
+ "status": "provisional",
+ "fixture": {
+  "date": "2027-02-05",
+  "end_date": null,
+  "format": "T20I",
+  "gender": "female",
+  "competition": "t20i_w",
+  "team1": "Sri Lanka",
+  "team2": "England",
+  "venue": "Pallekele International Cricket Stadium",
+  "city": "Kandy",
+  "series": "England Women tour of Sri Lanka",
+  "match_no": "3rd T20I",
+  "status": "provisional",
+  "source_url": "https://en.wikipedia.org/wiki/International_cricket_in_2026%E2%80%9327",
+  "notes": null,
+  "slug": "2027-02-05-sri-lanka-v-england-3rd-t20i"
+ },
+ "dataThrough": "2026-11-02",
+ "scope": "in T20Is",
+ "squads": {
+  "Sri Lanka": {
+   "source": "players from the last 2 matches: 20 Sep 2026, 22 Sep 2026",
+   "n": 11
+  },
+  "England": {
+   "source": "players from the last 2 matches: 02 Jul 2026, 05 Jul 2026",
+   "n": 11
+  }
+ },
+ "h2h": {
+  "matches": 9,
+  "wins": {
+   "Sri Lanka": 2,
+   "England": 7
+  },
+  "other": 0,
+  "since": "2014-03-30",
+  "last5": [
+   {
+    "date": "2026-06-12",
+    "venue": "Edgbaston",
+    "result": "England won by 87 runs"
+   },
+   {
+    "date": "2023-09-06",
+    "venue": "The County Ground, Derby",
+    "result": "Sri Lanka won by 7 wickets"
+   },
+   {
+    "date": "2023-09-02",
+    "venue": "The County Ground, Chelmsford",
+    "result": "Sri Lanka won by 8 wickets"
+   },
+   {
+    "date": "2023-08-31",
+    "venue": "The County Ground, Hove",
+    "result": "England won by 12 runs"
+   },
+   {
+    "date": "2022-07-30",
+    "venue": "Edgbaston",
+    "result": "England won by 5 wickets"
+   }
+  ]
+ },
+ "form": {
+  "Sri Lanka": [
+   {
+    "date": "2026-09-22",
+    "opp": "India",
+    "res": "L",
+    "result": "India won by 147 runs"
+   },
+   {
+    "date": "2026-09-20",
+    "opp": "Pakistan",
+    "res": "W",
+    "result": "Sri Lanka won by 8 wickets"
+   },
+   {
+    "date": "2026-09-18",
+    "opp": "Malaysia",
+    "res": "W",
+    "result": "Sri Lanka won by 86 runs"
+   },
+   {
+    "date": "2026-09-13",
+    "opp": "India",
+    "res": "L",
+    "result": "India won by 72 runs"
+   },
+   {
+    "date": "2026-09-11",
+    "opp": "Pakistan",
+    "res": "W",
+    "result": "Sri Lanka won by 4 wickets"
+   }
+  ],
+  "England": [
+   {
+    "date": "2026-07-05",
+    "opp": "Australia",
+    "res": "L",
+    "result": "Australia won by 7 wickets"
+   },
+   {
+    "date": "2026-07-02",
+    "opp": "South Africa",
+    "res": "W",
+    "result": "England won by 40 runs"
+   },
+   {
+    "date": "2026-06-27",
+    "opp": "New Zealand",
+    "res": "W",
+    "result": "England won by 9 wickets"
+   },
+   {
+    "date": "2026-06-24",
+    "opp": "West Indies",
+    "res": "W",
+    "result": "England won by 38 runs"
+   },
+   {
+    "date": "2026-06-20",
+    "opp": "Scotland",
+    "res": "W",
+    "result": "England won by 38 runs"
+   }
+  ]
+ },
+ "series": {
+  "played": 0
+ },
+ "captains": [
+  {
+   "team": "Sri Lanka",
+   "captain": "Chamari Athapaththu",
+   "source": "https://en.wikipedia.org/wiki/Sri_Lanka_women%27s_national_cricket_team",
+   "record": null,
+   "note": "appointment date not in captains.csv, so no record as captain"
+  },
+  {
+   "team": "England",
+   "captain": "Nat Sciver-Brunt",
+   "source": "https://en.wikipedia.org/wiki/England_women%27s_national_cricket_team",
+   "record": null,
+   "note": "appointment date not in captains.csv, so no record as captain"
+  }
+ ],
+ "venue": {
+  "matched": true,
+  "matches": 0
+ },
+ "phases": null,
+ "paceSpin": {
+  "Sri Lanka": {
+   "matches": 10,
+   "unknown": {
+    "runs": 1215,
+    "balls": 1066,
+    "outs": 52,
+    "sr": 113.98,
+    "avg": 23.37
+   }
+  },
+  "England": {
+   "matches": 10,
+   "unknown": {
+    "runs": 1631,
+    "balls": 1164,
+    "outs": 41,
+    "sr": 140.12,
+    "avg": 39.78
+   }
+  }
+ },
+ "matchups": [
+  {
+   "batter": "DN Wyatt",
+   "bowler": "AC Jayangani",
+   "team": "England",
+   "balls": 34,
+   "runs": 45,
+   "outs": 2,
+   "sr": 132.35
+  }
+ ],
+ "players": {
+  "Sri Lanka": [
+   {
+    "player": "AC Jayangani",
+    "official": null,
+    "data_since": "2012",
+    "matches": 139,
+    "runs": 3837,
+    "balls": 3198,
+    "outs": 128,
+    "sr": 119.98,
+    "wkts": 80,
+    "balls_bowled": 1648,
+    "econ": 6.68,
+    "last10": {
+     "inns": 10,
+     "runs": 348,
+     "balls": 234
+    }
+   },
+   {
+    "player": "WK Dilhari",
+    "official": null,
+    "data_since": "2018",
+    "matches": 95,
+    "runs": 842,
+    "balls": 779,
+    "outs": 55,
+    "sr": 108.09,
+    "wkts": 82,
+    "balls_bowled": 1652,
+    "econ": 6.49,
+    "last10": {
+     "inns": 10,
+     "runs": 159,
+     "balls": 143
+    }
+   },
+   {
+    "player": "H Madavi",
+    "official": null,
+    "data_since": "2016",
+    "matches": 90,
+    "runs": 1977,
+    "balls": 1942,
+    "outs": 73,
+    "sr": 101.8,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 187,
+     "balls": 157
+    }
+   },
+   {
+    "player": "BMSM Kumari",
+    "official": null,
+    "data_since": "2015",
+    "matches": 96,
+    "runs": 105,
+    "balls": 179,
+    "outs": 22,
+    "sr": 58.66,
+    "wkts": 73,
+    "balls_bowled": 1966,
+    "econ": 6.2,
+    "last10": {
+     "inns": 10,
+     "runs": 23,
+     "balls": 48
+    }
+   },
+   {
+    "player": "GWHM Perera",
+    "official": null,
+    "data_since": "2014",
+    "matches": 84,
+    "runs": 1066,
+    "balls": 1209,
+    "outs": 71,
+    "sr": 88.17,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 110,
+     "balls": 113
+    }
+   },
+   {
+    "player": "I Dulani",
+    "official": null,
+    "data_since": "2024",
+    "matches": 24,
+    "runs": 520,
+    "balls": 473,
+    "outs": 22,
+    "sr": 109.94,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 122,
+     "balls": 128
+    }
+   },
+   {
+    "player": "K Kavindi",
+    "official": null,
+    "data_since": "2023",
+    "matches": 22,
+    "runs": 51,
+    "balls": 70,
+    "outs": 3,
+    "sr": 72.86,
+    "wkts": 15,
+    "balls_bowled": 325,
+    "econ": 7.75,
+    "last10": {
+     "inns": 6,
+     "runs": 51,
+     "balls": 70
+    }
+   },
+   {
+    "player": "M Ayodhya",
+    "official": null,
+    "data_since": "2026",
+    "matches": 14,
+    "runs": 4,
+    "balls": 16,
+    "outs": 3,
+    "sr": 25.0,
+    "wkts": 13,
+    "balls_bowled": 287,
+    "econ": 7.67,
+    "last10": {
+     "inns": 4,
+     "runs": 4,
+     "balls": 16
+    }
+   },
+   {
+    "player": "C Praboda",
+    "official": null,
+    "data_since": "2026",
+    "matches": 11,
+    "runs": 0,
+    "balls": 4,
+    "outs": 0,
+    "sr": 0.0,
+    "wkts": 10,
+    "balls_bowled": 252,
+    "econ": 6.52,
+    "last10": {
+     "inns": 1,
+     "runs": 0,
+     "balls": 4
+    }
+   },
+   {
+    "player": "EMKNH Senavirathna",
+    "official": null,
+    "data_since": "2022",
+    "matches": 19,
+    "runs": 159,
+    "balls": 144,
+    "outs": 12,
+    "sr": 110.42,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 98,
+     "balls": 92
+    }
+   },
+   {
+    "player": "H Karunaratne",
+    "official": null,
+    "data_since": "2019",
+    "matches": 16,
+    "runs": 157,
+    "balls": 224,
+    "outs": 11,
+    "sr": 70.09,
+    "wkts": 0,
+    "balls_bowled": 54,
+    "econ": 7.22,
+    "last10": {
+     "inns": 10,
+     "runs": 68,
+     "balls": 90
+    }
+   }
+  ],
+  "England": [
+   {
+    "player": "NR Sciver-Brunt",
+    "official": null,
+    "data_since": "2013",
+    "matches": 129,
+    "runs": 3061,
+    "balls": 2518,
+    "outs": 97,
+    "sr": 121.56,
+    "wkts": 80,
+    "balls_bowled": 1764,
+    "econ": 6.62,
+    "last10": {
+     "inns": 10,
+     "runs": 399,
+     "balls": 286
+    }
+   },
+   {
+    "player": "S Ecclestone",
+    "official": null,
+    "data_since": "2016",
+    "matches": 112,
+    "runs": 368,
+    "balls": 277,
+    "outs": 21,
+    "sr": 132.85,
+    "wkts": 154,
+    "balls_bowled": 2517,
+    "econ": 6.04,
+    "last10": {
+     "inns": 10,
+     "runs": 101,
+     "balls": 71
+    }
+   },
+   {
+    "player": "DN Wyatt",
+    "official": null,
+    "data_since": "2011",
+    "matches": 154,
+    "runs": 3465,
+    "balls": 2603,
+    "outs": 133,
+    "sr": 133.12,
+    "wkts": 27,
+    "balls_bowled": 532,
+    "econ": 5.37,
+    "last10": {
+     "inns": 10,
+     "runs": 392,
+     "balls": 269
+    }
+   },
+   {
+    "player": "HC Knight",
+    "official": null,
+    "data_since": "2012",
+    "matches": 126,
+    "runs": 2522,
+    "balls": 2069,
+    "outs": 89,
+    "sr": 121.89,
+    "wkts": 16,
+    "balls_bowled": 495,
+    "econ": 6.19,
+    "last10": {
+     "inns": 10,
+     "runs": 306,
+     "balls": 246
+    }
+   },
+   {
+    "player": "CE Dean",
+    "official": null,
+    "data_since": "2022",
+    "matches": 57,
+    "runs": 172,
+    "balls": 153,
+    "outs": 11,
+    "sr": 112.42,
+    "wkts": 77,
+    "balls_bowled": 1219,
+    "econ": 6.95,
+    "last10": {
+     "inns": 10,
+     "runs": 70,
+     "balls": 60
+    }
+   },
+   {
+    "player": "AE Jones",
+    "official": null,
+    "data_since": "2013",
+    "matches": 110,
+    "runs": 1855,
+    "balls": 1515,
+    "outs": 90,
+    "sr": 122.44,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 192,
+     "balls": 153
+    }
+   },
+   {
+    "player": "LK Bell",
+    "official": null,
+    "data_since": "2022",
+    "matches": 48,
+    "runs": 4,
+    "balls": 12,
+    "outs": 2,
+    "sr": 33.33,
+    "wkts": 67,
+    "balls_bowled": 1046,
+    "econ": 7.25,
+    "last10": {
+     "inns": 4,
+     "runs": 4,
+     "balls": 12
+    }
+   },
+   {
+    "player": "A Capsey",
+    "official": null,
+    "data_since": "2022",
+    "matches": 53,
+    "runs": 1053,
+    "balls": 864,
+    "outs": 48,
+    "sr": 121.88,
+    "wkts": 6,
+    "balls_bowled": 156,
+    "econ": 7.27,
+    "last10": {
+     "inns": 10,
+     "runs": 238,
+     "balls": 175
+    }
+   },
+   {
+    "player": "FG Kemp",
+    "official": null,
+    "data_since": "2022",
+    "matches": 38,
+    "runs": 336,
+    "balls": 233,
+    "outs": 12,
+    "sr": 144.21,
+    "wkts": 30,
+    "balls_bowled": 474,
+    "econ": 7.77,
+    "last10": {
+     "inns": 10,
+     "runs": 160,
+     "balls": 101
+    }
+   },
+   {
+    "player": "LCN Smith",
+    "official": null,
+    "data_since": "2018",
+    "matches": 34,
+    "runs": 1,
+    "balls": 6,
+    "outs": 1,
+    "sr": 16.67,
+    "wkts": 35,
+    "balls_bowled": 774,
+    "econ": 6.65,
+    "last10": {
+     "inns": 1,
+     "runs": 1,
+     "balls": 6
+    }
+   },
+   {
+    "player": "DR Gibson",
+    "official": null,
+    "data_since": "2023",
+    "matches": 34,
+    "runs": 212,
+    "balls": 163,
+    "outs": 13,
+    "sr": 130.06,
+    "wkts": 19,
+    "balls_bowled": 474,
+    "econ": 7.58,
+    "last10": {
+     "inns": 10,
+     "runs": 79,
+     "balls": 65
+    }
+   }
+  ]
+ },
+ "milestones": [],
+ "officialCoverage": {
+  "format": "T20I",
+  "with_official": 0,
+  "missing": [
+   "I Dulani",
+   "AC Jayangani",
+   "GWHM Perera",
+   "H Madavi",
+   "WK Dilhari",
+   "H Karunaratne",
+   "M Ayodhya",
+   "EMKNH Senavirathna",
+   "C Praboda",
+   "BMSM Kumari",
+   "K Kavindi",
+   "AE Jones",
+   "DN Wyatt",
+   "NR Sciver-Brunt",
+   "A Capsey",
+   "HC Knight",
+   "FG Kemp",
+   "DR Gibson",
+   "CE Dean",
+   "S Ecclestone",
+   "LCN Smith",
+   "LK Bell"
+  ]
+ },
+ "facts": {
+  "top": [
+   {
+    "id": "52e2ec477b79",
+    "kind": "toss streak",
+    "text": "England have lost the toss in their last 5 matches in T20Is (data since 2009).",
+    "sample": "5 tosses",
+    "score": 1.51,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "1c9ca6783ffe",
+    "kind": "fixture record",
+    "text": "The highest total in Sri Lanka v England matches in T20Is (data since 2009) is 219/1 by England (2026).",
+    "sample": "9 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "70a69a81b5b3",
+    "kind": "fixture record",
+    "text": "The highest individual score in Sri Lanka v England matches in T20Is (data since 2009) is 105 off 62 by DN Wyatt (2026).",
+    "sample": "9 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   }
+  ],
+  "all_count": 4,
+  "dropped": []
+ }
+}

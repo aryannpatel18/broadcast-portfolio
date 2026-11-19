@@ -32,7 +32,9 @@ reads the JSON, nothing typed.
 - New Zealand there: 11 wins in 14. India: 1 win in 2.
 - Matched on venue name "Seddon Park, Hamilton" (only spelling in the data); matches with source gaps excluded.
 
-## 5. Milestones within reach (T20Is, in Cricsheet data)
+## 5. Milestones within reach: REMOVED (20 Nov 2026)
+Cricsheet career totals miss older matches, so these were not safe. Milestones now come only from official
+career totals (`data/career_totals.csv`). Original text kept below for the record.
 - **Varun Chakaravarthy:** 74 wickets, 1 short of 75.
 - **Daryl Mitchell:** 1,979 runs, 21 short of 2,000.
 - Rule: next multiple of 500 runs (within 75) or 25 wickets (within 3). **Caveat on the page:** "in Cricsheet data"; I'd ask

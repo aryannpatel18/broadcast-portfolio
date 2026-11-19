@@ -1,0 +1,1259 @@
+{
+ "slug": "2027-01-21-india-v-australia-1st-test",
+ "published": true,
+ "status": "official",
+ "fixture": {
+  "date": "2027-01-21",
+  "end_date": "2027-01-25",
+  "format": "Test",
+  "gender": "male",
+  "competition": "test_m",
+  "team1": "India",
+  "team2": "Australia",
+  "venue": "Vidarbha Cricket Association Stadium",
+  "city": "Nagpur",
+  "series": "Border-Gavaskar Trophy",
+  "match_no": "1st Test",
+  "status": "official",
+  "source_url": "https://www.bcci.tv/news/article/fixtures-unveiled-for-team-india-s-international-home-season-2026-27",
+  "notes": null,
+  "slug": "2027-01-21-india-v-australia-1st-test"
+ },
+ "dataThrough": "2026-11-02",
+ "scope": "in Tests",
+ "squads": {
+  "India": {
+   "source": "players from the last 2 matches: 15 Aug 2026, 23 Aug 2026",
+   "n": 12
+  },
+  "Australia": {
+   "source": "players from the last 2 matches: 18 Oct 2026, 27 Oct 2026",
+   "n": 15
+  }
+ },
+ "h2h": {
+  "matches": 48,
+  "wins": {
+   "India": 19,
+   "Australia": 16
+  },
+  "other": 13,
+  "since": "2003-12-04",
+  "last5": [
+   {
+    "date": "2025-01-03",
+    "venue": "Sydney Cricket Ground",
+    "result": "Australia won by 6 wickets"
+   },
+   {
+    "date": "2024-12-26",
+    "venue": "Melbourne Cricket Ground",
+    "result": "Australia won by 184 runs"
+   },
+   {
+    "date": "2024-12-14",
+    "venue": "Brisbane Cricket Ground",
+    "result": "Match drawn"
+   },
+   {
+    "date": "2024-12-06",
+    "venue": "Adelaide Oval",
+    "result": "Australia won by 10 wickets"
+   },
+   {
+    "date": "2024-11-22",
+    "venue": "Perth Stadium",
+    "result": "India won by 295 runs"
+   }
+  ]
+ },
+ "form": {
+  "India": [
+   {
+    "date": "2026-08-23",
+    "opp": "Sri Lanka",
+    "res": "D",
+    "result": "Match drawn"
+   },
+   {
+    "date": "2026-08-15",
+    "opp": "Sri Lanka",
+    "res": "W",
+    "result": "India won by 165 runs"
+   },
+   {
+    "date": "2025-11-22",
+    "opp": "South Africa",
+    "res": "L",
+    "result": "South Africa won by 408 runs"
+   },
+   {
+    "date": "2025-11-14",
+    "opp": "South Africa",
+    "res": "L",
+    "result": "South Africa won by 30 runs"
+   },
+   {
+    "date": "2025-10-10",
+    "opp": "West Indies",
+    "res": "W",
+    "result": "India won by 7 wickets"
+   }
+  ],
+  "Australia": [
+   {
+    "date": "2026-10-27",
+    "opp": "South Africa",
+    "res": "L",
+    "result": "South Africa won by 176 runs"
+   },
+   {
+    "date": "2026-10-18",
+    "opp": "South Africa",
+    "res": "L",
+    "result": "South Africa won by an innings and 31 runs"
+   },
+   {
+    "date": "2026-10-09",
+    "opp": "South Africa",
+    "res": "W",
+    "result": "Australia won by 214 runs"
+   },
+   {
+    "date": "2026-08-22",
+    "opp": "Bangladesh",
+    "res": "W",
+    "result": "Australia won by an innings and 51 runs"
+   },
+   {
+    "date": "2026-08-13",
+    "opp": "Bangladesh",
+    "res": "L",
+    "result": "Bangladesh won by 9 wickets"
+   }
+  ]
+ },
+ "series": {
+  "played": 0
+ },
+ "captains": [
+  {
+   "team": "India",
+   "captain": "Shubman Gill",
+   "source": "https://en.wikipedia.org/wiki/India_national_cricket_team",
+   "record": null,
+   "note": "appointment date not in captains.csv, so no record as captain"
+  },
+  {
+   "team": "Australia",
+   "captain": "Pat Cummins",
+   "source": "https://en.wikipedia.org/wiki/Australia_national_cricket_team",
+   "record": {
+    "since": "2021-11-19",
+    "played": 53,
+    "won": 34,
+    "lost": 12,
+    "note": "team's record in matches he played since appointed; stand-in captaincies not removed"
+   }
+  }
+ ],
+ "venue": {
+  "matched": true,
+  "names": [
+   "Vidarbha Cricket Association Stadium, Jamtha, Nagpur"
+  ],
+  "matches": 7,
+  "first": "2008-11-06",
+  "teams": {
+   "India": {
+    "played": 7,
+    "won": 5
+   },
+   "Australia": {
+    "played": 2,
+    "won": 0
+   }
+  },
+  "highest": {
+   "runs": 610,
+   "wkts": 6,
+   "team": "India",
+   "date": "2017-11-24"
+  },
+  "avg_first_innings": 302.7,
+  "n_first_innings": 7,
+  "bat_first": {
+   "won": 3,
+   "lost": 3,
+   "drawn": 1
+  },
+  "fourth_innings": {
+   "n": 2,
+   "won_by_side_batting_4th": 0,
+   "highest_chase": null
+  },
+  "wickets_by_type": [
+   {
+    "innings": 1,
+    "pace": 13,
+    "spin": 22,
+    "unknown": 31
+   },
+   {
+    "innings": 2,
+    "pace": 7,
+    "spin": 9,
+    "unknown": 44
+   },
+   {
+    "innings": 3,
+    "pace": 11,
+    "spin": 17,
+    "unknown": 35
+   },
+   {
+    "innings": 4,
+    "pace": 2,
+    "spin": 7,
+    "unknown": 10
+   }
+  ]
+ },
+ "phases": null,
+ "paceSpin": {
+  "India": {
+   "matches": 10,
+   "pace": {
+    "runs": 1674,
+    "balls": 3159,
+    "outs": 66,
+    "sr": 52.99,
+    "avg": 25.36
+   },
+   "spin": {
+    "runs": 940,
+    "balls": 1691,
+    "outs": 17,
+    "sr": 55.59,
+    "avg": 55.29
+   },
+   "unknown": {
+    "runs": 2949,
+    "balls": 5337,
+    "outs": 63,
+    "sr": 55.26,
+    "avg": 46.81
+   }
+  },
+  "Australia": {
+   "matches": 10,
+   "pace": {
+    "runs": 2237,
+    "balls": 4138,
+    "outs": 87,
+    "sr": 54.06,
+    "avg": 25.71
+   },
+   "spin": {
+    "runs": 617,
+    "balls": 871,
+    "outs": 9,
+    "sr": 70.84,
+    "avg": 68.56
+   },
+   "unknown": {
+    "runs": 1837,
+    "balls": 3150,
+    "outs": 66,
+    "sr": 58.32,
+    "avg": 27.83
+   }
+  }
+ },
+ "matchups": [
+  {
+   "batter": "SPD Smith",
+   "bowler": "RA Jadeja",
+   "team": "Australia",
+   "balls": 806,
+   "runs": 322,
+   "outs": 8,
+   "sr": 39.95
+  },
+  {
+   "batter": "RA Jadeja",
+   "bowler": "NM Lyon",
+   "team": "India",
+   "balls": 431,
+   "runs": 214,
+   "outs": 7,
+   "sr": 49.65
+  },
+  {
+   "batter": "RR Pant",
+   "bowler": "NM Lyon",
+   "team": "India",
+   "balls": 404,
+   "runs": 258,
+   "outs": 6,
+   "sr": 63.86
+  },
+  {
+   "batter": "M Labuschagne",
+   "bowler": "Mohammed Siraj",
+   "team": "Australia",
+   "balls": 388,
+   "runs": 189,
+   "outs": 4,
+   "sr": 48.71
+  },
+  {
+   "batter": "KL Rahul",
+   "bowler": "NM Lyon",
+   "team": "India",
+   "balls": 375,
+   "runs": 175,
+   "outs": 7,
+   "sr": 46.67
+  },
+  {
+   "batter": "KL Rahul",
+   "bowler": "MA Starc",
+   "team": "India",
+   "balls": 348,
+   "runs": 194,
+   "outs": 6,
+   "sr": 55.75
+  },
+  {
+   "batter": "M Labuschagne",
+   "bowler": "RA Jadeja",
+   "team": "Australia",
+   "balls": 345,
+   "runs": 130,
+   "outs": 5,
+   "sr": 37.68
+  },
+  {
+   "batter": "KL Rahul",
+   "bowler": "PJ Cummins",
+   "team": "India",
+   "balls": 340,
+   "runs": 165,
+   "outs": 5,
+   "sr": 48.53
+  },
+  {
+   "batter": "SPD Smith",
+   "bowler": "Mohammed Siraj",
+   "team": "Australia",
+   "balls": 310,
+   "runs": 145,
+   "outs": 4,
+   "sr": 46.77
+  },
+  {
+   "batter": "KL Rahul",
+   "bowler": "JR Hazlewood",
+   "team": "India",
+   "balls": 299,
+   "runs": 153,
+   "outs": 4,
+   "sr": 51.17
+  },
+  {
+   "batter": "TM Head",
+   "bowler": "RA Jadeja",
+   "team": "Australia",
+   "balls": 293,
+   "runs": 151,
+   "outs": 2,
+   "sr": 51.54
+  },
+  {
+   "batter": "RR Pant",
+   "bowler": "PJ Cummins",
+   "team": "India",
+   "balls": 249,
+   "runs": 141,
+   "outs": 4,
+   "sr": 56.63
+  },
+  {
+   "batter": "NM Lyon",
+   "bowler": "RA Jadeja",
+   "team": "Australia",
+   "balls": 234,
+   "runs": 45,
+   "outs": 6,
+   "sr": 19.23
+  },
+  {
+   "batter": "RR Pant",
+   "bowler": "MA Starc",
+   "team": "India",
+   "balls": 233,
+   "runs": 173,
+   "outs": 3,
+   "sr": 74.25
+  },
+  {
+   "batter": "YBK Jaiswal",
+   "bowler": "MA Starc",
+   "team": "India",
+   "balls": 203,
+   "runs": 133,
+   "outs": 3,
+   "sr": 65.52
+  }
+ ],
+ "players": {
+  "India": [
+   {
+    "player": "RA Jadeja",
+    "official": {
+     "format": "Test",
+     "as_of": "2026-01-18",
+     "source": "https://en.wikipedia.org/wiki/Ravindra_Jadeja",
+     "matches": 91,
+     "runs": 4160,
+     "wickets": 356,
+     "added_matches": 2,
+     "added_runs": 65,
+     "added_wickets": 8
+    },
+    "data_since": "2012",
+    "matches": 90,
+    "runs": 4140,
+    "balls": 7485,
+    "outs": 109,
+    "sr": 55.31,
+    "wkts": 350,
+    "balls_bowled": 20779,
+    "econ": 2.59,
+    "last10": {
+     "inns": 10,
+     "runs": 790,
+     "balls": 1416
+    }
+   },
+   {
+    "player": "KL Rahul",
+    "official": {
+     "format": "Test",
+     "as_of": "2026-01-18",
+     "source": "https://en.wikipedia.org/wiki/KL_Rahul",
+     "matches": 72,
+     "runs": 4423,
+     "wickets": null,
+     "added_matches": 2,
+     "added_runs": 135,
+     "added_wickets": 0
+    },
+    "data_since": "2014",
+    "matches": 67,
+    "runs": 4134,
+    "balls": 8001,
+    "outs": 115,
+    "sr": 51.67,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 752,
+     "balls": 1572
+    }
+   },
+   {
+    "player": "Mohammed Siraj",
+    "official": {
+     "format": "Test",
+     "as_of": "2026-06-08",
+     "source": "https://en.wikipedia.org/wiki/Mohammed_Siraj",
+     "matches": 48,
+     "runs": 192,
+     "wickets": 144,
+     "added_matches": 2,
+     "added_runs": 16,
+     "added_wickets": 4
+    },
+    "data_since": "2020",
+    "matches": 47,
+    "runs": 170,
+    "balls": 503,
+    "outs": 37,
+    "sr": 33.8,
+    "wkts": 143,
+    "balls_bowled": 7271,
+    "econ": 3.49,
+    "last10": {
+     "inns": 10,
+     "runs": 46,
+     "balls": 174
+    }
+   },
+   {
+    "player": "RR Pant",
+    "official": {
+     "format": "Test",
+     "as_of": "2025-11-08",
+     "source": "https://en.wikipedia.org/wiki/Rishabh_Pant",
+     "matches": 52,
+     "runs": 3879,
+     "wickets": null,
+     "added_matches": 4,
+     "added_runs": 217,
+     "added_wickets": 0
+    },
+    "data_since": "2018",
+    "matches": 51,
+    "runs": 3644,
+    "balls": 4902,
+    "outs": 84,
+    "sr": 74.34,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 855,
+     "balls": 1170
+    }
+   },
+   {
+    "player": "Shubman Gill",
+    "official": {
+     "format": "Test",
+     "as_of": "2026-06-23",
+     "source": "https://en.wikipedia.org/wiki/Shubman_Gill",
+     "matches": 45,
+     "runs": 3117,
+     "wickets": null,
+     "added_matches": 2,
+     "added_runs": 74,
+     "added_wickets": 0
+    },
+    "data_since": "2020",
+    "matches": 42,
+    "runs": 2917,
+    "balls": 4779,
+    "outs": 70,
+    "sr": 61.04,
+    "wkts": 0,
+    "balls_bowled": 19,
+    "econ": 2.84,
+    "last10": {
+     "inns": 10,
+     "runs": 1024,
+     "balls": 1620
+    }
+   },
+   {
+    "player": "YBK Jaiswal",
+    "official": {
+     "format": "Test",
+     "as_of": "2026-03-30",
+     "source": "https://en.wikipedia.org/wiki/Yashasvi_Jaiswal",
+     "matches": 30,
+     "runs": 2588,
+     "wickets": null,
+     "added_matches": 2,
+     "added_runs": 77,
+     "added_wickets": 0
+    },
+    "data_since": "2023",
+    "matches": 30,
+    "runs": 2588,
+    "balls": 3896,
+    "outs": 54,
+    "sr": 66.43,
+    "wkts": 0,
+    "balls_bowled": 24,
+    "econ": 6.75,
+    "last10": {
+     "inns": 10,
+     "runs": 685,
+     "balls": 988
+    }
+   },
+   {
+    "player": "Kuldeep Yadav",
+    "official": {
+     "format": "Test",
+     "as_of": "2026-11-13",
+     "source": "https://en.wikipedia.org/wiki/Kuldeep_Yadav",
+     "matches": 19,
+     "runs": 252,
+     "wickets": 80,
+     "added_matches": 0,
+     "added_runs": 0,
+     "added_wickets": 0
+    },
+    "data_since": "2017",
+    "matches": 18,
+    "runs": 243,
+    "balls": 915,
+    "outs": 20,
+    "sr": 26.56,
+    "wkts": 77,
+    "balls_bowled": 3043,
+    "econ": 3.56,
+    "last10": {
+     "inns": 10,
+     "runs": 192,
+     "balls": 754
+    }
+   },
+   {
+    "player": "M Prasidh Krishna",
+    "official": {
+     "format": "Test",
+     "as_of": "2026-07-28",
+     "source": "https://en.wikipedia.org/wiki/Prasidh_Krishna",
+     "matches": 9,
+     "runs": 18,
+     "wickets": 32,
+     "added_matches": 2,
+     "added_runs": 8,
+     "added_wickets": 7
+    },
+    "data_since": "2023",
+    "matches": 8,
+    "runs": 18,
+    "balls": 86,
+    "outs": 7,
+    "sr": 20.93,
+    "wkts": 29,
+    "balls_bowled": 1311,
+    "econ": 4.25,
+    "last10": {
+     "inns": 8,
+     "runs": 18,
+     "balls": 86
+    }
+   },
+   {
+    "player": "Dhruv Jurel",
+    "official": {
+     "format": "Test",
+     "as_of": "2025-12-24",
+     "source": "https://en.wikipedia.org/wiki/Dhruv_Jurel",
+     "matches": 8,
+     "runs": 553,
+     "wickets": null,
+     "added_matches": 2,
+     "added_runs": 173,
+     "added_wickets": 0
+    },
+    "data_since": "2024",
+    "matches": 11,
+    "runs": 632,
+    "balls": 1083,
+    "outs": 15,
+    "sr": 58.36,
+    "wkts": 0,
+    "balls_bowled": 6,
+    "econ": 1.0,
+    "last10": {
+     "inns": 10,
+     "runs": 586,
+     "balls": 979
+    }
+   },
+   {
+    "player": "MJ Suthar",
+    "official": {
+     "format": "Test",
+     "as_of": "2026-09-26",
+     "source": "https://en.wikipedia.org/wiki/Manav_Suthar",
+     "matches": 3,
+     "runs": 79,
+     "wickets": 23,
+     "added_matches": 0,
+     "added_runs": 0,
+     "added_wickets": 0
+    },
+    "data_since": "2026",
+    "matches": 2,
+    "runs": 51,
+    "balls": 119,
+    "outs": 3,
+    "sr": 42.86,
+    "wkts": 16,
+    "balls_bowled": 650,
+    "econ": 3.11,
+    "last10": {
+     "inns": 2,
+     "runs": 51,
+     "balls": 119
+    }
+   },
+   {
+    "player": "D Padikkal",
+    "official": {
+     "format": "Test",
+     "as_of": "2026-08-19",
+     "source": "https://en.wikipedia.org/wiki/Devdutt_Padikkal",
+     "matches": 5,
+     "runs": 535,
+     "wickets": null,
+     "added_matches": 1,
+     "added_runs": 117,
+     "added_wickets": 0
+    },
+    "data_since": "2024",
+    "matches": 4,
+    "runs": 418,
+    "balls": 695,
+    "outs": 6,
+    "sr": 60.14,
+    "wkts": 0,
+    "balls_bowled": 6,
+    "econ": 5.0,
+    "last10": {
+     "inns": 4,
+     "runs": 418,
+     "balls": 695
+    }
+   },
+   {
+    "player": "Saransh Jain",
+    "official": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 6,
+    "balls": 8,
+    "outs": 1,
+    "sr": 75.0,
+    "wkts": 3,
+    "balls_bowled": 346,
+    "econ": 2.9,
+    "last10": {
+     "inns": 1,
+     "runs": 6,
+     "balls": 8
+    }
+   }
+  ],
+  "Australia": [
+   {
+    "player": "NM Lyon",
+    "official": {
+     "format": "Test",
+     "as_of": "2026-11-01",
+     "source": "https://en.wikipedia.org/wiki/Nathan_Lyon",
+     "matches": 145,
+     "runs": 1766,
+     "wickets": 577,
+     "added_matches": 0,
+     "added_runs": 0,
+     "added_wickets": 0
+    },
+    "data_since": "2011",
+    "matches": 145,
+    "runs": 1766,
+    "balls": 3554,
+    "outs": 135,
+    "sr": 49.69,
+    "wkts": 577,
+    "balls_bowled": 35772,
+    "econ": 2.94,
+    "last10": {
+     "inns": 10,
+     "runs": 173,
+     "balls": 450
+    }
+   },
+   {
+    "player": "MA Starc",
+    "official": {
+     "format": "Test",
+     "as_of": "2026-11-01",
+     "source": "https://en.wikipedia.org/wiki/Mitchell_Starc",
+     "matches": 110,
+     "runs": 2527,
+     "wickets": 460,
+     "added_matches": 0,
+     "added_runs": 0,
+     "added_wickets": 0
+    },
+    "data_since": "2011",
+    "matches": 110,
+    "runs": 2527,
+    "balls": 4339,
+    "outs": 129,
+    "sr": 58.24,
+    "wkts": 460,
+    "balls_bowled": 20899,
+    "econ": 3.43,
+    "last10": {
+     "inns": 10,
+     "runs": 205,
+     "balls": 420
+    }
+   },
+   {
+    "player": "SPD Smith",
+    "official": {
+     "format": "Test",
+     "as_of": "2026-10-22",
+     "source": "https://en.wikipedia.org/wiki/Steve_Smith_(cricketer)",
+     "matches": 127,
+     "runs": 11003,
+     "wickets": 19,
+     "added_matches": 0,
+     "added_runs": 0,
+     "added_wickets": 0
+    },
+    "data_since": "2010",
+    "matches": 126,
+    "runs": 11003,
+    "balls": 20439,
+    "outs": 199,
+    "sr": 53.83,
+    "wkts": 19,
+    "balls_bowled": 1470,
+    "econ": 4.11,
+    "last10": {
+     "inns": 10,
+     "runs": 653,
+     "balls": 1126
+    }
+   },
+   {
+    "player": "PJ Cummins",
+    "official": {
+     "format": "Test",
+     "as_of": "2026-11-01",
+     "source": "https://en.wikipedia.org/wiki/Pat_Cummins",
+     "matches": 77,
+     "runs": 1681,
+     "wickets": 328,
+     "added_matches": 0,
+     "added_runs": 0,
+     "added_wickets": 0
+    },
+    "data_since": "2011",
+    "matches": 77,
+    "runs": 1681,
+    "balls": 3595,
+    "outs": 102,
+    "sr": 46.76,
+    "wkts": 328,
+    "balls_bowled": 15259,
+    "econ": 2.9,
+    "last10": {
+     "inns": 10,
+     "runs": 227,
+     "balls": 440
+    }
+   },
+   {
+    "player": "JR Hazlewood",
+    "official": {
+     "format": "Test",
+     "as_of": "2026-11-01",
+     "source": "https://en.wikipedia.org/wiki/Josh_Hazlewood",
+     "matches": 81,
+     "runs": 586,
+     "wickets": 313,
+     "added_matches": 0,
+     "added_runs": 0,
+     "added_wickets": 0
+    },
+    "data_since": "2014",
+    "matches": 81,
+    "runs": 586,
+    "balls": 1333,
+    "outs": 52,
+    "sr": 43.96,
+    "wkts": 313,
+    "balls_bowled": 16214,
+    "econ": 2.79,
+    "last10": {
+     "inns": 10,
+     "runs": 76,
+     "balls": 156
+    }
+   },
+   {
+    "player": "TM Head",
+    "official": {
+     "format": "Test",
+     "as_of": "2026-11-01",
+     "source": "https://en.wikipedia.org/wiki/Travis_Head",
+     "matches": 70,
+     "runs": 4863,
+     "wickets": 16,
+     "added_matches": 0,
+     "added_runs": 0,
+     "added_wickets": 0
+    },
+    "data_since": "2018",
+    "matches": 69,
+    "runs": 4863,
+    "balls": 7003,
+    "outs": 114,
+    "sr": 69.44,
+    "wkts": 16,
+    "balls_bowled": 1079,
+    "econ": 3.73,
+    "last10": {
+     "inns": 10,
+     "runs": 900,
+     "balls": 1147
+    }
+   },
+   {
+    "player": "M Labuschagne",
+    "official": {
+     "format": "Test",
+     "as_of": "2026-10-01",
+     "source": "https://en.wikipedia.org/wiki/Marnus_Labuschagne",
+     "matches": 71,
+     "runs": 4992,
+     "wickets": 16,
+     "added_matches": 3,
+     "added_runs": 131,
+     "added_wickets": 1
+    },
+    "data_since": "2018",
+    "matches": 68,
+    "runs": 4861,
+    "balls": 9322,
+    "outs": 114,
+    "sr": 52.15,
+    "wkts": 15,
+    "balls_bowled": 1388,
+    "econ": 3.76,
+    "last10": {
+     "inns": 10,
+     "runs": 426,
+     "balls": 739
+    }
+   },
+   {
+    "player": "C Green",
+    "official": {
+     "format": "Test",
+     "as_of": "2026-11-01",
+     "source": "https://en.wikipedia.org/wiki/Cameron_Green",
+     "matches": 40,
+     "runs": 2012,
+     "wickets": 39,
+     "added_matches": 0,
+     "added_runs": 0,
+     "added_wickets": 0
+    },
+    "data_since": "2020",
+    "matches": 40,
+    "runs": 2012,
+    "balls": 4051,
+    "outs": 58,
+    "sr": 49.67,
+    "wkts": 39,
+    "balls_bowled": 2621,
+    "econ": 3.56,
+    "last10": {
+     "inns": 10,
+     "runs": 613,
+     "balls": 1143
+    }
+   },
+   {
+    "player": "AT Carey",
+    "official": {
+     "format": "Test",
+     "as_of": "2026-11-01",
+     "source": "https://en.wikipedia.org/wiki/Alex_Carey",
+     "matches": 53,
+     "runs": 2544,
+     "wickets": null,
+     "added_matches": 0,
+     "added_runs": 0,
+     "added_wickets": 0
+    },
+    "data_since": "2021",
+    "matches": 51,
+    "runs": 2544,
+    "balls": 4035,
+    "outs": 73,
+    "sr": 63.05,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 534,
+     "balls": 901
+    }
+   },
+   {
+    "player": "SM Boland",
+    "official": {
+     "format": "Test",
+     "as_of": "2026-10-22",
+     "source": "https://en.wikipedia.org/wiki/Scott_Boland",
+     "matches": 20,
+     "runs": 167,
+     "wickets": 87,
+     "added_matches": 0,
+     "added_runs": 0,
+     "added_wickets": 0
+    },
+    "data_since": "2021",
+    "matches": 20,
+    "runs": 167,
+    "balls": 573,
+    "outs": 17,
+    "sr": 29.14,
+    "wkts": 87,
+    "balls_bowled": 3365,
+    "econ": 2.86,
+    "last10": {
+     "inns": 10,
+     "runs": 120,
+     "balls": 444
+    }
+   },
+   {
+    "player": "MT Renshaw",
+    "official": {
+     "format": "Test",
+     "as_of": "2026-11-18",
+     "source": "https://en.wikipedia.org/wiki/Matt_Renshaw",
+     "matches": 18,
+     "runs": 1022,
+     "wickets": 2,
+     "added_matches": 0,
+     "added_runs": 0,
+     "added_wickets": 0
+    },
+    "data_since": "2016",
+    "matches": 18,
+    "runs": 1022,
+    "balls": 2241,
+    "outs": 29,
+    "sr": 45.6,
+    "wkts": 2,
+    "balls_bowled": 210,
+    "econ": 3.14,
+    "last10": {
+     "inns": 10,
+     "runs": 475,
+     "balls": 979
+    }
+   },
+   {
+    "player": "BJ Webster",
+    "official": {
+     "format": "Test",
+     "as_of": "2026-10-18",
+     "source": "https://en.wikipedia.org/wiki/Beau_Webster",
+     "matches": 12,
+     "runs": 533,
+     "wickets": 12,
+     "added_matches": 0,
+     "added_runs": 0,
+     "added_wickets": 0
+    },
+    "data_since": "2025",
+    "matches": 12,
+    "runs": 533,
+    "balls": 871,
+    "outs": 17,
+    "sr": 61.19,
+    "wkts": 12,
+    "balls_bowled": 729,
+    "econ": 3.19,
+    "last10": {
+     "inns": 10,
+     "runs": 414,
+     "balls": 682
+    }
+   },
+   {
+    "player": "JP Inglis",
+    "official": {
+     "format": "Test",
+     "as_of": "2026-11-01",
+     "source": "https://en.wikipedia.org/wiki/Josh_Inglis",
+     "matches": 6,
+     "runs": 290,
+     "wickets": null,
+     "added_matches": 0,
+     "added_runs": 0,
+     "added_wickets": 0
+    },
+    "data_since": "2025",
+    "matches": 6,
+    "runs": 290,
+    "balls": 380,
+    "outs": 9,
+    "sr": 76.32,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 6,
+     "runs": 290,
+     "balls": 380
+    }
+   },
+   {
+    "player": "NJ Maddinson",
+    "official": {
+     "format": "Test",
+     "as_of": "2026-10-18",
+     "source": "https://en.wikipedia.org/wiki/Nic_Maddinson",
+     "matches": 5,
+     "runs": 83,
+     "wickets": 0,
+     "added_matches": 0,
+     "added_runs": 0,
+     "added_wickets": 0
+    },
+    "data_since": "2016",
+    "matches": 5,
+    "runs": 83,
+    "balls": 163,
+    "outs": 8,
+    "sr": 50.92,
+    "wkts": 0,
+    "balls_bowled": 90,
+    "econ": 4.6,
+    "last10": {
+     "inns": 5,
+     "runs": 83,
+     "balls": 163
+    }
+   },
+   {
+    "player": "C Connolly",
+    "official": {
+     "format": "Test",
+     "as_of": "2026-11-01",
+     "source": "https://en.wikipedia.org/wiki/Cooper_Connolly",
+     "matches": 2,
+     "runs": 33,
+     "wickets": 1,
+     "added_matches": 0,
+     "added_runs": 0,
+     "added_wickets": 0
+    },
+    "data_since": "2025",
+    "matches": 2,
+    "runs": 33,
+    "balls": 91,
+    "outs": 3,
+    "sr": 36.26,
+    "wkts": 1,
+    "balls_bowled": 108,
+    "econ": 4.22,
+    "last10": {
+     "inns": 2,
+     "runs": 33,
+     "balls": 91
+    }
+   }
+  ]
+ },
+ "milestones": [
+  {
+   "team": "Australia",
+   "player": "M Labuschagne",
+   "what": "5,000 Test runs",
+   "unit": "runs",
+   "now": 4992,
+   "needs": 8,
+   "basis": "official total to 2026-10-01 (https://en.wikipedia.org/wiki/Marnus_Labuschagne) + 3 later matches in the data",
+   "to_verify": true
+  }
+ ],
+ "officialCoverage": {
+  "format": "Test",
+  "with_official": 26,
+  "missing": [
+   "Saransh Jain"
+  ]
+ },
+ "facts": {
+  "top": [
+   {
+    "id": "decaebe5c4d7",
+    "kind": "bowler v batter",
+    "text": "RA Jadeja has dismissed PJ Cummins 9 times in Tests (data since 2001), in 197 balls.",
+    "sample": "197 balls",
+    "score": 2.23,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "362c9e8843ac",
+    "kind": "six drought",
+    "text": "MA Starc has bowled 1041 balls in a row without conceding a six in Tests (data since 2001).",
+    "sample": "20980 balls bowled",
+    "score": 1.93,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "0b20a8b597a4",
+    "kind": "type drought",
+    "text": "Kuldeep Yadav has faced 238 balls of spin in a row without being out to it, scoring 57 in Tests (data since 2001).",
+    "sample": "259 balls v spin (known types only)",
+    "score": 1.76,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "a14225e30230",
+    "kind": "toss streak",
+    "text": "Australia have won the toss in their last 5 matches in Tests (data since 2001).",
+    "sample": "5 tosses",
+    "score": 1.51,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "82eb01ea03c8",
+    "kind": "milestone",
+    "text": "M Labuschagne needs 8 runs for 5,000 Test runs.",
+    "sample": "4,992 now: official total to 2026-10-01 (https://en.wikipedia.org/wiki/Marnus_Labuschagne) + 3 later matches in the data",
+    "score": 1.3,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "cbf6daa88c07",
+    "kind": "bowler v batter",
+    "text": "Mohammed Siraj has dismissed NM Lyon 3 times in Tests (data since 2001), in 52 balls.",
+    "sample": "52 balls",
+    "score": 1.26,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "090c1b948c0f",
+    "kind": "fixture record",
+    "text": "The highest total in India v Australia matches in Tests (data since 2001) is 705/7 by India (2004).",
+    "sample": "48 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "ac65778b5c5e",
+    "kind": "fixture record",
+    "text": "The highest individual score in India v Australia matches in Tests (data since 2001) is 329 off 468 by MJ Clarke (2012).",
+    "sample": "48 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   }
+  ],
+  "all_count": 8,
+  "dropped": []
+ }
+}

@@ -64,4 +64,16 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--live); outline-
 @media (prefers-reduced-motion: reduce) {
   .anim-wipe, .anim-rise, .ticker-track { animation: none !important; }
 }
+/* Printable notes sheet: A4, ink on paper, no site chrome */
+@media print {
+  @page { size: A4; margin: 12mm; }
+  :root, :root[data-theme] { --studio: #fff; --panel: #fff; --ink: #000; --panel-ink: #000; --steel: #444; --rule: #bbb; --live: #c2330d; }
+  header, footer, .no-print { display: none !important; }
+  body { font-size: 11pt; }
+  .pack h1 { font-size: 28pt; }
+  .strap { clip-path: none; color: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .bg-live { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .break-inside-avoid { break-inside: avoid; }
+  .anim-wipe, .anim-rise { animation: none !important; }
+}
 .static .anim-wipe, .static .anim-rise, .static .ticker-track { animation: none !important; }

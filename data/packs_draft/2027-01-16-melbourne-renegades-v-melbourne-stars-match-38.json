@@ -1,0 +1,844 @@
+{
+ "slug": "2027-01-16-melbourne-renegades-v-melbourne-stars-match-38",
+ "published": false,
+ "status": "provisional",
+ "fixture": {
+  "date": "2027-01-16",
+  "end_date": null,
+  "format": "T20",
+  "gender": "male",
+  "competition": "bbl",
+  "team1": "Melbourne Renegades",
+  "team2": "Melbourne Stars",
+  "venue": "Melbourne Cricket Ground",
+  "city": "Melbourne",
+  "series": "BBL|16",
+  "match_no": "Match 38",
+  "status": "provisional",
+  "source_url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season",
+  "notes": null,
+  "slug": "2027-01-16-melbourne-renegades-v-melbourne-stars-match-38"
+ },
+ "dataThrough": "2026-11-02",
+ "scope": "in the BBL",
+ "squads": {
+  "Melbourne Renegades": {
+   "source": "players from the last 2 matches: 15 Jan 2026, 17 Jan 2026",
+   "n": 14
+  },
+  "Melbourne Stars": {
+   "source": "players from the last 2 matches: 17 Jan 2026, 21 Jan 2026",
+   "n": 11
+  }
+ },
+ "h2h": {
+  "matches": 29,
+  "wins": {
+   "Melbourne Renegades": 11,
+   "Melbourne Stars": 18
+  },
+  "other": 0,
+  "since": "2012-12-07",
+  "last5": [
+   {
+    "date": "2026-01-10",
+    "venue": "Marvel Stadium, Melbourne",
+    "result": "Melbourne Stars won by 8 wickets"
+   },
+   {
+    "date": "2026-01-04",
+    "venue": "Melbourne Cricket Ground",
+    "result": "Melbourne Renegades won by 4 wickets"
+   },
+   {
+    "date": "2025-01-12",
+    "venue": "Marvel Stadium, Melbourne",
+    "result": "Melbourne Stars won by 42 runs"
+   },
+   {
+    "date": "2025-01-04",
+    "venue": "Melbourne Cricket Ground",
+    "result": "Melbourne Stars won by 5 wickets"
+   },
+   {
+    "date": "2024-01-13",
+    "venue": "Marvel Stadium, Melbourne",
+    "result": "Melbourne Renegades won by 6 wickets"
+   }
+  ]
+ },
+ "form": {
+  "Melbourne Renegades": [
+   {
+    "date": "2026-01-17",
+    "opp": "Adelaide Strikers",
+    "res": "L",
+    "result": "Adelaide Strikers won by 8 wickets"
+   },
+   {
+    "date": "2026-01-15",
+    "opp": "Perth Scorchers",
+    "res": "L",
+    "result": "Perth Scorchers won by 50 runs"
+   },
+   {
+    "date": "2026-01-12",
+    "opp": "Sydney Thunder",
+    "res": "L",
+    "result": "Sydney Thunder won by 4 wickets"
+   },
+   {
+    "date": "2026-01-10",
+    "opp": "Melbourne Stars",
+    "res": "L",
+    "result": "Melbourne Stars won by 8 wickets"
+   },
+   {
+    "date": "2026-01-07",
+    "opp": "Perth Scorchers",
+    "res": "W",
+    "result": "Melbourne Renegades won by 4 wickets"
+   }
+  ],
+  "Melbourne Stars": [
+   {
+    "date": "2026-01-21",
+    "opp": "Hobart Hurricanes",
+    "res": "L",
+    "result": "Hobart Hurricanes won by 3 runs"
+   },
+   {
+    "date": "2026-01-17",
+    "opp": "Perth Scorchers",
+    "res": "L",
+    "result": "Perth Scorchers won by 6 wickets"
+   },
+   {
+    "date": "2026-01-13",
+    "opp": "Adelaide Strikers",
+    "res": "W",
+    "result": "Melbourne Stars won by 6 wickets"
+   },
+   {
+    "date": "2026-01-10",
+    "opp": "Melbourne Renegades",
+    "res": "W",
+    "result": "Melbourne Stars won by 8 wickets"
+   },
+   {
+    "date": "2026-01-08",
+    "opp": "Sydney Sixers",
+    "res": "L",
+    "result": "Sydney Sixers won by 6 wickets"
+   }
+  ]
+ },
+ "series": {
+  "played": 0
+ },
+ "captains": [
+  {
+   "team": "Melbourne Renegades",
+   "captain": null,
+   "note": "not in captains.csv"
+  },
+  {
+   "team": "Melbourne Stars",
+   "captain": null,
+   "note": "not in captains.csv"
+  }
+ ],
+ "venue": {
+  "matched": true,
+  "names": [
+   "Melbourne Cricket Ground"
+  ],
+  "matches": 75,
+  "first": "2011-12-17",
+  "teams": {
+   "Melbourne Renegades": {
+    "played": 16,
+    "won": 7
+   },
+   "Melbourne Stars": {
+    "played": 69,
+    "won": 37
+   }
+  },
+  "highest": {
+   "runs": 273,
+   "wkts": 2,
+   "team": "Melbourne Stars",
+   "date": "2022-01-19"
+  },
+  "avg_first_innings": 156.8,
+  "n_first_innings": 75,
+  "par_recent": {
+   "avg": 159.0,
+   "n": 34,
+   "years": 5
+  },
+  "results": {
+   "bat_first_won": 29,
+   "chase_won": 45,
+   "n": 74
+  },
+  "toss": {
+   "chose_bat": 19,
+   "chose_field": 56,
+   "toss_winner_won": 42,
+   "n": 74
+  },
+  "highest_chase": {
+   "runs": 186,
+   "team": "Melbourne Stars"
+  }
+ },
+ "phases": {
+  "labels": {
+   "powerplay": "Overs 1-6",
+   "middle": "7-15",
+   "death": "16-20"
+  },
+  "teams": {
+   "Melbourne Renegades": {
+    "batting": {
+     "death": {
+      "rr": 8.79,
+      "wkts": 30,
+      "balls": 280
+     },
+     "middle": {
+      "rr": 7.4,
+      "wkts": 31,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 8.63,
+      "wkts": 15,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 11.41,
+      "wkts": 15,
+      "balls": 172
+     },
+     "middle": {
+      "rr": 9.05,
+      "wkts": 30,
+      "balls": 514
+     },
+     "powerplay": {
+      "rr": 8.42,
+      "wkts": 12,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   },
+   "Melbourne Stars": {
+    "batting": {
+     "death": {
+      "rr": 9.46,
+      "wkts": 17,
+      "balls": 149
+     },
+     "middle": {
+      "rr": 7.84,
+      "wkts": 23,
+      "balls": 486
+     },
+     "powerplay": {
+      "rr": 8.85,
+      "wkts": 13,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 9.16,
+      "wkts": 26,
+      "balls": 228
+     },
+     "middle": {
+      "rr": 7.44,
+      "wkts": 24,
+      "balls": 510
+     },
+     "powerplay": {
+      "rr": 7.48,
+      "wkts": 20,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   }
+  }
+ },
+ "paceSpin": {
+  "Melbourne Renegades": {
+   "matches": 10,
+   "pace": {
+    "runs": 543,
+    "balls": 397,
+    "outs": 23,
+    "sr": 136.78,
+    "avg": 23.61
+   },
+   "spin": {
+    "runs": 73,
+    "balls": 72,
+    "outs": 3,
+    "sr": 101.39,
+    "avg": 24.33
+   },
+   "unknown": {
+    "runs": 920,
+    "balls": 719,
+    "outs": 44,
+    "sr": 127.96,
+    "avg": 20.91
+   }
+  },
+  "Melbourne Stars": {
+   "matches": 10,
+   "pace": {
+    "runs": 320,
+    "balls": 236,
+    "outs": 16,
+    "sr": 135.59,
+    "avg": 20.0
+   },
+   "spin": {
+    "runs": 41,
+    "balls": 31,
+    "outs": 2,
+    "sr": 132.26,
+    "avg": 20.5
+   },
+   "unknown": {
+    "runs": 990,
+    "balls": 732,
+    "outs": 32,
+    "sr": 135.25,
+    "avg": 30.94
+   }
+  }
+ },
+ "matchups": [
+  {
+   "batter": "SB Harper",
+   "bowler": "B Doggett",
+   "team": "Melbourne Renegades",
+   "balls": 38,
+   "runs": 57,
+   "outs": 0,
+   "sr": 150.0
+  },
+  {
+   "batter": "MP Stoinis",
+   "bowler": "W Sutherland",
+   "team": "Melbourne Stars",
+   "balls": 36,
+   "runs": 38,
+   "outs": 1,
+   "sr": 105.56
+  },
+  {
+   "batter": "GJ Maxwell",
+   "bowler": "GS Sandhu",
+   "team": "Melbourne Stars",
+   "balls": 32,
+   "runs": 41,
+   "outs": 1,
+   "sr": 128.12
+  }
+ ],
+ "players": {
+  "Melbourne Renegades": [
+   {
+    "player": "A Zampa",
+    "official": null,
+    "data_since": "2012",
+    "matches": 116,
+    "runs": 178,
+    "balls": 194,
+    "outs": 24,
+    "sr": 91.75,
+    "wkts": 130,
+    "balls_bowled": 2575,
+    "econ": 7.31,
+    "last10": {
+     "inns": 10,
+     "runs": 26,
+     "balls": 31
+    }
+   },
+   {
+    "player": "GS Sandhu",
+    "official": null,
+    "data_since": "2012",
+    "matches": 81,
+    "runs": 157,
+    "balls": 153,
+    "outs": 13,
+    "sr": 102.61,
+    "wkts": 92,
+    "balls_bowled": 1573,
+    "econ": 8.27,
+    "last10": {
+     "inns": 10,
+     "runs": 64,
+     "balls": 56
+    }
+   },
+   {
+    "player": "W Sutherland",
+    "official": null,
+    "data_since": "2018",
+    "matches": 69,
+    "runs": 750,
+    "balls": 569,
+    "outs": 42,
+    "sr": 131.81,
+    "wkts": 43,
+    "balls_bowled": 1113,
+    "econ": 8.86,
+    "last10": {
+     "inns": 10,
+     "runs": 120,
+     "balls": 100
+    }
+   },
+   {
+    "player": "B Doggett",
+    "official": null,
+    "data_since": "2017",
+    "matches": 51,
+    "runs": 100,
+    "balls": 106,
+    "outs": 9,
+    "sr": 94.34,
+    "wkts": 44,
+    "balls_bowled": 944,
+    "econ": 8.56,
+    "last10": {
+     "inns": 10,
+     "runs": 69,
+     "balls": 74
+    }
+   },
+   {
+    "player": "CP Jewell",
+    "official": null,
+    "data_since": "2019",
+    "matches": 59,
+    "runs": 1178,
+    "balls": 934,
+    "outs": 57,
+    "sr": 126.12,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 182,
+     "balls": 159
+    }
+   },
+   {
+    "player": "J Brown",
+    "official": null,
+    "data_since": "2022",
+    "matches": 42,
+    "runs": 1118,
+    "balls": 742,
+    "outs": 42,
+    "sr": 150.67,
+    "wkts": 0,
+    "balls_bowled": 16,
+    "econ": 18.0,
+    "last10": {
+     "inns": 10,
+     "runs": 311,
+     "balls": 207
+    }
+   },
+   {
+    "player": "J Fraser-McGurk",
+    "official": null,
+    "data_since": "2020",
+    "matches": 52,
+    "runs": 887,
+    "balls": 686,
+    "outs": 49,
+    "sr": 129.3,
+    "wkts": 0,
+    "balls_bowled": 6,
+    "econ": 10.0,
+    "last10": {
+     "inns": 10,
+     "runs": 163,
+     "balls": 118
+    }
+   },
+   {
+    "player": "TL Seifert",
+    "official": null,
+    "data_since": "2024",
+    "matches": 20,
+    "runs": 485,
+    "balls": 355,
+    "outs": 19,
+    "sr": 136.62,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 285,
+     "balls": 192
+    }
+   },
+   {
+    "player": "Hassan Khan",
+    "official": null,
+    "data_since": "2024",
+    "matches": 11,
+    "runs": 179,
+    "balls": 134,
+    "outs": 10,
+    "sr": 133.58,
+    "wkts": 6,
+    "balls_bowled": 176,
+    "econ": 8.32,
+    "last10": {
+     "inns": 10,
+     "runs": 173,
+     "balls": 130
+    }
+   },
+   {
+    "player": "Mohammad Rizwan",
+    "official": null,
+    "data_since": "2025",
+    "matches": 10,
+    "runs": 187,
+    "balls": 182,
+    "outs": 10,
+    "sr": 102.75,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 187,
+     "balls": 182
+    }
+   },
+   {
+    "player": "C Stow",
+    "official": null,
+    "data_since": "2025",
+    "matches": 6,
+    "runs": 1,
+    "balls": 2,
+    "outs": 0,
+    "sr": 50.0,
+    "wkts": 6,
+    "balls_bowled": 119,
+    "econ": 7.36,
+    "last10": {
+     "inns": 1,
+     "runs": 1,
+     "balls": 2
+    }
+   },
+   {
+    "player": "SM Elliott",
+    "official": null,
+    "data_since": "2021",
+    "matches": 6,
+    "runs": 23,
+    "balls": 32,
+    "outs": 4,
+    "sr": 71.88,
+    "wkts": 5,
+    "balls_bowled": 95,
+    "econ": 7.96,
+    "last10": {
+     "inns": 5,
+     "runs": 23,
+     "balls": 32
+    }
+   },
+   {
+    "player": "HT Dixon",
+    "official": null,
+    "data_since": "2025",
+    "matches": 4,
+    "runs": 26,
+    "balls": 24,
+    "outs": 4,
+    "sr": 108.33,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 4,
+     "runs": 26,
+     "balls": 24
+    }
+   },
+   {
+    "player": "MW Archer",
+    "official": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 2,
+    "balls": 9,
+    "outs": 1,
+    "sr": 22.22,
+    "wkts": 0,
+    "balls_bowled": 12,
+    "econ": 7.5,
+    "last10": {
+     "inns": 1,
+     "runs": 2,
+     "balls": 9
+    }
+   }
+  ],
+  "Melbourne Stars": [
+   {
+    "player": "MP Stoinis",
+    "official": null,
+    "data_since": "2012",
+    "matches": 119,
+    "runs": 3218,
+    "balls": 2402,
+    "outs": 94,
+    "sr": 133.97,
+    "wkts": 58,
+    "balls_bowled": 992,
+    "econ": 8.48,
+    "last10": {
+     "inns": 10,
+     "runs": 320,
+     "balls": 244
+    }
+   },
+   {
+    "player": "GJ Maxwell",
+    "official": null,
+    "data_since": "2011",
+    "matches": 124,
+    "runs": 3196,
+    "balls": 2058,
+    "outs": 93,
+    "sr": 155.3,
+    "wkts": 45,
+    "balls_bowled": 1205,
+    "econ": 7.7,
+    "last10": {
+     "inns": 10,
+     "runs": 180,
+     "balls": 116
+    }
+   },
+   {
+    "player": "PM Siddle",
+    "official": null,
+    "data_since": "2014",
+    "matches": 104,
+    "runs": 80,
+    "balls": 92,
+    "outs": 11,
+    "sr": 86.96,
+    "wkts": 127,
+    "balls_bowled": 2124,
+    "econ": 7.56,
+    "last10": {
+     "inns": 10,
+     "runs": 42,
+     "balls": 34
+    }
+   },
+   {
+    "player": "TK Curran",
+    "official": null,
+    "data_since": "2018",
+    "matches": 51,
+    "runs": 501,
+    "balls": 345,
+    "outs": 25,
+    "sr": 145.22,
+    "wkts": 72,
+    "balls_bowled": 1076,
+    "econ": 8.28,
+    "last10": {
+     "inns": 10,
+     "runs": 105,
+     "balls": 76
+    }
+   },
+   {
+    "player": "HWR Cartwright",
+    "official": null,
+    "data_since": "2012",
+    "matches": 104,
+    "runs": 2037,
+    "balls": 1631,
+    "outs": 73,
+    "sr": 124.89,
+    "wkts": 4,
+    "balls_bowled": 80,
+    "econ": 12.68,
+    "last10": {
+     "inns": 10,
+     "runs": 127,
+     "balls": 94
+    }
+   },
+   {
+    "player": "MJ Swepson",
+    "official": null,
+    "data_since": "2016",
+    "matches": 95,
+    "runs": 106,
+    "balls": 101,
+    "outs": 22,
+    "sr": 104.95,
+    "wkts": 80,
+    "balls_bowled": 1958,
+    "econ": 7.62,
+    "last10": {
+     "inns": 10,
+     "runs": 52,
+     "balls": 37
+    }
+   },
+   {
+    "player": "SB Harper",
+    "official": null,
+    "data_since": "2017",
+    "matches": 97,
+    "runs": 2004,
+    "balls": 1491,
+    "outs": 90,
+    "sr": 134.41,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 381,
+     "balls": 245
+    }
+   },
+   {
+    "player": "Haris Rauf",
+    "official": null,
+    "data_since": "2019",
+    "matches": 33,
+    "runs": 21,
+    "balls": 29,
+    "outs": 5,
+    "sr": 72.41,
+    "wkts": 56,
+    "balls_bowled": 699,
+    "econ": 7.92,
+    "last10": {
+     "inns": 7,
+     "runs": 21,
+     "balls": 29
+    }
+   },
+   {
+    "player": "JM Clarke",
+    "official": null,
+    "data_since": "2020",
+    "matches": 43,
+    "runs": 1121,
+    "balls": 833,
+    "outs": 41,
+    "sr": 134.57,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 226,
+     "balls": 180
+    }
+   },
+   {
+    "player": "TF Rogers",
+    "official": null,
+    "data_since": "2022",
+    "matches": 42,
+    "runs": 767,
+    "balls": 631,
+    "outs": 39,
+    "sr": 121.55,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 188,
+     "balls": 154
+    }
+   },
+   {
+    "player": "C Kellaway",
+    "official": null,
+    "data_since": "2022",
+    "matches": 18,
+    "runs": 255,
+    "balls": 207,
+    "outs": 14,
+    "sr": 123.19,
+    "wkts": 0,
+    "balls_bowled": 24,
+    "econ": 9.0,
+    "last10": {
+     "inns": 10,
+     "runs": 185,
+     "balls": 152
+    }
+   }
+  ]
+ },
+ "milestones": [],
+ "officialCoverage": {
+  "format": null,
+  "note": "no official career totals for league matches; no milestones"
+ },
+ "facts": {
+  "top": [
+   {
+    "id": "31b494b20a05",
+    "kind": "fixture record",
+    "text": "The highest total in Melbourne Renegades v Melbourne Stars matches in the BBL (data since 2011) is 208/7 by Melbourne Stars (2013).",
+    "sample": "29 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "2bc541ffba4e",
+    "kind": "fixture record",
+    "text": "The highest individual score in Melbourne Renegades v Melbourne Stars matches in the BBL (data since 2011) is 111 off 65 by AJ Finch (2012).",
+    "sample": "29 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   }
+  ],
+  "all_count": 3,
+  "dropped": []
+ }
+}

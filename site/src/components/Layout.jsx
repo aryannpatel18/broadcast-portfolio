@@ -56,7 +56,7 @@ function Ticker() {
 export default function Layout() {
   return (
     <div className="min-h-screen flex flex-col">
-      <header className="sticky top-0 z-20 bg-studio/95 border-b border-rule">
+      <header className="sticky top-0 z-20 bg-studio border-b border-rule">
         <div className="mx-auto max-w-6xl px-4 py-3 flex items-center gap-4 flex-wrap">
           <Link to="/" className="display text-2xl tracking-tight">
             Aryan Patel<span className="text-live">.</span>
@@ -65,7 +65,7 @@ export default function Layout() {
             <ScoreBug />
             <ThemeToggle />
           </div>
-          <nav className="w-full -mx-1 overflow-x-auto">
+          <nav className="w-full -mx-1 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
             <ul className="flex gap-1 min-w-max">
               {PAGES.filter((p) => p.nav !== false).map((p) => (
                 <li key={p.path}>

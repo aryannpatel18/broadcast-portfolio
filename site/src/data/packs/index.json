@@ -1,5 +1,959 @@
 [
  {
+  "slug": "2027-02-14-mi-cape-town-v-pretoria-capitals-match-30",
+  "date": "2027-02-14",
+  "series": "SA20 Season 5",
+  "teams": "MI Cape Town v Pretoria Capitals",
+  "match": "Match 30",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-02-13-durban-s-super-giants-v-joburg-super-kings-match-28",
+  "date": "2027-02-13",
+  "series": "SA20 Season 5",
+  "teams": "Durban's Super Giants v Joburg Super Kings",
+  "match": "Match 28",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-02-13-sunrisers-eastern-cape-v-paarl-royals-match-29",
+  "date": "2027-02-13",
+  "series": "SA20 Season 5",
+  "teams": "Sunrisers Eastern Cape v Paarl Royals",
+  "match": "Match 29",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-02-12-pretoria-capitals-v-mi-cape-town-match-27",
+  "date": "2027-02-12",
+  "series": "SA20 Season 5",
+  "teams": "Pretoria Capitals v MI Cape Town",
+  "match": "Match 27",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-02-11-paarl-royals-v-durban-s-super-giants-match-26",
+  "date": "2027-02-11",
+  "series": "SA20 Season 5",
+  "teams": "Paarl Royals v Durban's Super Giants",
+  "match": "Match 26",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-02-11-india-v-australia-3rd-test",
+  "date": "2027-02-11",
+  "series": "Border-Gavaskar Trophy",
+  "teams": "India v Australia",
+  "match": "3rd Test",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-02-10-joburg-super-kings-v-mi-cape-town-match-25",
+  "date": "2027-02-10",
+  "series": "SA20 Season 5",
+  "teams": "Joburg Super Kings v MI Cape Town",
+  "match": "Match 25",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-02-09-sunrisers-eastern-cape-v-durban-s-super-giants-match-24",
+  "date": "2027-02-09",
+  "series": "SA20 Season 5",
+  "teams": "Sunrisers Eastern Cape v Durban's Super Giants",
+  "match": "Match 24",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-02-07-joburg-super-kings-v-pretoria-capitals-match-23",
+  "date": "2027-02-07",
+  "series": "SA20 Season 5",
+  "teams": "Joburg Super Kings v Pretoria Capitals",
+  "match": "Match 23",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-02-06-durban-s-super-giants-v-mi-cape-town-match-21",
+  "date": "2027-02-06",
+  "series": "SA20 Season 5",
+  "teams": "Durban's Super Giants v MI Cape Town",
+  "match": "Match 21",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-02-06-paarl-royals-v-sunrisers-eastern-cape-match-22",
+  "date": "2027-02-06",
+  "series": "SA20 Season 5",
+  "teams": "Paarl Royals v Sunrisers Eastern Cape",
+  "match": "Match 22",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-02-05-pretoria-capitals-v-joburg-super-kings-match-20",
+  "date": "2027-02-05",
+  "series": "SA20 Season 5",
+  "teams": "Pretoria Capitals v Joburg Super Kings",
+  "match": "Match 20",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-02-05-sri-lanka-v-england-3rd-t20i",
+  "date": "2027-02-05",
+  "series": "England Women tour of Sri Lanka",
+  "teams": "Sri Lanka v England",
+  "match": "3rd T20I",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-02-04-mi-cape-town-v-sunrisers-eastern-cape-match-19",
+  "date": "2027-02-04",
+  "series": "SA20 Season 5",
+  "teams": "MI Cape Town v Sunrisers Eastern Cape",
+  "match": "Match 19",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-02-03-joburg-super-kings-v-paarl-royals-match-18",
+  "date": "2027-02-03",
+  "series": "SA20 Season 5",
+  "teams": "Joburg Super Kings v Paarl Royals",
+  "match": "Match 18",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-02-03-sri-lanka-v-england-2nd-t20i",
+  "date": "2027-02-03",
+  "series": "England Women tour of Sri Lanka",
+  "teams": "Sri Lanka v England",
+  "match": "2nd T20I",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-02-02-mi-cape-town-v-durban-s-super-giants-match-17",
+  "date": "2027-02-02",
+  "series": "SA20 Season 5",
+  "teams": "MI Cape Town v Durban's Super Giants",
+  "match": "Match 17",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-02-01-sri-lanka-v-england-1st-t20i",
+  "date": "2027-02-01",
+  "series": "England Women tour of Sri Lanka",
+  "teams": "Sri Lanka v England",
+  "match": "1st T20I",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-31-pretoria-capitals-v-paarl-royals-match-16",
+  "date": "2027-01-31",
+  "series": "SA20 Season 5",
+  "teams": "Pretoria Capitals v Paarl Royals",
+  "match": "Match 16",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-30-sunrisers-eastern-cape-v-mi-cape-town-match-14",
+  "date": "2027-01-30",
+  "series": "SA20 Season 5",
+  "teams": "Sunrisers Eastern Cape v MI Cape Town",
+  "match": "Match 14",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-30-joburg-super-kings-v-durban-s-super-giants-match-15",
+  "date": "2027-01-30",
+  "series": "SA20 Season 5",
+  "teams": "Joburg Super Kings v Durban's Super Giants",
+  "match": "Match 15",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-29-paarl-royals-v-pretoria-capitals-match-13",
+  "date": "2027-01-29",
+  "series": "SA20 Season 5",
+  "teams": "Paarl Royals v Pretoria Capitals",
+  "match": "Match 13",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-29-india-v-australia-2nd-test",
+  "date": "2027-01-29",
+  "series": "Border-Gavaskar Trophy",
+  "teams": "India v Australia",
+  "match": "2nd Test",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-28-sunrisers-eastern-cape-v-joburg-super-kings-match-12",
+  "date": "2027-01-28",
+  "series": "SA20 Season 5",
+  "teams": "Sunrisers Eastern Cape v Joburg Super Kings",
+  "match": "Match 12",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-27-durban-s-super-giants-v-paarl-royals-match-11",
+  "date": "2027-01-27",
+  "series": "SA20 Season 5",
+  "teams": "Durban's Super Giants v Paarl Royals",
+  "match": "Match 11",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-26-pretoria-capitals-v-sunrisers-eastern-cape-match-10",
+  "date": "2027-01-26",
+  "series": "SA20 Season 5",
+  "teams": "Pretoria Capitals v Sunrisers Eastern Cape",
+  "match": "Match 10",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-24-paarl-royals-v-mi-cape-town-match-9",
+  "date": "2027-01-24",
+  "series": "SA20 Season 5",
+  "teams": "Paarl Royals v MI Cape Town",
+  "match": "Match 9",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-23-durban-s-super-giants-v-pretoria-capitals-match-7",
+  "date": "2027-01-23",
+  "series": "SA20 Season 5",
+  "teams": "Durban's Super Giants v Pretoria Capitals",
+  "match": "Match 7",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-23-joburg-super-kings-v-sunrisers-eastern-cape-match-8",
+  "date": "2027-01-23",
+  "series": "SA20 Season 5",
+  "teams": "Joburg Super Kings v Sunrisers Eastern Cape",
+  "match": "Match 8",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-22-mi-cape-town-v-paarl-royals-match-6",
+  "date": "2027-01-22",
+  "series": "SA20 Season 5",
+  "teams": "MI Cape Town v Paarl Royals",
+  "match": "Match 6",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-21-durban-s-super-giants-v-sunrisers-eastern-cape-match-5",
+  "date": "2027-01-21",
+  "series": "SA20 Season 5",
+  "teams": "Durban's Super Giants v Sunrisers Eastern Cape",
+  "match": "Match 5",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-21-india-v-australia-1st-test",
+  "date": "2027-01-21",
+  "series": "Border-Gavaskar Trophy",
+  "teams": "India v Australia",
+  "match": "1st Test",
+  "status": "official",
+  "published": true
+ },
+ {
+  "slug": "2027-01-20-mi-cape-town-v-joburg-super-kings-match-4",
+  "date": "2027-01-20",
+  "series": "SA20 Season 5",
+  "teams": "MI Cape Town v Joburg Super Kings",
+  "match": "Match 4",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-19-pretoria-capitals-v-durban-s-super-giants-match-3",
+  "date": "2027-01-19",
+  "series": "SA20 Season 5",
+  "teams": "Pretoria Capitals v Durban's Super Giants",
+  "match": "Match 3",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-18-paarl-royals-v-joburg-super-kings-match-2",
+  "date": "2027-01-18",
+  "series": "SA20 Season 5",
+  "teams": "Paarl Royals v Joburg Super Kings",
+  "match": "Match 2",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-17-hobart-hurricanes-v-sydney-sixers-match-39",
+  "date": "2027-01-17",
+  "series": "BBL|16",
+  "teams": "Hobart Hurricanes v Sydney Sixers",
+  "match": "Match 39",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-17-brisbane-heat-v-sydney-thunder-match-40",
+  "date": "2027-01-17",
+  "series": "BBL|16",
+  "teams": "Brisbane Heat v Sydney Thunder",
+  "match": "Match 40",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-17-sunrisers-eastern-cape-v-pretoria-capitals-match-1",
+  "date": "2027-01-17",
+  "series": "SA20 Season 5",
+  "teams": "Sunrisers Eastern Cape v Pretoria Capitals",
+  "match": "Match 1",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-16-adelaide-strikers-v-perth-scorchers-match-37",
+  "date": "2027-01-16",
+  "series": "BBL|16",
+  "teams": "Adelaide Strikers v Perth Scorchers",
+  "match": "Match 37",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-16-melbourne-renegades-v-melbourne-stars-match-38",
+  "date": "2027-01-16",
+  "series": "BBL|16",
+  "teams": "Melbourne Renegades v Melbourne Stars",
+  "match": "Match 38",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-15-sydney-sixers-v-sydney-thunder-match-36",
+  "date": "2027-01-15",
+  "series": "BBL|16",
+  "teams": "Sydney Sixers v Sydney Thunder",
+  "match": "Match 36",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-15-south-africa-v-england-3rd-odi",
+  "date": "2027-01-15",
+  "series": "England tour of South Africa",
+  "teams": "South Africa v England",
+  "match": "3rd ODI",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-14-melbourne-stars-v-hobart-hurricanes-match-35",
+  "date": "2027-01-14",
+  "series": "BBL|16",
+  "teams": "Melbourne Stars v Hobart Hurricanes",
+  "match": "Match 35",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-13-perth-scorchers-v-melbourne-renegades-match-34",
+  "date": "2027-01-13",
+  "series": "BBL|16",
+  "teams": "Perth Scorchers v Melbourne Renegades",
+  "match": "Match 34",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-13-south-africa-v-england-2nd-odi",
+  "date": "2027-01-13",
+  "series": "England tour of South Africa",
+  "teams": "South Africa v England",
+  "match": "2nd ODI",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-12-adelaide-strikers-v-hobart-hurricanes-match-33",
+  "date": "2027-01-12",
+  "series": "BBL|16",
+  "teams": "Adelaide Strikers v Hobart Hurricanes",
+  "match": "Match 33",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-11-sydney-thunder-v-melbourne-stars-match-32",
+  "date": "2027-01-11",
+  "series": "BBL|16",
+  "teams": "Sydney Thunder v Melbourne Stars",
+  "match": "Match 32",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-10-sydney-sixers-v-perth-scorchers-match-30",
+  "date": "2027-01-10",
+  "series": "BBL|16",
+  "teams": "Sydney Sixers v Perth Scorchers",
+  "match": "Match 30",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-10-melbourne-renegades-v-brisbane-heat-match-31",
+  "date": "2027-01-10",
+  "series": "BBL|16",
+  "teams": "Melbourne Renegades v Brisbane Heat",
+  "match": "Match 31",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-10-south-africa-v-england-1st-odi",
+  "date": "2027-01-10",
+  "series": "England tour of South Africa",
+  "teams": "South Africa v England",
+  "match": "1st ODI",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-09-hobart-hurricanes-v-adelaide-strikers-match-29",
+  "date": "2027-01-09",
+  "series": "BBL|16",
+  "teams": "Hobart Hurricanes v Adelaide Strikers",
+  "match": "Match 29",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-09-india-v-zimbabwe-3rd-odi",
+  "date": "2027-01-09",
+  "series": "Zimbabwe tour of India",
+  "teams": "India v Zimbabwe",
+  "match": "3rd ODI",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-08-brisbane-heat-v-perth-scorchers-match-28",
+  "date": "2027-01-08",
+  "series": "BBL|16",
+  "teams": "Brisbane Heat v Perth Scorchers",
+  "match": "Match 28",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-07-melbourne-stars-v-sydney-sixers-match-27",
+  "date": "2027-01-07",
+  "series": "BBL|16",
+  "teams": "Melbourne Stars v Sydney Sixers",
+  "match": "Match 27",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-06-adelaide-strikers-v-melbourne-renegades-match-26",
+  "date": "2027-01-06",
+  "series": "BBL|16",
+  "teams": "Adelaide Strikers v Melbourne Renegades",
+  "match": "Match 26",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-06-india-v-zimbabwe-2nd-odi",
+  "date": "2027-01-06",
+  "series": "Zimbabwe tour of India",
+  "teams": "India v Zimbabwe",
+  "match": "2nd ODI",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-05-hobart-hurricanes-v-sydney-thunder-match-25",
+  "date": "2027-01-05",
+  "series": "BBL|16",
+  "teams": "Hobart Hurricanes v Sydney Thunder",
+  "match": "Match 25",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-04-melbourne-stars-v-melbourne-renegades-match-23",
+  "date": "2027-01-04",
+  "series": "BBL|16",
+  "teams": "Melbourne Stars v Melbourne Renegades",
+  "match": "Match 23",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-04-perth-scorchers-v-brisbane-heat-match-24",
+  "date": "2027-01-04",
+  "series": "BBL|16",
+  "teams": "Perth Scorchers v Brisbane Heat",
+  "match": "Match 24",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-04-australia-v-new-zealand-4th-test",
+  "date": "2027-01-04",
+  "series": "New Zealand tour of Australia",
+  "teams": "Australia v New Zealand",
+  "match": "4th Test",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-03-sydney-sixers-v-adelaide-strikers-match-22",
+  "date": "2027-01-03",
+  "series": "BBL|16",
+  "teams": "Sydney Sixers v Adelaide Strikers",
+  "match": "Match 22",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-03-india-v-zimbabwe-1st-odi",
+  "date": "2027-01-03",
+  "series": "Zimbabwe tour of India",
+  "teams": "India v Zimbabwe",
+  "match": "1st ODI",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-03-south-africa-v-england-3rd-test",
+  "date": "2027-01-03",
+  "series": "England tour of South Africa",
+  "teams": "South Africa v England",
+  "match": "3rd Test",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-02-sydney-thunder-v-perth-scorchers-match-21",
+  "date": "2027-01-02",
+  "series": "BBL|16",
+  "teams": "Sydney Thunder v Perth Scorchers",
+  "match": "Match 21",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-01-melbourne-renegades-v-sydney-sixers-match-19",
+  "date": "2027-01-01",
+  "series": "BBL|16",
+  "teams": "Melbourne Renegades v Sydney Sixers",
+  "match": "Match 19",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-01-brisbane-heat-v-hobart-hurricanes-match-20",
+  "date": "2027-01-01",
+  "series": "BBL|16",
+  "teams": "Brisbane Heat v Hobart Hurricanes",
+  "match": "Match 20",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-31-adelaide-strikers-v-melbourne-stars-match-18",
+  "date": "2026-12-31",
+  "series": "BBL|16",
+  "teams": "Adelaide Strikers v Melbourne Stars",
+  "match": "Match 18",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-30-perth-scorchers-v-sydney-thunder-match-17",
+  "date": "2026-12-30",
+  "series": "BBL|16",
+  "teams": "Perth Scorchers v Sydney Thunder",
+  "match": "Match 17",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-30-south-africa-v-india-3rd-t20i",
+  "date": "2026-12-30",
+  "series": "India Women tour of South Africa",
+  "teams": "South Africa v India",
+  "match": "3rd T20I",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-29-hobart-hurricanes-v-melbourne-stars-match-16",
+  "date": "2026-12-29",
+  "series": "BBL|16",
+  "teams": "Hobart Hurricanes v Melbourne Stars",
+  "match": "Match 16",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-29-south-africa-v-india-2nd-t20i",
+  "date": "2026-12-29",
+  "series": "India Women tour of South Africa",
+  "teams": "South Africa v India",
+  "match": "2nd T20I",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-28-brisbane-heat-v-adelaide-strikers-match-15",
+  "date": "2026-12-28",
+  "series": "BBL|16",
+  "teams": "Brisbane Heat v Adelaide Strikers",
+  "match": "Match 15",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-27-sydney-thunder-v-melbourne-renegades-match-14",
+  "date": "2026-12-27",
+  "series": "BBL|16",
+  "teams": "Sydney Thunder v Melbourne Renegades",
+  "match": "Match 14",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-27-india-v-sri-lanka-3rd-t20i",
+  "date": "2026-12-27",
+  "series": "Sri Lanka tour of India",
+  "teams": "India v Sri Lanka",
+  "match": "3rd T20I",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-26-sydney-sixers-v-brisbane-heat-match-12",
+  "date": "2026-12-26",
+  "series": "BBL|16",
+  "teams": "Sydney Sixers v Brisbane Heat",
+  "match": "Match 12",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-26-perth-scorchers-v-melbourne-stars-match-13",
+  "date": "2026-12-26",
+  "series": "BBL|16",
+  "teams": "Perth Scorchers v Melbourne Stars",
+  "match": "Match 13",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-26-south-africa-v-india-1st-t20i",
+  "date": "2026-12-26",
+  "series": "India Women tour of South Africa",
+  "teams": "South Africa v India",
+  "match": "1st T20I",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-26-australia-v-new-zealand-3rd-test",
+  "date": "2026-12-26",
+  "series": "New Zealand tour of Australia",
+  "teams": "Australia v New Zealand",
+  "match": "3rd Test",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-26-south-africa-v-england-2nd-test",
+  "date": "2026-12-26",
+  "series": "England tour of South Africa",
+  "teams": "South Africa v England",
+  "match": "2nd Test",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-24-melbourne-renegades-v-hobart-hurricanes-match-11",
+  "date": "2026-12-24",
+  "series": "BBL|16",
+  "teams": "Melbourne Renegades v Hobart Hurricanes",
+  "match": "Match 11",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-24-india-v-sri-lanka-2nd-t20i",
+  "date": "2026-12-24",
+  "series": "Sri Lanka tour of India",
+  "teams": "India v Sri Lanka",
+  "match": "2nd T20I",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-23-adelaide-strikers-v-sydney-thunder-match-10",
+  "date": "2026-12-23",
+  "series": "BBL|16",
+  "teams": "Adelaide Strikers v Sydney Thunder",
+  "match": "Match 10",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-23-new-zealand-v-bangladesh-3rd-odi",
+  "date": "2026-12-23",
+  "series": "Bangladesh Women tour of New Zealand",
+  "teams": "New Zealand v Bangladesh",
+  "match": "3rd ODI",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-22-sydney-sixers-v-melbourne-renegades-match-9",
+  "date": "2026-12-22",
+  "series": "BBL|16",
+  "teams": "Sydney Sixers v Melbourne Renegades",
+  "match": "Match 9",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-22-south-africa-v-india-3rd-odi",
+  "date": "2026-12-22",
+  "series": "India Women tour of South Africa",
+  "teams": "South Africa v India",
+  "match": "3rd ODI",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-22-india-v-sri-lanka-1st-t20i",
+  "date": "2026-12-22",
+  "series": "Sri Lanka tour of India",
+  "teams": "India v Sri Lanka",
+  "match": "1st T20I",
+  "status": "official",
+  "published": true
+ },
+ {
+  "slug": "2026-12-21-melbourne-stars-v-brisbane-heat-match-8",
+  "date": "2026-12-21",
+  "series": "BBL|16",
+  "teams": "Melbourne Stars v Brisbane Heat",
+  "match": "Match 8",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-21-new-zealand-v-bangladesh-2nd-odi",
+  "date": "2026-12-21",
+  "series": "Bangladesh Women tour of New Zealand",
+  "teams": "New Zealand v Bangladesh",
+  "match": "2nd ODI",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-20-perth-scorchers-v-hobart-hurricanes-match-7",
+  "date": "2026-12-20",
+  "series": "BBL|16",
+  "teams": "Perth Scorchers v Hobart Hurricanes",
+  "match": "Match 7",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-20-sri-lanka-v-australia-3rd-odi",
+  "date": "2026-12-20",
+  "series": "Australia Women tour of Sri Lanka",
+  "teams": "Sri Lanka v Australia",
+  "match": "3rd ODI",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-19-sydney-thunder-v-sydney-sixers-match-6",
+  "date": "2026-12-19",
+  "series": "BBL|16",
+  "teams": "Sydney Thunder v Sydney Sixers",
+  "match": "Match 6",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-19-india-v-sri-lanka-3rd-odi",
+  "date": "2026-12-19",
+  "series": "Sri Lanka tour of India",
+  "teams": "India v Sri Lanka",
+  "match": "3rd ODI",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-19-south-africa-v-india-2nd-odi",
+  "date": "2026-12-19",
+  "series": "India Women tour of South Africa",
+  "teams": "South Africa v India",
+  "match": "2nd ODI",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-18-melbourne-stars-v-adelaide-strikers-match-5",
+  "date": "2026-12-18",
+  "series": "BBL|16",
+  "teams": "Melbourne Stars v Adelaide Strikers",
+  "match": "Match 5",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-18-sri-lanka-v-australia-2nd-odi",
+  "date": "2026-12-18",
+  "series": "Australia Women tour of Sri Lanka",
+  "teams": "Sri Lanka v Australia",
+  "match": "2nd ODI",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-18-new-zealand-v-bangladesh-1st-odi",
+  "date": "2026-12-18",
+  "series": "Bangladesh Women tour of New Zealand",
+  "teams": "New Zealand v Bangladesh",
+  "match": "1st ODI",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-17-hobart-hurricanes-v-brisbane-heat-match-4",
+  "date": "2026-12-17",
+  "series": "BBL|16",
+  "teams": "Hobart Hurricanes v Brisbane Heat",
+  "match": "Match 4",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-17-australia-v-new-zealand-2nd-test",
+  "date": "2026-12-17",
+  "series": "New Zealand tour of Australia",
+  "teams": "Australia v New Zealand",
+  "match": "2nd Test",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-17-south-africa-v-england-1st-test",
+  "date": "2026-12-17",
+  "series": "England tour of South Africa",
+  "teams": "South Africa v England",
+  "match": "1st Test",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-16-sydney-thunder-v-adelaide-strikers-match-3",
+  "date": "2026-12-16",
+  "series": "BBL|16",
+  "teams": "Sydney Thunder v Adelaide Strikers",
+  "match": "Match 3",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-16-india-v-sri-lanka-2nd-odi",
+  "date": "2026-12-16",
+  "series": "Sri Lanka tour of India",
+  "teams": "India v Sri Lanka",
+  "match": "2nd ODI",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-16-south-africa-v-india-1st-odi",
+  "date": "2026-12-16",
+  "series": "India Women tour of South Africa",
+  "teams": "South Africa v India",
+  "match": "1st ODI",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-15-brisbane-heat-v-sydney-sixers-match-2",
+  "date": "2026-12-15",
+  "series": "BBL|16",
+  "teams": "Brisbane Heat v Sydney Sixers",
+  "match": "Match 2",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-15-sri-lanka-v-australia-1st-odi",
+  "date": "2026-12-15",
+  "series": "Australia Women tour of Sri Lanka",
+  "teams": "Sri Lanka v Australia",
+  "match": "1st ODI",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-15-new-zealand-v-bangladesh-3rd-t20i",
+  "date": "2026-12-15",
+  "series": "Bangladesh Women tour of New Zealand",
+  "teams": "New Zealand v Bangladesh",
+  "match": "3rd T20I",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-14-abu-dhabi-knight-riders-v-dubai-capitals-match-30",
+  "date": "2026-12-14",
+  "series": "ILT20 Season 5",
+  "teams": "Abu Dhabi Knight Riders v Dubai Capitals",
+  "match": "Match 30",
+  "status": "official",
+  "published": false
+ },
+ {
   "slug": "2026-12-13-india-v-sri-lanka-1st-odi",
   "date": "2026-12-13",
   "series": "Sri Lanka tour of India",
@@ -7,5 +961,428 @@
   "match": "1st ODI",
   "status": "official",
   "published": true
+ },
+ {
+  "slug": "2026-12-13-mi-emirates-v-dubai-capitals-match-28",
+  "date": "2026-12-13",
+  "series": "ILT20 Season 5",
+  "teams": "MI Emirates v Dubai Capitals",
+  "match": "Match 28",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-13-gulf-giants-v-desert-vipers-match-29",
+  "date": "2026-12-13",
+  "series": "ILT20 Season 5",
+  "teams": "Gulf Giants v Desert Vipers",
+  "match": "Match 29",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-13-south-africa-v-bangladesh-3rd-t20i",
+  "date": "2026-12-13",
+  "series": "Bangladesh tour of South Africa",
+  "teams": "South Africa v Bangladesh",
+  "match": "3rd T20I",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-12-melbourne-renegades-v-perth-scorchers-match-1",
+  "date": "2026-12-12",
+  "series": "BBL|16",
+  "teams": "Melbourne Renegades v Perth Scorchers",
+  "match": "Match 1",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-12-desert-vipers-v-abu-dhabi-knight-riders-match-27",
+  "date": "2026-12-12",
+  "series": "ILT20 Season 5",
+  "teams": "Desert Vipers v Abu Dhabi Knight Riders",
+  "match": "Match 27",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-12-south-africa-v-bangladesh-2nd-t20i",
+  "date": "2026-12-12",
+  "series": "Bangladesh tour of South Africa",
+  "teams": "South Africa v Bangladesh",
+  "match": "2nd T20I",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-12-new-zealand-v-bangladesh-2nd-t20i",
+  "date": "2026-12-12",
+  "series": "Bangladesh Women tour of New Zealand",
+  "teams": "New Zealand v Bangladesh",
+  "match": "2nd T20I",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-11-sharjah-warriorz-v-mi-emirates-match-26",
+  "date": "2026-12-11",
+  "series": "ILT20 Season 5",
+  "teams": "Sharjah Warriorz v MI Emirates",
+  "match": "Match 26",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-10-dubai-capitals-v-gulf-giants-match-25",
+  "date": "2026-12-10",
+  "series": "ILT20 Season 5",
+  "teams": "Dubai Capitals v Gulf Giants",
+  "match": "Match 25",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-10-south-africa-v-bangladesh-1st-t20i",
+  "date": "2026-12-10",
+  "series": "Bangladesh tour of South Africa",
+  "teams": "South Africa v Bangladesh",
+  "match": "1st T20I",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-10-new-zealand-v-bangladesh-1st-t20i",
+  "date": "2026-12-10",
+  "series": "Bangladesh Women tour of New Zealand",
+  "teams": "New Zealand v Bangladesh",
+  "match": "1st T20I",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-09-sharjah-warriorz-v-abu-dhabi-knight-riders-match-24",
+  "date": "2026-12-09",
+  "series": "ILT20 Season 5",
+  "teams": "Sharjah Warriorz v Abu Dhabi Knight Riders",
+  "match": "Match 24",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-09-australia-v-new-zealand-1st-test",
+  "date": "2026-12-09",
+  "series": "New Zealand tour of Australia",
+  "teams": "Australia v New Zealand",
+  "match": "1st Test",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-09-south-africa-v-india-only-test",
+  "date": "2026-12-09",
+  "series": "India Women tour of South Africa",
+  "teams": "South Africa v India",
+  "match": "Only Test",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-08-dubai-capitals-v-sharjah-warriorz-match-23",
+  "date": "2026-12-08",
+  "series": "ILT20 Season 5",
+  "teams": "Dubai Capitals v Sharjah Warriorz",
+  "match": "Match 23",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-07-mi-emirates-v-gulf-giants-match-22",
+  "date": "2026-12-07",
+  "series": "ILT20 Season 5",
+  "teams": "MI Emirates v Gulf Giants",
+  "match": "Match 22",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-07-south-africa-v-bangladesh-3rd-odi",
+  "date": "2026-12-07",
+  "series": "Bangladesh tour of South Africa",
+  "teams": "South Africa v Bangladesh",
+  "match": "3rd ODI",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-06-mi-emirates-v-sharjah-warriorz-match-20",
+  "date": "2026-12-06",
+  "series": "ILT20 Season 5",
+  "teams": "MI Emirates v Sharjah Warriorz",
+  "match": "Match 20",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-06-desert-vipers-v-dubai-capitals-match-21",
+  "date": "2026-12-06",
+  "series": "ILT20 Season 5",
+  "teams": "Desert Vipers v Dubai Capitals",
+  "match": "Match 21",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-05-abu-dhabi-knight-riders-v-gulf-giants-match-19",
+  "date": "2026-12-05",
+  "series": "ILT20 Season 5",
+  "teams": "Abu Dhabi Knight Riders v Gulf Giants",
+  "match": "Match 19",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-04-desert-vipers-v-sharjah-warriorz-match-18",
+  "date": "2026-12-04",
+  "series": "ILT20 Season 5",
+  "teams": "Desert Vipers v Sharjah Warriorz",
+  "match": "Match 18",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-04-south-africa-v-bangladesh-2nd-odi",
+  "date": "2026-12-04",
+  "series": "Bangladesh tour of South Africa",
+  "teams": "South Africa v Bangladesh",
+  "match": "2nd ODI",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-12-03-gulf-giants-v-abu-dhabi-knight-riders-match-17",
+  "date": "2026-12-03",
+  "series": "ILT20 Season 5",
+  "teams": "Gulf Giants v Abu Dhabi Knight Riders",
+  "match": "Match 17",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-02-abu-dhabi-knight-riders-v-desert-vipers-match-15",
+  "date": "2026-12-02",
+  "series": "ILT20 Season 5",
+  "teams": "Abu Dhabi Knight Riders v Desert Vipers",
+  "match": "Match 15",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-02-dubai-capitals-v-mi-emirates-match-16",
+  "date": "2026-12-02",
+  "series": "ILT20 Season 5",
+  "teams": "Dubai Capitals v MI Emirates",
+  "match": "Match 16",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-02-australia-v-england-5th-t20i",
+  "date": "2026-12-02",
+  "series": "England tour of Australia",
+  "teams": "Australia v England",
+  "match": "5th T20I",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-01-gulf-giants-v-sharjah-warriorz-match-14",
+  "date": "2026-12-01",
+  "series": "ILT20 Season 5",
+  "teams": "Gulf Giants v Sharjah Warriorz",
+  "match": "Match 14",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-12-01-south-africa-v-bangladesh-1st-odi",
+  "date": "2026-12-01",
+  "series": "Bangladesh tour of South Africa",
+  "teams": "South Africa v Bangladesh",
+  "match": "1st ODI",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-11-30-mi-emirates-v-abu-dhabi-knight-riders-match-13",
+  "date": "2026-11-30",
+  "series": "ILT20 Season 5",
+  "teams": "MI Emirates v Abu Dhabi Knight Riders",
+  "match": "Match 13",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-11-29-abu-dhabi-knight-riders-v-sharjah-warriorz-match-11",
+  "date": "2026-11-29",
+  "series": "ILT20 Season 5",
+  "teams": "Abu Dhabi Knight Riders v Sharjah Warriorz",
+  "match": "Match 11",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-11-29-desert-vipers-v-gulf-giants-match-12",
+  "date": "2026-11-29",
+  "series": "ILT20 Season 5",
+  "teams": "Desert Vipers v Gulf Giants",
+  "match": "Match 12",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-11-29-australia-v-england-4th-t20i",
+  "date": "2026-11-29",
+  "series": "England tour of Australia",
+  "teams": "Australia v England",
+  "match": "4th T20I",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-11-28-mi-emirates-v-desert-vipers-match-9",
+  "date": "2026-11-28",
+  "series": "ILT20 Season 5",
+  "teams": "MI Emirates v Desert Vipers",
+  "match": "Match 9",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-11-28-gulf-giants-v-dubai-capitals-match-10",
+  "date": "2026-11-28",
+  "series": "ILT20 Season 5",
+  "teams": "Gulf Giants v Dubai Capitals",
+  "match": "Match 10",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-11-27-sharjah-warriorz-v-dubai-capitals-match-8",
+  "date": "2026-11-27",
+  "series": "ILT20 Season 5",
+  "teams": "Sharjah Warriorz v Dubai Capitals",
+  "match": "Match 8",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-11-27-australia-v-england-3rd-t20i",
+  "date": "2026-11-27",
+  "series": "England tour of Australia",
+  "teams": "Australia v England",
+  "match": "3rd T20I",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-11-27-new-zealand-v-india-2nd-test",
+  "date": "2026-11-27",
+  "series": "India tour of New Zealand",
+  "teams": "New Zealand v India",
+  "match": "2nd Test",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-11-26-abu-dhabi-knight-riders-v-mi-emirates-match-7",
+  "date": "2026-11-26",
+  "series": "ILT20 Season 5",
+  "teams": "Abu Dhabi Knight Riders v MI Emirates",
+  "match": "Match 7",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-11-25-dubai-capitals-v-desert-vipers-match-6",
+  "date": "2026-11-25",
+  "series": "ILT20 Season 5",
+  "teams": "Dubai Capitals v Desert Vipers",
+  "match": "Match 6",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-11-24-gulf-giants-v-mi-emirates-match-5",
+  "date": "2026-11-24",
+  "series": "ILT20 Season 5",
+  "teams": "Gulf Giants v MI Emirates",
+  "match": "Match 5",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-11-24-australia-v-england-2nd-t20i",
+  "date": "2026-11-24",
+  "series": "England tour of Australia",
+  "teams": "Australia v England",
+  "match": "2nd T20I",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-11-23-sharjah-warriorz-v-desert-vipers-match-4",
+  "date": "2026-11-23",
+  "series": "ILT20 Season 5",
+  "teams": "Sharjah Warriorz v Desert Vipers",
+  "match": "Match 4",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-11-23-south-africa-v-bangladesh-2nd-test",
+  "date": "2026-11-23",
+  "series": "Bangladesh tour of South Africa",
+  "teams": "South Africa v Bangladesh",
+  "match": "2nd Test",
+  "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2026-11-22-sharjah-warriorz-v-gulf-giants-match-2",
+  "date": "2026-11-22",
+  "series": "ILT20 Season 5",
+  "teams": "Sharjah Warriorz v Gulf Giants",
+  "match": "Match 2",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-11-22-dubai-capitals-v-abu-dhabi-knight-riders-match-3",
+  "date": "2026-11-22",
+  "series": "ILT20 Season 5",
+  "teams": "Dubai Capitals v Abu Dhabi Knight Riders",
+  "match": "Match 3",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-11-21-desert-vipers-v-mi-emirates-match-1",
+  "date": "2026-11-21",
+  "series": "ILT20 Season 5",
+  "teams": "Desert Vipers v MI Emirates",
+  "match": "Match 1",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2026-11-21-australia-v-england-1st-t20i",
+  "date": "2026-11-21",
+  "series": "England tour of Australia",
+  "teams": "Australia v England",
+  "match": "1st T20I",
+  "status": "official",
+  "published": false
  }
 ]

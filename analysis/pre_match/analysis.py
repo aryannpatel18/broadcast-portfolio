@@ -164,7 +164,11 @@ def main():
         if wk >= WKT_STEPS and nw - wk <= WKTS_WITHIN:
             miles.append({"team": t, "player": name, "what": f"{nw} T20I wickets", "now": wk, "needs": nw - wk})
     pd.DataFrame(car).to_csv(OUT / "xi_t20i_careers.csv", index=False)
-    notes["milestones"] = sorted(miles, key=lambda x: x["needs"])
+    # Removed 20 Nov 2026 (Aryan): Cricsheet career totals miss older matches, so milestones from them are wrong.
+    # Milestones now come only from data/career_totals.csv (see packs/sections.py). The career CSV above is
+    # labelled "in data" and is not used for any career claim.
+    notes["milestones"] = []
+    notes["milestones_note"] = "Removed: milestones need official career totals (data/career_totals.csv)."
 
     # Recent form: last 10 T20I innings for each XI player
     order = dt.drop_duplicates("match_id")[["match_id", "date"]].sort_values("date")

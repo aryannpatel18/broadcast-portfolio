@@ -1,0 +1,948 @@
+{
+ "slug": "2026-11-23-south-africa-v-bangladesh-2nd-test",
+ "published": false,
+ "status": "provisional",
+ "fixture": {
+  "date": "2026-11-23",
+  "end_date": "2026-11-27",
+  "format": "Test",
+  "gender": "male",
+  "competition": "test_m",
+  "team1": "South Africa",
+  "team2": "Bangladesh",
+  "venue": "SuperSport Park",
+  "city": "Centurion",
+  "series": "Bangladesh tour of South Africa",
+  "match_no": "2nd Test",
+  "status": "provisional",
+  "source_url": "https://en.wikipedia.org/wiki/International_cricket_in_2026%E2%80%9327",
+  "notes": null,
+  "slug": "2026-11-23-south-africa-v-bangladesh-2nd-test"
+ },
+ "dataThrough": "2026-11-02",
+ "scope": "in Tests",
+ "squads": {
+  "South Africa": {
+   "source": "players from the last 2 matches: 18 Oct 2026, 27 Oct 2026",
+   "n": 12
+  },
+  "Bangladesh": {
+   "source": "players from the last 2 matches: 22 Aug 2026, 28 Oct 2026",
+   "n": 14
+  }
+ },
+ "h2h": {
+  "matches": 12,
+  "wins": {
+   "South Africa": 10,
+   "Bangladesh": 0
+  },
+  "other": 2,
+  "since": "2008-02-22",
+  "last5": [
+   {
+    "date": "2024-10-29",
+    "venue": "Zahur Ahmed Chowdhury Stadium, Chattogram",
+    "result": "South Africa won by an innings and 273 runs"
+   },
+   {
+    "date": "2024-10-21",
+    "venue": "Shere Bangla National Stadium, Mirpur",
+    "result": "South Africa won by 7 wickets"
+   },
+   {
+    "date": "2022-04-08",
+    "venue": "St George's Park, Gqeberha",
+    "result": "South Africa won by 332 runs"
+   },
+   {
+    "date": "2022-03-31",
+    "venue": "Kingsmead, Durban",
+    "result": "South Africa won by 220 runs"
+   },
+   {
+    "date": "2017-10-06",
+    "venue": "Mangaung Oval, Bloemfontein",
+    "result": "South Africa won by an innings and 254 runs"
+   }
+  ]
+ },
+ "form": {
+  "South Africa": [
+   {
+    "date": "2026-10-27",
+    "opp": "Australia",
+    "res": "W",
+    "result": "South Africa won by 176 runs"
+   },
+   {
+    "date": "2026-10-18",
+    "opp": "Australia",
+    "res": "W",
+    "result": "South Africa won by an innings and 31 runs"
+   },
+   {
+    "date": "2026-10-09",
+    "opp": "Australia",
+    "res": "L",
+    "result": "Australia won by 214 runs"
+   },
+   {
+    "date": "2025-11-22",
+    "opp": "India",
+    "res": "W",
+    "result": "South Africa won by 408 runs"
+   },
+   {
+    "date": "2025-11-14",
+    "opp": "India",
+    "res": "W",
+    "result": "South Africa won by 30 runs"
+   }
+  ],
+  "Bangladesh": [
+   {
+    "date": "2026-10-28",
+    "opp": "West Indies",
+    "res": "L",
+    "result": "West Indies won by 8 wickets"
+   },
+   {
+    "date": "2026-08-22",
+    "opp": "Australia",
+    "res": "L",
+    "result": "Australia won by an innings and 51 runs"
+   },
+   {
+    "date": "2026-08-13",
+    "opp": "Australia",
+    "res": "W",
+    "result": "Bangladesh won by 9 wickets"
+   },
+   {
+    "date": "2026-06-28",
+    "opp": "Zimbabwe",
+    "res": "L",
+    "result": "Zimbabwe won by an innings and 85 runs"
+   },
+   {
+    "date": "2026-05-16",
+    "opp": "Pakistan",
+    "res": "W",
+    "result": "Bangladesh won by 78 runs"
+   }
+  ]
+ },
+ "series": {
+  "played": 0
+ },
+ "captains": [
+  {
+   "team": "South Africa",
+   "captain": "Temba Bavuma",
+   "source": "https://en.wikipedia.org/wiki/South_Africa_national_cricket_team",
+   "record": null,
+   "note": "appointment date not in captains.csv, so no record as captain"
+  },
+  {
+   "team": "Bangladesh",
+   "captain": "Najmul Hossain Shanto",
+   "source": "https://en.wikipedia.org/wiki/Bangladesh_national_cricket_team",
+   "record": null,
+   "note": "appointment date not in captains.csv, so no record as captain"
+  }
+ ],
+ "venue": {
+  "matched": true,
+  "names": [
+   "SuperSport Park, Centurion"
+  ],
+  "matches": 20,
+  "first": "2005-03-11",
+  "teams": {
+   "South Africa": {
+    "played": 20,
+    "won": 17
+   },
+   "Bangladesh": {
+    "played": 1,
+    "won": 0
+   }
+  },
+  "highest": {
+   "runs": 621,
+   "wkts": 10,
+   "team": "South Africa",
+   "date": "2020-12-26"
+  },
+  "avg_first_innings": 317.6,
+  "n_first_innings": 20,
+  "bat_first": {
+   "won": 10,
+   "lost": 9,
+   "drawn": 1
+  },
+  "fourth_innings": {
+   "n": 11,
+   "won_by_side_batting_4th": 2,
+   "highest_chase": {
+    "runs": 151,
+    "team": "South Africa"
+   }
+  },
+  "wickets_by_type": [
+   {
+    "innings": 1,
+    "pace": 54,
+    "spin": 7,
+    "unknown": 125
+   },
+   {
+    "innings": 2,
+    "pace": 50,
+    "spin": 6,
+    "unknown": 129
+   },
+   {
+    "innings": 3,
+    "pace": 64,
+    "spin": 1,
+    "unknown": 107
+   },
+   {
+    "innings": 4,
+    "pace": 43,
+    "spin": 4,
+    "unknown": 51
+   }
+  ]
+ },
+ "phases": null,
+ "paceSpin": {
+  "South Africa": {
+   "matches": 10,
+   "pace": {
+    "runs": 1771,
+    "balls": 3340,
+    "outs": 62,
+    "sr": 53.02,
+    "avg": 28.56
+   },
+   "spin": {
+    "runs": 726,
+    "balls": 1443,
+    "outs": 22,
+    "sr": 50.31,
+    "avg": 33.0
+   },
+   "unknown": {
+    "runs": 2722,
+    "balls": 4574,
+    "outs": 67,
+    "sr": 59.51,
+    "avg": 40.63
+   }
+  },
+  "Bangladesh": {
+   "matches": 10,
+   "pace": {
+    "runs": 730,
+    "balls": 1635,
+    "outs": 44,
+    "sr": 44.65,
+    "avg": 16.59
+   },
+   "spin": {
+    "runs": 5,
+    "balls": 18,
+    "outs": 0,
+    "sr": 27.78,
+    "avg": null
+   },
+   "unknown": {
+    "runs": 4251,
+    "balls": 7672,
+    "outs": 123,
+    "sr": 55.41,
+    "avg": 34.56
+   }
+  }
+ },
+ "matchups": [
+  {
+   "batter": "T Bavuma",
+   "bowler": "Mehedi Hasan Miraz",
+   "team": "South Africa",
+   "balls": 166,
+   "runs": 85,
+   "outs": 2,
+   "sr": 51.2
+  },
+  {
+   "batter": "T Bavuma",
+   "bowler": "Taijul Islam",
+   "team": "South Africa",
+   "balls": 139,
+   "runs": 70,
+   "outs": 0,
+   "sr": 50.36
+  },
+  {
+   "batter": "RD Rickelton",
+   "bowler": "Mehedi Hasan Miraz",
+   "team": "South Africa",
+   "balls": 134,
+   "runs": 49,
+   "outs": 0,
+   "sr": 36.57
+  },
+  {
+   "batter": "Nazmul Hossain Shanto",
+   "bowler": "SR Harmer",
+   "team": "Bangladesh",
+   "balls": 128,
+   "runs": 56,
+   "outs": 2,
+   "sr": 43.75
+  },
+  {
+   "batter": "PWA Mulder",
+   "bowler": "Taijul Islam",
+   "team": "South Africa",
+   "balls": 123,
+   "runs": 48,
+   "outs": 1,
+   "sr": 39.02
+  },
+  {
+   "batter": "Mushfiqur Rahim",
+   "bowler": "SR Harmer",
+   "team": "Bangladesh",
+   "balls": 92,
+   "runs": 58,
+   "outs": 2,
+   "sr": 63.04
+  },
+  {
+   "batter": "T Bavuma",
+   "bowler": "Taskin Ahmed",
+   "team": "South Africa",
+   "balls": 88,
+   "runs": 42,
+   "outs": 0,
+   "sr": 47.73
+  },
+  {
+   "batter": "AK Markram",
+   "bowler": "Taijul Islam",
+   "team": "South Africa",
+   "balls": 85,
+   "runs": 57,
+   "outs": 2,
+   "sr": 67.06
+  },
+  {
+   "batter": "Mominul Haque",
+   "bowler": "K Rabada",
+   "team": "Bangladesh",
+   "balls": 85,
+   "runs": 56,
+   "outs": 2,
+   "sr": 65.88
+  },
+  {
+   "batter": "PWA Mulder",
+   "bowler": "Mehedi Hasan Miraz",
+   "team": "South Africa",
+   "balls": 83,
+   "runs": 60,
+   "outs": 2,
+   "sr": 72.29
+  },
+  {
+   "batter": "Liton Das",
+   "bowler": "SR Harmer",
+   "team": "Bangladesh",
+   "balls": 80,
+   "runs": 39,
+   "outs": 1,
+   "sr": 48.75
+  },
+  {
+   "batter": "RD Rickelton",
+   "bowler": "Taijul Islam",
+   "team": "South Africa",
+   "balls": 76,
+   "runs": 36,
+   "outs": 3,
+   "sr": 47.37
+  },
+  {
+   "batter": "AK Markram",
+   "bowler": "Mehedi Hasan Miraz",
+   "team": "South Africa",
+   "balls": 70,
+   "runs": 33,
+   "outs": 0,
+   "sr": 47.14
+  }
+ ],
+ "players": {
+  "South Africa": [
+   {
+    "player": "K Rabada",
+    "official": null,
+    "data_since": "2015",
+    "matches": 75,
+    "runs": 1104,
+    "balls": 2147,
+    "outs": 91,
+    "sr": 51.42,
+    "wkts": 350,
+    "balls_bowled": 13868,
+    "econ": 3.35,
+    "last10": {
+     "inns": 10,
+     "runs": 178,
+     "balls": 254
+    }
+   },
+   {
+    "player": "T Bavuma",
+    "official": null,
+    "data_since": "2014",
+    "matches": 67,
+    "runs": 4028,
+    "balls": 8291,
+    "outs": 105,
+    "sr": 48.58,
+    "wkts": 1,
+    "balls_bowled": 96,
+    "econ": 3.81,
+    "last10": {
+     "inns": 10,
+     "runs": 926,
+     "balls": 1866
+    }
+   },
+   {
+    "player": "AK Markram",
+    "official": null,
+    "data_since": "2017",
+    "matches": 53,
+    "runs": 3394,
+    "balls": 5886,
+    "outs": 95,
+    "sr": 57.66,
+    "wkts": 6,
+    "balls_bowled": 747,
+    "econ": 2.92,
+    "last10": {
+     "inns": 10,
+     "runs": 694,
+     "balls": 1343
+    }
+   },
+   {
+    "player": "M Jansen",
+    "official": null,
+    "data_since": "2021",
+    "matches": 24,
+    "runs": 822,
+    "balls": 1398,
+    "outs": 32,
+    "sr": 58.8,
+    "wkts": 102,
+    "balls_bowled": 3992,
+    "econ": 3.21,
+    "last10": {
+     "inns": 10,
+     "runs": 408,
+     "balls": 499
+    }
+   },
+   {
+    "player": "PWA Mulder",
+    "official": null,
+    "data_since": "2019",
+    "matches": 27,
+    "runs": 1440,
+    "balls": 2588,
+    "outs": 40,
+    "sr": 55.64,
+    "wkts": 48,
+    "balls_bowled": 2529,
+    "econ": 2.91,
+    "last10": {
+     "inns": 10,
+     "runs": 856,
+     "balls": 1332
+    }
+   },
+   {
+    "player": "SR Harmer",
+    "official": null,
+    "data_since": "2015",
+    "matches": 17,
+    "runs": 391,
+    "balls": 983,
+    "outs": 19,
+    "sr": 39.78,
+    "wkts": 83,
+    "balls_bowled": 4070,
+    "econ": 2.82,
+    "last10": {
+     "inns": 10,
+     "runs": 255,
+     "balls": 652
+    }
+   },
+   {
+    "player": "A Nortje",
+    "official": null,
+    "data_since": "2019",
+    "matches": 21,
+    "runs": 207,
+    "balls": 648,
+    "outs": 26,
+    "sr": 31.94,
+    "wkts": 75,
+    "balls_bowled": 3318,
+    "econ": 3.65,
+    "last10": {
+     "inns": 10,
+     "runs": 105,
+     "balls": 220
+    }
+   },
+   {
+    "player": "RD Rickelton",
+    "official": null,
+    "data_since": "2022",
+    "matches": 18,
+    "runs": 1073,
+    "balls": 2065,
+    "outs": 29,
+    "sr": 51.96,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 724,
+     "balls": 1285
+    }
+   },
+   {
+    "player": "DG Bedingham",
+    "official": null,
+    "data_since": "2023",
+    "matches": 18,
+    "runs": 984,
+    "balls": 1466,
+    "outs": 28,
+    "sr": 67.12,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 498,
+     "balls": 728
+    }
+   },
+   {
+    "player": "G Coetzee",
+    "official": null,
+    "data_since": "2023",
+    "matches": 5,
+    "runs": 68,
+    "balls": 83,
+    "outs": 7,
+    "sr": 81.93,
+    "wkts": 15,
+    "balls_bowled": 612,
+    "econ": 3.99,
+    "last10": {
+     "inns": 5,
+     "runs": 68,
+     "balls": 83
+    }
+   },
+   {
+    "player": "MJ Ackerman",
+    "official": null,
+    "data_since": "2026",
+    "matches": 2,
+    "runs": 163,
+    "balls": 212,
+    "outs": 3,
+    "sr": 76.89,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 2,
+     "runs": 163,
+     "balls": 212
+    }
+   },
+   {
+    "player": "MP Breetzke",
+    "official": null,
+    "data_since": "2024",
+    "matches": 4,
+    "runs": 63,
+    "balls": 205,
+    "outs": 6,
+    "sr": 30.73,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 4,
+     "runs": 63,
+     "balls": 205
+    }
+   }
+  ],
+  "Bangladesh": [
+   {
+    "player": "Mehedi Hasan Miraz",
+    "official": null,
+    "data_since": "2016",
+    "matches": 59,
+    "runs": 2261,
+    "balls": 4531,
+    "outs": 96,
+    "sr": 49.9,
+    "wkts": 221,
+    "balls_bowled": 13776,
+    "econ": 3.09,
+    "last10": {
+     "inns": 10,
+     "runs": 380,
+     "balls": 750
+    }
+   },
+   {
+    "player": "Taijul Islam",
+    "official": null,
+    "data_since": "2014",
+    "matches": 61,
+    "runs": 950,
+    "balls": 2432,
+    "outs": 91,
+    "sr": 39.06,
+    "wkts": 266,
+    "balls_bowled": 15939,
+    "econ": 3.07,
+    "last10": {
+     "inns": 10,
+     "runs": 188,
+     "balls": 387
+    }
+   },
+   {
+    "player": "Mushfiqur Rahim",
+    "official": null,
+    "data_since": "2006",
+    "matches": 100,
+    "runs": 6592,
+    "balls": 13549,
+    "outs": 168,
+    "sr": 48.65,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 861,
+     "balls": 1759
+    }
+   },
+   {
+    "player": "Mominul Haque",
+    "official": null,
+    "data_since": "2013",
+    "matches": 79,
+    "runs": 5056,
+    "balls": 9407,
+    "outs": 136,
+    "sr": 53.75,
+    "wkts": 11,
+    "balls_bowled": 895,
+    "econ": 3.94,
+    "last10": {
+     "inns": 10,
+     "runs": 699,
+     "balls": 1257
+    }
+   },
+   {
+    "player": "Liton Das",
+    "official": null,
+    "data_since": "2015",
+    "matches": 55,
+    "runs": 3277,
+    "balls": 5504,
+    "outs": 94,
+    "sr": 59.54,
+    "wkts": 0,
+    "balls_bowled": 12,
+    "econ": 6.5,
+    "last10": {
+     "inns": 10,
+     "runs": 632,
+     "balls": 996
+    }
+   },
+   {
+    "player": "Nazmul Hossain Shanto",
+    "official": null,
+    "data_since": "2017",
+    "matches": 44,
+    "runs": 2453,
+    "balls": 4728,
+    "outs": 80,
+    "sr": 51.88,
+    "wkts": 0,
+    "balls_bowled": 118,
+    "econ": 4.37,
+    "last10": {
+     "inns": 10,
+     "runs": 834,
+     "balls": 1453
+    }
+   },
+   {
+    "player": "Taskin Ahmed",
+    "official": null,
+    "data_since": "2017",
+    "matches": 20,
+    "runs": 334,
+    "balls": 658,
+    "outs": 29,
+    "sr": 50.76,
+    "wkts": 55,
+    "balls_bowled": 3662,
+    "econ": 3.65,
+    "last10": {
+     "inns": 10,
+     "runs": 162,
+     "balls": 273
+    }
+   },
+   {
+    "player": "Shadman Islam",
+    "official": null,
+    "data_since": "2018",
+    "matches": 30,
+    "runs": 1575,
+    "balls": 3150,
+    "outs": 54,
+    "sr": 50.0,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 677,
+     "balls": 1185
+    }
+   },
+   {
+    "player": "Nayeem Hasan",
+    "official": null,
+    "data_since": "2018",
+    "matches": 14,
+    "runs": 284,
+    "balls": 664,
+    "outs": 18,
+    "sr": 42.77,
+    "wkts": 48,
+    "balls_bowled": 2607,
+    "econ": 3.1,
+    "last10": {
+     "inns": 10,
+     "runs": 222,
+     "balls": 506
+    }
+   },
+   {
+    "player": "Hasan Mahmud",
+    "official": null,
+    "data_since": "2024",
+    "matches": 17,
+    "runs": 213,
+    "balls": 601,
+    "outs": 19,
+    "sr": 35.44,
+    "wkts": 47,
+    "balls_bowled": 2390,
+    "econ": 3.57,
+    "last10": {
+     "inns": 10,
+     "runs": 122,
+     "balls": 398
+    }
+   },
+   {
+    "player": "Shoriful Islam",
+    "official": null,
+    "data_since": "2021",
+    "matches": 14,
+    "runs": 183,
+    "balls": 264,
+    "outs": 20,
+    "sr": 69.32,
+    "wkts": 31,
+    "balls_bowled": 1951,
+    "econ": 3.12,
+    "last10": {
+     "inns": 10,
+     "runs": 171,
+     "balls": 224
+    }
+   },
+   {
+    "player": "Jaker Ali",
+    "official": null,
+    "data_since": "2024",
+    "matches": 7,
+    "runs": 359,
+    "balls": 629,
+    "outs": 12,
+    "sr": 57.07,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 7,
+     "runs": 359,
+     "balls": 629
+    }
+   },
+   {
+    "player": "Tanzid Hasan",
+    "official": null,
+    "data_since": "2026",
+    "matches": 4,
+    "runs": 147,
+    "balls": 304,
+    "outs": 8,
+    "sr": 48.36,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 4,
+     "runs": 147,
+     "balls": 304
+    }
+   },
+   {
+    "player": "Towhid Hridoy",
+    "official": null,
+    "data_since": "2026",
+    "matches": 2,
+    "runs": 54,
+    "balls": 121,
+    "outs": 4,
+    "sr": 44.63,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 2,
+     "runs": 54,
+     "balls": 121
+    }
+   }
+  ]
+ },
+ "milestones": [],
+ "officialCoverage": {
+  "format": "Test",
+  "with_official": 0,
+  "missing": [
+   "AK Markram",
+   "MJ Ackerman",
+   "DG Bedingham",
+   "T Bavuma",
+   "MP Breetzke",
+   "RD Rickelton",
+   "PWA Mulder",
+   "M Jansen",
+   "SR Harmer",
+   "K Rabada",
+   "A Nortje",
+   "G Coetzee",
+   "Shadman Islam",
+   "Tanzid Hasan",
+   "Mominul Haque",
+   "Nazmul Hossain Shanto",
+   "Mushfiqur Rahim",
+   "Liton Das",
+   "Mehedi Hasan Miraz",
+   "Hasan Mahmud",
+   "Taijul Islam",
+   "Taskin Ahmed",
+   "Shoriful Islam",
+   "Jaker Ali",
+   "Towhid Hridoy",
+   "Nayeem Hasan"
+  ]
+ },
+ "facts": {
+  "top": [
+   {
+    "id": "797ff95d7684",
+    "kind": "head to head",
+    "text": "Bangladesh have not beaten South Africa in Tests (data since 2001) in any of their meetings: 12 matches without a win.",
+    "sample": "12 meetings",
+    "score": 3.61,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "d0ecacb4a2f3",
+    "kind": "bowler v batter",
+    "text": "K Rabada has dismissed Liton Das 3 times in Tests (data since 2001), in 40 balls.",
+    "sample": "40 balls",
+    "score": 1.54,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "42b867b40838",
+    "kind": "bowler v batter",
+    "text": "K Rabada has dismissed Mehedi Hasan Miraz 3 times in Tests (data since 2001), in 53 balls.",
+    "sample": "53 balls",
+    "score": 1.24,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "0fd2328746c9",
+    "kind": "fixture record",
+    "text": "The highest total in South Africa v Bangladesh matches in Tests (data since 2001) is 583/7 by South Africa (2008).",
+    "sample": "12 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "4014262565ce",
+    "kind": "fixture record",
+    "text": "The highest individual score in South Africa v Bangladesh matches in Tests (data since 2001) is 232 off 277 by GC Smith (2008).",
+    "sample": "12 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   }
+  ],
+  "all_count": 6,
+  "dropped": []
+ }
+}

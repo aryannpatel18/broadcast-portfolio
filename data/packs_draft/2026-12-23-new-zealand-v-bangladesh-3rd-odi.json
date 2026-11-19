@@ -1,0 +1,863 @@
+{
+ "slug": "2026-12-23-new-zealand-v-bangladesh-3rd-odi",
+ "published": false,
+ "status": "provisional",
+ "fixture": {
+  "date": "2026-12-23",
+  "end_date": null,
+  "format": "ODI",
+  "gender": "female",
+  "competition": "odi_w",
+  "team1": "New Zealand",
+  "team2": "Bangladesh",
+  "venue": "Bay Oval",
+  "city": "Mount Maunganui",
+  "series": "Bangladesh Women tour of New Zealand",
+  "match_no": "3rd ODI",
+  "status": "provisional",
+  "source_url": "https://en.wikipedia.org/wiki/International_cricket_in_2026%E2%80%9327",
+  "notes": null,
+  "slug": "2026-12-23-new-zealand-v-bangladesh-3rd-odi"
+ },
+ "dataThrough": "2026-11-02",
+ "scope": "in ODIs",
+ "squads": {
+  "New Zealand": {
+   "source": "players from the last 2 matches: 10 May 2026, 16 May 2026",
+   "n": 11
+  },
+  "Bangladesh": {
+   "source": "players from the last 2 matches: 11 Oct 2026, 14 Oct 2026",
+   "n": 14
+  }
+ },
+ "h2h": {
+  "matches": 5,
+  "wins": {
+   "New Zealand": 3,
+   "Bangladesh": 0
+  },
+  "other": 2,
+  "since": "2022-03-07",
+  "last5": [
+   {
+    "date": "2025-10-10",
+    "venue": "Barsapara Cricket Stadium, Guwahati",
+    "result": "New Zealand won by 100 runs"
+   },
+   {
+    "date": "2022-12-17",
+    "venue": "Seddon Park, Hamilton",
+    "result": "No result"
+   },
+   {
+    "date": "2022-12-14",
+    "venue": "McLean Park, Napier",
+    "result": "No result"
+   },
+   {
+    "date": "2022-12-11",
+    "venue": "Basin Reserve, Wellington",
+    "result": "New Zealand won by 8 wickets"
+   },
+   {
+    "date": "2022-03-07",
+    "venue": "University Oval, Dunedin",
+    "result": "New Zealand won by 9 wickets"
+   }
+  ]
+ },
+ "form": {
+  "New Zealand": [
+   {
+    "date": "2026-05-16",
+    "opp": "England",
+    "res": "W",
+    "result": "New Zealand won by 17 runs"
+   },
+   {
+    "date": "2026-05-10",
+    "opp": "England",
+    "res": "L",
+    "result": "England won by 1 wickets"
+   },
+   {
+    "date": "2026-04-04",
+    "opp": "South Africa",
+    "res": "W",
+    "result": "New Zealand won by 66 runs"
+   },
+   {
+    "date": "2026-04-01",
+    "opp": "South Africa",
+    "res": "W",
+    "result": "New Zealand won by 2 wickets"
+   },
+   {
+    "date": "2026-03-29",
+    "opp": "South Africa",
+    "res": "L",
+    "result": "South Africa won by 2 wickets"
+   }
+  ],
+  "Bangladesh": [
+   {
+    "date": "2026-10-14",
+    "opp": "Australia",
+    "res": "L",
+    "result": "Australia won by 8 wickets"
+   },
+   {
+    "date": "2026-10-11",
+    "opp": "Australia",
+    "res": "L",
+    "result": "Australia won by 9 wickets"
+   },
+   {
+    "date": "2026-10-09",
+    "opp": "Australia",
+    "res": "L",
+    "result": "Australia won by 7 wickets"
+   },
+   {
+    "date": "2026-04-25",
+    "opp": "Sri Lanka",
+    "res": "L",
+    "result": "Sri Lanka won by 7 wickets"
+   },
+   {
+    "date": "2026-04-22",
+    "opp": "Sri Lanka",
+    "res": "L",
+    "result": "Sri Lanka won by 4 wickets"
+   }
+  ]
+ },
+ "series": {
+  "played": 0
+ },
+ "captains": [
+  {
+   "team": "New Zealand",
+   "captain": "Amelia Kerr",
+   "source": "https://en.wikipedia.org/wiki/New_Zealand_women%27s_national_cricket_team",
+   "record": null,
+   "note": "appointment date not in captains.csv, so no record as captain"
+  },
+  {
+   "team": "Bangladesh",
+   "captain": null,
+   "note": "captain not confirmed in captains.csv"
+  }
+ ],
+ "venue": {
+  "matched": true,
+  "names": [
+   "Bay Oval, Mount Maunganui"
+  ],
+  "matches": 15,
+  "first": "2016-02-20",
+  "teams": {
+   "New Zealand": {
+    "played": 9,
+    "won": 1
+   },
+   "Bangladesh": {
+    "played": 1,
+    "won": 0
+   }
+  },
+  "highest": {
+   "runs": 273,
+   "wkts": 5,
+   "team": "Australia",
+   "date": "2017-03-05"
+  },
+  "avg_first_innings": 209.9,
+  "n_first_innings": 15,
+  "par_recent": {
+   "avg": 201.6,
+   "n": 11,
+   "years": 5
+  },
+  "results": {
+   "bat_first_won": 7,
+   "chase_won": 8,
+   "n": 15
+  },
+  "toss": {
+   "chose_bat": 1,
+   "chose_field": 14,
+   "toss_winner_won": 9,
+   "n": 15
+  },
+  "highest_chase": {
+   "runs": 273,
+   "team": "Australia"
+  }
+ },
+ "phases": {
+  "labels": {
+   "powerplay": "Overs 1-10",
+   "middle": "11-40",
+   "death": "41-50"
+  },
+  "teams": {
+   "New Zealand": {
+    "batting": {
+     "death": {
+      "rr": 8.86,
+      "wkts": 23,
+      "balls": 374
+     },
+     "middle": {
+      "rr": 5.56,
+      "wkts": 31,
+      "balls": 1556
+     },
+     "powerplay": {
+      "rr": 4.82,
+      "wkts": 14,
+      "balls": 600
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 6.71,
+      "wkts": 18,
+      "balls": 306
+     },
+     "middle": {
+      "rr": 5.22,
+      "wkts": 50,
+      "balls": 1552
+     },
+     "powerplay": {
+      "rr": 4.46,
+      "wkts": 7,
+      "balls": 600
+     }
+    },
+    "matches": 10
+   },
+   "Bangladesh": {
+    "batting": {
+     "death": {
+      "rr": 5.39,
+      "wkts": 34,
+      "balls": 503
+     },
+     "middle": {
+      "rr": 4.0,
+      "wkts": 30,
+      "balls": 1722
+     },
+     "powerplay": {
+      "rr": 2.87,
+      "wkts": 20,
+      "balls": 600
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 4.9,
+      "wkts": 10,
+      "balls": 208
+     },
+     "middle": {
+      "rr": 5.17,
+      "wkts": 24,
+      "balls": 1258
+     },
+     "powerplay": {
+      "rr": 6.01,
+      "wkts": 7,
+      "balls": 592
+     }
+    },
+    "matches": 10
+   }
+  }
+ },
+ "paceSpin": {
+  "New Zealand": {
+   "matches": 10,
+   "unknown": {
+    "runs": 2335,
+    "balls": 2536,
+    "outs": 63,
+    "sr": 92.07,
+    "avg": 37.06
+   }
+  },
+  "Bangladesh": {
+   "matches": 10,
+   "unknown": {
+    "runs": 1753,
+    "balls": 2828,
+    "outs": 76,
+    "sr": 61.99,
+    "avg": 23.07
+   }
+  }
+ },
+ "matchups": [
+  {
+   "batter": "SW Bates",
+   "bowler": "Marufa Akter",
+   "team": "New Zealand",
+   "balls": 64,
+   "runs": 53,
+   "outs": 0,
+   "sr": 82.81
+  },
+  {
+   "batter": "SW Bates",
+   "bowler": "Nahida Akter",
+   "team": "New Zealand",
+   "balls": 55,
+   "runs": 45,
+   "outs": 0,
+   "sr": 81.82
+  },
+  {
+   "batter": "Nigar Sultana",
+   "bowler": "AC Kerr",
+   "team": "Bangladesh",
+   "balls": 44,
+   "runs": 23,
+   "outs": 1,
+   "sr": 52.27
+  }
+ ],
+ "players": {
+  "New Zealand": [
+   {
+    "player": "AC Kerr",
+    "official": null,
+    "data_since": "2016",
+    "matches": 88,
+    "runs": 2402,
+    "balls": 3076,
+    "outs": 63,
+    "sr": 78.09,
+    "wkts": 118,
+    "balls_bowled": 4430,
+    "econ": 4.69,
+    "last10": {
+     "inns": 10,
+     "runs": 491,
+     "balls": 547
+    }
+   },
+   {
+    "player": "SW Bates",
+    "official": null,
+    "data_since": "2007",
+    "matches": 104,
+    "runs": 3389,
+    "balls": 4424,
+    "outs": 93,
+    "sr": 76.6,
+    "wkts": 27,
+    "balls_bowled": 1519,
+    "econ": 5.02,
+    "last10": {
+     "inns": 10,
+     "runs": 86,
+     "balls": 153
+    }
+   },
+   {
+    "player": "ML Green",
+    "official": null,
+    "data_since": "2015",
+    "matches": 79,
+    "runs": 2175,
+    "balls": 2816,
+    "outs": 66,
+    "sr": 77.24,
+    "wkts": 1,
+    "balls_bowled": 112,
+    "econ": 5.73,
+    "last10": {
+     "inns": 10,
+     "runs": 588,
+     "balls": 602
+    }
+   },
+   {
+    "player": "JM Kerr",
+    "official": null,
+    "data_since": "2020",
+    "matches": 52,
+    "runs": 367,
+    "balls": 340,
+    "outs": 32,
+    "sr": 107.94,
+    "wkts": 70,
+    "balls_bowled": 2444,
+    "econ": 4.42,
+    "last10": {
+     "inns": 10,
+     "runs": 91,
+     "balls": 78
+    }
+   },
+   {
+    "player": "BM Halliday",
+    "official": null,
+    "data_since": "2021",
+    "matches": 50,
+    "runs": 1462,
+    "balls": 1858,
+    "outs": 43,
+    "sr": 78.69,
+    "wkts": 8,
+    "balls_bowled": 312,
+    "econ": 5.56,
+    "last10": {
+     "inns": 10,
+     "runs": 450,
+     "balls": 472
+    }
+   },
+   {
+    "player": "RA Mair",
+    "official": null,
+    "data_since": "2019",
+    "matches": 30,
+    "runs": 46,
+    "balls": 71,
+    "outs": 11,
+    "sr": 64.79,
+    "wkts": 30,
+    "balls_bowled": 1303,
+    "econ": 5.23,
+    "last10": {
+     "inns": 10,
+     "runs": 30,
+     "balls": 39
+    }
+   },
+   {
+    "player": "IC Gaze",
+    "official": null,
+    "data_since": "2022",
+    "matches": 31,
+    "runs": 590,
+    "balls": 675,
+    "outs": 24,
+    "sr": 87.41,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 321,
+     "balls": 294
+    }
+   },
+   {
+    "player": "GE Plimmer",
+    "official": null,
+    "data_since": "2022",
+    "matches": 29,
+    "runs": 583,
+    "balls": 849,
+    "outs": 27,
+    "sr": 68.67,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 299,
+     "balls": 402
+    }
+   },
+   {
+    "player": "BG Illing",
+    "official": null,
+    "data_since": "2025",
+    "matches": 13,
+    "runs": 2,
+    "balls": 12,
+    "outs": 2,
+    "sr": 16.67,
+    "wkts": 16,
+    "balls_bowled": 632,
+    "econ": 4.91,
+    "last10": {
+     "inns": 4,
+     "runs": 2,
+     "balls": 12
+    }
+   },
+   {
+    "player": "NH Patel",
+    "official": null,
+    "data_since": "2026",
+    "matches": 6,
+    "runs": 12,
+    "balls": 7,
+    "outs": 1,
+    "sr": 171.43,
+    "wkts": 5,
+    "balls_bowled": 252,
+    "econ": 3.79,
+    "last10": {
+     "inns": 2,
+     "runs": 12,
+     "balls": 7
+    }
+   },
+   {
+    "player": "IG Sharp",
+    "official": null,
+    "data_since": "2026",
+    "matches": 5,
+    "runs": 67,
+    "balls": 83,
+    "outs": 5,
+    "sr": 80.72,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 5,
+     "runs": 67,
+     "balls": 83
+    }
+   }
+  ],
+  "Bangladesh": [
+   {
+    "player": "Nahida Akter",
+    "official": null,
+    "data_since": "2015",
+    "matches": 55,
+    "runs": 254,
+    "balls": 564,
+    "outs": 29,
+    "sr": 45.04,
+    "wkts": 69,
+    "balls_bowled": 2548,
+    "econ": 4.01,
+    "last10": {
+     "inns": 10,
+     "runs": 113,
+     "balls": 226
+    }
+   },
+   {
+    "player": "Nigar Sultana",
+    "official": null,
+    "data_since": "2015",
+    "matches": 60,
+    "runs": 1538,
+    "balls": 2762,
+    "outs": 54,
+    "sr": 55.68,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 347,
+     "balls": 633
+    }
+   },
+   {
+    "player": "Fargana Hoque",
+    "official": null,
+    "data_since": "2013",
+    "matches": 57,
+    "runs": 1485,
+    "balls": 2937,
+    "outs": 54,
+    "sr": 50.56,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 157,
+     "balls": 361
+    }
+   },
+   {
+    "player": "Sharmin Akhter",
+    "official": null,
+    "data_since": "2017",
+    "matches": 42,
+    "runs": 1306,
+    "balls": 2127,
+    "outs": 40,
+    "sr": 61.4,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 354,
+     "balls": 565
+    }
+   },
+   {
+    "player": "Rabeya Khan",
+    "official": null,
+    "data_since": "2022",
+    "matches": 36,
+    "runs": 189,
+    "balls": 285,
+    "outs": 21,
+    "sr": 66.32,
+    "wkts": 35,
+    "balls_bowled": 1634,
+    "econ": 4.05,
+    "last10": {
+     "inns": 10,
+     "runs": 118,
+     "balls": 139
+    }
+   },
+   {
+    "player": "Ritu Moni",
+    "official": null,
+    "data_since": "2013",
+    "matches": 42,
+    "runs": 578,
+    "balls": 900,
+    "outs": 33,
+    "sr": 64.22,
+    "wkts": 19,
+    "balls_bowled": 973,
+    "econ": 4.85,
+    "last10": {
+     "inns": 10,
+     "runs": 130,
+     "balls": 161
+    }
+   },
+   {
+    "player": "Marufa Akter",
+    "official": null,
+    "data_since": "2022",
+    "matches": 37,
+    "runs": 64,
+    "balls": 107,
+    "outs": 9,
+    "sr": 59.81,
+    "wkts": 29,
+    "balls_bowled": 1256,
+    "econ": 4.79,
+    "last10": {
+     "inns": 10,
+     "runs": 12,
+     "balls": 43
+    }
+   },
+   {
+    "player": "S Mostary",
+    "official": null,
+    "data_since": "2018",
+    "matches": 32,
+    "runs": 685,
+    "balls": 983,
+    "outs": 25,
+    "sr": 69.68,
+    "wkts": 2,
+    "balls_bowled": 127,
+    "econ": 6.52,
+    "last10": {
+     "inns": 10,
+     "runs": 358,
+     "balls": 444
+    }
+   },
+   {
+    "player": "Shorna Akter",
+    "official": null,
+    "data_since": "2023",
+    "matches": 30,
+    "runs": 381,
+    "balls": 561,
+    "outs": 22,
+    "sr": 67.91,
+    "wkts": 11,
+    "balls_bowled": 509,
+    "econ": 4.88,
+    "last10": {
+     "inns": 10,
+     "runs": 216,
+     "balls": 290
+    }
+   },
+   {
+    "player": "Sultana Khatun",
+    "official": null,
+    "data_since": "2023",
+    "matches": 20,
+    "runs": 47,
+    "balls": 99,
+    "outs": 9,
+    "sr": 47.47,
+    "wkts": 22,
+    "balls_bowled": 923,
+    "econ": 4.16,
+    "last10": {
+     "inns": 10,
+     "runs": 30,
+     "balls": 77
+    }
+   },
+   {
+    "player": "Murshida Khatun",
+    "official": null,
+    "data_since": "2018",
+    "matches": 27,
+    "runs": 430,
+    "balls": 757,
+    "outs": 25,
+    "sr": 56.8,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 129,
+     "balls": 247
+    }
+   },
+   {
+    "player": "Sharmin Sultana",
+    "official": null,
+    "data_since": "2017",
+    "matches": 17,
+    "runs": 124,
+    "balls": 313,
+    "outs": 17,
+    "sr": 39.62,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 72,
+     "balls": 176
+    }
+   },
+   {
+    "player": "Habiba Islam",
+    "official": null,
+    "data_since": "2026",
+    "matches": 3,
+    "runs": 1,
+    "balls": 5,
+    "outs": 2,
+    "sr": 20.0,
+    "wkts": 2,
+    "balls_bowled": 106,
+    "econ": 7.42,
+    "last10": {
+     "inns": 2,
+     "runs": 1,
+     "balls": 5
+    }
+   },
+   {
+    "player": "Disha Biswas",
+    "official": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 13,
+    "balls": 26,
+    "outs": 0,
+    "sr": 50.0,
+    "wkts": 1,
+    "balls_bowled": 30,
+    "econ": 8.0,
+    "last10": {
+     "inns": 1,
+     "runs": 13,
+     "balls": 26
+    }
+   }
+  ]
+ },
+ "milestones": [],
+ "officialCoverage": {
+  "format": "ODI",
+  "with_official": 0,
+  "missing": [
+   "SW Bates",
+   "GE Plimmer",
+   "AC Kerr",
+   "ML Green",
+   "BM Halliday",
+   "IC Gaze",
+   "IG Sharp",
+   "JM Kerr",
+   "NH Patel",
+   "RA Mair",
+   "BG Illing",
+   "Fargana Hoque",
+   "Sharmin Sultana",
+   "Sharmin Akhter",
+   "Nigar Sultana",
+   "S Mostary",
+   "Shorna Akter",
+   "Ritu Moni",
+   "Rabeya Khan",
+   "Nahida Akter",
+   "Habiba Islam",
+   "Marufa Akter",
+   "Murshida Khatun",
+   "Disha Biswas",
+   "Sultana Khatun"
+  ]
+ },
+ "facts": {
+  "top": [
+   {
+    "id": "fea45d27ab57",
+    "kind": "team streak",
+    "text": "Bangladesh have lost their last 5 matches in ODIs (data since 2007).",
+    "sample": "65 matches",
+    "score": 1.51,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "188ae68991ae",
+    "kind": "head to head",
+    "text": "Bangladesh have not beaten New Zealand in ODIs (data since 2007) in any of their meetings: 5 matches without a win.",
+    "sample": "5 meetings",
+    "score": 1.51,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "bb63cb2c8057",
+    "kind": "fixture record",
+    "text": "The highest total in New Zealand v Bangladesh matches in ODIs (data since 2007) is 227/9 by New Zealand (2025).",
+    "sample": "5 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "3bdf032c1d9b",
+    "kind": "fixture record",
+    "text": "The highest individual score in New Zealand v Bangladesh matches in ODIs (data since 2007) is 93 off 91 by SW Bates (2022).",
+    "sample": "5 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   }
+  ],
+  "all_count": 5,
+  "dropped": []
+ }
+}

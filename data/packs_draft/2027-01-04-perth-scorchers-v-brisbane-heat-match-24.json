@@ -1,0 +1,799 @@
+{
+ "slug": "2027-01-04-perth-scorchers-v-brisbane-heat-match-24",
+ "published": false,
+ "status": "provisional",
+ "fixture": {
+  "date": "2027-01-04",
+  "end_date": null,
+  "format": "T20",
+  "gender": "male",
+  "competition": "bbl",
+  "team1": "Perth Scorchers",
+  "team2": "Brisbane Heat",
+  "venue": "Perth Stadium",
+  "city": "Perth",
+  "series": "BBL|16",
+  "match_no": "Match 24",
+  "status": "provisional",
+  "source_url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season",
+  "notes": null,
+  "slug": "2027-01-04-perth-scorchers-v-brisbane-heat-match-24"
+ },
+ "dataThrough": "2026-11-02",
+ "scope": "in the BBL",
+ "squads": {
+  "Perth Scorchers": {
+   "source": "players from the last 2 matches: 20 Jan 2026, 25 Jan 2026",
+   "n": 11
+  },
+  "Brisbane Heat": {
+   "source": "players from the last 2 matches: 14 Jan 2026, 18 Jan 2026",
+   "n": 11
+  }
+ },
+ "h2h": {
+  "matches": 25,
+  "wins": {
+   "Perth Scorchers": 16,
+   "Brisbane Heat": 9
+  },
+  "other": 0,
+  "since": "2011-12-29",
+  "last5": [
+   {
+    "date": "2025-12-19",
+    "venue": "Brisbane Cricket Ground",
+    "result": "Brisbane Heat won by 8 wickets"
+   },
+   {
+    "date": "2024-12-26",
+    "venue": "Perth Stadium",
+    "result": "Perth Scorchers won by 33 runs"
+   },
+   {
+    "date": "2024-01-13",
+    "venue": "Perth Stadium",
+    "result": "Perth Scorchers won by 35 runs"
+   },
+   {
+    "date": "2024-01-10",
+    "venue": "Brisbane Cricket Ground",
+    "result": "Brisbane Heat won by 23 runs"
+   },
+   {
+    "date": "2023-02-04",
+    "venue": "Perth Stadium",
+    "result": "Perth Scorchers won by 5 wickets"
+   }
+  ]
+ },
+ "form": {
+  "Perth Scorchers": [
+   {
+    "date": "2026-01-25",
+    "opp": "Sydney Sixers",
+    "res": "W",
+    "result": "Perth Scorchers won by 6 wickets"
+   },
+   {
+    "date": "2026-01-20",
+    "opp": "Sydney Sixers",
+    "res": "W",
+    "result": "Perth Scorchers won by 48 runs"
+   },
+   {
+    "date": "2026-01-17",
+    "opp": "Melbourne Stars",
+    "res": "W",
+    "result": "Perth Scorchers won by 6 wickets"
+   },
+   {
+    "date": "2026-01-15",
+    "opp": "Melbourne Renegades",
+    "res": "W",
+    "result": "Perth Scorchers won by 50 runs"
+   },
+   {
+    "date": "2026-01-11",
+    "opp": "Adelaide Strikers",
+    "res": "W",
+    "result": "Perth Scorchers won by 32 runs"
+   }
+  ],
+  "Brisbane Heat": [
+   {
+    "date": "2026-01-18",
+    "opp": "Sydney Sixers",
+    "res": "L",
+    "result": "Sydney Sixers won by 5 wickets"
+   },
+   {
+    "date": "2026-01-14",
+    "opp": "Hobart Hurricanes",
+    "res": "W",
+    "result": "Brisbane Heat won by 3 runs"
+   },
+   {
+    "date": "2026-01-10",
+    "opp": "Sydney Thunder",
+    "res": "W",
+    "result": "Brisbane Heat won by 7 wickets"
+   },
+   {
+    "date": "2026-01-05",
+    "opp": "Sydney Sixers",
+    "res": "L",
+    "result": "Sydney Sixers won by 3 wickets"
+   },
+   {
+    "date": "2026-01-02",
+    "opp": "Melbourne Stars",
+    "res": "W",
+    "result": "Brisbane Heat won by 4 wickets"
+   }
+  ]
+ },
+ "series": {
+  "played": 0
+ },
+ "captains": [
+  {
+   "team": "Perth Scorchers",
+   "captain": null,
+   "note": "not in captains.csv"
+  },
+  {
+   "team": "Brisbane Heat",
+   "captain": null,
+   "note": "not in captains.csv"
+  }
+ ],
+ "venue": {
+  "matched": true,
+  "names": [
+   "Perth Stadium"
+  ],
+  "matches": 47,
+  "first": "2018-02-01",
+  "teams": {
+   "Perth Scorchers": {
+    "played": 46,
+    "won": 30
+   },
+   "Brisbane Heat": {
+    "played": 6,
+    "won": 1
+   }
+  },
+  "highest": {
+   "runs": 213,
+   "wkts": 3,
+   "team": "Perth Scorchers",
+   "date": "2020-01-11"
+  },
+  "avg_first_innings": 161.1,
+  "n_first_innings": 47,
+  "par_recent": {
+   "avg": 156.4,
+   "n": 27,
+   "years": 5
+  },
+  "results": {
+   "bat_first_won": 21,
+   "chase_won": 26,
+   "n": 47
+  },
+  "toss": {
+   "chose_bat": 17,
+   "chose_field": 30,
+   "toss_winner_won": 19,
+   "n": 47
+  },
+  "highest_chase": {
+   "runs": 201,
+   "team": "Sydney Sixers"
+  }
+ },
+ "phases": {
+  "labels": {
+   "powerplay": "Overs 1-6",
+   "middle": "7-15",
+   "death": "16-20"
+  },
+  "teams": {
+   "Perth Scorchers": {
+    "batting": {
+     "death": {
+      "rr": 9.55,
+      "wkts": 25,
+      "balls": 262
+     },
+     "middle": {
+      "rr": 8.93,
+      "wkts": 26,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 8.42,
+      "wkts": 14,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 7.9,
+      "wkts": 28,
+      "balls": 231
+     },
+     "middle": {
+      "rr": 7.54,
+      "wkts": 40,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 7.83,
+      "wkts": 18,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   },
+   "Brisbane Heat": {
+    "batting": {
+     "death": {
+      "rr": 10.37,
+      "wkts": 23,
+      "balls": 273
+     },
+     "middle": {
+      "rr": 8.67,
+      "wkts": 25,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 8.17,
+      "wkts": 22,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 10.17,
+      "wkts": 26,
+      "balls": 253
+     },
+     "middle": {
+      "rr": 9.63,
+      "wkts": 23,
+      "balls": 535
+     },
+     "powerplay": {
+      "rr": 8.3,
+      "wkts": 11,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   }
+  }
+ },
+ "paceSpin": {
+  "Perth Scorchers": {
+   "matches": 10,
+   "pace": {
+    "runs": 496,
+    "balls": 339,
+    "outs": 13,
+    "sr": 146.31,
+    "avg": 38.15
+   },
+   "spin": {
+    "runs": 84,
+    "balls": 60,
+    "outs": 2,
+    "sr": 140.0,
+    "avg": 42.0
+   },
+   "unknown": {
+    "runs": 1070,
+    "balls": 764,
+    "outs": 46,
+    "sr": 140.05,
+    "avg": 23.26
+   }
+  },
+  "Brisbane Heat": {
+   "matches": 10,
+   "pace": {
+    "runs": 480,
+    "balls": 358,
+    "outs": 22,
+    "sr": 134.08,
+    "avg": 21.82
+   },
+   "spin": {
+    "runs": 44,
+    "balls": 52,
+    "outs": 3,
+    "sr": 84.62,
+    "avg": 14.67
+   },
+   "unknown": {
+    "runs": 1104,
+    "balls": 772,
+    "outs": 39,
+    "sr": 143.01,
+    "avg": 28.31
+   }
+  }
+ },
+ "matchups": [
+  {
+   "batter": "AM Hardie",
+   "bowler": "MP Kuhnemann",
+   "team": "Perth Scorchers",
+   "balls": 43,
+   "runs": 60,
+   "outs": 1,
+   "sr": 139.53
+  },
+  {
+   "batter": "UT Khawaja",
+   "bowler": "JA Richardson",
+   "team": "Sydney Thunder",
+   "balls": 35,
+   "runs": 43,
+   "outs": 1,
+   "sr": 122.86
+  },
+  {
+   "batter": "JP Inglis",
+   "bowler": "MP Kuhnemann",
+   "team": "Perth Scorchers",
+   "balls": 34,
+   "runs": 49,
+   "outs": 3,
+   "sr": 144.12
+  }
+ ],
+ "players": {
+  "Perth Scorchers": [
+   {
+    "player": "JA Richardson",
+    "official": null,
+    "data_since": "2016",
+    "matches": 80,
+    "runs": 316,
+    "balls": 258,
+    "outs": 20,
+    "sr": 122.48,
+    "wkts": 113,
+    "balls_bowled": 1783,
+    "econ": 7.88,
+    "last10": {
+     "inns": 10,
+     "runs": 73,
+     "balls": 77
+    }
+   },
+   {
+    "player": "AJ Turner",
+    "official": null,
+    "data_since": "2013",
+    "matches": 130,
+    "runs": 2485,
+    "balls": 1681,
+    "outs": 88,
+    "sr": 147.83,
+    "wkts": 18,
+    "balls_bowled": 348,
+    "econ": 7.45,
+    "last10": {
+     "inns": 10,
+     "runs": 215,
+     "balls": 119
+    }
+   },
+   {
+    "player": "MR Marsh",
+    "official": null,
+    "data_since": "2011",
+    "matches": 81,
+    "runs": 2187,
+    "balls": 1614,
+    "outs": 61,
+    "sr": 135.5,
+    "wkts": 25,
+    "balls_bowled": 627,
+    "econ": 8.9,
+    "last10": {
+     "inns": 10,
+     "runs": 357,
+     "balls": 260
+    }
+   },
+   {
+    "player": "AM Hardie",
+    "official": null,
+    "data_since": "2019",
+    "matches": 72,
+    "runs": 1499,
+    "balls": 1123,
+    "outs": 50,
+    "sr": 133.48,
+    "wkts": 38,
+    "balls_bowled": 715,
+    "econ": 8.37,
+    "last10": {
+     "inns": 10,
+     "runs": 303,
+     "balls": 213
+    }
+   },
+   {
+    "player": "JP Inglis",
+    "official": null,
+    "data_since": "2017",
+    "matches": 77,
+    "runs": 1887,
+    "balls": 1356,
+    "outs": 65,
+    "sr": 139.16,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 175,
+     "balls": 148
+    }
+   },
+   {
+    "player": "C Connolly",
+    "official": null,
+    "data_since": "2023",
+    "matches": 36,
+    "runs": 786,
+    "balls": 572,
+    "outs": 26,
+    "sr": 137.41,
+    "wkts": 27,
+    "balls_bowled": 432,
+    "econ": 6.85,
+    "last10": {
+     "inns": 10,
+     "runs": 73,
+     "balls": 82
+    }
+   },
+   {
+    "player": "DA Payne",
+    "official": null,
+    "data_since": "2023",
+    "matches": 22,
+    "runs": 41,
+    "balls": 24,
+    "outs": 3,
+    "sr": 170.83,
+    "wkts": 33,
+    "balls_bowled": 472,
+    "econ": 7.96,
+    "last10": {
+     "inns": 6,
+     "runs": 41,
+     "balls": 24
+    }
+   },
+   {
+    "player": "LJ Evans",
+    "official": null,
+    "data_since": "2021",
+    "matches": 33,
+    "runs": 850,
+    "balls": 542,
+    "outs": 26,
+    "sr": 156.83,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 125,
+     "balls": 81
+    }
+   },
+   {
+    "player": "FH Allen",
+    "official": null,
+    "data_since": "2024",
+    "matches": 21,
+    "runs": 647,
+    "balls": 351,
+    "outs": 21,
+    "sr": 184.33,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 450,
+     "balls": 245
+    }
+   },
+   {
+    "player": "BL Couch",
+    "official": null,
+    "data_since": "2021",
+    "matches": 26,
+    "runs": 29,
+    "balls": 39,
+    "outs": 3,
+    "sr": 74.36,
+    "wkts": 24,
+    "balls_bowled": 441,
+    "econ": 9.02,
+    "last10": {
+     "inns": 10,
+     "runs": 29,
+     "balls": 39
+    }
+   },
+   {
+    "player": "M Beardman",
+    "official": null,
+    "data_since": "2025",
+    "matches": 13,
+    "runs": 2,
+    "balls": 6,
+    "outs": 1,
+    "sr": 33.33,
+    "wkts": 16,
+    "balls_bowled": 246,
+    "econ": 7.98,
+    "last10": {
+     "inns": 1,
+     "runs": 2,
+     "balls": 6
+    }
+   }
+  ],
+  "Brisbane Heat": [
+   {
+    "player": "MG Neser",
+    "official": null,
+    "data_since": "2011",
+    "matches": 100,
+    "runs": 701,
+    "balls": 533,
+    "outs": 46,
+    "sr": 131.52,
+    "wkts": 112,
+    "balls_bowled": 1971,
+    "econ": 8.47,
+    "last10": {
+     "inns": 10,
+     "runs": 142,
+     "balls": 77
+    }
+   },
+   {
+    "player": "MT Renshaw",
+    "official": null,
+    "data_since": "2018",
+    "matches": 90,
+    "runs": 2124,
+    "balls": 1566,
+    "outs": 78,
+    "sr": 135.63,
+    "wkts": 14,
+    "balls_bowled": 337,
+    "econ": 7.57,
+    "last10": {
+     "inns": 10,
+     "runs": 324,
+     "balls": 211
+    }
+   },
+   {
+    "player": "XC Bartlett",
+    "official": null,
+    "data_since": "2020",
+    "matches": 58,
+    "runs": 288,
+    "balls": 235,
+    "outs": 20,
+    "sr": 122.55,
+    "wkts": 75,
+    "balls_bowled": 1197,
+    "econ": 8.69,
+    "last10": {
+     "inns": 10,
+     "runs": 73,
+     "balls": 59
+    }
+   },
+   {
+    "player": "UT Khawaja",
+    "official": null,
+    "data_since": "2011",
+    "matches": 71,
+    "runs": 2123,
+    "balls": 1612,
+    "outs": 66,
+    "sr": 131.7,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 360,
+     "balls": 238
+    }
+   },
+   {
+    "player": "JJ Peirson",
+    "official": null,
+    "data_since": "2014",
+    "matches": 112,
+    "runs": 1914,
+    "balls": 1559,
+    "outs": 88,
+    "sr": 122.77,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 145,
+     "balls": 111
+    }
+   },
+   {
+    "player": "JD Wildermuth",
+    "official": null,
+    "data_since": "2016",
+    "matches": 62,
+    "runs": 512,
+    "balls": 382,
+    "outs": 37,
+    "sr": 134.03,
+    "wkts": 51,
+    "balls_bowled": 1159,
+    "econ": 8.43,
+    "last10": {
+     "inns": 10,
+     "runs": 222,
+     "balls": 140
+    }
+   },
+   {
+    "player": "M Bryant",
+    "official": null,
+    "data_since": "2018",
+    "matches": 81,
+    "runs": 1739,
+    "balls": 1233,
+    "outs": 73,
+    "sr": 141.04,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 222,
+     "balls": 146
+    }
+   },
+   {
+    "player": "MP Kuhnemann",
+    "official": null,
+    "data_since": "2019",
+    "matches": 62,
+    "runs": 79,
+    "balls": 90,
+    "outs": 9,
+    "sr": 87.78,
+    "wkts": 53,
+    "balls_bowled": 1223,
+    "econ": 7.64,
+    "last10": {
+     "inns": 10,
+     "runs": 54,
+     "balls": 56
+    }
+   },
+   {
+    "player": "M Labuschagne",
+    "official": null,
+    "data_since": "2017",
+    "matches": 31,
+    "runs": 643,
+    "balls": 531,
+    "outs": 28,
+    "sr": 121.09,
+    "wkts": 13,
+    "balls_bowled": 199,
+    "econ": 9.44,
+    "last10": {
+     "inns": 10,
+     "runs": 305,
+     "balls": 232
+    }
+   },
+   {
+    "player": "NA McSweeney",
+    "official": null,
+    "data_since": "2020",
+    "matches": 32,
+    "runs": 830,
+    "balls": 694,
+    "outs": 28,
+    "sr": 119.6,
+    "wkts": 5,
+    "balls_bowled": 67,
+    "econ": 7.88,
+    "last10": {
+     "inns": 10,
+     "runs": 273,
+     "balls": 212
+    }
+   },
+   {
+    "player": "Zaman Khan",
+    "official": null,
+    "data_since": "2023",
+    "matches": 7,
+    "runs": 7,
+    "balls": 4,
+    "outs": 0,
+    "sr": 175.0,
+    "wkts": 10,
+    "balls_bowled": 152,
+    "econ": 8.41,
+    "last10": {
+     "inns": 2,
+     "runs": 7,
+     "balls": 4
+    }
+   }
+  ]
+ },
+ "milestones": [],
+ "officialCoverage": {
+  "format": null,
+  "note": "no official career totals for league matches; no milestones"
+ },
+ "facts": {
+  "top": [
+   {
+    "id": "18be4b762c91",
+    "kind": "team streak",
+    "text": "Perth Scorchers have won their last 5 matches in the BBL (data since 2011).",
+    "sample": "175 matches",
+    "score": 1.51,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "b994b798e752",
+    "kind": "fixture record",
+    "text": "The highest total in Perth Scorchers v Brisbane Heat matches in the BBL (data since 2011) is 258/2 by Brisbane Heat (2025).",
+    "sample": "24 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "3063b5530906",
+    "kind": "fixture record",
+    "text": "The highest individual score in Perth Scorchers v Brisbane Heat matches in the BBL (data since 2011) is 110 off 54 by JD Wildermuth (2025).",
+    "sample": "24 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   }
+  ],
+  "all_count": 4,
+  "dropped": []
+ }
+}

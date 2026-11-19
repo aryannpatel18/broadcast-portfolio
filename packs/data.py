@@ -61,6 +61,36 @@ def grounds():
 
 
 @lru_cache(None)
+def career_totals():
+    """Official career totals (data/career_totals.csv): {(scorecard name, format): row}. Cricsheet totals are
+    incomplete for older matches, so milestones and 'career' numbers come only from this file."""
+    c = pd.read_csv(DATA / "career_totals.csv")
+    return {(r.player, r.format): r for r in c.itertuples()}
+
+
+OFFICIAL_FORMAT = {"t20i_m": "T20I", "t20i_w": "T20I", "odi_m": "ODI", "odi_w": "ODI", "test_m": "Test", "test_w": "Test"}
+
+
+def official_now(comp, pid, d):
+    """Official total at its as-of date plus anything in the data played after that date.
+    Returns None when there's no official row (leagues, or players not yet in career_totals.csv)."""
+    fmt = OFFICIAL_FORMAT.get(comp)
+    name = player_names().get(pid)
+    row = career_totals().get((name, fmt)) if fmt else None
+    if row is None:
+        return None
+    after = d[d["date"] > pd.Timestamp(row.as_of)]
+    played = set(after.loc[(after.batter_id == pid) | (after.bowler_id == pid) | (after.non_striker_id == pid), "match_id"])
+    add_r = int(after.loc[after.batter_id == pid, "batter_runs"].sum())
+    add_w = int(after.loc[after.bowler_id == pid, "is_bowler_wicket"].sum())
+    return {"format": fmt, "as_of": row.as_of, "source": row.source_url,
+            "matches": int(row.matches) + len(played),
+            "runs": int(row.runs) + add_r if pd.notna(row.runs) else None,
+            "wickets": int(row.wickets) + add_w if pd.notna(row.wickets) else None,
+            "added_matches": len(played), "added_runs": add_r, "added_wickets": add_w}
+
+
+@lru_cache(None)
 def captains():
     return pd.read_csv(DATA / "captains.csv").fillna("")
 

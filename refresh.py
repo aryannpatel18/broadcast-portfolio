@@ -144,6 +144,11 @@ def main():
     run(DATA / "pipeline.py")
     run(DATA / "validate.py")
 
+    # Notes packs for every fixture from today (data/fixtures.csv). Provisional fixtures are built, not published.
+    print("\n> make_packs.py")
+    if subprocess.run([PY, str(ROOT / "make_packs.py")], cwd=ROOT).returncode:
+        raise SystemExit("STOPPED: make_packs.py failed.")
+
     exporter = ROOT / "site" / "scripts" / "data.mjs"
     if exporter.exists():
         print("\n> site export")

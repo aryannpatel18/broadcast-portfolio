@@ -19,9 +19,15 @@ from packs.data import DATA, deliveries, grounds, matches, slugify
 from packs.facts import Facts
 
 OUT = Path(__file__).resolve().parent / "site" / "src" / "data" / "packs"
+DRAFTS = DATA / "packs_draft"
 SCOPE = {"t20i_m": "in T20Is", "t20i_w": "in T20Is", "odi_m": "in ODIs", "odi_w": "in ODIs", "test_m": "in Tests",
          "test_w": "in Tests", "bbl": "in the BBL", "sa20": "in the SA20", "ilt20": "in the ILT20", "ipl": "in the IPL",
          "wpl": "in the WPL"}
+
+
+def approved():
+    f = DATA / "published_packs.csv"
+    return set(pd.read_csv(f)["slug"]) if f.exists() else set()
 
 
 def load_override(slug):
@@ -40,7 +46,8 @@ def build(fx):
     venues = grounds().get(fx.venue, [])
     ms = S.milestones(fx, d, sq)
     pack = {
-        "slug": fx.slug, "published": fx.status == "official", "status": fx.status,
+        # Published = confirmed fixture AND listed in data/published_packs.csv (Aryan reviews before more go live).
+        "slug": fx.slug, "published": fx.status == "official" and fx.slug in approved(), "status": fx.status,
         "fixture": {k: (None if pd.isna(v) else v) for k, v in fx._asdict().items() if k not in ("Index",)},
         "dataThrough": f"{m_all.date.max():%Y-%m-%d}", "scope": SCOPE.get(fx.competition, ""),
         "squads": {t: {"source": sq_src[t], "n": len(ids)} for t, ids in sq.items()},
@@ -48,6 +55,7 @@ def build(fx):
         "captains": S.captain_records(fx, m, d), "venue": S.venue(fx, m, d, venues),
         "phases": S.phases(fx, m, d), "paceSpin": S.pace_spin(fx, m, d),
         "matchups": S.matchups(fx, d, sq), "players": S.players(fx, d, sq), "milestones": ms,
+        "officialCoverage": S.official_coverage(fx, sq),
     }
     pack["facts"] = Facts(fx, m, d, sq, venues, SCOPE.get(fx.competition, "")).run(ms)
     return pack
@@ -60,10 +68,15 @@ def main():
     only = sys.argv[1] if len(sys.argv) > 1 else None
     todo = f[f.slug == only] if only else f[f.date >= date.today().isoformat()]
     OUT.mkdir(parents=True, exist_ok=True)
+    DRAFTS.mkdir(parents=True, exist_ok=True)
     built = []
     for fx in todo.itertuples():
         p = build(fx)
-        (OUT / f"{fx.slug}.json").write_text(json.dumps(p, indent=1, default=str), encoding="utf-8")
+        # Only published packs go into the site bundle; drafts stay in data/packs_draft/ for review.
+        dest = OUT if p["published"] else DRAFTS
+        other = DRAFTS if p["published"] else OUT
+        (other / f"{fx.slug}.json").unlink(missing_ok=True)
+        (dest / f"{fx.slug}.json").write_text(json.dumps(p, indent=1, default=str), encoding="utf-8")
         built.append({"slug": fx.slug, "date": fx.date, "series": fx.series, "teams": f"{fx.team1} v {fx.team2}",
                       "match": fx.match_no, "status": fx.status, "published": p["published"]})
         print(f"  {fx.slug}: {len(p['facts']['top'])} facts ({p['facts']['all_count']} passed, {len(p['facts']['dropped'])} dropped)")

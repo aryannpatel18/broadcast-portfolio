@@ -1,0 +1,854 @@
+{
+ "slug": "2027-01-17-sunrisers-eastern-cape-v-pretoria-capitals-match-1",
+ "published": false,
+ "status": "official",
+ "fixture": {
+  "date": "2027-01-17",
+  "end_date": null,
+  "format": "T20",
+  "gender": "male",
+  "competition": "sa20",
+  "team1": "Sunrisers Eastern Cape",
+  "team2": "Pretoria Capitals",
+  "venue": "St George's Park",
+  "city": "Gqeberha",
+  "series": "SA20 Season 5",
+  "match_no": "Match 1",
+  "status": "official",
+  "source_url": "https://www.sa20.co.za/fixtures",
+  "notes": "Time 15:30 SAST",
+  "slug": "2027-01-17-sunrisers-eastern-cape-v-pretoria-capitals-match-1"
+ },
+ "dataThrough": "2026-11-02",
+ "scope": "in the SA20",
+ "squads": {
+  "Sunrisers Eastern Cape": {
+   "source": "players from the last 2 matches: 23 Jan 2026, 25 Jan 2026",
+   "n": 11
+  },
+  "Pretoria Capitals": {
+   "source": "players from the last 2 matches: 21 Jan 2026, 25 Jan 2026",
+   "n": 11
+  }
+ },
+ "h2h": {
+  "matches": 11,
+  "wins": {
+   "Sunrisers Eastern Cape": 6,
+   "Pretoria Capitals": 5
+  },
+  "other": 0,
+  "since": "2023-01-12",
+  "last5": [
+   {
+    "date": "2026-01-25",
+    "venue": "Newlands, Cape Town",
+    "result": "Sunrisers Eastern Cape won by 6 wickets"
+   },
+   {
+    "date": "2026-01-21",
+    "venue": "Kingsmead, Durban",
+    "result": "Pretoria Capitals won by 7 wickets"
+   },
+   {
+    "date": "2026-01-05",
+    "venue": "SuperSport Park, Centurion",
+    "result": "Sunrisers Eastern Cape won by 10 wickets"
+   },
+   {
+    "date": "2025-12-29",
+    "venue": "St George's Park, Gqeberha",
+    "result": "Sunrisers Eastern Cape won by 48 runs"
+   },
+   {
+    "date": "2025-01-22",
+    "venue": "St George's Park, Gqeberha",
+    "result": "Sunrisers Eastern Cape won by 52 runs"
+   }
+  ]
+ },
+ "form": {
+  "Sunrisers Eastern Cape": [
+   {
+    "date": "2026-01-25",
+    "opp": "Pretoria Capitals",
+    "res": "W",
+    "result": "Sunrisers Eastern Cape won by 6 wickets"
+   },
+   {
+    "date": "2026-01-23",
+    "opp": "Paarl Royals",
+    "res": "W",
+    "result": "Sunrisers Eastern Cape won by 7 wickets"
+   },
+   {
+    "date": "2026-01-21",
+    "opp": "Pretoria Capitals",
+    "res": "L",
+    "result": "Pretoria Capitals won by 7 wickets"
+   },
+   {
+    "date": "2026-01-18",
+    "opp": "MI Cape Town",
+    "res": "W",
+    "result": "Sunrisers Eastern Cape won by 7 wickets"
+   },
+   {
+    "date": "2026-01-16",
+    "opp": "MI Cape Town",
+    "res": "L",
+    "result": "MI Cape Town won by 3 wickets"
+   }
+  ],
+  "Pretoria Capitals": [
+   {
+    "date": "2026-01-25",
+    "opp": "Sunrisers Eastern Cape",
+    "res": "L",
+    "result": "Sunrisers Eastern Cape won by 6 wickets"
+   },
+   {
+    "date": "2026-01-21",
+    "opp": "Sunrisers Eastern Cape",
+    "res": "W",
+    "result": "Pretoria Capitals won by 7 wickets"
+   },
+   {
+    "date": "2026-01-17",
+    "opp": "Joburg Super Kings",
+    "res": "W",
+    "result": "Pretoria Capitals won by 21 runs"
+   },
+   {
+    "date": "2026-01-15",
+    "opp": "Paarl Royals",
+    "res": "L",
+    "result": "Paarl Royals won by 6 wickets"
+   },
+   {
+    "date": "2026-01-12",
+    "opp": "MI Cape Town",
+    "res": "W",
+    "result": "Pretoria Capitals won by 53 runs"
+   }
+  ]
+ },
+ "series": {
+  "played": 0
+ },
+ "captains": [
+  {
+   "team": "Sunrisers Eastern Cape",
+   "captain": null,
+   "note": "not in captains.csv"
+  },
+  {
+   "team": "Pretoria Capitals",
+   "captain": null,
+   "note": "not in captains.csv"
+  }
+ ],
+ "venue": {
+  "matched": true,
+  "names": [
+   "St George's Park, Gqeberha",
+   "St George's Park, Port Elizabeth"
+  ],
+  "matches": 20,
+  "first": "2023-01-12",
+  "teams": {
+   "Sunrisers Eastern Cape": {
+    "played": 19,
+    "won": 12
+   },
+   "Pretoria Capitals": {
+    "played": 4,
+    "won": 1
+   }
+  },
+  "highest": {
+   "runs": 225,
+   "wkts": 3,
+   "team": "Durban's Super Giants",
+   "date": "2024-01-13"
+  },
+  "avg_first_innings": 160.0,
+  "n_first_innings": 20,
+  "par_recent": {
+   "avg": 160.0,
+   "n": 20,
+   "years": 5
+  },
+  "results": {
+   "bat_first_won": 11,
+   "chase_won": 9,
+   "n": 20
+  },
+  "toss": {
+   "chose_bat": 10,
+   "chose_field": 10,
+   "toss_winner_won": 9,
+   "n": 20
+  },
+  "highest_chase": {
+   "runs": 165,
+   "team": "Sunrisers Eastern Cape"
+  }
+ },
+ "phases": {
+  "labels": {
+   "powerplay": "Overs 1-6",
+   "middle": "7-15",
+   "death": "16-20"
+  },
+  "teams": {
+   "Sunrisers Eastern Cape": {
+    "batting": {
+     "death": {
+      "rr": 9.6,
+      "wkts": 20,
+      "balls": 235
+     },
+     "middle": {
+      "rr": 8.42,
+      "wkts": 15,
+      "balls": 516
+     },
+     "powerplay": {
+      "rr": 8.12,
+      "wkts": 17,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 8.83,
+      "wkts": 26,
+      "balls": 259
+     },
+     "middle": {
+      "rr": 7.14,
+      "wkts": 27,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 7.55,
+      "wkts": 17,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   },
+   "Pretoria Capitals": {
+    "batting": {
+     "death": {
+      "rr": 11.36,
+      "wkts": 27,
+      "balls": 274
+     },
+     "middle": {
+      "rr": 7.83,
+      "wkts": 19,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 7.27,
+      "wkts": 21,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 9.66,
+      "wkts": 19,
+      "balls": 205
+     },
+     "middle": {
+      "rr": 7.83,
+      "wkts": 29,
+      "balls": 532
+     },
+     "powerplay": {
+      "rr": 8.22,
+      "wkts": 14,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   }
+  }
+ },
+ "paceSpin": {
+  "Sunrisers Eastern Cape": {
+   "matches": 10,
+   "pace": {
+    "runs": 555,
+    "balls": 386,
+    "outs": 18,
+    "sr": 143.78,
+    "avg": 30.83
+   },
+   "spin": {
+    "runs": 362,
+    "balls": 300,
+    "outs": 11,
+    "sr": 120.67,
+    "avg": 32.91
+   },
+   "unknown": {
+    "runs": 604,
+    "balls": 430,
+    "outs": 20,
+    "sr": 140.47,
+    "avg": 30.2
+   }
+  },
+  "Pretoria Capitals": {
+   "matches": 10,
+   "pace": {
+    "runs": 731,
+    "balls": 492,
+    "outs": 29,
+    "sr": 148.58,
+    "avg": 25.21
+   },
+   "spin": {
+    "runs": 232,
+    "balls": 198,
+    "outs": 8,
+    "sr": 117.17,
+    "avg": 29.0
+   },
+   "unknown": {
+    "runs": 603,
+    "balls": 485,
+    "outs": 24,
+    "sr": 124.33,
+    "avg": 25.12
+   }
+  }
+ },
+ "matchups": [
+  {
+   "batter": "J Hermann",
+   "bowler": "KA Maharaj",
+   "team": "Sunrisers Eastern Cape",
+   "balls": 46,
+   "runs": 43,
+   "outs": 4,
+   "sr": 93.48
+  },
+  {
+   "batter": "D Brevis",
+   "bowler": "M Jansen",
+   "team": "MI Cape Town",
+   "balls": 44,
+   "runs": 46,
+   "outs": 3,
+   "sr": 104.55
+  },
+  {
+   "batter": "Q de Kock",
+   "bowler": "L Ngidi",
+   "team": "Durban's Super Giants",
+   "balls": 44,
+   "runs": 69,
+   "outs": 1,
+   "sr": 156.82
+  },
+  {
+   "batter": "T Stubbs",
+   "bowler": "KA Maharaj",
+   "team": "Sunrisers Eastern Cape",
+   "balls": 36,
+   "runs": 28,
+   "outs": 0,
+   "sr": 77.78
+  },
+  {
+   "batter": "J Hermann",
+   "bowler": "L Ngidi",
+   "team": "Sunrisers Eastern Cape",
+   "balls": 35,
+   "runs": 48,
+   "outs": 0,
+   "sr": 137.14
+  },
+  {
+   "batter": "D Brevis",
+   "bowler": "A Nortje",
+   "team": "MI Cape Town",
+   "balls": 32,
+   "runs": 29,
+   "outs": 3,
+   "sr": 90.62
+  },
+  {
+   "batter": "JM Bairstow",
+   "bowler": "KA Maharaj",
+   "team": "Joburg Super Kings",
+   "balls": 32,
+   "runs": 67,
+   "outs": 1,
+   "sr": 209.38
+  }
+ ],
+ "players": {
+  "Sunrisers Eastern Cape": [
+   {
+    "player": "M Jansen",
+    "official": null,
+    "data_since": "2023",
+    "matches": 45,
+    "runs": 563,
+    "balls": 395,
+    "outs": 22,
+    "sr": 142.53,
+    "wkts": 60,
+    "balls_bowled": 972,
+    "econ": 7.23,
+    "last10": {
+     "inns": 10,
+     "runs": 117,
+     "balls": 93
+    }
+   },
+   {
+    "player": "Q de Kock",
+    "official": null,
+    "data_since": "2023",
+    "matches": 40,
+    "runs": 1033,
+    "balls": 752,
+    "outs": 38,
+    "sr": 137.37,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 348,
+     "balls": 238
+    }
+   },
+   {
+    "player": "A Nortje",
+    "official": null,
+    "data_since": "2023",
+    "matches": 22,
+    "runs": 23,
+    "balls": 15,
+    "outs": 3,
+    "sr": 153.33,
+    "wkts": 38,
+    "balls_bowled": 500,
+    "econ": 6.59,
+    "last10": {
+     "inns": 5,
+     "runs": 23,
+     "balls": 15
+    }
+   },
+   {
+    "player": "MP Breetzke",
+    "official": null,
+    "data_since": "2023",
+    "matches": 34,
+    "runs": 949,
+    "balls": 761,
+    "outs": 30,
+    "sr": 124.7,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 291,
+     "balls": 250
+    }
+   },
+   {
+    "player": "J Hermann",
+    "official": null,
+    "data_since": "2023",
+    "matches": 39,
+    "runs": 939,
+    "balls": 787,
+    "outs": 34,
+    "sr": 119.31,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 273,
+     "balls": 199
+    }
+   },
+   {
+    "player": "T Stubbs",
+    "official": null,
+    "data_since": "2023",
+    "matches": 40,
+    "runs": 915,
+    "balls": 665,
+    "outs": 25,
+    "sr": 137.59,
+    "wkts": 0,
+    "balls_bowled": 15,
+    "econ": 4.4,
+    "last10": {
+     "inns": 10,
+     "runs": 207,
+     "balls": 164
+    }
+   },
+   {
+    "player": "S Muthusamy",
+    "official": null,
+    "data_since": "2023",
+    "matches": 31,
+    "runs": 145,
+    "balls": 132,
+    "outs": 13,
+    "sr": 109.85,
+    "wkts": 27,
+    "balls_bowled": 473,
+    "econ": 7.42,
+    "last10": {
+     "inns": 10,
+     "runs": 93,
+     "balls": 73
+    }
+   },
+   {
+    "player": "JM Bairstow",
+    "official": null,
+    "data_since": "2025",
+    "matches": 19,
+    "runs": 492,
+    "balls": 348,
+    "outs": 16,
+    "sr": 141.38,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 229,
+     "balls": 142
+    }
+   },
+   {
+    "player": "L Sipamla",
+    "official": null,
+    "data_since": "2025",
+    "matches": 12,
+    "runs": 8,
+    "balls": 9,
+    "outs": 1,
+    "sr": 88.89,
+    "wkts": 15,
+    "balls_bowled": 241,
+    "econ": 8.64,
+    "last10": {
+     "inns": 2,
+     "runs": 8,
+     "balls": 9
+    }
+   },
+   {
+    "player": "JM Coles",
+    "official": null,
+    "data_since": "2026",
+    "matches": 6,
+    "runs": 152,
+    "balls": 89,
+    "outs": 4,
+    "sr": 170.79,
+    "wkts": 5,
+    "balls_bowled": 90,
+    "econ": 7.33,
+    "last10": {
+     "inns": 5,
+     "runs": 152,
+     "balls": 89
+    }
+   },
+   {
+    "player": "CJ Green",
+    "official": null,
+    "data_since": "2026",
+    "matches": 4,
+    "runs": 1,
+    "balls": 2,
+    "outs": 1,
+    "sr": 50.0,
+    "wkts": 4,
+    "balls_bowled": 66,
+    "econ": 9.55,
+    "last10": {
+     "inns": 1,
+     "runs": 1,
+     "balls": 2
+    }
+   }
+  ],
+  "Pretoria Capitals": [
+   {
+    "player": "D Brevis",
+    "official": null,
+    "data_since": "2023",
+    "matches": 41,
+    "runs": 1046,
+    "balls": 702,
+    "outs": 32,
+    "sr": 149.0,
+    "wkts": 4,
+    "balls_bowled": 42,
+    "econ": 8.14,
+    "last10": {
+     "inns": 10,
+     "runs": 364,
+     "balls": 231
+    }
+   },
+   {
+    "player": "KA Maharaj",
+    "official": null,
+    "data_since": "2023",
+    "matches": 41,
+    "runs": 135,
+    "balls": 143,
+    "outs": 14,
+    "sr": 94.41,
+    "wkts": 39,
+    "balls_bowled": 846,
+    "econ": 7.08,
+    "last10": {
+     "inns": 10,
+     "runs": 53,
+     "balls": 63
+    }
+   },
+   {
+    "player": "L Ngidi",
+    "official": null,
+    "data_since": "2023",
+    "matches": 34,
+    "runs": 33,
+    "balls": 40,
+    "outs": 7,
+    "sr": 82.5,
+    "wkts": 34,
+    "balls_bowled": 750,
+    "econ": 8.66,
+    "last10": {
+     "inns": 10,
+     "runs": 28,
+     "balls": 31
+    }
+   },
+   {
+    "player": "LB Williams",
+    "official": null,
+    "data_since": "2023",
+    "matches": 20,
+    "runs": 31,
+    "balls": 40,
+    "outs": 6,
+    "sr": 77.5,
+    "wkts": 30,
+    "balls_bowled": 390,
+    "econ": 9.11,
+    "last10": {
+     "inns": 9,
+     "runs": 31,
+     "balls": 40
+    }
+   },
+   {
+    "player": "SE Rutherford",
+    "official": null,
+    "data_since": "2025",
+    "matches": 10,
+    "runs": 334,
+    "balls": 202,
+    "outs": 5,
+    "sr": 165.35,
+    "wkts": 4,
+    "balls_bowled": 24,
+    "econ": 8.25,
+    "last10": {
+     "inns": 10,
+     "runs": 334,
+     "balls": 202
+    }
+   },
+   {
+    "player": "B Parsons",
+    "official": null,
+    "data_since": "2025",
+    "matches": 10,
+    "runs": 236,
+    "balls": 190,
+    "outs": 10,
+    "sr": 124.21,
+    "wkts": 7,
+    "balls_bowled": 68,
+    "econ": 9.62,
+    "last10": {
+     "inns": 10,
+     "runs": 236,
+     "balls": 190
+    }
+   },
+   {
+    "player": "C Esterhuizen",
+    "official": null,
+    "data_since": "2024",
+    "matches": 20,
+    "runs": 385,
+    "balls": 338,
+    "outs": 18,
+    "sr": 113.91,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 164,
+     "balls": 154
+    }
+   },
+   {
+    "player": "GG Peters",
+    "official": null,
+    "data_since": "2025",
+    "matches": 10,
+    "runs": 2,
+    "balls": 5,
+    "outs": 0,
+    "sr": 40.0,
+    "wkts": 13,
+    "balls_bowled": 199,
+    "econ": 8.56,
+    "last10": {
+     "inns": 3,
+     "runs": 2,
+     "balls": 5
+    }
+   },
+   {
+    "player": "SD Hope",
+    "official": null,
+    "data_since": "2025",
+    "matches": 11,
+    "runs": 276,
+    "balls": 205,
+    "outs": 10,
+    "sr": 134.63,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 274,
+     "balls": 199
+    }
+   },
+   {
+    "player": "RL Chase",
+    "official": null,
+    "data_since": "2025",
+    "matches": 6,
+    "runs": 52,
+    "balls": 40,
+    "outs": 4,
+    "sr": 130.0,
+    "wkts": 4,
+    "balls_bowled": 124,
+    "econ": 7.26,
+    "last10": {
+     "inns": 5,
+     "runs": 52,
+     "balls": 40
+    }
+   },
+   {
+    "player": "JM Cox",
+    "official": null,
+    "data_since": "2023",
+    "matches": 12,
+    "runs": 76,
+    "balls": 82,
+    "outs": 10,
+    "sr": 92.68,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 71,
+     "balls": 70
+    }
+   }
+  ]
+ },
+ "milestones": [],
+ "officialCoverage": {
+  "format": null,
+  "note": "no official career totals for league matches; no milestones"
+ },
+ "facts": {
+  "top": [
+   {
+    "id": "adabfe700db8",
+    "kind": "six drought",
+    "text": "L Ngidi has bowled 88 balls in a row without conceding a six in the SA20 (data since 2023).",
+    "sample": "751 balls bowled",
+    "score": 2.26,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "6d9626692a47",
+    "kind": "six drought",
+    "text": "KA Maharaj has bowled 79 balls in a row without conceding a six in the SA20 (data since 2023).",
+    "sample": "846 balls bowled",
+    "score": 2.03,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "79da2f9c0633",
+    "kind": "type drought",
+    "text": "T Stubbs has faced 77 balls of spin in a row without being out to it, scoring 75 in the SA20 (data since 2023).",
+    "sample": "155 balls v spin (known types only)",
+    "score": 1.65,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "01ad4d5f1719",
+    "kind": "fixture record",
+    "text": "The highest total in Sunrisers Eastern Cape v Pretoria Capitals matches in the SA20 (data since 2023) is 216/6 by Pretoria Capitals (2023).",
+    "sample": "11 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "f6dc2f98e5da",
+    "kind": "fixture record",
+    "text": "The highest individual score in Sunrisers Eastern Cape v Pretoria Capitals matches in the SA20 (data since 2023) is 101 off 56 by D Brevis (2026).",
+    "sample": "11 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   }
+  ],
+  "all_count": 7,
+  "dropped": []
+ }
+}

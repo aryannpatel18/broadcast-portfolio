@@ -20,6 +20,17 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   theme toggle, nav, footer ticker (latest 12 matches), Home hero from `sampleMatch.json`, placeholder pages for the rest.
   Exports: `site/scripts/export_meta.py` via `data.mjs` (`npm run data`); `npm run refresh` runs refresh.py. `.htaccess` in public/.
   Dev server config in `.claude/launch.json` ("site"). Checked at desktop and 375px: no console errors, no horizontal scroll.
+- **Notes generator (20 Nov 2026):** `make_packs.py` + `packs/` (sections.py, facts.py = unique stats engine, data.py);
+  last step of refresh.py. Inputs: `data/fixtures.csv` (official/provisional, source per row), `grounds.csv`
+  (fixture ground -> every Cricsheet spelling), `captains.csv`, `bowler_types.csv` (copied from the performance site,
+  extended with sourced rows; ~58 bowlers still missing), `career_totals.csv`, `published_packs.csv`.
+  Site: `/upcoming`, `/packs/:slug` (printable notes, Did you know strip). Only packs that are official AND listed in
+  published_packs.csv go into `site/src/data/packs/`; the rest are drafts in `data/packs_draft/` (not bundled).
+- **CAREER TOTALS RULE (Aryan, 20 Nov 2026):** Cricsheet misses matches (older ones, Afghanistan, and others), so its
+  totals are too low (Gill ODI -760 runs, Rohit -363, Kohli -196: `analysis/career_check/compare.py`). Milestones come
+  ONLY from `data/career_totals.csv` (official figure at its as-of date + later matches in the data, both shown).
+  Any Cricsheet average/total is labelled with its period ("in the data since 2008, 302 innings"), never "career" or
+  "overall". Fact scope reads "in ODIs (data since 2002)". Streak facts can be broken by missing matches: "to verify".
 - **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
   Graphics package, Storylines, WPL, About/Contact.
 

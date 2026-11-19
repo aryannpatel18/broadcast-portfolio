@@ -25,9 +25,13 @@ TOP_N, PER_KIND = 8, 2
 
 class Facts:
     def __init__(self, fx, m, d, sq, venues, scope):
-        self.fx, self.m, self.d, self.sq, self.venues, self.scope = fx, m, d, sq, venues, scope
+        self.fx, self.m, self.d, self.sq, self.venues = fx, m, d, sq, venues
+        # Cricsheet coverage starts part-way through history, so every claim names the period it covers.
+        self.scope = f"{scope} (data since {m.date.min().year})"
         self.nm = player_names()
         self.pro = "her" if fx.gender == "female" else "his"
+        self.fmt_plural = {"in ODIs": "ODIs", "in T20Is": "T20Is", "in Tests": "Tests"}.get(scope, "matches")
+        self.scope_note = scope
         self.out, self.dropped = [], []
         vf = DATA / "verified_facts.csv"
         self.verified = set(pd.read_csv(vf)["fact_id"]) if vf.exists() else set()
@@ -157,8 +161,10 @@ class Facts:
                 if not outs_here or not outs_all:
                     continue
                 avg_h, avg_a = here.batter_runs.sum() / outs_here, allb.batter_runs.sum() / outs_all
+                n_all, since = allb.match_id.nunique(), allb.date.min().year
+                # Both averages come from the data, so the comparison is labelled with its period, never "overall".
                 if avg_h >= 1.5 * avg_a and avg_h >= 40:
-                    self.add("player at venue", f"{self.nm[pid]} averages {avg_h:.2f} at {ground} ({inns} innings), against {avg_a:.2f} overall {self.scope}.",
+                    self.add("player at venue", f"{self.nm[pid]} averages {avg_h:.2f} at {ground} ({inns} innings), against {avg_a:.2f} in all {self.fmt_plural} in the data since {since} ({n_all} innings).",
                              f"{inns} innings here", 1.0 + min(1.5, avg_h / avg_a - 1.5), lambda pid=pid, a=avg_h: abs(vd[vd.batter_id == pid].batter_runs.sum() / int((vd.player_dismissed == self.nm[pid]).sum()) - a) < 1e-9,
                              verify=False)
 
@@ -187,7 +193,7 @@ class Facts:
                 since = len(b) - 1 - sixes[-1] if len(sixes) else len(b)
                 p = (1 - six_rate) ** since
                 if p < 0.05:
-                    self.add("six drought", f"{self.nm[pid]} has bowled {since} balls {self.scope} since {self.pro} last conceded a six.",
+                    self.add("six drought", f"{self.nm[pid]} has bowled {since} balls in a row without conceding a six {self.scope}.",
                              f"{len(b)} balls bowled", -log10(p), lambda b=b, since=since: (not b.is_six.tail(since).any()) and (since == len(b) or b.is_six.iloc[-since - 1]))
         bt = bowler_types()
         typ = legal.bowler_id.map(bt)
@@ -204,7 +210,7 @@ class Facts:
                     p = (1 - r) ** since
                     if p < 0.05:
                         runs = int(b.batter_runs.tail(since).sum())
-                        self.add("type drought", f"{self.nm[pid]} has faced {since} balls of {kind} {self.scope} since {'she' if self.fx.gender == 'female' else 'he'} was last out to it, scoring {runs}.",
+                        self.add("type drought", f"{self.nm[pid]} has faced {since} balls of {kind} in a row without being out to it, scoring {runs} {self.scope}.",
                                  f"{len(b)} balls v {kind} (known types only)", -log10(p),
                                  lambda b=b, since=since: not ((b.is_bowler_wicket > 0) & (b.player_dismissed == b.batter)).tail(since).any())
 
@@ -231,10 +237,11 @@ class Facts:
                      f"{len(h)} meetings", 0.9, lambda w=int(fig.w): int(hd.groupby(["match_id", "bowler_id"]).is_bowler_wicket.sum().max()) == w, verify=True)
 
     def milestone_facts(self, ms):
+        # Milestones come only from official career totals (sections.milestones).
         for x in ms[:3]:
-            unit = x["what"].split(" ", 1)[1]
-            self.add("milestone", f"{x['player']} needs {x['needs']} {unit if x['needs'] != 1 else unit.rstrip('s')} for {x['what']} {self.scope}.",
-                     f"{x['now']} so far", 1.3, lambda x=x: x["needs"] > 0)
+            unit = x["unit"] if x["needs"] != 1 else x["unit"].rstrip("s")
+            self.add("milestone", f"{x['player']} needs {x['needs']} {unit} for {x['what']}.",
+                     f"{x['now']:,} now: {x['basis']}", 1.3, lambda x=x: x["needs"] > 0)
 
     # ------------------------------------------------------------------ #
     def run(self, ms):

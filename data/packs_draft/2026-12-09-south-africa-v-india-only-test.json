@@ -1,0 +1,733 @@
+{
+ "slug": "2026-12-09-south-africa-v-india-only-test",
+ "published": false,
+ "status": "provisional",
+ "fixture": {
+  "date": "2026-12-09",
+  "end_date": "2026-12-12",
+  "format": "Test",
+  "gender": "female",
+  "competition": "test_w",
+  "team1": "South Africa",
+  "team2": "India",
+  "venue": "St George's Park",
+  "city": "Gqeberha",
+  "series": "India Women tour of South Africa",
+  "match_no": "Only Test",
+  "status": "provisional",
+  "source_url": "https://en.wikipedia.org/wiki/International_cricket_in_2026%E2%80%9327",
+  "notes": "Cricinfo listing (checked by search) agrees on 9-12 Dec Gqeberha",
+  "slug": "2026-12-09-south-africa-v-india-only-test"
+ },
+ "dataThrough": "2026-11-02",
+ "scope": "in Tests",
+ "squads": {
+  "South Africa": {
+   "source": "players from the last 2 matches: 28 Jun 2024, 15 Dec 2024",
+   "n": 13
+  },
+  "India": {
+   "source": "players from the last 2 matches: 06 Mar 2026, 10 Jul 2026",
+   "n": 13
+  }
+ },
+ "h2h": {
+  "matches": 1,
+  "wins": {
+   "South Africa": 0,
+   "India": 1
+  },
+  "other": 0,
+  "since": "2024-06-28",
+  "last5": [
+   {
+    "date": "2024-06-28",
+    "venue": "MA Chidambaram Stadium",
+    "result": "India won by 10 wickets"
+   }
+  ]
+ },
+ "form": {
+  "South Africa": [
+   {
+    "date": "2024-12-15",
+    "opp": "England",
+    "res": "L",
+    "result": "England won by 286 runs"
+   },
+   {
+    "date": "2024-06-28",
+    "opp": "India",
+    "res": "L",
+    "result": "India won by 10 wickets"
+   },
+   {
+    "date": "2024-02-15",
+    "opp": "Australia",
+    "res": "L",
+    "result": "Australia won by an innings and 284 runs"
+   },
+   {
+    "date": "2022-06-27",
+    "opp": "England",
+    "res": "D",
+    "result": "Match drawn"
+   }
+  ],
+  "India": [
+   {
+    "date": "2026-07-10",
+    "opp": "England",
+    "res": "W",
+    "result": "India won by 270 runs"
+   },
+   {
+    "date": "2026-03-06",
+    "opp": "Australia",
+    "res": "L",
+    "result": "Australia won by 10 wickets"
+   },
+   {
+    "date": "2024-06-28",
+    "opp": "South Africa",
+    "res": "W",
+    "result": "India won by 10 wickets"
+   },
+   {
+    "date": "2023-12-21",
+    "opp": "Australia",
+    "res": "W",
+    "result": "India won by 8 wickets"
+   },
+   {
+    "date": "2023-12-14",
+    "opp": "England",
+    "res": "W",
+    "result": "India won by 347 runs"
+   }
+  ]
+ },
+ "series": {
+  "played": 0
+ },
+ "captains": [
+  {
+   "team": "South Africa",
+   "captain": "Laura Wolvaardt",
+   "source": "https://en.wikipedia.org/wiki/South_Africa_women%27s_national_cricket_team",
+   "record": null,
+   "note": "appointment date not in captains.csv, so no record as captain"
+  },
+  {
+   "team": "India",
+   "captain": "Smriti Mandhana",
+   "source": "https://en.wikipedia.org/wiki/India_women%27s_national_cricket_team",
+   "record": null,
+   "note": "appointment date not in captains.csv, so no record as captain"
+  }
+ ],
+ "venue": {
+  "matched": true,
+  "matches": 0
+ },
+ "phases": null,
+ "paceSpin": {
+  "South Africa": {
+   "matches": 4,
+   "unknown": {
+    "runs": 1628,
+    "balls": 3827,
+    "outs": 71,
+    "sr": 42.54,
+    "avg": 22.93
+   }
+  },
+  "India": {
+   "matches": 9,
+   "unknown": {
+    "runs": 4337,
+    "balls": 8686,
+    "outs": 127,
+    "sr": 49.93,
+    "avg": 34.15
+   }
+  }
+ },
+ "matchups": [
+  {
+   "batter": "L Wolvaardt",
+   "bowler": "S Rana",
+   "team": "South Africa",
+   "balls": 106,
+   "runs": 44,
+   "outs": 1,
+   "sr": 41.51
+  },
+  {
+   "batter": "S Luus",
+   "bowler": "DB Sharma",
+   "team": "South Africa",
+   "balls": 103,
+   "runs": 41,
+   "outs": 1,
+   "sr": 39.81
+  },
+  {
+   "batter": "S Luus",
+   "bowler": "S Rana",
+   "team": "South Africa",
+   "balls": 95,
+   "runs": 67,
+   "outs": 0,
+   "sr": 70.53
+  },
+  {
+   "batter": "N de Klerk",
+   "bowler": "DB Sharma",
+   "team": "South Africa",
+   "balls": 91,
+   "runs": 38,
+   "outs": 0,
+   "sr": 41.76
+  },
+  {
+   "batter": "Shafali Verma",
+   "bowler": "N Mlaba",
+   "team": "India",
+   "balls": 77,
+   "runs": 63,
+   "outs": 0,
+   "sr": 81.82
+  },
+  {
+   "batter": "L Wolvaardt",
+   "bowler": "DB Sharma",
+   "team": "South Africa",
+   "balls": 74,
+   "runs": 30,
+   "outs": 0,
+   "sr": 40.54
+  },
+  {
+   "batter": "M Kapp",
+   "bowler": "DB Sharma",
+   "team": "South Africa",
+   "balls": 66,
+   "runs": 25,
+   "outs": 1,
+   "sr": 37.88
+  }
+ ],
+ "players": {
+  "South Africa": [
+   {
+    "player": "M Kapp",
+    "official": null,
+    "data_since": "2022",
+    "matches": 3,
+    "runs": 376,
+    "balls": 596,
+    "outs": 5,
+    "sr": 63.09,
+    "wkts": 1,
+    "balls_bowled": 192,
+    "econ": 1.94,
+    "last10": {
+     "inns": 3,
+     "runs": 376,
+     "balls": 596
+    }
+   },
+   {
+    "player": "N Mlaba",
+    "official": null,
+    "data_since": "2022",
+    "matches": 4,
+    "runs": 46,
+    "balls": 70,
+    "outs": 6,
+    "sr": 65.71,
+    "wkts": 13,
+    "balls_bowled": 769,
+    "econ": 3.79,
+    "last10": {
+     "inns": 4,
+     "runs": 46,
+     "balls": 70
+    }
+   },
+   {
+    "player": "S Luus",
+    "official": null,
+    "data_since": "2022",
+    "matches": 4,
+    "runs": 299,
+    "balls": 695,
+    "outs": 8,
+    "sr": 43.02,
+    "wkts": 0,
+    "balls_bowled": 276,
+    "econ": 3.87,
+    "last10": {
+     "inns": 4,
+     "runs": 299,
+     "balls": 695
+    }
+   },
+   {
+    "player": "L Wolvaardt",
+    "official": null,
+    "data_since": "2022",
+    "matches": 4,
+    "runs": 255,
+    "balls": 627,
+    "outs": 8,
+    "sr": 40.67,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 4,
+     "runs": 255,
+     "balls": 627
+    }
+   },
+   {
+    "player": "N de Klerk",
+    "official": null,
+    "data_since": "2022",
+    "matches": 4,
+    "runs": 114,
+    "balls": 280,
+    "outs": 7,
+    "sr": 40.71,
+    "wkts": 4,
+    "balls_bowled": 481,
+    "econ": 4.09,
+    "last10": {
+     "inns": 4,
+     "runs": 114,
+     "balls": 280
+    }
+   },
+   {
+    "player": "TS Sekhukhune",
+    "official": null,
+    "data_since": "2022",
+    "matches": 3,
+    "runs": 61,
+    "balls": 241,
+    "outs": 1,
+    "sr": 25.31,
+    "wkts": 5,
+    "balls_bowled": 324,
+    "econ": 4.06,
+    "last10": {
+     "inns": 3,
+     "runs": 61,
+     "balls": 241
+    }
+   },
+   {
+    "player": "CL Tryon",
+    "official": null,
+    "data_since": "2024",
+    "matches": 2,
+    "runs": 89,
+    "balls": 210,
+    "outs": 4,
+    "sr": 42.38,
+    "wkts": 3,
+    "balls_bowled": 188,
+    "econ": 4.63,
+    "last10": {
+     "inns": 2,
+     "runs": 89,
+     "balls": 210
+    }
+   },
+   {
+    "player": "A Bosch",
+    "official": null,
+    "data_since": "2022",
+    "matches": 4,
+    "runs": 88,
+    "balls": 192,
+    "outs": 7,
+    "sr": 45.83,
+    "wkts": 3,
+    "balls_bowled": 132,
+    "econ": 4.86,
+    "last10": {
+     "inns": 4,
+     "runs": 88,
+     "balls": 192
+    }
+   },
+   {
+    "player": "D Tucker",
+    "official": null,
+    "data_since": "2024",
+    "matches": 2,
+    "runs": 64,
+    "balls": 193,
+    "outs": 4,
+    "sr": 33.16,
+    "wkts": 3,
+    "balls_bowled": 254,
+    "econ": 5.39,
+    "last10": {
+     "inns": 2,
+     "runs": 64,
+     "balls": 193
+    }
+   },
+   {
+    "player": "M Klaas",
+    "official": null,
+    "data_since": "2024",
+    "matches": 2,
+    "runs": 15,
+    "balls": 72,
+    "outs": 2,
+    "sr": 20.83,
+    "wkts": 3,
+    "balls_bowled": 228,
+    "econ": 4.18,
+    "last10": {
+     "inns": 2,
+     "runs": 15,
+     "balls": 72
+    }
+   },
+   {
+    "player": "A Hlubi",
+    "official": null,
+    "data_since": "2024",
+    "matches": 2,
+    "runs": 6,
+    "balls": 24,
+    "outs": 3,
+    "sr": 25.0,
+    "wkts": 3,
+    "balls_bowled": 192,
+    "econ": 3.75,
+    "last10": {
+     "inns": 2,
+     "runs": 6,
+     "balls": 24
+    }
+   },
+   {
+    "player": "A Dercksen",
+    "official": null,
+    "data_since": "2024",
+    "matches": 2,
+    "runs": 60,
+    "balls": 128,
+    "outs": 4,
+    "sr": 46.88,
+    "wkts": 0,
+    "balls_bowled": 180,
+    "econ": 4.83,
+    "last10": {
+     "inns": 2,
+     "runs": 60,
+     "balls": 128
+    }
+   },
+   {
+    "player": "S Jafta",
+    "official": null,
+    "data_since": "2022",
+    "matches": 4,
+    "runs": 36,
+    "balls": 145,
+    "outs": 7,
+    "sr": 24.83,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 4,
+     "runs": 36,
+     "balls": 145
+    }
+   }
+  ],
+  "India": [
+   {
+    "player": "DB Sharma",
+    "official": null,
+    "data_since": "2021",
+    "matches": 7,
+    "runs": 402,
+    "balls": 906,
+    "outs": 9,
+    "sr": 44.37,
+    "wkts": 25,
+    "balls_bowled": 1198,
+    "econ": 2.38,
+    "last10": {
+     "inns": 7,
+     "runs": 402,
+     "balls": 906
+    }
+   },
+   {
+    "player": "S Rana",
+    "official": null,
+    "data_since": "2021",
+    "matches": 6,
+    "runs": 170,
+    "balls": 413,
+    "outs": 8,
+    "sr": 41.16,
+    "wkts": 30,
+    "balls_bowled": 1261,
+    "econ": 2.99,
+    "last10": {
+     "inns": 5,
+     "runs": 170,
+     "balls": 413
+    }
+   },
+   {
+    "player": "S Mandhana",
+    "official": null,
+    "data_since": "2014",
+    "matches": 8,
+    "runs": 780,
+    "balls": 1229,
+    "outs": 14,
+    "sr": 63.47,
+    "wkts": 0,
+    "balls_bowled": 12,
+    "econ": 4.0,
+    "last10": {
+     "inns": 8,
+     "runs": 780,
+     "balls": 1229
+    }
+   },
+   {
+    "player": "Shafali Verma",
+    "official": null,
+    "data_since": "2021",
+    "matches": 7,
+    "runs": 640,
+    "balls": 875,
+    "outs": 13,
+    "sr": 73.14,
+    "wkts": 2,
+    "balls_bowled": 54,
+    "econ": 2.22,
+    "last10": {
+     "inns": 7,
+     "runs": 640,
+     "balls": 875
+    }
+   },
+   {
+    "player": "H Kaur",
+    "official": null,
+    "data_since": "2014",
+    "matches": 7,
+    "runs": 287,
+    "balls": 523,
+    "outs": 11,
+    "sr": 54.88,
+    "wkts": 3,
+    "balls_bowled": 180,
+    "econ": 3.33,
+    "last10": {
+     "inns": 7,
+     "runs": 287,
+     "balls": 523
+    }
+   },
+   {
+    "player": "JI Rodrigues",
+    "official": null,
+    "data_since": "2023",
+    "matches": 5,
+    "runs": 339,
+    "balls": 507,
+    "outs": 8,
+    "sr": 66.86,
+    "wkts": 0,
+    "balls_bowled": 12,
+    "econ": 6.5,
+    "last10": {
+     "inns": 5,
+     "runs": 339,
+     "balls": 507
+    }
+   },
+   {
+    "player": "SG Satghare",
+    "official": null,
+    "data_since": "2026",
+    "matches": 2,
+    "runs": 29,
+    "balls": 110,
+    "outs": 3,
+    "sr": 26.36,
+    "wkts": 8,
+    "balls_bowled": 262,
+    "econ": 2.77,
+    "last10": {
+     "inns": 2,
+     "runs": 29,
+     "balls": 110
+    }
+   },
+   {
+    "player": "K Goud",
+    "official": null,
+    "data_since": "2026",
+    "matches": 2,
+    "runs": 2,
+    "balls": 9,
+    "outs": 2,
+    "sr": 22.22,
+    "wkts": 9,
+    "balls_bowled": 300,
+    "econ": 3.26,
+    "last10": {
+     "inns": 2,
+     "runs": 2,
+     "balls": 9
+    }
+   },
+   {
+    "player": "RM Ghosh",
+    "official": null,
+    "data_since": "2023",
+    "matches": 4,
+    "runs": 225,
+    "balls": 333,
+    "outs": 6,
+    "sr": 67.57,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 4,
+     "runs": 225,
+     "balls": 333
+    }
+   },
+   {
+    "player": "YH Bhatia",
+    "official": null,
+    "data_since": "2021",
+    "matches": 4,
+    "runs": 223,
+    "balls": 336,
+    "outs": 7,
+    "sr": 66.37,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 4,
+     "runs": 223,
+     "balls": 336
+    }
+   },
+   {
+    "player": "Pratika Rawal",
+    "official": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 81,
+    "balls": 180,
+    "outs": 2,
+    "sr": 45.0,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 1,
+     "runs": 81,
+     "balls": 180
+    }
+   },
+   {
+    "player": "KS Gautam",
+    "official": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 34,
+    "balls": 58,
+    "outs": 1,
+    "sr": 58.62,
+    "wkts": 0,
+    "balls_bowled": 81,
+    "econ": 4.89,
+    "last10": {
+     "inns": 1,
+     "runs": 34,
+     "balls": 58
+    }
+   },
+   {
+    "player": "N Shree Charani",
+    "official": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 3,
+    "balls": 1,
+    "outs": 0,
+    "sr": 300.0,
+    "wkts": 0,
+    "balls_bowled": 102,
+    "econ": 3.88,
+    "last10": {
+     "inns": 1,
+     "runs": 3,
+     "balls": 1
+    }
+   }
+  ]
+ },
+ "milestones": [],
+ "officialCoverage": {
+  "format": "Test",
+  "with_official": 0,
+  "missing": [
+   "L Wolvaardt",
+   "A Bosch",
+   "S Luus",
+   "M Kapp",
+   "D Tucker",
+   "N de Klerk",
+   "S Jafta",
+   "A Dercksen",
+   "TS Sekhukhune",
+   "M Klaas",
+   "N Mlaba",
+   "CL Tryon",
+   "A Hlubi",
+   "S Mandhana",
+   "Shafali Verma",
+   "Pratika Rawal",
+   "JI Rodrigues",
+   "H Kaur",
+   "DB Sharma",
+   "RM Ghosh",
+   "S Rana",
+   "KS Gautam",
+   "SG Satghare",
+   "K Goud",
+   "YH Bhatia",
+   "N Shree Charani"
+  ]
+ },
+ "facts": {
+  "top": [],
+  "all_count": 0,
+  "dropped": []
+ }
+}

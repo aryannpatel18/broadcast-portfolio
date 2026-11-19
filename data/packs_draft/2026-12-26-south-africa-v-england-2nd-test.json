@@ -1,0 +1,763 @@
+{
+ "slug": "2026-12-26-south-africa-v-england-2nd-test",
+ "published": false,
+ "status": "provisional",
+ "fixture": {
+  "date": "2026-12-26",
+  "end_date": "2026-12-30",
+  "format": "Test",
+  "gender": "male",
+  "competition": "test_m",
+  "team1": "South Africa",
+  "team2": "England",
+  "venue": "SuperSport Park",
+  "city": "Centurion",
+  "series": "England tour of South Africa",
+  "match_no": "2nd Test",
+  "status": "provisional",
+  "source_url": "https://en.wikipedia.org/wiki/International_cricket_in_2026%E2%80%9327",
+  "notes": null,
+  "slug": "2026-12-26-south-africa-v-england-2nd-test"
+ },
+ "dataThrough": "2026-11-02",
+ "scope": "in Tests",
+ "squads": {
+  "South Africa": {
+   "source": "players from the last 2 matches: 18 Oct 2026, 27 Oct 2026",
+   "n": 12
+  },
+  "England": {
+   "source": "players from the last 2 matches: 27 Aug 2026, 09 Sep 2026",
+   "n": 11
+  }
+ },
+ "h2h": {
+  "matches": 31,
+  "wins": {
+   "South Africa": 11,
+   "England": 14
+  },
+  "other": 6,
+  "since": "2003-07-24",
+  "last5": [
+   {
+    "date": "2022-09-08",
+    "venue": "The Oval",
+    "result": "England won by 9 wickets"
+   },
+   {
+    "date": "2022-08-25",
+    "venue": "Old Trafford",
+    "result": "England won by an innings and 85 runs"
+   },
+   {
+    "date": "2022-08-17",
+    "venue": "Lord's",
+    "result": "South Africa won by an innings and 12 runs"
+   },
+   {
+    "date": "2020-01-24",
+    "venue": "Wanderers Stadium, Johannesburg",
+    "result": "England won by 191 runs"
+   },
+   {
+    "date": "2020-01-16",
+    "venue": "St George's Park, Port Elizabeth",
+    "result": "England won by an innings and 53 runs"
+   }
+  ]
+ },
+ "form": {
+  "South Africa": [
+   {
+    "date": "2026-10-27",
+    "opp": "Australia",
+    "res": "W",
+    "result": "South Africa won by 176 runs"
+   },
+   {
+    "date": "2026-10-18",
+    "opp": "Australia",
+    "res": "W",
+    "result": "South Africa won by an innings and 31 runs"
+   },
+   {
+    "date": "2026-10-09",
+    "opp": "Australia",
+    "res": "L",
+    "result": "Australia won by 214 runs"
+   },
+   {
+    "date": "2025-11-22",
+    "opp": "India",
+    "res": "W",
+    "result": "South Africa won by 408 runs"
+   },
+   {
+    "date": "2025-11-14",
+    "opp": "India",
+    "res": "W",
+    "result": "South Africa won by 30 runs"
+   }
+  ],
+  "England": [
+   {
+    "date": "2026-09-09",
+    "opp": "Pakistan",
+    "res": "W",
+    "result": "England won by 8 wickets"
+   },
+   {
+    "date": "2026-08-27",
+    "opp": "Pakistan",
+    "res": "W",
+    "result": "England won by 194 runs"
+   },
+   {
+    "date": "2026-08-19",
+    "opp": "Pakistan",
+    "res": "W",
+    "result": "England won by an innings and 103 runs"
+   },
+   {
+    "date": "2026-06-25",
+    "opp": "New Zealand",
+    "res": "L",
+    "result": "New Zealand won by 160 runs"
+   },
+   {
+    "date": "2026-06-17",
+    "opp": "New Zealand",
+    "res": "L",
+    "result": "New Zealand won by 253 runs"
+   }
+  ]
+ },
+ "series": {
+  "played": 0
+ },
+ "captains": [
+  {
+   "team": "South Africa",
+   "captain": "Temba Bavuma",
+   "source": "https://en.wikipedia.org/wiki/South_Africa_national_cricket_team",
+   "record": null,
+   "note": "appointment date not in captains.csv, so no record as captain"
+  },
+  {
+   "team": "England",
+   "captain": null,
+   "note": "captain not confirmed in captains.csv"
+  }
+ ],
+ "venue": {
+  "matched": true,
+  "names": [
+   "SuperSport Park, Centurion"
+  ],
+  "matches": 20,
+  "first": "2005-03-11",
+  "teams": {
+   "South Africa": {
+    "played": 20,
+    "won": 17
+   },
+   "England": {
+    "played": 3,
+    "won": 0
+   }
+  },
+  "highest": {
+   "runs": 621,
+   "wkts": 10,
+   "team": "South Africa",
+   "date": "2020-12-26"
+  },
+  "avg_first_innings": 317.6,
+  "n_first_innings": 20,
+  "bat_first": {
+   "won": 10,
+   "lost": 9,
+   "drawn": 1
+  },
+  "fourth_innings": {
+   "n": 11,
+   "won_by_side_batting_4th": 2,
+   "highest_chase": {
+    "runs": 151,
+    "team": "South Africa"
+   }
+  },
+  "wickets_by_type": [
+   {
+    "innings": 1,
+    "pace": 54,
+    "spin": 7,
+    "unknown": 125
+   },
+   {
+    "innings": 2,
+    "pace": 50,
+    "spin": 6,
+    "unknown": 129
+   },
+   {
+    "innings": 3,
+    "pace": 64,
+    "spin": 1,
+    "unknown": 107
+   },
+   {
+    "innings": 4,
+    "pace": 43,
+    "spin": 4,
+    "unknown": 51
+   }
+  ]
+ },
+ "phases": null,
+ "paceSpin": {
+  "South Africa": {
+   "matches": 10,
+   "pace": {
+    "runs": 1771,
+    "balls": 3340,
+    "outs": 62,
+    "sr": 53.02,
+    "avg": 28.56
+   },
+   "spin": {
+    "runs": 726,
+    "balls": 1443,
+    "outs": 22,
+    "sr": 50.31,
+    "avg": 33.0
+   },
+   "unknown": {
+    "runs": 2722,
+    "balls": 4574,
+    "outs": 67,
+    "sr": 59.51,
+    "avg": 40.63
+   }
+  },
+  "England": {
+   "matches": 10,
+   "pace": {
+    "runs": 1548,
+    "balls": 2618,
+    "outs": 64,
+    "sr": 59.13,
+    "avg": 24.19
+   },
+   "spin": {
+    "runs": 231,
+    "balls": 314,
+    "outs": 2,
+    "sr": 73.57,
+    "avg": 115.5
+   },
+   "unknown": {
+    "runs": 3021,
+    "balls": 4890,
+    "outs": 104,
+    "sr": 61.78,
+    "avg": 29.05
+   }
+  }
+ },
+ "matchups": [
+  {
+   "batter": "JE Root",
+   "bowler": "K Rabada",
+   "team": "England",
+   "balls": 300,
+   "runs": 200,
+   "outs": 4,
+   "sr": 66.67
+  },
+  {
+   "batter": "JE Root",
+   "bowler": "A Nortje",
+   "team": "England",
+   "balls": 147,
+   "runs": 87,
+   "outs": 3,
+   "sr": 59.18
+  }
+ ],
+ "players": {
+  "South Africa": [
+   {
+    "player": "K Rabada",
+    "official": null,
+    "data_since": "2015",
+    "matches": 75,
+    "runs": 1104,
+    "balls": 2147,
+    "outs": 91,
+    "sr": 51.42,
+    "wkts": 350,
+    "balls_bowled": 13868,
+    "econ": 3.35,
+    "last10": {
+     "inns": 10,
+     "runs": 178,
+     "balls": 254
+    }
+   },
+   {
+    "player": "T Bavuma",
+    "official": null,
+    "data_since": "2014",
+    "matches": 67,
+    "runs": 4028,
+    "balls": 8291,
+    "outs": 105,
+    "sr": 48.58,
+    "wkts": 1,
+    "balls_bowled": 96,
+    "econ": 3.81,
+    "last10": {
+     "inns": 10,
+     "runs": 926,
+     "balls": 1866
+    }
+   },
+   {
+    "player": "AK Markram",
+    "official": null,
+    "data_since": "2017",
+    "matches": 53,
+    "runs": 3394,
+    "balls": 5886,
+    "outs": 95,
+    "sr": 57.66,
+    "wkts": 6,
+    "balls_bowled": 747,
+    "econ": 2.92,
+    "last10": {
+     "inns": 10,
+     "runs": 694,
+     "balls": 1343
+    }
+   },
+   {
+    "player": "M Jansen",
+    "official": null,
+    "data_since": "2021",
+    "matches": 24,
+    "runs": 822,
+    "balls": 1398,
+    "outs": 32,
+    "sr": 58.8,
+    "wkts": 102,
+    "balls_bowled": 3992,
+    "econ": 3.21,
+    "last10": {
+     "inns": 10,
+     "runs": 408,
+     "balls": 499
+    }
+   },
+   {
+    "player": "PWA Mulder",
+    "official": null,
+    "data_since": "2019",
+    "matches": 27,
+    "runs": 1440,
+    "balls": 2588,
+    "outs": 40,
+    "sr": 55.64,
+    "wkts": 48,
+    "balls_bowled": 2529,
+    "econ": 2.91,
+    "last10": {
+     "inns": 10,
+     "runs": 856,
+     "balls": 1332
+    }
+   },
+   {
+    "player": "SR Harmer",
+    "official": null,
+    "data_since": "2015",
+    "matches": 17,
+    "runs": 391,
+    "balls": 983,
+    "outs": 19,
+    "sr": 39.78,
+    "wkts": 83,
+    "balls_bowled": 4070,
+    "econ": 2.82,
+    "last10": {
+     "inns": 10,
+     "runs": 255,
+     "balls": 652
+    }
+   },
+   {
+    "player": "A Nortje",
+    "official": null,
+    "data_since": "2019",
+    "matches": 21,
+    "runs": 207,
+    "balls": 648,
+    "outs": 26,
+    "sr": 31.94,
+    "wkts": 75,
+    "balls_bowled": 3318,
+    "econ": 3.65,
+    "last10": {
+     "inns": 10,
+     "runs": 105,
+     "balls": 220
+    }
+   },
+   {
+    "player": "RD Rickelton",
+    "official": null,
+    "data_since": "2022",
+    "matches": 18,
+    "runs": 1073,
+    "balls": 2065,
+    "outs": 29,
+    "sr": 51.96,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 724,
+     "balls": 1285
+    }
+   },
+   {
+    "player": "DG Bedingham",
+    "official": null,
+    "data_since": "2023",
+    "matches": 18,
+    "runs": 984,
+    "balls": 1466,
+    "outs": 28,
+    "sr": 67.12,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 498,
+     "balls": 728
+    }
+   },
+   {
+    "player": "G Coetzee",
+    "official": null,
+    "data_since": "2023",
+    "matches": 5,
+    "runs": 68,
+    "balls": 83,
+    "outs": 7,
+    "sr": 81.93,
+    "wkts": 15,
+    "balls_bowled": 612,
+    "econ": 3.99,
+    "last10": {
+     "inns": 5,
+     "runs": 68,
+     "balls": 83
+    }
+   },
+   {
+    "player": "MJ Ackerman",
+    "official": null,
+    "data_since": "2026",
+    "matches": 2,
+    "runs": 163,
+    "balls": 212,
+    "outs": 3,
+    "sr": 76.89,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 2,
+     "runs": 163,
+     "balls": 212
+    }
+   },
+   {
+    "player": "MP Breetzke",
+    "official": null,
+    "data_since": "2024",
+    "matches": 4,
+    "runs": 63,
+    "balls": 205,
+    "outs": 6,
+    "sr": 30.73,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 4,
+     "runs": 63,
+     "balls": 205
+    }
+   }
+  ],
+  "England": [
+   {
+    "player": "JE Root",
+    "official": null,
+    "data_since": "2012",
+    "matches": 169,
+    "runs": 14278,
+    "balls": 24783,
+    "outs": 284,
+    "sr": 57.61,
+    "wkts": 74,
+    "balls_bowled": 6332,
+    "econ": 3.37,
+    "last10": {
+     "inns": 10,
+     "runs": 727,
+     "balls": 1209
+    }
+   },
+   {
+    "player": "HC Brook",
+    "official": null,
+    "data_since": "2022",
+    "matches": 41,
+    "runs": 3610,
+    "balls": 4182,
+    "outs": 68,
+    "sr": 86.32,
+    "wkts": 1,
+    "balls_bowled": 180,
+    "econ": 4.23,
+    "last10": {
+     "inns": 10,
+     "runs": 738,
+     "balls": 896
+    }
+   },
+   {
+    "player": "BM Duckett",
+    "official": null,
+    "data_since": "2016",
+    "matches": 49,
+    "runs": 3364,
+    "balls": 3902,
+    "outs": 88,
+    "sr": 86.21,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 443,
+     "balls": 508
+    }
+   },
+   {
+    "player": "OE Robinson",
+    "official": null,
+    "data_since": "2021",
+    "matches": 24,
+    "runs": 498,
+    "balls": 835,
+    "outs": 34,
+    "sr": 59.64,
+    "wkts": 104,
+    "balls_bowled": 4479,
+    "econ": 2.68,
+    "last10": {
+     "inns": 10,
+     "runs": 279,
+     "balls": 399
+    }
+   },
+   {
+    "player": "AAP Atkinson",
+    "official": null,
+    "data_since": "2024",
+    "matches": 21,
+    "runs": 587,
+    "balls": 892,
+    "outs": 30,
+    "sr": 65.81,
+    "wkts": 83,
+    "balls_bowled": 3457,
+    "econ": 3.65,
+    "last10": {
+     "inns": 10,
+     "runs": 282,
+     "balls": 497
+    }
+   },
+   {
+    "player": "JC Archer",
+    "official": null,
+    "data_since": "2019",
+    "matches": 23,
+    "runs": 364,
+    "balls": 669,
+    "outs": 30,
+    "sr": 54.41,
+    "wkts": 83,
+    "balls_bowled": 4529,
+    "econ": 3.15,
+    "last10": {
+     "inns": 10,
+     "runs": 209,
+     "balls": 363
+    }
+   },
+   {
+    "player": "JC Tongue",
+    "official": null,
+    "data_since": "2023",
+    "matches": 15,
+    "runs": 133,
+    "balls": 304,
+    "outs": 17,
+    "sr": 43.75,
+    "wkts": 76,
+    "balls_bowled": 2918,
+    "econ": 4.11,
+    "last10": {
+     "inns": 10,
+     "runs": 100,
+     "balls": 225
+    }
+   },
+   {
+    "player": "JL Smith",
+    "official": null,
+    "data_since": "2024",
+    "matches": 25,
+    "runs": 1549,
+    "balls": 2110,
+    "outs": 39,
+    "sr": 73.41,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 474,
+     "balls": 681
+    }
+   },
+   {
+    "player": "DW Lawrence",
+    "official": null,
+    "data_since": "2021",
+    "matches": 17,
+    "runs": 858,
+    "balls": 1478,
+    "outs": 29,
+    "sr": 58.05,
+    "wkts": 5,
+    "balls_bowled": 304,
+    "econ": 2.96,
+    "last10": {
+     "inns": 10,
+     "runs": 529,
+     "balls": 792
+    }
+   },
+   {
+    "player": "EN Gay",
+    "official": null,
+    "data_since": "2026",
+    "matches": 6,
+    "runs": 271,
+    "balls": 499,
+    "outs": 11,
+    "sr": 54.31,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 6,
+     "runs": 271,
+     "balls": 499
+    }
+   },
+   {
+    "player": "JM Cox",
+    "official": null,
+    "data_since": "2026",
+    "matches": 4,
+    "runs": 254,
+    "balls": 396,
+    "outs": 6,
+    "sr": 64.14,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 4,
+     "runs": 254,
+     "balls": 396
+    }
+   }
+  ]
+ },
+ "milestones": [],
+ "officialCoverage": {
+  "format": "Test",
+  "with_official": 0,
+  "missing": [
+   "AK Markram",
+   "MJ Ackerman",
+   "DG Bedingham",
+   "T Bavuma",
+   "MP Breetzke",
+   "RD Rickelton",
+   "PWA Mulder",
+   "M Jansen",
+   "SR Harmer",
+   "K Rabada",
+   "A Nortje",
+   "G Coetzee",
+   "BM Duckett",
+   "EN Gay",
+   "JM Cox",
+   "JE Root",
+   "HC Brook",
+   "DW Lawrence",
+   "JL Smith",
+   "AAP Atkinson",
+   "OE Robinson",
+   "JC Archer",
+   "JC Tongue"
+  ]
+ },
+ "facts": {
+  "top": [
+   {
+    "id": "264515816130",
+    "kind": "fixture record",
+    "text": "The highest total in South Africa v England matches in Tests (data since 2001) is 637/2 by South Africa (2012).",
+    "sample": "31 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "65d003e03d52",
+    "kind": "fixture record",
+    "text": "The highest individual score in South Africa v England matches in Tests (data since 2001) is 362 off 443 by GC Smith (2003).",
+    "sample": "31 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   }
+  ],
+  "all_count": 2,
+  "dropped": []
+ }
+}

@@ -1,0 +1,880 @@
+{
+ "slug": "2027-01-16-adelaide-strikers-v-perth-scorchers-match-37",
+ "published": false,
+ "status": "provisional",
+ "fixture": {
+  "date": "2027-01-16",
+  "end_date": null,
+  "format": "T20",
+  "gender": "male",
+  "competition": "bbl",
+  "team1": "Adelaide Strikers",
+  "team2": "Perth Scorchers",
+  "venue": "Adelaide Oval",
+  "city": "Adelaide",
+  "series": "BBL|16",
+  "match_no": "Match 37",
+  "status": "provisional",
+  "source_url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season",
+  "notes": null,
+  "slug": "2027-01-16-adelaide-strikers-v-perth-scorchers-match-37"
+ },
+ "dataThrough": "2026-11-02",
+ "scope": "in the BBL",
+ "squads": {
+  "Adelaide Strikers": {
+   "source": "players from the last 2 matches: 13 Jan 2026, 17 Jan 2026",
+   "n": 13
+  },
+  "Perth Scorchers": {
+   "source": "players from the last 2 matches: 20 Jan 2026, 25 Jan 2026",
+   "n": 11
+  }
+ },
+ "h2h": {
+  "matches": 28,
+  "wins": {
+   "Adelaide Strikers": 11,
+   "Perth Scorchers": 17
+  },
+  "other": 0,
+  "since": "2012-01-08",
+  "last5": [
+   {
+    "date": "2026-01-11",
+    "venue": "Adelaide Oval",
+    "result": "Perth Scorchers won by 32 runs"
+   },
+   {
+    "date": "2026-01-04",
+    "venue": "Perth Stadium",
+    "result": "Perth Scorchers won by 33 runs"
+   },
+   {
+    "date": "2025-01-18",
+    "venue": "Perth Stadium",
+    "result": "Perth Scorchers won by 5 wickets"
+   },
+   {
+    "date": "2024-12-31",
+    "venue": "Adelaide Oval",
+    "result": "Perth Scorchers won by 7 wickets"
+   },
+   {
+    "date": "2024-01-20",
+    "venue": "Perth Stadium",
+    "result": "Adelaide Strikers won by 50 runs"
+   }
+  ]
+ },
+ "form": {
+  "Adelaide Strikers": [
+   {
+    "date": "2026-01-17",
+    "opp": "Melbourne Renegades",
+    "res": "W",
+    "result": "Adelaide Strikers won by 8 wickets"
+   },
+   {
+    "date": "2026-01-13",
+    "opp": "Melbourne Stars",
+    "res": "L",
+    "result": "Melbourne Stars won by 6 wickets"
+   },
+   {
+    "date": "2026-01-11",
+    "opp": "Perth Scorchers",
+    "res": "L",
+    "result": "Perth Scorchers won by 32 runs"
+   },
+   {
+    "date": "2026-01-09",
+    "opp": "Hobart Hurricanes",
+    "res": "L",
+    "result": "Hobart Hurricanes won by 37 runs"
+   },
+   {
+    "date": "2026-01-06",
+    "opp": "Sydney Thunder",
+    "res": "W",
+    "result": "Adelaide Strikers won by 6 runs"
+   }
+  ],
+  "Perth Scorchers": [
+   {
+    "date": "2026-01-25",
+    "opp": "Sydney Sixers",
+    "res": "W",
+    "result": "Perth Scorchers won by 6 wickets"
+   },
+   {
+    "date": "2026-01-20",
+    "opp": "Sydney Sixers",
+    "res": "W",
+    "result": "Perth Scorchers won by 48 runs"
+   },
+   {
+    "date": "2026-01-17",
+    "opp": "Melbourne Stars",
+    "res": "W",
+    "result": "Perth Scorchers won by 6 wickets"
+   },
+   {
+    "date": "2026-01-15",
+    "opp": "Melbourne Renegades",
+    "res": "W",
+    "result": "Perth Scorchers won by 50 runs"
+   },
+   {
+    "date": "2026-01-11",
+    "opp": "Adelaide Strikers",
+    "res": "W",
+    "result": "Perth Scorchers won by 32 runs"
+   }
+  ]
+ },
+ "series": {
+  "played": 0
+ },
+ "captains": [
+  {
+   "team": "Adelaide Strikers",
+   "captain": null,
+   "note": "not in captains.csv"
+  },
+  {
+   "team": "Perth Scorchers",
+   "captain": null,
+   "note": "not in captains.csv"
+  }
+ ],
+ "venue": {
+  "matched": true,
+  "names": [
+   "Adelaide Oval"
+  ],
+  "matches": 83,
+  "first": "2011-12-18",
+  "teams": {
+   "Adelaide Strikers": {
+    "played": 81,
+    "won": 45
+   },
+   "Perth Scorchers": {
+    "played": 13,
+    "won": 6
+   }
+  },
+  "highest": {
+   "runs": 251,
+   "wkts": 5,
+   "team": "Adelaide Strikers",
+   "date": "2025-01-11"
+  },
+  "avg_first_innings": 166.7,
+  "n_first_innings": 83,
+  "par_recent": {
+   "avg": 171.0,
+   "n": 33,
+   "years": 5
+  },
+  "results": {
+   "bat_first_won": 46,
+   "chase_won": 36,
+   "n": 82
+  },
+  "toss": {
+   "chose_bat": 42,
+   "chose_field": 41,
+   "toss_winner_won": 44,
+   "n": 82
+  },
+  "highest_chase": {
+   "runs": 230,
+   "team": "Adelaide Strikers"
+  }
+ },
+ "phases": {
+  "labels": {
+   "powerplay": "Overs 1-6",
+   "middle": "7-15",
+   "death": "16-20"
+  },
+  "teams": {
+   "Adelaide Strikers": {
+    "batting": {
+     "death": {
+      "rr": 7.66,
+      "wkts": 25,
+      "balls": 221
+     },
+     "middle": {
+      "rr": 7.78,
+      "wkts": 31,
+      "balls": 516
+     },
+     "powerplay": {
+      "rr": 7.83,
+      "wkts": 19,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 8.81,
+      "wkts": 21,
+      "balls": 239
+     },
+     "middle": {
+      "rr": 7.6,
+      "wkts": 32,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 8.2,
+      "wkts": 18,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   },
+   "Perth Scorchers": {
+    "batting": {
+     "death": {
+      "rr": 9.55,
+      "wkts": 25,
+      "balls": 262
+     },
+     "middle": {
+      "rr": 8.93,
+      "wkts": 26,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 8.42,
+      "wkts": 14,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 7.9,
+      "wkts": 28,
+      "balls": 231
+     },
+     "middle": {
+      "rr": 7.54,
+      "wkts": 40,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 7.83,
+      "wkts": 18,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   }
+  }
+ },
+ "paceSpin": {
+  "Adelaide Strikers": {
+   "matches": 10,
+   "pace": {
+    "runs": 331,
+    "balls": 257,
+    "outs": 20,
+    "sr": 128.79,
+    "avg": 16.55
+   },
+   "spin": {
+    "runs": 72,
+    "balls": 66,
+    "outs": 2,
+    "sr": 109.09,
+    "avg": 36.0
+   },
+   "unknown": {
+    "runs": 936,
+    "balls": 778,
+    "outs": 50,
+    "sr": 120.31,
+    "avg": 18.72
+   }
+  },
+  "Perth Scorchers": {
+   "matches": 10,
+   "pace": {
+    "runs": 496,
+    "balls": 339,
+    "outs": 13,
+    "sr": 146.31,
+    "avg": 38.15
+   },
+   "spin": {
+    "runs": 84,
+    "balls": 60,
+    "outs": 2,
+    "sr": 140.0,
+    "avg": 42.0
+   },
+   "unknown": {
+    "runs": 1070,
+    "balls": 764,
+    "outs": 46,
+    "sr": 140.05,
+    "avg": 23.26
+   }
+  }
+ },
+ "matchups": [
+  {
+   "batter": "CA Lynn",
+   "bowler": "JA Richardson",
+   "team": "Brisbane Heat",
+   "balls": 63,
+   "runs": 97,
+   "outs": 1,
+   "sr": 153.97
+  },
+  {
+   "batter": "MW Short",
+   "bowler": "JA Richardson",
+   "team": "Adelaide Strikers",
+   "balls": 49,
+   "runs": 67,
+   "outs": 2,
+   "sr": 136.73
+  },
+  {
+   "batter": "AT Carey",
+   "bowler": "JA Richardson",
+   "team": "Adelaide Strikers",
+   "balls": 45,
+   "runs": 58,
+   "outs": 3,
+   "sr": 128.89
+  },
+  {
+   "batter": "JP Inglis",
+   "bowler": "CJ Boyce",
+   "team": "Perth Scorchers",
+   "balls": 39,
+   "runs": 64,
+   "outs": 1,
+   "sr": 164.1
+  },
+  {
+   "batter": "AJ Turner",
+   "bowler": "CJ Boyce",
+   "team": "Perth Scorchers",
+   "balls": 35,
+   "runs": 69,
+   "outs": 0,
+   "sr": 197.14
+  },
+  {
+   "batter": "AM Hardie",
+   "bowler": "CJ Boyce",
+   "team": "Perth Scorchers",
+   "balls": 32,
+   "runs": 42,
+   "outs": 1,
+   "sr": 131.25
+  }
+ ],
+ "players": {
+  "Adelaide Strikers": [
+   {
+    "player": "CA Lynn",
+    "official": null,
+    "data_since": "2011",
+    "matches": 133,
+    "runs": 4088,
+    "balls": 2735,
+    "outs": 116,
+    "sr": 149.47,
+    "wkts": 3,
+    "balls_bowled": 48,
+    "econ": 6.5,
+    "last10": {
+     "inns": 10,
+     "runs": 178,
+     "balls": 132
+    }
+   },
+   {
+    "player": "MW Short",
+    "official": null,
+    "data_since": "2014",
+    "matches": 93,
+    "runs": 2466,
+    "balls": 1738,
+    "outs": 85,
+    "sr": 141.89,
+    "wkts": 38,
+    "balls_bowled": 984,
+    "econ": 7.64,
+    "last10": {
+     "inns": 10,
+     "runs": 280,
+     "balls": 211
+    }
+   },
+   {
+    "player": "CJ Boyce",
+    "official": null,
+    "data_since": "2012",
+    "matches": 104,
+    "runs": 370,
+    "balls": 315,
+    "outs": 32,
+    "sr": 117.46,
+    "wkts": 111,
+    "balls_bowled": 2199,
+    "econ": 7.54,
+    "last10": {
+     "inns": 10,
+     "runs": 94,
+     "balls": 83
+    }
+   },
+   {
+    "player": "AT Carey",
+    "official": null,
+    "data_since": "2017",
+    "matches": 62,
+    "runs": 1986,
+    "balls": 1514,
+    "outs": 59,
+    "sr": 131.18,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 305,
+     "balls": 202
+    }
+   },
+   {
+    "player": "L Pope",
+    "official": null,
+    "data_since": "2018",
+    "matches": 50,
+    "runs": 14,
+    "balls": 37,
+    "outs": 7,
+    "sr": 37.84,
+    "wkts": 62,
+    "balls_bowled": 984,
+    "econ": 8.38,
+    "last10": {
+     "inns": 10,
+     "runs": 14,
+     "balls": 37
+    }
+   },
+   {
+    "player": "J Overton",
+    "official": null,
+    "data_since": "2023",
+    "matches": 28,
+    "runs": 366,
+    "balls": 262,
+    "outs": 12,
+    "sr": 139.69,
+    "wkts": 39,
+    "balls_bowled": 576,
+    "econ": 8.36,
+    "last10": {
+     "inns": 10,
+     "runs": 125,
+     "balls": 97
+    }
+   },
+   {
+    "player": "HTRY Thornton",
+    "official": null,
+    "data_since": "2017",
+    "matches": 35,
+    "runs": 56,
+    "balls": 61,
+    "outs": 4,
+    "sr": 91.8,
+    "wkts": 51,
+    "balls_bowled": 712,
+    "econ": 8.68,
+    "last10": {
+     "inns": 9,
+     "runs": 56,
+     "balls": 61
+    }
+   },
+   {
+    "player": "JJS Sangha",
+    "official": null,
+    "data_since": "2018",
+    "matches": 38,
+    "runs": 882,
+    "balls": 743,
+    "outs": 32,
+    "sr": 118.71,
+    "wkts": 5,
+    "balls_bowled": 89,
+    "econ": 8.7,
+    "last10": {
+     "inns": 10,
+     "runs": 187,
+     "balls": 155
+    }
+   },
+   {
+    "player": "L Scott",
+    "official": null,
+    "data_since": "2020",
+    "matches": 18,
+    "runs": 410,
+    "balls": 300,
+    "outs": 11,
+    "sr": 136.67,
+    "wkts": 7,
+    "balls_bowled": 139,
+    "econ": 9.54,
+    "last10": {
+     "inns": 10,
+     "runs": 310,
+     "balls": 223
+    }
+   },
+   {
+    "player": "Hasan Ali",
+    "official": null,
+    "data_since": "2025",
+    "matches": 8,
+    "runs": 26,
+    "balls": 19,
+    "outs": 2,
+    "sr": 136.84,
+    "wkts": 9,
+    "balls_bowled": 174,
+    "econ": 8.0,
+    "last10": {
+     "inns": 6,
+     "runs": 26,
+     "balls": 19
+    }
+   },
+   {
+    "player": "T Shamsi",
+    "official": null,
+    "data_since": "2026",
+    "matches": 4,
+    "runs": 16,
+    "balls": 31,
+    "outs": 0,
+    "sr": 51.61,
+    "wkts": 8,
+    "balls_bowled": 89,
+    "econ": 5.66,
+    "last10": {
+     "inns": 3,
+     "runs": 16,
+     "balls": 31
+    }
+   },
+   {
+    "player": "J Wadia",
+    "official": null,
+    "data_since": "2025",
+    "matches": 7,
+    "runs": 52,
+    "balls": 38,
+    "outs": 6,
+    "sr": 136.84,
+    "wkts": 2,
+    "balls_bowled": 72,
+    "econ": 7.58,
+    "last10": {
+     "inns": 6,
+     "runs": 52,
+     "balls": 38
+    }
+   },
+   {
+    "player": "HJ Manenti",
+    "official": null,
+    "data_since": "2025",
+    "matches": 8,
+    "runs": 58,
+    "balls": 61,
+    "outs": 7,
+    "sr": 95.08,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 8,
+     "runs": 58,
+     "balls": 61
+    }
+   }
+  ],
+  "Perth Scorchers": [
+   {
+    "player": "JA Richardson",
+    "official": null,
+    "data_since": "2016",
+    "matches": 80,
+    "runs": 316,
+    "balls": 258,
+    "outs": 20,
+    "sr": 122.48,
+    "wkts": 113,
+    "balls_bowled": 1783,
+    "econ": 7.88,
+    "last10": {
+     "inns": 10,
+     "runs": 73,
+     "balls": 77
+    }
+   },
+   {
+    "player": "AJ Turner",
+    "official": null,
+    "data_since": "2013",
+    "matches": 130,
+    "runs": 2485,
+    "balls": 1681,
+    "outs": 88,
+    "sr": 147.83,
+    "wkts": 18,
+    "balls_bowled": 348,
+    "econ": 7.45,
+    "last10": {
+     "inns": 10,
+     "runs": 215,
+     "balls": 119
+    }
+   },
+   {
+    "player": "MR Marsh",
+    "official": null,
+    "data_since": "2011",
+    "matches": 81,
+    "runs": 2187,
+    "balls": 1614,
+    "outs": 61,
+    "sr": 135.5,
+    "wkts": 25,
+    "balls_bowled": 627,
+    "econ": 8.9,
+    "last10": {
+     "inns": 10,
+     "runs": 357,
+     "balls": 260
+    }
+   },
+   {
+    "player": "AM Hardie",
+    "official": null,
+    "data_since": "2019",
+    "matches": 72,
+    "runs": 1499,
+    "balls": 1123,
+    "outs": 50,
+    "sr": 133.48,
+    "wkts": 38,
+    "balls_bowled": 715,
+    "econ": 8.37,
+    "last10": {
+     "inns": 10,
+     "runs": 303,
+     "balls": 213
+    }
+   },
+   {
+    "player": "JP Inglis",
+    "official": null,
+    "data_since": "2017",
+    "matches": 77,
+    "runs": 1887,
+    "balls": 1356,
+    "outs": 65,
+    "sr": 139.16,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 175,
+     "balls": 148
+    }
+   },
+   {
+    "player": "C Connolly",
+    "official": null,
+    "data_since": "2023",
+    "matches": 36,
+    "runs": 786,
+    "balls": 572,
+    "outs": 26,
+    "sr": 137.41,
+    "wkts": 27,
+    "balls_bowled": 432,
+    "econ": 6.85,
+    "last10": {
+     "inns": 10,
+     "runs": 73,
+     "balls": 82
+    }
+   },
+   {
+    "player": "DA Payne",
+    "official": null,
+    "data_since": "2023",
+    "matches": 22,
+    "runs": 41,
+    "balls": 24,
+    "outs": 3,
+    "sr": 170.83,
+    "wkts": 33,
+    "balls_bowled": 472,
+    "econ": 7.96,
+    "last10": {
+     "inns": 6,
+     "runs": 41,
+     "balls": 24
+    }
+   },
+   {
+    "player": "LJ Evans",
+    "official": null,
+    "data_since": "2021",
+    "matches": 33,
+    "runs": 850,
+    "balls": 542,
+    "outs": 26,
+    "sr": 156.83,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 125,
+     "balls": 81
+    }
+   },
+   {
+    "player": "FH Allen",
+    "official": null,
+    "data_since": "2024",
+    "matches": 21,
+    "runs": 647,
+    "balls": 351,
+    "outs": 21,
+    "sr": 184.33,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 450,
+     "balls": 245
+    }
+   },
+   {
+    "player": "BL Couch",
+    "official": null,
+    "data_since": "2021",
+    "matches": 26,
+    "runs": 29,
+    "balls": 39,
+    "outs": 3,
+    "sr": 74.36,
+    "wkts": 24,
+    "balls_bowled": 441,
+    "econ": 9.02,
+    "last10": {
+     "inns": 10,
+     "runs": 29,
+     "balls": 39
+    }
+   },
+   {
+    "player": "M Beardman",
+    "official": null,
+    "data_since": "2025",
+    "matches": 13,
+    "runs": 2,
+    "balls": 6,
+    "outs": 1,
+    "sr": 33.33,
+    "wkts": 16,
+    "balls_bowled": 246,
+    "econ": 7.98,
+    "last10": {
+     "inns": 1,
+     "runs": 2,
+     "balls": 6
+    }
+   }
+  ]
+ },
+ "milestones": [],
+ "officialCoverage": {
+  "format": null,
+  "note": "no official career totals for league matches; no milestones"
+ },
+ "facts": {
+  "top": [
+   {
+    "id": "2bf554cc17b6",
+    "kind": "player at venue",
+    "text": "MR Marsh averages 81.67 at Adelaide Oval (6 innings), against 35.85 in all matches in the data since 2011 (80 innings).",
+    "sample": "6 innings here",
+    "score": 1.78,
+    "scope": "in Cricsheet data",
+    "to_verify": false
+   },
+   {
+    "id": "26c40d686c8d",
+    "kind": "team streak",
+    "text": "Perth Scorchers have won their last 5 matches in the BBL (data since 2011).",
+    "sample": "175 matches",
+    "score": 1.51,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "f230f9865406",
+    "kind": "player at venue",
+    "text": "JP Inglis averages 46.67 at Adelaide Oval (8 innings), against 29.03 in all matches in the data since 2017 (77 innings).",
+    "sample": "8 innings here",
+    "score": 1.11,
+    "scope": "in Cricsheet data",
+    "to_verify": false
+   },
+   {
+    "id": "6c6bfbf9360f",
+    "kind": "fixture record",
+    "text": "The highest total in Adelaide Strikers v Perth Scorchers matches in the BBL (data since 2011) is 232/4 by Perth Scorchers (2026).",
+    "sample": "28 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "e0444d034328",
+    "kind": "fixture record",
+    "text": "The highest individual score in Adelaide Strikers v Perth Scorchers matches in the BBL (data since 2011) is 114 off 73 by C Munro (2021).",
+    "sample": "28 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   }
+  ],
+  "all_count": 6,
+  "dropped": []
+ }
+}

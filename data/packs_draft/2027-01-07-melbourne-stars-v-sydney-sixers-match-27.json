@@ -1,0 +1,925 @@
+{
+ "slug": "2027-01-07-melbourne-stars-v-sydney-sixers-match-27",
+ "published": false,
+ "status": "provisional",
+ "fixture": {
+  "date": "2027-01-07",
+  "end_date": null,
+  "format": "T20",
+  "gender": "male",
+  "competition": "bbl",
+  "team1": "Melbourne Stars",
+  "team2": "Sydney Sixers",
+  "venue": "Melbourne Cricket Ground",
+  "city": "Melbourne",
+  "series": "BBL|16",
+  "match_no": "Match 27",
+  "status": "provisional",
+  "source_url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season",
+  "notes": null,
+  "slug": "2027-01-07-melbourne-stars-v-sydney-sixers-match-27"
+ },
+ "dataThrough": "2026-11-02",
+ "scope": "in the BBL",
+ "squads": {
+  "Melbourne Stars": {
+   "source": "players from the last 2 matches: 17 Jan 2026, 21 Jan 2026",
+   "n": 11
+  },
+  "Sydney Sixers": {
+   "source": "players from the last 2 matches: 23 Jan 2026, 25 Jan 2026",
+   "n": 11
+  }
+ },
+ "h2h": {
+  "matches": 25,
+  "wins": {
+   "Melbourne Stars": 9,
+   "Sydney Sixers": 16
+  },
+  "other": 0,
+  "since": "2011-12-27",
+  "last5": [
+   {
+    "date": "2026-01-08",
+    "venue": "Melbourne Cricket Ground",
+    "result": "Sydney Sixers won by 6 wickets"
+   },
+   {
+    "date": "2025-12-26",
+    "venue": "Sydney Cricket Ground",
+    "result": "Melbourne Stars won by 7 wickets"
+   },
+   {
+    "date": "2025-01-09",
+    "venue": "Melbourne Cricket Ground",
+    "result": "Melbourne Stars won by 16 runs"
+   },
+   {
+    "date": "2024-12-26",
+    "venue": "Sydney Cricket Ground",
+    "result": "Sydney Sixers won by 8 wickets"
+   },
+   {
+    "date": "2024-01-06",
+    "venue": "Melbourne Cricket Ground",
+    "result": "Sydney Sixers won by 7 wickets"
+   }
+  ]
+ },
+ "form": {
+  "Melbourne Stars": [
+   {
+    "date": "2026-01-21",
+    "opp": "Hobart Hurricanes",
+    "res": "L",
+    "result": "Hobart Hurricanes won by 3 runs"
+   },
+   {
+    "date": "2026-01-17",
+    "opp": "Perth Scorchers",
+    "res": "L",
+    "result": "Perth Scorchers won by 6 wickets"
+   },
+   {
+    "date": "2026-01-13",
+    "opp": "Adelaide Strikers",
+    "res": "W",
+    "result": "Melbourne Stars won by 6 wickets"
+   },
+   {
+    "date": "2026-01-10",
+    "opp": "Melbourne Renegades",
+    "res": "W",
+    "result": "Melbourne Stars won by 8 wickets"
+   },
+   {
+    "date": "2026-01-08",
+    "opp": "Sydney Sixers",
+    "res": "L",
+    "result": "Sydney Sixers won by 6 wickets"
+   }
+  ],
+  "Sydney Sixers": [
+   {
+    "date": "2026-01-25",
+    "opp": "Perth Scorchers",
+    "res": "L",
+    "result": "Perth Scorchers won by 6 wickets"
+   },
+   {
+    "date": "2026-01-23",
+    "opp": "Hobart Hurricanes",
+    "res": "W",
+    "result": "Sydney Sixers won by 57 runs"
+   },
+   {
+    "date": "2026-01-20",
+    "opp": "Perth Scorchers",
+    "res": "L",
+    "result": "Perth Scorchers won by 48 runs"
+   },
+   {
+    "date": "2026-01-18",
+    "opp": "Brisbane Heat",
+    "res": "W",
+    "result": "Sydney Sixers won by 5 wickets"
+   },
+   {
+    "date": "2026-01-16",
+    "opp": "Sydney Thunder",
+    "res": "W",
+    "result": "Sydney Sixers won by 5 wickets"
+   }
+  ]
+ },
+ "series": {
+  "played": 0
+ },
+ "captains": [
+  {
+   "team": "Melbourne Stars",
+   "captain": null,
+   "note": "not in captains.csv"
+  },
+  {
+   "team": "Sydney Sixers",
+   "captain": null,
+   "note": "not in captains.csv"
+  }
+ ],
+ "venue": {
+  "matched": true,
+  "names": [
+   "Melbourne Cricket Ground"
+  ],
+  "matches": 75,
+  "first": "2011-12-17",
+  "teams": {
+   "Melbourne Stars": {
+    "played": 69,
+    "won": 37
+   },
+   "Sydney Sixers": {
+    "played": 13,
+    "won": 8
+   }
+  },
+  "highest": {
+   "runs": 273,
+   "wkts": 2,
+   "team": "Melbourne Stars",
+   "date": "2022-01-19"
+  },
+  "avg_first_innings": 156.8,
+  "n_first_innings": 75,
+  "par_recent": {
+   "avg": 159.0,
+   "n": 34,
+   "years": 5
+  },
+  "results": {
+   "bat_first_won": 29,
+   "chase_won": 45,
+   "n": 74
+  },
+  "toss": {
+   "chose_bat": 19,
+   "chose_field": 56,
+   "toss_winner_won": 42,
+   "n": 74
+  },
+  "highest_chase": {
+   "runs": 186,
+   "team": "Melbourne Stars"
+  }
+ },
+ "phases": {
+  "labels": {
+   "powerplay": "Overs 1-6",
+   "middle": "7-15",
+   "death": "16-20"
+  },
+  "teams": {
+   "Melbourne Stars": {
+    "batting": {
+     "death": {
+      "rr": 9.46,
+      "wkts": 17,
+      "balls": 149
+     },
+     "middle": {
+      "rr": 7.84,
+      "wkts": 23,
+      "balls": 486
+     },
+     "powerplay": {
+      "rr": 8.85,
+      "wkts": 13,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 9.16,
+      "wkts": 26,
+      "balls": 228
+     },
+     "middle": {
+      "rr": 7.44,
+      "wkts": 24,
+      "balls": 510
+     },
+     "powerplay": {
+      "rr": 7.48,
+      "wkts": 20,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   },
+   "Sydney Sixers": {
+    "batting": {
+     "death": {
+      "rr": 9.97,
+      "wkts": 19,
+      "balls": 186
+     },
+     "middle": {
+      "rr": 7.93,
+      "wkts": 31,
+      "balls": 486
+     },
+     "powerplay": {
+      "rr": 7.41,
+      "wkts": 13,
+      "balls": 354
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 8.39,
+      "wkts": 26,
+      "balls": 223
+     },
+     "middle": {
+      "rr": 7.2,
+      "wkts": 29,
+      "balls": 486
+     },
+     "powerplay": {
+      "rr": 8.09,
+      "wkts": 14,
+      "balls": 324
+     }
+    },
+    "matches": 10
+   }
+  }
+ },
+ "paceSpin": {
+  "Melbourne Stars": {
+   "matches": 10,
+   "pace": {
+    "runs": 320,
+    "balls": 236,
+    "outs": 16,
+    "sr": 135.59,
+    "avg": 20.0
+   },
+   "spin": {
+    "runs": 41,
+    "balls": 31,
+    "outs": 2,
+    "sr": 132.26,
+    "avg": 20.5
+   },
+   "unknown": {
+    "runs": 990,
+    "balls": 732,
+    "outs": 32,
+    "sr": 135.25,
+    "avg": 30.94
+   }
+  },
+  "Sydney Sixers": {
+   "matches": 10,
+   "pace": {
+    "runs": 299,
+    "balls": 263,
+    "outs": 21,
+    "sr": 113.69,
+    "avg": 14.24
+   },
+   "spin": {
+    "runs": 52,
+    "balls": 48,
+    "outs": 2,
+    "sr": 108.33,
+    "avg": 26.0
+   },
+   "unknown": {
+    "runs": 969,
+    "balls": 719,
+    "outs": 36,
+    "sr": 134.77,
+    "avg": 26.92
+   }
+  }
+ },
+ "matchups": [
+  {
+   "batter": "GJ Maxwell",
+   "bowler": "BJ Dwarshuis",
+   "team": "Melbourne Stars",
+   "balls": 80,
+   "runs": 162,
+   "outs": 4,
+   "sr": 202.5
+  },
+  {
+   "batter": "MC Henriques",
+   "bowler": "MJ Swepson",
+   "team": "Sydney Sixers",
+   "balls": 70,
+   "runs": 88,
+   "outs": 0,
+   "sr": 125.71
+  },
+  {
+   "batter": "GJ Maxwell",
+   "bowler": "SA Abbott",
+   "team": "Melbourne Renegades",
+   "balls": 62,
+   "runs": 103,
+   "outs": 4,
+   "sr": 166.13
+  },
+  {
+   "batter": "MP Stoinis",
+   "bowler": "BJ Dwarshuis",
+   "team": "Melbourne Stars",
+   "balls": 53,
+   "runs": 74,
+   "outs": 5,
+   "sr": 139.62
+  },
+  {
+   "batter": "DP Hughes",
+   "bowler": "GJ Maxwell",
+   "team": "Sydney Thunder",
+   "balls": 50,
+   "runs": 68,
+   "outs": 3,
+   "sr": 136.0
+  },
+  {
+   "batter": "JR Philippe",
+   "bowler": "PM Siddle",
+   "team": "Sydney Sixers",
+   "balls": 46,
+   "runs": 48,
+   "outs": 0,
+   "sr": 104.35
+  },
+  {
+   "batter": "HWR Cartwright",
+   "bowler": "SA Abbott",
+   "team": "Perth Scorchers",
+   "balls": 43,
+   "runs": 63,
+   "outs": 1,
+   "sr": 146.51
+  },
+  {
+   "batter": "MC Henriques",
+   "bowler": "PM Siddle",
+   "team": "Sydney Sixers",
+   "balls": 42,
+   "runs": 41,
+   "outs": 3,
+   "sr": 97.62
+  },
+  {
+   "batter": "DP Hughes",
+   "bowler": "MJ Swepson",
+   "team": "Sydney Sixers",
+   "balls": 42,
+   "runs": 43,
+   "outs": 1,
+   "sr": 102.38
+  },
+  {
+   "batter": "MC Henriques",
+   "bowler": "GJ Maxwell",
+   "team": "Sydney Sixers",
+   "balls": 40,
+   "runs": 59,
+   "outs": 2,
+   "sr": 147.5
+  },
+  {
+   "batter": "HWR Cartwright",
+   "bowler": "BJ Dwarshuis",
+   "team": "Perth Scorchers",
+   "balls": 39,
+   "runs": 48,
+   "outs": 3,
+   "sr": 123.08
+  },
+  {
+   "batter": "JR Philippe",
+   "bowler": "MJ Swepson",
+   "team": "Sydney Sixers",
+   "balls": 35,
+   "runs": 65,
+   "outs": 0,
+   "sr": 185.71
+  },
+  {
+   "batter": "DP Hughes",
+   "bowler": "PM Siddle",
+   "team": "Sydney Thunder",
+   "balls": 34,
+   "runs": 46,
+   "outs": 0,
+   "sr": 135.29
+  },
+  {
+   "batter": "SB Harper",
+   "bowler": "BJ Dwarshuis",
+   "team": "Melbourne Stars",
+   "balls": 30,
+   "runs": 63,
+   "outs": 3,
+   "sr": 210.0
+  },
+  {
+   "batter": "SB Harper",
+   "bowler": "BAD Manenti",
+   "team": "Melbourne Renegades",
+   "balls": 30,
+   "runs": 47,
+   "outs": 2,
+   "sr": 156.67
+  }
+ ],
+ "players": {
+  "Melbourne Stars": [
+   {
+    "player": "MP Stoinis",
+    "official": null,
+    "data_since": "2012",
+    "matches": 119,
+    "runs": 3218,
+    "balls": 2402,
+    "outs": 94,
+    "sr": 133.97,
+    "wkts": 58,
+    "balls_bowled": 992,
+    "econ": 8.48,
+    "last10": {
+     "inns": 10,
+     "runs": 320,
+     "balls": 244
+    }
+   },
+   {
+    "player": "GJ Maxwell",
+    "official": null,
+    "data_since": "2011",
+    "matches": 124,
+    "runs": 3196,
+    "balls": 2058,
+    "outs": 93,
+    "sr": 155.3,
+    "wkts": 45,
+    "balls_bowled": 1205,
+    "econ": 7.7,
+    "last10": {
+     "inns": 10,
+     "runs": 180,
+     "balls": 116
+    }
+   },
+   {
+    "player": "PM Siddle",
+    "official": null,
+    "data_since": "2014",
+    "matches": 104,
+    "runs": 80,
+    "balls": 92,
+    "outs": 11,
+    "sr": 86.96,
+    "wkts": 127,
+    "balls_bowled": 2124,
+    "econ": 7.56,
+    "last10": {
+     "inns": 10,
+     "runs": 42,
+     "balls": 34
+    }
+   },
+   {
+    "player": "TK Curran",
+    "official": null,
+    "data_since": "2018",
+    "matches": 51,
+    "runs": 501,
+    "balls": 345,
+    "outs": 25,
+    "sr": 145.22,
+    "wkts": 72,
+    "balls_bowled": 1076,
+    "econ": 8.28,
+    "last10": {
+     "inns": 10,
+     "runs": 105,
+     "balls": 76
+    }
+   },
+   {
+    "player": "HWR Cartwright",
+    "official": null,
+    "data_since": "2012",
+    "matches": 104,
+    "runs": 2037,
+    "balls": 1631,
+    "outs": 73,
+    "sr": 124.89,
+    "wkts": 4,
+    "balls_bowled": 80,
+    "econ": 12.68,
+    "last10": {
+     "inns": 10,
+     "runs": 127,
+     "balls": 94
+    }
+   },
+   {
+    "player": "MJ Swepson",
+    "official": null,
+    "data_since": "2016",
+    "matches": 95,
+    "runs": 106,
+    "balls": 101,
+    "outs": 22,
+    "sr": 104.95,
+    "wkts": 80,
+    "balls_bowled": 1958,
+    "econ": 7.62,
+    "last10": {
+     "inns": 10,
+     "runs": 52,
+     "balls": 37
+    }
+   },
+   {
+    "player": "SB Harper",
+    "official": null,
+    "data_since": "2017",
+    "matches": 97,
+    "runs": 2004,
+    "balls": 1491,
+    "outs": 90,
+    "sr": 134.41,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 381,
+     "balls": 245
+    }
+   },
+   {
+    "player": "Haris Rauf",
+    "official": null,
+    "data_since": "2019",
+    "matches": 33,
+    "runs": 21,
+    "balls": 29,
+    "outs": 5,
+    "sr": 72.41,
+    "wkts": 56,
+    "balls_bowled": 699,
+    "econ": 7.92,
+    "last10": {
+     "inns": 7,
+     "runs": 21,
+     "balls": 29
+    }
+   },
+   {
+    "player": "JM Clarke",
+    "official": null,
+    "data_since": "2020",
+    "matches": 43,
+    "runs": 1121,
+    "balls": 833,
+    "outs": 41,
+    "sr": 134.57,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 226,
+     "balls": 180
+    }
+   },
+   {
+    "player": "TF Rogers",
+    "official": null,
+    "data_since": "2022",
+    "matches": 42,
+    "runs": 767,
+    "balls": 631,
+    "outs": 39,
+    "sr": 121.55,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 188,
+     "balls": 154
+    }
+   },
+   {
+    "player": "C Kellaway",
+    "official": null,
+    "data_since": "2022",
+    "matches": 18,
+    "runs": 255,
+    "balls": 207,
+    "outs": 14,
+    "sr": 123.19,
+    "wkts": 0,
+    "balls_bowled": 24,
+    "econ": 9.0,
+    "last10": {
+     "inns": 10,
+     "runs": 185,
+     "balls": 152
+    }
+   }
+  ],
+  "Sydney Sixers": [
+   {
+    "player": "SA Abbott",
+    "official": null,
+    "data_since": "2011",
+    "matches": 129,
+    "runs": 610,
+    "balls": 534,
+    "outs": 54,
+    "sr": 114.23,
+    "wkts": 185,
+    "balls_bowled": 2667,
+    "econ": 8.36,
+    "last10": {
+     "inns": 10,
+     "runs": 47,
+     "balls": 45
+    }
+   },
+   {
+    "player": "BJ Dwarshuis",
+    "official": null,
+    "data_since": "2014",
+    "matches": 126,
+    "runs": 642,
+    "balls": 454,
+    "outs": 40,
+    "sr": 141.41,
+    "wkts": 164,
+    "balls_bowled": 2690,
+    "econ": 8.1,
+    "last10": {
+     "inns": 10,
+     "runs": 86,
+     "balls": 67
+    }
+   },
+   {
+    "player": "MC Henriques",
+    "official": null,
+    "data_since": "2011",
+    "matches": 144,
+    "runs": 3322,
+    "balls": 2580,
+    "outs": 118,
+    "sr": 128.76,
+    "wkts": 21,
+    "balls_bowled": 560,
+    "econ": 8.03,
+    "last10": {
+     "inns": 10,
+     "runs": 156,
+     "balls": 135
+    }
+   },
+   {
+    "player": "JR Philippe",
+    "official": null,
+    "data_since": "2017",
+    "matches": 110,
+    "runs": 2745,
+    "balls": 2002,
+    "outs": 100,
+    "sr": 137.11,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 218,
+     "balls": 167
+    }
+   },
+   {
+    "player": "DP Hughes",
+    "official": null,
+    "data_since": "2012",
+    "matches": 105,
+    "runs": 2493,
+    "balls": 2038,
+    "outs": 91,
+    "sr": 122.33,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 204,
+     "balls": 164
+    }
+   },
+   {
+    "player": "J Edwards",
+    "official": null,
+    "data_since": "2018",
+    "matches": 57,
+    "runs": 696,
+    "balls": 579,
+    "outs": 45,
+    "sr": 120.21,
+    "wkts": 38,
+    "balls_bowled": 662,
+    "econ": 7.93,
+    "last10": {
+     "inns": 10,
+     "runs": 133,
+     "balls": 79
+    }
+   },
+   {
+    "player": "SPD Smith",
+    "official": null,
+    "data_since": "2011",
+    "matches": 38,
+    "runs": 1485,
+    "balls": 979,
+    "outs": 31,
+    "sr": 151.69,
+    "wkts": 6,
+    "balls_bowled": 108,
+    "econ": 8.06,
+    "last10": {
+     "inns": 10,
+     "runs": 533,
+     "balls": 316
+    }
+   },
+   {
+    "player": "MA Starc",
+    "official": null,
+    "data_since": "2011",
+    "matches": 15,
+    "runs": 15,
+    "balls": 17,
+    "outs": 1,
+    "sr": 88.24,
+    "wkts": 30,
+    "balls_bowled": 345,
+    "econ": 7.95,
+    "last10": {
+     "inns": 7,
+     "runs": 15,
+     "balls": 17
+    }
+   },
+   {
+    "player": "BAD Manenti",
+    "official": null,
+    "data_since": "2018",
+    "matches": 40,
+    "runs": 120,
+    "balls": 127,
+    "outs": 13,
+    "sr": 94.49,
+    "wkts": 22,
+    "balls_bowled": 597,
+    "econ": 7.32,
+    "last10": {
+     "inns": 10,
+     "runs": 80,
+     "balls": 77
+    }
+   },
+   {
+    "player": "JA Davies",
+    "official": null,
+    "data_since": "2023",
+    "matches": 21,
+    "runs": 189,
+    "balls": 121,
+    "outs": 11,
+    "sr": 156.2,
+    "wkts": 15,
+    "balls_bowled": 270,
+    "econ": 6.98,
+    "last10": {
+     "inns": 10,
+     "runs": 162,
+     "balls": 101
+    }
+   },
+   {
+    "player": "L Shaw",
+    "official": null,
+    "data_since": "2024",
+    "matches": 11,
+    "runs": 196,
+    "balls": 136,
+    "outs": 8,
+    "sr": 144.12,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 188,
+     "balls": 129
+    }
+   }
+  ]
+ },
+ "milestones": [],
+ "officialCoverage": {
+  "format": null,
+  "note": "no official career totals for league matches; no milestones"
+ },
+ "facts": {
+  "top": [
+   {
+    "id": "143dc9cec79f",
+    "kind": "six drought",
+    "text": "BAD Manenti has bowled 138 balls in a row without conceding a six in the BBL (data since 2011).",
+    "sample": "597 balls bowled",
+    "score": 2.8,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "4f12849bde74",
+    "kind": "never out",
+    "text": "MJ Swepson has never dismissed MC Henriques in the BBL (data since 2011): 88 runs off 70 balls.",
+    "sample": "70 balls",
+    "score": 1.6,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "386e0db2d4b1",
+    "kind": "never out",
+    "text": "PM Siddle has never dismissed JR Philippe in the BBL (data since 2011): 48 runs off 46 balls.",
+    "sample": "46 balls",
+    "score": 1.05,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "b7c7ee3ae188",
+    "kind": "fixture record",
+    "text": "The highest total in Melbourne Stars v Sydney Sixers matches in the BBL (data since 2011) is 219/1 by Melbourne Stars (2020).",
+    "sample": "25 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "1514708ca52a",
+    "kind": "fixture record",
+    "text": "The highest individual score in Melbourne Stars v Sydney Sixers matches in the BBL (data since 2011) is 147 off 79 by MP Stoinis (2020).",
+    "sample": "25 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   }
+  ],
+  "all_count": 6,
+  "dropped": []
+ }
+}

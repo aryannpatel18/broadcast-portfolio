@@ -2,7 +2,7 @@
 import numpy as np
 import pandas as pd
 
-from .data import (bowler_types, captains, gaps, info_players, overs, player_names, result_text, rnd,
+from .data import (bowler_types, captains, gaps, info_players, official_now, overs, player_names, result_text, rnd,
                    run_length, team_matches)
 
 PHASES = {"T20": ["powerplay", "middle", "death"], "ODI": ["powerplay", "middle", "death"]}
@@ -194,7 +194,10 @@ def players(fx, d, sq):
             dis = d[(d.player_dismissed == nm.get(pid)) & d.match_id.isin(mids)]
             last = b.drop_duplicates("match_id").match_id.tail(10)
             lb = b[b.match_id.isin(last)]
-            rows.append({"player": nm.get(pid, pid), "matches": len(mids), "runs": int(b.batter_runs.sum()), "balls": int(b.ball_faced.sum()),
+            first = d[d.match_id.isin(mids)].date.min() if mids else None
+            rows.append({"player": nm.get(pid, pid), "official": official_now(fx.competition, pid, d),
+                         "data_since": f"{first:%Y}" if first is not None and pd.notna(first) else None,
+                         "matches": len(mids), "runs": int(b.batter_runs.sum()), "balls": int(b.ball_faced.sum()),
                          "outs": int(len(dis)), "sr": rnd(100 * b.batter_runs.sum() / b.ball_faced.sum()) if b.ball_faced.sum() else None,
                          "wkts": int(w.is_bowler_wicket.sum()), "balls_bowled": int(w.is_legal.sum()),
                          "econ": rnd(6 * w.bowler_runs.sum() / w.is_legal.sum()) if w.is_legal.sum() else None,
@@ -204,17 +207,35 @@ def players(fx, d, sq):
 
 
 def milestones(fx, d, sq):
+    """ONLY from official career totals (data/career_totals.csv), never from Cricsheet totals, which miss
+    older matches. Official total at its as-of date + matches in the data after that date."""
     step_r, within_r, step_w, within_w = MILESTONE.get(fx.format, MILESTONE["T20"])
     nm = player_names()
     out = []
     for t, ids in sq.items():
         for pid in ids:
-            runs = int(d.loc[d.batter_id == pid, "batter_runs"].sum())
-            wk = int(d.loc[d.bowler_id == pid, "is_bowler_wicket"].sum())
-            nr = (runs // step_r + 1) * step_r
-            if runs >= step_r // 2 and nr - runs <= within_r:
-                out.append({"team": t, "player": nm[pid], "what": f"{nr:,} runs", "now": runs, "needs": nr - runs})
-            nw = (wk // step_w + 1) * step_w
-            if wk >= step_w and nw - wk <= within_w:
-                out.append({"team": t, "player": nm[pid], "what": f"{nw} wickets", "now": wk, "needs": nw - wk})
+            o = official_now(fx.competition, pid, d)
+            if o is None:
+                continue
+            basis = (f"official total to {o['as_of']} ({o['source']})"
+                     + (f" + {o['added_matches']} later matches in the data" if o["added_matches"] else ""))
+            for val, step, within, unit in ((o["runs"], step_r, within_r, "runs"), (o["wickets"], step_w, within_w, "wickets")):
+                if val is None:
+                    continue
+                nxt = (val // step + 1) * step
+                if val >= step // 2 and nxt - val <= within:
+                    out.append({"team": t, "player": nm[pid], "what": f"{nxt:,} {o['format']} {unit}", "unit": unit,
+                                "now": val, "needs": nxt - val, "basis": basis, "to_verify": True})
     return sorted(out, key=lambda x: x["needs"])
+
+
+def official_coverage(fx, sq):
+    """How many squad players have an official career row (milestones need one)."""
+    from .data import OFFICIAL_FORMAT, career_totals
+    fmt = OFFICIAL_FORMAT.get(fx.competition)
+    if not fmt:
+        return {"format": None, "note": "no official career totals for league matches; no milestones"}
+    names = player_names()
+    have = [names[p] for ids in sq.values() for p in ids if (names[p], fmt) in career_totals()]
+    missing = [names[p] for ids in sq.values() for p in ids if (names[p], fmt) not in career_totals()]
+    return {"format": fmt, "with_official": len(have), "missing": missing}

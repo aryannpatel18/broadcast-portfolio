@@ -1,0 +1,889 @@
+{
+ "slug": "2027-01-19-pretoria-capitals-v-durban-s-super-giants-match-3",
+ "published": false,
+ "status": "official",
+ "fixture": {
+  "date": "2027-01-19",
+  "end_date": null,
+  "format": "T20",
+  "gender": "male",
+  "competition": "sa20",
+  "team1": "Pretoria Capitals",
+  "team2": "Durban's Super Giants",
+  "venue": "SuperSport Park",
+  "city": "Centurion",
+  "series": "SA20 Season 5",
+  "match_no": "Match 3",
+  "status": "official",
+  "source_url": "https://www.sa20.co.za/fixtures",
+  "notes": "Time 17:30 SAST",
+  "slug": "2027-01-19-pretoria-capitals-v-durban-s-super-giants-match-3"
+ },
+ "dataThrough": "2026-11-02",
+ "scope": "in the SA20",
+ "squads": {
+  "Pretoria Capitals": {
+   "source": "players from the last 2 matches: 21 Jan 2026, 25 Jan 2026",
+   "n": 11
+  },
+  "Durban's Super Giants": {
+   "source": "players from the last 2 matches: 13 Jan 2026, 17 Jan 2026",
+   "n": 14
+  }
+ },
+ "h2h": {
+  "matches": 6,
+  "wins": {
+   "Pretoria Capitals": 3,
+   "Durban's Super Giants": 3
+  },
+  "other": 0,
+  "since": "2023-01-20",
+  "last5": [
+   {
+    "date": "2026-01-07",
+    "venue": "Kingsmead, Durban",
+    "result": "Pretoria Capitals won by 15 runs"
+   },
+   {
+    "date": "2025-01-10",
+    "venue": "Kingsmead, Durban",
+    "result": "Durban's Super Giants won by 2 runs"
+   },
+   {
+    "date": "2024-01-30",
+    "venue": "Kingsmead, Durban",
+    "result": "Durban's Super Giants won by 8 runs"
+   },
+   {
+    "date": "2024-01-18",
+    "venue": "SuperSport Park, Centurion",
+    "result": "Pretoria Capitals won by 17 runs"
+   },
+   {
+    "date": "2023-02-05",
+    "venue": "SuperSport Park, Centurion",
+    "result": "Durban's Super Giants won by 151 runs"
+   }
+  ]
+ },
+ "form": {
+  "Pretoria Capitals": [
+   {
+    "date": "2026-01-25",
+    "opp": "Sunrisers Eastern Cape",
+    "res": "L",
+    "result": "Sunrisers Eastern Cape won by 6 wickets"
+   },
+   {
+    "date": "2026-01-21",
+    "opp": "Sunrisers Eastern Cape",
+    "res": "W",
+    "result": "Pretoria Capitals won by 7 wickets"
+   },
+   {
+    "date": "2026-01-17",
+    "opp": "Joburg Super Kings",
+    "res": "W",
+    "result": "Pretoria Capitals won by 21 runs"
+   },
+   {
+    "date": "2026-01-15",
+    "opp": "Paarl Royals",
+    "res": "L",
+    "result": "Paarl Royals won by 6 wickets"
+   },
+   {
+    "date": "2026-01-12",
+    "opp": "MI Cape Town",
+    "res": "W",
+    "result": "Pretoria Capitals won by 53 runs"
+   }
+  ],
+  "Durban's Super Giants": [
+   {
+    "date": "2026-01-17",
+    "opp": "Paarl Royals",
+    "res": "W",
+    "result": "Durban's Super Giants won by 58 runs"
+   },
+   {
+    "date": "2026-01-13",
+    "opp": "Paarl Royals",
+    "res": "L",
+    "result": "Paarl Royals won by 6 wickets"
+   },
+   {
+    "date": "2026-01-11",
+    "opp": "Sunrisers Eastern Cape",
+    "res": "W",
+    "result": "Durban's Super Giants won by 2 wickets"
+   },
+   {
+    "date": "2026-01-07",
+    "opp": "Pretoria Capitals",
+    "res": "L",
+    "result": "Pretoria Capitals won by 15 runs"
+   },
+   {
+    "date": "2026-01-01",
+    "opp": "Joburg Super Kings",
+    "res": "L",
+    "result": "Match tied"
+   }
+  ]
+ },
+ "series": {
+  "played": 0
+ },
+ "captains": [
+  {
+   "team": "Pretoria Capitals",
+   "captain": null,
+   "note": "not in captains.csv"
+  },
+  {
+   "team": "Durban's Super Giants",
+   "captain": null,
+   "note": "not in captains.csv"
+  }
+ ],
+ "venue": {
+  "matched": true,
+  "names": [
+   "SuperSport Park, Centurion"
+  ],
+  "matches": 22,
+  "first": "2023-01-14",
+  "teams": {
+   "Pretoria Capitals": {
+    "played": 18,
+    "won": 9
+   },
+   "Durban's Super Giants": {
+    "played": 2,
+    "won": 1
+   }
+  },
+  "highest": {
+   "runs": 254,
+   "wkts": 4,
+   "team": "Durban's Super Giants",
+   "date": "2023-02-05"
+  },
+  "avg_first_innings": 176.9,
+  "n_first_innings": 22,
+  "par_recent": {
+   "avg": 176.9,
+   "n": 22,
+   "years": 5
+  },
+  "results": {
+   "bat_first_won": 13,
+   "chase_won": 8,
+   "n": 21
+  },
+  "toss": {
+   "chose_bat": 6,
+   "chose_field": 16,
+   "toss_winner_won": 6,
+   "n": 21
+  },
+  "highest_chase": {
+   "runs": 213,
+   "team": "Paarl Royals"
+  }
+ },
+ "phases": {
+  "labels": {
+   "powerplay": "Overs 1-6",
+   "middle": "7-15",
+   "death": "16-20"
+  },
+  "teams": {
+   "Pretoria Capitals": {
+    "batting": {
+     "death": {
+      "rr": 11.36,
+      "wkts": 27,
+      "balls": 274
+     },
+     "middle": {
+      "rr": 7.83,
+      "wkts": 19,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 7.27,
+      "wkts": 21,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 9.66,
+      "wkts": 19,
+      "balls": 205
+     },
+     "middle": {
+      "rr": 7.83,
+      "wkts": 29,
+      "balls": 532
+     },
+     "powerplay": {
+      "rr": 8.22,
+      "wkts": 14,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   },
+   "Durban's Super Giants": {
+    "batting": {
+     "death": {
+      "rr": 10.89,
+      "wkts": 29,
+      "balls": 248
+     },
+     "middle": {
+      "rr": 8.37,
+      "wkts": 18,
+      "balls": 486
+     },
+     "powerplay": {
+      "rr": 8.12,
+      "wkts": 17,
+      "balls": 348
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 11.0,
+      "wkts": 16,
+      "balls": 215
+     },
+     "middle": {
+      "rr": 8.57,
+      "wkts": 21,
+      "balls": 470
+     },
+     "powerplay": {
+      "rr": 7.56,
+      "wkts": 13,
+      "balls": 324
+     }
+    },
+    "matches": 10
+   }
+  }
+ },
+ "paceSpin": {
+  "Pretoria Capitals": {
+   "matches": 10,
+   "pace": {
+    "runs": 731,
+    "balls": 492,
+    "outs": 29,
+    "sr": 148.58,
+    "avg": 25.21
+   },
+   "spin": {
+    "runs": 232,
+    "balls": 198,
+    "outs": 8,
+    "sr": 117.17,
+    "avg": 29.0
+   },
+   "unknown": {
+    "runs": 603,
+    "balls": 485,
+    "outs": 24,
+    "sr": 124.33,
+    "avg": 25.12
+   }
+  },
+  "Durban's Super Giants": {
+   "matches": 10,
+   "pace": {
+    "runs": 430,
+    "balls": 285,
+    "outs": 19,
+    "sr": 150.88,
+    "avg": 22.63
+   },
+   "spin": {
+    "runs": 417,
+    "balls": 326,
+    "outs": 11,
+    "sr": 127.91,
+    "avg": 37.91
+   },
+   "unknown": {
+    "runs": 679,
+    "balls": 481,
+    "outs": 28,
+    "sr": 141.16,
+    "avg": 24.25
+   }
+  }
+ },
+ "matchups": [
+  {
+   "batter": "AK Markram",
+   "bowler": "KA Maharaj",
+   "team": "Sunrisers Eastern Cape",
+   "balls": 42,
+   "runs": 48,
+   "outs": 0,
+   "sr": 114.29
+  },
+  {
+   "batter": "JC Buttler",
+   "bowler": "LB Williams",
+   "team": "Paarl Royals",
+   "balls": 37,
+   "runs": 97,
+   "outs": 0,
+   "sr": 262.16
+  },
+  {
+   "batter": "JC Buttler",
+   "bowler": "KA Maharaj",
+   "team": "Paarl Royals",
+   "balls": 33,
+   "runs": 29,
+   "outs": 2,
+   "sr": 87.88
+  }
+ ],
+ "players": {
+  "Pretoria Capitals": [
+   {
+    "player": "D Brevis",
+    "official": null,
+    "data_since": "2023",
+    "matches": 41,
+    "runs": 1046,
+    "balls": 702,
+    "outs": 32,
+    "sr": 149.0,
+    "wkts": 4,
+    "balls_bowled": 42,
+    "econ": 8.14,
+    "last10": {
+     "inns": 10,
+     "runs": 364,
+     "balls": 231
+    }
+   },
+   {
+    "player": "KA Maharaj",
+    "official": null,
+    "data_since": "2023",
+    "matches": 41,
+    "runs": 135,
+    "balls": 143,
+    "outs": 14,
+    "sr": 94.41,
+    "wkts": 39,
+    "balls_bowled": 846,
+    "econ": 7.08,
+    "last10": {
+     "inns": 10,
+     "runs": 53,
+     "balls": 63
+    }
+   },
+   {
+    "player": "L Ngidi",
+    "official": null,
+    "data_since": "2023",
+    "matches": 34,
+    "runs": 33,
+    "balls": 40,
+    "outs": 7,
+    "sr": 82.5,
+    "wkts": 34,
+    "balls_bowled": 750,
+    "econ": 8.66,
+    "last10": {
+     "inns": 10,
+     "runs": 28,
+     "balls": 31
+    }
+   },
+   {
+    "player": "LB Williams",
+    "official": null,
+    "data_since": "2023",
+    "matches": 20,
+    "runs": 31,
+    "balls": 40,
+    "outs": 6,
+    "sr": 77.5,
+    "wkts": 30,
+    "balls_bowled": 390,
+    "econ": 9.11,
+    "last10": {
+     "inns": 9,
+     "runs": 31,
+     "balls": 40
+    }
+   },
+   {
+    "player": "SE Rutherford",
+    "official": null,
+    "data_since": "2025",
+    "matches": 10,
+    "runs": 334,
+    "balls": 202,
+    "outs": 5,
+    "sr": 165.35,
+    "wkts": 4,
+    "balls_bowled": 24,
+    "econ": 8.25,
+    "last10": {
+     "inns": 10,
+     "runs": 334,
+     "balls": 202
+    }
+   },
+   {
+    "player": "B Parsons",
+    "official": null,
+    "data_since": "2025",
+    "matches": 10,
+    "runs": 236,
+    "balls": 190,
+    "outs": 10,
+    "sr": 124.21,
+    "wkts": 7,
+    "balls_bowled": 68,
+    "econ": 9.62,
+    "last10": {
+     "inns": 10,
+     "runs": 236,
+     "balls": 190
+    }
+   },
+   {
+    "player": "C Esterhuizen",
+    "official": null,
+    "data_since": "2024",
+    "matches": 20,
+    "runs": 385,
+    "balls": 338,
+    "outs": 18,
+    "sr": 113.91,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 164,
+     "balls": 154
+    }
+   },
+   {
+    "player": "GG Peters",
+    "official": null,
+    "data_since": "2025",
+    "matches": 10,
+    "runs": 2,
+    "balls": 5,
+    "outs": 0,
+    "sr": 40.0,
+    "wkts": 13,
+    "balls_bowled": 199,
+    "econ": 8.56,
+    "last10": {
+     "inns": 3,
+     "runs": 2,
+     "balls": 5
+    }
+   },
+   {
+    "player": "SD Hope",
+    "official": null,
+    "data_since": "2025",
+    "matches": 11,
+    "runs": 276,
+    "balls": 205,
+    "outs": 10,
+    "sr": 134.63,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 274,
+     "balls": 199
+    }
+   },
+   {
+    "player": "RL Chase",
+    "official": null,
+    "data_since": "2025",
+    "matches": 6,
+    "runs": 52,
+    "balls": 40,
+    "outs": 4,
+    "sr": 130.0,
+    "wkts": 4,
+    "balls_bowled": 124,
+    "econ": 7.26,
+    "last10": {
+     "inns": 5,
+     "runs": 52,
+     "balls": 40
+    }
+   },
+   {
+    "player": "JM Cox",
+    "official": null,
+    "data_since": "2023",
+    "matches": 12,
+    "runs": 76,
+    "balls": 82,
+    "outs": 10,
+    "sr": 92.68,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 71,
+     "balls": 70
+    }
+   }
+  ],
+  "Durban's Super Giants": [
+   {
+    "player": "AK Markram",
+    "official": null,
+    "data_since": "2023",
+    "matches": 41,
+    "runs": 1276,
+    "balls": 938,
+    "outs": 35,
+    "sr": 136.03,
+    "wkts": 18,
+    "balls_bowled": 366,
+    "econ": 7.15,
+    "last10": {
+     "inns": 10,
+     "runs": 388,
+     "balls": 259
+    }
+   },
+   {
+    "player": "H Klaasen",
+    "official": null,
+    "data_since": "2023",
+    "matches": 37,
+    "runs": 1146,
+    "balls": 690,
+    "outs": 31,
+    "sr": 166.09,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 293,
+     "balls": 211
+    }
+   },
+   {
+    "player": "E Bosch",
+    "official": null,
+    "data_since": "2023",
+    "matches": 34,
+    "runs": 173,
+    "balls": 164,
+    "outs": 16,
+    "sr": 105.49,
+    "wkts": 34,
+    "balls_bowled": 636,
+    "econ": 8.58,
+    "last10": {
+     "inns": 10,
+     "runs": 64,
+     "balls": 67
+    }
+   },
+   {
+    "player": "JC Buttler",
+    "official": null,
+    "data_since": "2023",
+    "matches": 29,
+    "runs": 969,
+    "balls": 693,
+    "outs": 26,
+    "sr": 139.83,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 282,
+     "balls": 189
+    }
+   },
+   {
+    "player": "Noor Ahmad",
+    "official": null,
+    "data_since": "2024",
+    "matches": 21,
+    "runs": 9,
+    "balls": 8,
+    "outs": 4,
+    "sr": 112.5,
+    "wkts": 30,
+    "balls_bowled": 476,
+    "econ": 6.76,
+    "last10": {
+     "inns": 4,
+     "runs": 9,
+     "balls": 8
+    }
+   },
+   {
+    "player": "E Jones",
+    "official": null,
+    "data_since": "2023",
+    "matches": 26,
+    "runs": 170,
+    "balls": 139,
+    "outs": 11,
+    "sr": 122.3,
+    "wkts": 19,
+    "balls_bowled": 290,
+    "econ": 9.41,
+    "last10": {
+     "inns": 10,
+     "runs": 131,
+     "balls": 88
+    }
+   },
+   {
+    "player": "G Coetzee",
+    "official": null,
+    "data_since": "2023",
+    "matches": 13,
+    "runs": 44,
+    "balls": 40,
+    "outs": 6,
+    "sr": 110.0,
+    "wkts": 23,
+    "balls_bowled": 255,
+    "econ": 8.66,
+    "last10": {
+     "inns": 9,
+     "runs": 44,
+     "balls": 40
+    }
+   },
+   {
+    "player": "SR Harmer",
+    "official": null,
+    "data_since": "2023",
+    "matches": 25,
+    "runs": 50,
+    "balls": 47,
+    "outs": 5,
+    "sr": 106.38,
+    "wkts": 13,
+    "balls_bowled": 474,
+    "econ": 7.57,
+    "last10": {
+     "inns": 9,
+     "runs": 50,
+     "balls": 47
+    }
+   },
+   {
+    "player": "LS Livingstone",
+    "official": null,
+    "data_since": "2024",
+    "matches": 15,
+    "runs": 219,
+    "balls": 196,
+    "outs": 13,
+    "sr": 111.73,
+    "wkts": 6,
+    "balls_bowled": 150,
+    "econ": 10.24,
+    "last10": {
+     "inns": 10,
+     "runs": 157,
+     "balls": 146
+    }
+   },
+   {
+    "player": "KS Williamson",
+    "official": null,
+    "data_since": "2025",
+    "matches": 13,
+    "runs": 343,
+    "balls": 287,
+    "outs": 10,
+    "sr": 119.51,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 236,
+     "balls": 196
+    }
+   },
+   {
+    "player": "DG Bedingham",
+    "official": null,
+    "data_since": "2025",
+    "matches": 14,
+    "runs": 282,
+    "balls": 241,
+    "outs": 14,
+    "sr": 117.01,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 231,
+     "balls": 205
+    }
+   },
+   {
+    "player": "KT Maphaka",
+    "official": null,
+    "data_since": "2025",
+    "matches": 15,
+    "runs": 26,
+    "balls": 37,
+    "outs": 1,
+    "sr": 70.27,
+    "wkts": 10,
+    "balls_bowled": 302,
+    "econ": 9.95,
+    "last10": {
+     "inns": 6,
+     "runs": 26,
+     "balls": 37
+    }
+   },
+   {
+    "player": "D Wiese",
+    "official": null,
+    "data_since": "2024",
+    "matches": 12,
+    "runs": 53,
+    "balls": 50,
+    "outs": 5,
+    "sr": 106.0,
+    "wkts": 8,
+    "balls_bowled": 221,
+    "econ": 9.39,
+    "last10": {
+     "inns": 6,
+     "runs": 53,
+     "balls": 50
+    }
+   },
+   {
+    "player": "SP Narine",
+    "official": null,
+    "data_since": "2026",
+    "matches": 4,
+    "runs": 26,
+    "balls": 17,
+    "outs": 4,
+    "sr": 152.94,
+    "wkts": 4,
+    "balls_bowled": 96,
+    "econ": 5.88,
+    "last10": {
+     "inns": 4,
+     "runs": 26,
+     "balls": 17
+    }
+   }
+  ]
+ },
+ "milestones": [],
+ "officialCoverage": {
+  "format": null,
+  "note": "no official career totals for league matches; no milestones"
+ },
+ "facts": {
+  "top": [
+   {
+    "id": "08f8d420dabb",
+    "kind": "six drought",
+    "text": "L Ngidi has bowled 88 balls in a row without conceding a six in the SA20 (data since 2023).",
+    "sample": "751 balls bowled",
+    "score": 2.26,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "c405afed99b5",
+    "kind": "six drought",
+    "text": "KA Maharaj has bowled 79 balls in a row without conceding a six in the SA20 (data since 2023).",
+    "sample": "846 balls bowled",
+    "score": 2.03,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "c306ded988b5",
+    "kind": "type drought",
+    "text": "AK Markram has faced 63 balls of spin in a row without being out to it, scoring 106 in the SA20 (data since 2023).",
+    "sample": "233 balls v spin (known types only)",
+    "score": 1.35,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "b9495cd1c366",
+    "kind": "player at venue",
+    "text": "AK Markram averages 55.50 at SuperSport Park (6 innings), against 36.46 in all matches in the data since 2023 (41 innings).",
+    "sample": "6 innings here",
+    "score": 1.02,
+    "scope": "in Cricsheet data",
+    "to_verify": false
+   },
+   {
+    "id": "ce659e2c0fd0",
+    "kind": "never out",
+    "text": "KA Maharaj has never dismissed AK Markram in the SA20 (data since 2023): 48 runs off 42 balls.",
+    "sample": "42 balls",
+    "score": 1.01,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "fa6d22c1b334",
+    "kind": "fixture record",
+    "text": "The highest total in Pretoria Capitals v Durban's Super Giants matches in the SA20 (data since 2023) is 254/4 by Durban's Super Giants (2023).",
+    "sample": "6 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "2edcfd798a9d",
+    "kind": "fixture record",
+    "text": "The highest individual score in Pretoria Capitals v Durban's Super Giants matches in the SA20 (data since 2023) is 118 off 69 by SD Hope (2026).",
+    "sample": "6 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   }
+  ],
+  "all_count": 8,
+  "dropped": []
+ }
+}

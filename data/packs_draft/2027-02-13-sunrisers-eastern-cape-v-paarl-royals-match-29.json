@@ -1,0 +1,845 @@
+{
+ "slug": "2027-02-13-sunrisers-eastern-cape-v-paarl-royals-match-29",
+ "published": false,
+ "status": "official",
+ "fixture": {
+  "date": "2027-02-13",
+  "end_date": null,
+  "format": "T20",
+  "gender": "male",
+  "competition": "sa20",
+  "team1": "Sunrisers Eastern Cape",
+  "team2": "Paarl Royals",
+  "venue": "St George's Park",
+  "city": "Gqeberha",
+  "series": "SA20 Season 5",
+  "match_no": "Match 29",
+  "status": "official",
+  "source_url": "https://www.sa20.co.za/fixtures",
+  "notes": "Time 17:30 SAST",
+  "slug": "2027-02-13-sunrisers-eastern-cape-v-paarl-royals-match-29"
+ },
+ "dataThrough": "2026-11-02",
+ "scope": "in the SA20",
+ "squads": {
+  "Sunrisers Eastern Cape": {
+   "source": "players from the last 2 matches: 23 Jan 2026, 25 Jan 2026",
+   "n": 11
+  },
+  "Paarl Royals": {
+   "source": "players from the last 2 matches: 22 Jan 2026, 23 Jan 2026",
+   "n": 12
+  }
+ },
+ "h2h": {
+  "matches": 10,
+  "wins": {
+   "Sunrisers Eastern Cape": 7,
+   "Paarl Royals": 3
+  },
+  "other": 0,
+  "since": "2023-01-19",
+  "last5": [
+   {
+    "date": "2026-01-23",
+    "venue": "Wanderers Stadium, Johannesburg",
+    "result": "Sunrisers Eastern Cape won by 7 wickets"
+   },
+   {
+    "date": "2025-12-31",
+    "venue": "St George's Park, Gqeberha",
+    "result": "Paarl Royals won by 5 wickets"
+   },
+   {
+    "date": "2025-12-27",
+    "venue": "Boland Park, Paarl",
+    "result": "Sunrisers Eastern Cape won by 137 runs"
+   },
+   {
+    "date": "2025-02-06",
+    "venue": "SuperSport Park, Centurion",
+    "result": "Sunrisers Eastern Cape won by 8 wickets"
+   },
+   {
+    "date": "2025-02-01",
+    "venue": "St George's Park, Gqeberha",
+    "result": "Sunrisers Eastern Cape won by 48 runs"
+   }
+  ]
+ },
+ "form": {
+  "Sunrisers Eastern Cape": [
+   {
+    "date": "2026-01-25",
+    "opp": "Pretoria Capitals",
+    "res": "W",
+    "result": "Sunrisers Eastern Cape won by 6 wickets"
+   },
+   {
+    "date": "2026-01-23",
+    "opp": "Paarl Royals",
+    "res": "W",
+    "result": "Sunrisers Eastern Cape won by 7 wickets"
+   },
+   {
+    "date": "2026-01-21",
+    "opp": "Pretoria Capitals",
+    "res": "L",
+    "result": "Pretoria Capitals won by 7 wickets"
+   },
+   {
+    "date": "2026-01-18",
+    "opp": "MI Cape Town",
+    "res": "W",
+    "result": "Sunrisers Eastern Cape won by 7 wickets"
+   },
+   {
+    "date": "2026-01-16",
+    "opp": "MI Cape Town",
+    "res": "L",
+    "result": "MI Cape Town won by 3 wickets"
+   }
+  ],
+  "Paarl Royals": [
+   {
+    "date": "2026-01-23",
+    "opp": "Sunrisers Eastern Cape",
+    "res": "L",
+    "result": "Sunrisers Eastern Cape won by 7 wickets"
+   },
+   {
+    "date": "2026-01-22",
+    "opp": "Joburg Super Kings",
+    "res": "W",
+    "result": "Paarl Royals won by 36 runs"
+   },
+   {
+    "date": "2026-01-19",
+    "opp": "Joburg Super Kings",
+    "res": "L",
+    "result": "Joburg Super Kings won by 44 runs"
+   },
+   {
+    "date": "2026-01-17",
+    "opp": "Durban's Super Giants",
+    "res": "L",
+    "result": "Durban's Super Giants won by 58 runs"
+   },
+   {
+    "date": "2026-01-15",
+    "opp": "Pretoria Capitals",
+    "res": "W",
+    "result": "Paarl Royals won by 6 wickets"
+   }
+  ]
+ },
+ "series": {
+  "played": 0
+ },
+ "captains": [
+  {
+   "team": "Sunrisers Eastern Cape",
+   "captain": null,
+   "note": "not in captains.csv"
+  },
+  {
+   "team": "Paarl Royals",
+   "captain": null,
+   "note": "not in captains.csv"
+  }
+ ],
+ "venue": {
+  "matched": true,
+  "names": [
+   "St George's Park, Gqeberha",
+   "St George's Park, Port Elizabeth"
+  ],
+  "matches": 20,
+  "first": "2023-01-12",
+  "teams": {
+   "Sunrisers Eastern Cape": {
+    "played": 19,
+    "won": 12
+   },
+   "Paarl Royals": {
+    "played": 5,
+    "won": 2
+   }
+  },
+  "highest": {
+   "runs": 225,
+   "wkts": 3,
+   "team": "Durban's Super Giants",
+   "date": "2024-01-13"
+  },
+  "avg_first_innings": 160.0,
+  "n_first_innings": 20,
+  "par_recent": {
+   "avg": 160.0,
+   "n": 20,
+   "years": 5
+  },
+  "results": {
+   "bat_first_won": 11,
+   "chase_won": 9,
+   "n": 20
+  },
+  "toss": {
+   "chose_bat": 10,
+   "chose_field": 10,
+   "toss_winner_won": 9,
+   "n": 20
+  },
+  "highest_chase": {
+   "runs": 165,
+   "team": "Sunrisers Eastern Cape"
+  }
+ },
+ "phases": {
+  "labels": {
+   "powerplay": "Overs 1-6",
+   "middle": "7-15",
+   "death": "16-20"
+  },
+  "teams": {
+   "Sunrisers Eastern Cape": {
+    "batting": {
+     "death": {
+      "rr": 9.6,
+      "wkts": 20,
+      "balls": 235
+     },
+     "middle": {
+      "rr": 8.42,
+      "wkts": 15,
+      "balls": 516
+     },
+     "powerplay": {
+      "rr": 8.12,
+      "wkts": 17,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 8.83,
+      "wkts": 26,
+      "balls": 259
+     },
+     "middle": {
+      "rr": 7.14,
+      "wkts": 27,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 7.55,
+      "wkts": 17,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   },
+   "Paarl Royals": {
+    "batting": {
+     "death": {
+      "rr": 9.03,
+      "wkts": 13,
+      "balls": 200
+     },
+     "middle": {
+      "rr": 7.27,
+      "wkts": 24,
+      "balls": 474
+     },
+     "powerplay": {
+      "rr": 7.57,
+      "wkts": 13,
+      "balls": 324
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 9.48,
+      "wkts": 31,
+      "balls": 257
+     },
+     "middle": {
+      "rr": 7.75,
+      "wkts": 22,
+      "balls": 520
+     },
+     "powerplay": {
+      "rr": 7.9,
+      "wkts": 18,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   }
+  }
+ },
+ "paceSpin": {
+  "Sunrisers Eastern Cape": {
+   "matches": 10,
+   "pace": {
+    "runs": 555,
+    "balls": 386,
+    "outs": 18,
+    "sr": 143.78,
+    "avg": 30.83
+   },
+   "spin": {
+    "runs": 362,
+    "balls": 300,
+    "outs": 11,
+    "sr": 120.67,
+    "avg": 32.91
+   },
+   "unknown": {
+    "runs": 604,
+    "balls": 430,
+    "outs": 20,
+    "sr": 140.47,
+    "avg": 30.2
+   }
+  },
+  "Paarl Royals": {
+   "matches": 10,
+   "pace": {
+    "runs": 532,
+    "balls": 384,
+    "outs": 20,
+    "sr": 138.54,
+    "avg": 26.6
+   },
+   "spin": {
+    "runs": 257,
+    "balls": 210,
+    "outs": 8,
+    "sr": 122.38,
+    "avg": 32.12
+   },
+   "unknown": {
+    "runs": 433,
+    "balls": 406,
+    "outs": 20,
+    "sr": 106.65,
+    "avg": 21.65
+   }
+  }
+ },
+ "matchups": [
+  {
+   "batter": "MP Breetzke",
+   "bowler": "BC Fortuin",
+   "team": "Durban's Super Giants",
+   "balls": 53,
+   "runs": 40,
+   "outs": 2,
+   "sr": 75.47
+  },
+  {
+   "batter": "J Hermann",
+   "bowler": "BC Fortuin",
+   "team": "Sunrisers Eastern Cape",
+   "balls": 43,
+   "runs": 36,
+   "outs": 1,
+   "sr": 83.72
+  },
+  {
+   "batter": "Q de Kock",
+   "bowler": "BC Fortuin",
+   "team": "Durban's Super Giants",
+   "balls": 40,
+   "runs": 58,
+   "outs": 4,
+   "sr": 145.0
+  },
+  {
+   "batter": "RA Herman",
+   "bowler": "M Jansen",
+   "team": "Paarl Royals",
+   "balls": 39,
+   "runs": 36,
+   "outs": 0,
+   "sr": 92.31
+  },
+  {
+   "batter": "LG Pretorius",
+   "bowler": "M Jansen",
+   "team": "Paarl Royals",
+   "balls": 34,
+   "runs": 33,
+   "outs": 3,
+   "sr": 97.06
+  }
+ ],
+ "players": {
+  "Sunrisers Eastern Cape": [
+   {
+    "player": "M Jansen",
+    "official": null,
+    "data_since": "2023",
+    "matches": 45,
+    "runs": 563,
+    "balls": 395,
+    "outs": 22,
+    "sr": 142.53,
+    "wkts": 60,
+    "balls_bowled": 972,
+    "econ": 7.23,
+    "last10": {
+     "inns": 10,
+     "runs": 117,
+     "balls": 93
+    }
+   },
+   {
+    "player": "Q de Kock",
+    "official": null,
+    "data_since": "2023",
+    "matches": 40,
+    "runs": 1033,
+    "balls": 752,
+    "outs": 38,
+    "sr": 137.37,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 348,
+     "balls": 238
+    }
+   },
+   {
+    "player": "A Nortje",
+    "official": null,
+    "data_since": "2023",
+    "matches": 22,
+    "runs": 23,
+    "balls": 15,
+    "outs": 3,
+    "sr": 153.33,
+    "wkts": 38,
+    "balls_bowled": 500,
+    "econ": 6.59,
+    "last10": {
+     "inns": 5,
+     "runs": 23,
+     "balls": 15
+    }
+   },
+   {
+    "player": "MP Breetzke",
+    "official": null,
+    "data_since": "2023",
+    "matches": 34,
+    "runs": 949,
+    "balls": 761,
+    "outs": 30,
+    "sr": 124.7,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 291,
+     "balls": 250
+    }
+   },
+   {
+    "player": "J Hermann",
+    "official": null,
+    "data_since": "2023",
+    "matches": 39,
+    "runs": 939,
+    "balls": 787,
+    "outs": 34,
+    "sr": 119.31,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 273,
+     "balls": 199
+    }
+   },
+   {
+    "player": "T Stubbs",
+    "official": null,
+    "data_since": "2023",
+    "matches": 40,
+    "runs": 915,
+    "balls": 665,
+    "outs": 25,
+    "sr": 137.59,
+    "wkts": 0,
+    "balls_bowled": 15,
+    "econ": 4.4,
+    "last10": {
+     "inns": 10,
+     "runs": 207,
+     "balls": 164
+    }
+   },
+   {
+    "player": "S Muthusamy",
+    "official": null,
+    "data_since": "2023",
+    "matches": 31,
+    "runs": 145,
+    "balls": 132,
+    "outs": 13,
+    "sr": 109.85,
+    "wkts": 27,
+    "balls_bowled": 473,
+    "econ": 7.42,
+    "last10": {
+     "inns": 10,
+     "runs": 93,
+     "balls": 73
+    }
+   },
+   {
+    "player": "JM Bairstow",
+    "official": null,
+    "data_since": "2025",
+    "matches": 19,
+    "runs": 492,
+    "balls": 348,
+    "outs": 16,
+    "sr": 141.38,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 229,
+     "balls": 142
+    }
+   },
+   {
+    "player": "L Sipamla",
+    "official": null,
+    "data_since": "2025",
+    "matches": 12,
+    "runs": 8,
+    "balls": 9,
+    "outs": 1,
+    "sr": 88.89,
+    "wkts": 15,
+    "balls_bowled": 241,
+    "econ": 8.64,
+    "last10": {
+     "inns": 2,
+     "runs": 8,
+     "balls": 9
+    }
+   },
+   {
+    "player": "JM Coles",
+    "official": null,
+    "data_since": "2026",
+    "matches": 6,
+    "runs": 152,
+    "balls": 89,
+    "outs": 4,
+    "sr": 170.79,
+    "wkts": 5,
+    "balls_bowled": 90,
+    "econ": 7.33,
+    "last10": {
+     "inns": 5,
+     "runs": 152,
+     "balls": 89
+    }
+   },
+   {
+    "player": "CJ Green",
+    "official": null,
+    "data_since": "2026",
+    "matches": 4,
+    "runs": 1,
+    "balls": 2,
+    "outs": 1,
+    "sr": 50.0,
+    "wkts": 4,
+    "balls_bowled": 66,
+    "econ": 9.55,
+    "last10": {
+     "inns": 1,
+     "runs": 1,
+     "balls": 2
+    }
+   }
+  ],
+  "Paarl Royals": [
+   {
+    "player": "OEG Baartman",
+    "official": null,
+    "data_since": "2023",
+    "matches": 33,
+    "runs": 14,
+    "balls": 21,
+    "outs": 3,
+    "sr": 66.67,
+    "wkts": 61,
+    "balls_bowled": 666,
+    "econ": 8.32,
+    "last10": {
+     "inns": 6,
+     "runs": 14,
+     "balls": 21
+    }
+   },
+   {
+    "player": "BC Fortuin",
+    "official": null,
+    "data_since": "2023",
+    "matches": 44,
+    "runs": 147,
+    "balls": 155,
+    "outs": 14,
+    "sr": 94.84,
+    "wkts": 39,
+    "balls_bowled": 1023,
+    "econ": 6.79,
+    "last10": {
+     "inns": 10,
+     "runs": 79,
+     "balls": 78
+    }
+   },
+   {
+    "player": "GC Viljoen",
+    "official": null,
+    "data_since": "2023",
+    "matches": 21,
+    "runs": 56,
+    "balls": 63,
+    "outs": 7,
+    "sr": 88.89,
+    "wkts": 31,
+    "balls_bowled": 416,
+    "econ": 8.9,
+    "last10": {
+     "inns": 10,
+     "runs": 44,
+     "balls": 45
+    }
+   },
+   {
+    "player": "LG Pretorius",
+    "official": null,
+    "data_since": "2025",
+    "matches": 23,
+    "runs": 621,
+    "balls": 422,
+    "outs": 22,
+    "sr": 147.16,
+    "wkts": 0,
+    "balls_bowled": 4,
+    "econ": 16.5,
+    "last10": {
+     "inns": 10,
+     "runs": 222,
+     "balls": 181
+    }
+   },
+   {
+    "player": "K Verreynne",
+    "official": null,
+    "data_since": "2023",
+    "matches": 26,
+    "runs": 591,
+    "balls": 438,
+    "outs": 20,
+    "sr": 134.93,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 184,
+     "balls": 172
+    }
+   },
+   {
+    "player": "RA Herman",
+    "official": null,
+    "data_since": "2025",
+    "matches": 19,
+    "runs": 559,
+    "balls": 467,
+    "outs": 17,
+    "sr": 119.7,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 226,
+     "balls": 207
+    }
+   },
+   {
+    "player": "Sikandar Raza",
+    "official": null,
+    "data_since": "2026",
+    "matches": 10,
+    "runs": 118,
+    "balls": 109,
+    "outs": 6,
+    "sr": 108.26,
+    "wkts": 15,
+    "balls_bowled": 216,
+    "econ": 7.36,
+    "last10": {
+     "inns": 8,
+     "runs": 118,
+     "balls": 109
+    }
+   },
+   {
+    "player": "N Mokoena",
+    "official": null,
+    "data_since": "2025",
+    "matches": 9,
+    "runs": 4,
+    "balls": 6,
+    "outs": 2,
+    "sr": 66.67,
+    "wkts": 13,
+    "balls_bowled": 192,
+    "econ": 9.62,
+    "last10": {
+     "inns": 2,
+     "runs": 4,
+     "balls": 6
+    }
+   },
+   {
+    "player": "DW Lawrence",
+    "official": null,
+    "data_since": "2026",
+    "matches": 7,
+    "runs": 198,
+    "balls": 144,
+    "outs": 7,
+    "sr": 137.5,
+    "wkts": 2,
+    "balls_bowled": 54,
+    "econ": 9.44,
+    "last10": {
+     "inns": 7,
+     "runs": 198,
+     "balls": 144
+    }
+   },
+   {
+    "player": "AM Tribe",
+    "official": null,
+    "data_since": "2025",
+    "matches": 10,
+    "runs": 164,
+    "balls": 136,
+    "outs": 9,
+    "sr": 120.59,
+    "wkts": 0,
+    "balls_bowled": 48,
+    "econ": 7.25,
+    "last10": {
+     "inns": 10,
+     "runs": 164,
+     "balls": 136
+    }
+   },
+   {
+    "player": "K Lion-Cachet",
+    "official": null,
+    "data_since": "2025",
+    "matches": 7,
+    "runs": 143,
+    "balls": 111,
+    "outs": 4,
+    "sr": 128.83,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 7,
+     "runs": 143,
+     "balls": 111
+    }
+   },
+   {
+    "player": "R Powell",
+    "official": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 1,
+    "balls": 2,
+    "outs": 1,
+    "sr": 50.0,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 1,
+     "runs": 1,
+     "balls": 2
+    }
+   }
+  ]
+ },
+ "milestones": [],
+ "officialCoverage": {
+  "format": null,
+  "note": "no official career totals for league matches; no milestones"
+ },
+ "facts": {
+  "top": [
+   {
+    "id": "6d8158ad10b4",
+    "kind": "type drought",
+    "text": "T Stubbs has faced 77 balls of spin in a row without being out to it, scoring 75 in the SA20 (data since 2023).",
+    "sample": "155 balls v spin (known types only)",
+    "score": 1.65,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "c9ac36f7ff6a",
+    "kind": "six drought",
+    "text": "A Nortje has bowled 60 balls in a row without conceding a six in the SA20 (data since 2023).",
+    "sample": "506 balls bowled",
+    "score": 1.54,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "e1a546cdf023",
+    "kind": "fixture record",
+    "text": "The highest total in Sunrisers Eastern Cape v Paarl Royals matches in the SA20 (data since 2023) is 208/4 by Sunrisers Eastern Cape (2024).",
+    "sample": "10 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   },
+   {
+    "id": "4b40de381468",
+    "kind": "fixture record",
+    "text": "The highest individual score in Sunrisers Eastern Cape v Paarl Royals matches in the SA20 (data since 2023) is 97 off 51 by LG Pretorius (2025).",
+    "sample": "10 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true
+   }
+  ],
+  "all_count": 5,
+  "dropped": []
+ }
+}
