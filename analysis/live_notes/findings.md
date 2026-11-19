@@ -11,7 +11,7 @@
 - ON-AIR RULE applied: no line depends on an unchecked career count. Milne's note is now "4-19: the best figures of the
   series (previous best 4-21)"; six notes are series-context ("first six he has conceded in 30 balls this series").
 - No official milestone was crossed in this match (only rows with an as-of date before 1 Nov count).
-- Every over's note now: 22 series/match notes (coverage clear), 16 par / chase lines. None unchecked-career.
+- Every over's note now: 21 series/match notes (coverage clear), 17 par / chase lines. None unchecked-career.
 
 The original findings follow for the record (some wording below is superseded by the update above).
 
