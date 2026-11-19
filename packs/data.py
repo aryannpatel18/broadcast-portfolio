@@ -1,0 +1,113 @@
+"""Shared loading and helpers for the notes-pack generator (make_packs.py)."""
+import csv
+import re
+from functools import lru_cache
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
+P = DATA / "processed"
+
+# Competitions whose matches count as "the same format" for a fixture's records.
+FORMAT_OF = {"T20": "T20", "T20I": "T20", "ODI": "ODI", "Test": "Test"}
+ORD = {1: "st", 2: "nd", 3: "rd"}
+
+
+def slugify(*parts):
+    s = "-".join(str(p) for p in parts)
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+
+def overs(balls, bpo=6):
+    balls = int(balls)
+    return f"{balls // bpo}" + (f".{balls % bpo}" if balls % bpo else "")
+
+
+@lru_cache(None)
+def matches():
+    return pd.read_parquet(P / "matches.parquet")
+
+
+@lru_cache(None)
+def gaps():
+    return set(pd.read_csv(P / "source_gaps.csv")["match_id"])
+
+
+@lru_cache(None)
+def deliveries(comp):
+    d = pd.read_parquet(P / f"deliveries_{comp}.parquet")
+    return d.sort_values(["date", "match_id", "innings", "over", "delivery_in_over"], kind="stable").reset_index(drop=True)
+
+
+@lru_cache(None)
+def player_names():
+    return pd.read_parquet(P / "players.parquet").set_index("player_id")["name"]
+
+
+@lru_cache(None)
+def bowler_types():
+    bt = pd.read_csv(DATA / "bowler_types.csv")
+    bt = bt[bt["player_id"].notna() & bt["confidence"].eq("high")]
+    return bt.set_index("player_id")["type"].to_dict()
+
+
+@lru_cache(None)
+def grounds():
+    g = pd.read_csv(DATA / "grounds.csv").fillna("")
+    return {r.ground: [v for v in r.cricsheet_venues.split("|") if v] for r in g.itertuples()}
+
+
+@lru_cache(None)
+def captains():
+    return pd.read_csv(DATA / "captains.csv").fillna("")
+
+
+@lru_cache(None)
+def info_players(comp, match_id):
+    """{team: [(name, id)]} from the match's info file (the playing XI)."""
+    reg, xi = {}, {}
+    with open(DATA / "raw" / comp / f"{match_id}_info.csv", encoding="utf-8", newline="") as f:
+        for p in csv.reader(f):
+            if len(p) > 4 and p[1] == "registry" and p[2] == "people":
+                reg[p[3]] = p[4]
+            elif len(p) > 3 and p[1] == "player":
+                xi.setdefault(p[2], []).append(p[3])
+    return {t: [(n, reg[n]) for n in ns if n in reg] for t, ns in xi.items()}
+
+
+def result_text(r):
+    if isinstance(r.winner, str):
+        if pd.notna(r.winner_innings):
+            return f"{r.winner} won by an innings and {int(r.winner_runs)} runs" if pd.notna(r.winner_runs) else f"{r.winner} won by an innings"
+        if pd.notna(r.winner_runs):
+            return f"{r.winner} won by {int(r.winner_runs)} runs"
+        if pd.notna(r.winner_wickets):
+            return f"{r.winner} won by {int(r.winner_wickets)} wickets"
+        return f"{r.winner} won"
+    return {"draw": "Match drawn", "tie": "Match tied", "no result": "No result"}.get(r.outcome, r.outcome)
+
+
+def team_matches(m, team):
+    return m[(m["team1"] == team) | (m["team2"] == team)]
+
+
+def run_length(seq, pred):
+    n = 0
+    for x in reversed(list(seq)):
+        if not pred(x):
+            break
+        n += 1
+    return n
+
+
+def poisson_tail(k, lam):
+    """P(X >= k) for X ~ Poisson(lam)."""
+    from math import exp, factorial
+    return max(1e-12, 1 - sum(exp(-lam) * lam ** i / factorial(i) for i in range(int(k))))
+
+
+def rnd(x, n=2):
+    return None if x is None or (isinstance(x, float) and np.isnan(x)) else round(float(x), n)

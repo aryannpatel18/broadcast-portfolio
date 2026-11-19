@@ -1,0 +1,34 @@
+team,gender,format,captain,appointed,status,source_url,notes
+India,male,Test,Shubman Gill,,ok,https://en.wikipedia.org/wiki/India_national_cricket_team,Infobox Test captain; succeeded Rohit Sharma; date not stated
+India,male,ODI,Shubman Gill,,ok,https://en.wikipedia.org/wiki/India_national_cricket_team,Infobox One Day captain
+India,male,T20I,,,unclear,https://en.wikipedia.org/wiki/India_national_cricket_team,Infobox says Shreyas Iyer; page prose says Suryakumar Yadav. Aryan to confirm
+Sri Lanka,male,ODI,Kusal Mendis,,ok,https://en.wikipedia.org/wiki/Sri_Lanka_national_cricket_team,Infobox single captain; SLC named him Test captain 8 Oct 2026
+Sri Lanka,male,T20I,Kusal Mendis,,unclear,https://en.wikipedia.org/wiki/Sri_Lanka_national_cricket_team,Single infobox captain; not confirmed for T20Is on SLC site
+Zimbabwe,male,ODI,Richard Ngarava,,ok,https://en.wikipedia.org/wiki/Zimbabwe_national_cricket_team,Infobox One Day captain
+Australia,male,Test,Pat Cummins,2021-11-19,ok,https://en.wikipedia.org/wiki/Australia_national_cricket_team,Took over after Tim Paine resigned
+Australia,male,ODI,Pat Cummins,,ok,https://en.wikipedia.org/wiki/Australia_national_cricket_team,
+Australia,male,T20I,Mitchell Marsh,,ok,https://en.wikipedia.org/wiki/Australia_national_cricket_team,
+New Zealand,male,Test,Tom Latham,,ok,https://en.wikipedia.org/wiki/New_Zealand_national_cricket_team,
+South Africa,male,Test,Temba Bavuma,,ok,https://en.wikipedia.org/wiki/South_Africa_national_cricket_team,
+South Africa,male,ODI,Temba Bavuma,,ok,https://en.wikipedia.org/wiki/South_Africa_national_cricket_team,
+South Africa,male,T20I,Aiden Markram,,ok,https://en.wikipedia.org/wiki/South_Africa_national_cricket_team,
+England,male,Test,,,unclear,https://en.wikipedia.org/wiki/England_cricket_team,Infobox says Joe Root; Ben Stokes retired June 2026 (ECB); successor not confirmed. Aryan to confirm
+England,male,ODI,Harry Brook,,ok,https://en.wikipedia.org/wiki/England_cricket_team,
+England,male,T20I,Harry Brook,,ok,https://en.wikipedia.org/wiki/England_cricket_team,
+Bangladesh,male,Test,Najmul Hossain Shanto,,ok,https://en.wikipedia.org/wiki/Bangladesh_national_cricket_team,
+Bangladesh,male,ODI,Litton Das,,ok,https://en.wikipedia.org/wiki/Bangladesh_national_cricket_team,
+Bangladesh,male,T20I,Litton Das,,ok,https://en.wikipedia.org/wiki/Bangladesh_national_cricket_team,
+India,female,Test,Smriti Mandhana,,ok,https://en.wikipedia.org/wiki/India_women%27s_national_cricket_team,Single infobox captain across formats
+India,female,ODI,Smriti Mandhana,,ok,https://en.wikipedia.org/wiki/India_women%27s_national_cricket_team,
+India,female,T20I,Smriti Mandhana,,ok,https://en.wikipedia.org/wiki/India_women%27s_national_cricket_team,
+South Africa,female,Test,Laura Wolvaardt,,ok,https://en.wikipedia.org/wiki/South_Africa_women%27s_national_cricket_team,
+South Africa,female,ODI,Laura Wolvaardt,,ok,https://en.wikipedia.org/wiki/South_Africa_women%27s_national_cricket_team,
+South Africa,female,T20I,Laura Wolvaardt,,ok,https://en.wikipedia.org/wiki/South_Africa_women%27s_national_cricket_team,
+Australia,female,ODI,Sophie Molineux,,ok,https://en.wikipedia.org/wiki/Australia_women%27s_national_cricket_team,
+Sri Lanka,female,ODI,Chamari Athapaththu,,ok,https://en.wikipedia.org/wiki/Sri_Lanka_women%27s_national_cricket_team,
+Sri Lanka,female,T20I,Chamari Athapaththu,,ok,https://en.wikipedia.org/wiki/Sri_Lanka_women%27s_national_cricket_team,
+New Zealand,female,ODI,Amelia Kerr,,ok,https://en.wikipedia.org/wiki/New_Zealand_women%27s_national_cricket_team,
+New Zealand,female,T20I,Amelia Kerr,,ok,https://en.wikipedia.org/wiki/New_Zealand_women%27s_national_cricket_team,
+Bangladesh,female,ODI,Nigar Sultana,,unclear,https://en.wikipedia.org/wiki/Bangladesh_women%27s_national_cricket_team,Infobox vs stale squad table disagree
+Bangladesh,female,T20I,Nahida Akter,,unclear,https://en.wikipedia.org/wiki/Bangladesh_women%27s_national_cricket_team,Infobox vs stale squad table disagree
+England,female,T20I,Nat Sciver-Brunt,,ok,https://en.wikipedia.org/wiki/England_women%27s_national_cricket_team,

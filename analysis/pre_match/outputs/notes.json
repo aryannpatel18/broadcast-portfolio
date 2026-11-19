@@ -1,0 +1,1124 @@
+{
+ "match": {
+  "id": 1539436,
+  "teams": [
+   "India",
+   "New Zealand"
+  ],
+  "venue": "Seddon Park, Hamilton",
+  "date": "2026-11-01",
+  "event": "India tour of New Zealand",
+  "number": 5,
+  "cutoff": "2026-11-01"
+ },
+ "series": {
+  "games": [
+   {
+    "game": 1,
+    "date": "2026-10-22",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "India won by 4 wickets",
+    "scores": "New Zealand 225/4 (20) / India 230/6 (19.4)",
+    "top_bat": "GD Phillips 82 (40)",
+    "top_bowl": "MG Bracewell 2-37"
+   },
+   {
+    "game": 2,
+    "date": "2026-10-24",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "India won by 4 wickets",
+    "scores": "New Zealand 180/5 (20) / India 181/6 (19.5)",
+    "top_bat": "GD Phillips 70 (43)",
+    "top_bowl": "MJ Santner 4-21"
+   },
+   {
+    "game": 3,
+    "date": "2026-10-27",
+    "venue": "Hnry Stadium, Wellington",
+    "result": "India won by 6 wickets",
+    "scores": "New Zealand 198/3 (20) / India 199/4 (13.2)",
+    "top_bat": "Abhishek Sharma 113 (38)",
+    "top_bowl": "KA Jamieson 2-45"
+   },
+   {
+    "game": 4,
+    "date": "2026-10-30",
+    "venue": "Eden Park, Auckland",
+    "result": "New Zealand won by 87 runs",
+    "scores": "New Zealand 259/7 (20) / India 172/9 (20)",
+    "top_bat": "GD Phillips 107 (49)",
+    "top_bowl": "JA Duffy 4-23"
+   }
+  ],
+  "wins": {
+   "India": 3,
+   "New Zealand": 1
+  },
+  "top_bat": [
+   {
+    "batter": "GD Phillips",
+    "team": "New Zealand",
+    "inns": 4,
+    "runs": 276,
+    "balls": 146,
+    "sixes": 17,
+    "sr": 189.04
+   },
+   {
+    "batter": "Abhishek Sharma",
+    "team": "India",
+    "inns": 4,
+    "runs": 196,
+    "balls": 86,
+    "sixes": 16,
+    "sr": 227.91
+   },
+   {
+    "batter": "DJ Mitchell",
+    "team": "New Zealand",
+    "inns": 4,
+    "runs": 147,
+    "balls": 85,
+    "sixes": 8,
+    "sr": 172.94
+   },
+   {
+    "batter": "BJ Jacobs",
+    "team": "New Zealand",
+    "inns": 4,
+    "runs": 135,
+    "balls": 92,
+    "sixes": 5,
+    "sr": 146.74
+   },
+   {
+    "batter": "FH Allen",
+    "team": "New Zealand",
+    "inns": 4,
+    "runs": 132,
+    "balls": 80,
+    "sixes": 10,
+    "sr": 165.0
+   }
+  ],
+  "top_bowl": [
+   {
+    "bowler": "MJ Santner",
+    "team": "New Zealand",
+    "wkts": 9,
+    "lb": 90,
+    "r": 101,
+    "econ": 6.73
+   },
+   {
+    "bowler": "JA Duffy",
+    "team": "New Zealand",
+    "wkts": 5,
+    "lb": 59,
+    "r": 108,
+    "econ": 10.98
+   },
+   {
+    "bowler": "Arshdeep Singh",
+    "team": "India",
+    "wkts": 5,
+    "lb": 96,
+    "r": 149,
+    "econ": 9.31
+   },
+   {
+    "bowler": "MP Yadav",
+    "team": "India",
+    "wkts": 4,
+    "lb": 48,
+    "r": 88,
+    "econ": 11.0
+   },
+   {
+    "bowler": "MJ Fisher",
+    "team": "New Zealand",
+    "wkts": 3,
+    "lb": 30,
+    "r": 63,
+    "econ": 12.6
+   }
+  ]
+ },
+ "h2h": {
+  "matches": 35,
+  "wins": {
+   "India": 22,
+   "New Zealand": 12
+  },
+  "other": 1,
+  "first": "2007-09-16",
+  "last5": [
+   {
+    "date": "2026-03-08",
+    "result": "India won by 96 runs"
+   },
+   {
+    "date": "2026-10-22",
+    "result": "India won by 4 wickets"
+   },
+   {
+    "date": "2026-10-24",
+    "result": "India won by 4 wickets"
+   },
+   {
+    "date": "2026-10-27",
+    "result": "India won by 6 wickets"
+   },
+   {
+    "date": "2026-10-30",
+    "result": "New Zealand won by 87 runs"
+   }
+  ]
+ },
+ "form": {
+  "India": [
+   {
+    "date": "2026-10-03",
+    "opp": "Pakistan",
+    "res": "W"
+   },
+   {
+    "date": "2026-10-06",
+    "opp": "West Indies",
+    "res": "W"
+   },
+   {
+    "date": "2026-10-09",
+    "opp": "West Indies",
+    "res": "L"
+   },
+   {
+    "date": "2026-10-11",
+    "opp": "West Indies",
+    "res": "W"
+   },
+   {
+    "date": "2026-10-14",
+    "opp": "West Indies",
+    "res": "L"
+   },
+   {
+    "date": "2026-10-17",
+    "opp": "West Indies",
+    "res": "NR"
+   },
+   {
+    "date": "2026-10-22",
+    "opp": "New Zealand",
+    "res": "W"
+   },
+   {
+    "date": "2026-10-24",
+    "opp": "New Zealand",
+    "res": "W"
+   },
+   {
+    "date": "2026-10-27",
+    "opp": "New Zealand",
+    "res": "W"
+   },
+   {
+    "date": "2026-10-30",
+    "opp": "New Zealand",
+    "res": "L"
+   }
+  ],
+  "New Zealand": [
+   {
+    "date": "2026-03-17",
+    "opp": "South Africa",
+    "res": "W"
+   },
+   {
+    "date": "2026-03-20",
+    "opp": "South Africa",
+    "res": "W"
+   },
+   {
+    "date": "2026-03-22",
+    "opp": "South Africa",
+    "res": "L"
+   },
+   {
+    "date": "2026-03-25",
+    "opp": "South Africa",
+    "res": "L"
+   },
+   {
+    "date": "2026-04-27",
+    "opp": "Bangladesh",
+    "res": "L"
+   },
+   {
+    "date": "2026-05-02",
+    "opp": "Bangladesh",
+    "res": "W"
+   },
+   {
+    "date": "2026-10-22",
+    "opp": "India",
+    "res": "L"
+   },
+   {
+    "date": "2026-10-24",
+    "opp": "India",
+    "res": "L"
+   },
+   {
+    "date": "2026-10-27",
+    "opp": "India",
+    "res": "L"
+   },
+   {
+    "date": "2026-10-30",
+    "opp": "India",
+    "res": "W"
+   }
+  ]
+ },
+ "venue": {
+  "name": "Seddon Park, Hamilton",
+  "matches": 14,
+  "results": 13,
+  "bat_first_won": 8,
+  "chase_won": 5,
+  "avg_first_innings": 179.6,
+  "n_first_innings": 14,
+  "highest": {
+   "runs": 212,
+   "team": "New Zealand",
+   "date": "2019-02-10"
+  },
+  "team_records": {
+   "India": {
+    "played": 2,
+    "won": 1
+   },
+   "New Zealand": {
+    "played": 14,
+    "won": 11
+   }
+  },
+  "names_matched": [
+   "Seddon Park, Hamilton"
+  ]
+ },
+ "milestones": [
+  {
+   "team": "India",
+   "player": "CV Varun",
+   "what": "75 T20I wickets",
+   "now": 74,
+   "needs": 1
+  },
+  {
+   "team": "New Zealand",
+   "player": "DJ Mitchell",
+   "what": "2000 T20I runs",
+   "now": 1979,
+   "needs": 21
+  }
+ ],
+ "recent_form": [
+  {
+   "team": "India",
+   "player": "SV Samson",
+   "bat_inns": 10,
+   "bat_runs": 273,
+   "bat_balls": 155,
+   "bat_sr": 176.13,
+   "bowl_inns": 0,
+   "bowl_wkts": 0,
+   "bowl_balls": 0,
+   "bowl_econ": null
+  },
+  {
+   "team": "India",
+   "player": "Abhishek Sharma",
+   "bat_inns": 10,
+   "bat_runs": 402,
+   "bat_balls": 194,
+   "bat_sr": 207.22,
+   "bowl_inns": 10,
+   "bowl_wkts": 6,
+   "bowl_balls": 79,
+   "bowl_econ": 8.81
+  },
+  {
+   "team": "India",
+   "player": "Ishan Kishan",
+   "bat_inns": 10,
+   "bat_runs": 257,
+   "bat_balls": 156,
+   "bat_sr": 164.74,
+   "bowl_inns": 0,
+   "bowl_wkts": 0,
+   "bowl_balls": 0,
+   "bowl_econ": null
+  },
+  {
+   "team": "India",
+   "player": "SS Iyer",
+   "bat_inns": 10,
+   "bat_runs": 278,
+   "bat_balls": 172,
+   "bat_sr": 161.63,
+   "bowl_inns": 1,
+   "bowl_wkts": 0,
+   "bowl_balls": 2,
+   "bowl_econ": 6.0
+  },
+  {
+   "team": "India",
+   "player": "Tilak Varma",
+   "bat_inns": 10,
+   "bat_runs": 268,
+   "bat_balls": 164,
+   "bat_sr": 163.41,
+   "bowl_inns": 8,
+   "bowl_wkts": 5,
+   "bowl_balls": 63,
+   "bowl_econ": 6.1
+  },
+  {
+   "team": "India",
+   "player": "Naman Dhir",
+   "bat_inns": 8,
+   "bat_runs": 143,
+   "bat_balls": 59,
+   "bat_sr": 242.37,
+   "bowl_inns": 6,
+   "bowl_wkts": 5,
+   "bowl_balls": 72,
+   "bowl_econ": 11.42
+  },
+  {
+   "team": "India",
+   "player": "Nithish Kumar Reddy",
+   "bat_inns": 8,
+   "bat_runs": 201,
+   "bat_balls": 110,
+   "bat_sr": 182.73,
+   "bowl_inns": 9,
+   "bowl_wkts": 7,
+   "bowl_balls": 174,
+   "bowl_econ": 10.41
+  },
+  {
+   "team": "India",
+   "player": "B Kumar",
+   "bat_inns": 10,
+   "bat_runs": 44,
+   "bat_balls": 65,
+   "bat_sr": 67.69,
+   "bowl_inns": 10,
+   "bowl_wkts": 5,
+   "bowl_balls": 202,
+   "bowl_econ": 8.29
+  },
+  {
+   "team": "India",
+   "player": "Prince Yadav",
+   "bat_inns": 5,
+   "bat_runs": 39,
+   "bat_balls": 27,
+   "bat_sr": 144.44,
+   "bowl_inns": 10,
+   "bowl_wkts": 9,
+   "bowl_balls": 218,
+   "bowl_econ": 9.44
+  },
+  {
+   "team": "India",
+   "player": "Arshdeep Singh",
+   "bat_inns": 10,
+   "bat_runs": 37,
+   "bat_balls": 41,
+   "bat_sr": 90.24,
+   "bowl_inns": 10,
+   "bowl_wkts": 11,
+   "bowl_balls": 239,
+   "bowl_econ": 9.99
+  },
+  {
+   "team": "India",
+   "player": "CV Varun",
+   "bat_inns": 10,
+   "bat_runs": 8,
+   "bat_balls": 22,
+   "bat_sr": 36.36,
+   "bowl_inns": 10,
+   "bowl_wkts": 14,
+   "bowl_balls": 204,
+   "bowl_econ": 9.85
+  },
+  {
+   "team": "New Zealand",
+   "player": "TL Seifert",
+   "bat_inns": 10,
+   "bat_runs": 208,
+   "bat_balls": 146,
+   "bat_sr": 142.47,
+   "bowl_inns": 0,
+   "bowl_wkts": 0,
+   "bowl_balls": 0,
+   "bowl_econ": null
+  },
+  {
+   "team": "New Zealand",
+   "player": "FH Allen",
+   "bat_inns": 10,
+   "bat_runs": 345,
+   "bat_balls": 177,
+   "bat_sr": 194.92,
+   "bowl_inns": 0,
+   "bowl_wkts": 0,
+   "bowl_balls": 0,
+   "bowl_econ": null
+  },
+  {
+   "team": "New Zealand",
+   "player": "DJ Mitchell",
+   "bat_inns": 10,
+   "bat_runs": 267,
+   "bat_balls": 165,
+   "bat_sr": 161.82,
+   "bowl_inns": 10,
+   "bowl_wkts": 4,
+   "bowl_balls": 60,
+   "bowl_econ": 13.2
+  },
+  {
+   "team": "New Zealand",
+   "player": "GD Phillips",
+   "bat_inns": 10,
+   "bat_runs": 422,
+   "bat_balls": 242,
+   "bat_sr": 174.38,
+   "bowl_inns": 10,
+   "bowl_wkts": 3,
+   "bowl_balls": 102,
+   "bowl_econ": 10.0
+  },
+  {
+   "team": "New Zealand",
+   "player": "BJ Jacobs",
+   "bat_inns": 10,
+   "bat_runs": 254,
+   "bat_balls": 167,
+   "bat_sr": 152.1,
+   "bowl_inns": 0,
+   "bowl_wkts": 0,
+   "bowl_balls": 0,
+   "bowl_econ": null
+  },
+  {
+   "team": "New Zealand",
+   "player": "MG Bracewell",
+   "bat_inns": 10,
+   "bat_runs": 149,
+   "bat_balls": 95,
+   "bat_sr": 156.84,
+   "bowl_inns": 10,
+   "bowl_wkts": 6,
+   "bowl_balls": 138,
+   "bowl_econ": 9.09
+  },
+  {
+   "team": "New Zealand",
+   "player": "MJ Santner",
+   "bat_inns": 10,
+   "bat_runs": 158,
+   "bat_balls": 128,
+   "bat_sr": 123.44,
+   "bowl_inns": 10,
+   "bowl_wkts": 14,
+   "bowl_balls": 222,
+   "bowl_econ": 6.38
+  },
+  {
+   "team": "New Zealand",
+   "player": "NG Smith",
+   "bat_inns": 2,
+   "bat_runs": 8,
+   "bat_balls": 7,
+   "bat_sr": 114.29,
+   "bowl_inns": 5,
+   "bowl_wkts": 4,
+   "bowl_balls": 84,
+   "bowl_econ": 10.57
+  },
+  {
+   "team": "New Zealand",
+   "player": "AF Milne",
+   "bat_inns": 10,
+   "bat_runs": 45,
+   "bat_balls": 48,
+   "bat_sr": 93.75,
+   "bowl_inns": 10,
+   "bowl_wkts": 11,
+   "bowl_balls": 210,
+   "bowl_econ": 10.03
+  },
+  {
+   "team": "New Zealand",
+   "player": "JA Duffy",
+   "bat_inns": 10,
+   "bat_runs": 31,
+   "bat_balls": 33,
+   "bat_sr": 93.94,
+   "bowl_inns": 10,
+   "bowl_wkts": 10,
+   "bowl_balls": 189,
+   "bowl_econ": 11.59
+  },
+  {
+   "team": "New Zealand",
+   "player": "BM Tickner",
+   "bat_inns": 4,
+   "bat_runs": 11,
+   "bat_balls": 23,
+   "bat_sr": 47.83,
+   "bowl_inns": 10,
+   "bowl_wkts": 14,
+   "bowl_balls": 191,
+   "bowl_econ": 9.49
+  }
+ ],
+ "matchups": [
+  {
+   "balls": 69,
+   "runs": 76,
+   "dots": 21,
+   "comps": "ipl, t20i_m",
+   "t20i_balls": 54,
+   "outs": 3,
+   "batter": "SS Iyer",
+   "bowler": "MJ Santner",
+   "batting_team": "India",
+   "sr": 110.14
+  },
+  {
+   "balls": 58,
+   "runs": 106,
+   "dots": 25,
+   "comps": "ipl, t20i_m",
+   "t20i_balls": 52,
+   "outs": 3,
+   "batter": "DJ Mitchell",
+   "bowler": "Arshdeep Singh",
+   "batting_team": "New Zealand",
+   "sr": 182.76
+  },
+  {
+   "balls": 51,
+   "runs": 62,
+   "dots": 28,
+   "comps": "t20i_m",
+   "t20i_balls": 51,
+   "outs": 2,
+   "batter": "TL Seifert",
+   "bowler": "B Kumar",
+   "batting_team": "New Zealand",
+   "sr": 121.57
+  },
+  {
+   "balls": 51,
+   "runs": 113,
+   "dots": 22,
+   "comps": "ipl, t20i_m",
+   "t20i_balls": 46,
+   "outs": 2,
+   "batter": "Abhishek Sharma",
+   "bowler": "JA Duffy",
+   "batting_team": "India",
+   "sr": 221.57
+  },
+  {
+   "balls": 49,
+   "runs": 85,
+   "dots": 20,
+   "comps": "ipl, t20i_m",
+   "t20i_balls": 46,
+   "outs": 1,
+   "batter": "FH Allen",
+   "bowler": "Arshdeep Singh",
+   "batting_team": "New Zealand",
+   "sr": 173.47
+  },
+  {
+   "balls": 46,
+   "runs": 79,
+   "dots": 17,
+   "comps": "ipl, t20i_m",
+   "t20i_balls": 43,
+   "outs": 2,
+   "batter": "Ishan Kishan",
+   "bowler": "MJ Santner",
+   "batting_team": "India",
+   "sr": 171.74
+  },
+  {
+   "balls": 43,
+   "runs": 34,
+   "dots": 17,
+   "comps": "ipl, t20i_m",
+   "t20i_balls": 30,
+   "outs": 4,
+   "batter": "SV Samson",
+   "bowler": "MJ Santner",
+   "batting_team": "India",
+   "sr": 79.07
+  },
+  {
+   "balls": 41,
+   "runs": 64,
+   "dots": 21,
+   "comps": "t20i_m",
+   "t20i_balls": 41,
+   "outs": 1,
+   "batter": "GD Phillips",
+   "bowler": "Arshdeep Singh",
+   "batting_team": "New Zealand",
+   "sr": 156.1
+  },
+  {
+   "balls": 41,
+   "runs": 40,
+   "dots": 17,
+   "comps": "ipl, t20i_m",
+   "t20i_balls": 34,
+   "outs": 3,
+   "batter": "MJ Santner",
+   "bowler": "Arshdeep Singh",
+   "batting_team": "New Zealand",
+   "sr": 97.56
+  },
+  {
+   "balls": 38,
+   "runs": 86,
+   "dots": 8,
+   "comps": "t20i_m",
+   "t20i_balls": 38,
+   "outs": 1,
+   "batter": "GD Phillips",
+   "bowler": "Nithish Kumar Reddy",
+   "batting_team": "New Zealand",
+   "sr": 226.32
+  },
+  {
+   "balls": 31,
+   "runs": 29,
+   "dots": 17,
+   "comps": "ipl, t20i_m",
+   "t20i_balls": 27,
+   "outs": 3,
+   "batter": "Ishan Kishan",
+   "bowler": "JA Duffy",
+   "batting_team": "India",
+   "sr": 93.55
+  },
+  {
+   "balls": 29,
+   "runs": 38,
+   "dots": 10,
+   "comps": "ipl, t20i_m",
+   "t20i_balls": 23,
+   "outs": 2,
+   "batter": "DJ Mitchell",
+   "bowler": "B Kumar",
+   "batting_team": "New Zealand",
+   "sr": 131.03
+  },
+  {
+   "balls": 27,
+   "runs": 44,
+   "dots": 11,
+   "comps": "ipl, t20i_m",
+   "t20i_balls": 26,
+   "outs": 4,
+   "batter": "TL Seifert",
+   "bowler": "Arshdeep Singh",
+   "batting_team": "New Zealand",
+   "sr": 162.96
+  },
+  {
+   "balls": 26,
+   "runs": 59,
+   "dots": 8,
+   "comps": "t20i_m",
+   "t20i_balls": 26,
+   "outs": 0,
+   "batter": "GD Phillips",
+   "bowler": "B Kumar",
+   "batting_team": "New Zealand",
+   "sr": 226.92
+  },
+  {
+   "balls": 25,
+   "runs": 27,
+   "dots": 7,
+   "comps": "ipl, t20i_m",
+   "t20i_balls": 18,
+   "outs": 0,
+   "batter": "Tilak Varma",
+   "bowler": "MJ Santner",
+   "batting_team": "India",
+   "sr": 108.0
+  },
+  {
+   "balls": 25,
+   "runs": 18,
+   "dots": 10,
+   "comps": "ipl, t20i_m",
+   "t20i_balls": 20,
+   "outs": 0,
+   "batter": "DJ Mitchell",
+   "bowler": "CV Varun",
+   "batting_team": "New Zealand",
+   "sr": 72.0
+  },
+  {
+   "balls": 23,
+   "runs": 29,
+   "dots": 13,
+   "comps": "ipl, t20i_m",
+   "t20i_balls": 22,
+   "outs": 2,
+   "batter": "Ishan Kishan",
+   "bowler": "AF Milne",
+   "batting_team": "India",
+   "sr": 126.09
+  },
+  {
+   "balls": 23,
+   "runs": 36,
+   "dots": 6,
+   "comps": "t20i_m",
+   "t20i_balls": 23,
+   "outs": 1,
+   "batter": "BJ Jacobs",
+   "bowler": "Nithish Kumar Reddy",
+   "batting_team": "New Zealand",
+   "sr": 156.52
+  },
+  {
+   "balls": 21,
+   "runs": 41,
+   "dots": 6,
+   "comps": "ipl, t20i_m",
+   "t20i_balls": 16,
+   "outs": 1,
+   "batter": "Abhishek Sharma",
+   "bowler": "MJ Santner",
+   "batting_team": "India",
+   "sr": 195.24
+  },
+  {
+   "balls": 21,
+   "runs": 35,
+   "dots": 10,
+   "comps": "ipl, t20i_m",
+   "t20i_balls": 19,
+   "outs": 2,
+   "batter": "FH Allen",
+   "bowler": "B Kumar",
+   "batting_team": "New Zealand",
+   "sr": 166.67
+  },
+  {
+   "balls": 20,
+   "runs": 26,
+   "dots": 10,
+   "comps": "ipl, t20i_m",
+   "t20i_balls": 15,
+   "outs": 3,
+   "batter": "SV Samson",
+   "bowler": "JA Duffy",
+   "batting_team": "India",
+   "sr": 130.0
+  },
+  {
+   "balls": 20,
+   "runs": 27,
+   "dots": 6,
+   "comps": "ipl, t20i_m",
+   "t20i_balls": 15,
+   "outs": 0,
+   "batter": "MJ Santner",
+   "bowler": "B Kumar",
+   "batting_team": "New Zealand",
+   "sr": 135.0
+  },
+  {
+   "balls": 19,
+   "runs": 34,
+   "dots": 7,
+   "comps": "t20i_m",
+   "t20i_balls": 19,
+   "outs": 1,
+   "batter": "Naman Dhir",
+   "bowler": "MJ Santner",
+   "batting_team": "India",
+   "sr": 178.95
+  },
+  {
+   "balls": 19,
+   "runs": 53,
+   "dots": 9,
+   "comps": "t20i_m",
+   "t20i_balls": 19,
+   "outs": 0,
+   "batter": "Abhishek Sharma",
+   "bowler": "AF Milne",
+   "batting_team": "India",
+   "sr": 278.95
+  },
+  {
+   "balls": 18,
+   "runs": 33,
+   "dots": 6,
+   "comps": "t20i_m",
+   "t20i_balls": 18,
+   "outs": 0,
+   "batter": "GD Phillips",
+   "bowler": "Prince Yadav",
+   "batting_team": "New Zealand",
+   "sr": 183.33
+  },
+  {
+   "balls": 17,
+   "runs": 29,
+   "dots": 3,
+   "comps": "t20i_m",
+   "t20i_balls": 17,
+   "outs": 0,
+   "batter": "DJ Mitchell",
+   "bowler": "Nithish Kumar Reddy",
+   "batting_team": "New Zealand",
+   "sr": 170.59
+  },
+  {
+   "balls": 16,
+   "runs": 22,
+   "dots": 4,
+   "comps": "t20i_m",
+   "t20i_balls": 16,
+   "outs": 0,
+   "batter": "SS Iyer",
+   "bowler": "NG Smith",
+   "batting_team": "India",
+   "sr": 137.5
+  },
+  {
+   "balls": 16,
+   "runs": 25,
+   "dots": 8,
+   "comps": "ipl, t20i_m",
+   "t20i_balls": 12,
+   "outs": 2,
+   "batter": "FH Allen",
+   "bowler": "Prince Yadav",
+   "batting_team": "New Zealand",
+   "sr": 156.25
+  },
+  {
+   "balls": 16,
+   "runs": 24,
+   "dots": 3,
+   "comps": "ipl, t20i_m",
+   "t20i_balls": 13,
+   "outs": 0,
+   "batter": "GD Phillips",
+   "bowler": "CV Varun",
+   "batting_team": "New Zealand",
+   "sr": 150.0
+  },
+  {
+   "balls": 16,
+   "runs": 22,
+   "dots": 5,
+   "comps": "t20i_m",
+   "t20i_balls": 16,
+   "outs": 0,
+   "batter": "BJ Jacobs",
+   "bowler": "Prince Yadav",
+   "batting_team": "New Zealand",
+   "sr": 137.5
+  },
+  {
+   "balls": 16,
+   "runs": 24,
+   "dots": 5,
+   "comps": "t20i_m",
+   "t20i_balls": 16,
+   "outs": 0,
+   "batter": "Tilak Varma",
+   "bowler": "JA Duffy",
+   "batting_team": "India",
+   "sr": 150.0
+  },
+  {
+   "balls": 16,
+   "runs": 31,
+   "dots": 7,
+   "comps": "ipl, t20i_m",
+   "t20i_balls": 15,
+   "outs": 2,
+   "batter": "Abhishek Sharma",
+   "bowler": "MG Bracewell",
+   "batting_team": "India",
+   "sr": 193.75
+  },
+  {
+   "balls": 15,
+   "runs": 14,
+   "dots": 5,
+   "comps": "ipl, t20i_m",
+   "t20i_balls": 8,
+   "outs": 1,
+   "batter": "Tilak Varma",
+   "bowler": "MG Bracewell",
+   "batting_team": "India",
+   "sr": 93.33
+  },
+  {
+   "balls": 15,
+   "runs": 29,
+   "dots": 5,
+   "comps": "t20i_m",
+   "t20i_balls": 15,
+   "outs": 0,
+   "batter": "MJ Santner",
+   "bowler": "CV Varun",
+   "batting_team": "New Zealand",
+   "sr": 193.33
+  },
+  {
+   "balls": 15,
+   "runs": 8,
+   "dots": 10,
+   "comps": "t20i_m",
+   "t20i_balls": 15,
+   "outs": 2,
+   "batter": "Ishan Kishan",
+   "bowler": "MG Bracewell",
+   "batting_team": "India",
+   "sr": 53.33
+  },
+  {
+   "balls": 13,
+   "runs": 29,
+   "dots": 0,
+   "comps": "t20i_m",
+   "t20i_balls": 13,
+   "outs": 0,
+   "batter": "DJ Mitchell",
+   "bowler": "Prince Yadav",
+   "batting_team": "New Zealand",
+   "sr": 223.08
+  },
+  {
+   "balls": 13,
+   "runs": 26,
+   "dots": 3,
+   "comps": "t20i_m",
+   "t20i_balls": 13,
+   "outs": 0,
+   "batter": "BJ Jacobs",
+   "bowler": "B Kumar",
+   "batting_team": "New Zealand",
+   "sr": 200.0
+  },
+  {
+   "balls": 12,
+   "runs": 9,
+   "dots": 7,
+   "comps": "t20i_m",
+   "t20i_balls": 12,
+   "outs": 0,
+   "batter": "Ishan Kishan",
+   "bowler": "GD Phillips",
+   "batting_team": "India",
+   "sr": 75.0
+  },
+  {
+   "balls": 12,
+   "runs": 12,
+   "dots": 7,
+   "comps": "ipl, t20i_m",
+   "t20i_balls": 10,
+   "outs": 3,
+   "batter": "SS Iyer",
+   "bowler": "AF Milne",
+   "batting_team": "India",
+   "sr": 100.0
+  },
+  {
+   "balls": 12,
+   "runs": 23,
+   "dots": 2,
+   "comps": "t20i_m",
+   "t20i_balls": 12,
+   "outs": 0,
+   "batter": "SS Iyer",
+   "bowler": "BM Tickner",
+   "batting_team": "India",
+   "sr": 191.67
+  },
+  {
+   "balls": 12,
+   "runs": 17,
+   "dots": 8,
+   "comps": "t20i_m",
+   "t20i_balls": 12,
+   "outs": 0,
+   "batter": "Tilak Varma",
+   "bowler": "AF Milne",
+   "batting_team": "India",
+   "sr": 141.67
+  },
+  {
+   "balls": 12,
+   "runs": 19,
+   "dots": 4,
+   "comps": "t20i_m",
+   "t20i_balls": 12,
+   "outs": 0,
+   "batter": "BJ Jacobs",
+   "bowler": "Arshdeep Singh",
+   "batting_team": "New Zealand",
+   "sr": 158.33
+  },
+  {
+   "balls": 12,
+   "runs": 25,
+   "dots": 6,
+   "comps": "t20i_m",
+   "t20i_balls": 12,
+   "outs": 0,
+   "batter": "Tilak Varma",
+   "bowler": "NG Smith",
+   "batting_team": "India",
+   "sr": 208.33
+  }
+ ],
+ "matchup_rules": {
+  "min_balls": 12,
+  "comps": [
+   "t20i_m",
+   "ipl",
+   "bbl",
+   "sa20",
+   "cpl",
+   "mlc",
+   "ilt20"
+  ],
+  "note": "Balls faced exclude wides. Outs = dismissals credited to the bowler."
+ }
+}
