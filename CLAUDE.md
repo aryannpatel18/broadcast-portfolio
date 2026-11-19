@@ -31,6 +31,18 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   ONLY from `data/career_totals.csv` (official figure at its as-of date + later matches in the data, both shown).
   Any Cricsheet average/total is labelled with its period ("in the data since 2008, 302 innings"), never "career" or
   "overall". Fact scope reads "in ODIs (data since 2002)". Streak facts can be broken by missing matches: "to verify".
+- **COVERAGE RULE (Aryan, 20 Nov 2026):** `analysis/coverage/audit.py` -> `data/coverage_gaps.csv`. Official match lists
+  in `data/official_matches.csv` (Wikipedia, partial: India Sep 2025-Nov 2026; Australia and Sri Lanka a few tours;
+  "List of <team> ... matches" pages don't exist). Numbering gaps since 2023 (all teams): ODI 58, Test 8, T20I 934 men /
+  308 women. Every real gap found so far is an Afghanistan match (withheld by Cricsheet) or abandoned without a ball.
+  Each fact gets coverage = clear / gap / unchecked (`packs/data.py: coverage`). Exact counts (streaks, droughts,
+  "not beaten since", milestones) are DROPPED on a gap; records/averages are kept and marked "may be incomplete";
+  "unchecked" is shown on the page.
+- **Verify:** `analysis/verify/<slug>.md` per published pack (every milestone and fact, Cricinfo link). A pack shows
+  "Verified by Aryan" only when `verified` = yes in `data/published_packs.csv`.
+- **Bowler types:** 371 rows now (+112 from Wikipedia infoboxes, 20 Nov). Still below 90% of balls for 49 of 52
+  fixture teams (`analysis/coverage/type_needs.py`); ~250 bowlers left (BBL, ILT20, women's T20I/Test, men's Test).
+- **Print:** checked by printing with headless Edge (`--print-to-pdf`): Test pack = 5 A4 pages.
 - **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
   Graphics package, Storylines, WPL, About/Contact.
 

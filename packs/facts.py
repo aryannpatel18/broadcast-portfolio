@@ -1,4 +1,4 @@
-"""
+﻿"""
 Unique stats engine: unusual, on-air-worthy facts for one fixture.
 
 Rules (Aryan, 19 Nov 2026):
@@ -14,13 +14,15 @@ from math import log10
 
 import pandas as pd
 
-from .data import DATA, gaps, player_names, poisson_tail, rnd, team_matches, bowler_types
+from .data import DATA, bowler_types, coverage, gaps, player_names, poisson_tail, rnd, team_matches
 
 MIN_MATCHUP_BALLS = 40
 MIN_STREAK = 5
 MIN_VENUE_MATCHES = 5
 MIN_VENUE_INNINGS = 5
 TOP_N, PER_KIND = 8, 2
+DROP_ON_GAP = {"team streak", "toss streak", "chasing streak", "head to head", "venue record", "venue streak",
+               "form streak", "six drought", "type drought", "never out", "milestone"}
 
 
 class Facts:
@@ -37,17 +39,30 @@ class Facts:
         self.verified = set(pd.read_csv(vf)["fact_id"]) if vf.exists() else set()
 
     # ------------------------------------------------------------------ #
-    def add(self, kind, text, sample, score, recheck, verify=True):
+    def add(self, kind, text, sample, score, recheck, verify=True, cov=None):
+        """cov = (teams, pair, start): the teams whose missing matches could change this fact, whether only
+        matches BETWEEN them matter (pair), and the first date of the fact's period."""
         fid = hashlib.sha1(f"{self.fx.slug}|{kind}|{text}".encode()).hexdigest()[:12]
         try:
             ok = bool(recheck())
         except Exception as e:  # a failing re-check is a dropped fact, never a shown one
             ok, text = False, f"{text} (re-check error: {e})"
         if not ok:
-            self.dropped.append({"kind": kind, "text": text})
+            self.dropped.append({"kind": kind, "text": text, "why": "re-check failed"})
+            return
+        teams, pair, start = cov if cov else ((self.fx.team1, self.fx.team2), False, self.m.date.min())
+        # The period ends at these teams' last match in the data (not the data-through date).
+        last = self.m[self.m.team1.isin(teams) | self.m.team2.isin(teams)].date.max()
+        c = coverage(self.fx.competition, teams, pair, start, last)
+        # A known gap inside an exact count (streak, drought, "not beaten since") makes it unreliable: drop it.
+        # Records and matchup totals are kept but marked "may be incomplete".
+        if c["status"] == "gap" and kind in DROP_ON_GAP:
+            self.dropped.append({"kind": kind, "text": text, "why": f"coverage gap: {c['note']}"})
             return
         self.out.append({"id": fid, "kind": kind, "text": text, "sample": sample, "score": round(score, 2),
-                         "scope": "in Cricsheet data", "to_verify": verify and fid not in self.verified})
+                         "scope": "in Cricsheet data", "to_verify": verify and fid not in self.verified,
+                         "coverage": c["status"], "coverage_note": c["note"],
+                         "period_from": f"{pd.Timestamp(start):%Y-%m-%d}"})
 
     def regular_bowlers(self, team):
         last = team_matches(self.m, team).tail(10 if self.fx.format != "Test" else 5).match_id
@@ -73,14 +88,15 @@ class Facts:
                     rows = d[(d.batter_id == bi) & (d.bowler_id == wi)]
                     return int(rows.ball_faced.sum()), int(sum(1 for r in rows.itertuples() if r.is_bowler_wicket and r.player_dismissed == r.batter))
                 p_more = poisson_tail(outs, balls * rate)
+                cov = ((bat_t, bowl_t), True, g.date.min())     # only matches between the two teams matter
                 if outs >= 3 and p_more < 0.1:
                     self.add("bowler v batter", f"{bowl} has dismissed {bat} {outs} times {self.scope}, in {balls} balls.",
-                             f"{balls} balls", -log10(p_more), lambda r=recount, o=outs, b=balls: r() == (b, o))
+                             f"{balls} balls", -log10(p_more), lambda r=recount, o=outs, b=balls: r() == (b, o), cov=cov)
                 if outs == 0:
                     p0 = (1 - rate) ** balls
                     if p0 < 0.1:
                         self.add("never out", f"{bowl} has never dismissed {bat} {self.scope}: {runs} runs off {balls} balls.",
-                                 f"{balls} balls", -log10(p0), lambda r=recount, b=balls: r() == (b, 0))
+                                 f"{balls} balls", -log10(p0), lambda r=recount, b=balls: r() == (b, 0), cov=cov)
 
     def streak_facts(self):
         fx, m = self.fx, self.m
@@ -91,18 +107,20 @@ class Facts:
                 n = _run(res, v)
                 if n >= MIN_STREAK:
                     self.add("team streak", f"{t} have {word} their last {n} matches {self.scope}.", f"{len(tm)} matches",
-                             n * log10(2), lambda t=t, v=v, n=n: _recheck_results(self.m, t, v) == n)
+                             n * log10(2), lambda t=t, v=v, n=n: _recheck_results(self.m, t, v) == n,
+                             cov=((t,), False, tm.date.iloc[-n]))
             toss = ["W" if x == t else "L" for x in tm.toss_winner]
             for v, word in (("W", "won"), ("L", "lost")):
                 n = _run(toss, v)
                 if n >= MIN_STREAK:
                     self.add("toss streak", f"{t} have {word} the toss in their last {n} matches {self.scope}.", f"{n} tosses",
-                             n * log10(2), lambda t=t, v=v, n=n: _recheck_toss(self.m, t, v) == n)
-            ch = self.chases(t)
+                             n * log10(2), lambda t=t, v=v, n=n: _recheck_toss(self.m, t, v) == n,
+                             cov=((t,), False, tm.date.iloc[-n]))
+            ch, ch_dates = self.chases(t, dates=True)
             n = _run(ch, True)
             if n >= MIN_STREAK:
                 self.add("chasing streak", f"{t} have won their last {n} completed chases {self.scope}.", f"{len(ch)} chases",
-                         n * log10(2), lambda t=t, n=n: _run(self.chases(t, slow=True), True) == n)
+                         n * log10(2), lambda t=t, n=n: _run(self.chases(t), True) == n, cov=((t,), False, ch_dates[-n]))
         h = m[m[["team1", "team2"]].apply(frozenset, axis=1) == frozenset((fx.team1, fx.team2))]
         for t, o in ((fx.team1, fx.team2), (fx.team2, fx.team1)):
             res = ["W" if w == t else "N" for w in h.match_winner]
@@ -111,18 +129,20 @@ class Facts:
                 last_win = h[h.match_winner == t].date.max()
                 since = f"since {last_win:%B %Y}" if pd.notna(last_win) else "in any of their meetings"
                 self.add("head to head", f"{t} have not beaten {o} {self.scope} {since}: {n} matches without a win.",
-                         f"{len(h)} meetings", n * log10(2), lambda t=t, n=n, h=h: sum(1 for _ in _tail_until(list(h.match_winner), t)) == n)
+                         f"{len(h)} meetings", n * log10(2), lambda t=t, n=n, h=h: sum(1 for _ in _tail_until(list(h.match_winner), t)) == n,
+                         cov=((t, o), True, h.date.iloc[-n]))
 
-    def chases(self, team, slow=False):
+    def chases(self, team, dates=False):
         m, d = self.m, self.d
         tm = team_matches(m, team)
         tm = tm[tm.outcome == "result"]
         second = d[d.innings == 2].drop_duplicates("match_id").set_index("match_id").batting_team
-        out = []
+        out, when = [], []
         for r in tm.itertuples():
             if r.match_id in second.index and second[r.match_id] == team:
                 out.append(r.match_winner == team)
-        return out
+                when.append(r.date)
+        return (out, when) if dates else out
 
     def venue_facts(self):
         fx, m, d = self.fx, self.m, self.d
@@ -139,14 +159,16 @@ class Facts:
                 if won in (0, len(tv)):
                     word = "won all" if won else "not won any"
                     self.add("venue record", f"{t} have {word} of their {len(tv)} matches at {ground} {self.scope}.",
-                             f"{len(tv)} matches", len(tv) * log10(2), lambda tv=tv, won=won, t=t: int(sum(1 for w in tv.match_winner if w == t)) == won)
+                             f"{len(tv)} matches", len(tv) * log10(2), lambda tv=tv, won=won, t=t: int(sum(1 for w in tv.match_winner if w == t)) == won,
+                             cov=((t,), False, tv.date.min()))
         if fx.format != "Test":
             first = d[(d.innings == 1) & d.match_id.isin(vm.match_id)].drop_duplicates("match_id").set_index("match_id").batting_team
             seq = [r.match_winner == first.get(r.match_id) for r in vm[vm.outcome == "result"].itertuples()]
             n = _run(seq, False)
             if n >= MIN_STREAK:
                 self.add("venue streak", f"The side batting second has won the last {n} completed matches at {ground} {self.scope}.",
-                         f"{len(seq)} results here", n * log10(2), lambda n=n, seq=seq: all(not x for x in seq[-n:]) and (len(seq) == n or seq[-n - 1]))
+                         f"{len(seq)} results here", n * log10(2), lambda n=n, seq=seq: all(not x for x in seq[-n:]) and (len(seq) == n or seq[-n - 1]),
+                         cov=(tuple(set(vm.team1) | set(vm.team2)), False, vm[vm.outcome == "result"].date.iloc[-n]))
         # Player records at the ground: clearly better than overall, 5+ innings here
         vd = d[d.match_id.isin(vm.match_id)]
         for t in (fx.team1, fx.team2):
@@ -166,7 +188,7 @@ class Facts:
                 if avg_h >= 1.5 * avg_a and avg_h >= 40:
                     self.add("player at venue", f"{self.nm[pid]} averages {avg_h:.2f} at {ground} ({inns} innings), against {avg_a:.2f} in all {self.fmt_plural} in the data since {since} ({n_all} innings).",
                              f"{inns} innings here", 1.0 + min(1.5, avg_h / avg_a - 1.5), lambda pid=pid, a=avg_h: abs(vd[vd.batter_id == pid].batter_runs.sum() / int((vd.player_dismissed == self.nm[pid]).sum()) - a) < 1e-9,
-                             verify=False)
+                             verify=False, cov=((t,), False, allb.date.min()))
 
     def form_facts(self):
         fx, d = self.fx, self.d
@@ -174,11 +196,13 @@ class Facts:
         rate50 = (inns.runs >= 50).mean()
         for t in (fx.team1, fx.team2):
             for pid in self.sq[t]:
-                s = list(inns[inns.batter_id == pid].runs >= 50)
+                pi = inns[inns.batter_id == pid]
+                s = list(pi.runs >= 50)
                 n = _run(s, True)
                 if n >= MIN_STREAK:
                     self.add("form streak", f"{self.nm[pid]} has scored 50 or more in each of {self.pro} last {n} innings {self.scope}.",
-                             f"{len(s)} innings", -log10(rate50 ** n), lambda pid=pid, n=n: (d[d.batter_id == pid].groupby("match_id").batter_runs.sum().reindex(inns[inns.batter_id == pid].match_id).tail(n) >= 50).all())
+                             f"{len(s)} innings", -log10(rate50 ** n), lambda pid=pid, n=n: (d[d.batter_id == pid].groupby("match_id").batter_runs.sum().reindex(inns[inns.batter_id == pid].match_id).tail(n) >= 50).all(),
+                             cov=((t,), False, pi.date.iloc[-n]))
 
     def drought_facts(self):
         fx, d = self.fx, self.d
@@ -194,7 +218,8 @@ class Facts:
                 p = (1 - six_rate) ** since
                 if p < 0.05:
                     self.add("six drought", f"{self.nm[pid]} has bowled {since} balls in a row without conceding a six {self.scope}.",
-                             f"{len(b)} balls bowled", -log10(p), lambda b=b, since=since: (not b.is_six.tail(since).any()) and (since == len(b) or b.is_six.iloc[-since - 1]))
+                             f"{len(b)} balls bowled", -log10(p), lambda b=b, since=since: (not b.is_six.tail(since).any()) and (since == len(b) or b.is_six.iloc[-since - 1]),
+                             cov=((t,), False, b.date.iloc[-since]))
         bt = bowler_types()
         typ = legal.bowler_id.map(bt)
         for kind in ("pace", "spin"):
@@ -212,7 +237,8 @@ class Facts:
                         runs = int(b.batter_runs.tail(since).sum())
                         self.add("type drought", f"{self.nm[pid]} has faced {since} balls of {kind} in a row without being out to it, scoring {runs} {self.scope}.",
                                  f"{len(b)} balls v {kind} (known types only)", -log10(p),
-                                 lambda b=b, since=since: not ((b.is_bowler_wicket > 0) & (b.player_dismissed == b.batter)).tail(since).any())
+                                 lambda b=b, since=since: not ((b.is_bowler_wicket > 0) & (b.player_dismissed == b.batter)).tail(since).any(),
+                                 cov=((t,), False, b.date.iloc[-since]))
 
     def record_facts(self):
         fx, m, d = self.fx, self.m, self.d
@@ -220,28 +246,30 @@ class Facts:
         if len(h) < 3:
             return
         hd = d[d.match_id.isin(h.match_id)]
+        pair = ((fx.team1, fx.team2), True, h.date.min())
         inn = hd.groupby(["match_id", "innings"]).agg(runs=("total_runs", "sum"), w=("is_wicket", "sum"), team=("batting_team", "first")).reset_index()
         top = inn.loc[inn.runs.idxmax()]
         yr = h.set_index("match_id").loc[top.match_id, "date"].year
         self.add("fixture record", f"The highest total in {fx.team1} v {fx.team2} matches {self.scope} is {int(top.runs)}/{int(top.w)} by {top.team} ({yr}).",
-                 f"{len(h)} meetings", 1.0, lambda v=int(top.runs): int(hd.groupby(["match_id", "innings"]).total_runs.sum().max()) == v, verify=True)
+                 f"{len(h)} meetings", 1.0, lambda v=int(top.runs): int(hd.groupby(["match_id", "innings"]).total_runs.sum().max()) == v, verify=True, cov=pair)
         sc = hd.groupby(["match_id", "batter_id"]).agg(runs=("batter_runs", "sum"), balls=("ball_faced", "sum")).reset_index()
         bs = sc.loc[sc.runs.idxmax()]
         yr = h.set_index("match_id").loc[bs.match_id, "date"].year
         self.add("fixture record", f"The highest individual score in {fx.team1} v {fx.team2} matches {self.scope} is {int(bs.runs)} off {int(bs.balls)} by {self.nm[bs.batter_id]} ({yr}).",
-                 f"{len(h)} meetings", 1.0, lambda v=int(bs.runs): int(hd.groupby(["match_id", "batter_id"]).batter_runs.sum().max()) == v, verify=True)
+                 f"{len(h)} meetings", 1.0, lambda v=int(bs.runs): int(hd.groupby(["match_id", "batter_id"]).batter_runs.sum().max()) == v, verify=True, cov=pair)
         if fx.format != "Test":
             fig = hd.groupby(["match_id", "bowler_id"]).agg(w=("is_bowler_wicket", "sum"), r=("bowler_runs", "sum")).reset_index().sort_values(["w", "r"], ascending=[False, True]).iloc[0]
             yr = h.set_index("match_id").loc[fig.match_id, "date"].year
             self.add("fixture record", f"The best bowling in {fx.team1} v {fx.team2} matches {self.scope} is {int(fig.w)}-{int(fig.r)} by {self.nm[fig.bowler_id]} ({yr}).",
-                     f"{len(h)} meetings", 0.9, lambda w=int(fig.w): int(hd.groupby(["match_id", "bowler_id"]).is_bowler_wicket.sum().max()) == w, verify=True)
+                     f"{len(h)} meetings", 0.9, lambda w=int(fig.w): int(hd.groupby(["match_id", "bowler_id"]).is_bowler_wicket.sum().max()) == w, verify=True, cov=pair)
 
     def milestone_facts(self, ms):
         # Milestones come only from official career totals (sections.milestones).
         for x in ms[:3]:
             unit = x["unit"] if x["needs"] != 1 else x["unit"].rstrip("s")
             self.add("milestone", f"{x['player']} needs {x['needs']} {unit} for {x['what']}.",
-                     f"{x['now']:,} now: {x['basis']}", 1.3, lambda x=x: x["needs"] > 0)
+                     f"{x['now']:,} now: {x['basis']}", 1.3, lambda x=x: x["needs"] > 0,
+                     cov=((x["team"],), False, x["as_of"]))   # only matches after the official as-of date come from the data
 
     # ------------------------------------------------------------------ #
     def run(self, ms):

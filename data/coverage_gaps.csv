@@ -1,0 +1,7 @@
+format,date,team1,team2,venue,result,affects_stats,reason,basis,source_url
+T20I,2025-12-17,India,South Africa,Ekana Cricket Stadium,Match abandoned,False,abandoned without a ball (Cricsheet has no ball-by-ball for these),verbatim,https://en.wikipedia.org/wiki/International_cricket_in_2025%E2%80%9326
+Test,2026-06-06,India,Afghanistan,Maharaja Yadavindra Singh International Cricket Stadium,India by an innings and 300 runs,True,Afghanistan match: withheld by Cricsheet,verbatim,https://en.wikipedia.org/wiki/International_cricket_in_2026
+ODI,2026-06-13,India,Afghanistan,Himachal Pradesh Cricket Association Stadium,India by 7 wickets,True,Afghanistan match: withheld by Cricsheet,verbatim,https://en.wikipedia.org/wiki/International_cricket_in_2026
+ODI,2026-06-17,India,Afghanistan,Ekana Cricket Stadium,India by 170 runs,True,Afghanistan match: withheld by Cricsheet,verbatim,https://en.wikipedia.org/wiki/International_cricket_in_2026
+ODI,2026-06-20,India,Afghanistan,M. A. Chidambaram Stadium,India by 9 wickets,True,Afghanistan match: withheld by Cricsheet,verbatim,https://en.wikipedia.org/wiki/International_cricket_in_2026
+T20I,2025-09-18,Sri Lanka,Afghanistan,Sheikh Zayed Cricket Stadium,Sri Lanka by 6 wickets,True,Afghanistan match: withheld by Cricsheet,verbatim,https://en.wikipedia.org/wiki/International_cricket_in_2025%E2%80%9326

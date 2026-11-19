@@ -2,7 +2,9 @@
 import numpy as np
 import pandas as pd
 
-from .data import (bowler_types, captains, gaps, info_players, official_now, overs, player_names, result_text, rnd,
+DROPPED_MILESTONES = []   # reset per pack by make_packs.py
+
+from .data import (bowler_types, captains, coverage, gaps, info_players, official_now, overs, player_names, result_text, rnd,
                    run_length, team_matches)
 
 PHASES = {"T20": ["powerplay", "middle", "death"], "ODI": ["powerplay", "middle", "death"]}
@@ -224,8 +226,13 @@ def milestones(fx, d, sq):
                     continue
                 nxt = (val // step + 1) * step
                 if val >= step // 2 and nxt - val <= within:
+                    # Matches after the official date come from the data: a known missing match makes the count wrong.
+                    c = coverage(fx.competition, (t,), False, o["as_of"], d.date.max())
+                    if c["status"] == "gap":
+                        DROPPED_MILESTONES.append({"player": nm[pid], "what": f"{nxt:,} {o['format']} {unit}", "why": c["note"]})
+                        continue
                     out.append({"team": t, "player": nm[pid], "what": f"{nxt:,} {o['format']} {unit}", "unit": unit,
-                                "now": val, "needs": nxt - val, "basis": basis, "to_verify": True})
+                                "now": val, "needs": nxt - val, "basis": basis, "as_of": o["as_of"], "to_verify": True})
     return sorted(out, key=lambda x: x["needs"])
 
 

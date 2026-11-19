@@ -91,6 +91,46 @@ def official_now(comp, pid, d):
 
 
 @lru_cache(None)
+def _coverage_tables():
+    g = pd.read_csv(DATA / "coverage_gaps.csv") if (DATA / "coverage_gaps.csv").exists() else pd.DataFrame()
+    if len(g):
+        g = g[g.affects_stats.astype(bool)].assign(date=lambda x: pd.to_datetime(x.date))
+    o = pd.read_csv(DATA / "official_matches.csv").assign(date=lambda x: pd.to_datetime(x.date))
+    # team -> (first, last) date its official list covers
+    checked = {k: (v.min(), v.max()) for k, v in o.groupby(["team1", "format"]).date}
+    return g, checked
+
+
+def coverage(comp, teams, pair, start, end):
+    """Is any official match missing from the data in this fact's period?
+    'gap'       a known missing match (data/coverage_gaps.csv) involves these teams in the period
+    'unchecked' part of the period is outside the checked official lists (or a league: not audited)
+    'clear'     the whole period is inside the checked lists and has no known gap"""
+    fmt = OFFICIAL_FORMAT.get(comp)
+    if fmt is None or "_w" in comp:
+        return {"status": "unchecked", "note": "coverage not audited for this competition"}
+    g, checked = _coverage_tables()
+    start, end = pd.Timestamp(start), pd.Timestamp(end)
+    if len(g):
+        x = g[(g.format == fmt) & g.date.between(start, end)]
+        x = x[x.apply(lambda r: {r.team1, r.team2} == set(teams), axis=1)] if pair else x[x.team1.isin(teams) | x.team2.isin(teams)]
+        if len(x):
+            return {"status": "gap", "note": "; ".join(f"{r.team1} v {r.team2} {r.date:%d %b %Y} ({r.reason})" for r in x.itertuples())}
+    wins = [checked.get((t, fmt)) for t in teams]
+    known = [w for w in wins if w is not None]
+    if pair:   # a match between the two teams is on either team's list, so one covering list is enough
+        ok = any(w[0] <= start and w[1] >= end - pd.Timedelta(days=3) for w in known)
+    else:
+        ok = len(known) == len(wins) and all(w[0] <= start and w[1] >= end - pd.Timedelta(days=3) for w in known)
+    if not ok:
+        if not known:
+            return {"status": "unchecked", "note": "no official match list checked for this team"}
+        span = "; ".join(f"{w[0]:%b %Y} to {w[1]:%b %Y}" for w in known)
+        return {"status": "unchecked", "note": f"official match list checked only {span}"}
+    return {"status": "clear", "note": "no missing matches in this period"}
+
+
+@lru_cache(None)
 def captains():
     return pd.read_csv(DATA / "captains.csv").fillna("")
 

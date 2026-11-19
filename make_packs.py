@@ -30,6 +30,46 @@ def approved():
     return set(pd.read_csv(f)["slug"]) if f.exists() else set()
 
 
+def verified():
+    """Packs Aryan has ticked off (published_packs.csv, column verified = yes)."""
+    f = DATA / "published_packs.csv"
+    if not f.exists():
+        return set()
+    p = pd.read_csv(f).fillna("")
+    return set(p.loc[p.get("verified", "").astype(str).str.lower().eq("yes"), "slug"]) if "verified" in p else set()
+
+
+def cricinfo_search(q):
+    from urllib.parse import quote_plus
+    return f"https://www.espncricinfo.com/search?q={quote_plus(q)}"
+
+
+def write_verify(p):
+    """analysis/verify/<slug>.md: every milestone and unique fact, with a Cricinfo link, to tick off by hand."""
+    fx = p["fixture"]
+    lines = [f"# Verify: {fx['team1']} v {fx['team2']}, {fx['match_no']} ({fx['date']})", "",
+             f"Data through {p['dataThrough']}. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` "
+             f"for `{p['slug']}` in data/published_packs.csv; the pack then shows \"verified\".", "",
+             "## Milestones (official total + later matches in the data)", ""]
+    for x in p["milestones"]:
+        lines.append(f"- [ ] {x['player']} needs {x['needs']} for {x['what']} ({x['now']:,} now). Basis: {x['basis']}. "
+                     f"[Cricinfo]({cricinfo_search(x['player'])})")
+    if not p["milestones"]:
+        lines.append("- none")
+    for x in p.get("milestonesDropped", []):
+        lines.append(f"- dropped (coverage gap): {x['player']} {x['what']}: {x['why']}")
+    lines += ["", "## Did you know facts", ""]
+    for x in p["facts"]["top"]:
+        cov = {"gap": "MAY BE INCOMPLETE", "unchecked": "coverage not checked", "clear": "coverage clear"}[x["coverage"]]
+        lines.append(f"- [ ] {x['text']} (sample: {x['sample']}; {cov}: {x['coverage_note']}; period from {x['period_from']}) "
+                     f"[Cricinfo]({cricinfo_search(fx['team1'] + ' v ' + fx['team2'])})")
+    for x in p["facts"]["dropped"]:
+        lines.append(f"- dropped: {x['text']} ({x['why']})")
+    out = Path(__file__).resolve().parent / "analysis" / "verify"
+    out.mkdir(parents=True, exist_ok=True)
+    (out / f"{p['slug']}.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
 def load_override(slug):
     f = DATA / "squads" / f"{slug}.csv"
     if not f.exists():
@@ -44,10 +84,12 @@ def build(fx):
     d = deliveries(fx.competition)
     sq, sq_src = S.squads(fx, m, load_override(fx.slug))
     venues = grounds().get(fx.venue, [])
+    S.DROPPED_MILESTONES.clear()
     ms = S.milestones(fx, d, sq)
     pack = {
         # Published = confirmed fixture AND listed in data/published_packs.csv (Aryan reviews before more go live).
         "slug": fx.slug, "published": fx.status == "official" and fx.slug in approved(), "status": fx.status,
+        "verified": fx.slug in verified(),
         "fixture": {k: (None if pd.isna(v) else v) for k, v in fx._asdict().items() if k not in ("Index",)},
         "dataThrough": f"{m_all.date.max():%Y-%m-%d}", "scope": SCOPE.get(fx.competition, ""),
         "squads": {t: {"source": sq_src[t], "n": len(ids)} for t, ids in sq.items()},
@@ -55,7 +97,7 @@ def build(fx):
         "captains": S.captain_records(fx, m, d), "venue": S.venue(fx, m, d, venues),
         "phases": S.phases(fx, m, d), "paceSpin": S.pace_spin(fx, m, d),
         "matchups": S.matchups(fx, d, sq), "players": S.players(fx, d, sq), "milestones": ms,
-        "officialCoverage": S.official_coverage(fx, sq),
+        "officialCoverage": S.official_coverage(fx, sq), "milestonesDropped": list(S.DROPPED_MILESTONES),
     }
     pack["facts"] = Facts(fx, m, d, sq, venues, SCOPE.get(fx.competition, "")).run(ms)
     return pack
@@ -77,6 +119,8 @@ def main():
         other = DRAFTS if p["published"] else OUT
         (other / f"{fx.slug}.json").unlink(missing_ok=True)
         (dest / f"{fx.slug}.json").write_text(json.dumps(p, indent=1, default=str), encoding="utf-8")
+        if p["published"]:
+            write_verify(p)
         built.append({"slug": fx.slug, "date": fx.date, "series": fx.series, "teams": f"{fx.team1} v {fx.team2}",
                       "match": fx.match_no, "status": fx.status, "published": p["published"]})
         print(f"  {fx.slug}: {len(p['facts']['top'])} facts ({p['facts']['all_count']} passed, {len(p['facts']['dropped'])} dropped)")

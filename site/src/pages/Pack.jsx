@@ -42,7 +42,7 @@ function Table({ cols, rows }) {
 function DidYouKnow({ facts }) {
   if (!facts.length) return null;
   return (
-    <section className="mt-8 break-inside-avoid" aria-label="Did you know">
+    <section className="mt-8 dyk" aria-label="Did you know">
       <div className="flex items-stretch">
         <span className="bg-live text-white display text-lg px-3 py-1.5">Did you know</span>
         <span className="bg-panel text-panel-ink display text-sm px-3 py-2 tracking-wider">{facts.length} facts · ranked by rarity</span>
@@ -56,6 +56,8 @@ function DidYouKnow({ facts }) {
               <p className="text-sm opacity-70 mt-1">
                 Sample: {f.sample}. {f.scope}{f.to_verify ? " · to verify" : ""}
               </p>
+              {f.coverage === "gap" && <p className="text-sm font-semibold mt-1">May be incomplete: {f.coverage_note}</p>}
+              {f.coverage === "unchecked" && <p className="text-sm opacity-70">Coverage not checked: {f.coverage_note}</p>}
             </div>
           </li>
         ))}
@@ -126,7 +128,12 @@ export default function Pack() {
         <Link to="/upcoming" className="display text-steel hover:text-ink no-print">← All packs</Link>
         <button onClick={() => window.print()} className="display text-sm border border-rule px-3 py-1 hover:text-live no-print">Print notes</button>
       </div>
-      <p className="display text-live text-lg mt-4">{fx.series} · {fx.match_no}</p>
+      <p className="display text-live text-lg mt-4">
+        {fx.series} · {fx.match_no}
+        <span className={`ml-3 text-sm px-2 py-0.5 border ${p.verified ? "border-live" : "border-rule text-steel"}`}>
+          {p.verified ? "Verified by Aryan" : "Not yet verified"}
+        </span>
+      </p>
       <h1 className="display text-5xl sm:text-7xl mt-1">{t1} <span className="text-steel">v</span> {t2}</h1>
       <Strap className="mt-4 anim-wipe">{fx.city} · {fmtDate(fx.date)}{fx.end_date ? ` – ${fmtDate(fx.end_date)}` : ""}</Strap>
       <p className="text-sm text-steel mt-2">

@@ -1,0 +1,375 @@
+player_id,name,comps,teams,balls
+cad40f5e,BA Carse,test_m,England,1720
+23638956,SR Harmer,"sa20,test_m","Durban's Super Giants,South Africa",1521
+96a6a7ad,NM Lyon,test_m,Australia,1461
+cdb82f1c,S Ecclestone,"odi_w,t20i_w,test_w",England,1429
+3feda4fa,RL Chase,"odi_m,sa20,t20i_m,test_m","Pretoria Capitals,West Indies",1422
+ded9ff1e,JNT Seales,"odi_m,test_m",West Indies,1203
+127bc5ca,NGRP Jayasuriya,test_m,Sri Lanka,1189
+bc969efb,A Gardner,"odi_w,t20i_w,test_w",Australia,1183
+a089f93f,Mohammad Abbas,test_m,Pakistan,1117
+d167edd3,SM Boland,test_m,Australia,1004
+201fef33,DB Sharma,"odi_w,t20i_w,test_w",India,928
+65d9b6b6,A Sutherland,"odi_w,t20i_w,test_w",Australia,911
+4c5d73db,CR Woakes,"ilt20,test_m","England,MI Emirates",891
+bbc192a4,Sajid Khan,test_m,Pakistan,858
+54c58a5e,Nauman Ali,test_m,Pakistan,828
+38b4583c,LK Bell,"odi_w,t20i_w,test_w",England,794
+e957b38f,AR McBrine,"odi_m,test_m",Ireland,782
+cc23e91e,JA Warrican,test_m,West Indies,732
+1ade138e,KL Cross,test_w,England,715
+4eb02f2e,KTH Ratnayake,"sa20,t20i_m,test_m","Sri Lanka,Sunrisers Eastern Cape",695
+83558266,A King,"odi_w,t20i_w,test_w",Australia,686
+2911de16,Hasan Ali,"bbl,test_m","Adelaide Strikers,Pakistan",683
+ef18b66e,Taskin Ahmed,"ilt20,odi_m,t20i_m,test_m","Bangladesh,Sharjah Warriorz",661
+74d12124,JP Greaves,test_m,West Indies,657
+7d8773b4,K Nuwantha,test_m,Sri Lanka,605
+61fb296e,TL Chivanga,"odi_m,test_m",Zimbabwe,596
+218d4d78,MT Renshaw,"bbl,odi_m,t20i_m,test_m","Australia,Brisbane Heat",577
+0b69a844,KJ Garth,"odi_w,t20i_w,test_w",Australia,574
+27c5715d,Khurram Shahzad,test_m,Pakistan,552
+0164b064,MG Neser,"bbl,test_m","Australia,Brisbane Heat",540
+2e81be88,D Brown,"odi_w,test_w",Australia,537
+907c51ab,JL Gunn,test_w,England,528
+f3a18a0c,NR Sciver-Brunt,"odi_w,test_w",England,524
+c4c374d9,S Rana,"odi_w,test_w",India,502
+a86a37ab,Mohammad Ali,test_m,Pakistan,500
+c6625a26,CE Dean,"odi_w,t20i_w,test_w",England,475
+31adb911,L Filer,"odi_w,test_w",England,475
+78eb4223,KAJ Roach,test_m,West Indies,464
+24bb1c2f,Haris Rauf,"bbl,odi_m","Melbourne Stars,Pakistan",455
+56b93d46,BJ Webster,"bbl,test_m","Australia,Hobart Hurricanes",445
+f2665768,A Phillip,test_m,West Indies,424
+a61bcb94,K Pierre,"ilt20,test_m","Abu Dhabi Knight Riders,West Indies",420
+894b2d25,MJ Potts,test_m,England,415
+99e23670,S Molineux,"odi_w,t20i_w,test_w",Australia,399
+ca5acfa4,TM McGrath,"odi_w,test_w",Australia,397
+943ca0cd,NT Nyamhuri,"odi_m,t20i_m,test_m",Zimbabwe,384
+42b34cb1,V Masekesa,test_m,Zimbabwe,384
+7298db76,Renuka Singh,"odi_w,t20i_w,test_w",India,379
+d32cf49a,HK Matthews,"odi_w,t20i_w",West Indies,372
+32497ecd,A Shrubsole,test_w,England,368
+17608a6f,ML Schutt,"odi_w,t20i_w",Australia,367
+be150fc8,EA Perry,"odi_w,t20i_w,test_w",Australia,365
+e5b17517,IECM Wong,"t20i_w,test_w",England,361
+42d9dd09,ASS Fletcher,"odi_w,t20i_w",West Indies,360
+321c980e,K Ramharack,"odi_w,t20i_w",West Indies,335
+6e3f5a5c,R Ngarava,"ilt20,odi_m,t20i_m,test_m","Sharjah Warriorz,Zimbabwe",308
+fc55ec67,MR Adair,"ilt20,odi_m,t20i_m,test_m","Gulf Giants,Ireland",306
+19d0a172,G Hoey,test_m,Ireland,306
+a50797a4,Marufa Akter,"odi_w,t20i_w",Bangladesh,303
+80ad39ac,Hasan Mahmud,test_m,Bangladesh,300
+3f1066d0,Waqar Salamkheil,"ilt20,sa20","Dubai Capitals,Paarl Royals",298
+c34a15e6,WK Dilhari,"odi_w,t20i_w",Sri Lanka,288
+237ec05b,RS Gayakwad,test_w,India,286
+6a434bd3,KH Sciver-Brunt,test_w,England,282
+df15677b,T Makusha,"odi_w,t20i_w",Zimbabwe,263
+5f547c8b,Rashid Khan,"ilt20,sa20","MI Cape Town,MI Emirates",258
+ac56b5a7,AC Jayangani,"odi_w,t20i_w",Sri Lanka,258
+9706e64b,LA Marsh,test_w,England,257
+aaf037b1,Rabeya Khan,"odi_w,t20i_w",Bangladesh,256
+91b35a29,Razaullah,"odi_m,t20i_m,test_m",Pakistan,255
+309feb16,O Shields,test_m,West Indies,254
+89c16049,Agha Salman,"odi_m,test_m",Pakistan,253
+898e628d,B Doggett,"bbl,test_m","Australia,Melbourne Renegades",250
+c80b4969,Ajay Kumar,ilt20,Abu Dhabi Knight Riders,247
+f0b4e47d,G Wareham,"odi_w,t20i_w,test_w",Australia,235
+2f43ee81,J Layne,test_m,West Indies,234
+9489623e,Asif Afridi,test_m,Pakistan,231
+fb0c0bcc,Sultana Khatun,"odi_w,t20i_w",Bangladesh,229
+0ecb4de6,Rehan Ahmed,"bbl,odi_m","England,Hobart Hurricanes",229
+83d17bbc,MW Forde,"ilt20,odi_m,t20i_m","Gulf Giants,West Indies",229
+5cdf8304,JA Davies,"bbl,t20i_m","Australia,Sydney Sixers",228
+4751caa3,CBRLS Kumara,test_m,Sri Lanka,228
+8a522c6c,B Biza,"odi_w,t20i_w",Zimbabwe,222
+01fcf20f,LK Newton,test_w,England,218
+c347ffe6,LK Hamilton,"odi_w,t20i_w,test_w",Australia,217
+648bc30f,BL Morgan,test_w,England,216
+afe830a2,RMMP Rathnayake,test_m,Sri Lanka,214
+bb194908,Ali Usman,test_m,Pakistan,214
+9c2e3040,N Gwanzura,"odi_w,t20i_w",Zimbabwe,213
+19b9f399,CJ Green,"bbl,sa20","Sunrisers Eastern Cape,Sydney Thunder",209
+b5a12740,M Beardman,bbl,Perth Scorchers,208
+bd93fea4,PM Siddle,bbl,Melbourne Stars,206
+bb411d1e,M Mavunga,"odi_w,t20i_w",Zimbabwe,204
+65a2fff5,Mohammad Imran,"t20i_m,test_m",Pakistan,200
+1a2676c5,SA Abbott,bbl,Sydney Sixers,199
+420d4d31,NM Meepage,"odi_w,t20i_w",Sri Lanka,198
+e86754b2,TK Curran,bbl,Melbourne Stars,198
+dd572696,Haider Ali,ilt20,Dubai Capitals,192
+616a8149,L Pope,bbl,Adelaide Strikers,192
+a03bba42,T Shamsi,"bbl,ilt20,sa20","Adelaide Strikers,Gulf Giants,Joburg Super Kings",191
+9d1d34bd,Taijul Islam,test_m,Bangladesh,189
+8bb34d86,J Neill,test_m,Ireland,188
+1558d83b,GS Sandhu,bbl,Melbourne Renegades,187
+86b4bf88,MJ Swepson,bbl,Melbourne Stars,186
+4ba0289e,HC Knight,test_w,England,186
+397369e0,AN Kelly,"odi_w,t20i_w",Ireland,186
+7b953689,MP Kuhnemann,bbl,Brisbane Heat,186
+2b425403,D Tucker,test_w,South Africa,182
+bc2d4f2e,W Sutherland,bbl,Melbourne Renegades,181
+cd62f670,MK Villiers,test_w,England,180
+99258814,Gurnoor Brar,odi_m,India,175
+a3690f55,Khuzaima Tanveer,ilt20,Desert Vipers,173
+f0e293b0,Zahoor Khan,ilt20,MI Emirates,170
+d8f20ba5,O Prendergast,"odi_w,t20i_w",Ireland,169
+b55fb828,BMSM Kumari,"odi_w,t20i_w",Sri Lanka,169
+eaa36b2a,BJ Bennett,"odi_m,t20i_m,test_m",Zimbabwe,168
+3f659464,OP Stone,ilt20,Abu Dhabi Knight Riders,167
+5f22ccae,NSS Sharma,t20i_w,India,164
+4b0e3049,AA Alleyne,"odi_w,t20i_w",West Indies,164
+fa433be6,M Labuschagne,"bbl,odi_m,test_m","Australia,Brisbane Heat",163
+c4e8d728,SB Odedra,test_w,England,163
+7d608e12,DM de Silva,test_m,Sri Lanka,162
+486065b3,Hassan Khan,bbl,Melbourne Renegades,159
+f888a374,AK Maguire,"odi_w,t20i_w",Ireland,156
+340202b0,LCN Smith,"odi_w,t20i_w",England,153
+81b0935a,R Wilson,test_m,Ireland,153
+f8929fe0,K Matigimu,"t20i_m,test_m",Zimbabwe,153
+5eef2118,MVT Fernando,test_m,Sri Lanka,150
+66162077,J Bishop,test_m,West Indies,150
+8026ea72,P Vastrakar,test_w,India,150
+8eb2e2e6,L McCarthy,test_m,Ireland,144
+63e3b6b3,M Kapp,"odi_w,t20i_w",South Africa,144
+d9fb6ede,O Chare,"odi_w,t20i_w",Zimbabwe,143
+caf69bf7,DR Sams,bbl,Sydney Thunder,141
+6c3aef71,RP Yadav,"odi_w,t20i_w",India,139
+d4188b60,CM Edwards,test_w,England,139
+9565fda6,AB Kaur,odi_w,India,138
+9aedf23b,T Mayes,test_m,Ireland,138
+d2b1f515,A Dercksen,"odi_w,test_w",South Africa,138
+a316d663,GC Viljoen,sa20,"Joburg Super Kings,Paarl Royals",134
+afe57f7a,SC Williams,test_m,Zimbabwe,132
+d2763568,DR Gibson,"odi_w,t20i_w",England,132
+f1c61793,JD Wildermuth,bbl,Brisbane Heat,132
+478a63e7,C Campher,"odi_m,test_m",Ireland,132
+360f4e4b,GG Peters,sa20,Pretoria Capitals,128
+cca8bdca,L Phiri,"odi_w,t20i_w",Zimbabwe,126
+0d56e9a5,Tuba Hassan,t20i_w,Pakistan,126
+89895ae1,Shorna Akter,"odi_w,t20i_w",Bangladesh,124
+0475a86b,JL Jonassen,test_w,Australia,124
+7dc35884,Shakib Al Hasan,ilt20,MI Emirates,120
+da61a9af,C Chatonzwa,odi_w,Zimbabwe,120
+7c8f533d,JS Paris,bbl,Perth Scorchers,117
+4bbfddd5,GS Dinusha,test_m,Sri Lanka,117
+cb5100f1,Ebadat Hossain,test_m,Bangladesh,117
+aed2b202,Arab Gul,ilt20,MI Emirates,116
+0ebb3444,L Scott,"bbl,odi_m","Adelaide Strikers,Australia",115
+5a50471c,C Murray,"odi_w,t20i_w",Ireland,115
+d1d83db3,T Gwandu,test_m,Zimbabwe,114
+be69e09d,BL Couch,bbl,Perth Scorchers,111
+d7dc5c12,Habiba Islam,odi_w,Bangladesh,108
+52c952d9,T Sangha,bbl,Sydney Thunder,108
+89bbc67a,SW Bates,odi_w,New Zealand,108
+49dc9cb4,KAR Hodge,test_m,West Indies,108
+d2d15439,Aayan Afzal Khan,ilt20,Gulf Giants,108
+c6b09326,S Campbell,test_w,Australia,108
+1f84183a,Nikhil Chaudhary,"bbl,t20i_m","Australia,Hobart Hurricanes",96
+ab21795b,BAD Manenti,bbl,Sydney Sixers,96
+459a7b0a,R MacDonald-Gay,test_w,England,96
+dff806f4,NJ Carey,"odi_w,t20i_w",Australia,96
+6834d1f2,B Stanlake,"bbl,odi_m","Australia,Hobart Hurricanes",93
+eadc8924,A Reddy,t20i_w,India,90
+a2421394,AC Agar,bbl,Perth Scorchers,90
+38c276e1,N McAndrew,bbl,Sydney Thunder,90
+843e067e,M Ayodhya,t20i_w,Sri Lanka,90
+a557333b,VO Lawes,odi_m,West Indies,90
+61c4f340,Thomas Balkin,bbl,Brisbane Heat,85
+75be3b2a,JC Balt,"odi_m,t20i_m",Namibia,84
+15de1f5d,WA Agar,bbl,Sydney Thunder,84
+c042b412,FJ Klaassen,ilt20,Gulf Giants,84
+35828bdd,AN Davidson-Richards,test_w,England,84
+af6c03bc,A Zimunu,odi_w,Zimbabwe,84
+245c97cb,TS Mills,sa20,Pretoria Capitals,83
+558cdd64,Fahima Khatun,"odi_w,t20i_w",Bangladesh,78
+c0dc015b,F Chipare,"odi_w,t20i_w",Zimbabwe,78
+53cd8da6,H Kaur,test_w,India,78
+2ea2a138,Wasim Akram,ilt20,Sharjah Warriorz,74
+8dc152d1,D Jansen,sa20,Joburg Super Kings,73
+208f22ea,DJ Worrall,sa20,Joburg Super Kings,72
+bd0a4a7d,CA Young,test_m,Ireland,72
+369b8bfc,C Praboda,t20i_w,Sri Lanka,72
+cc9989f9,W Smith,odi_m,Namibia,72
+6ef38020,J Wadia,bbl,Adelaide Strikers,72
+3f9ec1d2,C Stow,bbl,Melbourne Renegades,71
+15b39832,R Hadley,bbl,Sydney Thunder,69
+1cfac535,CP Wood,ilt20,Gulf Giants,68
+9e5f4ad7,K Reyneke,odi_w,South Africa,67
+8d5d991e,Qais Ahmad,ilt20,Desert Vipers,66
+44afbf2d,NJ Maddinson,"bbl,test_m","Australia,Sydney Thunder",60
+9103ecdb,Muhammad Rohid,ilt20,MI Emirates,60
+f2c936d7,MJ Owen,bbl,Hobart Hurricanes,60
+28392e11,Zaman Khan,bbl,Brisbane Heat,60
+069a5170,O Patterson,bbl,Brisbane Heat,58
+27a9eb25,Momina Riasat,t20i_w,Pakistan,56
+0f6db197,S Mahmood,odi_m,England,54
+34b8cd68,P Rawat,t20i_w,India,54
+abc9f8a4,FG Kemp,t20i_w,England,54
+9bd0d19d,LA McBride,"odi_w,t20i_w",Ireland,54
+9c8448ba,OJ Peake,odi_m,Australia,54
+00cda8e4,SM Elliott,bbl,Melbourne Renegades,54
+275dff85,L Cheatle,test_w,Australia,54
+33946d69,SR Patil,t20i_w,India,52
+098a757c,Muhammad Jawadullah,ilt20,Dubai Capitals,52
+f422728b,H Kerr,bbl,Sydney Sixers,50
+fc60e81a,B Parsons,sa20,Pretoria Capitals,50
+00823a96,KL Gordon,t20i_w,Scotland,48
+ad135bde,SAN Maypriani,t20i_w,Indonesia,48
+8919756f,Mosaddek Hossain,odi_m,Bangladesh,48
+f468293b,JN Loftie-Eaton,odi_m,Namibia,48
+108c4c09,S Ismail,t20i_w,South Africa,48
+382377a4,NK Ariani,t20i_w,Indonesia,48
+695b4273,Haider Razzaq,ilt20,Gulf Giants,48
+a6412417,Sanjida Akter Meghla,t20i_w,Bangladesh,48
+3faa312e,S Hector,"odi_w,t20i_w",West Indies,48
+bb95564b,Saif Hassan,"odi_m,t20i_m",Bangladesh,48
+10f42013,WJ Lubbe,sa20,Pretoria Capitals,48
+60fbf53a,D Potgieter,sa20,Paarl Royals,48
+de69af96,SFM Devine,"odi_w,t20i_w",New Zealand,48
+62a99934,Abdul Gaffar Saqlain,t20i_m,Bangladesh,45
+f13d3eba,KE Bryce,t20i_w,Scotland,44
+7c7d63a2,AJ Tye,bbl,Melbourne Renegades,43
+81ab2474,Sofia Velic,t20i_w,Indonesia,42
+58be5e46,JA Chohan,bbl,Sydney Sixers,42
+4d9f9686,Soumya Sarkar,odi_m,Bangladesh,42
+037429dc,L Haskett,bbl,Brisbane Heat,42
+86f84b37,AM Tribe,sa20,Paarl Royals,42
+f2397e48,Codi Yusuf,sa20,Pretoria Capitals,42
+37f9eb59,L Mabhero,t20i_w,Zimbabwe,42
+5f311f1a,K Chigora,t20i_w,Zimbabwe,42
+d04fc4a4,NLKWR Dewi,t20i_w,Indonesia,42
+7027d12f,HRA Rainey,t20i_w,Scotland,42
+fdc6b34d,ER Oza,t20i_w,United Arab Emirates,41
+94de63bf,S Mostary,"odi_w,t20i_w",Bangladesh,38
+60471339,LMM Tahuhu,"odi_w,t20i_w",New Zealand,38
+ffd5fcd8,A Canning,odi_w,Ireland,38
+910dd54e,A Capsey,odi_w,England,37
+7693851c,EJ Carson,odi_w,New Zealand,36
+7e6e7274,E Masuku,odi_m,Zimbabwe,36
+321be7e3,A Ashok,odi_m,New Zealand,36
+a0a65375,K Fraser,t20i_w,Scotland,36
+9f87d0f0,I Nandakumar,t20i_w,United Arab Emirates,36
+92b94582,J Grewcock,odi_w,England,36
+52b57a65,NMP Suwandewi,t20i_w,Indonesia,36
+be869ccf,GHS Garton,ilt20,Abu Dhabi Knight Riders,32
+d014d5ac,SE Rutherford,"ilt20,sa20","Abu Dhabi Knight Riders,Pretoria Capitals",32
+dfc4d8b5,KW Richardson,bbl,Sydney Sixers,31
+a0f612b6,TD Andrews,bbl,Sydney Thunder,30
+44136324,Disha Biswas,odi_w,Bangladesh,30
+940feccc,G Dempsey,odi_w,Ireland,30
+c3576908,MA Abbas,odi_m,New Zealand,30
+39d608d4,F O'Neill,bbl,Melbourne Renegades,30
+792d0178,Waheeda Akhtar,t20i_w,Pakistan,30
+21e1e7bd,L Holt,bbl,Perth Scorchers,30
+6c8904c8,S Kotte,t20i_w,United Arab Emirates,30
+da4a1e46,M Spoors,bbl,Melbourne Renegades,30
+f9d99806,Tajinder Singh,ilt20,MI Emirates,30
+2fa916b3,K Kavindi,t20i_w,Sri Lanka,30
+92cf79a8,SR Taylor,odi_w,West Indies,29
+d96165b5,D Myers,"t20i_m,test_m",Zimbabwe,27
+84f831c3,DAL Paramitha,t20i_w,Indonesia,25
+a6ec88f4,HWA Landheer,t20i_w,Netherlands,25
+055be93a,HTRY Thornton,bbl,Adelaide Strikers,25
+bdf7a718,W Prestwidge,bbl,Hobart Hurricanes,25
+86e80bff,Vaishnavi Sharma,odi_w,India,24
+45a13dcf,Pratika Rawal,odi_w,India,24
+e29e9c12,Shakeel Ahmed,t20i_m,Oman,24
+a0b76243,T Luus,sa20,MI Cape Town,24
+d6164dc0,Q Joseph,"odi_w,t20i_w",West Indies,24
+51a60c16,CJ Boyce,bbl,Adelaide Strikers,24
+91fafb93,Nurin Imanina,t20i_w,Malaysia,24
+997fffbe,MBA Lamplough,t20i_w,Hong Kong,24
+f537d39c,H Hotchandani,t20i_w,United Arab Emirates,24
+e22f8ec1,JKC Claxton,odi_w,West Indies,24
+442461fa,M Perry,bbl,Sydney Sixers,24
+65cebd5d,K Mishara,test_m,Sri Lanka,24
+5e3054d0,PG Dooley,bbl,Brisbane Heat,24
+3af75717,Nur Dania Syuhada,t20i_w,Malaysia,24
+aaccb8ca,Iqra Sahar,t20i_w,Hong Kong,24
+c6a019f5,C de Lange,t20i_w,Netherlands,24
+8fbdc795,RA Birch,test_w,England,24
+47b32a5a,IJR Zwilling,t20i_w,Netherlands,24
+9a58f2c8,S Siegers,t20i_w,Netherlands,24
+4d43c9f8,CMG Atkins,test_w,England,24
+3a9e9cb2,SIR Dunkley,"odi_w,test_w",England,20
+287ed3a0,GA Elwiss,test_w,England,19
+07248d8e,L Paul,odi_w,Ireland,19
+a2632c7c,J Glasgow,odi_w,West Indies,18
+87e5a75b,AGC Vimukthi,t20i_w,Sri Lanka,18
+8a452195,R Slater,t20i_w,Scotland,18
+b0eaaac6,Ali Khan,ilt20,Gulf Giants,18
+aa47439d,Ibrar Ahmad,ilt20,Abu Dhabi Knight Riders,18
+876dbe2d,DR Mousley,ilt20,MI Emirates,18
+ee0c05c0,NA Sowter,ilt20,Sharjah Warriorz,18
+b9b32e3c,Mahirah Izzati Ismail,t20i_w,Malaysia,18
+2cd18a73,Aisya Eleesa,t20i_w,Malaysia,18
+2cb7d600,S Pahal,ilt20,Desert Vipers,18
+6348c6e9,KY Chan,t20i_w,Hong Kong,18
+74eecff4,M Wai Siu,t20i_w,Hong Kong,18
+8e7be59c,PA Chatterji,t20i_w,Scotland,18
+8f3fde65,LC Hatcher,bbl,Melbourne Stars,18
+85b3fab2,T Stubbs,sa20,Sunrisers Eastern Cape,15
+d58e9bfb,A Tector,t20i_w,Ireland,15
+083e01d9,Matiullah Khan,ilt20,Desert Vipers,15
+e94d2d50,NA McSweeney,bbl,Brisbane Heat,14
+d07c1b2f,Saud Shakeel,test_m,Pakistan,13
+1ba50005,C Mutasa,t20i_w,Zimbabwe,13
+c5f40e35,SW Currie,ilt20,Dubai Capitals,12
+af5b6464,N Bidaisee,ilt20,Dubai Capitals,12
+4e4d2c20,SM Dhanusri,t20i_w,Malaysia,12
+321644de,AJ Healy,odi_w,Australia,12
+46804558,AP O'Connor,bbl,Sydney Thunder,12
+02181d9a,EL Lamb,test_w,England,12
+71a3b8a6,Nishita Akter Nishi,odi_w,Bangladesh,12
+c8b0b64c,FDM Devonshire,odi_w,New Zealand,12
+1bcdaf62,MW Archer,bbl,Melbourne Renegades,12
+9124aa4c,Zuhaib Zubair,ilt20,Gulf Giants,12
+a3ae63f4,GJ Snyman,sa20,MI Cape Town,12
+ff1e12a0,AJ Turner,bbl,Perth Scorchers,12
+5d2eda89,S Mandhana,test_w,India,12
+f8b50da3,S Dharnidharka,t20i_w,United Arab Emirates,12
+b245cd8b,Archara Supriya,t20i_w,United Arab Emirates,12
+5feead83,TT Maposa,t20i_m,Zimbabwe,12
+6766ca00,M Shumba,t20i_m,Zimbabwe,12
+11cebda3,Shafiq Jan,t20i_m,Oman,12
+526e006d,Jay Odedra,t20i_m,Oman,12
+eb33378d,Nonoha Yasumoto,t20i_w,Japan,12
+8ea44a61,Joyleen Kaur,t20i_w,Hong Kong,12
+0b78b7c1,Rameen Shamim,t20i_w,Pakistan,12
+9656afbf,Ahmed Daniyal,t20i_m,Pakistan,12
+33b3d2df,GJ Delany,t20i_m,Ireland,12
+581eec7e,G Fontenla,t20i_w,Scotland,12
+022745d5,F Overdijk,t20i_w,Netherlands,12
+c3394c16,DEM Carter,t20i_w,Scotland,12
+106135f5,Ruchitha Venkatesh,t20i_w,Hong Kong,12
+7467fe01,WA Duraisingam,t20i_w,Malaysia,12
+66498395,A Dalzell,t20i_w,Ireland,12
+34f86a2d,M Bibi,t20i_w,Hong Kong,12
+60c28835,C Kellaway,bbl,Melbourne Stars,12
+4c7744de,Ainna Hamizah Hashim,t20i_w,Malaysia,12
+6c19c6e5,YBK Jaiswal,test_m,India,6
+ac2e7ec0,T Murphy,bbl,Sydney Sixers,6
+97b0e4ff,SC van Schalkwyk,ilt20,Abu Dhabi Knight Riders,6
+dead3b10,MIW van den Raad,t20i_w,Netherlands,6
+1b42a100,BS Makhanya,sa20,Joburg Super Kings,6
+b8cc58c9,RR Hendricks,sa20,MI Cape Town,6
+47c449c5,Dayyaan Galiem,sa20,Paarl Royals,6
+9e9af5f2,Mohammad Wasim,t20i_m,Pakistan,6
+ea59139a,Wasim Ali,t20i_m,Oman,6
+816af623,Z James,t20i_w,West Indies,6
+3b8e7647,SP Krishnamurthi,ilt20,MI Emirates,6
+9ca533cc,ATS Silva,t20i_w,United Arab Emirates,6
+034e7939,A Kato-Stafford,t20i_w,Japan,6
+42e4b276,R Rijke,t20i_w,Netherlands,6
+ef9ff861,S Kato,t20i_w,Japan,6
+78fa5f6d,A Chandel,t20i_w,Japan,6
+eb2da352,J Thirukkumaran,t20i_w,United Arab Emirates,6
+e4ff6a62,Saira Jabeen,t20i_w,Pakistan,6
+8c218e1b,Farjana Easmin,t20i_w,Bangladesh,6
+730d2283,Saghir Khan,ilt20,Sharjah Warriorz,6
+f7ce2ff9,J Ramanandi,t20i_m,Oman,4
+60aa2db3,LG Pretorius,sa20,Paarl Royals,4
+adb2f55e,Shawaal Zulfiqar,t20i_w,Pakistan,4
+6020a3c6,KU Carty,odi_m,West Indies,4
+1777c020,Fakhar Zaman,ilt20,Desert Vipers,3
+6d9560f3,Maaz Sadaqat,odi_m,Pakistan,1
