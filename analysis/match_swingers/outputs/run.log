@@ -1,0 +1,29 @@
+F:\broadcast-portfolio\data\.venv\Lib\site-packages\pandas\core\base.py:739: RuntimeWarning: invalid value encountered in cast
+  result = np.asarray(values, dtype=dtype)
+F:\broadcast-portfolio\data\.venv\Lib\site-packages\pandas\core\base.py:739: RuntimeWarning: invalid value encountered in cast
+  result = np.asarray(values, dtype=dtype)
+F:\broadcast-portfolio\data\.venv\Lib\site-packages\pandas\core\base.py:739: RuntimeWarning: invalid value encountered in cast
+  result = np.asarray(values, dtype=dtype)
+F:\broadcast-portfolio\data\.venv\Lib\site-packages\pandas\core\base.py:739: RuntimeWarning: invalid value encountered in cast
+  result = np.asarray(values, dtype=dtype)
+F:\broadcast-portfolio\data\.venv\Lib\site-packages\pandas\core\base.py:739: RuntimeWarning: invalid value encountered in cast
+  result = np.asarray(values, dtype=dtype)
+> Men's T20Is
+    433,259 unique states looked up in 234s
+    {'label': "Men's T20Is", 'history': ['t20i_m'], 'team_bucket': {'not_credited_wickets_wins': -60.15, 'not_credited_wickets_n': 1855, 'byes_legbyes_penalty_wins': 83.11, 'per_match_not_credited_wickets': 0.035}, 'history_matches': 3340, 'scored_matches': 1868, 'left_out_thin': 16, 'matches_in_tables': 1852, 'balls': 423993, 'brier': 0.1576, 'brier_coin_flip': 0.2471, 'dots_raising_chance_pct': 1.5, 'median_abs_swing_six': 0.038, 'p95_abs_swing_six_1st_inns': 0.073, 'median_past_matches_per_lookup': 923.985054095199, 'seconds': 242}
+> IPL
+    69,057 unique states looked up in 59s
+    {'label': 'IPL', 'history': ['ipl'], 'team_bucket': {'not_credited_wickets_wins': -5.57, 'not_credited_wickets_n': 179, 'byes_legbyes_penalty_wins': 12.78, 'per_match_not_credited_wickets': 0.032}, 'history_matches': 1201, 'scored_matches': 281, 'left_out_thin': 13, 'matches_in_tables': 268, 'balls': 64855, 'brier': 0.1891, 'brier_coin_flip': 0.2481, 'dots_raising_chance_pct': 10.4, 'median_abs_swing_six': 0.043, 'p95_abs_swing_six_1st_inns': 0.113, 'median_past_matches_per_lookup': 167.58084662678067, 'seconds': 61}
+> WPL
+    20,988 unique states looked up in 30s
+    {'label': 'WPL', 'history': ['wpl', 'wbbl'], 'team_bucket': {'not_credited_wickets_wins': -2.15, 'not_credited_wickets_n': 78, 'byes_legbyes_penalty_wins': 3.34, 'per_match_not_credited_wickets': 0.037}, 'history_matches': 559, 'scored_matches': 88, 'left_out_thin': 2, 'matches_in_tables': 86, 'balls': 20178, 'brier': 0.1875, 'brier_coin_flip': 0.2469, 'dots_raising_chance_pct': 7.1, 'median_abs_swing_six': 0.038, 'p95_abs_swing_six_1st_inns': 0.108, 'median_past_matches_per_lookup': 214.63058449498413, 'seconds': 31}
+> Women's T20Is
+    313,316 unique states looked up in 208s
+    {'label': "Women's T20Is", 'history': ['t20i_w'], 'team_bucket': {'not_credited_wickets_wins': -80.36, 'not_credited_wickets_n': 2283, 'byes_legbyes_penalty_wins': 57.61, 'per_match_not_credited_wickets': 0.065}, 'history_matches': 2033, 'scored_matches': 1317, 'left_out_thin': 13, 'matches_in_tables': 1304, 'balls': 306425, 'brier': 0.1553, 'brier_coin_flip': 0.2487, 'dots_raising_chance_pct': 2.4, 'median_abs_swing_six': 0.044, 'p95_abs_swing_six_1st_inns': 0.096, 'median_past_matches_per_lookup': 521.2244965220432, 'seconds': 213}
+> Men's T20Is between full members
+    73,482 unique states looked up in 187s
+    {'label': "Men's T20Is between full members", 'history': ['t20i_m'], 'team_bucket': {'not_credited_wickets_wins': -6.85, 'not_credited_wickets_n': 208, 'byes_legbyes_penalty_wins': 12.53, 'per_match_not_credited_wickets': 0.031}, 'history_matches': 1036, 'scored_matches': 305, 'left_out_thin': 6, 'matches_in_tables': 299, 'balls': 70802, 'brier': 0.1789, 'brier_coin_flip': 0.2473, 'dots_raising_chance_pct': 7.7, 'median_abs_swing_six': 0.035, 'p95_abs_swing_six_1st_inns': 0.1, 'median_past_matches_per_lookup': 267.71925573064476, 'seconds': 188}
+> Women's T20Is between full members
+    65,081 unique states looked up in 157s
+    {'label': "Women's T20Is between full members", 'history': ['t20i_w'], 'team_bucket': {'not_credited_wickets_wins': -10.33, 'not_credited_wickets_n': 313, 'byes_legbyes_penalty_wins': 13.58, 'per_match_not_credited_wickets': 0.044}, 'history_matches': 651, 'scored_matches': 271, 'left_out_thin': 4, 'matches_in_tables': 267, 'balls': 62974, 'brier': 0.1584, 'brier_coin_flip': 0.249, 'dots_raising_chance_pct': 4.4, 'median_abs_swing_six': 0.05, 'p95_abs_swing_six_1st_inns': 0.12, 'median_past_matches_per_lookup': 199.48708530558142, 'seconds': 158}
+done

@@ -19,7 +19,10 @@ SKIP_KEYS = {"names", "venue_full", "source_url", "source", "url", "slug", "id",
 @lru_cache(None)
 def _maps():
     n = pd.read_csv(DATA / "player_names.csv").dropna(subset=["player", "full_name"])
-    names = {p: f for p, f in zip(n.player, n.full_name) if p != f}
+    # A scorecard name used by two or more registry players is left as it is: text can't tell them apart.
+    reg = pd.read_parquet(DATA / "processed" / "players.parquet")
+    shared = set(reg.name[reg.name.duplicated(keep=False)])
+    names = {p: f for p, f in zip(n.player, n.full_name) if p != f and p not in shared}
     g = pd.read_csv(DATA / "grounds.csv").fillna("")
     grounds = {}
     for r in g.itertuples():

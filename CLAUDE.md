@@ -57,6 +57,14 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   browser (html-to-image; fonts are self-hosted via @fontsource so they embed) + backup `node scripts/export_png.mjs`
   (headless Edge; needs `npx vite preview --port 4173` and SITE_URL=http://localhost:4173; writes site/exports/, git-ignored).
 - **Match-day Edition rolled out (20 Nov 2026)** across Home, Upcoming, packs, Live, Graphics, placeholders; /preview routes removed.
+- **Match Swingers (/swingers, 21 Nov 2026):** `analysis/match_swingers/` analysis.py (win chance = smoothed look-up of
+  past matches before the scored month; 5-year window, IPL 3; WPL look-up = WPL+WBBL; full-member T20Is have their own
+  look-up) -> roles.py (role-adjusted: bowlers v same phase mix, batters v same batting position) -> report.py /
+  write_findings.py -> findings.md. Site: `scripts/export_swingers.py` -> `swingers.json` -> `pages/Swingers.jsx`
+  (+ `SwingerCard` in graphics.jsx). RULES (Aryan, 21 Nov): run outs and other non-bowler dismissals, byes, leg-byes and
+  penalties = "team / not credited" (shown); T20Is default to full members, all teams a toggle; WPL "indicative (2
+  seasons)"; "clearly positive/negative" ONLY beyond the role-adjusted 95% margin; reasons for gaps stay hypotheses.
+  Lead story = biggest gap between role-adjusted swing rank and runs/wickets rank among clear verdicts.
 - **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
   Graphics package, Storylines, WPL, About/Contact.
 
@@ -179,4 +187,7 @@ Replaces the first "on air" brief (`docs/design-brief.md`, kept for history).
   ground names from `data/grounds.csv` `short_name` (full name kept in `fixture.venue_full` and "Matched on" notes).
   Files are marked `_display` and never processed twice; make_packs.py rebuilds packs fresh each refresh.
 - `analysis/names/needed.py` lists every player named in published packs + graphics and whether a full name exists.
-  Unsourced so far: Kuldeep, Z Khan (shown as scorecard names).
+  All sourced (Z Khan = Zaheer Khan added 20 Nov). "Kuldeep" is a different player (Portugal T20Is 2022-23): the
+  needed.py hit was a false match inside "Kuldeep Singh Yadav"; Kuldeep Yadav already has his own scorecard name.
+  Display replacement is text-only, so scorecard names shared by two registry players (A Mishra, RK Singh, Rashid
+  Khan, Abdul Samad, Arshad Khan, Mohsin Khan) are NOT expanded; they show as scorecard names.

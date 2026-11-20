@@ -7,8 +7,8 @@ $prof = Join-Path $env:TEMP "shots-edge"
 $wrap = Join-Path $PSScriptRoot "..\public\_frame.html"
 # Edge's headless window can't go below ~500px, so narrow widths render inside an iframe of that exact width.
 Set-Content -Encoding utf8 $wrap "<html><body style='margin:0'><iframe id=f style='border:0;display:block'></iframe><script>const q=new URLSearchParams(location.search);f.style.width=q.get('w')+'px';f.style.height=q.get('h')+'px';f.src=q.get('u')</script></body></html>"
-$pages = @{ home = "/"; upcoming = "/upcoming"; pack = "/packs/2026-12-22-india-v-sri-lanka-1st-t20i"; live = "/live"; graphics = "/graphics"; prematch = "/pre-match" }
-$heights = @{ home = 3000; upcoming = 1600; pack = 6500; live = 2200; graphics = 7000; prematch = 900 }
+$pages = @{ swingers = "/swingers"; home = "/"; upcoming = "/upcoming"; pack = "/packs/2026-12-22-india-v-sri-lanka-1st-t20i"; live = "/live"; graphics = "/graphics"; prematch = "/pre-match" }
+$heights = @{ swingers = 4200; home = 3000; upcoming = 1600; pack = 6500; live = 2200; graphics = 7000; prematch = 900 }
 foreach ($name in $pages.Keys) {
   foreach ($th in "light", "dark") {
     foreach ($w in 375, 768, 1440) {

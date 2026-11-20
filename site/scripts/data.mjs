@@ -5,7 +5,7 @@ import path from "node:path";
 
 const site = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const py = path.join(site, "..", "data", ".venv", "Scripts", "python.exe");
-const scripts = ["export_meta.py", "export_live.py", "export_graphics.py", "export_home.py", "export_display.py"];
+const scripts = ["export_meta.py", "export_live.py", "export_graphics.py", "export_home.py", "export_swingers.py", "export_display.py"];
 
 for (const s of scripts) {
   console.log(`> ${s}`);

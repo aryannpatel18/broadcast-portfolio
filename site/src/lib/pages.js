@@ -3,6 +3,7 @@ export const PAGES = [
   { path: "/", title: "Home", nav: false },
   { path: "/upcoming", title: "Upcoming", blurb: "Notes packs for every confirmed fixture, with the unusual facts worth saying on air." },
   { path: "/graphics", title: "Graphics package", blurb: "On-air templates filled with real data, each in a 16:9 frame." },
+  { path: "/swingers", title: "Match swingers", blurb: "How many wins each batter and bowler swung, compared with players in the same role." },
   { path: "/storylines", title: "Stat storylines", blurb: "Talking points found in the data, with sample sizes." },
   { path: "/pre-match", title: "Pre-match notes", blurb: "A commentator's notes pack for the sample match." },
   { path: "/live", title: "Live notes", blurb: "The sample match replayed ball by ball, with the notes as they would be written." },

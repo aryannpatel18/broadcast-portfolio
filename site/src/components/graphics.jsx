@@ -290,3 +290,28 @@ export function Video({ g }) {
 
 export const TEMPLATES = { matchup: Matchup, dyk: DidYouKnow, form: Form, phases: Phases, venue: Venue, h2h: H2H,
   chase: Chase, worm: Worm, leaders: Leaders, milestones: Milestones, video: Video };
+
+/* Match Swinger card (/swingers). x = one player row from swingers.json; every number from that JSON. */
+export function SwingerCard({ x, comp }) {
+  const statName = x.roleKind === "bat" ? "runs" : "wickets";
+  const pos = x.adj >= 0;
+  return (
+    <>
+      <StageTitle kicker={`Match swinger · ${comp}`} title={x.name}
+        sub={`${x.team} · ${x.role} · ${x.matches} matches since 2023 · ${x.roleKind === "bat" ? "batting" : "bowling"}`} />
+      <div className="absolute left-[72px] right-[72px] top-[420px] flex gap-8">
+        <Panel style={{ flex: 1.3, padding: "36px 48px" }}>
+          <div className="display text-[30px]" style={{ color: STEEL }}>Role-adjusted swing (wins)</div>
+          <div className="num leading-none mt-3" style={{ fontSize: 210, color: LIVE }}>{pos ? "+" : ""}{x.adj.toFixed(2)}</div>
+          <div className="text-[30px] mt-2" style={{ color: STEEL }}>± {x.adjMargin.toFixed(2)} (95%) · {x.verdict}</div>
+        </Panel>
+        <Panel style={{ flex: 1, padding: "36px 48px", display: "grid", gap: 26 }}>
+          <div><div className="num leading-none" style={{ fontSize: 96 }}>{x.rank}<span style={{ fontSize: 44, color: STEEL }}> of {x.n}</span></div>
+            <div className="display text-[26px] mt-1" style={{ color: STEEL }}>on match swing</div></div>
+          <div><div className="num leading-none" style={{ fontSize: 96 }}>{x.statRank}<span style={{ fontSize: 44, color: STEEL }}> · {fmt(x.stat)} {statName}</span></div>
+            <div className="display text-[26px] mt-1" style={{ color: STEEL }}>on {statName}</div></div>
+        </Panel>
+      </div>
+    </>
+  );
+}

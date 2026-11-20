@@ -1,0 +1,84 @@
+"""
+Builds src/data/swingers.json for /swingers (Match Swingers) from analysis/match_swingers/outputs
+(run analysis.py and roles.py first). Every number comes from those outputs; nothing typed.
+Site rule (Aryan, 21 Nov 2026): "clearly positive / negative" only when the ROLE-ADJUSTED total is beyond its margin.
+"""
+import json
+import sys
+from pathlib import Path
+
+import pandas as pd
+
+SITE = Path(__file__).resolve().parents[1]
+ROOT = SITE.parent
+sys.path.insert(0, str(ROOT))
+from packs.data import matches, player_names  # noqa: E402
+
+A = ROOT / "analysis" / "match_swingers" / "outputs"
+if not (A / "roles.csv").exists():
+    print("  swingers: analysis outputs missing, skipped")
+    raise SystemExit(0)
+roles = pd.read_csv(A / "roles.csv")
+rw = pd.read_csv(A / "runs_wickets.csv")
+cal = pd.read_csv(A / "calibration.csv")
+summ = json.loads((A / "summary.json").read_text(encoding="utf-8"))
+names = player_names()
+M = matches()
+
+# default T20I view = full members; all-teams as a toggle (Aryan, 21 Nov 2026)
+COMPS = [
+    {"key": "t20i_m_full", "label": "Men's T20Is", "view": "Full members", "alt": "t20i_m", "group": "Men's T20Is"},
+    {"key": "t20i_m", "label": "Men's T20Is", "view": "All teams", "alt": "t20i_m_full", "group": "Men's T20Is", "hidden": True},
+    {"key": "ipl", "label": "IPL", "group": "IPL"},
+    {"key": "wpl", "label": "WPL", "group": "WPL", "note": "indicative (2 seasons)"},
+    {"key": "t20i_w_full", "label": "Women's T20Is", "view": "Full members", "alt": "t20i_w", "group": "Women's T20Is"},
+    {"key": "t20i_w", "label": "Women's T20Is", "view": "All teams", "alt": "t20i_w_full", "group": "Women's T20Is", "hidden": True},
+]
+r = roles.merge(rw, on=["pid", "comp", "period"], how="left")
+r["name"] = r.pid.map(names).fillna(r.pid)
+r["stat"] = r.apply(lambda x: x.runs if x.role == "bat" else x.wickets, axis=1)
+out = []
+for c in COMPS:
+    s = summ["comps"][c["key"]]
+    entry = {**c, "matches": s["matches_in_tables"], "scored": s["scored_matches"], "leftOut": s["left_out_thin"],
+             "history": s["history"], "brier": s["brier"], "coinFlip": s["brier_coin_flip"],
+             "bucket": s["team_bucket"], "calibration": [], "tables": {}}
+    lab = s["label"]
+    entry["calibration"] = [{"bin": int(b.bin), "said": round(b.predicted * 100, 1), "won": round(b.actual * 100, 1), "matches": int(b.matches)}
+                            for b in cal[cal.comp == lab].itertuples()]
+    for per in ("2023-26", "2026"):
+        entry["tables"][per] = {}
+        for role in ("bat", "bowl"):
+            t = r[(r.comp == c["key"]) & (r.period == per) & (r.role == role)].copy()
+            if t.empty:
+                continue
+            t = t.sort_values("adj", ascending=False)
+            t["adj_rank"] = range(1, len(t) + 1)
+            t["stat_rank"] = t.stat.rank(ascending=False, method="min")
+            rows = [{"name": x.name, "team": x.team, "role": x.main_role, "matches": int(x.matches),
+                     "adj": round(x.adj, 2), "adjMargin": round(x.adj_margin, 2), "raw": round(x.total, 2), "rawMargin": round(x.margin, 2),
+                     "perMatch": round(x.adj / x.matches, 3), "verdict": x.adj_verdict, "rawVerdict": x.verdict,
+                     "stat": None if pd.isna(x.stat) else int(x.stat), "statRank": None if pd.isna(x.stat_rank) else int(x.stat_rank),
+                     "rank": int(x.adj_rank)} for x in t.itertuples()]
+            entry["tables"][per][role] = {"n": len(rows), "min": int(t.min_matches.iloc[0]), "best": rows[:10], "worst": rows[-10:][::-1],
+                                          "changes": sum(1 for x in rows if x["verdict"] != x["rawVerdict"]),
+                                          "clear": sum(1 for x in rows if x["verdict"] != "within margin")}
+    out.append(entry)
+
+# Lead story: biggest gap between role-adjusted swing rank and runs/wickets rank, clear verdicts only, 2023-26,
+# default views (full-member T20Is, IPL, WPL).
+cands = []
+for c in out:
+    if c.get("hidden"):
+        continue
+    for role, tb in c["tables"].get("2023-26", {}).items():
+        for x in tb["best"] + tb["worst"]:
+            if x["verdict"] != "within margin" and x["statRank"]:
+                cands.append({**x, "comp": c["key"], "compLabel": c["label"], "roleKind": role, "n": tb["n"],
+                              "gap": abs(x["statRank"] - x["rank"])})
+lead = max(cands, key=lambda x: (x["gap"], abs(x["adj"])))
+lead["statName"] = "runs" if lead["roleKind"] == "bat" else "wickets"
+data_through = f"{M.date.max():%Y-%m-%d}"
+(SITE / "src" / "data" / "swingers.json").write_text(json.dumps(
+    {"dataThrough": data_through, "since": "2023", "comps": out, "lead": lead}, ensure_ascii=False, indent=1), encoding="utf-8")
+print(f"  swingers.json: {len(out)} views; lead {lead['name']} ({lead['compLabel']}), gap {lead['gap']}")
