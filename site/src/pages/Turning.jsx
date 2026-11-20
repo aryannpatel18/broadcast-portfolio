@@ -38,7 +38,7 @@ export default function Turning() {
   const list = useMemo(() => {
     const s = q.trim().toLowerCase();
     if (!s) return data.matches;
-    return data.matches.filter((x) => [x.teams.join(" v "), x.batter, x.bowler, x.event, x.venue, x.comp, x.date, x.result]
+    return data.matches.filter((x) => [x.teams.join(" v "), x.batter, x.bowler, x.series, x.headline, x.venue, x.comp, x.date, x.result]
       .join(" | ").toLowerCase().includes(s));
   }, [q]);
   const pick = sel ? byId[sel] : null;
@@ -57,9 +57,9 @@ export default function Turning() {
         <div className="col-span-12 lg:col-span-5">
           <div className="rule2 mb-4" />
           <div className="display text-sm text-live">Biggest turning point of 2026 · {lead.comp} · {fmtDate(lead.date)}</div>
-          <h2 className="head text-3xl md:text-5xl mt-2">{lead.batter} v {lead.bowler}: {swingTxt(lead)} in one ball</h2>
+          <h2 className="head text-3xl md:text-5xl mt-2">{lead.event ? lead.headline : `${lead.headline}: ${swingTxt(lead)} in one ball`}</h2>
           <p className="mt-4 text-lg leading-relaxed">
-            {label(lead)}{lead.event ? `, ${lead.event}` : ""}{lead.matchNo ? ` (match ${lead.matchNo})` : ""}, {lead.venue}. Ball {lead.ball} of the{" "}
+            {label(lead)}{lead.series ? `, ${lead.series}` : ""}{lead.matchNo ? ` (match ${lead.matchNo})` : ""}, {lead.venue}. Ball {lead.ball} of the{" "}
             {lead.innings === 1 ? "first" : "second"} innings: {lead.what}, with {lead.situation}. {lead.result}.
           </p>
           <div className="mt-5 border-t border-rule pt-3">
@@ -69,7 +69,7 @@ export default function Turning() {
                 <li key={x.id}>
                   <button className="text-left hover:text-live" onClick={() => setSel(x.id)}>
                     <span className="num text-live">{x.swing > 0 ? "+" : "−"}{Math.abs(x.swing).toFixed(0)}</span>{" "}
-                    <span className="font-semibold">{x.batter} v {x.bowler}</span> <span className="text-steel text-sm">{label(x)}, {fmtDate(x.date)}</span>
+                    <span className="font-semibold">{x.headline}</span> <span className="text-steel text-sm">{label(x)}, {fmtDate(x.date)}</span>
                   </button>
                 </li>
               ))}
@@ -110,7 +110,7 @@ export default function Turning() {
                 <span className="num text-sm text-steel">{fmtDate(x.date)}</span>
                 <span>
                   <span className="display text-sm">{label(x)}</span> <span className="text-steel text-sm">· {x.comp}{x.indicative ? " (indicative)" : ""} · {x.result}</span>
-                  <span className="block">Ball {x.ball}: {x.batter} v {x.bowler}, {x.what}</span>
+                  <span className="block">{x.event ? x.headline : `Ball ${x.ball}: ${x.batter} v ${x.bowler}, ${x.what}`}</span>
                 </span>
                 <span className="num md:text-right">{swingTxt(x)}</span>
               </button>

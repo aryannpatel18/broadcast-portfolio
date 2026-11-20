@@ -82,10 +82,12 @@
     "India",
     "Sri Lanka"
    ],
-   "event": "Asian Games Men's Cricket Competition",
+   "series": "Asian Games Men's Cricket Competition",
    "matchNo": null,
    "venue": "Korogi Sports Park",
    "result": "India won by 124 runs",
+   "headline": "Shreyas Iyer v W Sahan",
+   "event": false,
    "innings": 1,
    "ball": "9.4",
    "batter": "Shreyas Iyer",

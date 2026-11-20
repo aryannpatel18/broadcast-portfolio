@@ -24,10 +24,12 @@
     "India",
     "New Zealand"
    ],
-   "event": "India tour of New Zealand",
+   "series": "India tour of New Zealand",
    "matchNo": 5,
    "venue": "Seddon Park, Hamilton",
    "result": "New Zealand won by 7 wickets",
+   "headline": "Daryl Mitchell v Varun Chakravarthy",
+   "event": false,
    "innings": 2,
    "ball": "8.3",
    "batter": "Daryl Mitchell",

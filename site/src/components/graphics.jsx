@@ -326,8 +326,8 @@ export function TurningPoint({ x, line }) {
   const bat2 = x.teams.find((t) => t !== line.bat1);
   return (
     <>
-      <StageTitle kicker={`Turning point · ${x.comp} · ${fmtDate(x.date)}`} title={`${x.batter} v ${x.bowler}`}
-        sub={`Ball ${x.ball}, ${x.innings === 1 ? "1st" : "2nd"} innings: ${x.what} · ${x.situation}`} />
+      <StageTitle kicker={`Turning point · ${x.comp} · ${fmtDate(x.date)}`} title={x.event ? x.headline.split(":")[0] : x.headline}
+        sub={x.event ? `${x.headline.split(":").slice(1).join(":").trim()} · ${x.situation}` : `Ball ${x.ball}, ${x.innings === 1 ? "1st" : "2nd"} innings: ${x.what} · ${x.situation}`} />
       <div className="absolute left-[72px] top-[400px] flex items-baseline gap-8">
         <span className="display text-[44px]">{x.battingTeam} win chance</span>
         <span className="num text-[110px] leading-none" style={{ color: STEEL }}>{x.before}%</span>

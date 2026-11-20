@@ -155,7 +155,7 @@ export default function Pack() {
               <p className="text-sm opacity-80 mt-1">{p.h2h.last_turning.none}</p>
             ) : (
               <p className="mt-1 text-[17px]">
-                Ball {p.h2h.last_turning.ball}, {p.h2h.last_turning.innings === 1 ? "1st" : "2nd"} innings: <b>{p.h2h.last_turning.batter} v {p.h2h.last_turning.bowler}</b>, {p.h2h.last_turning.what}.{" "}
+                Ball {p.h2h.last_turning.ball}, {p.h2h.last_turning.innings === 1 ? "1st" : "2nd"} innings: {p.h2h.last_turning.event ? <b>{p.h2h.last_turning.headline}</b> : <><b>{p.h2h.last_turning.batter} v {p.h2h.last_turning.bowler}</b>, {p.h2h.last_turning.what}</>}.{" "}
                 {p.h2h.last_turning.battingTeam}'s win chance <span className="num">{p.h2h.last_turning.before}%</span> to <span className="num text-live">{p.h2h.last_turning.after}%</span>{" "}
                 ({p.h2h.last_turning.situation}). {p.h2h.last_turning.result}. <Link className="underline no-print" to="/turning-points">All turning points</Link>
               </p>

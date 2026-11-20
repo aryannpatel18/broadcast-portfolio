@@ -50,6 +50,18 @@ def what(r):
     return "dot ball"
 
 
+NONBOWLER = {"run out", "retired out", "obstructing the field", "timed out", "handled the ball", "retired hurt"}
+
+
+def headline(r, result):
+    """The moment as a headline. A non-bowler dismissal is an event, not a batter-v-bowler contest."""
+    if r.is_wicket and r.wicket_type in NONBOWLER:
+        where = "Last-ball" if r.b0 == 1 else f"Ball {r.ball}"
+        what = f"{r.player_dismissed} short" if r.wicket_type == "run out" else f"{r.player_dismissed} {r.wicket_type}"
+        return f"{where} {r.wicket_type}: {what}; {result.replace(' won by ', ' win by ').replace('Match tied', 'match tied')}", True
+    return f"{r.batter} v {r.bowler}", False
+
+
 def situation(r):
     if r.innings == 2:
         need = int(r.target - r.s0)
@@ -63,8 +75,9 @@ for r in tp.itertuples():
     mid = int(r.match_id)
     rows.append({
         "id": mid, "comp": COMPS[r.comp], "compKey": r.comp, "date": r.date[:10],
-        "teams": [m.team1, m.team2], "event": m.event, "matchNo": None if pd.isna(m.match_number) else int(m.match_number),
+        "teams": [m.team1, m.team2], "series": m.event, "matchNo": None if pd.isna(m.match_number) else int(m.match_number),
         "venue": m.venue, "result": result_text(m),
+        "headline": headline(r, result_text(m))[0], "event": headline(r, result_text(m))[1],
         "innings": int(r.innings), "ball": str(r.ball), "batter": r.batter, "bowler": r.bowler,
         "battingTeam": r.batting_team, "bowlingTeam": r.bowling_team, "what": what(r), "situation": situation(r),
         "before": round(r.p0 * 100), "after": round(r.pA * 100), "swing": round(r.swing * 100, 1),
