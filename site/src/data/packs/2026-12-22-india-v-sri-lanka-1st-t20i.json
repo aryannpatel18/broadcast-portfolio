@@ -196,7 +196,89 @@
    "team": "India"
   }
  },
- "phases": null,
+ "phases": {
+  "labels": {
+   "powerplay": "Overs 1-6",
+   "middle": "7-15",
+   "death": "16-20"
+  },
+  "teams": {
+   "India": {
+    "batting": {
+     "death": {
+      "rr": 11.68,
+      "wkts": 14,
+      "balls": 204
+     },
+     "middle": {
+      "rr": 9.89,
+      "wkts": 33,
+      "balls": 484
+     },
+     "powerplay": {
+      "rr": 12.72,
+      "wkts": 17,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 13.28,
+      "wkts": 13,
+      "balls": 244
+     },
+     "middle": {
+      "rr": 10.56,
+      "wkts": 17,
+      "balls": 486
+     },
+     "powerplay": {
+      "rr": 10.02,
+      "wkts": 16,
+      "balls": 324
+     }
+    },
+    "matches": 10
+   },
+   "Sri Lanka": {
+    "batting": {
+     "death": {
+      "rr": 9.22,
+      "wkts": 26,
+      "balls": 240
+     },
+     "middle": {
+      "rr": 7.84,
+      "wkts": 28,
+      "balls": 509
+     },
+     "powerplay": {
+      "rr": 7.17,
+      "wkts": 27,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 11.3,
+      "wkts": 13,
+      "balls": 205
+     },
+     "middle": {
+      "rr": 8.76,
+      "wkts": 30,
+      "balls": 491
+     },
+     "powerplay": {
+      "rr": 9.85,
+      "wkts": 16,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   }
+  }
+ },
  "paceSpin": {
   "India": {
    "matches": 10,
@@ -208,18 +290,18 @@
     "avg": 29.66
    },
    "spin": {
-    "runs": 452,
-    "balls": 290,
-    "outs": 15,
-    "sr": 155.86,
-    "avg": 30.13
+    "runs": 592,
+    "balls": 384,
+    "outs": 21,
+    "sr": 154.17,
+    "avg": 28.19
    },
    "unknown": {
-    "runs": 179,
-    "balls": 106,
-    "outs": 6,
-    "sr": 168.87,
-    "avg": 29.83
+    "runs": 39,
+    "balls": 12,
+    "outs": 0,
+    "sr": 325.0,
+    "avg": null
    }
   },
   "Sri Lanka": {
@@ -232,18 +314,18 @@
     "avg": 14.37
    },
    "spin": {
-    "runs": 568,
-    "balls": 461,
-    "outs": 26,
-    "sr": 123.21,
-    "avg": 21.85
+    "runs": 625,
+    "balls": 503,
+    "outs": 27,
+    "sr": 124.25,
+    "avg": 23.15
    },
    "unknown": {
-    "runs": 283,
-    "balls": 218,
-    "outs": 13,
-    "sr": 129.82,
-    "avg": 21.77
+    "runs": 226,
+    "balls": 176,
+    "outs": 12,
+    "sr": 128.41,
+    "avg": 18.83
    }
   }
  },

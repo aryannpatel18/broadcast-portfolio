@@ -1,0 +1,291 @@
+/* On-air graphic templates. Each takes one entry from src/data/graphics.json; every number comes from that JSON. */
+import { StageTitle, Strap } from "./Stage.jsx";
+import { fmtDate } from "../lib/format.js";
+
+const BONE = "#F4F1EA", INK = "#0B1426", LIVE = "#FF4B1F", STEEL = "#9aa6bb";
+const fmt = (v, d = "–") => (v === null || v === undefined ? d : v);
+
+function Panel({ children, style }) {
+  return <div style={{ background: BONE, color: INK, ...style }}>{children}</div>;
+}
+
+function Stat({ v, l, big = 120 }) {
+  return (
+    <div>
+      <div className="num leading-none" style={{ fontSize: big }}>{v}</div>
+      <div className="display tracking-wider mt-2" style={{ fontSize: 28, opacity: 0.7 }}>{l}</div>
+    </div>
+  );
+}
+
+export function Matchup({ g }) {
+  const lines = Object.entries(g.lines);
+  return (
+    <>
+      <StageTitle kicker="Matchup" title={<>{g.bowler} <span style={{ color: STEEL }}>v</span> {g.batter}</>}
+        sub="Bowler v batter · balls faced exclude wides · dismissals credited to the bowler" />
+      <div className="absolute left-[72px] right-[72px] top-[400px] flex flex-col gap-6">
+        {lines.map(([label, l], i) => (
+          <div key={label} className="flex items-stretch">
+            <div className="display flex flex-col justify-center px-8 w-[480px] shrink-0"
+              style={{ background: i === 0 ? LIVE : "#1f2b44", color: "#fff" }}>
+              <span className="text-[40px] leading-none">{label}</span>
+              <span className="text-[22px] mt-2 opacity-80">{l.comps.join(" · ")}{l.since ? ` · since ${l.since}` : ""}</span>
+            </div>
+            <Panel style={{ flex: 1, display: "flex", gap: 90, padding: "26px 48px" }}>
+              <Stat v={l.balls} l="Balls" big={96} />
+              <Stat v={l.runs} l="Runs" big={96} />
+              <Stat v={l.outs} l="Dismissals" big={96} />
+              <Stat v={fmt(l.sr)} l="Strike rate" big={96} />
+              <Stat v={l.dots != null ? `${l.dots}%` : "–"} l="Dot balls" big={96} />
+            </Panel>
+          </div>
+        ))}
+      </div>
+    </>
+  );
+}
+
+export function DidYouKnow({ g }) {
+  return (
+    <>
+      <StageTitle kicker={g.fixture} title="" />
+      <div className="absolute left-[72px] right-[72px] bottom-[150px]">
+        <Strap>Did you know</Strap>
+        <Panel style={{ padding: "40px 56px" }}>
+          <div className="text-[64px] font-semibold leading-[1.15]">{g.fact}</div>
+        </Panel>
+      </div>
+    </>
+  );
+}
+
+export function Form({ g }) {
+  const max = Math.max(...g.items.map((i) => i.runs), 50);
+  return (
+    <>
+      <StageTitle kicker={`${g.team} · form`} title={g.title}
+        sub={`${g.totals.runs} runs off ${g.totals.balls} balls · SR ${g.totals.sr}`} />
+      <div className="absolute left-[72px] right-[72px] top-[380px] bottom-[110px] flex items-end gap-6">
+        {g.items.map((i, k) => (
+          <div key={k} className="flex-1 flex flex-col items-center justify-end h-full">
+            <div className="num text-[52px] leading-none mb-3">{i.runs}{i.out ? "" : "*"}</div>
+            <div style={{ height: `${(i.runs / max) * 62}%`, width: "100%", background: i.runs >= 50 ? LIVE : BONE, minHeight: 6 }} />
+            <div className="text-[22px] mt-3" style={{ color: STEEL }}>{i.balls}b</div>
+            <div className="display text-[22px] text-center leading-tight" style={{ color: STEEL }}>v {i.opp}</div>
+          </div>
+        ))}
+      </div>
+    </>
+  );
+}
+
+export function Phases({ g }) {
+  const teams = Object.keys(g.teams);
+  const phases = Object.keys(g.labels);
+  const max = Math.max(...teams.flatMap((t) => phases.map((p) => g.teams[t].batting[p]?.rr || 0)));
+  return (
+    <>
+      <StageTitle kicker={g.fixture} title="Batting run rate by phase" sub={`Each team's last ${g.teams[teams[0]].matches} T20Is · wickets lost in brackets`} />
+      <div className="absolute left-[72px] right-[72px] top-[400px] grid grid-cols-3 gap-14">
+        {phases.map((p) => (
+          <div key={p}>
+            <div className="display text-[36px] mb-5" style={{ color: STEEL }}>{g.labels[p]}</div>
+            {teams.map((t, i) => {
+              const v = g.teams[t].batting[p];
+              return (
+                <div key={t} className="mb-6">
+                  <div className="display text-[30px]">{t}</div>
+                  <div className="flex items-center gap-4">
+                    <div style={{ height: 54, width: `${((v?.rr || 0) / max) * 78}%`, background: i ? BONE : LIVE }} />
+                    <span className="num text-[48px]">{fmt(v?.rr)}</span>
+                    <span className="text-[26px]" style={{ color: STEEL }}>({v?.wkts ?? "–"})</span>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        ))}
+      </div>
+    </>
+  );
+}
+
+export function Venue({ g }) {
+  const v = g.venue;
+  const cells = g.format === "Test"
+    ? [[v.matches, "Tests here"], [v.avg_first_innings, "Avg 1st innings"], [`${v.bat_first.won}-${v.bat_first.lost}-${v.bat_first.drawn}`, "Batting first W-L-D"],
+       [`${v.fourth_innings.won_by_side_batting_4th}/${v.fourth_innings.n}`, "4th-innings chases won"]]
+    : [[v.matches, `${g.format}s here`], [v.avg_first_innings, "Avg 1st innings"], [`${v.results.bat_first_won}-${v.results.chase_won}`, "Bat first v chase wins"],
+       [v.highest_chase ? v.highest_chase.runs : "–", "Highest chase"]];
+  return (
+    <>
+      <StageTitle kicker={`Venue · ${g.format}`} title={g.title} sub={`In the data since ${v.first.slice(0, 4)}`} />
+      <div className="absolute left-[72px] right-[72px] top-[420px] grid grid-cols-4 gap-6">
+        {cells.map(([val, l]) => <Panel key={l} style={{ padding: "36px 40px" }}><Stat v={val} l={l} /></Panel>)}
+      </div>
+      <div className="absolute left-[72px] right-[72px] top-[720px] text-[32px] flex gap-12">
+        <span>Highest total: <b className="num">{v.highest.runs}/{v.highest.wkts}</b> by {v.highest.team} ({v.highest.date.slice(0, 4)})</span>
+        {Object.entries(v.teams).map(([t, r]) => <span key={t}>{t} here: won <b className="num">{r.won}</b> of {r.played}</span>)}
+      </div>
+    </>
+  );
+}
+
+export function H2H({ g }) {
+  const [a, b] = g.teams;
+  return (
+    <>
+      <StageTitle kicker="Head to head" title={g.title} sub={`In the data since ${g.h2h.since.slice(0, 4)} · ${g.h2h.matches} matches`} />
+      <div className="absolute left-[72px] right-[72px] top-[400px] flex gap-6">
+        <Panel style={{ padding: "36px 48px", flex: 1 }}><Stat v={g.h2h.wins[a]} l={`${a} wins`} big={150} /></Panel>
+        <Panel style={{ padding: "36px 48px", flex: 1 }}><Stat v={g.h2h.wins[b]} l={`${b} wins`} big={150} /></Panel>
+        <Panel style={{ padding: "36px 48px", flex: 1 }}><Stat v={g.h2h.other} l="Tied / no result" big={150} /></Panel>
+      </div>
+      <div className="absolute left-[72px] right-[72px] top-[720px] grid grid-cols-2 gap-10 text-[30px]">
+        <div>
+          <div className="display" style={{ color: STEEL }}>Last 5</div>
+          {g.h2h.last5.map((r) => <div key={r.date}>{fmtDate(r.date)} · {r.result}</div>)}
+        </div>
+        <div>
+          <div className="display" style={{ color: STEEL }}>Top performers in these matches</div>
+          <div>{g.top.bat.name} ({g.top.bat.team}): <b className="num">{g.top.bat.runs}</b> runs</div>
+          <div>{g.top.bowl.name} ({g.top.bowl.team}): <b className="num">{g.top.bowl.wkts}</b> wickets</div>
+        </div>
+      </div>
+    </>
+  );
+}
+
+export function Chase({ g }) {
+  const W = 1776, H = 400, x = (o) => 110 + (o / 20) * (W - 130), y = (p) => H - 40 - (p / 100) * (H - 60);
+  const hi = g.points.find((p) => p.over === g.highlight);
+  return (
+    <>
+      <StageTitle kicker="Chase meter" title={g.title} />
+      <div className="absolute left-[72px] right-[72px] top-[300px]">
+        <Strap>{g.line}</Strap>
+      </div>
+      <svg className="absolute left-[72px] top-[440px]" width={W} height={H}>
+        {[0, 50, 100].map((v) => (
+          <g key={v}><line x1={110} x2={W} y1={y(v)} y2={y(v)} stroke="#1f2b44" strokeWidth="2" />
+            <text x={96} y={y(v) + 10} textAnchor="end" fontSize="28" fill={STEEL}>{v}%</text></g>
+        ))}
+        <path d={g.points.map((p, i) => `${i ? "L" : "M"}${x(p.over)},${y(p.pct)}`).join(" ")} fill="none" stroke={LIVE} strokeWidth="8" />
+        {hi && <circle cx={x(hi.over)} cy={y(hi.pct)} r="18" fill={LIVE} stroke={BONE} strokeWidth="6" />}
+        {g.points.map((p) => <text key={p.over} x={x(p.over)} y={H} textAnchor="middle" fontSize="24" fill={STEEL}>{p.over}</text>)}
+      </svg>
+      <div className="absolute left-[72px] right-[72px] top-[860px] text-[22px] leading-snug" style={{ color: STEEL }}>{g.method}</div>
+    </>
+  );
+}
+
+export function Worm({ g }) {
+  // Two panels with their own axes: the worm (cumulative runs v par) and the Manhattan (runs per over).
+  const W = 1776, H1 = 420, H2 = 230;
+  const max = Math.max(g.target || 0, ...g.overs.map((o) => o.cum)) + 10;
+  const x = (o) => 70 + (o / 20) * (W - 90), y = (r) => H1 - 30 - (r / max) * (H1 - 40);
+  const inn = (n) => [[0, 0], ...g.overs.filter((o) => o.innings === n).map((o) => [o.over, o.cum])];
+  const par = [[0, 0], ...g.overs.filter((o) => o.innings === 1 && o.par).map((o) => [o.over, o.par])];
+  const path = (pts) => pts.map((p, i) => `${i ? "L" : "M"}${x(p[0])},${y(p[1])}`).join(" ");
+  const maxOver = Math.max(...g.overs.map((o) => o.runs), 10);
+  const bw = (W - 90) / 20 / 2 - 5;
+  const yb = (r) => H2 - 34 - (r / maxOver) * (H2 - 50);
+  return (
+    <>
+      <StageTitle kicker="Worm and Manhattan" title={g.title} />
+      <svg className="absolute left-[72px] top-[215px]" width={W} height={H1}>
+        {[0, 50, 100, 150, 200].map((v) => v <= max && (
+          <g key={v}><line x1={70} x2={W} y1={y(v)} y2={y(v)} stroke="#1f2b44" strokeWidth="2" />
+            <text x={60} y={y(v) + 9} textAnchor="end" fontSize="26" fill={STEEL}>{v}</text></g>
+        ))}
+        {g.target && <g><line x1={70} x2={W} y1={y(g.target)} y2={y(g.target)} stroke={LIVE} strokeWidth="2" strokeDasharray="4 8" />
+          <text x={W} y={y(g.target) - 10} textAnchor="end" fontSize="24" fill={LIVE}>target {g.target}</text></g>}
+        <path d={path(par)} fill="none" stroke={STEEL} strokeWidth="4" strokeDasharray="14 10" />
+        <path d={path(inn(1))} fill="none" stroke={BONE} strokeWidth="8" />
+        <path d={path(inn(2))} fill="none" stroke={LIVE} strokeWidth="8" />
+      </svg>
+      <svg className="absolute left-[72px] top-[640px]" width={W} height={H2}>
+        {[0, 10, 20].filter((v) => v <= maxOver).map((v) => (
+          <g key={v}><line x1={70} x2={W} y1={yb(v)} y2={yb(v)} stroke="#1f2b44" strokeWidth="2" />
+            <text x={60} y={yb(v) + 9} textAnchor="end" fontSize="24" fill={STEEL}>{v}</text></g>
+        ))}
+        {g.overs.map((o) => {
+          const bx = x(o.over - 1) + 6 + (o.innings - 1) * (bw + 3);
+          return (
+            <g key={`${o.innings}-${o.over}`}>
+              <rect x={bx} width={bw} y={yb(o.runs)} height={yb(0) - yb(o.runs)} fill={o.innings === 1 ? BONE : LIVE} />
+              {Array.from({ length: o.wkts }).map((_, k) => (
+                <circle key={k} cx={bx + bw / 2} cy={yb(o.runs) - 14 - k * 22} r="8" fill={o.innings === 1 ? BONE : LIVE} stroke={INK} strokeWidth="3" />
+              ))}
+            </g>
+          );
+        })}
+        {[0, 5, 10, 15, 20].map((v) => <text key={v} x={x(v)} y={H2 - 4} textAnchor="middle" fontSize="24" fill={STEEL}>{v}</text>)}
+      </svg>
+      <div className="absolute left-[72px] top-[878px] flex gap-10 text-[24px]" style={{ color: STEEL }}>
+        <span><b style={{ color: BONE }}>━</b> {g.teams[0]}</span><span><b style={{ color: LIVE }}>━</b> {g.teams[1]}</span>
+        <span>- - par (1st innings, full-member T20Is since 2019)</span><span>bars: runs per over · dots: wickets</span>
+      </div>
+    </>
+  );
+}
+
+export function Leaders({ g }) {
+  return (
+    <>
+      <StageTitle kicker={`Series leaders · ${g.asOf}`} title={g.title} />
+      <div className="absolute left-[72px] right-[72px] top-[330px] grid grid-cols-2 gap-10">
+        {[["Runs", g.bat, (r) => r.runs, (r) => `${r.balls}b · SR ${r.sr}`], ["Wickets", g.bowl, (r) => r.wkts, (r) => `econ ${r.econ}`]].map(([h, rows, v, s]) => (
+          <div key={h}>
+            <Strap style={{ fontSize: 34 }}>{h}</Strap>
+            <Panel style={{ padding: "8px 32px" }}>
+              {rows.map((r, i) => (
+                <div key={r.name} className="flex items-center gap-6 py-[14px]" style={{ borderTop: i ? "2px solid #d9d3c4" : "none" }}>
+                  <span className="text-[34px] font-semibold flex-1">{r.name}<span className="text-[24px] ml-3 opacity-60">{r.team}</span></span>
+                  <span className="text-[26px] opacity-70">{s(r)}</span>
+                  <span className="num text-[56px] w-[120px] text-right">{v(r)}</span>
+                </div>
+              ))}
+            </Panel>
+          </div>
+        ))}
+      </div>
+    </>
+  );
+}
+
+export function Milestones({ g }) {
+  return (
+    <>
+      <StageTitle kicker="Milestone watch" title={g.title} sub={g.fixture} />
+      <div className="absolute left-[72px] right-[72px] top-[420px] flex flex-col gap-6">
+        {g.items.map((m) => (
+          <div key={m.player + m.what} className="flex items-stretch">
+            <div className="display flex items-center px-8 text-[44px] w-[560px]" style={{ background: LIVE, color: "#fff" }}>{m.player}</div>
+            <Panel style={{ flex: 1, padding: "24px 44px", display: "flex", alignItems: "center", gap: 40 }}>
+              <span className="num text-[110px] leading-none">{m.needs}</span>
+              <span className="text-[40px]">to reach <b>{m.what}</b><br /><span className="text-[26px] opacity-70">{m.now.toLocaleString("en-IN")} now · official total to {m.as_of} + later matches</span></span>
+            </Panel>
+          </div>
+        ))}
+        {!g.items.length && <Panel style={{ padding: 40 }}><span className="text-[44px]">No milestones within reach.</span></Panel>}
+      </div>
+    </>
+  );
+}
+
+export function Video({ g }) {
+  return (
+    <>
+      <StageTitle kicker="From tagged video" title={g.title} />
+      <div className="absolute left-[72px] right-[72px] top-[330px] bottom-[110px] flex items-center justify-center"
+        style={{ border: `4px dashed ${STEEL}` }}>
+        <span className="display text-[56px]" style={{ color: STEEL }}>Graphic from tagged video: coming</span>
+      </div>
+    </>
+  );
+}
+
+export const TEMPLATES = { matchup: Matchup, dyk: DidYouKnow, form: Form, phases: Phases, venue: Venue, h2h: H2H,
+  chase: Chase, worm: Worm, leaders: Leaders, milestones: Milestones, video: Video };

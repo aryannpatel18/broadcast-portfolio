@@ -287,49 +287,49 @@
   "India": {
    "matches": 10,
    "pace": {
-    "runs": 1597,
-    "balls": 1475,
-    "outs": 36,
-    "sr": 108.27,
-    "avg": 44.36
+    "runs": 1760,
+    "balls": 1625,
+    "outs": 40,
+    "sr": 108.31,
+    "avg": 44.0
    },
    "spin": {
-    "runs": 744,
-    "balls": 776,
-    "outs": 9,
-    "sr": 95.88,
-    "avg": 82.67
+    "runs": 871,
+    "balls": 887,
+    "outs": 10,
+    "sr": 98.2,
+    "avg": 87.1
    },
    "unknown": {
-    "runs": 601,
-    "balls": 511,
-    "outs": 8,
-    "sr": 117.61,
-    "avg": 75.12
+    "runs": 311,
+    "balls": 250,
+    "outs": 3,
+    "sr": 124.4,
+    "avg": 103.67
    }
   },
   "Sri Lanka": {
    "matches": 10,
    "pace": {
-    "runs": 1440,
-    "balls": 1357,
-    "outs": 36,
-    "sr": 106.12,
-    "avg": 40.0
+    "runs": 1638,
+    "balls": 1550,
+    "outs": 42,
+    "sr": 105.68,
+    "avg": 39.0
    },
    "spin": {
-    "runs": 703,
-    "balls": 728,
-    "outs": 23,
-    "sr": 96.57,
-    "avg": 30.57
+    "runs": 874,
+    "balls": 902,
+    "outs": 28,
+    "sr": 96.9,
+    "avg": 31.21
    },
    "unknown": {
-    "runs": 457,
-    "balls": 464,
-    "outs": 15,
-    "sr": 98.49,
-    "avg": 30.47
+    "runs": 88,
+    "balls": 97,
+    "outs": 4,
+    "sr": 90.72,
+    "avg": 22.0
    }
   }
  },
@@ -1134,18 +1134,6 @@
  "facts": {
   "top": [
    {
-    "id": "4fbdef29d2f4",
-    "kind": "type drought",
-    "text": "Shubman Gill has faced 124 balls of pace in a row without being out to it, scoring 155 in ODIs (data since 2002).",
-    "sample": "1475 balls v pace (known types only)",
-    "score": 1.64,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "clear",
-    "coverage_note": "no missing matches in this period",
-    "period_from": "2026-07-19"
-   },
-   {
     "id": "5b3037afebc5",
     "kind": "player at venue",
     "text": "V Kohli averages 108.67 at Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium (8 innings), against 58.54 in all ODIs in the data since 2008 (302 innings).",
@@ -1218,11 +1206,11 @@
     "period_from": "2003-03-10"
    }
   ],
-  "all_count": 8,
+  "all_count": 7,
   "dropped": [
    {
     "kind": "type drought",
-    "text": "V Kohli has faced 313 balls of spin in a row without being out to it, scoring 324 in ODIs (data since 2002).",
+    "text": "V Kohli has faced 338 balls of spin in a row without being out to it, scoring 353 in ODIs (data since 2002).",
     "why": "coverage gap: India v Afghanistan 13 Jun 2026 (Afghanistan match: withheld by Cricsheet); India v Afghanistan 17 Jun 2026 (Afghanistan match: withheld by Cricsheet); India v Afghanistan 20 Jun 2026 (Afghanistan match: withheld by Cricsheet)"
    }
   ]

@@ -1,0 +1,47 @@
+import data from "../data/graphics.json";
+import Stage from "../components/Stage.jsx";
+import { TEMPLATES } from "../components/graphics.jsx";
+import { fmtDate } from "../lib/format.js";
+
+// ?only=<id> renders one stage at full width (used by the command-line PNG export).
+export default function Graphics() {
+  const q = new URLSearchParams(location.search);
+  const only = q.get("only");
+  const list = only ? data.graphics.filter((g) => g.id === only) : data.graphics;
+  if (only && q.get("stage") === "full" && list.length) {
+    // Bare 1920x1080 stage over everything, for scripts/export_png.mjs
+    const g = list[0], T = TEMPLATES[g.template];
+    return (
+      <div className="fixed inset-0 z-50" style={{ background: "#0B1426" }}>
+        <Stage id={g.id} dataThrough={data.dataThrough} footer={g.footer} bare><T g={g} /></Stage>
+      </div>
+    );
+  }
+  return (
+    <section className="mx-auto max-w-6xl px-4 pt-10">
+      {!only && (
+        <>
+          <div className="bg-live text-white strap anim-wipe pr-16 py-2.5 pl-4 display text-3xl sm:text-4xl inline-block">Graphics package</div>
+          <p className="mt-4 text-lg max-w-2xl">
+            On-air templates filled from ball-by-ball data, each in a 16:9 frame with its data, sample and coverage in the footer.
+            Every one exports as a 1920×1080 PNG. Data through {fmtDate(data.dataThrough)}.
+          </p>
+        </>
+      )}
+      <div className="mt-8 grid gap-14">
+        {list.map((g) => {
+          const T = TEMPLATES[g.template];
+          return (
+            <article key={g.id} id={g.id}>
+              {!only && <h2 className="display text-2xl sm:text-3xl border-b border-rule pb-1 mb-3">{g.title}</h2>}
+              <Stage id={g.id} dataThrough={data.dataThrough} footer={g.footer} filename={`graphic-${g.id}`}>
+                <T g={g} />
+              </Stage>
+              {!only && <p className="mt-2 text-steel">{g.caption}</p>}
+            </article>
+          );
+        })}
+      </div>
+    </section>
+  );
+}

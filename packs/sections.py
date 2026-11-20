@@ -141,9 +141,10 @@ def wickets_by_type(vd):
 
 
 def phases(fx, m, d, n=10):
-    if fx.format not in PHASES and fx.competition not in ("hundred_m", "hundred_w"):
+    fmt = "T20" if fx.format in ("T20", "T20I") else fx.format     # T20I fixtures use the T20 phases
+    if fmt not in PHASES and fx.competition not in ("hundred_m", "hundred_w"):
         return None
-    out = {"labels": PHASE_LABEL.get(fx.format, PHASE_LABEL["T20"]), "teams": {}}
+    out = {"labels": PHASE_LABEL.get(fmt, PHASE_LABEL["T20"]), "teams": {}}
     for t in (fx.team1, fx.team2):
         ids = team_matches(m, t).tail(n).match_id
         td = d[d.match_id.isin(ids)]

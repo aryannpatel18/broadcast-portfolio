@@ -197,8 +197,8 @@
    {
     "innings": 1,
     "pace": 13,
-    "spin": 23,
-    "unknown": 30
+    "spin": 27,
+    "unknown": 26
    },
    {
     "innings": 2,
@@ -209,8 +209,8 @@
    {
     "innings": 3,
     "pace": 11,
-    "spin": 22,
-    "unknown": 30
+    "spin": 23,
+    "unknown": 29
    },
    {
     "innings": 4,
@@ -225,49 +225,49 @@
   "India": {
    "matches": 10,
    "pace": {
-    "runs": 1674,
-    "balls": 3159,
-    "outs": 66,
-    "sr": 52.99,
-    "avg": 25.36
+    "runs": 2605,
+    "balls": 4950,
+    "outs": 82,
+    "sr": 52.63,
+    "avg": 31.77
    },
    "spin": {
-    "runs": 963,
-    "balls": 1745,
-    "outs": 18,
-    "sr": 55.19,
-    "avg": 53.5
+    "runs": 1324,
+    "balls": 2523,
+    "outs": 40,
+    "sr": 52.48,
+    "avg": 33.1
    },
    "unknown": {
-    "runs": 2926,
-    "balls": 5283,
-    "outs": 62,
-    "sr": 55.39,
-    "avg": 47.19
+    "runs": 1634,
+    "balls": 2714,
+    "outs": 24,
+    "sr": 60.21,
+    "avg": 68.08
    }
   },
   "Australia": {
    "matches": 10,
    "pace": {
-    "runs": 2284,
-    "balls": 4229,
-    "outs": 94,
-    "sr": 54.01,
-    "avg": 24.3
+    "runs": 3109,
+    "balls": 5373,
+    "outs": 125,
+    "sr": 57.86,
+    "avg": 24.87
    },
    "spin": {
-    "runs": 699,
-    "balls": 1106,
-    "outs": 15,
-    "sr": 63.2,
-    "avg": 46.6
+    "runs": 1109,
+    "balls": 2043,
+    "outs": 29,
+    "sr": 54.28,
+    "avg": 38.24
    },
    "unknown": {
-    "runs": 1708,
-    "balls": 2824,
-    "outs": 53,
-    "sr": 60.48,
-    "avg": 32.23
+    "runs": 473,
+    "balls": 743,
+    "outs": 8,
+    "sr": 63.66,
+    "avg": 59.12
    }
   }
  },
@@ -1269,12 +1269,6 @@
    }
   ],
   "all_count": 7,
-  "dropped": [
-   {
-    "kind": "type drought",
-    "text": "Kuldeep Yadav has faced 283 balls of spin in a row without being out to it, scoring 67 in Tests (data since 2001).",
-    "why": "coverage gap: India v Afghanistan 06 Jun 2026 (Afghanistan match: withheld by Cricsheet)"
-   }
-  ]
+  "dropped": []
  }
 }

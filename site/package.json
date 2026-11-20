@@ -12,7 +12,10 @@
     "refresh": "..\\\\data\\\\.venv\\\\Scripts\\\\python ../refresh.py"
   },
   "dependencies": {
+    "@fontsource/barlow": "^5.0.13",
+    "@fontsource/barlow-condensed": "^5.0.13",
     "@tailwindcss/vite": "^4.1.11",
+    "html-to-image": "^1.11.11",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "react-router-dom": "^7.6.3",

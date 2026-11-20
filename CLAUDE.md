@@ -51,6 +51,11 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   -> `src/data/live.json`. Scrubber, score bug, lower-third note per over, worm v par, chase look-up line.
   ON-AIR RULE (Aryan): no line may depend on an unchecked career count; use series/match context or career_totals.csv.
   Chase line wording: "Teams in this spot have won W of N chases (P%)." Headline par = full-member T20Is since 2019.
+- **Graphics package (/graphics, 20 Nov 2026):** 11 templates, 15 graphics (`site/scripts/export_graphics.py` ->
+  `src/data/graphics.json`; components `Stage.jsx` + `graphics.jsx`). 1920x1080 stage, footer with source, data-through,
+  sample, coverage. "All T20" line = T20Is + leagues; **The Hundred left out** (said in the footer). Export PNG in the
+  browser (html-to-image; fonts are self-hosted via @fontsource so they embed) + backup `node scripts/export_png.mjs`
+  (headless Edge; needs `npx vite preview --port 4173` and SITE_URL=http://localhost:4173; writes site/exports/, git-ignored).
 - **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
   Graphics package, Storylines, WPL, About/Contact.
 
