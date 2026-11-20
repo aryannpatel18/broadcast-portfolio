@@ -2,6 +2,7 @@
  "slug": "2026-12-02-dubai-capitals-v-mi-emirates-match-16",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2026-12-02",
   "end_date": null,
@@ -281,49 +282,49 @@
   "Dubai Capitals": {
    "matches": 10,
    "pace": {
-    "runs": 456,
-    "balls": 329,
-    "outs": 22,
-    "sr": 138.6,
-    "avg": 20.73
+    "runs": 490,
+    "balls": 353,
+    "outs": 23,
+    "sr": 138.81,
+    "avg": 21.3
    },
    "spin": {
-    "runs": 427,
-    "balls": 378,
-    "outs": 18,
-    "sr": 112.96,
-    "avg": 23.72
+    "runs": 462,
+    "balls": 420,
+    "outs": 19,
+    "sr": 110.0,
+    "avg": 24.32
    },
    "unknown": {
-    "runs": 584,
-    "balls": 469,
-    "outs": 18,
-    "sr": 124.52,
-    "avg": 32.44
+    "runs": 515,
+    "balls": 403,
+    "outs": 16,
+    "sr": 127.79,
+    "avg": 32.19
    }
   },
   "MI Emirates": {
    "matches": 10,
    "pace": {
-    "runs": 410,
-    "balls": 280,
-    "outs": 15,
-    "sr": 146.43,
-    "avg": 27.33
+    "runs": 481,
+    "balls": 352,
+    "outs": 21,
+    "sr": 136.65,
+    "avg": 22.9
    },
    "spin": {
-    "runs": 229,
-    "balls": 212,
-    "outs": 5,
-    "sr": 108.02,
-    "avg": 45.8
+    "runs": 281,
+    "balls": 260,
+    "outs": 10,
+    "sr": 108.08,
+    "avg": 28.1
    },
    "unknown": {
-    "runs": 754,
-    "balls": 586,
-    "outs": 29,
-    "sr": 128.67,
-    "avg": 26.0
+    "runs": 631,
+    "balls": 466,
+    "outs": 18,
+    "sr": 135.41,
+    "avg": 35.06
    }
   }
  },
@@ -835,8 +836,21 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
+   {
+    "id": "2d3874b052c3",
+    "kind": "type drought",
+    "text": "JM Cox has faced 107 balls of spin in a row without being out to it, scoring 115 in the ILT20 (data since 2023).",
+    "sample": "215 balls v spin (known types only)",
+    "score": 2.14,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-01-31"
+   },
    {
     "id": "fa9d3f3c43b2",
     "kind": "player at venue",
@@ -844,16 +858,10 @@
     "sample": "6 innings here",
     "score": 2.03,
     "scope": "in Cricsheet data",
-    "to_verify": false
-   },
-   {
-    "id": "eb340cf137f0",
-    "kind": "type drought",
-    "text": "JM Cox has faced 96 balls of spin in a row without being out to it, scoring 108 in the ILT20 (data since 2023).",
-    "sample": "186 balls v spin (known types only)",
-    "score": 1.89,
-    "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": false,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-01-13"
    },
    {
     "id": "f165700e5989",
@@ -862,16 +870,10 @@
     "sample": "6 tosses",
     "score": 1.81,
     "scope": "in Cricsheet data",
-    "to_verify": true
-   },
-   {
-    "id": "0bc845747cfc",
-    "kind": "type drought",
-    "text": "T Banton has faced 72 balls of spin in a row without being out to it, scoring 66 in the ILT20 (data since 2023).",
-    "sample": "169 balls v spin (known types only)",
-    "score": 1.42,
-    "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-12-21"
    },
    {
     "id": "395204f36bdd",
@@ -880,7 +882,10 @@
     "sample": "10 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-22"
    },
    {
     "id": "2338e0e51167",
@@ -889,10 +894,13 @@
     "sample": "10 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-22"
    }
   ],
-  "all_count": 7,
+  "all_count": 6,
   "dropped": []
  }
 }

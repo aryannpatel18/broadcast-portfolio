@@ -2,6 +2,7 @@
  "slug": "2026-12-29-south-africa-v-india-2nd-t20i",
  "published": false,
  "status": "provisional",
+ "verified": false,
  "fixture": {
   "date": "2026-12-29",
   "end_date": null,
@@ -199,26 +200,136 @@
    "team": "South Africa"
   }
  },
- "phases": null,
+ "phases": {
+  "labels": {
+   "powerplay": "Overs 1-6",
+   "middle": "7-15",
+   "death": "16-20"
+  },
+  "teams": {
+   "South Africa": {
+    "batting": {
+     "death": {
+      "rr": 10.98,
+      "wkts": 13,
+      "balls": 242
+     },
+     "middle": {
+      "rr": 8.1,
+      "wkts": 23,
+      "balls": 528
+     },
+     "powerplay": {
+      "rr": 7.77,
+      "wkts": 9,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 8.1,
+      "wkts": 25,
+      "balls": 294
+     },
+     "middle": {
+      "rr": 6.29,
+      "wkts": 23,
+      "balls": 541
+     },
+     "powerplay": {
+      "rr": 6.1,
+      "wkts": 26,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   },
+   "India": {
+    "batting": {
+     "death": {
+      "rr": 10.92,
+      "wkts": 16,
+      "balls": 184
+     },
+     "middle": {
+      "rr": 8.57,
+      "wkts": 14,
+      "balls": 411
+     },
+     "powerplay": {
+      "rr": 9.59,
+      "wkts": 12,
+      "balls": 354
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 4.32,
+      "wkts": 33,
+      "balls": 214
+     },
+     "middle": {
+      "rr": 4.73,
+      "wkts": 39,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 4.97,
+      "wkts": 15,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   }
+  }
+ },
  "paceSpin": {
   "South Africa": {
    "matches": 10,
+   "pace": {
+    "runs": 201,
+    "balls": 138,
+    "outs": 5,
+    "sr": 145.65,
+    "avg": 40.2
+   },
+   "spin": {
+    "runs": 168,
+    "balls": 144,
+    "outs": 9,
+    "sr": 116.67,
+    "avg": 18.67
+   },
    "unknown": {
-    "runs": 1525,
-    "balls": 1133,
-    "outs": 42,
-    "sr": 134.6,
-    "avg": 36.31
+    "runs": 1156,
+    "balls": 851,
+    "outs": 28,
+    "sr": 135.84,
+    "avg": 41.29
    }
   },
   "India": {
    "matches": 10,
+   "pace": {
+    "runs": 61,
+    "balls": 48,
+    "outs": 4,
+    "sr": 127.08,
+    "avg": 15.25
+   },
+   "spin": {
+    "runs": 112,
+    "balls": 82,
+    "outs": 2,
+    "sr": 136.59,
+    "avg": 56.0
+   },
    "unknown": {
-    "runs": 1440,
-    "balls": 950,
-    "outs": 37,
-    "sr": 151.58,
-    "avg": 38.92
+    "runs": 1267,
+    "balls": 820,
+    "outs": 31,
+    "sr": 154.51,
+    "avg": 40.87
    }
   }
  },
@@ -786,6 +897,7 @@
    "P Rawat"
   ]
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -795,7 +907,10 @@
     "sample": "185 matches",
     "score": 3.31,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-08-30"
    },
    {
     "id": "afdeea877a53",
@@ -804,7 +919,10 @@
     "sample": "164 matches",
     "score": 1.51,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-09-11"
    },
    {
     "id": "057a23f9e822",
@@ -813,7 +931,22 @@
     "sample": "80 chases",
     "score": 1.51,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-06-25"
+   },
+   {
+    "id": "a67e904d1d36",
+    "kind": "type drought",
+    "text": "A Bosch has faced 70 balls of pace in a row without being out to it, scoring 100 in T20Is (data since 2009).",
+    "sample": "123 balls v pace (known types only)",
+    "score": 1.49,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2024-03-30"
    },
    {
     "id": "ed556cef0751",
@@ -822,7 +955,10 @@
     "sample": "24 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2018-02-13"
    },
    {
     "id": "49f264152888",
@@ -831,10 +967,13 @@
     "sample": "24 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2018-02-13"
    }
   ],
-  "all_count": 6,
+  "all_count": 7,
   "dropped": []
  }
 }

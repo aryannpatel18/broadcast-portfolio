@@ -21,17 +21,18 @@
   }
  ],
  "topScorer": {
-  "name": "TL Seifert",
+  "name": "Tim Seifert",
   "team": "New Zealand",
   "runs": 93,
   "balls": 50,
   "sr": 186.0
  },
  "bestBowler": {
-  "name": "AF Milne",
+  "name": "Adam Milne",
   "team": "New Zealand",
   "wickets": 4,
   "runs": 19,
   "overs": "4"
- }
+ },
+ "_display": true
 }

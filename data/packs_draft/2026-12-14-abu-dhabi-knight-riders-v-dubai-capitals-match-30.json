@@ -2,6 +2,7 @@
  "slug": "2026-12-14-abu-dhabi-knight-riders-v-dubai-capitals-match-30",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2026-12-14",
   "end_date": null,
@@ -305,25 +306,25 @@
   "Dubai Capitals": {
    "matches": 10,
    "pace": {
-    "runs": 456,
-    "balls": 329,
-    "outs": 22,
-    "sr": 138.6,
-    "avg": 20.73
+    "runs": 490,
+    "balls": 353,
+    "outs": 23,
+    "sr": 138.81,
+    "avg": 21.3
    },
    "spin": {
-    "runs": 427,
-    "balls": 378,
-    "outs": 18,
-    "sr": 112.96,
-    "avg": 23.72
+    "runs": 462,
+    "balls": 420,
+    "outs": 19,
+    "sr": 110.0,
+    "avg": 24.32
    },
    "unknown": {
-    "runs": 584,
-    "balls": 469,
-    "outs": 18,
-    "sr": 124.52,
-    "avg": 32.44
+    "runs": 515,
+    "balls": 403,
+    "outs": 16,
+    "sr": 127.79,
+    "avg": 32.19
    }
   }
  },
@@ -862,6 +863,7 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -871,7 +873,10 @@
     "sample": "623 balls bowled",
     "score": 2.98,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-12-18"
    },
    {
     "id": "8d5a351eec17",
@@ -880,16 +885,22 @@
     "sample": "459 balls bowled",
     "score": 2.15,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-12-07"
    },
    {
-    "id": "cff4ebad0fd7",
+    "id": "ec7041645b37",
     "kind": "type drought",
-    "text": "JM Cox has faced 96 balls of spin in a row without being out to it, scoring 108 in the ILT20 (data since 2023).",
-    "sample": "186 balls v spin (known types only)",
-    "score": 1.89,
+    "text": "JM Cox has faced 107 balls of spin in a row without being out to it, scoring 115 in the ILT20 (data since 2023).",
+    "sample": "215 balls v spin (known types only)",
+    "score": 2.14,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-01-31"
    },
    {
     "id": "4d1d334309ef",
@@ -898,7 +909,10 @@
     "sample": "7 innings here",
     "score": 1.62,
     "scope": "in Cricsheet data",
-    "to_verify": false
+    "to_verify": false,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-13"
    },
    {
     "id": "d7a35502fd8b",
@@ -907,7 +921,10 @@
     "sample": "10 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-13"
    },
    {
     "id": "dd5d011d4b78",
@@ -916,7 +933,10 @@
     "sample": "10 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-13"
    }
   ],
   "all_count": 7,

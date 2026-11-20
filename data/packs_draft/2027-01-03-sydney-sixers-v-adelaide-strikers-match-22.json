@@ -2,6 +2,7 @@
  "slug": "2027-01-03-sydney-sixers-v-adelaide-strikers-match-22",
  "published": false,
  "status": "provisional",
+ "verified": false,
  "fixture": {
   "date": "2027-01-03",
   "end_date": null,
@@ -281,49 +282,49 @@
   "Sydney Sixers": {
    "matches": 10,
    "pace": {
-    "runs": 299,
-    "balls": 263,
-    "outs": 21,
-    "sr": 113.69,
-    "avg": 14.24
+    "runs": 357,
+    "balls": 305,
+    "outs": 23,
+    "sr": 117.05,
+    "avg": 15.52
    },
    "spin": {
-    "runs": 52,
-    "balls": 48,
-    "outs": 2,
-    "sr": 108.33,
-    "avg": 26.0
+    "runs": 85,
+    "balls": 72,
+    "outs": 4,
+    "sr": 118.06,
+    "avg": 21.25
    },
    "unknown": {
-    "runs": 969,
-    "balls": 719,
-    "outs": 36,
-    "sr": 134.77,
-    "avg": 26.92
+    "runs": 878,
+    "balls": 653,
+    "outs": 32,
+    "sr": 134.46,
+    "avg": 27.44
    }
   },
   "Adelaide Strikers": {
    "matches": 10,
    "pace": {
-    "runs": 331,
-    "balls": 257,
-    "outs": 20,
-    "sr": 128.79,
-    "avg": 16.55
+    "runs": 426,
+    "balls": 347,
+    "outs": 25,
+    "sr": 122.77,
+    "avg": 17.04
    },
    "spin": {
-    "runs": 72,
-    "balls": 66,
-    "outs": 2,
-    "sr": 109.09,
-    "avg": 36.0
+    "runs": 126,
+    "balls": 115,
+    "outs": 6,
+    "sr": 109.57,
+    "avg": 21.0
    },
    "unknown": {
-    "runs": 936,
-    "balls": 778,
-    "outs": 50,
-    "sr": 120.31,
-    "avg": 18.72
+    "runs": 787,
+    "balls": 639,
+    "outs": 41,
+    "sr": 123.16,
+    "avg": 19.2
    }
   }
  },
@@ -835,6 +836,7 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -844,7 +846,10 @@
     "sample": "597 balls bowled",
     "score": 2.8,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-20"
    },
    {
     "id": "49b7a6df5956",
@@ -853,7 +858,10 @@
     "sample": "22 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2012-01-10"
    },
    {
     "id": "956e938e8f41",
@@ -862,7 +870,10 @@
     "sample": "22 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2012-01-10"
    }
   ],
   "all_count": 4,

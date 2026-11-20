@@ -2,6 +2,7 @@
  "slug": "2026-12-28-brisbane-heat-v-adelaide-strikers-match-15",
  "published": false,
  "status": "provisional",
+ "verified": false,
  "fixture": {
   "date": "2026-12-28",
   "end_date": null,
@@ -281,49 +282,49 @@
   "Brisbane Heat": {
    "matches": 10,
    "pace": {
-    "runs": 480,
-    "balls": 358,
-    "outs": 22,
-    "sr": 134.08,
-    "avg": 21.82
+    "runs": 581,
+    "balls": 428,
+    "outs": 24,
+    "sr": 135.75,
+    "avg": 24.21
    },
    "spin": {
-    "runs": 44,
-    "balls": 52,
-    "outs": 3,
-    "sr": 84.62,
-    "avg": 14.67
+    "runs": 116,
+    "balls": 112,
+    "outs": 9,
+    "sr": 103.57,
+    "avg": 12.89
    },
    "unknown": {
-    "runs": 1104,
-    "balls": 772,
-    "outs": 39,
-    "sr": 143.01,
-    "avg": 28.31
+    "runs": 931,
+    "balls": 642,
+    "outs": 31,
+    "sr": 145.02,
+    "avg": 30.03
    }
   },
   "Adelaide Strikers": {
    "matches": 10,
    "pace": {
-    "runs": 331,
-    "balls": 257,
-    "outs": 20,
-    "sr": 128.79,
-    "avg": 16.55
+    "runs": 426,
+    "balls": 347,
+    "outs": 25,
+    "sr": 122.77,
+    "avg": 17.04
    },
    "spin": {
-    "runs": 72,
-    "balls": 66,
-    "outs": 2,
-    "sr": 109.09,
-    "avg": 36.0
+    "runs": 126,
+    "balls": 115,
+    "outs": 6,
+    "sr": 109.57,
+    "avg": 21.0
    },
    "unknown": {
-    "runs": 936,
-    "balls": 778,
-    "outs": 50,
-    "sr": 120.31,
-    "avg": 18.72
+    "runs": 787,
+    "balls": 639,
+    "outs": 41,
+    "sr": 123.16,
+    "avg": 19.2
    }
   }
  },
@@ -835,6 +836,7 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -844,7 +846,10 @@
     "sample": "22 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2012-12-13"
    },
    {
     "id": "748ead0b55fa",
@@ -853,7 +858,10 @@
     "sample": "22 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2012-12-13"
    }
   ],
   "all_count": 3,

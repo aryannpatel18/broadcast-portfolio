@@ -2,6 +2,7 @@
  "slug": "2027-01-26-pretoria-capitals-v-sunrisers-eastern-cape-match-10",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2027-01-26",
   "end_date": null,
@@ -281,49 +282,49 @@
   "Pretoria Capitals": {
    "matches": 10,
    "pace": {
-    "runs": 731,
-    "balls": 492,
-    "outs": 29,
-    "sr": 148.58,
-    "avg": 25.21
+    "runs": 922,
+    "balls": 633,
+    "outs": 40,
+    "sr": 145.66,
+    "avg": 23.05
    },
    "spin": {
-    "runs": 232,
-    "balls": 198,
-    "outs": 8,
-    "sr": 117.17,
-    "avg": 29.0
+    "runs": 416,
+    "balls": 336,
+    "outs": 10,
+    "sr": 123.81,
+    "avg": 41.6
    },
    "unknown": {
-    "runs": 603,
-    "balls": 485,
-    "outs": 24,
-    "sr": 124.33,
-    "avg": 25.12
+    "runs": 228,
+    "balls": 206,
+    "outs": 11,
+    "sr": 110.68,
+    "avg": 20.73
    }
   },
   "Sunrisers Eastern Cape": {
    "matches": 10,
    "pace": {
-    "runs": 555,
-    "balls": 386,
-    "outs": 18,
-    "sr": 143.78,
-    "avg": 30.83
+    "runs": 644,
+    "balls": 452,
+    "outs": 26,
+    "sr": 142.48,
+    "avg": 24.77
    },
    "spin": {
-    "runs": 362,
-    "balls": 300,
-    "outs": 11,
-    "sr": 120.67,
-    "avg": 32.91
+    "runs": 535,
+    "balls": 456,
+    "outs": 15,
+    "sr": 117.32,
+    "avg": 35.67
    },
    "unknown": {
-    "runs": 604,
-    "balls": 430,
-    "outs": 20,
-    "sr": 140.47,
-    "avg": 30.2
+    "runs": 342,
+    "balls": 208,
+    "outs": 8,
+    "sr": 164.42,
+    "avg": 42.75
    }
   }
  },
@@ -799,6 +800,7 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -808,7 +810,10 @@
     "sample": "751 balls bowled",
     "score": 2.26,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-12"
    },
    {
     "id": "aa5701235f9a",
@@ -817,16 +822,22 @@
     "sample": "846 balls bowled",
     "score": 2.03,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-15"
    },
    {
-    "id": "10609eaf40dd",
+    "id": "6615d320ecf6",
     "kind": "type drought",
-    "text": "T Stubbs has faced 77 balls of spin in a row without being out to it, scoring 75 in the SA20 (data since 2023).",
-    "sample": "155 balls v spin (known types only)",
-    "score": 1.65,
+    "text": "T Stubbs has faced 66 balls of spin in a row without being out to it, scoring 59 in the SA20 (data since 2023).",
+    "sample": "198 balls v spin (known types only)",
+    "score": 1.34,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-02-08"
    },
    {
     "id": "d6f70e88fb58",
@@ -835,7 +846,10 @@
     "sample": "11 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-12"
    },
    {
     "id": "f291b2c9d0a9",
@@ -844,7 +858,10 @@
     "sample": "11 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-12"
    }
   ],
   "all_count": 7,

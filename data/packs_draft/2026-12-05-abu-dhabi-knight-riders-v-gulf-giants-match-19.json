@@ -2,6 +2,7 @@
  "slug": "2026-12-05-abu-dhabi-knight-riders-v-gulf-giants-match-19",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2026-12-05",
   "end_date": null,
@@ -305,11 +306,11 @@
   "Gulf Giants": {
    "matches": 10,
    "pace": {
-    "runs": 567,
-    "balls": 418,
-    "outs": 25,
-    "sr": 135.65,
-    "avg": 22.68
+    "runs": 689,
+    "balls": 490,
+    "outs": 28,
+    "sr": 140.61,
+    "avg": 24.61
    },
    "spin": {
     "runs": 347,
@@ -319,11 +320,11 @@
     "avg": 23.13
    },
    "unknown": {
-    "runs": 600,
-    "balls": 431,
-    "outs": 23,
-    "sr": 139.21,
-    "avg": 26.09
+    "runs": 478,
+    "balls": 359,
+    "outs": 20,
+    "sr": 133.15,
+    "avg": 23.9
    }
   }
  },
@@ -879,6 +880,7 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -888,7 +890,10 @@
     "sample": "623 balls bowled",
     "score": 2.98,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-12-18"
    },
    {
     "id": "c5388d0592a3",
@@ -897,7 +902,10 @@
     "sample": "459 balls bowled",
     "score": 2.15,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-12-07"
    },
    {
     "id": "d2e285fbcf9a",
@@ -906,7 +914,10 @@
     "sample": "43 matches",
     "score": 1.81,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-12-12"
    },
    {
     "id": "ec70a5e9e69e",
@@ -915,7 +926,10 @@
     "sample": "7 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-15"
    },
    {
     "id": "fe16f4101dd9",
@@ -924,7 +938,10 @@
     "sample": "7 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-15"
    }
   ],
   "all_count": 6,

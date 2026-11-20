@@ -56,6 +56,7 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   sample, coverage. "All T20" line = T20Is + leagues; **The Hundred left out** (said in the footer). Export PNG in the
   browser (html-to-image; fonts are self-hosted via @fontsource so they embed) + backup `node scripts/export_png.mjs`
   (headless Edge; needs `npx vite preview --port 4173` and SITE_URL=http://localhost:4173; writes site/exports/, git-ignored).
+- **Match-day Edition rolled out (20 Nov 2026)** across Home, Upcoming, packs, Live, Graphics, placeholders; /preview routes removed.
 - **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
   Graphics package, Storylines, WPL, About/Contact.
 
@@ -153,12 +154,29 @@ BBL `bbl`, WBBL `wbb`, SA20 `sat`, The Hundred `hnd_male` / `hnd_female`, CPL `c
 - Line/length/shot data is Aryan's own tagging, not Cricsheet: labelled as such, with the number of balls tagged.
 - Until exports exist, the slot shows an empty labelled frame ("Graphic from tagged video: coming"), never a fake plot.
 
-## Design direction: "on air" (brief approved as proposed, 19 Nov 2026: `docs/design-brief.md` is the spec)
-Barlow Condensed 800/900 display + Barlow body; tokens --studio #0B1426, --panel #F4F1EA, --live #FF4B1F (light #D93A10),
---steel; dark default with light toggle; hero line "On-air numbers, from ball one."
-Broadcast-graphics feel: bold, punchy, TV-style; clearly different from the performance site's calm Plex look.
-- Light-on-dark "studio" base with bone-white graphic panels; one hot accent; team colours only as chips and stripes.
-- Heavy condensed display type for straps and big numbers, a plain sans for reading, tabular figures for all numbers.
-- Signature shapes: slanted strap ends, lower-third bars, a score bug, a ticker; graphics sit in a 16:9 frame option.
-- Motion = graphic wipes and number roll-ups, all under 400ms, all off under reduced motion or `?static`.
-- Banned (same as the performance site): gradient blobs, glassmorphism, emoji or pictographic symbols, icon-in-circle card grids, purple, drop shadows, generic hero copy.
+## Design: "Match-day Edition" (brief v2 approved by Aryan, 20 Nov 2026: `docs/design-brief-v2.md` is the spec)
+Replaces the first "on air" brief (`docs/design-brief.md`, kept for history).
+- Page = sports-newspaper: masthead (Playfair Display 900 name, double rules, "Broadcast stats & graphics · former Baroda
+  U-14 cricketer", Contact link, "Data through"), ticker under the masthead, nav, generated headlines, Oswald kickers,
+  Source Serif 4 body, JetBrains Mono tabular numbers. Strict 12-column grid (max 1200px), spacing 4/8/12/16/24/32/48/64.
+- Data components: black panels with a clipped corner and teal edge (`.data-panel .cut`), bar readouts, quick motion
+  (<400ms; off under reduced motion or `?static`).
+- Light (default) = paper #F6F1E7, ink #141414, red #C8102E for the ONE key number per story. Dark = studio #05070D,
+  gold #E8B04B. Tokens in `src/index.css`; `?theme=light|dark` overrides for screenshots.
+- 16:9 graphics always use the studio look in both themes: near-black gradient, Anton, gold key numbers, team colours
+  only as stripes (`Stage.jsx`, `graphics.jsx`).
+- Coverage shown with ONE small tag (`components/Cov.jsx`): clear / may be incomplete / not checked.
+- Banned: gradient blobs on the page, glassmorphism, emoji, icon-in-circle grids, purple, drop shadows, generic copy,
+  any real channel's look.
+- Home (`pages/Home.jsx`, data `home.json` from `scripts/export_home.py`): lead = next published pack that has a fact
+  with coverage "clear" (headline from its best clear fact; flagged facts below with their tag), matchup card with every
+  dismissal and SR v this bowler v all bowlers of that style, live-notes sample with run rate v par.
+- Screenshots: `site/scripts/shots.ps1` (6 pages x 375/768/1440 x both themes -> site/exports/shots/).
+
+## Display names (20 Nov 2026)
+- `packs/display.py` runs last (`scripts/export_display.py` in `npm run data`): every generated string gets full player
+  names from `data/player_names.csv` (sourced: Cricinfo profile URL per row; scorecard name is the fallback) and short
+  ground names from `data/grounds.csv` `short_name` (full name kept in `fixture.venue_full` and "Matched on" notes).
+  Files are marked `_display` and never processed twice; make_packs.py rebuilds packs fresh each refresh.
+- `analysis/names/needed.py` lists every player named in published packs + graphics and whether a full name exists.
+  Unsourced so far: Kuldeep, Z Khan (shown as scorecard names).

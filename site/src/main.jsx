@@ -1,14 +1,16 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-// Fonts are self-hosted (same origin) so the PNG export can embed them.
-import "@fontsource/barlow/400.css";
-import "@fontsource/barlow/500.css";
-import "@fontsource/barlow/600.css";
-import "@fontsource/barlow-condensed/500.css";
-import "@fontsource/barlow-condensed/700.css";
-import "@fontsource/barlow-condensed/800.css";
-import "@fontsource/barlow-condensed/900.css";
+// Fonts are self-hosted (same origin) so the PNG export can embed them. Design: docs/design-brief-v2.md.
+import "@fontsource/playfair-display/700.css";
+import "@fontsource/playfair-display/900.css";
+import "@fontsource/source-serif-4/400.css";
+import "@fontsource/source-serif-4/600.css";
+import "@fontsource/oswald/500.css";
+import "@fontsource/oswald/700.css";
+import "@fontsource/jetbrains-mono/500.css";
+import "@fontsource/jetbrains-mono/700.css";
+import "@fontsource/anton/400.css";
 import "./index.css";
 import Layout from "./components/Layout.jsx";
 import Home from "./pages/Home.jsx";

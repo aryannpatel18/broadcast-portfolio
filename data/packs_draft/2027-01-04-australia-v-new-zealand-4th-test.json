@@ -2,6 +2,7 @@
  "slug": "2027-01-04-australia-v-new-zealand-4th-test",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2027-01-04",
   "end_date": "2027-01-08",
@@ -204,9 +205,9 @@
    },
    {
     "innings": 2,
-    "pace": 50,
+    "pace": 53,
     "spin": 12,
-    "unknown": 159
+    "unknown": 156
    },
    {
     "innings": 3,
@@ -227,49 +228,49 @@
   "Australia": {
    "matches": 10,
    "pace": {
-    "runs": 2237,
-    "balls": 4138,
-    "outs": 87,
-    "sr": 54.06,
-    "avg": 25.71
+    "runs": 3109,
+    "balls": 5373,
+    "outs": 125,
+    "sr": 57.86,
+    "avg": 24.87
    },
    "spin": {
-    "runs": 617,
-    "balls": 871,
-    "outs": 9,
-    "sr": 70.84,
-    "avg": 68.56
+    "runs": 1109,
+    "balls": 2043,
+    "outs": 29,
+    "sr": 54.28,
+    "avg": 38.24
    },
    "unknown": {
-    "runs": 1837,
-    "balls": 3150,
-    "outs": 66,
-    "sr": 58.32,
-    "avg": 27.83
+    "runs": 473,
+    "balls": 743,
+    "outs": 8,
+    "sr": 63.66,
+    "avg": 59.12
    }
   },
   "New Zealand": {
    "matches": 10,
    "pace": {
-    "runs": 1726,
-    "balls": 3101,
-    "outs": 62,
-    "sr": 55.66,
-    "avg": 27.84
+    "runs": 2158,
+    "balls": 3888,
+    "outs": 70,
+    "sr": 55.5,
+    "avg": 30.83
    },
    "spin": {
-    "runs": 678,
-    "balls": 1023,
-    "outs": 15,
-    "sr": 66.28,
-    "avg": 45.2
+    "runs": 1062,
+    "balls": 1570,
+    "outs": 19,
+    "sr": 67.64,
+    "avg": 55.89
    },
    "unknown": {
-    "runs": 3120,
-    "balls": 4815,
-    "outs": 60,
-    "sr": 64.8,
-    "avg": 52.0
+    "runs": 2304,
+    "balls": 3481,
+    "outs": 48,
+    "sr": 66.19,
+    "avg": 48.0
    }
   }
  },
@@ -1115,6 +1116,7 @@
    "now": 4992,
    "needs": 8,
    "basis": "official total to 2026-10-01 (https://en.wikipedia.org/wiki/Marnus_Labuschagne) + 3 later matches in the data",
+   "as_of": "2026-10-01",
    "to_verify": true
   }
  ],
@@ -1139,6 +1141,7 @@
    "BV Sears"
   ]
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -1148,7 +1151,10 @@
     "sample": "20 meetings",
     "score": 3.01,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2015-11-05"
    },
    {
     "id": "68fe03245a8b",
@@ -1157,7 +1163,10 @@
     "sample": "20980 balls bowled",
     "score": 1.93,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2026-01-04"
    },
    {
     "id": "7acf5014c99c",
@@ -1166,7 +1175,10 @@
     "sample": "60 balls",
     "score": 1.75,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2015-11-13"
    },
    {
     "id": "4aff6add9b30",
@@ -1175,16 +1187,22 @@
     "sample": "7651 balls bowled",
     "score": 1.71,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2024-12-14"
    },
    {
     "id": "b6c4e17f9fa1",
     "kind": "type drought",
     "text": "DJ Mitchell has faced 201 balls of pace in a row without being out to it, scoring 84 in Tests (data since 2001).",
-    "sample": "1303 balls v pace (known types only)",
-    "score": 1.71,
+    "sample": "1625 balls v pace (known types only)",
+    "score": 1.7,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2026-06-25"
    },
    {
     "id": "9a93b02e2a21",
@@ -1193,7 +1211,10 @@
     "sample": "40 balls",
     "score": 1.54,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2016-02-20"
    },
    {
     "id": "a7a07b03c60f",
@@ -1202,19 +1223,25 @@
     "sample": "5 tosses",
     "score": 1.51,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2026-08-13"
    },
    {
-    "id": "d30f82a24c63",
-    "kind": "milestone",
-    "text": "M Labuschagne needs 8 runs for 5,000 Test runs.",
-    "sample": "4,992 now: official total to 2026-10-01 (https://en.wikipedia.org/wiki/Marnus_Labuschagne) + 3 later matches in the data",
-    "score": 1.3,
+    "id": "51cf340099aa",
+    "kind": "type drought",
+    "text": "TWM Latham has faced 196 balls of spin in a row without being out to it, scoring 133 in Tests (data since 2001).",
+    "sample": "1804 balls v spin (known types only)",
+    "score": 1.41,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2025-12-02"
    }
   ],
-  "all_count": 11,
+  "all_count": 12,
   "dropped": []
  }
 }

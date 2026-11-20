@@ -1,0 +1,92 @@
+{
+ "matchupStory": {
+  "dismissals": [
+   {
+    "date": "2019-04-11",
+    "comp": "IPL",
+    "event": "Indian Premier League",
+    "match_no": 25,
+    "how": "caught",
+    "bat_team": "Rajasthan Royals",
+    "bowl_team": "Chennai Super Kings",
+    "over": "5.2"
+   },
+   {
+    "date": "2022-05-20",
+    "comp": "IPL",
+    "event": "Indian Premier League",
+    "match_no": 68,
+    "how": "caught and bowled",
+    "bat_team": "Rajasthan Royals",
+    "bowl_team": "Chennai Super Kings",
+    "over": "8.3"
+   },
+   {
+    "date": "2026-01-28",
+    "comp": "T20I",
+    "event": "New Zealand tour of India",
+    "match_no": 4,
+    "how": "bowled",
+    "bat_team": "India",
+    "bowl_team": "New Zealand",
+    "over": "6.4"
+   },
+   {
+    "date": "2026-10-22",
+    "comp": "T20I",
+    "event": "India tour of New Zealand",
+    "match_no": 1,
+    "how": "bowled",
+    "bat_team": "India",
+    "bowl_team": "New Zealand",
+    "over": "8.6"
+   }
+  ],
+  "style": "left-arm orthodox",
+  "v_bowler": {
+   "balls": 43,
+   "runs": 34,
+   "sr": 79.1
+  },
+  "v_style": {
+   "balls": 405,
+   "runs": 593,
+   "sr": 146.4
+  },
+  "type_coverage_pct": 71.2,
+  "comps": [
+   "T20I",
+   "IPL"
+  ],
+  "since": 2019
+ },
+ "lead": {
+  "slug": "2026-12-22-india-v-sri-lanka-1st-t20i",
+  "fact_id": "fe38d71fce0d",
+  "is_next": false,
+  "next_slug": "2026-12-13-india-v-sri-lanka-1st-odi"
+ },
+ "samplePar": [
+  {
+   "team": "India",
+   "score": "191/8",
+   "over": 20,
+   "run_rate": 9.55,
+   "par": 171.9,
+   "par_n": 577,
+   "par_since": "2019",
+   "par_rr": 8.6
+  },
+  {
+   "team": "New Zealand",
+   "score": "195/3",
+   "over": 18,
+   "run_rate": 10.83,
+   "par": 145.9,
+   "par_n": 441,
+   "par_since": "2019",
+   "par_rr": 8.11
+  }
+ ],
+ "_display": true
+}

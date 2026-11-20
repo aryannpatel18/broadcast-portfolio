@@ -2,6 +2,7 @@
  "slug": "2026-12-17-hobart-hurricanes-v-brisbane-heat-match-4",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2026-12-17",
   "end_date": null,
@@ -281,49 +282,49 @@
   "Hobart Hurricanes": {
    "matches": 10,
    "pace": {
-    "runs": 276,
-    "balls": 182,
-    "outs": 17,
-    "sr": 151.65,
-    "avg": 16.24
+    "runs": 320,
+    "balls": 203,
+    "outs": 20,
+    "sr": 157.64,
+    "avg": 16.0
    },
    "spin": {
-    "runs": 117,
-    "balls": 108,
+    "runs": 156,
+    "balls": 126,
     "outs": 8,
-    "sr": 108.33,
-    "avg": 14.62
+    "sr": 123.81,
+    "avg": 19.5
    },
    "unknown": {
-    "runs": 986,
-    "balls": 660,
-    "outs": 32,
-    "sr": 149.39,
-    "avg": 30.81
+    "runs": 903,
+    "balls": 621,
+    "outs": 29,
+    "sr": 145.41,
+    "avg": 31.14
    }
   },
   "Brisbane Heat": {
    "matches": 10,
    "pace": {
-    "runs": 480,
-    "balls": 358,
-    "outs": 22,
-    "sr": 134.08,
-    "avg": 21.82
+    "runs": 581,
+    "balls": 428,
+    "outs": 24,
+    "sr": 135.75,
+    "avg": 24.21
    },
    "spin": {
-    "runs": 44,
-    "balls": 52,
-    "outs": 3,
-    "sr": 84.62,
-    "avg": 14.67
+    "runs": 116,
+    "balls": 112,
+    "outs": 9,
+    "sr": 103.57,
+    "avg": 12.89
    },
    "unknown": {
-    "runs": 1104,
-    "balls": 772,
-    "outs": 39,
-    "sr": 143.01,
-    "avg": 28.31
+    "runs": 931,
+    "balls": 642,
+    "outs": 31,
+    "sr": 145.02,
+    "avg": 30.03
    }
   }
  },
@@ -781,6 +782,7 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -790,7 +792,10 @@
     "sample": "23 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2012-12-09"
    },
    {
     "id": "d589f661504c",
@@ -799,7 +804,10 @@
     "sample": "23 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2012-12-09"
    }
   ],
   "all_count": 3,

@@ -2,6 +2,7 @@
  "slug": "2026-11-28-mi-emirates-v-desert-vipers-match-9",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2026-11-28",
   "end_date": null,
@@ -281,49 +282,49 @@
   "MI Emirates": {
    "matches": 10,
    "pace": {
-    "runs": 410,
-    "balls": 280,
-    "outs": 15,
-    "sr": 146.43,
-    "avg": 27.33
+    "runs": 481,
+    "balls": 352,
+    "outs": 21,
+    "sr": 136.65,
+    "avg": 22.9
    },
    "spin": {
-    "runs": 229,
-    "balls": 212,
-    "outs": 5,
-    "sr": 108.02,
-    "avg": 45.8
+    "runs": 281,
+    "balls": 260,
+    "outs": 10,
+    "sr": 108.08,
+    "avg": 28.1
    },
    "unknown": {
-    "runs": 754,
-    "balls": 586,
-    "outs": 29,
-    "sr": 128.67,
-    "avg": 26.0
+    "runs": 631,
+    "balls": 466,
+    "outs": 18,
+    "sr": 135.41,
+    "avg": 35.06
    }
   },
   "Desert Vipers": {
    "matches": 10,
    "pace": {
-    "runs": 463,
-    "balls": 321,
+    "runs": 555,
+    "balls": 396,
     "outs": 16,
-    "sr": 144.24,
-    "avg": 28.94
+    "sr": 140.15,
+    "avg": 34.69
    },
    "spin": {
-    "runs": 292,
-    "balls": 252,
-    "outs": 7,
-    "sr": 115.87,
-    "avg": 41.71
+    "runs": 348,
+    "balls": 294,
+    "outs": 11,
+    "sr": 118.37,
+    "avg": 31.64
    },
    "unknown": {
-    "runs": 785,
-    "balls": 569,
-    "outs": 21,
-    "sr": 137.96,
-    "avg": 37.38
+    "runs": 637,
+    "balls": 452,
+    "outs": 17,
+    "sr": 140.93,
+    "avg": 37.47
    }
   }
  },
@@ -844,6 +845,7 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -853,16 +855,22 @@
     "sample": "6 tosses",
     "score": 1.81,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-12-21"
    },
    {
-    "id": "42dec2269e08",
+    "id": "5ec3056354a0",
     "kind": "type drought",
-    "text": "T Banton has faced 72 balls of spin in a row without being out to it, scoring 66 in the ILT20 (data since 2023).",
-    "sample": "169 balls v spin (known types only)",
-    "score": 1.42,
+    "text": "AGS Gous has faced 56 balls of pace in a row without being out to it, scoring 105 in the ILT20 (data since 2023).",
+    "sample": "143 balls v pace (known types only)",
+    "score": 1.37,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-12-02"
    },
    {
     "id": "af3c3ed9dbb0",
@@ -871,7 +879,10 @@
     "sample": "10 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-24"
    },
    {
     "id": "ee96445da196",
@@ -880,7 +891,10 @@
     "sample": "10 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-24"
    }
   ],
   "all_count": 5,

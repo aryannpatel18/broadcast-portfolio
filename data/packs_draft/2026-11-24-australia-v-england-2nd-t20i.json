@@ -2,6 +2,7 @@
  "slug": "2026-11-24-australia-v-england-2nd-t20i",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2026-11-24",
   "end_date": null,
@@ -156,30 +157,112 @@
   "matched": false,
   "note": "ground not in grounds.csv or no matches there in the data"
  },
- "phases": null,
+ "phases": {
+  "labels": {
+   "powerplay": "Overs 1-6",
+   "middle": "7-15",
+   "death": "16-20"
+  },
+  "teams": {
+   "Australia": {
+    "batting": {
+     "death": {
+      "rr": 7.65,
+      "wkts": 19,
+      "balls": 182
+     },
+     "middle": {
+      "rr": 7.93,
+      "wkts": 29,
+      "balls": 484
+     },
+     "powerplay": {
+      "rr": 8.93,
+      "wkts": 20,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 9.54,
+      "wkts": 20,
+      "balls": 241
+     },
+     "middle": {
+      "rr": 7.41,
+      "wkts": 27,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 8.73,
+      "wkts": 19,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   },
+   "England": {
+    "batting": {
+     "death": {
+      "rr": 12.95,
+      "wkts": 12,
+      "balls": 171
+     },
+     "middle": {
+      "rr": 11.05,
+      "wkts": 13,
+      "balls": 430
+     },
+     "powerplay": {
+      "rr": 10.74,
+      "wkts": 15,
+      "balls": 324
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 8.66,
+      "wkts": 32,
+      "balls": 257
+     },
+     "middle": {
+      "rr": 8.24,
+      "wkts": 29,
+      "balls": 520
+     },
+     "powerplay": {
+      "rr": 9.08,
+      "wkts": 21,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   }
+  }
+ },
  "paceSpin": {
   "Australia": {
    "matches": 10,
    "pace": {
-    "runs": 119,
-    "balls": 103,
-    "outs": 8,
-    "sr": 115.53,
-    "avg": 14.88
+    "runs": 371,
+    "balls": 286,
+    "outs": 17,
+    "sr": 129.72,
+    "avg": 21.82
    },
    "spin": {
-    "runs": 140,
-    "balls": 96,
-    "outs": 6,
-    "sr": 145.83,
-    "avg": 23.33
+    "runs": 700,
+    "balls": 574,
+    "outs": 39,
+    "sr": 121.95,
+    "avg": 17.95
    },
    "unknown": {
-    "runs": 1106,
-    "balls": 830,
-    "outs": 48,
-    "sr": 133.25,
-    "avg": 23.04
+    "runs": 294,
+    "balls": 169,
+    "outs": 6,
+    "sr": 173.96,
+    "avg": 49.0
    }
   },
   "England": {
@@ -192,18 +275,18 @@
     "avg": 41.0
    },
    "spin": {
-    "runs": 649,
-    "balls": 357,
+    "runs": 683,
+    "balls": 375,
     "outs": 12,
-    "sr": 181.79,
-    "avg": 54.08
+    "sr": 182.13,
+    "avg": 56.92
    },
    "unknown": {
-    "runs": 85,
-    "balls": 42,
+    "runs": 51,
+    "balls": 24,
     "outs": 2,
-    "sr": 202.38,
-    "avg": 42.5
+    "sr": 212.5,
+    "avg": 25.5
    }
   }
  },
@@ -649,16 +732,20 @@
    "S Baker"
   ]
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
     "id": "ede145021e9c",
     "kind": "type drought",
     "text": "HC Brook has faced 98 balls of pace in a row without being out to it, scoring 183 in T20Is (data since 2005).",
-    "sample": "371 balls v pace (known types only)",
-    "score": 2.48,
+    "sample": "473 balls v pace (known types only)",
+    "score": 2.49,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2026-07-09"
    },
    {
     "id": "cab1e13a8846",
@@ -667,7 +754,22 @@
     "sample": "230 matches",
     "score": 2.11,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2026-07-04"
+   },
+   {
+    "id": "cad0df1fe339",
+    "kind": "type drought",
+    "text": "MT Renshaw has faced 64 balls of spin in a row without being out to it, scoring 101 in T20Is (data since 2005).",
+    "sample": "103 balls v spin (known types only)",
+    "score": 1.53,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "clear",
+    "coverage_note": "no missing matches in this period",
+    "period_from": "2026-02-13"
    },
    {
     "id": "3a20f78a5027",
@@ -676,7 +778,10 @@
     "sample": "26 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "period_from": "2005-06-13"
    },
    {
     "id": "cdf192cf7054",
@@ -685,10 +790,13 @@
     "sample": "26 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "period_from": "2005-06-13"
    }
   ],
-  "all_count": 5,
+  "all_count": 6,
   "dropped": []
  }
 }

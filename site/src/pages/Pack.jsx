@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import { fmtDate } from "../lib/format.js";
+import Cov from "../components/Cov.jsx";
 
 const loaders = import.meta.glob(["../data/packs/*.json", "!../data/packs/index.json"]);
 
@@ -45,19 +46,18 @@ function DidYouKnow({ facts }) {
     <section className="mt-8 dyk" aria-label="Did you know">
       <div className="flex items-stretch">
         <span className="bg-live text-white display text-lg px-3 py-1.5">Did you know</span>
-        <span className="bg-panel text-panel-ink display text-sm px-3 py-2 tracking-wider">{facts.length} facts · ranked by rarity</span>
+        <span className="border border-rule display text-sm px-3 py-2">{facts.length} facts · ranked by rarity</span>
       </div>
-      <ol className="bg-panel text-panel-ink divide-y divide-[color:var(--rule)]">
+      <ol className="data-panel cut divide-y divide-white/10">
         {facts.map((f, i) => (
           <li key={f.id} className="px-4 py-3 flex gap-4">
             <span className="num text-3xl text-live leading-none w-6 shrink-0">{i + 1}</span>
             <div>
-              <p className="text-[17px] font-medium leading-snug">{f.text}</p>
+              <p className="text-[17px] font-medium leading-snug">{f.text} <Cov c={f.coverage} note={f.coverage_note} /></p>
               <p className="text-sm opacity-70 mt-1">
-                Sample: {f.sample}. {f.scope}{f.to_verify ? " · to verify" : ""}
+                {f.sample.replace(/\s*\(https?:[^)]*\)/g, "")} · {f.scope}{f.to_verify ? " · to verify" : ""}
               </p>
-              {f.coverage === "gap" && <p className="text-sm font-semibold mt-1">May be incomplete: {f.coverage_note}</p>}
-              {f.coverage === "unchecked" && <p className="text-sm opacity-70">Coverage not checked: {f.coverage_note}</p>}
+              {f.coverage !== "clear" && f.coverage_note && <p className="text-xs opacity-60">{f.coverage_note}</p>}
             </div>
           </li>
         ))}
@@ -116,14 +116,14 @@ export default function Pack() {
     loaders[key]().then((m) => setP(m.default));
   }, [slug]);
 
-  if (missing) return <section className="mx-auto max-w-6xl px-4 pt-12"><p>No pack for this fixture. <Link className="underline" to="/upcoming">All packs</Link></p></section>;
-  if (!p) return <section className="mx-auto max-w-6xl px-4 pt-12 text-steel">Loading…</section>;
-  if (!p.published) return <section className="mx-auto max-w-6xl px-4 pt-12"><p>This fixture is provisional; its pack is published once the date is confirmed.</p></section>;
+  if (missing) return <section className="mx-auto max-w-[1200px] px-4 pt-12"><p>No pack for this fixture. <Link className="underline" to="/upcoming">All packs</Link></p></section>;
+  if (!p) return <section className="mx-auto max-w-[1200px] px-4 pt-12 text-steel">Loading…</section>;
+  if (!p.published) return <section className="mx-auto max-w-[1200px] px-4 pt-12"><p>This fixture is provisional; its pack is published once the date is confirmed.</p></section>;
 
   const fx = p.fixture;
   const [t1, t2] = [fx.team1, fx.team2];
   return (
-    <article className="mx-auto max-w-6xl px-4 pt-10 pack">
+    <article className="mx-auto max-w-[1200px] px-4 pt-10 pack">
       <div className="flex flex-wrap items-center gap-3 justify-between">
         <Link to="/upcoming" className="display text-steel hover:text-ink no-print">← All packs</Link>
         <button onClick={() => window.print()} className="display text-sm border border-rule px-3 py-1 hover:text-live no-print">Print notes</button>
@@ -134,10 +134,10 @@ export default function Pack() {
           {p.verified ? "Verified by Aryan" : "Not yet verified"}
         </span>
       </p>
-      <h1 className="display text-5xl sm:text-7xl mt-1">{t1} <span className="text-steel">v</span> {t2}</h1>
+      <h1 className="head text-[2.6rem] md:text-[4.5rem] mt-1">{t1} <span className="text-steel">v</span> {t2}</h1>
       <Strap className="mt-4 anim-wipe">{fx.city} · {fmtDate(fx.date)}{fx.end_date ? ` – ${fmtDate(fx.end_date)}` : ""}</Strap>
       <p className="text-sm text-steel mt-2">
-        {fx.venue}. Notes from data through {fmtDate(p.dataThrough)}. Squads: {t1} {p.squads[t1].source}; {t2} {p.squads[t2].source}.
+        {fx.venue}{fx.venue_full && fx.venue_full !== fx.venue ? <span className="text-xs"> ({fx.venue_full})</span> : null}. Notes from data through {fmtDate(p.dataThrough)}. Squads: {t1} {p.squads[t1].source}; {t2} {p.squads[t2].source}.
       </p>
 
       <DidYouKnow facts={p.facts.top} />
@@ -201,7 +201,7 @@ export default function Pack() {
           <ul>{p.milestones.map((x) => (
             <li key={x.player + x.what} className="border-t border-rule py-2">
               <span className="font-semibold">{x.player}</span> needs <span className="num">{x.needs}</span> for {x.what}
-              <span className="block text-sm text-steel">{x.basis}</span>
+              <span className="block text-sm text-steel">{x.basis.replace(/\s*\(https?:[^)]*\)/g, "")}{x.to_verify ? " · to verify" : ""}</span>
             </li>))}
           </ul>
         ) : <p className="text-steel">None within reach.</p>}

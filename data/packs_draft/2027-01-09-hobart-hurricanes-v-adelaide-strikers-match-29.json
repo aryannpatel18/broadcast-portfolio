@@ -2,6 +2,7 @@
  "slug": "2027-01-09-hobart-hurricanes-v-adelaide-strikers-match-29",
  "published": false,
  "status": "provisional",
+ "verified": false,
  "fixture": {
   "date": "2027-01-09",
   "end_date": null,
@@ -281,49 +282,49 @@
   "Hobart Hurricanes": {
    "matches": 10,
    "pace": {
-    "runs": 276,
-    "balls": 182,
-    "outs": 17,
-    "sr": 151.65,
-    "avg": 16.24
+    "runs": 320,
+    "balls": 203,
+    "outs": 20,
+    "sr": 157.64,
+    "avg": 16.0
    },
    "spin": {
-    "runs": 117,
-    "balls": 108,
+    "runs": 156,
+    "balls": 126,
     "outs": 8,
-    "sr": 108.33,
-    "avg": 14.62
+    "sr": 123.81,
+    "avg": 19.5
    },
    "unknown": {
-    "runs": 986,
-    "balls": 660,
-    "outs": 32,
-    "sr": 149.39,
-    "avg": 30.81
+    "runs": 903,
+    "balls": 621,
+    "outs": 29,
+    "sr": 145.41,
+    "avg": 31.14
    }
   },
   "Adelaide Strikers": {
    "matches": 10,
    "pace": {
-    "runs": 331,
-    "balls": 257,
-    "outs": 20,
-    "sr": 128.79,
-    "avg": 16.55
+    "runs": 426,
+    "balls": 347,
+    "outs": 25,
+    "sr": 122.77,
+    "avg": 17.04
    },
    "spin": {
-    "runs": 72,
-    "balls": 66,
-    "outs": 2,
-    "sr": 109.09,
-    "avg": 36.0
+    "runs": 126,
+    "balls": 115,
+    "outs": 6,
+    "sr": 109.57,
+    "avg": 21.0
    },
    "unknown": {
-    "runs": 936,
-    "balls": 778,
-    "outs": 50,
-    "sr": 120.31,
-    "avg": 18.72
+    "runs": 787,
+    "balls": 639,
+    "outs": 41,
+    "sr": 123.16,
+    "avg": 19.2
    }
   }
  },
@@ -835,6 +836,7 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -844,7 +846,10 @@
     "sample": "25 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2011-12-28"
    },
    {
     "id": "7f2c4c2ffb06",
@@ -853,7 +858,10 @@
     "sample": "25 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2011-12-28"
    }
   ],
   "all_count": 3,

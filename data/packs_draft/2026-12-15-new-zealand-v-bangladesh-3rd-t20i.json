@@ -2,6 +2,7 @@
  "slug": "2026-12-15-new-zealand-v-bangladesh-3rd-t20i",
  "published": false,
  "status": "provisional",
+ "verified": false,
  "fixture": {
   "date": "2026-12-15",
   "end_date": null,
@@ -196,26 +197,136 @@
    "team": "South Africa"
   }
  },
- "phases": null,
+ "phases": {
+  "labels": {
+   "powerplay": "Overs 1-6",
+   "middle": "7-15",
+   "death": "16-20"
+  },
+  "teams": {
+   "New Zealand": {
+    "batting": {
+     "death": {
+      "rr": 9.08,
+      "wkts": 19,
+      "balls": 255
+     },
+     "middle": {
+      "rr": 7.26,
+      "wkts": 18,
+      "balls": 486
+     },
+     "powerplay": {
+      "rr": 5.7,
+      "wkts": 18,
+      "balls": 340
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 8.41,
+      "wkts": 16,
+      "balls": 214
+     },
+     "middle": {
+      "rr": 7.74,
+      "wkts": 18,
+      "balls": 479
+     },
+     "powerplay": {
+      "rr": 7.37,
+      "wkts": 10,
+      "balls": 324
+     }
+    },
+    "matches": 10
+   },
+   "Bangladesh": {
+    "batting": {
+     "death": {
+      "rr": 7.23,
+      "wkts": 30,
+      "balls": 274
+     },
+     "middle": {
+      "rr": 5.39,
+      "wkts": 24,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 4.8,
+      "wkts": 20,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 7.34,
+      "wkts": 19,
+      "balls": 228
+     },
+     "middle": {
+      "rr": 5.4,
+      "wkts": 32,
+      "balls": 507
+     },
+     "powerplay": {
+      "rr": 7.18,
+      "wkts": 12,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   }
+  }
+ },
  "paceSpin": {
   "New Zealand": {
    "matches": 10,
+   "pace": {
+    "runs": 176,
+    "balls": 146,
+    "outs": 6,
+    "sr": 120.55,
+    "avg": 29.33
+   },
+   "spin": {
+    "runs": 137,
+    "balls": 114,
+    "outs": 6,
+    "sr": 120.18,
+    "avg": 22.83
+   },
    "unknown": {
-    "runs": 1215,
-    "balls": 1083,
-    "outs": 51,
-    "sr": 112.19,
-    "avg": 23.82
+    "runs": 902,
+    "balls": 823,
+    "outs": 39,
+    "sr": 109.6,
+    "avg": 23.13
    }
   },
   "Bangladesh": {
    "matches": 10,
+   "pace": {
+    "runs": 213,
+    "balls": 216,
+    "outs": 9,
+    "sr": 98.61,
+    "avg": 23.67
+   },
+   "spin": {
+    "runs": 258,
+    "balls": 348,
+    "outs": 22,
+    "sr": 74.14,
+    "avg": 11.73
+   },
    "unknown": {
-    "runs": 1042,
-    "balls": 1178,
-    "outs": 71,
-    "sr": 88.46,
-    "avg": 14.68
+    "runs": 571,
+    "balls": 614,
+    "outs": 40,
+    "sr": 93.0,
+    "avg": 14.28
    }
   }
  },
@@ -670,6 +781,7 @@
    "Ritu Moni"
   ]
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -679,7 +791,10 @@
     "sample": "5 meetings",
     "score": 1.51,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2020-02-29"
    },
    {
     "id": "cd7c7ceb38c7",
@@ -688,7 +803,10 @@
     "sample": "5 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2020-02-29"
    },
    {
     "id": "b29c4f302765",
@@ -697,7 +815,10 @@
     "sample": "5 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2020-02-29"
    }
   ],
   "all_count": 4,

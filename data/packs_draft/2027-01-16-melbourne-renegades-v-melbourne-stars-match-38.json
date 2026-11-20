@@ -2,6 +2,7 @@
  "slug": "2027-01-16-melbourne-renegades-v-melbourne-stars-match-38",
  "published": false,
  "status": "provisional",
+ "verified": false,
  "fixture": {
   "date": "2027-01-16",
   "end_date": null,
@@ -281,49 +282,49 @@
   "Melbourne Renegades": {
    "matches": 10,
    "pace": {
-    "runs": 543,
-    "balls": 397,
-    "outs": 23,
-    "sr": 136.78,
-    "avg": 23.61
+    "runs": 678,
+    "balls": 488,
+    "outs": 29,
+    "sr": 138.93,
+    "avg": 23.38
    },
    "spin": {
-    "runs": 73,
-    "balls": 72,
-    "outs": 3,
-    "sr": 101.39,
-    "avg": 24.33
+    "runs": 174,
+    "balls": 162,
+    "outs": 7,
+    "sr": 107.41,
+    "avg": 24.86
    },
    "unknown": {
-    "runs": 920,
-    "balls": 719,
-    "outs": 44,
-    "sr": 127.96,
-    "avg": 20.91
+    "runs": 684,
+    "balls": 538,
+    "outs": 34,
+    "sr": 127.14,
+    "avg": 20.12
    }
   },
   "Melbourne Stars": {
    "matches": 10,
    "pace": {
-    "runs": 320,
-    "balls": 236,
-    "outs": 16,
-    "sr": 135.59,
-    "avg": 20.0
+    "runs": 379,
+    "balls": 284,
+    "outs": 19,
+    "sr": 133.45,
+    "avg": 19.95
    },
    "spin": {
-    "runs": 41,
-    "balls": 31,
+    "runs": 89,
+    "balls": 67,
     "outs": 2,
-    "sr": 132.26,
-    "avg": 20.5
+    "sr": 132.84,
+    "avg": 44.5
    },
    "unknown": {
-    "runs": 990,
-    "balls": 732,
-    "outs": 32,
-    "sr": 135.25,
-    "avg": 30.94
+    "runs": 883,
+    "balls": 648,
+    "outs": 29,
+    "sr": 136.27,
+    "avg": 30.45
    }
   }
  },
@@ -817,8 +818,21 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
+   {
+    "id": "4f4d53ed9a04",
+    "kind": "type drought",
+    "text": "J Brown has faced 55 balls of pace in a row without being out to it, scoring 101 in the BBL (data since 2011).",
+    "sample": "229 balls v pace (known types only)",
+    "score": 1.42,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-01"
+   },
    {
     "id": "31b494b20a05",
     "kind": "fixture record",
@@ -826,7 +840,10 @@
     "sample": "29 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2012-12-07"
    },
    {
     "id": "2bc541ffba4e",
@@ -835,10 +852,13 @@
     "sample": "29 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2012-12-07"
    }
   ],
-  "all_count": 3,
+  "all_count": 4,
   "dropped": []
  }
 }

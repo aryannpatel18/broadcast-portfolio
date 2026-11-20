@@ -2,6 +2,7 @@
  "slug": "2027-02-04-mi-cape-town-v-sunrisers-eastern-cape-match-19",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2027-02-04",
   "end_date": null,
@@ -281,49 +282,49 @@
   "MI Cape Town": {
    "matches": 10,
    "pace": {
-    "runs": 506,
-    "balls": 349,
-    "outs": 16,
-    "sr": 144.99,
-    "avg": 31.62
+    "runs": 663,
+    "balls": 473,
+    "outs": 29,
+    "sr": 140.17,
+    "avg": 22.86
    },
    "spin": {
-    "runs": 262,
-    "balls": 224,
-    "outs": 14,
-    "sr": 116.96,
-    "avg": 18.71
+    "runs": 483,
+    "balls": 377,
+    "outs": 19,
+    "sr": 128.12,
+    "avg": 25.42
    },
    "unknown": {
-    "runs": 561,
-    "balls": 415,
-    "outs": 32,
-    "sr": 135.18,
-    "avg": 17.53
+    "runs": 183,
+    "balls": 138,
+    "outs": 14,
+    "sr": 132.61,
+    "avg": 13.07
    }
   },
   "Sunrisers Eastern Cape": {
    "matches": 10,
    "pace": {
-    "runs": 555,
-    "balls": 386,
-    "outs": 18,
-    "sr": 143.78,
-    "avg": 30.83
+    "runs": 644,
+    "balls": 452,
+    "outs": 26,
+    "sr": 142.48,
+    "avg": 24.77
    },
    "spin": {
-    "runs": 362,
-    "balls": 300,
-    "outs": 11,
-    "sr": 120.67,
-    "avg": 32.91
+    "runs": 535,
+    "balls": 456,
+    "outs": 15,
+    "sr": 117.32,
+    "avg": 35.67
    },
    "unknown": {
-    "runs": 604,
-    "balls": 430,
-    "outs": 20,
-    "sr": 140.47,
-    "avg": 30.2
+    "runs": 342,
+    "balls": 208,
+    "outs": 8,
+    "sr": 164.42,
+    "avg": 42.75
    }
   }
  },
@@ -790,17 +791,9 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
-   {
-    "id": "c6a32f00bb47",
-    "kind": "type drought",
-    "text": "T Stubbs has faced 77 balls of spin in a row without being out to it, scoring 75 in the SA20 (data since 2023).",
-    "sample": "155 balls v spin (known types only)",
-    "score": 1.65,
-    "scope": "in Cricsheet data",
-    "to_verify": true
-   },
    {
     "id": "1d90ff1a58e1",
     "kind": "six drought",
@@ -808,7 +801,10 @@
     "sample": "506 balls bowled",
     "score": 1.54,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-21"
    },
    {
     "id": "7c53d3479645",
@@ -817,7 +813,22 @@
     "sample": "438 balls bowled",
     "score": 1.39,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-12"
+   },
+   {
+    "id": "281488b935ec",
+    "kind": "type drought",
+    "text": "T Stubbs has faced 66 balls of spin in a row without being out to it, scoring 59 in the SA20 (data since 2023).",
+    "sample": "198 balls v spin (known types only)",
+    "score": 1.34,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-02-08"
    },
    {
     "id": "11f63bc35ebe",
@@ -826,7 +837,10 @@
     "sample": "5 innings here",
     "score": 1.17,
     "scope": "in Cricsheet data",
-    "to_verify": false
+    "to_verify": false,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-19"
    },
    {
     "id": "f68c0b2e5612",
@@ -835,7 +849,10 @@
     "sample": "9 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-16"
    },
    {
     "id": "32e2a1103da1",
@@ -844,7 +861,10 @@
     "sample": "9 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-16"
    }
   ],
   "all_count": 7,

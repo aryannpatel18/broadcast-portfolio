@@ -2,6 +2,7 @@
  "slug": "2027-01-18-paarl-royals-v-joburg-super-kings-match-2",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2027-01-18",
   "end_date": null,
@@ -281,49 +282,49 @@
   "Paarl Royals": {
    "matches": 10,
    "pace": {
-    "runs": 532,
-    "balls": 384,
-    "outs": 20,
-    "sr": 138.54,
-    "avg": 26.6
+    "runs": 591,
+    "balls": 433,
+    "outs": 23,
+    "sr": 136.49,
+    "avg": 25.7
    },
    "spin": {
-    "runs": 257,
-    "balls": 210,
-    "outs": 8,
-    "sr": 122.38,
-    "avg": 32.12
+    "runs": 417,
+    "balls": 392,
+    "outs": 18,
+    "sr": 106.38,
+    "avg": 23.17
    },
    "unknown": {
-    "runs": 433,
-    "balls": 406,
-    "outs": 20,
-    "sr": 106.65,
-    "avg": 21.65
+    "runs": 214,
+    "balls": 175,
+    "outs": 7,
+    "sr": 122.29,
+    "avg": 30.57
    }
   },
   "Joburg Super Kings": {
    "matches": 10,
    "pace": {
-    "runs": 480,
-    "balls": 315,
-    "outs": 15,
-    "sr": 152.38,
-    "avg": 32.0
+    "runs": 722,
+    "balls": 452,
+    "outs": 21,
+    "sr": 159.73,
+    "avg": 34.38
    },
    "spin": {
-    "runs": 304,
-    "balls": 258,
-    "outs": 15,
-    "sr": 117.83,
-    "avg": 20.27
+    "runs": 509,
+    "balls": 456,
+    "outs": 25,
+    "sr": 111.62,
+    "avg": 20.36
    },
    "unknown": {
-    "runs": 696,
-    "balls": 527,
-    "outs": 31,
-    "sr": 132.07,
-    "avg": 22.45
+    "runs": 249,
+    "balls": 192,
+    "outs": 15,
+    "sr": 129.69,
+    "avg": 16.6
    }
   }
  },
@@ -807,6 +808,7 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -816,7 +818,10 @@
     "sample": "324 balls bowled",
     "score": 1.72,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-10"
    },
    {
     "id": "be13d5e64b18",
@@ -825,7 +830,10 @@
     "sample": "10 innings here",
     "score": 1.07,
     "scope": "in Cricsheet data",
-    "to_verify": false
+    "to_verify": false,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-01-11"
    },
    {
     "id": "17b5df19f7c5",
@@ -834,7 +842,10 @@
     "sample": "10 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-13"
    },
    {
     "id": "0e6cae5065e9",
@@ -843,7 +854,10 @@
     "sample": "10 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-13"
    }
   ],
   "all_count": 5,

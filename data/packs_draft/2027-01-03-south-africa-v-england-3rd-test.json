@@ -2,6 +2,7 @@
  "slug": "2027-01-03-south-africa-v-england-3rd-test",
  "published": false,
  "status": "provisional",
+ "verified": false,
  "fixture": {
   "date": "2027-01-03",
   "end_date": "2027-01-07",
@@ -192,26 +193,26 @@
    {
     "innings": 1,
     "pace": 54,
-    "spin": 5,
-    "unknown": 190
+    "spin": 8,
+    "unknown": 187
    },
    {
     "innings": 2,
-    "pace": 51,
-    "spin": 4,
-    "unknown": 191
+    "pace": 55,
+    "spin": 13,
+    "unknown": 178
    },
    {
     "innings": 3,
     "pace": 61,
-    "spin": 5,
-    "unknown": 164
+    "spin": 15,
+    "unknown": 154
    },
    {
     "innings": 4,
     "pace": 22,
-    "spin": 3,
-    "unknown": 87
+    "spin": 9,
+    "unknown": 81
    }
   ]
  },
@@ -220,49 +221,49 @@
   "South Africa": {
    "matches": 10,
    "pace": {
-    "runs": 1771,
-    "balls": 3340,
-    "outs": 62,
-    "sr": 53.02,
-    "avg": 28.56
+    "runs": 1913,
+    "balls": 3580,
+    "outs": 67,
+    "sr": 53.44,
+    "avg": 28.55
    },
    "spin": {
-    "runs": 726,
-    "balls": 1443,
-    "outs": 22,
-    "sr": 50.31,
-    "avg": 33.0
+    "runs": 1209,
+    "balls": 2067,
+    "outs": 29,
+    "sr": 58.49,
+    "avg": 41.69
    },
    "unknown": {
-    "runs": 2722,
-    "balls": 4574,
-    "outs": 67,
-    "sr": 59.51,
-    "avg": 40.63
+    "runs": 2097,
+    "balls": 3710,
+    "outs": 55,
+    "sr": 56.52,
+    "avg": 38.13
    }
   },
   "England": {
    "matches": 10,
    "pace": {
-    "runs": 1548,
-    "balls": 2618,
-    "outs": 64,
-    "sr": 59.13,
-    "avg": 24.19
+    "runs": 2097,
+    "balls": 3507,
+    "outs": 87,
+    "sr": 59.79,
+    "avg": 24.1
    },
    "spin": {
-    "runs": 231,
-    "balls": 314,
+    "runs": 289,
+    "balls": 380,
     "outs": 2,
-    "sr": 73.57,
-    "avg": 115.5
+    "sr": 76.05,
+    "avg": 144.5
    },
    "unknown": {
-    "runs": 3021,
-    "balls": 4890,
-    "outs": 104,
-    "sr": 61.78,
-    "avg": 29.05
+    "runs": 2414,
+    "balls": 3935,
+    "outs": 81,
+    "sr": 61.35,
+    "avg": 29.8
    }
   }
  },
@@ -736,6 +737,7 @@
    "JC Tongue"
   ]
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -745,7 +747,10 @@
     "sample": "31 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2003-07-24"
    },
    {
     "id": "9cecbd99abd0",
@@ -754,7 +759,10 @@
     "sample": "31 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2003-07-24"
    }
   ],
   "all_count": 2,

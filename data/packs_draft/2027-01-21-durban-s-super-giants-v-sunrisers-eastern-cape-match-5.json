@@ -2,6 +2,7 @@
  "slug": "2027-01-21-durban-s-super-giants-v-sunrisers-eastern-cape-match-5",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2027-01-21",
   "end_date": null,
@@ -281,49 +282,49 @@
   "Durban's Super Giants": {
    "matches": 10,
    "pace": {
-    "runs": 430,
-    "balls": 285,
-    "outs": 19,
-    "sr": 150.88,
-    "avg": 22.63
+    "runs": 542,
+    "balls": 358,
+    "outs": 24,
+    "sr": 151.4,
+    "avg": 22.58
    },
    "spin": {
-    "runs": 417,
-    "balls": 326,
-    "outs": 11,
-    "sr": 127.91,
-    "avg": 37.91
+    "runs": 602,
+    "balls": 486,
+    "outs": 21,
+    "sr": 123.87,
+    "avg": 28.67
    },
    "unknown": {
-    "runs": 679,
-    "balls": 481,
-    "outs": 28,
-    "sr": 141.16,
-    "avg": 24.25
+    "runs": 382,
+    "balls": 248,
+    "outs": 13,
+    "sr": 154.03,
+    "avg": 29.38
    }
   },
   "Sunrisers Eastern Cape": {
    "matches": 10,
    "pace": {
-    "runs": 555,
-    "balls": 386,
-    "outs": 18,
-    "sr": 143.78,
-    "avg": 30.83
+    "runs": 644,
+    "balls": 452,
+    "outs": 26,
+    "sr": 142.48,
+    "avg": 24.77
    },
    "spin": {
-    "runs": 362,
-    "balls": 300,
-    "outs": 11,
-    "sr": 120.67,
-    "avg": 32.91
+    "runs": 535,
+    "balls": 456,
+    "outs": 15,
+    "sr": 117.32,
+    "avg": 35.67
    },
    "unknown": {
-    "runs": 604,
-    "balls": 430,
-    "outs": 20,
-    "sr": 140.47,
-    "avg": 30.2
+    "runs": 342,
+    "balls": 208,
+    "outs": 8,
+    "sr": 164.42,
+    "avg": 42.75
    }
   }
  },
@@ -789,17 +790,9 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
-   {
-    "id": "d8a3429887ef",
-    "kind": "type drought",
-    "text": "T Stubbs has faced 77 balls of spin in a row without being out to it, scoring 75 in the SA20 (data since 2023).",
-    "sample": "155 balls v spin (known types only)",
-    "score": 1.65,
-    "scope": "in Cricsheet data",
-    "to_verify": true
-   },
    {
     "id": "9ec2340d9b68",
     "kind": "six drought",
@@ -807,16 +800,22 @@
     "sample": "506 balls bowled",
     "score": 1.54,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-21"
    },
    {
-    "id": "51deb1a0ca42",
+    "id": "8bc4df813c80",
     "kind": "type drought",
-    "text": "AK Markram has faced 63 balls of spin in a row without being out to it, scoring 106 in the SA20 (data since 2023).",
-    "sample": "233 balls v spin (known types only)",
-    "score": 1.35,
+    "text": "T Stubbs has faced 66 balls of spin in a row without being out to it, scoring 59 in the SA20 (data since 2023).",
+    "sample": "198 balls v spin (known types only)",
+    "score": 1.34,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-02-08"
    },
    {
     "id": "714f01fa3d8f",
@@ -825,7 +824,10 @@
     "sample": "9 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-22"
    },
    {
     "id": "985d332bf4e4",
@@ -834,10 +836,13 @@
     "sample": "9 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-22"
    }
   ],
-  "all_count": 6,
+  "all_count": 5,
   "dropped": []
  }
 }

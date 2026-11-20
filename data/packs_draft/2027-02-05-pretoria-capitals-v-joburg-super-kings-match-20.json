@@ -2,6 +2,7 @@
  "slug": "2027-02-05-pretoria-capitals-v-joburg-super-kings-match-20",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2027-02-05",
   "end_date": null,
@@ -281,49 +282,49 @@
   "Pretoria Capitals": {
    "matches": 10,
    "pace": {
-    "runs": 731,
-    "balls": 492,
-    "outs": 29,
-    "sr": 148.58,
-    "avg": 25.21
+    "runs": 922,
+    "balls": 633,
+    "outs": 40,
+    "sr": 145.66,
+    "avg": 23.05
    },
    "spin": {
-    "runs": 232,
-    "balls": 198,
-    "outs": 8,
-    "sr": 117.17,
-    "avg": 29.0
+    "runs": 416,
+    "balls": 336,
+    "outs": 10,
+    "sr": 123.81,
+    "avg": 41.6
    },
    "unknown": {
-    "runs": 603,
-    "balls": 485,
-    "outs": 24,
-    "sr": 124.33,
-    "avg": 25.12
+    "runs": 228,
+    "balls": 206,
+    "outs": 11,
+    "sr": 110.68,
+    "avg": 20.73
    }
   },
   "Joburg Super Kings": {
    "matches": 10,
    "pace": {
-    "runs": 480,
-    "balls": 315,
-    "outs": 15,
-    "sr": 152.38,
-    "avg": 32.0
+    "runs": 722,
+    "balls": 452,
+    "outs": 21,
+    "sr": 159.73,
+    "avg": 34.38
    },
    "spin": {
-    "runs": 304,
-    "balls": 258,
-    "outs": 15,
-    "sr": 117.83,
-    "avg": 20.27
+    "runs": 509,
+    "balls": 456,
+    "outs": 25,
+    "sr": 111.62,
+    "avg": 20.36
    },
    "unknown": {
-    "runs": 696,
-    "balls": 527,
-    "outs": 31,
-    "sr": 132.07,
-    "avg": 22.45
+    "runs": 249,
+    "balls": 192,
+    "outs": 15,
+    "sr": 129.69,
+    "avg": 16.6
    }
   }
  },
@@ -789,6 +790,7 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -798,7 +800,10 @@
     "sample": "751 balls bowled",
     "score": 2.26,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-12"
    },
    {
     "id": "fead322f8f16",
@@ -807,7 +812,10 @@
     "sample": "846 balls bowled",
     "score": 2.03,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-15"
    },
    {
     "id": "838b1a170486",
@@ -816,7 +824,10 @@
     "sample": "8 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-17"
    },
    {
     "id": "e433c604bfb9",
@@ -825,7 +836,10 @@
     "sample": "8 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-17"
    }
   ],
   "all_count": 6,

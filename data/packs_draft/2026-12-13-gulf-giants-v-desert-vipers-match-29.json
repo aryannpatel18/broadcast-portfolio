@@ -2,6 +2,7 @@
  "slug": "2026-12-13-gulf-giants-v-desert-vipers-match-29",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2026-12-13",
   "end_date": null,
@@ -281,11 +282,11 @@
   "Gulf Giants": {
    "matches": 10,
    "pace": {
-    "runs": 567,
-    "balls": 418,
-    "outs": 25,
-    "sr": 135.65,
-    "avg": 22.68
+    "runs": 689,
+    "balls": 490,
+    "outs": 28,
+    "sr": 140.61,
+    "avg": 24.61
    },
    "spin": {
     "runs": 347,
@@ -295,35 +296,35 @@
     "avg": 23.13
    },
    "unknown": {
-    "runs": 600,
-    "balls": 431,
-    "outs": 23,
-    "sr": 139.21,
-    "avg": 26.09
+    "runs": 478,
+    "balls": 359,
+    "outs": 20,
+    "sr": 133.15,
+    "avg": 23.9
    }
   },
   "Desert Vipers": {
    "matches": 10,
    "pace": {
-    "runs": 463,
-    "balls": 321,
+    "runs": 555,
+    "balls": 396,
     "outs": 16,
-    "sr": 144.24,
-    "avg": 28.94
+    "sr": 140.15,
+    "avg": 34.69
    },
    "spin": {
-    "runs": 292,
-    "balls": 252,
-    "outs": 7,
-    "sr": 115.87,
-    "avg": 41.71
+    "runs": 348,
+    "balls": 294,
+    "outs": 11,
+    "sr": 118.37,
+    "avg": 31.64
    },
    "unknown": {
-    "runs": 785,
-    "balls": 569,
-    "outs": 21,
-    "sr": 137.96,
-    "avg": 37.38
+    "runs": 637,
+    "balls": 452,
+    "outs": 17,
+    "sr": 140.93,
+    "avg": 37.47
    }
   }
  },
@@ -897,6 +898,7 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -906,7 +908,10 @@
     "sample": "43 matches",
     "score": 1.81,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-12-12"
    },
    {
     "id": "9c07af92b7cf",
@@ -915,7 +920,22 @@
     "sample": "10 meetings",
     "score": 1.81,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2024-01-24"
+   },
+   {
+    "id": "e7c2a3969691",
+    "kind": "type drought",
+    "text": "AGS Gous has faced 56 balls of pace in a row without being out to it, scoring 105 in the ILT20 (data since 2023).",
+    "sample": "143 balls v pace (known types only)",
+    "score": 1.37,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-12-02"
    },
    {
     "id": "02532109baa0",
@@ -924,7 +944,10 @@
     "sample": "6 innings here",
     "score": 1.01,
     "scope": "in Cricsheet data",
-    "to_verify": false
+    "to_verify": false,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2024-01-21"
    },
    {
     "id": "ee4bc137dbb5",
@@ -933,7 +956,10 @@
     "sample": "10 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-22"
    },
    {
     "id": "5017933df946",
@@ -942,10 +968,13 @@
     "sample": "10 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-22"
    }
   ],
-  "all_count": 6,
+  "all_count": 7,
   "dropped": []
  }
 }

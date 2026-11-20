@@ -2,6 +2,7 @@
  "slug": "2026-12-04-desert-vipers-v-sharjah-warriorz-match-18",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2026-12-04",
   "end_date": null,
@@ -281,35 +282,35 @@
   "Desert Vipers": {
    "matches": 10,
    "pace": {
-    "runs": 463,
-    "balls": 321,
+    "runs": 555,
+    "balls": 396,
     "outs": 16,
-    "sr": 144.24,
-    "avg": 28.94
+    "sr": 140.15,
+    "avg": 34.69
    },
    "spin": {
-    "runs": 292,
-    "balls": 252,
-    "outs": 7,
-    "sr": 115.87,
-    "avg": 41.71
+    "runs": 348,
+    "balls": 294,
+    "outs": 11,
+    "sr": 118.37,
+    "avg": 31.64
    },
    "unknown": {
-    "runs": 785,
-    "balls": 569,
-    "outs": 21,
-    "sr": 137.96,
-    "avg": 37.38
+    "runs": 637,
+    "balls": 452,
+    "outs": 17,
+    "sr": 140.93,
+    "avg": 37.47
    }
   },
   "Sharjah Warriorz": {
    "matches": 10,
    "pace": {
-    "runs": 503,
-    "balls": 385,
-    "outs": 17,
-    "sr": 130.65,
-    "avg": 29.59
+    "runs": 542,
+    "balls": 427,
+    "outs": 22,
+    "sr": 126.93,
+    "avg": 24.64
    },
    "spin": {
     "runs": 295,
@@ -319,11 +320,11 @@
     "avg": 22.69
    },
    "unknown": {
-    "runs": 596,
-    "balls": 509,
-    "outs": 40,
-    "sr": 117.09,
-    "avg": 14.9
+    "runs": 557,
+    "balls": 467,
+    "outs": 35,
+    "sr": 119.27,
+    "avg": 15.91
    }
   }
  },
@@ -889,6 +890,7 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -898,7 +900,22 @@
     "sample": "5 meetings",
     "score": 1.51,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-01-22"
+   },
+   {
+    "id": "f8fff22579a7",
+    "kind": "type drought",
+    "text": "AGS Gous has faced 56 balls of pace in a row without being out to it, scoring 105 in the ILT20 (data since 2023).",
+    "sample": "143 balls v pace (known types only)",
+    "score": 1.37,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-12-02"
    },
    {
     "id": "b62325026836",
@@ -907,7 +924,10 @@
     "sample": "5 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-01-22"
    },
    {
     "id": "815a1eadde9a",
@@ -916,10 +936,13 @@
     "sample": "5 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-01-22"
    }
   ],
-  "all_count": 4,
+  "all_count": 5,
   "dropped": []
  }
 }

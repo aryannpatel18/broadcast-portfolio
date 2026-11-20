@@ -1,4 +1,5 @@
 ﻿import { useEffect, useMemo, useState } from "react";
+import Cov from "../components/Cov.jsx";
 import live from "../data/live.json";
 import { fmtDate } from "../lib/format.js";
 
@@ -88,13 +89,13 @@ export default function Live() {
   const [i, setI] = useState(0);
   useKeys(setI, overs.length);
   const o = overs[i];
-  const label = useMemo(() => `${o.innings === 1 ? "1st" : "2nd"} innings Â· over ${o.over}`, [o]);
+  const label = useMemo(() => `${o.innings === 1 ? "1st" : "2nd"} innings · over ${o.over}`, [o]);
   const [t1, t2] = meta.teams;
 
   return (
-    <section className="mx-auto max-w-6xl px-4 pt-10">
-      <p className="display text-live text-lg">{meta.event} Â· {meta.match_no}th T20I Â· {fmtDate(meta.date)}</p>
-      <h1 className="display text-5xl sm:text-7xl mt-1">Live notes</h1>
+    <section className="mx-auto max-w-[1200px] px-4 pt-10">
+      <p className="display text-live text-lg">{meta.event} · {meta.match_no}th T20I · {fmtDate(meta.date)}</p>
+      <h1 className="head text-[2.6rem] md:text-[4rem] mt-1">Live notes</h1>
       <p className="mt-3 max-w-2xl text-lg">
         The match replayed over by over, with the note a stats producer would feed commentary at that moment.
         Every number uses only matches before this one and the balls bowled so far: nothing from later.
@@ -105,13 +106,13 @@ export default function Live() {
       {/* Scrubber */}
       <div className="mt-8 flex items-center gap-3">
         <button className="display border border-rule px-3 py-1.5 hover:text-live disabled:opacity-30" disabled={i === 0}
-          onClick={() => setI(i - 1)} aria-label="Previous over">â—€</button>
+          onClick={() => setI(i - 1)} aria-label="Previous over">◀</button>
         <input type="range" min={0} max={overs.length - 1} value={i} onChange={(e) => setI(Number(e.target.value))}
           className="flex-1 accent-[var(--live)]" aria-label="Over" aria-valuetext={label} />
         <button className="display border border-rule px-3 py-1.5 hover:text-live disabled:opacity-30" disabled={i === overs.length - 1}
-          onClick={() => setI(i + 1)} aria-label="Next over">â–¶</button>
+          onClick={() => setI(i + 1)} aria-label="Next over">▶</button>
       </div>
-      <p className="display text-steel mt-1 text-sm">{label} Â· use â† â†’ keys</p>
+      <p className="display text-steel mt-1 text-sm">{label} · use ← → keys</p>
 
       {/* Score bug */}
       <div className="mt-4 flex flex-wrap items-stretch" aria-live="polite">
@@ -121,7 +122,7 @@ export default function Live() {
         <span className="bg-panel text-panel-ink display text-xl px-4 py-2 border-l border-[color:var(--rule)]">RR {o.run_rate}</span>
         {o.innings === 2 && o.required > 0 && (
           <span className="bg-panel text-panel-ink display text-xl px-4 py-2 border-l border-[color:var(--rule)]">
-            Need {o.required} off {o.balls_left} Â· RRR {o.req_rate}
+            Need {o.required} off {o.balls_left} · RRR {o.req_rate}
           </span>
         )}
       </div>
@@ -132,13 +133,11 @@ export default function Live() {
           <span className="bg-live text-white display text-sm px-3 py-1.5 tracking-wider">Stats note</span>
           <span className="bg-panel text-panel-ink display text-sm px-3 py-1.5 opacity-80">after over {o.over}</span>
         </div>
-        <div className="bg-panel text-panel-ink px-4 py-3">
+        <div className="data-panel cut px-4 py-3">
           <p className="text-xl sm:text-2xl font-semibold leading-snug">{o.note.text}</p>
           <p className="text-sm opacity-70 mt-1">
             Sample: {o.note.sample.replace(/\.$/, "")}.
-            {o.note.coverage === "clear" && " Coverage checked."}
-            {o.note.coverage === "unchecked" && ` Coverage not checked: ${o.note.coverage_note}.`}
-            {o.note.to_verify && " To verify."}
+            {o.note.to_verify && " To verify."} <Cov c={o.note.coverage} note={o.note.coverage_note} />
           </p>
         </div>
       </div>

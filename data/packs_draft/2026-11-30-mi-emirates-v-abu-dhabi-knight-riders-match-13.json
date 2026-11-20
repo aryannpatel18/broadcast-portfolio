@@ -2,6 +2,7 @@
  "slug": "2026-11-30-mi-emirates-v-abu-dhabi-knight-riders-match-13",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2026-11-30",
   "end_date": null,
@@ -281,25 +282,25 @@
   "MI Emirates": {
    "matches": 10,
    "pace": {
-    "runs": 410,
-    "balls": 280,
-    "outs": 15,
-    "sr": 146.43,
-    "avg": 27.33
+    "runs": 481,
+    "balls": 352,
+    "outs": 21,
+    "sr": 136.65,
+    "avg": 22.9
    },
    "spin": {
-    "runs": 229,
-    "balls": 212,
-    "outs": 5,
-    "sr": 108.02,
-    "avg": 45.8
+    "runs": 281,
+    "balls": 260,
+    "outs": 10,
+    "sr": 108.08,
+    "avg": 28.1
    },
    "unknown": {
-    "runs": 754,
-    "balls": 586,
-    "outs": 29,
-    "sr": 128.67,
-    "avg": 26.0
+    "runs": 631,
+    "balls": 466,
+    "outs": 18,
+    "sr": 135.41,
+    "avg": 35.06
    }
   },
   "Abu Dhabi Knight Riders": {
@@ -826,6 +827,7 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -835,7 +837,10 @@
     "sample": "623 balls bowled",
     "score": 2.98,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-12-18"
    },
    {
     "id": "8daee4dac186",
@@ -844,7 +849,10 @@
     "sample": "459 balls bowled",
     "score": 2.15,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-12-07"
    },
    {
     "id": "d02fae14106d",
@@ -853,16 +861,10 @@
     "sample": "6 tosses",
     "score": 1.81,
     "scope": "in Cricsheet data",
-    "to_verify": true
-   },
-   {
-    "id": "17eefc2ce132",
-    "kind": "type drought",
-    "text": "T Banton has faced 72 balls of spin in a row without being out to it, scoring 66 in the ILT20 (data since 2023).",
-    "sample": "169 balls v spin (known types only)",
-    "score": 1.42,
-    "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-12-21"
    },
    {
     "id": "e125a8caadaf",
@@ -871,7 +873,10 @@
     "sample": "47 balls",
     "score": 1.07,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2024-02-13"
    },
    {
     "id": "986af3e0aa7d",
@@ -880,7 +885,10 @@
     "sample": "9 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-21"
    },
    {
     "id": "a2d7ee93a609",
@@ -889,10 +897,13 @@
     "sample": "9 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-21"
    }
   ],
-  "all_count": 8,
+  "all_count": 7,
   "dropped": []
  }
 }

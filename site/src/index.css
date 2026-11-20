@@ -1,30 +1,37 @@
 @import "tailwindcss";
 
-/* Tokens: docs/design-brief.md. Dark is the default. */
+/* Tokens: docs/design-brief-v2.md ("Match-day Edition"). Light "paper" is the default; dark = "studio". */
 :root {
-  --studio: #0b1426;
-  --panel: #f4f1ea;
-  --ink: #f4f1ea;
-  --panel-ink: #0b1426;
-  --live: #ff4b1f;
-  --steel: #8a97ad;
-  --rule: #1f2b44;
-  color-scheme: dark;
-}
-:root[data-theme="light"] {
-  --studio: #f4f1ea;
-  --panel: #0b1426;
-  --ink: #0b1426;
-  --panel-ink: #f4f1ea;
-  --live: #d93a10;
-  --steel: #5a6578;
-  --rule: #d9d3c4;
+  --studio: #f6f1e7;      /* page background (paper) */
+  --ink: #141414;
+  --panel: #0a0a0a;       /* black data panels */
+  --panel-ink: #ffffff;
+  --live: #c8102e;        /* the one key colour: key number per story */
+  --on-live: #ffffff;
+  --steel: #5b5650;       /* muted text */
+  --rule: #141414;
+  --rule-soft: #d8d0c0;
+  --acc: #00c2a8;         /* bars and small marks inside panels */
   color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --studio: #05070d;
+  --ink: #f5f3ee;
+  --panel: #0d1325;
+  --panel-ink: #f5f3ee;
+  --live: #e8b04b;
+  --on-live: #05070d;
+  --steel: #8b93a7;
+  --rule: #2a3247;
+  --rule-soft: #1a2133;
+  color-scheme: dark;
 }
 
 @theme {
-  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
-  --font-body: "Barlow", system-ui, sans-serif;
+  --font-display: "Oswald", "Arial Narrow", sans-serif;
+  --font-head: "Playfair Display", Georgia, serif;
+  --font-body: "Source Serif 4", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
   --color-studio: var(--studio);
   --color-panel: var(--panel);
   --color-ink: var(--ink);
@@ -32,6 +39,7 @@
   --color-live: var(--live);
   --color-steel: var(--steel);
   --color-rule: var(--rule);
+  --color-acc: var(--acc);
 }
 
 html { background: var(--studio); }
@@ -41,14 +49,33 @@ body {
   color: var(--ink);
   font-family: var(--font-body);
   font-size: 17px;
-  line-height: 1.55;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 }
-::selection { background: var(--live); color: #fff; }
+::selection { background: var(--live); color: var(--on-live); }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--live); outline-offset: 3px; }
 
-.display { font-family: var(--font-display); font-weight: 900; text-transform: uppercase; letter-spacing: 0.01em; line-height: 0.92; }
-.num { font-family: var(--font-display); font-variant-numeric: tabular-nums; font-weight: 800; }
+/* Kicker / label type (Oswald). Headlines (h1/h2) use Playfair Display. Numbers use JetBrains Mono. */
+.display { font-family: var(--font-display); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; line-height: 1.05; }
+h1.display, h2.display, .head { font-family: var(--font-head); font-weight: 900; text-transform: none; letter-spacing: -0.01em; line-height: 0.98; }
+.num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; font-weight: 700; letter-spacing: -0.02em; }
+.bg-live.text-white, .bg-live { color: var(--on-live); }
+.rule2 { border-top: 4px solid var(--rule); border-bottom: 1px solid var(--rule); height: 7px; }
+.cut { clip-path: polygon(0 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%); }
+.data-panel { background: var(--panel); color: var(--panel-ink); border-left: 4px solid var(--acc); }
+/* Coverage tag: one small consistent chip */
+.cov { font-family: var(--font-display); font-weight: 500; text-transform: uppercase; letter-spacing: .06em; font-size: 10px; line-height: 1;
+  display: inline-block; padding: 3px 5px; border: 1px solid currentColor; vertical-align: middle; white-space: nowrap; }
+.cov-clear { color: var(--acc); }
+.cov-gap { color: var(--live); }
+.cov-unchecked { opacity: .75; }
+
+/* On-air graphics (16:9 stage): always the studio look, whatever the page theme */
+.onair .display, .onair .num { font-family: "Anton", Impact, sans-serif; font-weight: 400; letter-spacing: .01em; }
+.onair .num { font-variant-numeric: tabular-nums; }
+.anton { font-family: "Anton", Impact, sans-serif; font-weight: 400; font-variant-numeric: tabular-nums; }
+@keyframes bar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.bar { animation: bar 350ms cubic-bezier(.3,.9,.3,1) both; }
 
 /* Strap: slanted right end (12 degrees) */
 .strap { clip-path: polygon(0 0, 100% 0, calc(100% - 0.21em * 4) 100%, 0 100%); }
@@ -62,12 +89,12 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--live); outline-
 @keyframes tick { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 .ticker-track { animation: tick 60s linear infinite; }
 @media (prefers-reduced-motion: reduce) {
-  .anim-wipe, .anim-rise, .ticker-track { animation: none !important; }
+  .anim-wipe, .anim-rise, .ticker-track, .bar { animation: none !important; }
 }
 /* Printable notes sheet: A4, ink on paper, no site chrome */
 @media print {
   @page { size: A4; margin: 12mm; }
-  :root, :root[data-theme] { --studio: #fff; --panel: #fff; --ink: #000; --panel-ink: #000; --steel: #444; --rule: #bbb; --live: #c2330d; }
+  :root, :root[data-theme] { --studio: #fff; --panel: #fff; --ink: #000; --panel-ink: #000; --steel: #444; --rule: #bbb; --live: #c8102e; --on-live: #fff; }
   header, footer, .no-print { display: none !important; }
   html, body { background: #fff !important; color: #000; }
   body { font-size: 11pt; }
@@ -80,4 +107,4 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--live); outline-
   .break-inside-avoid { break-inside: avoid; }
   .anim-wipe, .anim-rise { animation: none !important; }
 }
-.static .anim-wipe, .static .anim-rise, .static .ticker-track { animation: none !important; }
+.static .anim-wipe, .static .anim-rise, .static .ticker-track, .static .bar { animation: none !important; }

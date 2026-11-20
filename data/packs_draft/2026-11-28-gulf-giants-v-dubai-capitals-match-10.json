@@ -2,6 +2,7 @@
  "slug": "2026-11-28-gulf-giants-v-dubai-capitals-match-10",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2026-11-28",
   "end_date": null,
@@ -281,11 +282,11 @@
   "Gulf Giants": {
    "matches": 10,
    "pace": {
-    "runs": 567,
-    "balls": 418,
-    "outs": 25,
-    "sr": 135.65,
-    "avg": 22.68
+    "runs": 689,
+    "balls": 490,
+    "outs": 28,
+    "sr": 140.61,
+    "avg": 24.61
    },
    "spin": {
     "runs": 347,
@@ -295,35 +296,35 @@
     "avg": 23.13
    },
    "unknown": {
-    "runs": 600,
-    "balls": 431,
-    "outs": 23,
-    "sr": 139.21,
-    "avg": 26.09
+    "runs": 478,
+    "balls": 359,
+    "outs": 20,
+    "sr": 133.15,
+    "avg": 23.9
    }
   },
   "Dubai Capitals": {
    "matches": 10,
    "pace": {
-    "runs": 456,
-    "balls": 329,
-    "outs": 22,
-    "sr": 138.6,
-    "avg": 20.73
+    "runs": 490,
+    "balls": 353,
+    "outs": 23,
+    "sr": 138.81,
+    "avg": 21.3
    },
    "spin": {
-    "runs": 427,
-    "balls": 378,
-    "outs": 18,
-    "sr": 112.96,
-    "avg": 23.72
+    "runs": 462,
+    "balls": 420,
+    "outs": 19,
+    "sr": 110.0,
+    "avg": 24.32
    },
    "unknown": {
-    "runs": 584,
-    "balls": 469,
-    "outs": 18,
-    "sr": 124.52,
-    "avg": 32.44
+    "runs": 515,
+    "balls": 403,
+    "outs": 16,
+    "sr": 127.79,
+    "avg": 32.19
    }
   }
  },
@@ -943,16 +944,20 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
-    "id": "3f6be1bf095e",
+    "id": "5cdb00bcf0fa",
     "kind": "type drought",
-    "text": "JM Cox has faced 96 balls of spin in a row without being out to it, scoring 108 in the ILT20 (data since 2023).",
-    "sample": "186 balls v spin (known types only)",
-    "score": 1.89,
+    "text": "JM Cox has faced 107 balls of spin in a row without being out to it, scoring 115 in the ILT20 (data since 2023).",
+    "sample": "215 balls v spin (known types only)",
+    "score": 2.14,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-01-31"
    },
    {
     "id": "6d113b0387f7",
@@ -961,7 +966,10 @@
     "sample": "43 matches",
     "score": 1.81,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-12-12"
    },
    {
     "id": "7cf9ed3c63a5",
@@ -970,7 +978,10 @@
     "sample": "9 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-16"
    },
    {
     "id": "b99937bc3604",
@@ -979,7 +990,10 @@
     "sample": "9 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-16"
    }
   ],
   "all_count": 5,

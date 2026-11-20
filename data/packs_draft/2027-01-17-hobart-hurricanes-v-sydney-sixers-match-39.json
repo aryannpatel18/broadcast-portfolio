@@ -2,6 +2,7 @@
  "slug": "2027-01-17-hobart-hurricanes-v-sydney-sixers-match-39",
  "published": false,
  "status": "provisional",
+ "verified": false,
  "fixture": {
   "date": "2027-01-17",
   "end_date": null,
@@ -281,49 +282,49 @@
   "Hobart Hurricanes": {
    "matches": 10,
    "pace": {
-    "runs": 276,
-    "balls": 182,
-    "outs": 17,
-    "sr": 151.65,
-    "avg": 16.24
+    "runs": 320,
+    "balls": 203,
+    "outs": 20,
+    "sr": 157.64,
+    "avg": 16.0
    },
    "spin": {
-    "runs": 117,
-    "balls": 108,
+    "runs": 156,
+    "balls": 126,
     "outs": 8,
-    "sr": 108.33,
-    "avg": 14.62
+    "sr": 123.81,
+    "avg": 19.5
    },
    "unknown": {
-    "runs": 986,
-    "balls": 660,
-    "outs": 32,
-    "sr": 149.39,
-    "avg": 30.81
+    "runs": 903,
+    "balls": 621,
+    "outs": 29,
+    "sr": 145.41,
+    "avg": 31.14
    }
   },
   "Sydney Sixers": {
    "matches": 10,
    "pace": {
-    "runs": 299,
-    "balls": 263,
-    "outs": 21,
-    "sr": 113.69,
-    "avg": 14.24
+    "runs": 357,
+    "balls": 305,
+    "outs": 23,
+    "sr": 117.05,
+    "avg": 15.52
    },
    "spin": {
-    "runs": 52,
-    "balls": 48,
-    "outs": 2,
-    "sr": 108.33,
-    "avg": 26.0
+    "runs": 85,
+    "balls": 72,
+    "outs": 4,
+    "sr": 118.06,
+    "avg": 21.25
    },
    "unknown": {
-    "runs": 969,
-    "balls": 719,
-    "outs": 36,
-    "sr": 134.77,
-    "avg": 26.92
+    "runs": 878,
+    "balls": 653,
+    "outs": 32,
+    "sr": 134.46,
+    "avg": 27.44
    }
   }
  },
@@ -790,6 +791,7 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -799,7 +801,10 @@
     "sample": "597 balls bowled",
     "score": 2.8,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-20"
    },
    {
     "id": "804718047bd1",
@@ -808,7 +813,10 @@
     "sample": "23 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2011-12-21"
    },
    {
     "id": "ef15b626fb92",
@@ -817,7 +825,10 @@
     "sample": "23 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2011-12-21"
    }
   ],
   "all_count": 4,

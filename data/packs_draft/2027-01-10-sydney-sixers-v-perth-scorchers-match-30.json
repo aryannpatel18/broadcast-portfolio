@@ -2,6 +2,7 @@
  "slug": "2027-01-10-sydney-sixers-v-perth-scorchers-match-30",
  "published": false,
  "status": "provisional",
+ "verified": false,
  "fixture": {
   "date": "2027-01-10",
   "end_date": null,
@@ -281,49 +282,49 @@
   "Sydney Sixers": {
    "matches": 10,
    "pace": {
-    "runs": 299,
-    "balls": 263,
-    "outs": 21,
-    "sr": 113.69,
-    "avg": 14.24
+    "runs": 357,
+    "balls": 305,
+    "outs": 23,
+    "sr": 117.05,
+    "avg": 15.52
    },
    "spin": {
-    "runs": 52,
-    "balls": 48,
-    "outs": 2,
-    "sr": 108.33,
-    "avg": 26.0
+    "runs": 85,
+    "balls": 72,
+    "outs": 4,
+    "sr": 118.06,
+    "avg": 21.25
    },
    "unknown": {
-    "runs": 969,
-    "balls": 719,
-    "outs": 36,
-    "sr": 134.77,
-    "avg": 26.92
+    "runs": 878,
+    "balls": 653,
+    "outs": 32,
+    "sr": 134.46,
+    "avg": 27.44
    }
   },
   "Perth Scorchers": {
    "matches": 10,
    "pace": {
-    "runs": 496,
-    "balls": 339,
-    "outs": 13,
-    "sr": 146.31,
-    "avg": 38.15
+    "runs": 572,
+    "balls": 411,
+    "outs": 19,
+    "sr": 139.17,
+    "avg": 30.11
    },
    "spin": {
-    "runs": 84,
-    "balls": 60,
-    "outs": 2,
-    "sr": 140.0,
-    "avg": 42.0
+    "runs": 213,
+    "balls": 150,
+    "outs": 7,
+    "sr": 142.0,
+    "avg": 30.43
    },
    "unknown": {
-    "runs": 1070,
-    "balls": 764,
-    "outs": 46,
-    "sr": 140.05,
-    "avg": 23.26
+    "runs": 865,
+    "balls": 602,
+    "outs": 35,
+    "sr": 143.69,
+    "avg": 24.71
    }
   }
  },
@@ -808,6 +809,7 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -817,7 +819,10 @@
     "sample": "597 balls bowled",
     "score": 2.8,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-20"
    },
    {
     "id": "99406c2e98d3",
@@ -826,7 +831,10 @@
     "sample": "175 matches",
     "score": 1.51,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-11"
    },
    {
     "id": "79ed09836d94",
@@ -835,7 +843,10 @@
     "sample": "32 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2012-01-18"
    },
    {
     "id": "27d91c27d57c",
@@ -844,7 +855,10 @@
     "sample": "32 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2012-01-18"
    }
   ],
   "all_count": 5,

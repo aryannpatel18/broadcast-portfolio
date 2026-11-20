@@ -2,6 +2,7 @@
  "slug": "2026-12-30-perth-scorchers-v-sydney-thunder-match-17",
  "published": false,
  "status": "provisional",
+ "verified": false,
  "fixture": {
   "date": "2026-12-30",
   "end_date": null,
@@ -281,49 +282,49 @@
   "Perth Scorchers": {
    "matches": 10,
    "pace": {
-    "runs": 496,
-    "balls": 339,
-    "outs": 13,
-    "sr": 146.31,
-    "avg": 38.15
+    "runs": 572,
+    "balls": 411,
+    "outs": 19,
+    "sr": 139.17,
+    "avg": 30.11
    },
    "spin": {
-    "runs": 84,
-    "balls": 60,
-    "outs": 2,
-    "sr": 140.0,
-    "avg": 42.0
+    "runs": 213,
+    "balls": 150,
+    "outs": 7,
+    "sr": 142.0,
+    "avg": 30.43
    },
    "unknown": {
-    "runs": 1070,
-    "balls": 764,
-    "outs": 46,
-    "sr": 140.05,
-    "avg": 23.26
+    "runs": 865,
+    "balls": 602,
+    "outs": 35,
+    "sr": 143.69,
+    "avg": 24.71
    }
   },
   "Sydney Thunder": {
    "matches": 10,
    "pace": {
-    "runs": 538,
-    "balls": 362,
-    "outs": 16,
-    "sr": 148.62,
-    "avg": 33.62
+    "runs": 677,
+    "balls": 458,
+    "outs": 26,
+    "sr": 147.82,
+    "avg": 26.04
    },
    "spin": {
-    "runs": 83,
-    "balls": 60,
+    "runs": 149,
+    "balls": 114,
     "outs": 4,
-    "sr": 138.33,
-    "avg": 20.75
+    "sr": 130.7,
+    "avg": 37.25
    },
    "unknown": {
-    "runs": 961,
-    "balls": 736,
-    "outs": 45,
-    "sr": 130.57,
-    "avg": 21.36
+    "runs": 756,
+    "balls": 586,
+    "outs": 35,
+    "sr": 129.01,
+    "avg": 21.6
    }
   }
  },
@@ -826,16 +827,32 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
-    "id": "c6707f931a2c",
+    "id": "d4fa3d33caf3",
     "kind": "type drought",
-    "text": "DA Warner has faced 98 balls of pace in a row without being out to it, scoring 154 in the BBL (data since 2011).",
-    "sample": "222 balls v pace (known types only)",
-    "score": 2.52,
+    "text": "DA Warner has faced 112 balls of pace in a row without being out to it, scoring 187 in the BBL (data since 2011).",
+    "sample": "241 balls v pace (known types only)",
+    "score": 2.9,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-12-30"
+   },
+   {
+    "id": "a94fe11f1b93",
+    "kind": "type drought",
+    "text": "CT Bancroft has faced 62 balls of pace in a row without being out to it, scoring 82 in the BBL (data since 2011).",
+    "sample": "251 balls v pace (known types only)",
+    "score": 1.6,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2024-12-21"
    },
    {
     "id": "1921f20a62e5",
@@ -844,7 +861,10 @@
     "sample": "175 matches",
     "score": 1.51,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-11"
    },
    {
     "id": "7b0bca24f3bc",
@@ -853,7 +873,10 @@
     "sample": "2235 balls bowled",
     "score": 1.4,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-03"
    },
    {
     "id": "73871e055c25",
@@ -862,7 +885,10 @@
     "sample": "20 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2013-01-04"
    },
    {
     "id": "141ced6bd4f2",
@@ -871,10 +897,13 @@
     "sample": "20 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2013-01-04"
    }
   ],
-  "all_count": 6,
+  "all_count": 7,
   "dropped": []
  }
 }

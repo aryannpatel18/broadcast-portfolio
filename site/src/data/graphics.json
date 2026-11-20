@@ -4,9 +4,9 @@
   {
    "id": "matchup-men",
    "template": "matchup",
-   "title": "MJ Santner v SV Samson",
-   "bowler": "MJ Santner",
-   "batter": "SV Samson",
+   "title": "Mitchell Santner v Sanju Samson",
+   "bowler": "Mitchell Santner",
+   "batter": "Sanju Samson",
    "lines": {
     "T20Is": {
      "balls": 30,
@@ -39,14 +39,14 @@
     "coverage": "T20I line: clear; league lines: not checked",
     "note": "All T20 = T20Is + IPL, BBL, SA20, CPL, MLC, ILT20. The Hundred left out (100-ball format)."
    },
-   "caption": "MJ Santner v SV Samson: 4 dismissals in 43 balls in all T20 in the data (30 balls in T20Is)."
+   "caption": "Mitchell Santner v Sanju Samson: 4 dismissals in 43 balls in all T20 in the data (30 balls in T20Is)."
   },
   {
    "id": "matchup-wpl",
    "template": "matchup",
-   "title": "M Kapp v S Mandhana",
-   "bowler": "M Kapp",
-   "batter": "S Mandhana",
+   "title": "Marizanne Kapp v Smriti Mandhana",
+   "bowler": "Marizanne Kapp",
+   "batter": "Smriti Mandhana",
    "lines": {
     "T20Is": {
      "balls": 44,
@@ -80,13 +80,13 @@
     "coverage": "T20I line: not checked; league lines: not checked",
     "note": "All T20 = T20Is + WPL, WBBL, WCPL. The Hundred left out (100-ball format)."
    },
-   "caption": "M Kapp v S Mandhana: 5 dismissals in 142 balls in all T20 in the data (44 balls in T20Is)."
+   "caption": "Marizanne Kapp v Smriti Mandhana: 5 dismissals in 142 balls in all T20 in the data (44 balls in T20Is)."
   },
   {
    "id": "form-strip",
    "template": "form",
-   "title": "GD Phillips: last 10 T20I innings",
-   "player": "GD Phillips",
+   "title": "Glenn Phillips: last 10 T20I innings",
+   "player": "Glenn Phillips",
    "team": "New Zealand",
    "items": [
     {
@@ -169,7 +169,7 @@
     "sample": "10 innings, 2026-02-14 to 2026-11-01",
     "coverage": "not checked"
    },
-   "caption": "GD Phillips, last 10 T20I innings: 480 runs off 274 balls (SR 175.18)."
+   "caption": "Glenn Phillips, last 10 T20I innings: 480 runs off 274 balls (SR 175.18)."
   },
   {
    "id": "phases",
@@ -266,7 +266,7 @@
   {
    "id": "venue-t20i",
    "template": "venue",
-   "title": "Seddon Park",
+   "title": "Seddon Park, Hamilton",
    "format": "T20I",
    "venue": {
     "matched": true,
@@ -318,12 +318,12 @@
     "sample": "15 T20Is since 2008; source-gap matches left out",
     "coverage": "not checked"
    },
-   "caption": "Seddon Park T20Is: batting first has won 8 of 14 results."
+   "caption": "Seddon Park, Hamilton T20Is: batting first has won 8 of 14 results."
   },
   {
    "id": "venue-test",
    "template": "venue",
-   "title": "Vidarbha Cricket Association Stadium",
+   "title": "VCA Stadium, Nagpur",
    "format": "Test",
    "venue": {
     "matched": true,
@@ -391,7 +391,7 @@
     "sample": "7 Tests since 2008; source-gap matches left out",
     "coverage": "not checked"
    },
-   "caption": "Vidarbha Cricket Association Stadium Tests: side batting first 3 won, 3 lost, 1 drawn."
+   "caption": "VCA Stadium, Nagpur Tests: side batting first 3 won, 3 lost, 1 drawn."
   },
   {
    "id": "h2h",
@@ -423,7 +423,7 @@
      },
      {
       "date": "2023-11-02",
-      "venue": "Wankhede Stadium, Mumbai",
+      "venue": "Wankhede, Mumbai",
       "result": "India won by 302 runs"
      },
      {
@@ -439,7 +439,7 @@
    ],
    "top": {
     "bat": {
-     "name": "V Kohli",
+     "name": "Virat Kohli",
      "team": "India",
      "runs": 2652
     },
@@ -897,13 +897,13 @@
    "id": "did-you-know",
    "template": "dyk",
    "title": "Did you know",
-   "fact": "RA Jadeja has dismissed PJ Cummins 9 times in Tests (data since 2001), in 197 balls.",
+   "fact": "Ravindra Jadeja has dismissed Pat Cummins 9 times in Tests (data since 2001), in 197 balls.",
    "fixture": "Border-Gavaskar Trophy, 1st Test",
    "footer": {
     "sample": "197 balls",
-    "coverage": "not checked \u00b7 to verify"
+    "coverage": "not checked · to verify"
    },
-   "caption": "RA Jadeja has dismissed PJ Cummins 9 times in Tests (data since 2001), in 197 balls."
+   "caption": "Ravindra Jadeja has dismissed Pat Cummins 9 times in Tests (data since 2001), in 197 balls."
   },
   {
    "id": "series-leaders",
@@ -912,7 +912,7 @@
    "asOf": "after game 4",
    "bat": [
     {
-     "name": "GD Phillips",
+     "name": "Glenn Phillips",
      "team": "New Zealand",
      "runs": 276,
      "balls": 146,
@@ -926,21 +926,21 @@
      "sr": 227.91
     },
     {
-     "name": "DJ Mitchell",
+     "name": "Daryl Mitchell",
      "team": "New Zealand",
      "runs": 147,
      "balls": 85,
      "sr": 172.94
     },
     {
-     "name": "BJ Jacobs",
+     "name": "Bevon Jacobs",
      "team": "New Zealand",
      "runs": 135,
      "balls": 92,
      "sr": 146.74
     },
     {
-     "name": "FH Allen",
+     "name": "Finn Allen",
      "team": "New Zealand",
      "runs": 132,
      "balls": 80,
@@ -949,14 +949,14 @@
    ],
    "bowl": [
     {
-     "name": "MJ Santner",
+     "name": "Mitchell Santner",
      "team": "New Zealand",
      "wkts": 9,
      "econ": 6.73,
      "balls": 90
     },
     {
-     "name": "JA Duffy",
+     "name": "Jacob Duffy",
      "team": "New Zealand",
      "wkts": 5,
      "econ": 10.98,
@@ -970,14 +970,14 @@
      "balls": 96
     },
     {
-     "name": "MP Yadav",
+     "name": "Mayank Yadav",
      "team": "India",
      "wkts": 4,
      "econ": 11.0,
      "balls": 48
     },
     {
-     "name": "MJ Fisher",
+     "name": "Matthew Fisher",
      "team": "New Zealand",
      "wkts": 3,
      "econ": 12.6,
@@ -988,7 +988,7 @@
     "sample": "4 T20Is, 2026-10-22 to 2026-10-30",
     "coverage": "clear"
    },
-   "caption": "Series leaders after game 4: GD Phillips 276 runs (SR 189.04), MJ Santner 9 wickets (econ 6.73)."
+   "caption": "Series leaders after game 4: Glenn Phillips 276 runs (SR 189.04), Mitchell Santner 9 wickets (econ 6.73)."
   },
   {
    "id": "milestone-watch",
@@ -998,7 +998,7 @@
    "items": [
     {
      "team": "Australia",
-     "player": "M Labuschagne",
+     "player": "Marnus Labuschagne",
      "what": "5,000 Test runs",
      "unit": "runs",
      "now": 4992,
@@ -1011,9 +1011,9 @@
    "dropped": [],
    "footer": {
     "sample": "official career totals (career_totals.csv) + later matches in the data",
-    "coverage": "official totals \u00b7 to verify"
+    "coverage": "official totals · to verify"
    },
-   "caption": "M Labuschagne needs 8 for 5,000 Test runs"
+   "caption": "Marnus Labuschagne needs 8 for 5,000 Test runs"
   },
   {
    "id": "video-pitch-map",
@@ -1051,5 +1051,6 @@
    },
    "caption": "Graphic from tagged video: coming."
   }
- ]
+ ],
+ "_display": true
 }

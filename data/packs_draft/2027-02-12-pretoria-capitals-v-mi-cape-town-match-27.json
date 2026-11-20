@@ -2,6 +2,7 @@
  "slug": "2027-02-12-pretoria-capitals-v-mi-cape-town-match-27",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2027-02-12",
   "end_date": null,
@@ -281,49 +282,49 @@
   "Pretoria Capitals": {
    "matches": 10,
    "pace": {
-    "runs": 731,
-    "balls": 492,
-    "outs": 29,
-    "sr": 148.58,
-    "avg": 25.21
+    "runs": 922,
+    "balls": 633,
+    "outs": 40,
+    "sr": 145.66,
+    "avg": 23.05
    },
    "spin": {
-    "runs": 232,
-    "balls": 198,
-    "outs": 8,
-    "sr": 117.17,
-    "avg": 29.0
+    "runs": 416,
+    "balls": 336,
+    "outs": 10,
+    "sr": 123.81,
+    "avg": 41.6
    },
    "unknown": {
-    "runs": 603,
-    "balls": 485,
-    "outs": 24,
-    "sr": 124.33,
-    "avg": 25.12
+    "runs": 228,
+    "balls": 206,
+    "outs": 11,
+    "sr": 110.68,
+    "avg": 20.73
    }
   },
   "MI Cape Town": {
    "matches": 10,
    "pace": {
-    "runs": 506,
-    "balls": 349,
-    "outs": 16,
-    "sr": 144.99,
-    "avg": 31.62
+    "runs": 663,
+    "balls": 473,
+    "outs": 29,
+    "sr": 140.17,
+    "avg": 22.86
    },
    "spin": {
-    "runs": 262,
-    "balls": 224,
-    "outs": 14,
-    "sr": 116.96,
-    "avg": 18.71
+    "runs": 483,
+    "balls": 377,
+    "outs": 19,
+    "sr": 128.12,
+    "avg": 25.42
    },
    "unknown": {
-    "runs": 561,
-    "balls": 415,
-    "outs": 32,
-    "sr": 135.18,
-    "avg": 17.53
+    "runs": 183,
+    "balls": 138,
+    "outs": 14,
+    "sr": 132.61,
+    "avg": 13.07
    }
   }
  },
@@ -772,6 +773,7 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -781,7 +783,10 @@
     "sample": "751 balls bowled",
     "score": 2.26,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-12"
    },
    {
     "id": "c3f06bdeed26",
@@ -790,7 +795,10 @@
     "sample": "5 innings here",
     "score": 2.2,
     "scope": "in Cricsheet data",
-    "to_verify": false
+    "to_verify": false,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-11"
    },
    {
     "id": "52db6c5d8ab3",
@@ -799,7 +807,10 @@
     "sample": "846 balls bowled",
     "score": 2.03,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-15"
    },
    {
     "id": "00543244e8cf",
@@ -808,7 +819,10 @@
     "sample": "8 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-23"
    },
    {
     "id": "0a2b93cc679e",
@@ -817,7 +831,10 @@
     "sample": "8 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-23"
    }
   ],
   "all_count": 7,

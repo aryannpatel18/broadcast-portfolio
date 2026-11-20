@@ -2,20 +2,20 @@ import { useEffect, useRef, useState } from "react";
 import { toPng } from "html-to-image";
 import { fmtDate } from "../lib/format.js";
 
-/* A fixed 1920x1080 on-air stage, scaled to the width it's given. The stage always uses the on-air (dark) look,
+/* A fixed 1920x1080 on-air stage, scaled to the width it's given. The stage always uses the studio look (design brief v2: near-black, gold, team stripes),
    whatever the page theme, because it is a TV graphic. */
 export const STAGE_W = 1920, STAGE_H = 1080;
 
 export function Footer({ dataThrough, footer }) {
   return (
     <div className="absolute left-0 right-0 bottom-0 h-[96px] flex flex-col justify-center px-[72px] text-[22px] leading-tight"
-      style={{ background: "#08101e", color: "#9aa6bb" }}>
+      style={{ background: "#03050a", color: "#8b93a7" }}>
       <div className="flex items-center gap-5 whitespace-nowrap">
-        <span className="display text-[24px] tracking-wider" style={{ color: "#FF4B1F" }}>{footer.source || "Cricsheet ball-by-ball"}</span>
+        <span className="display text-[24px] tracking-wider" style={{ color: "#E8B04B" }}>{footer.source || "Cricsheet ball-by-ball"}</span>
         <span>data through {fmtDate(dataThrough)}</span>
         <span>· {footer.sample}</span>
         <span>· coverage: {footer.coverage}</span>
-        <span className="ml-auto display text-[24px] tracking-wider" style={{ color: "#F4F1EA" }}>Aryan Patel</span>
+        <span className="ml-auto display text-[24px] tracking-wider" style={{ color: "#F5F3EE" }}>Aryan Patel</span>
       </div>
       {footer.note && <div className="whitespace-nowrap text-[20px] mt-1">{footer.note}</div>}
     </div>
@@ -61,7 +61,7 @@ export default function Stage({ id, dataThrough, footer, children, filename, bar
         style={bare ? { width: STAGE_W, height: STAGE_H } : { width: "100%", aspectRatio: "16 / 9" }}>
         <div ref={inner} data-stage={id} className="onair absolute top-0 left-0 overflow-hidden"
           style={{ width: STAGE_W, height: STAGE_H, transform: `scale(${scale})`, transformOrigin: "top left",
-            background: "#0B1426", color: "#F4F1EA", fontFamily: "Barlow, system-ui, sans-serif" }}>
+            background: "linear-gradient(120deg,#05070d 0%,#111a33 60%,#05070d 100%)", color: "#F5F3EE", fontFamily: "Oswald, 'Arial Narrow', sans-serif" }}>
           {children}
           <Footer dataThrough={dataThrough} footer={footer} />
         </div>
@@ -81,9 +81,9 @@ export default function Stage({ id, dataThrough, footer, children, filename, bar
 export function StageTitle({ kicker, title, sub }) {
   return (
     <div className="absolute left-[72px] top-[64px] right-[72px]">
-      {kicker && <div className="display text-[34px] tracking-wider" style={{ color: "#FF4B1F" }}>{kicker}</div>}
+      {kicker && <div className="display text-[34px] tracking-wider" style={{ color: "#E8B04B" }}>{kicker}</div>}
       <div className="display text-[96px] leading-[0.95] mt-1">{title}</div>
-      {sub && <div className="text-[30px] mt-3" style={{ color: "#9aa6bb" }}>{sub}</div>}
+      {sub && <div className="text-[30px] mt-3" style={{ color: "#8b93a7" }}>{sub}</div>}
     </div>
   );
 }
@@ -91,7 +91,7 @@ export function StageTitle({ kicker, title, sub }) {
 export function Strap({ children, style }) {
   return (
     <div className="display text-[40px] inline-block pl-8 pr-20 py-3"
-      style={{ background: "#FF4B1F", color: "#fff", clipPath: "polygon(0 0,100% 0,calc(100% - 34px) 100%,0 100%)", ...style }}>
+      style={{ background: "#E8B04B", color: "#05070d", clipPath: "polygon(0 0,100% 0,calc(100% - 34px) 100%,0 100%)", ...style }}>
       {children}
     </div>
   );

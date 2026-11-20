@@ -2,6 +2,7 @@
  "slug": "2026-12-08-dubai-capitals-v-sharjah-warriorz-match-23",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2026-12-08",
   "end_date": null,
@@ -276,35 +277,35 @@
   "Dubai Capitals": {
    "matches": 10,
    "pace": {
-    "runs": 456,
-    "balls": 329,
-    "outs": 22,
-    "sr": 138.6,
-    "avg": 20.73
+    "runs": 490,
+    "balls": 353,
+    "outs": 23,
+    "sr": 138.81,
+    "avg": 21.3
    },
    "spin": {
-    "runs": 427,
-    "balls": 378,
-    "outs": 18,
-    "sr": 112.96,
-    "avg": 23.72
+    "runs": 462,
+    "balls": 420,
+    "outs": 19,
+    "sr": 110.0,
+    "avg": 24.32
    },
    "unknown": {
-    "runs": 584,
-    "balls": 469,
-    "outs": 18,
-    "sr": 124.52,
-    "avg": 32.44
+    "runs": 515,
+    "balls": 403,
+    "outs": 16,
+    "sr": 127.79,
+    "avg": 32.19
    }
   },
   "Sharjah Warriorz": {
    "matches": 10,
    "pace": {
-    "runs": 503,
-    "balls": 385,
-    "outs": 17,
-    "sr": 130.65,
-    "avg": 29.59
+    "runs": 542,
+    "balls": 427,
+    "outs": 22,
+    "sr": 126.93,
+    "avg": 24.64
    },
    "spin": {
     "runs": 295,
@@ -314,11 +315,11 @@
     "avg": 22.69
    },
    "unknown": {
-    "runs": 596,
-    "balls": 509,
-    "outs": 40,
-    "sr": 117.09,
-    "avg": 14.9
+    "runs": 557,
+    "balls": 467,
+    "outs": 35,
+    "sr": 119.27,
+    "avg": 15.91
    }
   }
  },
@@ -911,16 +912,20 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
-    "id": "7e6ec2384ce6",
+    "id": "8a85aec80a8b",
     "kind": "type drought",
-    "text": "JM Cox has faced 96 balls of spin in a row without being out to it, scoring 108 in the ILT20 (data since 2023).",
-    "sample": "186 balls v spin (known types only)",
-    "score": 1.89,
+    "text": "JM Cox has faced 107 balls of spin in a row without being out to it, scoring 115 in the ILT20 (data since 2023).",
+    "sample": "215 balls v spin (known types only)",
+    "score": 2.14,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-01-31"
    },
    {
     "id": "fa415d97a8cc",
@@ -929,7 +934,10 @@
     "sample": "4 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-01-17"
    },
    {
     "id": "33ac9b407ef0",
@@ -938,7 +946,10 @@
     "sample": "4 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-01-17"
    }
   ],
   "all_count": 4,

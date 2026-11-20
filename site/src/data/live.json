@@ -93,7 +93,7 @@
     }
    },
    "note": {
-    "text": "Ishan Kishan hits JA Duffy for six: the first six he has conceded in 30 balls this series.",
+    "text": "Ishan Kishan hits Jacob Duffy for six: the first six he has conceded in 30 balls this series.",
     "sample": "30 balls in the series",
     "priority": 8,
     "coverage": "clear",
@@ -121,7 +121,7 @@
     }
    },
    "note": {
-    "text": "AF Milne: 75% dot balls in this spell (12 balls), against 43% in the series.",
+    "text": "Adam Milne: 75% dot balls in this spell (12 balls), against 43% in the series.",
     "sample": "54 series balls",
     "priority": 4,
     "coverage": "clear",
@@ -345,7 +345,7 @@
     }
    },
    "note": {
-    "text": "SS Iyer reaches 50 off 22 balls (series best: 15).",
+    "text": "Shreyas Iyer reaches 50 off 22 balls (series best: 15).",
     "sample": "10 fifties in the series",
     "priority": 6,
     "coverage": "clear",
@@ -401,7 +401,7 @@
     }
    },
    "note": {
-    "text": "NG Smith: 46% dot balls in this spell (13 balls), against 27% in the series.",
+    "text": "Nathan Smith: 46% dot balls in this spell (13 balls), against 27% in the series.",
     "sample": "55 series balls",
     "priority": 4,
     "coverage": "clear",
@@ -569,7 +569,7 @@
     }
    },
    "note": {
-    "text": "AF Milne 4-19 (4 ov): the best figures of the series (previous best 4-21).",
+    "text": "Adam Milne 4-19 (4 ov): the best figures of the series (previous best 4-21).",
     "sample": "4 series games + today",
     "priority": 8,
     "coverage": "clear",
@@ -686,7 +686,7 @@
     "method": "Full-member men's T20I chases since 2019 (no D/L) after 3 overs, needing 169-185, 0-2 down. A count of past results, not a prediction."
    },
    "note": {
-    "text": "B Kumar: 58% dot balls in this spell (12 balls), against 21% in the series.",
+    "text": "Bhuvneshwar Kumar: 58% dot balls in this spell (12 balls), against 21% in the series.",
     "sample": "75 series balls",
     "priority": 4,
     "coverage": "clear",
@@ -959,7 +959,7 @@
     "method": "Full-member men's T20I chases since 2019 (no D/L) after 10 overs, needing 88-104, 1-3 down. A count of past results, not a prediction."
    },
    "note": {
-    "text": "TL Seifert reaches 50 off 34 balls (series best: 15).",
+    "text": "Tim Seifert reaches 50 off 34 balls (series best: 15).",
     "sample": "11 fifties in the series",
     "priority": 6,
     "coverage": "clear",
@@ -1232,7 +1232,7 @@
     "method": "Full-member men's T20I chases since 2019 (no D/L) after 17 overs, needing 0-15, 2-4 down. A count of past results, not a prediction."
    },
    "note": {
-    "text": "GD Phillips reaches 50 off 29 balls (series best: 15).",
+    "text": "Glenn Phillips reaches 50 off 29 balls (series best: 15).",
     "sample": "12 fifties in the series",
     "priority": 6,
     "coverage": "clear",
@@ -1273,5 +1273,6 @@
     "to_verify": false
    }
   }
- ]
+ ],
+ "_display": true
 }

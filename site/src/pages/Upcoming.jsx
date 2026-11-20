@@ -18,8 +18,8 @@ export default function Upcoming() {
     .sort((a, b) => b[1][0].date.localeCompare(a[1][0].date));
 
   return (
-    <section className="mx-auto max-w-6xl px-4 pt-12">
-      <div className="bg-live text-white strap anim-wipe pr-16 py-2.5 pl-4 display text-3xl sm:text-4xl inline-block">Upcoming</div>
+    <section className="mx-auto max-w-[1200px] px-4 pt-12">
+      <h1 className="head text-[2.6rem] md:text-[4rem] anim-rise">Upcoming</h1>
       <p className="mt-4 text-lg max-w-2xl">
         A notes pack for every confirmed fixture: head to head, form, venue, matchups and the unusual facts worth saying on air.
         Built from data through {fmtDate(meta.dataThrough)}; rebuilt on every refresh.

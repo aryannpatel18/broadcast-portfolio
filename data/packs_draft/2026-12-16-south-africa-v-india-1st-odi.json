@@ -2,6 +2,7 @@
  "slug": "2026-12-16-south-africa-v-india-1st-odi",
  "published": false,
  "status": "provisional",
+ "verified": false,
  "fixture": {
   "date": "2026-12-16",
   "end_date": null,
@@ -284,22 +285,50 @@
  "paceSpin": {
   "South Africa": {
    "matches": 10,
+   "pace": {
+    "runs": 1260,
+    "balls": 1262,
+    "outs": 32,
+    "sr": 99.84,
+    "avg": 39.38
+   },
+   "spin": {
+    "runs": 975,
+    "balls": 1082,
+    "outs": 36,
+    "sr": 90.11,
+    "avg": 27.08
+   },
    "unknown": {
-    "runs": 2556,
-    "balls": 2642,
-    "outs": 69,
-    "sr": 96.74,
-    "avg": 37.04
+    "runs": 321,
+    "balls": 298,
+    "outs": 1,
+    "sr": 107.72,
+    "avg": 321.0
    }
   },
   "India": {
    "matches": 10,
+   "pace": {
+    "runs": 840,
+    "balls": 914,
+    "outs": 20,
+    "sr": 91.9,
+    "avg": 42.0
+   },
+   "spin": {
+    "runs": 598,
+    "balls": 711,
+    "outs": 17,
+    "sr": 84.11,
+    "avg": 35.18
+   },
    "unknown": {
-    "runs": 2250,
-    "balls": 2369,
-    "outs": 48,
-    "sr": 94.98,
-    "avg": 46.88
+    "runs": 812,
+    "balls": 744,
+    "outs": 11,
+    "sr": 109.14,
+    "avg": 73.82
    }
   }
  },
@@ -985,6 +1014,7 @@
    "K Goud"
   ]
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -994,7 +1024,10 @@
     "sample": "96 balls",
     "score": 1.09,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2021-03-09"
    },
    {
     "id": "e88e888d0407",
@@ -1003,7 +1036,10 @@
     "sample": "24 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2017-02-15"
    },
    {
     "id": "1f9a9b91b9df",
@@ -1012,7 +1048,10 @@
     "sample": "24 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2017-02-15"
    }
   ],
   "all_count": 4,

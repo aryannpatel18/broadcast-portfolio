@@ -2,6 +2,7 @@
  "slug": "2026-12-13-south-africa-v-bangladesh-3rd-t20i",
  "published": false,
  "status": "provisional",
+ "verified": false,
  "fixture": {
   "date": "2026-12-13",
   "end_date": null,
@@ -198,54 +199,136 @@
    "team": "South Africa"
   }
  },
- "phases": null,
+ "phases": {
+  "labels": {
+   "powerplay": "Overs 1-6",
+   "middle": "7-15",
+   "death": "16-20"
+  },
+  "teams": {
+   "South Africa": {
+    "batting": {
+     "death": {
+      "rr": 8.91,
+      "wkts": 19,
+      "balls": 223
+     },
+     "middle": {
+      "rr": 8.67,
+      "wkts": 27,
+      "balls": 532
+     },
+     "powerplay": {
+      "rr": 8.27,
+      "wkts": 13,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 8.99,
+      "wkts": 24,
+      "balls": 215
+     },
+     "middle": {
+      "rr": 7.82,
+      "wkts": 34,
+      "balls": 537
+     },
+     "powerplay": {
+      "rr": 8.38,
+      "wkts": 18,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   },
+   "Bangladesh": {
+    "batting": {
+     "death": {
+      "rr": 9.29,
+      "wkts": 20,
+      "balls": 199
+     },
+     "middle": {
+      "rr": 7.49,
+      "wkts": 35,
+      "balls": 524
+     },
+     "powerplay": {
+      "rr": 7.22,
+      "wkts": 21,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 9.27,
+      "wkts": 16,
+      "balls": 198
+     },
+     "middle": {
+      "rr": 8.55,
+      "wkts": 21,
+      "balls": 475
+     },
+     "powerplay": {
+      "rr": 8.1,
+      "wkts": 23,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   }
+  }
+ },
  "paceSpin": {
   "South Africa": {
    "matches": 10,
    "pace": {
-    "runs": 235,
-    "balls": 200,
-    "outs": 10,
-    "sr": 117.5,
-    "avg": 23.5
+    "runs": 880,
+    "balls": 681,
+    "outs": 38,
+    "sr": 129.22,
+    "avg": 23.16
    },
    "spin": {
-    "runs": 140,
-    "balls": 126,
-    "outs": 6,
-    "sr": 111.11,
-    "avg": 23.33
+    "runs": 449,
+    "balls": 330,
+    "outs": 14,
+    "sr": 136.06,
+    "avg": 32.07
    },
    "unknown": {
-    "runs": 1147,
-    "balls": 793,
-    "outs": 42,
-    "sr": 144.64,
-    "avg": 27.31
+    "runs": 193,
+    "balls": 108,
+    "outs": 6,
+    "sr": 178.7,
+    "avg": 32.17
    }
   },
   "Bangladesh": {
    "matches": 10,
    "pace": {
-    "runs": 260,
-    "balls": 253,
-    "outs": 14,
-    "sr": 102.77,
-    "avg": 18.57
+    "runs": 532,
+    "balls": 441,
+    "outs": 27,
+    "sr": 120.63,
+    "avg": 19.7
    },
    "spin": {
-    "runs": 224,
-    "balls": 207,
-    "outs": 15,
-    "sr": 108.21,
-    "avg": 14.93
+    "runs": 445,
+    "balls": 369,
+    "outs": 25,
+    "sr": 120.6,
+    "avg": 17.8
    },
    "unknown": {
-    "runs": 808,
-    "balls": 626,
-    "outs": 43,
-    "sr": 129.07,
-    "avg": 18.79
+    "runs": 315,
+    "balls": 276,
+    "outs": 20,
+    "sr": 114.13,
+    "avg": 15.75
    }
   }
  },
@@ -776,6 +859,7 @@
    "Al Islam"
   ]
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -785,7 +869,10 @@
     "sample": "9 meetings",
     "score": 2.71,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2007-09-15"
    },
    {
     "id": "e88f289bac5f",
@@ -794,16 +881,34 @@
     "sample": "1576 balls bowled",
     "score": 1.74,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2026-07-17"
    },
    {
-    "id": "30e77f4c648d",
+    "id": "906f6a36980c",
     "kind": "type drought",
-    "text": "Tanzid Hasan has faced 72 balls of spin in a row without being out to it, scoring 106 in T20Is (data since 2005).",
-    "sample": "122 balls v spin (known types only)",
-    "score": 1.72,
+    "text": "D Brevis has faced 64 balls of spin in a row without being out to it, scoring 120 in T20Is (data since 2005).",
+    "sample": "204 balls v spin (known types only)",
+    "score": 1.53,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2026-03-04"
+   },
+   {
+    "id": "97d0378e9912",
+    "kind": "type drought",
+    "text": "Tanzid Hasan has faced 56 balls of pace in a row without being out to it, scoring 74 in T20Is (data since 2005).",
+    "sample": "303 balls v pace (known types only)",
+    "score": 1.42,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2026-06-19"
    },
    {
     "id": "abb80837d4f2",
@@ -812,7 +917,10 @@
     "sample": "9 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2007-09-15"
    },
    {
     "id": "7a2fd1ccb4da",
@@ -821,10 +929,13 @@
     "sample": "9 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2007-09-15"
    }
   ],
-  "all_count": 6,
+  "all_count": 7,
   "dropped": []
  }
 }

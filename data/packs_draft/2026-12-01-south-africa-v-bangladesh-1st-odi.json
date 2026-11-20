@@ -2,6 +2,7 @@
  "slug": "2026-12-01-south-africa-v-bangladesh-1st-odi",
  "published": false,
  "status": "provisional",
+ "verified": false,
  "fixture": {
   "date": "2026-12-01",
   "end_date": null,
@@ -285,49 +286,49 @@
   "South Africa": {
    "matches": 10,
    "pace": {
-    "runs": 906,
-    "balls": 910,
-    "outs": 26,
-    "sr": 99.56,
-    "avg": 34.85
+    "runs": 1476,
+    "balls": 1484,
+    "outs": 44,
+    "sr": 99.46,
+    "avg": 33.55
    },
    "spin": {
-    "runs": 619,
-    "balls": 571,
-    "outs": 14,
-    "sr": 108.41,
-    "avg": 44.21
+    "runs": 878,
+    "balls": 871,
+    "outs": 21,
+    "sr": 100.8,
+    "avg": 41.81
    },
    "unknown": {
-    "runs": 1119,
-    "balls": 1126,
-    "outs": 31,
-    "sr": 99.38,
-    "avg": 36.1
+    "runs": 290,
+    "balls": 252,
+    "outs": 6,
+    "sr": 115.08,
+    "avg": 48.33
    }
   },
   "Bangladesh": {
    "matches": 10,
    "pace": {
-    "runs": 563,
-    "balls": 752,
-    "outs": 20,
-    "sr": 74.87,
-    "avg": 28.15
+    "runs": 1028,
+    "balls": 1306,
+    "outs": 39,
+    "sr": 78.71,
+    "avg": 26.36
    },
    "spin": {
-    "runs": 249,
-    "balls": 301,
-    "outs": 4,
-    "sr": 82.72,
-    "avg": 62.25
+    "runs": 525,
+    "balls": 682,
+    "outs": 14,
+    "sr": 76.98,
+    "avg": 37.5
    },
    "unknown": {
-    "runs": 1199,
-    "balls": 1472,
-    "outs": 49,
-    "sr": 81.45,
-    "avg": 24.47
+    "runs": 458,
+    "balls": 537,
+    "outs": 20,
+    "sr": 85.29,
+    "avg": 22.9
    }
   }
  },
@@ -952,26 +953,9 @@
    "Mustafizur Rahman"
   ]
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
-   {
-    "id": "1e8a04c71fcd",
-    "kind": "type drought",
-    "text": "Nazmul Hossain Shanto has faced 224 balls of spin in a row without being out to it, scoring 140 in ODIs (data since 2002).",
-    "sample": "423 balls v spin (known types only)",
-    "score": 2.45,
-    "scope": "in Cricsheet data",
-    "to_verify": true
-   },
-   {
-    "id": "761b66fe71e4",
-    "kind": "type drought",
-    "text": "DA Miller has faced 147 balls of spin in a row without being out to it, scoring 151 in ODIs (data since 2002).",
-    "sample": "718 balls v spin (known types only)",
-    "score": 1.61,
-    "scope": "in Cricsheet data",
-    "to_verify": true
-   },
    {
     "id": "48f2a5f59a08",
     "kind": "fixture record",
@@ -979,7 +963,10 @@
     "sample": "18 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2003-02-22"
    },
    {
     "id": "5d33553eb70f",
@@ -988,10 +975,13 @@
     "sample": "18 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2003-02-22"
    }
   ],
-  "all_count": 6,
+  "all_count": 3,
   "dropped": []
  }
 }

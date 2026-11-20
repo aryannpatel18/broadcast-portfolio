@@ -2,6 +2,7 @@
  "slug": "2027-01-27-durban-s-super-giants-v-paarl-royals-match-11",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2027-01-27",
   "end_date": null,
@@ -281,49 +282,49 @@
   "Durban's Super Giants": {
    "matches": 10,
    "pace": {
-    "runs": 430,
-    "balls": 285,
-    "outs": 19,
-    "sr": 150.88,
-    "avg": 22.63
+    "runs": 542,
+    "balls": 358,
+    "outs": 24,
+    "sr": 151.4,
+    "avg": 22.58
    },
    "spin": {
-    "runs": 417,
-    "balls": 326,
-    "outs": 11,
-    "sr": 127.91,
-    "avg": 37.91
+    "runs": 602,
+    "balls": 486,
+    "outs": 21,
+    "sr": 123.87,
+    "avg": 28.67
    },
    "unknown": {
-    "runs": 679,
-    "balls": 481,
-    "outs": 28,
-    "sr": 141.16,
-    "avg": 24.25
+    "runs": 382,
+    "balls": 248,
+    "outs": 13,
+    "sr": 154.03,
+    "avg": 29.38
    }
   },
   "Paarl Royals": {
    "matches": 10,
    "pace": {
-    "runs": 532,
-    "balls": 384,
-    "outs": 20,
-    "sr": 138.54,
-    "avg": 26.6
+    "runs": 591,
+    "balls": 433,
+    "outs": 23,
+    "sr": 136.49,
+    "avg": 25.7
    },
    "spin": {
-    "runs": 257,
-    "balls": 210,
-    "outs": 8,
-    "sr": 122.38,
-    "avg": 32.12
+    "runs": 417,
+    "balls": 392,
+    "outs": 18,
+    "sr": 106.38,
+    "avg": 23.17
    },
    "unknown": {
-    "runs": 433,
-    "balls": 406,
-    "outs": 20,
-    "sr": 106.65,
-    "avg": 21.65
+    "runs": 214,
+    "balls": 175,
+    "outs": 7,
+    "sr": 122.29,
+    "avg": 30.57
    }
   }
  },
@@ -817,17 +818,9 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
-   {
-    "id": "28d29cd9af69",
-    "kind": "type drought",
-    "text": "AK Markram has faced 63 balls of spin in a row without being out to it, scoring 106 in the SA20 (data since 2023).",
-    "sample": "233 balls v spin (known types only)",
-    "score": 1.35,
-    "scope": "in Cricsheet data",
-    "to_verify": true
-   },
    {
     "id": "73e87940b0b2",
     "kind": "fixture record",
@@ -835,7 +828,10 @@
     "sample": "8 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-15"
    },
    {
     "id": "b6b0c6930f29",
@@ -844,10 +840,13 @@
     "sample": "8 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-15"
    }
   ],
-  "all_count": 4,
+  "all_count": 3,
   "dropped": []
  }
 }

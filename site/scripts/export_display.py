@@ -1,0 +1,16 @@
+"""
+Last export step: applies the display layer (packs/display.py) to every generated JSON the site shows:
+full player names (data/player_names.csv) and short ground names (data/grounds.csv short_name).
+Each file is marked "_display" and never processed twice. Run via `node scripts/data.mjs`.
+"""
+import sys
+from pathlib import Path
+
+SITE = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(SITE.parent))
+from packs.display import apply_file  # noqa: E402
+
+DATA = SITE / "src" / "data"
+files = sorted((DATA / "packs").glob("2*.json")) + [DATA / f for f in ("graphics.json", "live.json", "sampleMatch.json", "home.json")]
+done = sum(apply_file(f) for f in files if f.exists())
+print(f"display names applied to {done} files ({len(files) - done} already done or missing)")

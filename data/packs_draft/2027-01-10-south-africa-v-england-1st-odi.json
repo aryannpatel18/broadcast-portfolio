@@ -2,6 +2,7 @@
  "slug": "2027-01-10-south-africa-v-england-1st-odi",
  "published": false,
  "status": "provisional",
+ "verified": false,
  "fixture": {
   "date": "2027-01-10",
   "end_date": null,
@@ -285,49 +286,49 @@
   "South Africa": {
    "matches": 10,
    "pace": {
-    "runs": 906,
-    "balls": 910,
-    "outs": 26,
-    "sr": 99.56,
-    "avg": 34.85
+    "runs": 1476,
+    "balls": 1484,
+    "outs": 44,
+    "sr": 99.46,
+    "avg": 33.55
    },
    "spin": {
-    "runs": 619,
-    "balls": 571,
-    "outs": 14,
-    "sr": 108.41,
-    "avg": 44.21
+    "runs": 878,
+    "balls": 871,
+    "outs": 21,
+    "sr": 100.8,
+    "avg": 41.81
    },
    "unknown": {
-    "runs": 1119,
-    "balls": 1126,
-    "outs": 31,
-    "sr": 99.38,
-    "avg": 36.1
+    "runs": 290,
+    "balls": 252,
+    "outs": 6,
+    "sr": 115.08,
+    "avg": 48.33
    }
   },
   "England": {
    "matches": 10,
    "pace": {
-    "runs": 1591,
-    "balls": 1469,
-    "outs": 32,
-    "sr": 108.3,
-    "avg": 49.72
+    "runs": 1815,
+    "balls": 1701,
+    "outs": 40,
+    "sr": 106.7,
+    "avg": 45.38
    },
    "spin": {
-    "runs": 674,
-    "balls": 671,
-    "outs": 17,
-    "sr": 100.45,
-    "avg": 39.65
+    "runs": 865,
+    "balls": 909,
+    "outs": 25,
+    "sr": 95.16,
+    "avg": 34.6
    },
    "unknown": {
-    "runs": 689,
-    "balls": 724,
-    "outs": 22,
-    "sr": 95.17,
-    "avg": 31.32
+    "runs": 274,
+    "balls": 254,
+    "outs": 6,
+    "sr": 107.87,
+    "avg": 45.67
    }
   }
  },
@@ -905,26 +906,9 @@
    "S Baker"
   ]
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
-   {
-    "id": "95803ad7cbf7",
-    "kind": "type drought",
-    "text": "DA Miller has faced 147 balls of spin in a row without being out to it, scoring 151 in ODIs (data since 2002).",
-    "sample": "718 balls v spin (known types only)",
-    "score": 1.61,
-    "scope": "in Cricsheet data",
-    "to_verify": true
-   },
-   {
-    "id": "1b66abbea0e2",
-    "kind": "type drought",
-    "text": "T Bavuma has faced 122 balls of pace in a row without being out to it, scoring 85 in ODIs (data since 2002).",
-    "sample": "795 balls v pace (known types only)",
-    "score": 1.6,
-    "scope": "in Cricsheet data",
-    "to_verify": true
-   },
    {
     "id": "0e74b61f1972",
     "kind": "fixture record",
@@ -932,7 +916,10 @@
     "sample": "50 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2003-06-28"
    },
    {
     "id": "1f6b2288d494",
@@ -941,10 +928,13 @@
     "sample": "50 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2003-06-28"
    }
   ],
-  "all_count": 5,
+  "all_count": 3,
   "dropped": []
  }
 }

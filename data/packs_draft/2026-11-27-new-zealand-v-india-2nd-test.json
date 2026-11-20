@@ -2,6 +2,7 @@
  "slug": "2026-11-27-new-zealand-v-india-2nd-test",
  "published": false,
  "status": "provisional",
+ "verified": false,
  "fixture": {
   "date": "2026-11-27",
   "end_date": "2026-12-01",
@@ -193,27 +194,27 @@
   "wickets_by_type": [
    {
     "innings": 1,
-    "pace": 81,
-    "spin": 5,
-    "unknown": 57
+    "pace": 89,
+    "spin": 6,
+    "unknown": 48
    },
    {
     "innings": 2,
-    "pace": 74,
-    "spin": 6,
-    "unknown": 65
+    "pace": 86,
+    "spin": 8,
+    "unknown": 51
    },
    {
     "innings": 3,
-    "pace": 74,
+    "pace": 89,
     "spin": 0,
-    "unknown": 64
+    "unknown": 49
    },
    {
     "innings": 4,
-    "pace": 30,
+    "pace": 36,
     "spin": 5,
-    "unknown": 25
+    "unknown": 19
    }
   ]
  },
@@ -222,49 +223,49 @@
   "New Zealand": {
    "matches": 10,
    "pace": {
-    "runs": 1726,
-    "balls": 3101,
-    "outs": 62,
-    "sr": 55.66,
-    "avg": 27.84
+    "runs": 2158,
+    "balls": 3888,
+    "outs": 70,
+    "sr": 55.5,
+    "avg": 30.83
    },
    "spin": {
-    "runs": 678,
-    "balls": 1023,
-    "outs": 15,
-    "sr": 66.28,
-    "avg": 45.2
+    "runs": 1062,
+    "balls": 1570,
+    "outs": 19,
+    "sr": 67.64,
+    "avg": 55.89
    },
    "unknown": {
-    "runs": 3120,
-    "balls": 4815,
-    "outs": 60,
-    "sr": 64.8,
-    "avg": 52.0
+    "runs": 2304,
+    "balls": 3481,
+    "outs": 48,
+    "sr": 66.19,
+    "avg": 48.0
    }
   },
   "India": {
    "matches": 10,
    "pace": {
-    "runs": 1674,
-    "balls": 3159,
-    "outs": 66,
-    "sr": 52.99,
-    "avg": 25.36
+    "runs": 2605,
+    "balls": 4950,
+    "outs": 82,
+    "sr": 52.63,
+    "avg": 31.77
    },
    "spin": {
-    "runs": 940,
-    "balls": 1691,
-    "outs": 17,
-    "sr": 55.59,
-    "avg": 55.29
+    "runs": 1324,
+    "balls": 2523,
+    "outs": 40,
+    "sr": 52.48,
+    "avg": 33.1
    },
    "unknown": {
-    "runs": 2949,
-    "balls": 5337,
-    "outs": 63,
-    "sr": 55.26,
-    "avg": 46.81
+    "runs": 1634,
+    "balls": 2714,
+    "outs": 24,
+    "sr": 60.21,
+    "avg": 68.08
    }
   }
  },
@@ -994,6 +995,7 @@
    "Saransh Jain"
   ]
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -1003,16 +1005,10 @@
     "sample": "54 balls",
     "score": 1.9,
     "scope": "in Cricsheet data",
-    "to_verify": true
-   },
-   {
-    "id": "a2cfa4f224ce",
-    "kind": "type drought",
-    "text": "Kuldeep Yadav has faced 238 balls of spin in a row without being out to it, scoring 57 in Tests (data since 2001).",
-    "sample": "259 balls v spin (known types only)",
-    "score": 1.76,
-    "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
+    "period_from": "2016-09-30"
    },
    {
     "id": "f9d7a7c9fef2",
@@ -1021,16 +1017,22 @@
     "sample": "7651 balls bowled",
     "score": 1.71,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2024-12-14"
    },
    {
     "id": "ddf23887f330",
     "kind": "type drought",
     "text": "DJ Mitchell has faced 201 balls of pace in a row without being out to it, scoring 84 in Tests (data since 2001).",
-    "sample": "1303 balls v pace (known types only)",
-    "score": 1.71,
+    "sample": "1625 balls v pace (known types only)",
+    "score": 1.7,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2026-06-25"
    },
    {
     "id": "eaa6cfc7885b",
@@ -1039,7 +1041,22 @@
     "sample": "210 balls",
     "score": 1.5,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
+    "period_from": "2014-02-14"
+   },
+   {
+    "id": "98038d0593ba",
+    "kind": "type drought",
+    "text": "TWM Latham has faced 196 balls of spin in a row without being out to it, scoring 133 in Tests (data since 2001).",
+    "sample": "1804 balls v spin (known types only)",
+    "score": 1.41,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2025-12-02"
    },
    {
     "id": "90097a1fd2b3",
@@ -1048,7 +1065,10 @@
     "sample": "22 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
+    "period_from": "2003-10-16"
    },
    {
     "id": "f7c1497a5105",
@@ -1057,7 +1077,10 @@
     "sample": "22 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
+    "period_from": "2003-10-16"
    }
   ],
   "all_count": 7,

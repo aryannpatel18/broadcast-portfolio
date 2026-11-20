@@ -2,6 +2,7 @@
  "slug": "2026-12-16-india-v-sri-lanka-2nd-odi",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2026-12-16",
   "end_date": null,
@@ -286,49 +287,49 @@
   "India": {
    "matches": 10,
    "pace": {
-    "runs": 1059,
-    "balls": 1028,
-    "outs": 23,
-    "sr": 103.02,
-    "avg": 46.04
+    "runs": 1760,
+    "balls": 1625,
+    "outs": 40,
+    "sr": 108.31,
+    "avg": 44.0
    },
    "spin": {
-    "runs": 531,
-    "balls": 536,
-    "outs": 5,
-    "sr": 99.07,
-    "avg": 106.2
+    "runs": 871,
+    "balls": 887,
+    "outs": 10,
+    "sr": 98.2,
+    "avg": 87.1
    },
    "unknown": {
-    "runs": 1352,
-    "balls": 1198,
-    "outs": 25,
-    "sr": 112.85,
-    "avg": 54.08
+    "runs": 311,
+    "balls": 250,
+    "outs": 3,
+    "sr": 124.4,
+    "avg": 103.67
    }
   },
   "Sri Lanka": {
    "matches": 10,
    "pace": {
-    "runs": 1107,
-    "balls": 991,
-    "outs": 24,
-    "sr": 111.71,
-    "avg": 46.12
+    "runs": 1638,
+    "balls": 1550,
+    "outs": 42,
+    "sr": 105.68,
+    "avg": 39.0
    },
    "spin": {
-    "runs": 509,
-    "balls": 547,
-    "outs": 22,
-    "sr": 93.05,
-    "avg": 23.14
+    "runs": 874,
+    "balls": 902,
+    "outs": 28,
+    "sr": 96.9,
+    "avg": 31.21
    },
    "unknown": {
-    "runs": 984,
-    "balls": 1011,
-    "outs": 28,
-    "sr": 97.33,
-    "avg": 35.14
+    "runs": 88,
+    "balls": 97,
+    "outs": 4,
+    "sr": 90.72,
+    "avg": 22.0
    }
   }
  },
@@ -1111,16 +1112,7 @@
    "now": 49,
    "needs": 1,
    "basis": "official total to 2025-09-28 (https://en.wikipedia.org/wiki/Dunith_Wellalage) + 10 later matches in the data",
-   "to_verify": true
-  },
-  {
-   "team": "India",
-   "player": "RA Jadeja",
-   "what": "3,000 ODI runs",
-   "unit": "runs",
-   "now": 2905,
-   "needs": 95,
-   "basis": "official total to 2026-01-18 (https://en.wikipedia.org/wiki/Ravindra_Jadeja) + 2 later matches in the data",
+   "as_of": "2025-09-28",
    "to_verify": true
   }
  ],
@@ -1132,17 +1124,15 @@
    "A Kamboj"
   ]
  },
+ "milestonesDropped": [
+  {
+   "player": "RA Jadeja",
+   "what": "3,000 ODI runs",
+   "why": "India v Afghanistan 13 Jun 2026 (Afghanistan match: withheld by Cricsheet); India v Afghanistan 17 Jun 2026 (Afghanistan match: withheld by Cricsheet); India v Afghanistan 20 Jun 2026 (Afghanistan match: withheld by Cricsheet)"
+  }
+ ],
  "facts": {
   "top": [
-   {
-    "id": "36f8b1e5b930",
-    "kind": "type drought",
-    "text": "V Kohli has faced 221 balls of spin in a row without being out to it, scoring 219 in ODIs (data since 2002).",
-    "sample": "1690 balls v spin (known types only)",
-    "score": 2.42,
-    "scope": "in Cricsheet data",
-    "to_verify": true
-   },
    {
     "id": "8fb1e320b79c",
     "kind": "player at venue",
@@ -1150,16 +1140,10 @@
     "sample": "5 innings here",
     "score": 1.55,
     "scope": "in Cricsheet data",
-    "to_verify": false
-   },
-   {
-    "id": "fabd40bc5230",
-    "kind": "type drought",
-    "text": "Shubman Gill has faced 116 balls of pace in a row without being out to it, scoring 136 in ODIs (data since 2002).",
-    "sample": "1204 balls v pace (known types only)",
-    "score": 1.52,
-    "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": false,
+    "coverage": "gap",
+    "coverage_note": "India v Afghanistan 13 Jun 2026 (Afghanistan match: withheld by Cricsheet); India v Afghanistan 17 Jun 2026 (Afghanistan match: withheld by Cricsheet); India v Afghanistan 20 Jun 2026 (Afghanistan match: withheld by Cricsheet)",
+    "period_from": "2007-06-26"
    },
    {
     "id": "19127501aa8c",
@@ -1168,16 +1152,10 @@
     "sample": "49 now: official total to 2025-09-28 (https://en.wikipedia.org/wiki/Dunith_Wellalage) + 10 later matches in the data",
     "score": 1.3,
     "scope": "in Cricsheet data",
-    "to_verify": true
-   },
-   {
-    "id": "ac4e62468e8c",
-    "kind": "milestone",
-    "text": "RA Jadeja needs 95 runs for 3,000 ODI runs.",
-    "sample": "2,905 now: official total to 2026-01-18 (https://en.wikipedia.org/wiki/Ravindra_Jadeja) + 2 later matches in the data",
-    "score": 1.3,
-    "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2025-09-28"
    },
    {
     "id": "dace4ff76b33",
@@ -1186,7 +1164,10 @@
     "sample": "56 balls",
     "score": 1.22,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
+    "period_from": "2023-01-10"
    },
    {
     "id": "4925e877bb54",
@@ -1195,7 +1176,10 @@
     "sample": "64 balls",
     "score": 1.06,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
+    "period_from": "2023-01-10"
    },
    {
     "id": "bda020f6fd0d",
@@ -1204,10 +1188,31 @@
     "sample": "90 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
+    "period_from": "2003-03-10"
+   },
+   {
+    "id": "ccaa8603b792",
+    "kind": "fixture record",
+    "text": "The highest individual score in India v Sri Lanka matches in ODIs (data since 2002) is 264 off 173 by RG Sharma (2014).",
+    "sample": "90 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
+    "period_from": "2003-03-10"
    }
   ],
-  "all_count": 10,
-  "dropped": []
+  "all_count": 7,
+  "dropped": [
+   {
+    "kind": "type drought",
+    "text": "V Kohli has faced 338 balls of spin in a row without being out to it, scoring 353 in ODIs (data since 2002).",
+    "why": "coverage gap: India v Afghanistan 13 Jun 2026 (Afghanistan match: withheld by Cricsheet); India v Afghanistan 17 Jun 2026 (Afghanistan match: withheld by Cricsheet); India v Afghanistan 20 Jun 2026 (Afghanistan match: withheld by Cricsheet)"
+   }
+  ]
  }
 }

@@ -2,6 +2,7 @@
  "slug": "2026-12-01-gulf-giants-v-sharjah-warriorz-match-14",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2026-12-01",
   "end_date": null,
@@ -276,11 +277,11 @@
   "Gulf Giants": {
    "matches": 10,
    "pace": {
-    "runs": 567,
-    "balls": 418,
-    "outs": 25,
-    "sr": 135.65,
-    "avg": 22.68
+    "runs": 689,
+    "balls": 490,
+    "outs": 28,
+    "sr": 140.61,
+    "avg": 24.61
    },
    "spin": {
     "runs": 347,
@@ -290,21 +291,21 @@
     "avg": 23.13
    },
    "unknown": {
-    "runs": 600,
-    "balls": 431,
-    "outs": 23,
-    "sr": 139.21,
-    "avg": 26.09
+    "runs": 478,
+    "balls": 359,
+    "outs": 20,
+    "sr": 133.15,
+    "avg": 23.9
    }
   },
   "Sharjah Warriorz": {
    "matches": 10,
    "pace": {
-    "runs": 503,
-    "balls": 385,
-    "outs": 17,
-    "sr": 130.65,
-    "avg": 29.59
+    "runs": 542,
+    "balls": 427,
+    "outs": 22,
+    "sr": 126.93,
+    "avg": 24.64
    },
    "spin": {
     "runs": 295,
@@ -314,11 +315,11 @@
     "avg": 22.69
    },
    "unknown": {
-    "runs": 596,
-    "balls": 509,
-    "outs": 40,
-    "sr": 117.09,
-    "avg": 14.9
+    "runs": 557,
+    "balls": 467,
+    "outs": 35,
+    "sr": 119.27,
+    "avg": 15.91
    }
   }
  },
@@ -928,6 +929,7 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -937,7 +939,10 @@
     "sample": "43 matches",
     "score": 1.81,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-12-12"
    },
    {
     "id": "0aed53db2de4",
@@ -946,7 +951,10 @@
     "sample": "4 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-01-12"
    },
    {
     "id": "ef263afeaced",
@@ -955,7 +963,10 @@
     "sample": "4 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-01-12"
    }
   ],
   "all_count": 4,

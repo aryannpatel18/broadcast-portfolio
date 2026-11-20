@@ -2,6 +2,7 @@
  "slug": "2027-01-13-perth-scorchers-v-melbourne-renegades-match-34",
  "published": false,
  "status": "provisional",
+ "verified": false,
  "fixture": {
   "date": "2027-01-13",
   "end_date": null,
@@ -281,49 +282,49 @@
   "Perth Scorchers": {
    "matches": 10,
    "pace": {
-    "runs": 496,
-    "balls": 339,
-    "outs": 13,
-    "sr": 146.31,
-    "avg": 38.15
+    "runs": 572,
+    "balls": 411,
+    "outs": 19,
+    "sr": 139.17,
+    "avg": 30.11
    },
    "spin": {
-    "runs": 84,
-    "balls": 60,
-    "outs": 2,
-    "sr": 140.0,
-    "avg": 42.0
+    "runs": 213,
+    "balls": 150,
+    "outs": 7,
+    "sr": 142.0,
+    "avg": 30.43
    },
    "unknown": {
-    "runs": 1070,
-    "balls": 764,
-    "outs": 46,
-    "sr": 140.05,
-    "avg": 23.26
+    "runs": 865,
+    "balls": 602,
+    "outs": 35,
+    "sr": 143.69,
+    "avg": 24.71
    }
   },
   "Melbourne Renegades": {
    "matches": 10,
    "pace": {
-    "runs": 543,
-    "balls": 397,
-    "outs": 23,
-    "sr": 136.78,
-    "avg": 23.61
+    "runs": 678,
+    "balls": 488,
+    "outs": 29,
+    "sr": 138.93,
+    "avg": 23.38
    },
    "spin": {
-    "runs": 73,
-    "balls": 72,
-    "outs": 3,
-    "sr": 101.39,
-    "avg": 24.33
+    "runs": 174,
+    "balls": 162,
+    "outs": 7,
+    "sr": 107.41,
+    "avg": 24.86
    },
    "unknown": {
-    "runs": 920,
-    "balls": 719,
-    "outs": 44,
-    "sr": 127.96,
-    "avg": 20.91
+    "runs": 684,
+    "balls": 538,
+    "outs": 34,
+    "sr": 127.14,
+    "avg": 20.12
    }
   }
  },
@@ -817,6 +818,7 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -826,7 +828,22 @@
     "sample": "175 matches",
     "score": 1.51,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-11"
+   },
+   {
+    "id": "73a8cd0d2983",
+    "kind": "type drought",
+    "text": "J Brown has faced 55 balls of pace in a row without being out to it, scoring 101 in the BBL (data since 2011).",
+    "sample": "229 balls v pace (known types only)",
+    "score": 1.42,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-01"
    },
    {
     "id": "e16bc30e6183",
@@ -835,7 +852,10 @@
     "sample": "24 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2011-12-22"
    },
    {
     "id": "0516983f5c0f",
@@ -844,10 +864,13 @@
     "sample": "24 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2011-12-22"
    }
   ],
-  "all_count": 4,
+  "all_count": 5,
   "dropped": []
  }
 }

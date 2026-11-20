@@ -2,6 +2,7 @@
  "slug": "2026-12-31-adelaide-strikers-v-melbourne-stars-match-18",
  "published": false,
  "status": "provisional",
+ "verified": false,
  "fixture": {
   "date": "2026-12-31",
   "end_date": null,
@@ -281,49 +282,49 @@
   "Adelaide Strikers": {
    "matches": 10,
    "pace": {
-    "runs": 331,
-    "balls": 257,
-    "outs": 20,
-    "sr": 128.79,
-    "avg": 16.55
+    "runs": 426,
+    "balls": 347,
+    "outs": 25,
+    "sr": 122.77,
+    "avg": 17.04
    },
    "spin": {
-    "runs": 72,
-    "balls": 66,
-    "outs": 2,
-    "sr": 109.09,
-    "avg": 36.0
+    "runs": 126,
+    "balls": 115,
+    "outs": 6,
+    "sr": 109.57,
+    "avg": 21.0
    },
    "unknown": {
-    "runs": 936,
-    "balls": 778,
-    "outs": 50,
-    "sr": 120.31,
-    "avg": 18.72
+    "runs": 787,
+    "balls": 639,
+    "outs": 41,
+    "sr": 123.16,
+    "avg": 19.2
    }
   },
   "Melbourne Stars": {
    "matches": 10,
    "pace": {
-    "runs": 320,
-    "balls": 236,
-    "outs": 16,
-    "sr": 135.59,
-    "avg": 20.0
+    "runs": 379,
+    "balls": 284,
+    "outs": 19,
+    "sr": 133.45,
+    "avg": 19.95
    },
    "spin": {
-    "runs": 41,
-    "balls": 31,
+    "runs": 89,
+    "balls": 67,
     "outs": 2,
-    "sr": 132.26,
-    "avg": 20.5
+    "sr": 132.84,
+    "avg": 44.5
    },
    "unknown": {
-    "runs": 990,
-    "balls": 732,
-    "outs": 32,
-    "sr": 135.25,
-    "avg": 30.94
+    "runs": 883,
+    "balls": 648,
+    "outs": 29,
+    "sr": 136.27,
+    "avg": 30.45
    }
   }
  },
@@ -817,6 +818,7 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -826,7 +828,10 @@
     "sample": "21 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2012-01-19"
    },
    {
     "id": "1bd762d812e1",
@@ -835,7 +840,10 @@
     "sample": "21 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2012-01-19"
    }
   ],
   "all_count": 3,

@@ -2,6 +2,7 @@
  "slug": "2026-12-23-adelaide-strikers-v-sydney-thunder-match-10",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2026-12-23",
   "end_date": null,
@@ -281,49 +282,49 @@
   "Adelaide Strikers": {
    "matches": 10,
    "pace": {
-    "runs": 331,
-    "balls": 257,
-    "outs": 20,
-    "sr": 128.79,
-    "avg": 16.55
+    "runs": 426,
+    "balls": 347,
+    "outs": 25,
+    "sr": 122.77,
+    "avg": 17.04
    },
    "spin": {
-    "runs": 72,
-    "balls": 66,
-    "outs": 2,
-    "sr": 109.09,
-    "avg": 36.0
+    "runs": 126,
+    "balls": 115,
+    "outs": 6,
+    "sr": 109.57,
+    "avg": 21.0
    },
    "unknown": {
-    "runs": 936,
-    "balls": 778,
-    "outs": 50,
-    "sr": 120.31,
-    "avg": 18.72
+    "runs": 787,
+    "balls": 639,
+    "outs": 41,
+    "sr": 123.16,
+    "avg": 19.2
    }
   },
   "Sydney Thunder": {
    "matches": 10,
    "pace": {
-    "runs": 538,
-    "balls": 362,
-    "outs": 16,
-    "sr": 148.62,
-    "avg": 33.62
+    "runs": 677,
+    "balls": 458,
+    "outs": 26,
+    "sr": 147.82,
+    "avg": 26.04
    },
    "spin": {
-    "runs": 83,
-    "balls": 60,
+    "runs": 149,
+    "balls": 114,
     "outs": 4,
-    "sr": 138.33,
-    "avg": 20.75
+    "sr": 130.7,
+    "avg": 37.25
    },
    "unknown": {
-    "runs": 961,
-    "balls": 736,
-    "outs": 45,
-    "sr": 130.57,
-    "avg": 21.36
+    "runs": 756,
+    "balls": 586,
+    "outs": 35,
+    "sr": 129.01,
+    "avg": 21.6
    }
   }
  },
@@ -898,16 +899,20 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
-    "id": "87d16b3a8d25",
+    "id": "9619a1ece691",
     "kind": "type drought",
-    "text": "DA Warner has faced 98 balls of pace in a row without being out to it, scoring 154 in the BBL (data since 2011).",
-    "sample": "222 balls v pace (known types only)",
-    "score": 2.52,
+    "text": "DA Warner has faced 112 balls of pace in a row without being out to it, scoring 187 in the BBL (data since 2011).",
+    "sample": "241 balls v pace (known types only)",
+    "score": 2.9,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-12-30"
    },
    {
     "id": "57d7e9278c40",
@@ -916,7 +921,22 @@
     "sample": "5 innings here",
     "score": 2.5,
     "scope": "in Cricsheet data",
-    "to_verify": false
+    "to_verify": false,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2018-12-24"
+   },
+   {
+    "id": "1111af954a9f",
+    "kind": "type drought",
+    "text": "CT Bancroft has faced 62 balls of pace in a row without being out to it, scoring 82 in the BBL (data since 2011).",
+    "sample": "251 balls v pace (known types only)",
+    "score": 1.6,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2024-12-21"
    },
    {
     "id": "f15829ecd55a",
@@ -925,7 +945,10 @@
     "sample": "2235 balls bowled",
     "score": 1.4,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-03"
    },
    {
     "id": "75d6261f9ac0",
@@ -934,7 +957,10 @@
     "sample": "25 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2011-12-23"
    },
    {
     "id": "04cdfa937d5e",
@@ -943,10 +969,13 @@
     "sample": "25 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2011-12-23"
    }
   ],
-  "all_count": 6,
+  "all_count": 7,
   "dropped": []
  }
 }

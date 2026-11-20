@@ -2,6 +2,7 @@
  "slug": "2027-02-13-durban-s-super-giants-v-joburg-super-kings-match-28",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2027-02-13",
   "end_date": null,
@@ -281,49 +282,49 @@
   "Durban's Super Giants": {
    "matches": 10,
    "pace": {
-    "runs": 430,
-    "balls": 285,
-    "outs": 19,
-    "sr": 150.88,
-    "avg": 22.63
+    "runs": 542,
+    "balls": 358,
+    "outs": 24,
+    "sr": 151.4,
+    "avg": 22.58
    },
    "spin": {
-    "runs": 417,
-    "balls": 326,
-    "outs": 11,
-    "sr": 127.91,
-    "avg": 37.91
+    "runs": 602,
+    "balls": 486,
+    "outs": 21,
+    "sr": 123.87,
+    "avg": 28.67
    },
    "unknown": {
-    "runs": 679,
-    "balls": 481,
-    "outs": 28,
-    "sr": 141.16,
-    "avg": 24.25
+    "runs": 382,
+    "balls": 248,
+    "outs": 13,
+    "sr": 154.03,
+    "avg": 29.38
    }
   },
   "Joburg Super Kings": {
    "matches": 10,
    "pace": {
-    "runs": 480,
-    "balls": 315,
-    "outs": 15,
-    "sr": 152.38,
-    "avg": 32.0
+    "runs": 722,
+    "balls": 452,
+    "outs": 21,
+    "sr": 159.73,
+    "avg": 34.38
    },
    "spin": {
-    "runs": 304,
-    "balls": 258,
-    "outs": 15,
-    "sr": 117.83,
-    "avg": 20.27
+    "runs": 509,
+    "balls": 456,
+    "outs": 25,
+    "sr": 111.62,
+    "avg": 20.36
    },
    "unknown": {
-    "runs": 696,
-    "balls": 527,
-    "outs": 31,
-    "sr": 132.07,
-    "avg": 22.45
+    "runs": 249,
+    "balls": 192,
+    "outs": 15,
+    "sr": 129.69,
+    "avg": 16.6
    }
   }
  },
@@ -853,6 +854,7 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -862,16 +864,10 @@
     "sample": "324 balls bowled",
     "score": 1.72,
     "scope": "in Cricsheet data",
-    "to_verify": true
-   },
-   {
-    "id": "35b8d08e847f",
-    "kind": "type drought",
-    "text": "AK Markram has faced 63 balls of spin in a row without being out to it, scoring 106 in the SA20 (data since 2023).",
-    "sample": "233 balls v spin (known types only)",
-    "score": 1.35,
-    "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-10"
    },
    {
     "id": "8cd715eed7d6",
@@ -880,7 +876,10 @@
     "sample": "9 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-11"
    },
    {
     "id": "f480872b035a",
@@ -889,10 +888,13 @@
     "sample": "9 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-11"
    }
   ],
-  "all_count": 5,
+  "all_count": 4,
   "dropped": []
  }
 }

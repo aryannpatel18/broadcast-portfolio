@@ -2,6 +2,7 @@
  "slug": "2027-01-17-brisbane-heat-v-sydney-thunder-match-40",
  "published": false,
  "status": "provisional",
+ "verified": false,
  "fixture": {
   "date": "2027-01-17",
   "end_date": null,
@@ -281,49 +282,49 @@
   "Brisbane Heat": {
    "matches": 10,
    "pace": {
-    "runs": 480,
-    "balls": 358,
-    "outs": 22,
-    "sr": 134.08,
-    "avg": 21.82
+    "runs": 581,
+    "balls": 428,
+    "outs": 24,
+    "sr": 135.75,
+    "avg": 24.21
    },
    "spin": {
-    "runs": 44,
-    "balls": 52,
-    "outs": 3,
-    "sr": 84.62,
-    "avg": 14.67
+    "runs": 116,
+    "balls": 112,
+    "outs": 9,
+    "sr": 103.57,
+    "avg": 12.89
    },
    "unknown": {
-    "runs": 1104,
-    "balls": 772,
-    "outs": 39,
-    "sr": 143.01,
-    "avg": 28.31
+    "runs": 931,
+    "balls": 642,
+    "outs": 31,
+    "sr": 145.02,
+    "avg": 30.03
    }
   },
   "Sydney Thunder": {
    "matches": 10,
    "pace": {
-    "runs": 538,
-    "balls": 362,
-    "outs": 16,
-    "sr": 148.62,
-    "avg": 33.62
+    "runs": 677,
+    "balls": 458,
+    "outs": 26,
+    "sr": 147.82,
+    "avg": 26.04
    },
    "spin": {
-    "runs": 83,
-    "balls": 60,
+    "runs": 149,
+    "balls": 114,
     "outs": 4,
-    "sr": 138.33,
-    "avg": 20.75
+    "sr": 130.7,
+    "avg": 37.25
    },
    "unknown": {
-    "runs": 961,
-    "balls": 736,
-    "outs": 45,
-    "sr": 130.57,
-    "avg": 21.36
+    "runs": 756,
+    "balls": 586,
+    "outs": 35,
+    "sr": 129.01,
+    "avg": 21.6
    }
   }
  },
@@ -853,16 +854,32 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
-    "id": "4fc01708c959",
+    "id": "96e64e94ee15",
     "kind": "type drought",
-    "text": "DA Warner has faced 98 balls of pace in a row without being out to it, scoring 154 in the BBL (data since 2011).",
-    "sample": "222 balls v pace (known types only)",
-    "score": 2.52,
+    "text": "DA Warner has faced 112 balls of pace in a row without being out to it, scoring 187 in the BBL (data since 2011).",
+    "sample": "241 balls v pace (known types only)",
+    "score": 2.9,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-12-30"
+   },
+   {
+    "id": "58ac0051b526",
+    "kind": "type drought",
+    "text": "CT Bancroft has faced 62 balls of pace in a row without being out to it, scoring 82 in the BBL (data since 2011).",
+    "sample": "251 balls v pace (known types only)",
+    "score": 1.6,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2024-12-21"
    },
    {
     "id": "6ce4bb47fd93",
@@ -871,7 +888,10 @@
     "sample": "2235 balls bowled",
     "score": 1.4,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-03"
    },
    {
     "id": "80e829481a54",
@@ -880,7 +900,10 @@
     "sample": "24 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2012-01-17"
    },
    {
     "id": "2efd6ca30908",
@@ -889,10 +912,13 @@
     "sample": "24 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2012-01-17"
    }
   ],
-  "all_count": 5,
+  "all_count": 6,
   "dropped": []
  }
 }

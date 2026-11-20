@@ -2,6 +2,7 @@
  "slug": "2026-12-06-mi-emirates-v-sharjah-warriorz-match-20",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2026-12-06",
   "end_date": null,
@@ -281,35 +282,35 @@
   "MI Emirates": {
    "matches": 10,
    "pace": {
-    "runs": 410,
-    "balls": 280,
-    "outs": 15,
-    "sr": 146.43,
-    "avg": 27.33
+    "runs": 481,
+    "balls": 352,
+    "outs": 21,
+    "sr": 136.65,
+    "avg": 22.9
    },
    "spin": {
-    "runs": 229,
-    "balls": 212,
-    "outs": 5,
-    "sr": 108.02,
-    "avg": 45.8
+    "runs": 281,
+    "balls": 260,
+    "outs": 10,
+    "sr": 108.08,
+    "avg": 28.1
    },
    "unknown": {
-    "runs": 754,
-    "balls": 586,
-    "outs": 29,
-    "sr": 128.67,
-    "avg": 26.0
+    "runs": 631,
+    "balls": 466,
+    "outs": 18,
+    "sr": 135.41,
+    "avg": 35.06
    }
   },
   "Sharjah Warriorz": {
    "matches": 10,
    "pace": {
-    "runs": 503,
-    "balls": 385,
-    "outs": 17,
-    "sr": 130.65,
-    "avg": 29.59
+    "runs": 542,
+    "balls": 427,
+    "outs": 22,
+    "sr": 126.93,
+    "avg": 24.64
    },
    "spin": {
     "runs": 295,
@@ -319,11 +320,11 @@
     "avg": 22.69
    },
    "unknown": {
-    "runs": 596,
-    "balls": 509,
-    "outs": 40,
-    "sr": 117.09,
-    "avg": 14.9
+    "runs": 557,
+    "balls": 467,
+    "outs": 35,
+    "sr": 119.27,
+    "avg": 15.91
    }
   }
  },
@@ -862,6 +863,7 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -871,16 +873,10 @@
     "sample": "6 tosses",
     "score": 1.81,
     "scope": "in Cricsheet data",
-    "to_verify": true
-   },
-   {
-    "id": "8cef2a7b8aca",
-    "kind": "type drought",
-    "text": "T Banton has faced 72 balls of spin in a row without being out to it, scoring 66 in the ILT20 (data since 2023).",
-    "sample": "169 balls v spin (known types only)",
-    "score": 1.42,
-    "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-12-21"
    },
    {
     "id": "e203865822ac",
@@ -889,7 +885,10 @@
     "sample": "5 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-01-19"
    },
    {
     "id": "4ed1ff161366",
@@ -898,10 +897,13 @@
     "sample": "5 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-01-19"
    }
   ],
-  "all_count": 5,
+  "all_count": 4,
   "dropped": []
  }
 }

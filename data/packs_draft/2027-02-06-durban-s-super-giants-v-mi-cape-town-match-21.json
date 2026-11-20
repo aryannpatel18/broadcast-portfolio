@@ -2,6 +2,7 @@
  "slug": "2027-02-06-durban-s-super-giants-v-mi-cape-town-match-21",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2027-02-06",
   "end_date": null,
@@ -281,49 +282,49 @@
   "Durban's Super Giants": {
    "matches": 10,
    "pace": {
-    "runs": 430,
-    "balls": 285,
-    "outs": 19,
-    "sr": 150.88,
-    "avg": 22.63
+    "runs": 542,
+    "balls": 358,
+    "outs": 24,
+    "sr": 151.4,
+    "avg": 22.58
    },
    "spin": {
-    "runs": 417,
-    "balls": 326,
-    "outs": 11,
-    "sr": 127.91,
-    "avg": 37.91
+    "runs": 602,
+    "balls": 486,
+    "outs": 21,
+    "sr": 123.87,
+    "avg": 28.67
    },
    "unknown": {
-    "runs": 679,
-    "balls": 481,
-    "outs": 28,
-    "sr": 141.16,
-    "avg": 24.25
+    "runs": 382,
+    "balls": 248,
+    "outs": 13,
+    "sr": 154.03,
+    "avg": 29.38
    }
   },
   "MI Cape Town": {
    "matches": 10,
    "pace": {
-    "runs": 506,
-    "balls": 349,
-    "outs": 16,
-    "sr": 144.99,
-    "avg": 31.62
+    "runs": 663,
+    "balls": 473,
+    "outs": 29,
+    "sr": 140.17,
+    "avg": 22.86
    },
    "spin": {
-    "runs": 262,
-    "balls": 224,
-    "outs": 14,
-    "sr": 116.96,
-    "avg": 18.71
+    "runs": 483,
+    "balls": 377,
+    "outs": 19,
+    "sr": 128.12,
+    "avg": 25.42
    },
    "unknown": {
-    "runs": 561,
-    "balls": 415,
-    "outs": 32,
-    "sr": 135.18,
-    "avg": 17.53
+    "runs": 183,
+    "balls": 138,
+    "outs": 14,
+    "sr": 132.61,
+    "avg": 13.07
    }
   }
  },
@@ -817,6 +818,7 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -826,16 +828,10 @@
     "sample": "438 balls bowled",
     "score": 1.39,
     "scope": "in Cricsheet data",
-    "to_verify": true
-   },
-   {
-    "id": "5fe5d29aeccd",
-    "kind": "type drought",
-    "text": "AK Markram has faced 63 balls of spin in a row without being out to it, scoring 106 in the SA20 (data since 2023).",
-    "sample": "233 balls v spin (known types only)",
-    "score": 1.35,
-    "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-12"
    },
    {
     "id": "e634cf016cbf",
@@ -844,7 +840,10 @@
     "sample": "8 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-13"
    },
    {
     "id": "73bc68b816b5",
@@ -853,10 +852,13 @@
     "sample": "8 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-13"
    }
   ],
-  "all_count": 5,
+  "all_count": 4,
   "dropped": []
  }
 }

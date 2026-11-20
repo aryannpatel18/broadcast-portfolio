@@ -12,16 +12,16 @@ export default function Graphics() {
     // Bare 1920x1080 stage over everything, for scripts/export_png.mjs
     const g = list[0], T = TEMPLATES[g.template];
     return (
-      <div className="fixed inset-0 z-50" style={{ background: "#0B1426" }}>
+      <div className="fixed inset-0 z-50" style={{ background: "#05070d" }}>
         <Stage id={g.id} dataThrough={data.dataThrough} footer={g.footer} bare><T g={g} /></Stage>
       </div>
     );
   }
   return (
-    <section className="mx-auto max-w-6xl px-4 pt-10">
+    <section className="mx-auto max-w-[1200px] px-4 pt-10">
       {!only && (
         <>
-          <div className="bg-live text-white strap anim-wipe pr-16 py-2.5 pl-4 display text-3xl sm:text-4xl inline-block">Graphics package</div>
+          <h1 className="head text-[2.6rem] md:text-[4rem] anim-rise">Graphics package</h1>
           <p className="mt-4 text-lg max-w-2xl">
             On-air templates filled from ball-by-ball data, each in a 16:9 frame with its data, sample and coverage in the footer.
             Every one exports as a 1920×1080 PNG. Data through {fmtDate(data.dataThrough)}.

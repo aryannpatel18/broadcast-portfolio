@@ -2,7 +2,8 @@
 import { StageTitle, Strap } from "./Stage.jsx";
 import { fmtDate } from "../lib/format.js";
 
-const BONE = "#F4F1EA", INK = "#0B1426", LIVE = "#FF4B1F", STEEL = "#9aa6bb";
+// Studio palette (design brief v2): panels are dark navy, key numbers gold.
+const BONE = "#141d36", INK = "#F5F3EE", LIVE = "#E8B04B", STEEL = "#8b93a7", LINE = "#F5F3EE";
 const fmt = (v, d = "–") => (v === null || v === undefined ? d : v);
 
 function Panel({ children, style }) {
@@ -28,7 +29,7 @@ export function Matchup({ g }) {
         {lines.map(([label, l], i) => (
           <div key={label} className="flex items-stretch">
             <div className="display flex flex-col justify-center px-8 w-[480px] shrink-0"
-              style={{ background: i === 0 ? LIVE : "#1f2b44", color: "#fff" }}>
+              style={{ background: i === 0 ? LIVE : "#1d2740", color: i === 0 ? "#05070d" : "#fff" }}>
               <span className="text-[40px] leading-none">{label}</span>
               <span className="text-[22px] mt-2 opacity-80">{l.comps.join(" · ")}{l.since ? ` · since ${l.since}` : ""}</span>
             </div>
@@ -70,7 +71,7 @@ export function Form({ g }) {
         {g.items.map((i, k) => (
           <div key={k} className="flex-1 flex flex-col items-center justify-end h-full">
             <div className="num text-[52px] leading-none mb-3">{i.runs}{i.out ? "" : "*"}</div>
-            <div style={{ height: `${(i.runs / max) * 62}%`, width: "100%", background: i.runs >= 50 ? LIVE : BONE, minHeight: 6 }} />
+            <div style={{ height: `${(i.runs / max) * 62}%`, width: "100%", background: i.runs >= 50 ? LIVE : LINE, minHeight: 6 }} />
             <div className="text-[22px] mt-3" style={{ color: STEEL }}>{i.balls}b</div>
             <div className="display text-[22px] text-center leading-tight" style={{ color: STEEL }}>v {i.opp}</div>
           </div>
@@ -97,7 +98,7 @@ export function Phases({ g }) {
                 <div key={t} className="mb-6">
                   <div className="display text-[30px]">{t}</div>
                   <div className="flex items-center gap-4">
-                    <div style={{ height: 54, width: `${((v?.rr || 0) / max) * 78}%`, background: i ? BONE : LIVE }} />
+                    <div style={{ height: 54, width: `${((v?.rr || 0) / max) * 78}%`, background: i ? LINE : LIVE }} />
                     <span className="num text-[48px]">{fmt(v?.rr)}</span>
                     <span className="text-[26px]" style={{ color: STEEL }}>({v?.wkts ?? "–"})</span>
                   </div>
@@ -168,7 +169,7 @@ export function Chase({ g }) {
       </div>
       <svg className="absolute left-[72px] top-[440px]" width={W} height={H}>
         {[0, 50, 100].map((v) => (
-          <g key={v}><line x1={110} x2={W} y1={y(v)} y2={y(v)} stroke="#1f2b44" strokeWidth="2" />
+          <g key={v}><line x1={110} x2={W} y1={y(v)} y2={y(v)} stroke="#1d2740" strokeWidth="2" />
             <text x={96} y={y(v) + 10} textAnchor="end" fontSize="28" fill={STEEL}>{v}%</text></g>
         ))}
         <path d={g.points.map((p, i) => `${i ? "L" : "M"}${x(p.over)},${y(p.pct)}`).join(" ")} fill="none" stroke={LIVE} strokeWidth="8" />
@@ -196,27 +197,27 @@ export function Worm({ g }) {
       <StageTitle kicker="Worm and Manhattan" title={g.title} />
       <svg className="absolute left-[72px] top-[215px]" width={W} height={H1}>
         {[0, 50, 100, 150, 200].map((v) => v <= max && (
-          <g key={v}><line x1={70} x2={W} y1={y(v)} y2={y(v)} stroke="#1f2b44" strokeWidth="2" />
+          <g key={v}><line x1={70} x2={W} y1={y(v)} y2={y(v)} stroke="#1d2740" strokeWidth="2" />
             <text x={60} y={y(v) + 9} textAnchor="end" fontSize="26" fill={STEEL}>{v}</text></g>
         ))}
         {g.target && <g><line x1={70} x2={W} y1={y(g.target)} y2={y(g.target)} stroke={LIVE} strokeWidth="2" strokeDasharray="4 8" />
           <text x={W} y={y(g.target) - 10} textAnchor="end" fontSize="24" fill={LIVE}>target {g.target}</text></g>}
         <path d={path(par)} fill="none" stroke={STEEL} strokeWidth="4" strokeDasharray="14 10" />
-        <path d={path(inn(1))} fill="none" stroke={BONE} strokeWidth="8" />
+        <path d={path(inn(1))} fill="none" stroke={LINE} strokeWidth="8" />
         <path d={path(inn(2))} fill="none" stroke={LIVE} strokeWidth="8" />
       </svg>
       <svg className="absolute left-[72px] top-[640px]" width={W} height={H2}>
         {[0, 10, 20].filter((v) => v <= maxOver).map((v) => (
-          <g key={v}><line x1={70} x2={W} y1={yb(v)} y2={yb(v)} stroke="#1f2b44" strokeWidth="2" />
+          <g key={v}><line x1={70} x2={W} y1={yb(v)} y2={yb(v)} stroke="#1d2740" strokeWidth="2" />
             <text x={60} y={yb(v) + 9} textAnchor="end" fontSize="24" fill={STEEL}>{v}</text></g>
         ))}
         {g.overs.map((o) => {
           const bx = x(o.over - 1) + 6 + (o.innings - 1) * (bw + 3);
           return (
             <g key={`${o.innings}-${o.over}`}>
-              <rect x={bx} width={bw} y={yb(o.runs)} height={yb(0) - yb(o.runs)} fill={o.innings === 1 ? BONE : LIVE} />
+              <rect x={bx} width={bw} y={yb(o.runs)} height={yb(0) - yb(o.runs)} fill={o.innings === 1 ? LINE : LIVE} />
               {Array.from({ length: o.wkts }).map((_, k) => (
-                <circle key={k} cx={bx + bw / 2} cy={yb(o.runs) - 14 - k * 22} r="8" fill={o.innings === 1 ? BONE : LIVE} stroke={INK} strokeWidth="3" />
+                <circle key={k} cx={bx + bw / 2} cy={yb(o.runs) - 14 - k * 22} r="8" fill={o.innings === 1 ? LINE : LIVE} stroke="#05070d" strokeWidth="3" />
               ))}
             </g>
           );
@@ -224,7 +225,7 @@ export function Worm({ g }) {
         {[0, 5, 10, 15, 20].map((v) => <text key={v} x={x(v)} y={H2 - 4} textAnchor="middle" fontSize="24" fill={STEEL}>{v}</text>)}
       </svg>
       <div className="absolute left-[72px] top-[878px] flex gap-10 text-[24px]" style={{ color: STEEL }}>
-        <span><b style={{ color: BONE }}>━</b> {g.teams[0]}</span><span><b style={{ color: LIVE }}>━</b> {g.teams[1]}</span>
+        <span><b style={{ color: LINE }}>━</b> {g.teams[0]}</span><span><b style={{ color: LIVE }}>━</b> {g.teams[1]}</span>
         <span>- - par (1st innings, full-member T20Is since 2019)</span><span>bars: runs per over · dots: wickets</span>
       </div>
     </>
@@ -262,7 +263,7 @@ export function Milestones({ g }) {
       <div className="absolute left-[72px] right-[72px] top-[420px] flex flex-col gap-6">
         {g.items.map((m) => (
           <div key={m.player + m.what} className="flex items-stretch">
-            <div className="display flex items-center px-8 text-[44px] w-[560px]" style={{ background: LIVE, color: "#fff" }}>{m.player}</div>
+            <div className="display flex items-center px-8 text-[44px] w-[560px]" style={{ background: LIVE, color: "#05070d" }}>{m.player}</div>
             <Panel style={{ flex: 1, padding: "24px 44px", display: "flex", alignItems: "center", gap: 40 }}>
               <span className="num text-[110px] leading-none">{m.needs}</span>
               <span className="text-[40px]">to reach <b>{m.what}</b><br /><span className="text-[26px] opacity-70">{m.now.toLocaleString("en-IN")} now · official total to {m.as_of} + later matches</span></span>

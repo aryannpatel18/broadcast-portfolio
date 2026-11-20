@@ -2,6 +2,7 @@
  "slug": "2026-12-23-new-zealand-v-bangladesh-3rd-odi",
  "published": false,
  "status": "provisional",
+ "verified": false,
  "fixture": {
   "date": "2026-12-23",
   "end_date": null,
@@ -282,22 +283,50 @@
  "paceSpin": {
   "New Zealand": {
    "matches": 10,
+   "pace": {
+    "runs": 854,
+    "balls": 883,
+    "outs": 23,
+    "sr": 96.72,
+    "avg": 37.13
+   },
+   "spin": {
+    "runs": 490,
+    "balls": 498,
+    "outs": 8,
+    "sr": 98.39,
+    "avg": 61.25
+   },
    "unknown": {
-    "runs": 2335,
-    "balls": 2536,
-    "outs": 63,
-    "sr": 92.07,
-    "avg": 37.06
+    "runs": 991,
+    "balls": 1155,
+    "outs": 32,
+    "sr": 85.8,
+    "avg": 30.97
    }
   },
   "Bangladesh": {
    "matches": 10,
+   "pace": {
+    "runs": 632,
+    "balls": 1024,
+    "outs": 27,
+    "sr": 61.72,
+    "avg": 23.41
+   },
+   "spin": {
+    "runs": 524,
+    "balls": 850,
+    "outs": 20,
+    "sr": 61.65,
+    "avg": 26.2
+   },
    "unknown": {
-    "runs": 1753,
-    "balls": 2828,
-    "outs": 76,
-    "sr": 61.99,
-    "avg": 23.07
+    "runs": 597,
+    "balls": 954,
+    "outs": 29,
+    "sr": 62.58,
+    "avg": 20.59
    }
   }
  },
@@ -818,8 +847,21 @@
    "Sultana Khatun"
   ]
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
+   {
+    "id": "e15a0d4f2964",
+    "kind": "type drought",
+    "text": "S Mostary has faced 162 balls of spin in a row without being out to it, scoring 122 in ODIs (data since 2007).",
+    "sample": "219 balls v spin (known types only)",
+    "score": 1.92,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2024-11-30"
+   },
    {
     "id": "fea45d27ab57",
     "kind": "team streak",
@@ -827,7 +869,10 @@
     "sample": "65 matches",
     "score": 1.51,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-04-22"
    },
    {
     "id": "188ae68991ae",
@@ -836,7 +881,22 @@
     "sample": "5 meetings",
     "score": 1.51,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2022-03-07"
+   },
+   {
+    "id": "52221213a5db",
+    "kind": "type drought",
+    "text": "Ritu Moni has faced 131 balls of pace in a row without being out to it, scoring 124 in ODIs (data since 2007).",
+    "sample": "241 balls v pace (known types only)",
+    "score": 1.5,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2024-03-27"
    },
    {
     "id": "bb63cb2c8057",
@@ -845,7 +905,10 @@
     "sample": "5 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2022-03-07"
    },
    {
     "id": "3bdf032c1d9b",
@@ -854,10 +917,13 @@
     "sample": "5 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2022-03-07"
    }
   ],
-  "all_count": 5,
+  "all_count": 9,
   "dropped": []
  }
 }

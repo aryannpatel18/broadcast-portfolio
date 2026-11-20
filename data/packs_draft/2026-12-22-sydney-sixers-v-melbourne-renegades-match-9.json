@@ -2,6 +2,7 @@
  "slug": "2026-12-22-sydney-sixers-v-melbourne-renegades-match-9",
  "published": false,
  "status": "official",
+ "verified": false,
  "fixture": {
   "date": "2026-12-22",
   "end_date": null,
@@ -281,49 +282,49 @@
   "Sydney Sixers": {
    "matches": 10,
    "pace": {
-    "runs": 299,
-    "balls": 263,
-    "outs": 21,
-    "sr": 113.69,
-    "avg": 14.24
+    "runs": 357,
+    "balls": 305,
+    "outs": 23,
+    "sr": 117.05,
+    "avg": 15.52
    },
    "spin": {
-    "runs": 52,
-    "balls": 48,
-    "outs": 2,
-    "sr": 108.33,
-    "avg": 26.0
+    "runs": 85,
+    "balls": 72,
+    "outs": 4,
+    "sr": 118.06,
+    "avg": 21.25
    },
    "unknown": {
-    "runs": 969,
-    "balls": 719,
-    "outs": 36,
-    "sr": 134.77,
-    "avg": 26.92
+    "runs": 878,
+    "balls": 653,
+    "outs": 32,
+    "sr": 134.46,
+    "avg": 27.44
    }
   },
   "Melbourne Renegades": {
    "matches": 10,
    "pace": {
-    "runs": 543,
-    "balls": 397,
-    "outs": 23,
-    "sr": 136.78,
-    "avg": 23.61
+    "runs": 678,
+    "balls": 488,
+    "outs": 29,
+    "sr": 138.93,
+    "avg": 23.38
    },
    "spin": {
-    "runs": 73,
-    "balls": 72,
-    "outs": 3,
-    "sr": 101.39,
-    "avg": 24.33
+    "runs": 174,
+    "balls": 162,
+    "outs": 7,
+    "sr": 107.41,
+    "avg": 24.86
    },
    "unknown": {
-    "runs": 920,
-    "balls": 719,
-    "outs": 44,
-    "sr": 127.96,
-    "avg": 20.91
+    "runs": 684,
+    "balls": 538,
+    "outs": 34,
+    "sr": 127.14,
+    "avg": 20.12
    }
   }
  },
@@ -862,6 +863,7 @@
   "format": null,
   "note": "no official career totals for league matches; no milestones"
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -871,7 +873,10 @@
     "sample": "19 meetings",
     "score": 3.01,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2020-01-02"
    },
    {
     "id": "5d4c3cc4a110",
@@ -880,7 +885,22 @@
     "sample": "597 balls bowled",
     "score": 2.8,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-20"
+   },
+   {
+    "id": "3e99fa4327d8",
+    "kind": "type drought",
+    "text": "J Brown has faced 55 balls of pace in a row without being out to it, scoring 101 in the BBL (data since 2011).",
+    "sample": "229 balls v pace (known types only)",
+    "score": 1.42,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-01"
    },
    {
     "id": "7949534edeeb",
@@ -889,7 +909,10 @@
     "sample": "19 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2012-01-02"
    },
    {
     "id": "e64643a3664e",
@@ -898,10 +921,13 @@
     "sample": "19 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2012-01-02"
    }
   ],
-  "all_count": 5,
+  "all_count": 6,
   "dropped": []
  }
 }

@@ -2,6 +2,7 @@
  "slug": "2027-02-05-sri-lanka-v-england-3rd-t20i",
  "published": false,
  "status": "provisional",
+ "verified": false,
  "fixture": {
   "date": "2027-02-05",
   "end_date": null,
@@ -156,26 +157,136 @@
   "matched": true,
   "matches": 0
  },
- "phases": null,
+ "phases": {
+  "labels": {
+   "powerplay": "Overs 1-6",
+   "middle": "7-15",
+   "death": "16-20"
+  },
+  "teams": {
+   "Sri Lanka": {
+    "batting": {
+     "death": {
+      "rr": 8.22,
+      "wkts": 14,
+      "balls": 205
+     },
+     "middle": {
+      "rr": 6.81,
+      "wkts": 25,
+      "balls": 497
+     },
+     "powerplay": {
+      "rr": 6.95,
+      "wkts": 17,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 7.69,
+      "wkts": 28,
+      "balls": 280
+     },
+     "middle": {
+      "rr": 5.96,
+      "wkts": 19,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 6.95,
+      "wkts": 16,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   },
+   "England": {
+    "batting": {
+     "death": {
+      "rr": 10.52,
+      "wkts": 17,
+      "balls": 260
+     },
+     "middle": {
+      "rr": 8.86,
+      "wkts": 11,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 7.6,
+      "wkts": 18,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 7.95,
+      "wkts": 23,
+      "balls": 283
+     },
+     "middle": {
+      "rr": 7.08,
+      "wkts": 30,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 8.38,
+      "wkts": 16,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   }
+  }
+ },
  "paceSpin": {
   "Sri Lanka": {
    "matches": 10,
+   "pace": {
+    "runs": 132,
+    "balls": 102,
+    "outs": 7,
+    "sr": 129.41,
+    "avg": 18.86
+   },
+   "spin": {
+    "runs": 398,
+    "balls": 395,
+    "outs": 24,
+    "sr": 100.76,
+    "avg": 16.58
+   },
    "unknown": {
-    "runs": 1215,
-    "balls": 1066,
-    "outs": 52,
-    "sr": 113.98,
-    "avg": 23.37
+    "runs": 685,
+    "balls": 569,
+    "outs": 21,
+    "sr": 120.39,
+    "avg": 32.62
    }
   },
   "England": {
    "matches": 10,
+   "pace": {
+    "runs": 385,
+    "balls": 285,
+    "outs": 11,
+    "sr": 135.09,
+    "avg": 35.0
+   },
+   "spin": {
+    "runs": 448,
+    "balls": 315,
+    "outs": 13,
+    "sr": 142.22,
+    "avg": 34.46
+   },
    "unknown": {
-    "runs": 1631,
-    "balls": 1164,
-    "outs": 41,
-    "sr": 140.12,
-    "avg": 39.78
+    "runs": 798,
+    "balls": 564,
+    "outs": 17,
+    "sr": 141.49,
+    "avg": 46.94
    }
   }
  },
@@ -621,6 +732,7 @@
    "LK Bell"
   ]
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -630,7 +742,10 @@
     "sample": "5 tosses",
     "score": 1.51,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-06-20"
    },
    {
     "id": "1c9ca6783ffe",
@@ -639,7 +754,10 @@
     "sample": "9 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2014-03-30"
    },
    {
     "id": "70a69a81b5b3",
@@ -648,7 +766,10 @@
     "sample": "9 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
-    "to_verify": true
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2014-03-30"
    }
   ],
   "all_count": 4,

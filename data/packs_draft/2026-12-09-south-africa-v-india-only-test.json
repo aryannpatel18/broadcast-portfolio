@@ -2,6 +2,7 @@
  "slug": "2026-12-09-south-africa-v-india-only-test",
  "published": false,
  "status": "provisional",
+ "verified": false,
  "fixture": {
   "date": "2026-12-09",
   "end_date": "2026-12-12",
@@ -134,22 +135,50 @@
  "paceSpin": {
   "South Africa": {
    "matches": 4,
+   "pace": {
+    "runs": 103,
+    "balls": 312,
+    "outs": 14,
+    "sr": 33.01,
+    "avg": 7.36
+   },
+   "spin": {
+    "runs": 201,
+    "balls": 641,
+    "outs": 8,
+    "sr": 31.36,
+    "avg": 25.12
+   },
    "unknown": {
-    "runs": 1628,
-    "balls": 3827,
-    "outs": 71,
-    "sr": 42.54,
-    "avg": 22.93
+    "runs": 1324,
+    "balls": 2874,
+    "outs": 49,
+    "sr": 46.07,
+    "avg": 27.02
    }
   },
   "India": {
    "matches": 9,
+   "pace": {
+    "runs": 674,
+    "balls": 1179,
+    "outs": 19,
+    "sr": 57.17,
+    "avg": 35.47
+   },
+   "spin": {
+    "runs": 586,
+    "balls": 1233,
+    "outs": 16,
+    "sr": 47.53,
+    "avg": 36.62
+   },
    "unknown": {
-    "runs": 4337,
-    "balls": 8686,
-    "outs": 127,
-    "sr": 49.93,
-    "avg": 34.15
+    "runs": 3077,
+    "balls": 6274,
+    "outs": 92,
+    "sr": 49.04,
+    "avg": 33.45
    }
   }
  },
@@ -725,6 +754,7 @@
    "N Shree Charani"
   ]
  },
+ "milestonesDropped": [],
  "facts": {
   "top": [],
   "all_count": 0,
