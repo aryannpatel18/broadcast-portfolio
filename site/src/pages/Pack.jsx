@@ -148,6 +148,20 @@ export default function Pack() {
           <span className="text-steel text-lg ml-3">{p.h2h.matches} matches{p.h2h.other ? `, ${p.h2h.other} other` : ""}</span>
         </p>
         <Table cols={[{ k: "date", label: "Date", f: (r) => fmtDate(r.date) }, { k: "venue", label: "Venue" }, { k: "result", label: "Result" }]} rows={p.h2h.last5} />
+        {p.h2h.last_turning && (
+          <div className="mt-4 data-panel cut px-4 py-3 break-inside-avoid">
+            <div className="display text-[11px] opacity-70">Last meeting's turning point{p.h2h.last_turning.date ? ` · ${fmtDate(p.h2h.last_turning.date)}` : ""}</div>
+            {p.h2h.last_turning.none ? (
+              <p className="text-sm opacity-80 mt-1">{p.h2h.last_turning.none}</p>
+            ) : (
+              <p className="mt-1 text-[17px]">
+                Ball {p.h2h.last_turning.ball}, {p.h2h.last_turning.innings === 1 ? "1st" : "2nd"} innings: <b>{p.h2h.last_turning.batter} v {p.h2h.last_turning.bowler}</b>, {p.h2h.last_turning.what}.{" "}
+                {p.h2h.last_turning.battingTeam}'s win chance <span className="num">{p.h2h.last_turning.before}%</span> to <span className="num text-live">{p.h2h.last_turning.after}%</span>{" "}
+                ({p.h2h.last_turning.situation}). {p.h2h.last_turning.result}. <Link className="underline no-print" to="/turning-points">All turning points</Link>
+              </p>
+            )}
+          </div>
+        )}
       </Section>
 
       <Section title="Form" note="Last 5 in this format, newest first">

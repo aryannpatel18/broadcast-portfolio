@@ -43,26 +43,31 @@
   "last5": [
    {
     "date": "2026-01-13",
+    "match_id": 1493271,
     "venue": "Melbourne Cricket Ground",
     "result": "Melbourne Stars won by 6 wickets"
    },
    {
     "date": "2025-12-23",
+    "match_id": 1493247,
     "venue": "Adelaide Oval",
     "result": "Melbourne Stars won by 6 wickets"
    },
    {
     "date": "2024-12-20",
+    "match_id": 1443062,
     "venue": "Adelaide Oval",
     "result": "Adelaide Strikers won by 15 runs"
    },
    {
     "date": "2023-12-31",
+    "match_id": 1386113,
     "venue": "Adelaide Oval",
     "result": "Melbourne Stars won by 7 wickets"
    },
    {
     "date": "2023-01-12",
+    "match_id": 1324661,
     "venue": "Melbourne Cricket Ground",
     "result": "Melbourne Stars won by 9 wickets"
    }

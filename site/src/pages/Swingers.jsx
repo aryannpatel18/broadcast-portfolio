@@ -111,12 +111,12 @@ export default function Swingers() {
       <div className="grid grid-cols-12 gap-x-4 md:gap-x-6 gap-y-8 mt-10">
         <section className="col-span-12 lg:col-span-7">
           <div className="rule2 mb-4" />
-          <div className="display text-sm text-live">The biggest gap · {leadComp.label}{leadComp.view ? ` (${leadComp.view.toLowerCase()})` : ""} · {L.roleKind === "bat" ? "batters" : "bowlers"}</div>
+          <div className="display text-sm text-live">Biggest positive gap · {leadComp.label}{leadComp.view ? ` (${leadComp.view.toLowerCase()})` : ""} · {L.roleKind === "bat" ? "batters" : "bowlers"}</div>
           <h2 className="head text-3xl md:text-5xl mt-2">
             {L.name} is {ord(L.statRank)} on {L.statName} but {ord(L.rank)} of {L.n} on match swing
           </h2>
           <p className="mt-4 text-lg leading-relaxed">
-            {L.name} ({L.team}, mostly {L.role === "opener" ? "an opener" : L.role}) has {L.stat} {L.statName} in {L.matches} matches since {data.since}.
+            {L.name} ({L.team}, {L.roleKind === "bowl" ? `bowls ${L.role} overs` : `mostly ${L.role === "opener" ? "an opener" : L.role}`}) has {L.stat} {L.statName} in {L.matches} matches since {data.since}.
             Compared with other {L.roleKind === "bat" ? `${L.role}s` : "bowlers in the same phases"}, that {L.roleKind === "bat" ? "batting" : "bowling"} moved
             the win chance by <span className="num text-live">{sgn(L.adj)}</span> wins (± {L.adjMargin.toFixed(2)}), beyond the error margin:
             a {better ? "higher" : "lower"} place than the {L.statName} total gives. <Verdict v={L.verdict} />
@@ -194,7 +194,7 @@ export default function Swingers() {
           <h2 className="head text-3xl md:text-4xl">How it works</h2>
           <div className="mt-4 grid gap-3 text-[17px] leading-relaxed">
             <p><b>Win chance.</b> Before every ball: in past matches, when a side was in this spot (score or runs needed, balls left,
-              wickets), how often did it win? A plain count of past results, closer spots counting more. Only matches before that
+              wickets), how often did it win? A plain count of past results, closer spots counting more (late in an innings only very close spots count, since one run can decide it). Only matches before that
               month count, so no match predicts itself. No model is fitted.</p>
             <p><b>Swing.</b> Each ball's swing is the batting side's win chance after it minus before it, so a season's swing is
               measured in wins.</p>

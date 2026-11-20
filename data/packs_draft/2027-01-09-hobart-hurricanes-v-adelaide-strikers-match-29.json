@@ -43,26 +43,31 @@
   "last5": [
    {
     "date": "2026-01-09",
+    "match_id": 1493265,
     "venue": "Bellerive Oval, Hobart",
     "result": "Hobart Hurricanes won by 37 runs"
    },
    {
     "date": "2025-01-05",
+    "match_id": 1443080,
     "venue": "Bellerive Oval, Hobart",
     "result": "Hobart Hurricanes won by 5 wickets"
    },
    {
     "date": "2024-12-27",
+    "match_id": 1443069,
     "venue": "Adelaide Oval",
     "result": "Hobart Hurricanes won by 11 runs"
    },
    {
     "date": "2024-01-11",
+    "match_id": 1386126,
     "venue": "Bellerive Oval, Hobart",
     "result": "Adelaide Strikers won by 8 wickets"
    },
    {
     "date": "2024-01-09",
+    "match_id": 1386124,
     "venue": "Adelaide Oval",
     "result": "Adelaide Strikers won by 5 wickets"
    }

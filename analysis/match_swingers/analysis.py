@@ -95,6 +95,7 @@ WKT_WEIGHT = {0: 1.0, 1: 0.5, 2: 0.15}                        # wickets: same = 
 
 
 RMAX = 400
+SMALL_N = 3   # fewest past matches accepted (unwidened) before a state is called thin
 
 
 def _shift(a, k, axis):
@@ -111,47 +112,107 @@ def _shift(a, k, axis):
     return out
 
 
-def _smooth(a, power=1, wide=1):
-    """Spread each count to nearby states: runs (bell curve), balls left (straight line), wickets (WKT_WEIGHT).
-    power=2 squares the weights (for the effective sample size)."""
-    band, span = RUN_BAND * wide, BALL_SPAN * wide
-    kr = [(d, np.exp(-0.5 * (d / band) ** 2) ** power) for d in range(-int(3 * band), int(3 * band) + 1)]
-    kb = [(d, (1 - abs(d) / (span + 1)) ** power) for d in range(-span, span + 1)]
+def _bands(wide=1):
+    """Spread per innings and balls-left value b, as arrays [innings 1, innings 2] x 121.
+    Chase (2nd innings): the runs window narrows at the end, where one run decides the match: RUN_BAND (5) until 15
+    balls left, 2 runs at 6 balls, 1 in the last 3; balls-left span up to 3 either side, exact in the last 3 balls.
+    Batting first: one run late on changes little, so RUN_BAND and BALL_SPAN throughout.
+    wide multiplies the balls-left span only (never the runs window)."""
+    b = np.arange(121)
+    band = np.vstack([np.full(121, float(RUN_BAND)), np.clip(b / 3, 1, RUN_BAND)])
+    span = np.vstack([np.full(121, BALL_SPAN), np.minimum(BALL_SPAN, b // 4)]) * wide
+    return band, span
+
+
+def _smooth(a, power=1, wide=1, any_wkts=False):
+    """Spread each count to nearby states (closer = counts more); power=2 squares the weights (effective sample size)."""
+    band, span = _bands(wide)
+    # runs axis: a different bell curve for each innings and balls-left value
+    out = np.zeros_like(a)
+    for i in range(a.shape[0]):
+        for bw in np.unique(band[i]):
+            rows = band[i] == bw
+            ker = [(d, np.exp(-0.5 * (d / bw) ** 2) ** power) for d in range(-int(3 * bw), int(3 * bw) + 1)]
+            sub = a[i, rows]
+            out[i, rows] = sum(wt * _shift(sub, d, 2) for d, wt in ker)
+    a = out
+    # balls-left axis: target b takes from b+d with weight (1 - |d|/(span+1)) for |d| <= span
+    out = np.zeros_like(a)
+    for d in range(-int(span.max()), int(span.max()) + 1):
+        wgt = np.where(np.abs(d) <= span, (1 - np.abs(d) / (span + 1)) ** power, 0.0)
+        out += _shift(a, d, 1) * wgt[:, :, None, None]
+    a = out
+    if any_wkts:   # every wickets value counts the same (fallback for late states)
+        tot = a.sum(axis=2, keepdims=True)
+        return np.repeat(tot, a.shape[2], axis=2)
     kw = [(d, WKT_WEIGHT[abs(d)] ** power) for d in (-2, -1, 0, 1, 2)]
-    for axis, ker in ((3, kr), (1, kb), (2, kw)):
-        a = sum(wt * _shift(a, d, axis) for d, wt in ker)
-    return a
+    return sum(wt * _shift(a, d, 2) for d, wt in kw)
+
+
+def _pav(y, w, increasing):
+    """Weighted pool-adjacent-violators: the closest monotone sequence to y (weights w)."""
+    if not increasing:
+        return -_pav(-y, w, True)
+    vals, wts, cnt = [], [], []
+    for yi, wi in zip(y, w):
+        vals.append(yi); wts.append(wi); cnt.append(1)
+        while len(vals) > 1 and vals[-2] > vals[-1]:
+            v2, w2, c2 = vals.pop(), wts.pop(), cnt.pop()
+            tw = wts[-1] + w2
+            vals[-1] = (vals[-1] * wts[-1] + v2 * w2) / tw
+            wts[-1] = tw
+            cnt[-1] += c2
+    return np.repeat(vals, cnt)
+
+
+def _ratio(S, SW, S2):
+    with np.errstate(invalid="ignore", divide="ignore"):
+        return np.where(S > 0, SW / S, np.nan), np.where(S2 > 0, S ** 2 / S2, 0.0)
 
 
 def lookup(hist, q, window_years, min_n):
-    """Win chance for each state in q (inn, b, r, w, day) from past matches, as month-by-month tables:
-    every match played before the 1st of the scored match's month (and within window_years) is counted into a grid of
-    states, each count spread to nearby states (closer = counts more), and the batting side's win share read off.
-    n = effective number of past matches behind the figure; k = -1 marks a thin state (n < min_n)."""
+    """Win chance for each state in q (inn, b, r, w, day) from past matches, as month-by-month tables.
+    Every match played before the 1st of the scored match's month (and within window_years) is counted into a grid of
+    states; each count is spread to nearby states (closer = counts more) and the batting side's win share read off.
+    Rare states fall back, in order, to: the same spread with as few as SMALL_N past matches; any number of wickets;
+    a 3x wider balls-left span; any close past match at all. The runs window is never widened.
+    Then one plain rule is enforced on every row of the table (same innings, balls left, wickets): a chasing side needing
+    fewer runs never has a lower chance, and a side batting first with more runs never has a lower chance. Where noisy
+    thin cells break that rule they are pooled with their neighbours, weighted by the past matches behind each cell.
+    n = effective number of past matches behind the figure; k = -1 marks a state with no close past match."""
     win = window_years * 365.25
     q = q.copy()
     q["month"] = pd.to_datetime(q.day, unit="D").dt.to_period("M").dt.start_time.values.astype("datetime64[D]").astype(np.int64)
     out = []
     hi, hb, hw, hr = hist.inn.to_numpy(int) - 1, hist.b.to_numpy(int), hist.w.to_numpy(int), np.clip(hist.r.to_numpy(int), 0, RMAX)
+    dead = np.zeros((2, 121, 11, RMAX + 1), bool)
+    dead[1] = (np.arange(RMAX + 1)[None, None, :] > 6 * np.arange(121)[:, None, None])
     for month, g in q.groupby("month"):
         sel = (hist.day.to_numpy() < month) & (hist.day.to_numpy() >= month - win)
         N = np.zeros((2, 121, 11, RMAX + 1))
         W = np.zeros_like(N)
         np.add.at(N, (hi[sel], hb[sel], hw[sel], hr[sel]), 1.0)
         np.add.at(W, (hi[sel], hb[sel], hw[sel], hr[sel]), hist.won.to_numpy()[sel])
+        P, n = _ratio(_smooth(N, 1, 1), _smooth(W, 1, 1), _smooth(N, 2, 1))
+        how = np.where(n >= min_n, 1, np.where(n >= SMALL_N, 2, 0))
+        for kw_any, wide, tag in ((True, 1, 3), (True, 3, 5)):
+            P3, n3 = _ratio(_smooth(N, 1, wide, kw_any), _smooth(W, 1, wide, kw_any), _smooth(N, 2, wide, kw_any))
+            use = (how == 0) & (n3 >= SMALL_N)
+            P, n, how = np.where(use, P3, P), np.where(use, n3, n), np.where(use, tag, how)
+        S6, SW6 = _smooth(N, 1, 3, True), _smooth(W, 1, 3, True)
+        use = (how == 0) & (S6 > 0)
+        P, n, how = np.where(use, SW6 / np.where(S6 > 0, S6, 1), P), np.where(use, 0.5, n), np.where(use, 6, how)
+        P, n, how = np.where(dead, 0.0, P), np.where(dead, float(min_n), n), np.where(dead, 4, how)
+        # monotone in runs for every row the queries use
         ii, bb, ww, rr = g.inn.to_numpy(int) - 1, g.b.to_numpy(int), g.w.to_numpy(int), np.clip(g.r.to_numpy(int), 0, RMAX)
-        best = None
-        for wide in (1, 3):   # rare states: spread three times wider before calling them thin
-            S, SW, S2 = _smooth(N, 1, wide), _smooth(W, 1, wide), _smooth(N, 2, wide)
-            s, swn, s2 = S[ii, bb, ww, rr], SW[ii, bb, ww, rr], S2[ii, bb, ww, rr]
-            p = np.where(s > 0, swn / np.where(s > 0, s, 1), np.nan)
-            n = np.where(s2 > 0, s ** 2 / np.where(s2 > 0, s2, 1), 0)
-            if best is None:
-                best = [p, n, np.ones(len(g))]
-            else:
-                use = (best[1] < min_n) & (n > best[1])
-                best = [np.where(use, p, best[0]), np.where(use, n, best[1]), np.where(use, wide, best[2])]
-        out.append(g.assign(p=best[0], n=best[1], k=np.where(best[1] >= min_n, 0, -1), ww=best[2]))
+        for i, b, w in set(zip(ii, bb, ww)):
+            row, wt = P[i, b, w], n[i, b, w]
+            ok = ~np.isnan(row) & (wt > 0)
+            if ok.sum() > 1:
+                row = row.copy()
+                row[ok] = _pav(row[ok], wt[ok], increasing=(i == 0))
+                P[i, b, w] = row
+        out.append(g.assign(p=P[ii, bb, ww, rr], n=n[ii, bb, ww, rr], k=np.where(how[ii, bb, ww, rr] > 0, 0, -1), ww=how[ii, bb, ww, rr]))
     return pd.concat(out).drop(columns="month")
 
 
@@ -213,7 +274,7 @@ def evaluate(x, hist, window_years, min_n):
 
 # --------------------------------------------------------------------------- main
 summary = {"method": {"MIN_N": MIN_N, "WINDOW_YEARS": WINDOW_YEARS, "SCORE_FROM": SCORE_FROM}, "comps": {}}
-all_player_rows, all_tp, all_cal = [], [], []
+all_player_rows, all_tp, all_cal, all_wl = [], [], [], []
 ONLY = sys.argv[1:]
 import os  # noqa: E402  (experiment overrides: SW_WINDOW years, SW_HIST comma list, SW_MIN)
 for c in COMPS.values():
@@ -284,6 +345,12 @@ for comp, cfg in COMPS.items():
               "byes_legbyes_penalty_wins": round(float(good.s_nobody.sum()), 2),
               "per_match_not_credited_wickets": round(float(good.s_nonbowler_w.abs().groupby(good.match_id).sum().mean()), 3)}
     all_player_rows.append(cr)
+    # win-chance line per match (for Turning Point): the side batting first's chance after every ball
+    wl = good[["match_id", "innings", "ball", "over", "batting_team", "p0", "pA"]].copy()
+    wl["p_bat1"] = np.where(wl.innings == 1, wl.pA, 1 - wl.pA)
+    wl["p_bat1_before"] = np.where(wl.innings == 1, wl.p0, 1 - wl.p0)
+    wl["comp"] = comp
+    all_wl.append(wl[["comp", "match_id", "innings", "ball", "over", "p_bat1_before", "p_bat1"]])
     # biggest single-ball swings per match
     tp = good.assign(abs_swing=good.swing.abs()).sort_values("abs_swing", ascending=False).groupby("match_id").head(3)
     tp = tp[["match_id", "date", "innings", "ball", "batting_team", "bowling_team", "batter", "bowler", "batter_runs",
@@ -298,6 +365,10 @@ for comp, cfg in COMPS.items():
         "brier": round(brier, 4), "brier_coin_flip": round(base, 4),
         # noise check: a dot ball (legal, no run, no wicket) should never raise the batting side's chance
         "dots_raising_chance_pct": round(100 * float((good.loc[good.is_legal & (good.total_runs == 0) & ~good.is_wicket, "swing"] > 0.005).mean()), 1),
+        # edge-case check: biggest single-ball swings by innings (a 1st-innings ball rarely moves a match 30+ points)
+        "max_abs_swing_1st_inns": round(float(good.loc[good.innings == 1, "swing"].abs().max()), 3),
+        "p99_abs_swing_1st_inns": round(float(good.loc[good.innings == 1, "swing"].abs().quantile(.99)), 3),
+        "p99_abs_swing_2nd_inns": round(float(good.loc[good.innings == 2, "swing"].abs().quantile(.99)), 3),
         "median_abs_swing_six": round(float(good.loc[good.is_six, "swing"].abs().median()), 3),
         "p95_abs_swing_six_1st_inns": round(float(good.loc[good.is_six & (good.innings == 1), "swing"].abs().quantile(.95)), 3),
         "median_past_matches_per_lookup": float(x.n_before.median()),
@@ -306,6 +377,7 @@ for comp, cfg in COMPS.items():
 
 pd.concat(all_cal).to_csv(OUT / "calibration.csv", index=False)
 pd.concat(all_tp).to_csv(OUT / "turning_points.csv", index=False)
+pd.concat(all_wl).to_parquet(OUT / "winlines.parquet")
 cr = pd.concat(all_player_rows)
 cr.to_parquet(OUT / "credits.parquet")
 

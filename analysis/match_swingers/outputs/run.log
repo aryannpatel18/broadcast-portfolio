@@ -9,21 +9,80 @@ F:\broadcast-portfolio\data\.venv\Lib\site-packages\pandas\core\base.py:739: Run
 F:\broadcast-portfolio\data\.venv\Lib\site-packages\pandas\core\base.py:739: RuntimeWarning: invalid value encountered in cast
   result = np.asarray(values, dtype=dtype)
 > Men's T20Is
-    433,259 unique states looked up in 234s
-    {'label': "Men's T20Is", 'history': ['t20i_m'], 'team_bucket': {'not_credited_wickets_wins': -60.15, 'not_credited_wickets_n': 1855, 'byes_legbyes_penalty_wins': 83.11, 'per_match_not_credited_wickets': 0.035}, 'history_matches': 3340, 'scored_matches': 1868, 'left_out_thin': 16, 'matches_in_tables': 1852, 'balls': 423993, 'brier': 0.1576, 'brier_coin_flip': 0.2471, 'dots_raising_chance_pct': 1.5, 'median_abs_swing_six': 0.038, 'p95_abs_swing_six_1st_inns': 0.073, 'median_past_matches_per_lookup': 923.985054095199, 'seconds': 242}
+    433,259 unique states looked up in 201s
+    {'label': "Men's T20Is", 'history': ['t20i_m'], 'team_bucket': {'not_credited_wickets_wins': -58.77, 'not_credited_wickets_n': 1866, 'byes_legbyes_penalty_wins': 84.13, 'per_match_not_credited_wickets': 0.034}, 'history_matches': 3340, 'scored_matches': 1868, 'left_out_thin': 5, 'matches_in_tables': 1863, 'balls': 426492, 'brier': 0.1569, 'brier_coin_flip': 0.2471, 'dots_raising_chance_pct': 0.9, 'max_abs_swing_1st_inns': 0.304, 'p99_abs_swing_1st_inns': 0.064, 'p99_abs_swing_2nd_inns': 0.123, 'median_abs_swing_six': 0.037, 'p95_abs_swing_six_1st_inns': 0.072, 'median_past_matches_per_lookup': 918.7190974121721, 'seconds': 208}
 > IPL
-    69,057 unique states looked up in 59s
-    {'label': 'IPL', 'history': ['ipl'], 'team_bucket': {'not_credited_wickets_wins': -5.57, 'not_credited_wickets_n': 179, 'byes_legbyes_penalty_wins': 12.78, 'per_match_not_credited_wickets': 0.032}, 'history_matches': 1201, 'scored_matches': 281, 'left_out_thin': 13, 'matches_in_tables': 268, 'balls': 64855, 'brier': 0.1891, 'brier_coin_flip': 0.2481, 'dots_raising_chance_pct': 10.4, 'median_abs_swing_six': 0.043, 'p95_abs_swing_six_1st_inns': 0.113, 'median_past_matches_per_lookup': 167.58084662678067, 'seconds': 61}
+    69,057 unique states looked up in 55s
+    {'label': 'IPL', 'history': ['ipl'], 'team_bucket': {'not_credited_wickets_wins': -5.34, 'not_credited_wickets_n': 185, 'byes_legbyes_penalty_wins': 13.32, 'per_match_not_credited_wickets': 0.027}, 'history_matches': 1201, 'scored_matches': 281, 'left_out_thin': 4, 'matches_in_tables': 277, 'balls': 66875, 'brier': 0.1871, 'brier_coin_flip': 0.2481, 'dots_raising_chance_pct': 6.8, 'max_abs_swing_1st_inns': 0.307, 'p99_abs_swing_1st_inns': 0.099, 'p99_abs_swing_2nd_inns': 0.145, 'median_abs_swing_six': 0.03, 'p95_abs_swing_six_1st_inns': 0.104, 'median_past_matches_per_lookup': 158.89969952718786, 'seconds': 56}
 > WPL
     20,988 unique states looked up in 30s
-    {'label': 'WPL', 'history': ['wpl', 'wbbl'], 'team_bucket': {'not_credited_wickets_wins': -2.15, 'not_credited_wickets_n': 78, 'byes_legbyes_penalty_wins': 3.34, 'per_match_not_credited_wickets': 0.037}, 'history_matches': 559, 'scored_matches': 88, 'left_out_thin': 2, 'matches_in_tables': 86, 'balls': 20178, 'brier': 0.1875, 'brier_coin_flip': 0.2469, 'dots_raising_chance_pct': 7.1, 'median_abs_swing_six': 0.038, 'p95_abs_swing_six_1st_inns': 0.108, 'median_past_matches_per_lookup': 214.63058449498413, 'seconds': 31}
+    {'label': 'WPL', 'history': ['wpl', 'wbbl'], 'team_bucket': {'not_credited_wickets_wins': -2.15, 'not_credited_wickets_n': 78, 'byes_legbyes_penalty_wins': 3.36, 'per_match_not_credited_wickets': 0.036}, 'history_matches': 559, 'scored_matches': 88, 'left_out_thin': 2, 'matches_in_tables': 86, 'balls': 20178, 'brier': 0.1874, 'brier_coin_flip': 0.2469, 'dots_raising_chance_pct': 5.0, 'max_abs_swing_1st_inns': 0.311, 'p99_abs_swing_1st_inns': 0.108, 'p99_abs_swing_2nd_inns': 0.136, 'median_abs_swing_six': 0.032, 'p95_abs_swing_six_1st_inns': 0.102, 'median_past_matches_per_lookup': 206.33649379295557, 'seconds': 30}
 > Women's T20Is
-    313,316 unique states looked up in 208s
-    {'label': "Women's T20Is", 'history': ['t20i_w'], 'team_bucket': {'not_credited_wickets_wins': -80.36, 'not_credited_wickets_n': 2283, 'byes_legbyes_penalty_wins': 57.61, 'per_match_not_credited_wickets': 0.065}, 'history_matches': 2033, 'scored_matches': 1317, 'left_out_thin': 13, 'matches_in_tables': 1304, 'balls': 306425, 'brier': 0.1553, 'brier_coin_flip': 0.2487, 'dots_raising_chance_pct': 2.4, 'median_abs_swing_six': 0.044, 'p95_abs_swing_six_1st_inns': 0.096, 'median_past_matches_per_lookup': 521.2244965220432, 'seconds': 213}
+    313,316 unique states looked up in 203s
+    {'label': "Women's T20Is", 'history': ['t20i_w'], 'team_bucket': {'not_credited_wickets_wins': -77.64, 'not_credited_wickets_n': 2306, 'byes_legbyes_penalty_wins': 57.76, 'per_match_not_credited_wickets': 0.063}, 'history_matches': 2033, 'scored_matches': 1317, 'left_out_thin': 1, 'matches_in_tables': 1316, 'balls': 309150, 'brier': 0.1545, 'brier_coin_flip': 0.2487, 'dots_raising_chance_pct': 1.7, 'max_abs_swing_1st_inns': 0.752, 'p99_abs_swing_1st_inns': 0.074, 'p99_abs_swing_2nd_inns': 0.108, 'median_abs_swing_six': 0.042, 'p95_abs_swing_six_1st_inns': 0.095, 'median_past_matches_per_lookup': 519.388224774489, 'seconds': 207}
 > Men's T20Is between full members
-    73,482 unique states looked up in 187s
-    {'label': "Men's T20Is between full members", 'history': ['t20i_m'], 'team_bucket': {'not_credited_wickets_wins': -6.85, 'not_credited_wickets_n': 208, 'byes_legbyes_penalty_wins': 12.53, 'per_match_not_credited_wickets': 0.031}, 'history_matches': 1036, 'scored_matches': 305, 'left_out_thin': 6, 'matches_in_tables': 299, 'balls': 70802, 'brier': 0.1789, 'brier_coin_flip': 0.2473, 'dots_raising_chance_pct': 7.7, 'median_abs_swing_six': 0.035, 'p95_abs_swing_six_1st_inns': 0.1, 'median_past_matches_per_lookup': 267.71925573064476, 'seconds': 188}
+    73,482 unique states looked up in 178s
+    {'label': "Men's T20Is between full members", 'history': ['t20i_m'], 'team_bucket': {'not_credited_wickets_wins': -6.41, 'not_credited_wickets_n': 209, 'byes_legbyes_penalty_wins': 12.96, 'per_match_not_credited_wickets': 0.026}, 'history_matches': 1036, 'scored_matches': 305, 'left_out_thin': 2, 'matches_in_tables': 303, 'balls': 71532, 'brier': 0.1755, 'brier_coin_flip': 0.2474, 'dots_raising_chance_pct': 5.7, 'max_abs_swing_1st_inns': 0.323, 'p99_abs_swing_1st_inns': 0.085, 'p99_abs_swing_2nd_inns': 0.137, 'median_abs_swing_six': 0.026, 'p95_abs_swing_six_1st_inns': 0.089, 'median_past_matches_per_lookup': 262.0251983421206, 'seconds': 179}
 > Women's T20Is between full members
-    65,081 unique states looked up in 157s
-    {'label': "Women's T20Is between full members", 'history': ['t20i_w'], 'team_bucket': {'not_credited_wickets_wins': -10.33, 'not_credited_wickets_n': 313, 'byes_legbyes_penalty_wins': 13.58, 'per_match_not_credited_wickets': 0.044}, 'history_matches': 651, 'scored_matches': 271, 'left_out_thin': 4, 'matches_in_tables': 267, 'balls': 62974, 'brier': 0.1584, 'brier_coin_flip': 0.249, 'dots_raising_chance_pct': 4.4, 'median_abs_swing_six': 0.05, 'p95_abs_swing_six_1st_inns': 0.12, 'median_past_matches_per_lookup': 199.48708530558142, 'seconds': 158}
+    65,081 unique states looked up in 162s
+    {'label': "Women's T20Is between full members", 'history': ['t20i_w'], 'team_bucket': {'not_credited_wickets_wins': -9.83, 'not_credited_wickets_n': 319, 'byes_legbyes_penalty_wins': 13.83, 'per_match_not_credited_wickets': 0.042}, 'history_matches': 651, 'scored_matches': 271, 'left_out_thin': 1, 'matches_in_tables': 270, 'balls': 63665, 'brier': 0.1578, 'brier_coin_flip': 0.249, 'dots_raising_chance_pct': 2.7, 'max_abs_swing_1st_inns': 0.241, 'p99_abs_swing_1st_inns': 0.093, 'p99_abs_swing_2nd_inns': 0.123, 'median_abs_swing_six': 0.045, 'p95_abs_swing_six_1st_inns': 0.116, 'median_past_matches_per_lookup': 193.70855702922827, 'seconds': 163}
+done
+4113 player rows; 433 change verdict after role adjustment
+comp         period   role
+ipl          2023-26  bat      14
+                      bowl     11
+             2026     bat       7
+                      bowl      3
+t20i_m       2023-26  bat     117
+                      bowl      9
+             2026     bat      38
+                      bowl      5
+t20i_m_full  2023-26  bat      17
+                      bowl      5
+             2026     bat      10
+                      bowl      5
+t20i_w       2023-26  bat      81
+                      bowl      9
+             2026     bat      23
+                      bowl     15
+t20i_w_full  2023-26  bat      19
+                      bowl     11
+             2026     bat       8
+                      bowl      2
+wpl          2023-26  bat       8
+                      bowl      5
+             2026     bat       5
+                      bowl      6
+dtype: int64
+ok
+findings.md written
+> export_meta.py
+  meta.json (data through 2026-11-02), sampleMatch.json (India tour of New Zealand)
+> export_live.py
+  live.json (38 overs)
+> export_graphics.py
+  graphics.json (15 graphics)
+    matchup-men | MJ Santner v SV Samson: 4 dismissals in 43 balls in all T20 in the data (30 balls in T20Is).
+    matchup-wpl | M Kapp v S Mandhana: 5 dismissals in 142 balls in all T20 in the data (44 balls in T20Is).
+    form-strip | GD Phillips, last 10 T20I innings: 480 runs off 274 balls (SR 175.18).
+    phases | Run rate by phase, last 10 T20Is: India v Sri Lanka.
+    venue-t20i | Seddon Park T20Is: batting first has won 8 of 14 results.
+    venue-test | Vidarbha Cricket Association Stadium Tests: side batting first 3 won, 3 lost, 1 drawn.
+    h2h | India v Sri Lanka ODIs since 2003: India 59, Sri Lanka 25, 6 other (90).
+    chase-meter | Teams in this spot have won 51 of 70 chases (73%).
+    worm-manhattan | India 191/8, New Zealand 195/3 in 18 overs.
+    did-you-know | RA Jadeja has dismissed PJ Cummins 9 times in Tests (data since 2001), in 197 balls.
+    series-leaders | Series leaders after game 4: GD Phillips 276 runs (SR 189.04), MJ Santner 9 wickets (econ 6.73).
+    milestone-watch | M Labuschagne needs 8 for 5,000 Test runs
+    video-pitch-map | Graphic from tagged video: coming.
+    video-beehive | Graphic from tagged video: coming.
+    video-wagon-wheel | Graphic from tagged video: coming.
+> export_home.py
+home.json: lead {'slug': '2026-12-22-india-v-sri-lanka-1st-t20i', 'fact_id': 'fe38d71fce0d', 'is_next': False, 'next_slug': '2026-12-13-india-v-sri-lanka-1st-odi'}
+> export_swingers.py
+  swingers.json: 6 views; lead Washington Sundar (Men's T20Is), gap 43
+> export_turning.py
+  turning.json: 936 matches; 2026 lead: [('DA Miller', -61.2), ('DA Miller', 54.9), ('MD Choudhary', 53.5)]
+> export_display.py
+display names applied to 9 files (0 already done or missing)
 done

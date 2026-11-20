@@ -43,26 +43,31 @@
   "last5": [
    {
     "date": "2026-01-04",
+    "match_id": 1494265,
     "venue": "Newlands, Cape Town",
     "result": "Paarl Royals won by 7 wickets"
    },
    {
     "date": "2026-01-02",
+    "match_id": 1494262,
     "venue": "Boland Park, Paarl",
-    "result": "Paarl Royals won by 1 runs"
+    "result": "Paarl Royals won by 1 run"
    },
    {
     "date": "2025-02-04",
+    "match_id": 1449664,
     "venue": "St George's Park, Gqeberha",
     "result": "MI Cape Town won by 39 runs"
    },
    {
     "date": "2025-01-15",
+    "match_id": 1449642,
     "venue": "Boland Park, Paarl",
     "result": "Paarl Royals won by 6 wickets"
    },
    {
     "date": "2025-01-13",
+    "match_id": 1449639,
     "venue": "Newlands, Cape Town",
     "result": "MI Cape Town won by 33 runs"
    }

@@ -43,26 +43,31 @@
   "last5": [
    {
     "date": "2026-01-06",
+    "match_id": 1493262,
     "venue": "Adelaide Oval",
     "result": "Adelaide Strikers won by 6 runs"
    },
    {
     "date": "2024-12-17",
+    "match_id": 1443059,
     "venue": "Manuka Oval, Canberra",
     "result": "Sydney Thunder won by 2 wickets"
    },
    {
     "date": "2024-01-14",
+    "match_id": 1386130,
     "venue": "Manuka Oval, Canberra",
     "result": "Adelaide Strikers won by 9 wickets"
    },
    {
     "date": "2023-12-19",
+    "match_id": 1386101,
     "venue": "Adelaide Oval",
     "result": "Adelaide Strikers won by 6 wickets"
    },
    {
     "date": "2022-12-20",
+    "match_id": 1324632,
     "venue": "Adelaide Oval",
     "result": "Adelaide Strikers won by 6 wickets"
    }

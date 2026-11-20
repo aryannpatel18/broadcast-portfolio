@@ -153,9 +153,11 @@ def result_text(r):
         if pd.notna(r.winner_innings):
             return f"{r.winner} won by an innings and {int(r.winner_runs)} runs" if pd.notna(r.winner_runs) else f"{r.winner} won by an innings"
         if pd.notna(r.winner_runs):
-            return f"{r.winner} won by {int(r.winner_runs)} runs"
+            n = int(r.winner_runs)
+            return f"{r.winner} won by {n} run{'s' if n != 1 else ''}"
         if pd.notna(r.winner_wickets):
-            return f"{r.winner} won by {int(r.winner_wickets)} wickets"
+            n = int(r.winner_wickets)
+            return f"{r.winner} won by {n} wicket{'s' if n != 1 else ''}"
         return f"{r.winner} won"
     return {"draw": "Match drawn", "tie": "Match tied", "no result": "No result"}.get(r.outcome, r.outcome)
 

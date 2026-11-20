@@ -17,3 +17,4 @@ site/dist/
 
 # Match swingers: per-ball credits (26 MB, rebuilt by analysis.py)
 analysis/match_swingers/outputs/credits.parquet
+analysis/match_swingers/outputs/winlines.parquet

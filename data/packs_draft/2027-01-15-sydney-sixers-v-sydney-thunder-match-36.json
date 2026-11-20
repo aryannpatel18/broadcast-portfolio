@@ -43,26 +43,31 @@
   "last5": [
    {
     "date": "2026-01-16",
+    "match_id": 1493274,
     "venue": "Sydney Cricket Ground",
     "result": "Sydney Sixers won by 5 wickets"
    },
    {
     "date": "2025-12-20",
+    "match_id": 1493244,
     "venue": "ENGIE Stadium, Sydney",
     "result": "Sydney Sixers won by 47 runs"
    },
    {
     "date": "2025-01-24",
+    "match_id": 1443099,
     "venue": "Sydney Cricket Ground",
     "result": "Sydney Thunder won by 4 wickets"
    },
    {
     "date": "2025-01-17",
+    "match_id": 1443093,
     "venue": "Sydney Cricket Ground",
     "result": "No result"
    },
    {
     "date": "2024-12-21",
+    "match_id": 1443064,
     "venue": "ENGIE Stadium, Sydney",
     "result": "Sydney Sixers won by 5 wickets"
    }

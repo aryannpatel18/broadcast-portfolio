@@ -38,6 +38,7 @@ r = roles.merge(rw, on=["pid", "comp", "period"], how="left")
 r["name"] = r.pid.map(names).fillna(r.pid)
 r["stat"] = r.apply(lambda x: x.runs if x.role == "bat" else x.wickets, axis=1)
 out = []
+allrows = []   # every qualifying row, for the lead story
 for c in COMPS:
     s = summ["comps"][c["key"]]
     entry = {**c, "matches": s["matches_in_tables"], "scored": s["scored_matches"], "leftOut": s["left_out_thin"],
@@ -60,23 +61,22 @@ for c in COMPS:
                      "perMatch": round(x.adj / x.matches, 3), "verdict": x.adj_verdict, "rawVerdict": x.verdict,
                      "stat": None if pd.isna(x.stat) else int(x.stat), "statRank": None if pd.isna(x.stat_rank) else int(x.stat_rank),
                      "rank": int(x.adj_rank)} for x in t.itertuples()]
+            allrows += [{**x, "comp": c["key"], "compLabel": c["label"], "view": c.get("view"), "roleKind": role, "n": len(rows), "period": per}
+                        for x in rows]
             entry["tables"][per][role] = {"n": len(rows), "min": int(t.min_matches.iloc[0]), "best": rows[:10], "worst": rows[-10:][::-1],
                                           "changes": sum(1 for x in rows if x["verdict"] != x["rawVerdict"]),
                                           "clear": sum(1 for x in rows if x["verdict"] != "within margin")}
     out.append(entry)
 
-# Lead story: biggest gap between role-adjusted swing rank and runs/wickets rank, clear verdicts only, 2023-26,
-# default views (full-member T20Is, IPL, WPL).
-cands = []
-for c in out:
-    if c.get("hidden"):
-        continue
-    for role, tb in c["tables"].get("2023-26", {}).items():
-        for x in tb["best"] + tb["worst"]:
-            if x["verdict"] != "within margin" and x["statRank"]:
-                cands.append({**x, "comp": c["key"], "compLabel": c["label"], "roleKind": role, "n": tb["n"],
-                              "gap": abs(x["statRank"] - x["rank"])})
-lead = max(cands, key=lambda x: (x["gap"], abs(x["adj"])))
+# Lead story (Aryan, 21 Nov 2026): the biggest POSITIVE gap: role-adjusted swing rank ABOVE the runs/wickets rank,
+# "clearly positive" only, 2023-26, from the IPL, the WPL, or full-member T20Is with India playing (India players).
+# Negative verdicts stay in the tables, never as the headline.
+cands = [x for x in allrows
+         if x["period"] == "2023-26" and x["verdict"] == "clearly positive" and x["statRank"] and x["rank"] < x["statRank"]
+         and (x["comp"] in ("ipl", "wpl") or (x["comp"] in ("t20i_m_full", "t20i_w_full") and x["team"] == "India"))]
+for x in cands:
+    x["gap"] = x["statRank"] - x["rank"]
+lead = max(cands, key=lambda x: (x["gap"], x["adj"]))
 lead["statName"] = "runs" if lead["roleKind"] == "bat" else "wickets"
 data_through = f"{M.date.max():%Y-%m-%d}"
 (SITE / "src" / "data" / "swingers.json").write_text(json.dumps(

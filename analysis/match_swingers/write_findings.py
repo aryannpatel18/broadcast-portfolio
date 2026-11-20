@@ -98,8 +98,20 @@ Analysis only: no page yet. Code: `analysis.py` (win chance, swing, credit), `re
 - **Only matches played before the month of the match being scored count**, and only the last {s['method']['WINDOW_YEARS']:g}
   years of them (IPL: 3 years, see below). No match ever looks itself up.
 - "Similar" is spelled out, not learned: a past state with the same wickets and balls left counts fully; one run, ball or
-  wicket away counts a little less (runs on a bell curve 5 runs wide, balls left up to 3 either side, a wicket apart counts
-  half, two apart 15%). Rare states (e.g. 250-plus IPL totals) use a three-times-wider spread before being called thin.
+  wicket away counts a little less (runs on a bell curve 5 runs wide, **narrowing late in the chase or innings as balls
+  balls**, because late on one run decides the match; balls left up to 3 either side, none in the last 10 balls; a wicket
+  apart counts half, two apart 15%).
+- Rare states: first accept as few as 3 close past matches; then count any number of wickets (late on, runs and balls
+  matter far more); then a 3x wider balls-left span; then any close past match at all. **The runs window is never
+  widened.** A chase that cannot be won
+  with a six off every remaining ball is 0%. Only states with no close past match are "thin" (their match is left out).
+- **One rule on every row of the table:** a chasing side needing fewer runs never has a lower chance (same balls left
+  and wickets), and a side batting first with more runs never has a lower chance. Thin, noisy cells that break it are
+  pooled with their neighbours, weighted by the past matches behind each cell (pool-adjacent-violators).
+- **Correction (21 Nov 2026):** the first versions widened the runs (and then balls) window for rare states, and used a
+  5-run window to the last ball. Near the end of a chase that mixed "needing 1" with "needing 30-40" (a near-certain
+  win showed as about 40%) and "needing 41 off 8" with easier chases (54%). Last-over swings and Turning Point picks were
+  inflated; everything here is from the corrected run.
 - Ties count as half a win (a super over is a coin flip); no-results, D/L and reduced-overs matches are left out.
 - No model is fitted: it is a weighted count of past results, with the number of past matches behind every figure kept
   (median per look-up: {', '.join(f"{v['label']} {v['median_past_matches_per_lookup']:.0f}" for v in C.values())}).

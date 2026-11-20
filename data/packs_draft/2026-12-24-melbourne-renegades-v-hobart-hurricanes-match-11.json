@@ -43,26 +43,31 @@
   "last5": [
    {
     "date": "2025-12-29",
+    "match_id": 1493252,
     "venue": "Bellerive Oval, Hobart",
     "result": "Hobart Hurricanes won by 4 wickets"
    },
    {
     "date": "2025-12-21",
+    "match_id": 1493245,
     "venue": "GMHBA Stadium, South Geelong, Victoria",
     "result": "Hobart Hurricanes won by 7 wickets"
    },
    {
     "date": "2025-01-14",
+    "match_id": 1443090,
     "venue": "Bellerive Oval, Hobart",
     "result": "Hobart Hurricanes won by 4 wickets"
    },
    {
     "date": "2024-12-19",
+    "match_id": 1443061,
     "venue": "GMHBA Stadium, South Geelong, Victoria",
     "result": "Melbourne Renegades won by 6 wickets"
    },
    {
     "date": "2024-01-04",
+    "match_id": 1386119,
     "venue": "Marvel Stadium, Melbourne",
     "result": "Hobart Hurricanes won by 6 wickets"
    }

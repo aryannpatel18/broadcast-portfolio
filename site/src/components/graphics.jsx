@@ -315,3 +315,38 @@ export function SwingerCard({ x, comp }) {
     </>
   );
 }
+
+/* Turning Point (/turning-points): the ball that swung a match most, and the win-chance line for the whole match.
+   x = one row of turning.json; line = its entry in turning_lines.json (side batting first's chance after every ball). */
+export function TurningPoint({ x, line }) {
+  const W = 1776, H = 270, X0 = 72, Y0 = 560;
+  const n = line.p.length - 1;
+  const px = (i) => X0 + (i / n) * W, py = (v) => Y0 + H - (v / 100) * H;
+  const mk = line.mark, prev = mk - 1;
+  const bat2 = x.teams.find((t) => t !== line.bat1);
+  return (
+    <>
+      <StageTitle kicker={`Turning point · ${x.comp} · ${fmtDate(x.date)}`} title={`${x.batter} v ${x.bowler}`}
+        sub={`Ball ${x.ball}, ${x.innings === 1 ? "1st" : "2nd"} innings: ${x.what} · ${x.situation}`} />
+      <div className="absolute left-[72px] top-[400px] flex items-baseline gap-8">
+        <span className="display text-[44px]">{x.battingTeam} win chance</span>
+        <span className="num text-[110px] leading-none" style={{ color: STEEL }}>{x.before}%</span>
+        <span className="display text-[60px]" style={{ color: STEEL }}>to</span>
+        <span className="num text-[110px] leading-none" style={{ color: LIVE }}>{x.after}%</span>
+      </div>
+      <svg className="absolute left-0 top-0" width="1920" height="1080">
+        {[0, 50, 100].map((v) => (
+          <g key={v}><line x1={X0} x2={X0 + W} y1={py(v)} y2={py(v)} stroke="#1d2740" strokeWidth="2" />
+            <text x={X0 - 12} y={py(v) + 8} textAnchor="end" fontSize="22" fill={STEEL}>{v}%</text></g>
+        ))}
+        <line x1={px(line.inn2)} x2={px(line.inn2)} y1={Y0} y2={Y0 + H} stroke="#1d2740" strokeWidth="2" strokeDasharray="6 8" />
+        <text x={px(line.inn2) + 10} y={Y0 + 26} fontSize="22" fill={STEEL}>2nd innings</text>
+        <polyline fill="none" stroke={LINE} strokeWidth="5" points={line.p.map((v, i) => `${px(i)},${py(v)}`).join(" ")} />
+        <line x1={px(prev)} y1={py(line.p[prev])} x2={px(mk)} y2={py(line.p[mk])} stroke={LIVE} strokeWidth="12" strokeLinecap="round" />
+        <circle cx={px(mk)} cy={py(line.p[mk])} r="16" fill={LIVE} stroke="#05070d" strokeWidth="5" />
+        <text x={X0} y={Y0 + H + 44} fontSize="26" fill={STEEL}>Line: {line.bat1}'s chance of winning after every ball ({bat2} = the gap above it)</text>
+      </svg>
+      <div className="absolute left-[72px] right-[72px] top-[905px] display text-[34px]" style={{ color: INK }}>Result: {x.result}</div>
+    </>
+  );
+}

@@ -43,26 +43,31 @@
   "last5": [
    {
     "date": "2026-01-18",
+    "match_id": 1493277,
     "venue": "Brisbane Cricket Ground",
     "result": "Sydney Sixers won by 5 wickets"
    },
    {
     "date": "2026-01-05",
+    "match_id": 1493261,
     "venue": "International Sports Stadium, Coffs Harbour",
     "result": "Sydney Sixers won by 3 wickets"
    },
    {
     "date": "2024-12-29",
+    "match_id": 1443071,
     "venue": "Brisbane Cricket Ground",
     "result": "Sydney Sixers won by 8 wickets"
    },
    {
     "date": "2024-01-24",
+    "match_id": 1386137,
     "venue": "Sydney Cricket Ground",
     "result": "Brisbane Heat won by 54 runs"
    },
    {
     "date": "2024-01-19",
+    "match_id": 1386134,
     "venue": "Heritage Bank Stadium, Carrara",
     "result": "Sydney Sixers won by 39 runs"
    }

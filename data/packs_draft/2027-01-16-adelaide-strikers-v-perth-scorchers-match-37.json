@@ -43,26 +43,31 @@
   "last5": [
    {
     "date": "2026-01-11",
+    "match_id": 1493269,
     "venue": "Adelaide Oval",
     "result": "Perth Scorchers won by 32 runs"
    },
    {
     "date": "2026-01-04",
+    "match_id": 1493260,
     "venue": "Perth Stadium",
     "result": "Perth Scorchers won by 33 runs"
    },
    {
     "date": "2025-01-18",
+    "match_id": 1443095,
     "venue": "Perth Stadium",
     "result": "Perth Scorchers won by 5 wickets"
    },
    {
     "date": "2024-12-31",
+    "match_id": 1443073,
     "venue": "Adelaide Oval",
     "result": "Perth Scorchers won by 7 wickets"
    },
    {
     "date": "2024-01-20",
+    "match_id": 1386135,
     "venue": "Perth Stadium",
     "result": "Adelaide Strikers won by 50 runs"
    }

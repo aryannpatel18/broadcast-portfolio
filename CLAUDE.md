@@ -64,7 +64,14 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   (+ `SwingerCard` in graphics.jsx). RULES (Aryan, 21 Nov): run outs and other non-bowler dismissals, byes, leg-byes and
   penalties = "team / not credited" (shown); T20Is default to full members, all teams a toggle; WPL "indicative (2
   seasons)"; "clearly positive/negative" ONLY beyond the role-adjusted 95% margin; reasons for gaps stay hypotheses.
-  Lead story = biggest gap between role-adjusted swing rank and runs/wickets rank among clear verdicts.
+  Lead story (21 Nov) = biggest POSITIVE gap (swing rank above runs/wickets rank), clearly positive only, from IPL, WPL
+  or India players in full-member T20Is; negative verdicts never headline.
+  LOOK-UP FIX (21 Nov): rare states never widen the runs window; the chase window narrows in the last 15 balls; any
+  wickets / wider balls-left only as fallbacks; unwinnable chases = 0; every table row made monotone in runs (PAV).
+- **Turning points (/turning-points, 21 Nov 2026):** `scripts/export_turning.py` -> `turning.json` + lazy
+  `turning_lines.json`; biggest ball per match (IPL, WPL, full-member T20Is, 2023-26); `TurningPoint` graphic;
+  adds `h2h.last_turning` to packs (T20 only) and `meta.turning` to live.json. Names: `analysis/names/add_wiki_names.py`
+  (Wikipedia team T20I lists, unique initial+surname match); 14 still unsure (listed there).
 - **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
   Graphics package, Storylines, WPL, About/Contact.
 

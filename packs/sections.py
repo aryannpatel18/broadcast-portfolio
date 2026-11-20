@@ -38,7 +38,7 @@ def head_to_head(fx, m):
     return {"matches": len(h), "wins": {t: int(w.get(t, 0)) for t in (fx.team1, fx.team2)},
             "other": int(len(h) - w.get(fx.team1, 0) - w.get(fx.team2, 0)),
             "since": h["date"].min().strftime("%Y-%m-%d") if len(h) else None,
-            "last5": [{"date": f"{r.date:%Y-%m-%d}", "venue": r.venue, "result": result_text(r)} for r in h.tail(5).iloc[::-1].itertuples()]}
+            "last5": [{"date": f"{r.date:%Y-%m-%d}", "match_id": int(r.match_id), "venue": r.venue, "result": result_text(r)} for r in h.tail(5).iloc[::-1].itertuples()]}
 
 
 def form(fx, m, n=5):
