@@ -36,11 +36,11 @@ def reason(r):
     if r.keep_call == r.actual:
         return f"{k}: the best expected option ({PH[r.phase]} {6 * r.keep_rpb:.1f} runs and {6 * r.keep_wpb:.2f} wickets an over, {int(r.keep_n)} balls)."
     s = (f"{k}: {PH[r.phase]} {6 * r.keep_rpb:.1f} runs and {6 * r.keep_wpb:.2f} wickets an over ({int(r.keep_n)} balls); "
-         f"{a}: {6 * r.act_rpb:.1f} and {6 * r.act_wpb:.2f} ({int(r.act_n)} balls{', little data in this phase' if r.act_n < MIN_PHASE else ''})")
+         f"{a}: {6 * r.act_rpb:.1f} and {6 * r.act_wpb:.2f} ({int(r.act_n)} balls{'' if r.act_role_ok else ', outside the usual role for this over'})")
     if abs(r.keep_hf - 1) > 0.05 or abs(r.act_hf - 1) > 0.05:
         s += f". Against these batters' hands: {k} x{r.keep_hf:.2f} runs, {a} x{r.act_hf:.2f}"
     if abs(r.keep_fr - 1) > 0.08 or abs(r.act_fr - 1) > 0.08:
-        s += f". Batters' records: v {k} x{r.keep_fr:.2f} runs, v {a} x{r.act_fr:.2f}"
+        s += f". These batters in this situation ({r.sit}): x{r.keep_fr:.2f} runs v {k}, x{r.act_fr:.2f} v {a}"
     return s + "."
 
 
@@ -61,8 +61,11 @@ for (comp, mid), g in C.groupby(["comp", "match_id"]):
             "verdict": r.verdict, "gap": pts(r.gap), "margin": pts(r.margin), "reason": reason(r),
             "runs": None if pd.isna(r.runs) else int(r.runs), "wkts": None if pd.isna(r.wkts) else int(r.wkts),
             "actualSwing": None if pd.isna(r.actual_bowl_swing) else pts(r.actual_bowl_swing),
-            "options": [{"name": nm(p.bowler), "exp": pts(p.exp_swing_bowl), "little": bool(p.phase_balls < MIN_PHASE),
-                         "chosen": bool(p.is_actual)} for p in o.itertuples()],
+            "unusual": None if r.unusual is None or pd.isna(r.unusual) else nm(r.unusual),
+            "unusualExp": None if r.unusual_exp is None or pd.isna(r.unusual_exp) else pts(r.unusual_exp),
+            "sit": r.sit,
+            "options": [{"name": nm(p.bowler), "exp": pts(p.exp_swing_bowl), "outside": not bool(p.role_ok),
+                         "chosen": bool(p.is_actual), "unusual": (not pd.isna(r.unusual)) and p.bowler == r.unusual} for p in o.itertuples()],
         })
     (D / "captains" / f"{mid}.json").write_text(json.dumps({"id": int(mid), "overs": overs}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     vc = g.verdict.value_counts()
@@ -91,8 +94,15 @@ lead = {"id": int(L.match_id), "comp": LAB[L.comp], "date": f"{lm.date:%Y-%m-%d}
         "balls": int(L.b), "actual": nm(L.actual), "actualExp": pts(L.actual_exp), "call": nm(L.keep_call),
         "callExp": pts(L.keep_exp), "gap": pts(L.gap), "margin": pts(L.margin), "reason": reason(L),
         "runs": int(L.runs), "wkts": int(L.wkts), "actualSwing": pts(L.actual_bowl_swing)}
+# storyline from the selection-bias check (analysis/captains_call/bias.py)
+B = pd.read_csv(A / "bias.csv")
+bias = []
+for r in B[B.group.isin(["pace regular", "spinner"])].itertuples():
+    bias.append({"comp": LAB[r.comp], "group": r.group, "overs": int(r.overs), "chaseOvers": int(round(r.overs * r.chase_share_pct / 100)),
+                 "rrr": round(float(r.chase_rrr_median), 1), "under10": round(float(r.chase_rrr_under_10_pct)), "newBatter": round(float(r.new_batter_pct)),
+                 "batQuality": round(float(r.bat_quality), 2)})
 comps = {LAB[k]: {"overs": v["overs"], "matches": v["matches"], "verdicts": v["verdicts"], "byPhase": v["by_phase_agree_keep"],
-                  "options": v["median_options"]} for k, v in summ["comps"].items()}
-(D / "captains.json").write_text(json.dumps({"since": "2023", "comps": comps, "teams": teams, "matches": mlist, "lead": lead,
+                  "options": v["median_options"], "unusual": v.get("unusual_pct")} for k, v in summ["comps"].items()}
+(D / "captains.json").write_text(json.dumps({"since": "2023", "comps": comps, "teams": teams, "matches": mlist, "lead": lead, "bias": bias,
                                              "wicketWorth": summ["wicket_worth_runs_death"]}, ensure_ascii=False), encoding="utf-8")
 print(f"  captains.json: {len(mlist)} matches; lead {lead['call']} v {lead['actual']} ({lead['date']}), gap {lead['gap']}")

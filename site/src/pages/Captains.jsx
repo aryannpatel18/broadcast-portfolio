@@ -60,8 +60,46 @@ export default function Captains() {
         choice. <b>{NOTE}</b>
       </p>
 
-      {/* Lead story removed (Aryan, 21 Nov 2026) until the model uses cricket roles; see analysis/captains_call/findings.md */}
-      <p className="mt-6 cov cov-gap">Model under review: the data's calls are being reworked to respect bowling roles.</p>
+      {/* Lead: the biggest clear call of 2026 */}
+      <section className="grid grid-cols-12 gap-x-4 md:gap-x-6 gap-y-6 mt-10">
+        <div className="col-span-12 lg:col-span-5">
+          <div className="rule2 mb-4" />
+          <div className="display text-sm text-live">Biggest clear call of 2026 · {L.comp} · {fmtDate(L.date)}</div>
+          <h2 className="head text-3xl md:text-5xl mt-2">{L.bowl} gave the {L.over === 20 ? "last" : ord(L.over)} over to {L.actual}; the data favoured {L.call}</h2>
+          <p className="mt-4 text-lg leading-relaxed">
+            {L.bat} {L.score}{L.need != null ? `, needing ${L.need} off ${L.balls}` : `, ${L.balls} balls left`}. Expected change in
+            {" "}{L.bowl}'s win chance: <span className="num">{sgn(L.actualExp)}</span> points with {L.actual}, <span className="num text-live">{sgn(L.callExp)}</span> with {L.call}
+            {" "}(gap {L.gap.toFixed(1)} ± {L.margin.toFixed(1)}). The over went {L.runs} runs, {L.wkts} wicket{L.wkts === 1 ? "" : "s"}. {L.result}.
+          </p>
+          <p className="text-sm text-steel mt-2">Why: {L.reason}</p>
+          <p className="text-sm text-steel mt-2">{NOTE} Why a captain might choose otherwise is a question for him, not a finding.</p>
+        </div>
+        <div className="col-span-12 lg:col-span-7 lg:pt-[23px]">
+          <Card x={{ ...L }} m={{ ...L }} />
+        </div>
+      </section>
+
+      {/* Storyline from the selection-bias check */}
+      {(() => {
+        const g = (c, k) => data.bias.find((b) => b.comp === c && b.group === k);
+        const ip = g("IPL", "spinner"), ipp = g("IPL", "pace regular"), ts = g("Men's T20I", "spinner"), tp = g("Men's T20I", "pace regular");
+        return (
+          <section className="mt-10 data-panel cut p-5">
+            <div className="display text-xs opacity-70">Storyline · who bowls the death overs, 2023-26</div>
+            <p className="head text-2xl md:text-3xl mt-2">
+              In IPL chases, spinners bowl death overs at a median required rate of {ip.rrr.toFixed(1)}, pace regulars at {ipp.rrr.toFixed(1)}:
+              captains save spin at the death for easier chases.
+            </p>
+            <p className="text-sm opacity-80 mt-2">
+              IPL: {ip.chaseOvers} spinners' death overs in chases ({ip.under10}% needing under 10 an over) v {ipp.chaseOvers} by pace regulars ({ipp.under10}%).
+              The batters at the crease were of the same quality (death runs per ball {ip.batQuality.toFixed(2)} v {ipp.batQuality.toFixed(2)} of the average).
+              {" "}<span className="cov cov-unchecked">Men's T20Is: no clear pattern</span>{" "}
+              (median {ts.rrr.toFixed(1)} v {tp.rrr.toFixed(1)}; {ts.chaseOvers} v {tp.chaseOvers} chase overs).
+            </p>
+            <p className="text-xs opacity-60 mt-2">So a spinner's death record partly comes from softer moments; that's one reason a spinner can't be the data's call at the death.</p>
+          </section>
+        );
+      })()}
 
       {/* Match picker + over by over */}
       <section className="mt-12">
@@ -107,6 +145,7 @@ export default function Captains() {
                         <span>
                           <span className="font-semibold">{o.actual}</span>
                           {o.verdict === "data's call" && <span className="text-steel"> · data: {o.call}</span>} <Verdict v={o.verdict} />
+                          {o.unusual && <span className="cov cov-unchecked ml-1" title={`${o.unusual}: outside the usual role for this over, but rated ${sgn(o.unusualExp)} pts`}>unusual option: {o.unusual}</span>}
                           <span className="block text-xs text-steel">{o.score}{o.need != null ? `, need ${o.need} off ${o.balls}` : ""} · {o.phase} · went {o.runs} run{o.runs === 1 ? "" : "s"}, {o.wkts} wkt</span>
                         </span>
                         <span className="num text-sm md:text-right col-start-2 md:col-start-auto">exp {sgn(o.actualExp)}{o.verdict === "data's call" ? ` v ${sgn(o.callExp)}` : ""}</span>
@@ -120,7 +159,7 @@ export default function Captains() {
                           <tbody>
                             {o.options.map((p) => (
                               <tr key={p.name} className="border-t border-rule">
-                                <td className="py-1">{p.name}{p.chosen ? " (chosen)" : ""}{p.little ? <span className="cov cov-unchecked ml-2">little data in this phase</span> : null}</td>
+                                <td className="py-1">{p.name}{p.chosen ? " (chosen)" : ""}{p.unusual ? <span className="cov cov-gap ml-2">unusual option worth considering</span> : p.outside ? <span className="cov cov-unchecked ml-2">outside usual role</span> : null}</td>
                                 <td className="num text-right">{sgn(p.exp)}</td>
                               </tr>
                             ))}
@@ -144,11 +183,11 @@ export default function Captains() {
         <div className="rule2 mb-4" />
         <h2 className="head text-3xl md:text-4xl">How often captains agree</h2>
         <p className="text-sm text-steel mt-2">By bowling side (100+ overs). Captains aren't recorded in the data, so this is per team. With about{" "}
-          {data.comps.IPL.options} options an over, picking at random would agree about one time in {Math.round(data.comps.IPL.options)}. {NOTE}</p>
+          {data.comps.IPL.options} eligible bowlers an over, picking at random would agree about one time in {Math.round(data.comps.IPL.options)}. {NOTE}</p>
         <div className="overflow-x-auto -mx-4 px-4 mt-4">
           <table className="w-full text-[15px] min-w-[640px]">
             <thead><tr className="text-left text-steel">
-              {["Competition", "Bowling side", "Overs", "Options / over", "Agree", "Close call", "Data's call", "Chosen overs: expected", "actual"].map((h, i) => (
+              {["Competition", "Bowling side", "Overs", "Eligible / over", "Agree", "Close call", "Data's call", "Chosen overs: expected", "actual"].map((h, i) => (
                 <th key={h} className={`display text-[11px] py-1 pr-3 ${i >= 2 ? "text-right" : ""}`}>{h}</th>))}
             </tr></thead>
             <tbody>
@@ -174,15 +213,23 @@ export default function Captains() {
           <h2 className="head text-3xl md:text-4xl">How it works</h2>
           <div className="mt-4 grid gap-3 text-[17px] leading-relaxed">
             <p><b>Options.</b> Players in the XI with 120+ T20 balls before the month, overs left, and not the bowler of the previous over.</p>
-            <p><b>Expected over.</b> His runs and wickets per ball in this phase, measured against the average of the league where
-              he bowled them and scaled to this competition; then adjusted for the two batters at the crease (their record v this
-              bowler or his type, and his record v their batting hand). Small samples are pulled toward average.</p>
-            <p><b>Win chance.</b> The expected runs and wickets are turned into the expected change in win chance with the same
-              look-up as Match Swingers and Turning Points.</p>
-            <p><b>The call.</b> Only bowlers with 60+ balls in that phase can be the data's call; others are labelled "little data
-              in this phase". A call is shown only when it is ahead of the captain's choice by more than its error margin and at
-              least 2 points; otherwise it's a close call. Before over 16 the call also keeps enough overs from the best death
-              bowlers for the death.</p>
+            <p><b>Role rules.</b> Only a regular in the phase can be the data's call: 60+ balls in that phase in the last 3 years and
+              at least a quarter of his overs there, and his type (pace or spin) must bowl at least 15% of that over in that
+              league. Spin at the 18th over of an IPL innings is below that line.</p>
+            <p><b>Unusual option worth considering.</b> A bowler outside those rules who still rates clearly better than the call
+              (2+ points, beyond the margin) gets this separate label. It is never the call.</p>
+            <p><b>Expected over.</b> His runs and wickets per ball in this phase, measured against the average of the league where he
+              bowled them and scaled to this competition. Thin samples are pulled toward the average for his type in that phase
+              (e.g. spin at the death).</p>
+            <p><b>Match situation.</b> The two batters' records in this phase, whether each is set or new, their record against his
+              type and his record against their batting hand, and in a chase the required rate and wickets in hand.</p>
+            <p><b>Win chance.</b> Turned into the expected change in win chance with the same look-up as Match Swingers.</p>
+            <p><b>Clear or close.</b> A data's call is shown only when it is ahead of the captain's choice by more than its error margin
+              and at least 2 points; otherwise it's a close call.</p>
+            <p><b>Baseline.</b> With the role rules a typical over has about {data.comps.IPL.options} eligible bowlers, so picking at
+              random would agree about one time in {Math.round(data.comps.IPL.options)}. Agreement mostly says the captain picked a regular;
+              the clear calls are the signal.</p>
+            <p><b>{NOTE}</b></p>
           </div>
         </div>
         <aside className="col-span-12 lg:col-span-5">
@@ -191,7 +238,7 @@ export default function Captains() {
           <ul className="mt-2 grid gap-1 text-[15px] list-disc pl-5">
             <li>{NOTE}</li>
             <li>The data can't see field settings, pitch, dew, injuries, form on the day, plans for later batters or match-ups the captain knew about.</li>
-            <li>Part-timers bowl death overs in soft moments, so their records flatter them; a call for one is a question, not a verdict.</li>
+            <li>Spinners and part-timers bowl some death overs in softer moments (see the storyline), so their records there flatter them; the role rules keep them from being the death call.</li>
             <li>One over is mostly luck: the over's actual result is context, not proof.</li>
             <li>The call looks one over at a time: it keeps enough overs for the death, but doesn't plan every bowler's four overs, so the same bowler can top several overs in a row.</li>
             <li>Batting hand known for most batters, bowler type for part of the bowlers; unknown means no adjustment.</li>
