@@ -9,6 +9,13 @@ O = H / "outputs"
 s = json.loads((O / "summary.json").read_text(encoding="utf-8"))
 C = pd.read_parquet(O / "calls.parquet")
 LAB = {"ipl": "IPL", "t20i_m_full": "Men's T20Is (full members)"}
+B = pd.read_csv(O / "bias.csv")
+TC = json.loads((O / "type_changes.json").read_text(encoding="utf-8"))
+biast = ["| Competition | Who bowled the death over | Overs | Batters' death quality (1 = avg) | New batter in | Wickets down | Chase: median required rate | Chase overs needing under 10 | Expected runs | Actual runs |",
+         "|---|---|---|---|---|---|---|---|---|---|"]
+for r in B.itertuples():
+    biast.append(f"| {LAB[r.comp]} | {r.group} | {r.overs} | {r.bat_quality:.2f} | {r.new_batter_pct:.0f}% | {r.wkts_down:.1f} | {r.chase_rrr_median:.1f} | {r.chase_rrr_under_10_pct:.0f}% | {r.exp_runs:.1f} | {r.runs:.1f} |")
+tct = "\n".join(f"- {k}: {v:,} overs" for k, v in TC["by"].items())
 NOTE = "_Expected values only: nothing here says what another bowler would actually have done._"
 
 
@@ -71,16 +78,29 @@ so). The match state is the score at the start of the over.
 overs left and who didn't bowl the previous over. The bowler who actually bowled is always an option. Players with almost
 no bowling record aren't options (the captain may know better: see limitations).
 
+**Cricket roles (Aryan, 21 Nov, after "a spinner as the 18th-over call is not credible").** A bowler can be the data's
+call only if he is a regular in the phase AND his type is normal for that over in that league:
+- 60+ balls in that phase in the last 3 years, and at least 25% of his balls in that phase;
+- his type (pace / spin; `data/bowler_kind.csv`: sourced `bowler_types.csv` first, then the hackathon players file,
+  known for 97% of IPL and 95% of full-member T20I balls) bowls at least 15% of that over-number in that league, measured
+  from matches before the month (spin at the 18th over in the IPL is below that line).
+Bowlers outside these rules stay listed as options. One who rates clearly better than the call (2+ points, beyond the
+margin) is labelled **"unusual option worth considering"** - a separate label, never the call.
+
 **Expected over for each option.**
 1. His runs and wickets per ball in this phase (powerplay 1-6, middle 7-15, death 16-20), **measured against the average
    for the league and phase where he bowled them**, then scaled to this competition's own phase average. (Found while
    checking: 61 BBL death balls at 7.9 an over, mostly at about 141/5, made a part-timer look cheaper than IPL death
    specialists; a BBL death over is now "a bit better than the BBL average", not "cheap by IPL standards".) With few balls
-   in the phase he is pulled toward his own overall record, itself pulled toward average (as if 120 such balls were added
-   for runs, 300 for wickets). Not toward the phase average: that is made of bowlers captains chose for the phase.
-2. Adjusted for the two batters at the crease, who count equally:
-   - each batter's record against this bowler (if 30+ balls) or against his type (pace / spin, from `bowler_types.csv`),
-     league-relative as above, pulled toward "average" when small (60 balls for runs, 120 for wickets);
+   in the phase he is pulled toward **the average for his bowling type in that phase in that league** (e.g. spin at the
+   death in the IPL; Aryan, 21 Nov), as if 120 such balls were added for runs, 300 for wickets.
+2. Adjusted for the two batters at the crease, who count equally, and the match situation:
+   - each batter's runs and dismissals per ball **in this phase**, league-relative (his strike rate / boundary hitting there);
+   - **set or new**: balls he has faced so far this innings (0-5, 6-15, 16-30, 31+), with multipliers measured from
+     2019-22 (before the scored period);
+   - **required rate and wickets in hand** (chases), or wickets in hand (batting first), multipliers from 2019-22;
+   - each batter's record against this bowler (if 30+ balls) or against his type, relative to his overall record (his
+     tilt against pace or spin), league-relative, pulled toward "no difference" when small;
    - **batting hand**: the bowler's record against left- or right-handers relative to his record against everyone,
      pulled toward "no difference" with 120 balls. Hands come from the hackathon players file
      (`data/batting_hand.csv`, built by `analysis/names/batting_hand.py` with the cricket-portfolio name-matching rules;
@@ -92,9 +112,7 @@ no bowling record aren't options (the captain may know better: see limitations).
    for at least the runs needed, with real last overs' spread around the expected runs (sd 5.6 runs); batting first, the
    chase's starting chance at the new target.
 
-**Data's call** = the option with the best expected change for the bowling side, **among bowlers with 60+ balls in that
-phase in the previous 3 years** (Aryan, 21 Nov). Others stay listed as options, labelled "little data in this phase",
-never the call.
+**Data's call** = the option with the best expected change for the bowling side **among bowlers who pass the role rules**.
 **Shown only when clear** (Aryan, 21 Nov): the gap between the call and the captain's choice must be beyond its error
 margin (95%, from how uncertain each bowler's record is, times how much a run and a wicket move the chance at that
 moment) **and** at least 2 win-chance points. Otherwise the over is a **close call: either choice is reasonable**.
@@ -129,8 +147,10 @@ Verdict per over: {"; ".join(f"{LAB[k]}: " + ", ".join(f"{a} {b}%" for a, b in v
 "data's call" = a different bowler, clearly behind on expected values.
 
 "Within 0.5 pts" = the captain's choice was expected to be no more than half a win-chance point worse than the call:
-most disagreements are close calls. With a median of {s['comps']['ipl']['median_options']:.0f} options, picking at random
-would agree about one time in five.
+most disagreements are close calls. **With the role rules a typical over has only {s['comps']['ipl']['median_options']:.0f}
+eligible bowlers ("options per over" counts those), so picking at random among them would agree about one time in
+{s['comps']['ipl']['median_options']:.0f} - close to what captains score.** Agreement mostly says the captain picked a
+regular in the role; the useful signal is the small share of clear calls.
 
 Agreement by phase (keeping overs):
 
@@ -144,6 +164,14 @@ per-captain figures need a sourced list of who captained each match.
 {chr(10).join(teams)}
 
 {NOTE}
+
+**How much the role rules changed the calls** (old model v new, same overs): the data's call changed type (pace <-> spin)
+in {TC["changed"]:,} of {TC["overs"]:,} overs ({100 * TC["changed"] / TC["overs"]:.0f}%):
+
+{tct}
+
+Of the old model's clear calls, {TC["old_clear_changed"]} of {TC["old_clear"]} changed type. Unusual options worth
+considering: {", ".join(f"{LAB[k]} {v.get('unusual_pct', 0)}% of overs" for k, v in s["comps"].items())}.
 
 ## 4. The 10 biggest disagreements of 2026
 
@@ -164,7 +192,22 @@ bowler.
 
 {NOTE}
 
-## 5. Limitations
+## 5. Selection bias: do spinners and part-timers bowl their death overs in soft moments?
+
+Death overs actually bowled, 2023-26, by who bowled them (situation at the start of the over; `bias.py`):
+
+{chr(10).join(biast)}
+
+- **IPL: partly yes.** Spinners' death overs come in easier chases: median required rate {B[(B.comp == "ipl") & (B.group == "spinner")].chase_rrr_median.iloc[0]:.1f}
+  against {B[(B.comp == "ipl") & (B.group == "pace regular")].chase_rrr_median.iloc[0]:.1f} for pace regulars, and
+  {B[(B.comp == "ipl") & (B.group == "spinner")].chase_rrr_under_10_pct.iloc[0]:.0f}% of their chase overs needed under 10 an over
+  (pace regulars {B[(B.comp == "ipl") & (B.group == "pace regular")].chase_rrr_under_10_pct.iloc[0]:.0f}%), with a new batter in a little
+  more often. The batters' own death-overs quality is the same. So IPL spinners' death numbers are partly soft-moment
+  numbers - one reason they can no longer be the death call.
+- **Men's T20Is: no clear difference** in required rate, wickets or batter quality between the groups.
+- Part-timers (pace) bowl in much the same situations as pace regulars in the IPL; in T20Is in harder chases.
+
+## 6. Limitations
 
 - **Expected values only.** No output says what another bowler would have done.
 - **What the data can't see:** field settings, pitch and dew, injuries and niggles, a bowler's form that day, the plan

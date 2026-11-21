@@ -86,7 +86,9 @@ for key, g in X.groupby("key", sort=False):
     if act.empty:
         continue
     act = act.iloc[0]
-    eligible = g[g.phase_balls >= MIN_PHASE]     # others stay listed as options: "little data in this phase"
+    # ROLE RULES (Aryan, 21 Nov): 60+ balls in the phase, 25%+ of his balls in the phase, a known type that bowls 15%+ of
+    # this over-number in this league. Others stay listed as options; never the call.
+    eligible = g[g.role_ok]
     if eligible.empty:
         eligible = g.iloc[:0]
     best = eligible.iloc[0] if len(eligible) else act
@@ -112,6 +114,13 @@ for key, g in X.groupby("key", sort=False):
             if len(ok):
                 keep = ok.iloc[0]
     gap = keep.exp_swing_bowl - act.exp_swing_bowl
+    # a bowler outside the normal role who rates clearly better than the call: "unusual option worth considering"
+    outside = allg[~allg.role_ok]
+    unusual = None
+    if len(outside) and len(eligible):
+        u = outside.iloc[0]
+        if u.exp_swing_bowl - keep.exp_swing_bowl >= MIN_GAP and u.exp_swing_bowl - keep.exp_swing_bowl > 1.96 * float(np.hypot(u.se_swing, keep.se_swing)):
+            unusual = u
     margin = 1.96 * float(np.hypot(keep.se_swing, act.se_swing))
     if keep.bowler == act.bowler:
         verdict = "agree"
@@ -119,8 +128,11 @@ for key, g in X.groupby("key", sort=False):
         verdict = "data's call"
     else:
         verdict = "close call"
-    dec.append({"verdict": verdict, "margin": margin, "no_eligible": len(eligible) == 0,
-                "little_data": json.dumps(sorted(allg.loc[allg.phase_balls < MIN_PHASE, "bowler"])),
+    dec.append({"unusual": None if unusual is None else unusual.bowler, "unusual_exp": None if unusual is None else unusual.exp_swing_bowl,
+                "keep_kind": keep.kind, "act_kind": act.kind, "act_role_ok": bool(act.role_ok), "act_share": act.phase_share,
+                "act_type_share": act.type_share, "sit": best.sit, "q1": best.q1, "q2": best.q2,
+                "verdict": verdict, "margin": margin, "no_eligible": len(eligible) == 0,
+                "little_data": json.dumps(sorted(allg.loc[~allg.role_ok, "bowler"])),
                 "actual_little_data": bool(act.phase_balls < MIN_PHASE),
                 "keep_hand": f"{keep.hand1}; {keep.hand2}", "act_hand": f"{act.hand1}; {act.hand2}",
                 "keep_hf": (keep.hf1 + keep.hf2) / 2, "act_hf": (act.hf1 + act.hf2) / 2,
@@ -159,6 +171,7 @@ for comp, g in C.groupby("comp"):
         "no_eligible_pct": round(100 * g.no_eligible.mean(), 1),
         "near_pct": round(100 * (g.gap <= 0.005).mean(), 1),
         "saving_flag_pct": round(100 * g.saving_flag.mean(), 1),
+        "unusual_pct": round(100 * g.unusual.notna().mean(), 1),
         "median_options": float(g.n_options.median()),
         "chosen_exp_pts": round(100 * g.actual_exp.mean(), 2), "chosen_actual_pts": round(100 * g.actual_bowl_swing.mean(), 2),
         "by_phase_agree_keep": {ph: round(100 * x.agree_keep.mean(), 1) for ph, x in g.groupby("phase")},
@@ -185,7 +198,7 @@ def reason(r):
     if abs(r.keep_hf - 1) > 0.05 or abs(r.act_hf - 1) > 0.05:
         s += f". Batting hand: {k} x{r.keep_hf:.2f} runs v these batters' hands ({r.keep_hand}); {a} x{r.act_hf:.2f}"
     if abs(r.keep_fr - 1) > 0.08 or abs(r.act_fr - 1) > 0.08:
-        s += f". Matchups overall: v {k} x{r.keep_fr:.2f} runs ({r.keep_how}); v {a} x{r.act_fr:.2f} ({r.act_how})"
+        s += f". These batters in this situation: x{r.keep_fr:.2f} runs v {k}, x{r.act_fr:.2f} v {a} (phase record, set or new, record v type, required rate)"
     return s
 
 

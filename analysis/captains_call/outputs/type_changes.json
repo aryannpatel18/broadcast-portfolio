@@ -1,0 +1,14 @@
+{
+ "overs": 21321,
+ "changed": 5442,
+ "by": {
+  "death pace->spin": 43,
+  "death spin->pace": 1296,
+  "middle pace->spin": 2017,
+  "middle spin->pace": 304,
+  "powerplay pace->spin": 156,
+  "powerplay spin->pace": 1626
+ },
+ "old_clear": 1487,
+ "old_clear_changed": 446
+}
