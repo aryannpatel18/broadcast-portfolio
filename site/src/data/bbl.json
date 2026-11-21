@@ -1,0 +1,2554 @@
+{
+ "dataThrough": "2026-11-02",
+ "lastSeason": "2025/26",
+ "recent": [
+  "2023/24",
+  "2024/25",
+  "2025/26"
+ ],
+ "champion": {
+  "season": "2025/26",
+  "team": "Perth Scorchers",
+  "date": "2026-01-25"
+ },
+ "leagueRpo": {
+  "death": 9.09,
+  "middle": 7.89,
+  "powerplay": 8.79,
+  "surge": 11.6
+ },
+ "deathLeagueRpo": 8.92,
+ "surge": {
+  "window": [
+   {
+    "rel": -2,
+    "runs": 7.53,
+    "wkts": 0.337,
+    "overs": 570
+   },
+   {
+    "rel": -1,
+    "runs": 7.79,
+    "wkts": 0.189,
+    "overs": 570
+   },
+   {
+    "rel": 0,
+    "runs": 11.16,
+    "wkts": 0.444,
+    "overs": 570
+   },
+   {
+    "rel": 1,
+    "runs": 10.53,
+    "wkts": 0.441,
+    "overs": 555
+   },
+   {
+    "rel": 2,
+    "runs": 8.59,
+    "wkts": 0.509,
+    "overs": 529
+   },
+   {
+    "rel": 3,
+    "runs": 9.14,
+    "wkts": 0.477,
+    "overs": 482
+   }
+  ],
+  "timing": [
+   {
+    "when": "overs 11-13",
+    "innings": 179,
+    "rpo": 11.26,
+    "wkts": 0.85,
+    "at10": 76.5,
+    "from11": 83.6
+   },
+   {
+    "when": "14-15",
+    "innings": 164,
+    "rpo": 10.76,
+    "wkts": 0.86,
+    "at10": 75.3,
+    "from11": 85.2
+   },
+   {
+    "when": "16-17",
+    "innings": 167,
+    "rpo": 10.3,
+    "wkts": 0.92,
+    "at10": 75.4,
+    "from11": 82.3
+   },
+   {
+    "when": "18-19",
+    "innings": 31,
+    "rpo": 11.85,
+    "wkts": 1.06,
+    "at10": 79.8,
+    "from11": 85.8
+   }
+  ],
+  "byInnings": {
+   "1": {
+    "rpo": 11.18,
+    "wkts": 0.84,
+    "start": 15.0,
+    "n": 294
+   },
+   "2": {
+    "rpo": 10.45,
+    "wkts": 0.95,
+    "start": 14.0,
+    "n": 247
+   }
+  },
+  "starts": {
+   "11": 78,
+   "12": 36,
+   "13": 65,
+   "14": 68,
+   "15": 96,
+   "16": 90,
+   "17": 77,
+   "18": 23,
+   "19": 8
+  },
+  "innings": 541,
+  "unrecordedPct": 4.4
+ },
+ "teams": [
+  {
+   "team": "Perth Scorchers",
+   "played": 12,
+   "won": 9,
+   "lost": 3,
+   "nr": 0,
+   "champion": true,
+   "batFirst": [
+    6,
+    9
+   ],
+   "chase": [
+    3,
+    3
+   ],
+   "batFirst3": [
+    10,
+    20
+   ],
+   "chase3": [
+    9,
+    13
+   ],
+   "phases": {
+    "powerplay": {
+     "bat": 9.02,
+     "bowl": 8.71,
+     "batBalls": 288,
+     "bowlBalls": 288
+    },
+    "surge": {
+     "bat": 14.74,
+     "bowl": 8.96,
+     "batBalls": 114,
+     "bowlBalls": 138
+    },
+    "middle": {
+     "bat": 8.7,
+     "bowl": 7.99,
+     "batBalls": 751,
+     "bowlBalls": 726
+    },
+    "death": {
+     "bat": 9.41,
+     "bowl": 8.52,
+     "batBalls": 190,
+     "bowlBalls": 164
+    }
+   },
+   "home": "Perth Stadium",
+   "homeRecord": [
+    11,
+    17
+   ],
+   "homeMatches": 17,
+   "homeFirstInns": 155.6,
+   "homeBatFirst": [
+    6,
+    17
+   ],
+   "surge": {
+    "runs": 25.1,
+    "wkts": 0.6,
+    "start": 15.0,
+    "n": 67,
+    "runsLast": 29.6,
+    "startLast": 14.0
+   },
+   "streak": "5 wins",
+   "titles": [
+    "2013/14",
+    "2014/15",
+    "2016/17",
+    "2021/22",
+    "2022/23",
+    "2025/26"
+   ]
+  },
+  {
+   "team": "Hobart Hurricanes",
+   "played": 12,
+   "won": 7,
+   "lost": 4,
+   "nr": 1,
+   "champion": false,
+   "batFirst": [
+    2,
+    3
+   ],
+   "chase": [
+    5,
+    9
+   ],
+   "batFirst3": [
+    6,
+    13
+   ],
+   "chase3": [
+    14,
+    20
+   ],
+   "phases": {
+    "powerplay": {
+     "bat": 9.7,
+     "bowl": 8.69,
+     "batBalls": 264,
+     "bowlBalls": 288
+    },
+    "surge": {
+     "bat": 13.0,
+     "bowl": 11.65,
+     "batBalls": 126,
+     "bowlBalls": 120
+    },
+    "middle": {
+     "bat": 8.06,
+     "bowl": 8.31,
+     "batBalls": 623,
+     "bowlBalls": 648
+    },
+    "death": {
+     "bat": 8.88,
+     "bowl": 9.19,
+     "batBalls": 171,
+     "bowlBalls": 192
+    }
+   },
+   "home": "Bellerive Oval, Hobart",
+   "homeRecord": [
+    13,
+    17
+   ],
+   "homeMatches": 17,
+   "homeFirstInns": 167.8,
+   "homeBatFirst": [
+    6,
+    17
+   ],
+   "surge": {
+    "runs": 22.8,
+    "wkts": 1.13,
+    "start": 14.0,
+    "n": 71,
+    "runsLast": 26.2,
+    "startLast": 12.0
+   },
+   "streak": "1 defeat",
+   "titles": [
+    "2024/25"
+   ]
+  },
+  {
+   "team": "Sydney Sixers",
+   "played": 13,
+   "won": 7,
+   "lost": 5,
+   "nr": 1,
+   "champion": false,
+   "batFirst": [
+    2,
+    7
+   ],
+   "chase": [
+    5,
+    6
+   ],
+   "batFirst3": [
+    7,
+    15
+   ],
+   "chase3": [
+    13,
+    20
+   ],
+   "phases": {
+    "powerplay": {
+     "bat": 7.65,
+     "bowl": 8.44,
+     "batBalls": 312,
+     "bowlBalls": 288
+    },
+    "surge": {
+     "bat": 12.0,
+     "bowl": 11.43,
+     "batBalls": 125,
+     "bowlBalls": 126
+    },
+    "middle": {
+     "bat": 7.97,
+     "bowl": 7.1,
+     "batBalls": 738,
+     "bowlBalls": 721
+    },
+    "death": {
+     "bat": 8.79,
+     "bowl": 8.27,
+     "batBalls": 157,
+     "bowlBalls": 190
+    }
+   },
+   "home": "SCG, Sydney",
+   "homeRecord": [
+    8,
+    15
+   ],
+   "homeMatches": 15,
+   "homeFirstInns": 152.9,
+   "homeBatFirst": [
+    6,
+    13
+   ],
+   "surge": {
+    "runs": 21.5,
+    "wkts": 0.89,
+    "start": 15.0,
+    "n": 71,
+    "runsLast": 22.5,
+    "startLast": 15.0
+   },
+   "streak": "1 defeat",
+   "titles": [
+    "2011/12",
+    "2019/20",
+    "2020/21"
+   ]
+  },
+  {
+   "team": "Melbourne Stars",
+   "played": 11,
+   "won": 6,
+   "lost": 5,
+   "nr": 0,
+   "champion": false,
+   "batFirst": [
+    0,
+    4
+   ],
+   "chase": [
+    6,
+    7
+   ],
+   "batFirst3": [
+    3,
+    14
+   ],
+   "chase3": [
+    12,
+    18
+   ],
+   "phases": {
+    "powerplay": {
+     "bat": 9.39,
+     "bowl": 7.73,
+     "batBalls": 264,
+     "bowlBalls": 264
+    },
+    "surge": {
+     "bat": 10.12,
+     "bowl": 10.68,
+     "batBalls": 115,
+     "bowlBalls": 109
+    },
+    "middle": {
+     "bat": 7.71,
+     "bowl": 7.26,
+     "batBalls": 635,
+     "bowlBalls": 678
+    },
+    "death": {
+     "bat": 10.68,
+     "bowl": 8.37,
+     "batBalls": 77,
+     "bowlBalls": 167
+    }
+   },
+   "home": "MCG, Melbourne",
+   "homeRecord": [
+    6,
+    12
+   ],
+   "homeMatches": 12,
+   "homeFirstInns": 149.0,
+   "homeBatFirst": [
+    3,
+    12
+   ],
+   "surge": {
+    "runs": 19.6,
+    "wkts": 0.94,
+    "start": 14.0,
+    "n": 64,
+    "runsLast": 19.4,
+    "startLast": 16.0
+   },
+   "streak": "2 defeats",
+   "titles": []
+  },
+  {
+   "team": "Brisbane Heat",
+   "played": 10,
+   "won": 5,
+   "lost": 5,
+   "nr": 0,
+   "champion": false,
+   "batFirst": [
+    2,
+    5
+   ],
+   "chase": [
+    3,
+    5
+   ],
+   "batFirst3": [
+    9,
+    16
+   ],
+   "chase3": [
+    8,
+    14
+   ],
+   "phases": {
+    "powerplay": {
+     "bat": 8.75,
+     "bowl": 8.78,
+     "batBalls": 240,
+     "bowlBalls": 240
+    },
+    "surge": {
+     "bat": 10.75,
+     "bowl": 13.02,
+     "batBalls": 110,
+     "bowlBalls": 112
+    },
+    "middle": {
+     "bat": 8.49,
+     "bowl": 8.65,
+     "batBalls": 630,
+     "bowlBalls": 619
+    },
+    "death": {
+     "bat": 9.45,
+     "bowl": 10.17,
+     "batBalls": 193,
+     "bowlBalls": 177
+    }
+   },
+   "home": "The Gabba, Brisbane",
+   "homeRecord": [
+    10,
+    14
+   ],
+   "homeMatches": 14,
+   "homeFirstInns": 180.4,
+   "homeBatFirst": [
+    5,
+    14
+   ],
+   "surge": {
+    "runs": 22.4,
+    "wkts": 0.81,
+    "start": 15.0,
+    "n": 70,
+    "runsLast": 21.1,
+    "startLast": 15.0
+   },
+   "streak": "1 defeat",
+   "titles": [
+    "2012/13",
+    "2023/24"
+   ]
+  },
+  {
+   "team": "Adelaide Strikers",
+   "played": 10,
+   "won": 4,
+   "lost": 6,
+   "nr": 0,
+   "champion": false,
+   "batFirst": [
+    1,
+    3
+   ],
+   "chase": [
+    3,
+    7
+   ],
+   "batFirst3": [
+    4,
+    14
+   ],
+   "chase3": [
+    9,
+    17
+   ],
+   "phases": {
+    "powerplay": {
+     "bat": 8.22,
+     "bowl": 9.0,
+     "batBalls": 240,
+     "bowlBalls": 240
+    },
+    "surge": {
+     "bat": 10.29,
+     "bowl": 10.49,
+     "batBalls": 119,
+     "bowlBalls": 115
+    },
+    "middle": {
+     "bat": 7.13,
+     "bowl": 7.13,
+     "batBalls": 577,
+     "bowlBalls": 618
+    },
+    "death": {
+     "bat": 7.53,
+     "bowl": 8.39,
+     "batBalls": 161,
+     "bowlBalls": 166
+    }
+   },
+   "home": "Adelaide Oval",
+   "homeRecord": [
+    8,
+    14
+   ],
+   "homeMatches": 14,
+   "homeFirstInns": 174.9,
+   "homeBatFirst": [
+    5,
+    14
+   ],
+   "surge": {
+    "runs": 20.7,
+    "wkts": 0.91,
+    "start": 14.0,
+    "n": 69,
+    "runsLast": 20.4,
+    "startLast": 13.0
+   },
+   "streak": "1 win",
+   "titles": [
+    "2017/18"
+   ]
+  },
+  {
+   "team": "Melbourne Renegades",
+   "played": 10,
+   "won": 3,
+   "lost": 7,
+   "nr": 0,
+   "champion": false,
+   "batFirst": [
+    1,
+    7
+   ],
+   "chase": [
+    2,
+    3
+   ],
+   "batFirst3": [
+    1,
+    15
+   ],
+   "chase3": [
+    8,
+    14
+   ],
+   "phases": {
+    "powerplay": {
+     "bat": 8.95,
+     "bowl": 8.68,
+     "batBalls": 240,
+     "bowlBalls": 240
+    },
+    "surge": {
+     "bat": 10.35,
+     "bowl": 13.57,
+     "batBalls": 120,
+     "bowlBalls": 107
+    },
+    "middle": {
+     "bat": 7.18,
+     "bowl": 8.3,
+     "batBalls": 642,
+     "bowlBalls": 576
+    },
+    "death": {
+     "bat": 8.8,
+     "bowl": 10.78,
+     "batBalls": 178,
+     "bowlBalls": 123
+    }
+   },
+   "home": "Marvel Stadium, Melbourne",
+   "homeRecord": [
+    4,
+    11
+   ],
+   "homeMatches": 11,
+   "homeFirstInns": 165.3,
+   "homeBatFirst": [
+    2,
+    11
+   ],
+   "surge": {
+    "runs": 19.2,
+    "wkts": 0.95,
+    "start": 14.0,
+    "n": 64,
+    "runsLast": 20.7,
+    "startLast": 16.0
+   },
+   "streak": "4 defeats",
+   "titles": [
+    "2018/19"
+   ]
+  },
+  {
+   "team": "Sydney Thunder",
+   "played": 10,
+   "won": 2,
+   "lost": 8,
+   "nr": 0,
+   "champion": false,
+   "batFirst": [
+    1,
+    6
+   ],
+   "chase": [
+    1,
+    4
+   ],
+   "batFirst3": [
+    5,
+    20
+   ],
+   "chase3": [
+    5,
+    11
+   ],
+   "phases": {
+    "powerplay": {
+     "bat": 8.8,
+     "bowl": 10.55,
+     "batBalls": 240,
+     "bowlBalls": 240
+    },
+    "surge": {
+     "bat": 11.5,
+     "bowl": 13.8,
+     "batBalls": 108,
+     "bowlBalls": 110
+    },
+    "middle": {
+     "bat": 7.68,
+     "bowl": 8.58,
+     "batBalls": 608,
+     "bowlBalls": 618
+    },
+    "death": {
+     "bat": 9.77,
+     "bowl": 9.54,
+     "batBalls": 196,
+     "bowlBalls": 144
+    }
+   },
+   "home": "Showground Stadium, Sydney",
+   "homeRecord": [
+    4,
+    8
+   ],
+   "homeMatches": 8,
+   "homeFirstInns": 173.4,
+   "homeBatFirst": [
+    5,
+    8
+   ],
+   "surge": {
+    "runs": 21.9,
+    "wkts": 0.88,
+    "start": 15.0,
+    "n": 65,
+    "runsLast": 23.0,
+    "startLast": 14.0
+   },
+   "streak": "1 defeat",
+   "titles": [
+    "2015/16"
+   ]
+  }
+ ],
+ "swing": {
+  "2023/24-2025/26|bat": {
+   "n": 49,
+   "squad": [
+    {
+     "name": "Mitchell Owen",
+     "teamThen": "Hobart Hurricanes",
+     "bbl16": "Hobart Hurricanes",
+     "role": "opener",
+     "matches": 23,
+     "adj": 1.51,
+     "margin": 1.3,
+     "verdict": "clearly positive"
+    },
+    {
+     "name": "Max Bryant",
+     "teamThen": "Brisbane Heat",
+     "bbl16": "Brisbane Heat",
+     "role": "middle order",
+     "matches": 23,
+     "adj": 1.11,
+     "margin": 1.83,
+     "verdict": "within margin"
+    },
+    {
+     "name": "Tim David",
+     "teamThen": "Hobart Hurricanes",
+     "bbl16": "Hobart Hurricanes",
+     "role": "middle order",
+     "matches": 20,
+     "adj": 1.11,
+     "margin": 1.63,
+     "verdict": "within margin"
+    },
+    {
+     "name": "Finn Allen",
+     "teamThen": "Perth Scorchers",
+     "bbl16": "Melbourne Stars",
+     "role": "opener",
+     "matches": 20,
+     "adj": 1.07,
+     "margin": 0.82,
+     "verdict": "clearly positive"
+    },
+    {
+     "name": "Matt Renshaw",
+     "teamThen": "Brisbane Heat",
+     "bbl16": "Brisbane Heat",
+     "role": "middle order",
+     "matches": 26,
+     "adj": 0.98,
+     "margin": 1.08,
+     "verdict": "within margin"
+    },
+    {
+     "name": "Ben McDermott",
+     "teamThen": "Hobart Hurricanes",
+     "bbl16": "Hobart Hurricanes",
+     "role": "middle order",
+     "matches": 25,
+     "adj": 0.89,
+     "margin": 1.34,
+     "verdict": "within margin"
+    },
+    {
+     "name": "Glenn Maxwell",
+     "teamThen": "Melbourne Stars",
+     "bbl16": "Melbourne Stars",
+     "role": "middle order",
+     "matches": 22,
+     "adj": 0.78,
+     "margin": 1.35,
+     "verdict": "within margin"
+    },
+    {
+     "name": "Marcus Stoinis",
+     "teamThen": "Melbourne Stars",
+     "bbl16": "Melbourne Stars",
+     "role": "middle order",
+     "matches": 25,
+     "adj": 0.75,
+     "margin": 1.41,
+     "verdict": "within margin"
+    }
+   ],
+   "out": [
+    {
+     "name": "LJ Evans",
+     "teamThen": "Perth Scorchers",
+     "bbl16": "not in a current squad",
+     "role": "middle order",
+     "matches": 19,
+     "adj": 0.83,
+     "margin": 1.13,
+     "verdict": "within margin"
+    },
+    {
+     "name": "Matthew Wade",
+     "teamThen": "Hobart Hurricanes",
+     "bbl16": "not in a current squad",
+     "role": "finisher",
+     "matches": 22,
+     "adj": 0.79,
+     "margin": 1.51,
+     "verdict": "within margin"
+    },
+    {
+     "name": "MC Henriques",
+     "teamThen": "Sydney Sixers",
+     "bbl16": "not in a current squad",
+     "role": "middle order",
+     "matches": 30,
+     "adj": 0.29,
+     "margin": 2.71,
+     "verdict": "within margin"
+    },
+    {
+     "name": "CA Lynn",
+     "teamThen": "Adelaide Strikers",
+     "bbl16": "not in a current squad",
+     "role": "top order",
+     "matches": 24,
+     "adj": 0.26,
+     "margin": 1.13,
+     "verdict": "within margin"
+    }
+   ]
+  },
+  "2023/24-2025/26|bowl": {
+   "n": 39,
+   "squad": [
+    {
+     "name": "Peter Siddle",
+     "teamThen": "Melbourne Stars",
+     "bbl16": "Melbourne Stars",
+     "role": "mostly middle",
+     "matches": 21,
+     "adj": 1.57,
+     "margin": 0.84,
+     "verdict": "clearly positive"
+    },
+    {
+     "name": "Spencer Johnson",
+     "teamThen": "Brisbane Heat",
+     "bbl16": "Brisbane Heat",
+     "role": "mostly middle",
+     "matches": 15,
+     "adj": 1.48,
+     "margin": 1.21,
+     "verdict": "clearly positive"
+    },
+    {
+     "name": "Cooper Connolly",
+     "teamThen": "Perth Scorchers",
+     "bbl16": "Perth Scorchers",
+     "role": "mostly middle",
+     "matches": 26,
+     "adj": 1.01,
+     "margin": 0.96,
+     "verdict": "clearly positive"
+    },
+    {
+     "name": "Jason Behrendorff",
+     "teamThen": "Perth Scorchers",
+     "bbl16": "Melbourne Renegades",
+     "role": "mostly powerplay",
+     "matches": 25,
+     "adj": 0.9,
+     "margin": 1.55,
+     "verdict": "within margin"
+    },
+    {
+     "name": "Todd Murphy",
+     "teamThen": "Sydney Sixers",
+     "bbl16": "Melbourne Stars",
+     "role": "mostly middle",
+     "matches": 16,
+     "adj": 0.88,
+     "margin": 0.85,
+     "verdict": "clearly positive"
+    },
+    {
+     "name": "Jhye Richardson",
+     "teamThen": "Perth Scorchers",
+     "bbl16": "Perth Scorchers",
+     "role": "mostly powerplay",
+     "matches": 19,
+     "adj": 0.8,
+     "margin": 1.38,
+     "verdict": "within margin"
+    },
+    {
+     "name": "Matthew Kuhnemann",
+     "teamThen": "Brisbane Heat",
+     "bbl16": "Brisbane Heat",
+     "role": "mostly middle",
+     "matches": 25,
+     "adj": 0.79,
+     "margin": 1.48,
+     "verdict": "within margin"
+    },
+    {
+     "name": "Lloyd Pope",
+     "teamThen": "Adelaide Strikers",
+     "bbl16": "Adelaide Strikers",
+     "role": "mostly middle",
+     "matches": 26,
+     "adj": 0.61,
+     "margin": 2.26,
+     "verdict": "within margin"
+    }
+   ],
+   "out": [
+    {
+     "name": "Cameron Boyce",
+     "teamThen": "Adelaide Strikers",
+     "bbl16": "not in a current squad",
+     "role": "mostly middle",
+     "matches": 19,
+     "adj": 0.87,
+     "margin": 1.46,
+     "verdict": "within margin"
+    },
+    {
+     "name": "David Payne",
+     "teamThen": "Adelaide Strikers",
+     "bbl16": "not in a current squad",
+     "role": "mostly powerplay",
+     "matches": 16,
+     "adj": 0.31,
+     "margin": 0.97,
+     "verdict": "within margin"
+    },
+    {
+     "name": "Andrew Tye",
+     "teamThen": "Perth Scorchers",
+     "bbl16": "not in a current squad",
+     "role": "mostly middle",
+     "matches": 16,
+     "adj": -1.43,
+     "margin": 1.42,
+     "verdict": "clearly negative"
+    }
+   ]
+  },
+  "2025/26|bat": {
+   "n": 58,
+   "squad": [
+    {
+     "name": "Ollie Peake",
+     "teamThen": "Melbourne Renegades",
+     "bbl16": "Melbourne Renegades",
+     "role": "middle order",
+     "matches": 6,
+     "adj": 0.75,
+     "margin": 1.54,
+     "verdict": "within margin"
+    },
+    {
+     "name": "Max Bryant",
+     "teamThen": "Brisbane Heat",
+     "bbl16": "Brisbane Heat",
+     "role": "middle order",
+     "matches": 10,
+     "adj": 0.57,
+     "margin": 1.37,
+     "verdict": "within margin"
+    },
+    {
+     "name": "Joel Davies",
+     "teamThen": "Sydney Sixers",
+     "bbl16": "Sydney Sixers",
+     "role": "finisher",
+     "matches": 8,
+     "adj": 0.56,
+     "margin": 0.56,
+     "verdict": "clearly positive"
+    },
+    {
+     "name": "Marcus Stoinis",
+     "teamThen": "Melbourne Stars",
+     "bbl16": "Melbourne Stars",
+     "role": "middle order",
+     "matches": 7,
+     "adj": 0.55,
+     "margin": 0.48,
+     "verdict": "clearly positive"
+    },
+    {
+     "name": "Finn Allen",
+     "teamThen": "Perth Scorchers",
+     "bbl16": "Melbourne Stars",
+     "role": "opener",
+     "matches": 10,
+     "adj": 0.53,
+     "margin": 0.55,
+     "verdict": "within margin"
+    },
+    {
+     "name": "AJ Turner",
+     "teamThen": "Perth Scorchers",
+     "bbl16": "Perth Scorchers",
+     "role": "middle order",
+     "matches": 11,
+     "adj": 0.52,
+     "margin": 0.99,
+     "verdict": "within margin"
+    },
+    {
+     "name": "AM Hardie",
+     "teamThen": "Perth Scorchers",
+     "bbl16": "Perth Scorchers",
+     "role": "middle order",
+     "matches": 11,
+     "adj": 0.47,
+     "margin": 0.84,
+     "verdict": "within margin"
+    },
+    {
+     "name": "Will Sutherland",
+     "teamThen": "Melbourne Renegades",
+     "bbl16": "Melbourne Renegades",
+     "role": "finisher",
+     "matches": 9,
+     "adj": 0.42,
+     "margin": 1.38,
+     "verdict": "within margin"
+    }
+   ],
+   "out": [
+    {
+     "name": "Matthew Wade",
+     "teamThen": "Hobart Hurricanes",
+     "bbl16": "not in a current squad",
+     "role": "finisher",
+     "matches": 8,
+     "adj": 0.66,
+     "margin": 1.17,
+     "verdict": "within margin"
+    },
+    {
+     "name": "Hassan Khan",
+     "teamThen": "Melbourne Renegades",
+     "bbl16": "not in a current squad",
+     "role": "finisher",
+     "matches": 9,
+     "adj": 0.32,
+     "margin": 0.29,
+     "verdict": "clearly positive"
+    },
+    {
+     "name": "LJ Evans",
+     "teamThen": "Perth Scorchers",
+     "bbl16": "not in a current squad",
+     "role": "finisher",
+     "matches": 6,
+     "adj": 0.12,
+     "margin": 0.38,
+     "verdict": "within margin"
+    },
+    {
+     "name": "Hasan Ali",
+     "teamThen": "Adelaide Strikers",
+     "bbl16": "not in a current squad",
+     "role": "finisher",
+     "matches": 6,
+     "adj": -0.07,
+     "margin": 0.62,
+     "verdict": "within margin"
+    }
+   ]
+  },
+  "2025/26|bowl": {
+   "n": 43,
+   "squad": [
+    {
+     "name": "Mahli Beardman",
+     "teamThen": "Perth Scorchers",
+     "bbl16": "Perth Scorchers",
+     "role": "mostly middle",
+     "matches": 10,
+     "adj": 0.79,
+     "margin": 0.6,
+     "verdict": "clearly positive"
+    },
+    {
+     "name": "Jamie Overton",
+     "teamThen": "Adelaide Strikers",
+     "bbl16": "Melbourne Stars",
+     "role": "mostly middle",
+     "matches": 9,
+     "adj": 0.75,
+     "margin": 1.16,
+     "verdict": "within margin"
+    },
+    {
+     "name": "Peter Siddle",
+     "teamThen": "Melbourne Stars",
+     "bbl16": "Melbourne Stars",
+     "role": "mostly middle",
+     "matches": 10,
+     "adj": 0.74,
+     "margin": 0.49,
+     "verdict": "clearly positive"
+    },
+    {
+     "name": "Jack Edwards",
+     "teamThen": "Sydney Sixers",
+     "bbl16": "Sydney Sixers",
+     "role": "mostly middle",
+     "matches": 11,
+     "adj": 0.61,
+     "margin": 0.75,
+     "verdict": "within margin"
+    },
+    {
+     "name": "Joel Davies",
+     "teamThen": "Sydney Sixers",
+     "bbl16": "Sydney Sixers",
+     "role": "mostly middle",
+     "matches": 11,
+     "adj": 0.47,
+     "margin": 0.63,
+     "verdict": "within margin"
+    },
+    {
+     "name": "JS Paris",
+     "teamThen": "Perth Scorchers",
+     "bbl16": "Perth Scorchers",
+     "role": "mostly powerplay",
+     "matches": 6,
+     "adj": 0.45,
+     "margin": 0.98,
+     "verdict": "within margin"
+    },
+    {
+     "name": "Jhye Richardson",
+     "teamThen": "Perth Scorchers",
+     "bbl16": "Perth Scorchers",
+     "role": "mostly powerplay",
+     "matches": 7,
+     "adj": 0.45,
+     "margin": 1.04,
+     "verdict": "within margin"
+    },
+    {
+     "name": "Matt Renshaw",
+     "teamThen": "Brisbane Heat",
+     "bbl16": "Brisbane Heat",
+     "role": "mostly middle",
+     "matches": 8,
+     "adj": 0.43,
+     "margin": 0.34,
+     "verdict": "clearly positive"
+    }
+   ],
+   "out": [
+    {
+     "name": "David Payne",
+     "teamThen": "Perth Scorchers",
+     "bbl16": "not in a current squad",
+     "role": "mostly middle",
+     "matches": 6,
+     "adj": 0.59,
+     "margin": 0.43,
+     "verdict": "clearly positive"
+    },
+    {
+     "name": "Rishad Hossain",
+     "teamThen": "Hobart Hurricanes",
+     "bbl16": "not in a current squad",
+     "role": "mostly middle",
+     "matches": 10,
+     "adj": 0.33,
+     "margin": 0.44,
+     "verdict": "within margin"
+    },
+    {
+     "name": "Hassan Khan",
+     "teamThen": "Melbourne Renegades",
+     "bbl16": "not in a current squad",
+     "role": "mostly middle",
+     "matches": 9,
+     "adj": 0.27,
+     "margin": 0.51,
+     "verdict": "within margin"
+    },
+    {
+     "name": "Hasan Ali",
+     "teamThen": "Adelaide Strikers",
+     "bbl16": "not in a current squad",
+     "role": "mostly middle",
+     "matches": 8,
+     "adj": 0.09,
+     "margin": 0.89,
+     "verdict": "within margin"
+    }
+   ]
+  }
+ },
+ "death": [
+  {
+   "name": "Adam Zampa",
+   "teamThen": "Melbourne Renegades",
+   "bbl16": "Hobart Hurricanes",
+   "balls": 68,
+   "econ": 6.53,
+   "wpo": 0.88,
+   "saved": 2.39
+  },
+  {
+   "name": "Haris Rauf",
+   "teamThen": "Melbourne Stars",
+   "bbl16": "Adelaide Strikers",
+   "balls": 64,
+   "econ": 7.22,
+   "wpo": 1.22,
+   "saved": 1.7
+  },
+  {
+   "name": "David Payne",
+   "teamThen": "Adelaide Strikers",
+   "bbl16": "not in a current squad",
+   "balls": 76,
+   "econ": 7.5,
+   "wpo": 0.63,
+   "saved": 1.42
+  },
+  {
+   "name": "Ben Dwarshuis",
+   "teamThen": "Sydney Sixers",
+   "bbl16": "Sydney Sixers",
+   "balls": 136,
+   "econ": 8.07,
+   "wpo": 0.66,
+   "saved": 0.84
+  },
+  {
+   "name": "Jamie Overton",
+   "teamThen": "Adelaide Strikers",
+   "bbl16": "Melbourne Stars",
+   "balls": 114,
+   "econ": 8.16,
+   "wpo": 0.53,
+   "saved": 0.76
+  },
+  {
+   "name": "Tom Rogers",
+   "teamThen": "Melbourne Renegades",
+   "bbl16": "Melbourne Renegades",
+   "balls": 63,
+   "econ": 8.19,
+   "wpo": 0.48,
+   "saved": 0.73
+  },
+  {
+   "name": "Jhye Richardson",
+   "teamThen": "Perth Scorchers",
+   "bbl16": "Perth Scorchers",
+   "balls": 64,
+   "econ": 8.53,
+   "wpo": 0.56,
+   "saved": 0.39
+  },
+  {
+   "name": "Daniel Sams",
+   "teamThen": "Sydney Thunder",
+   "bbl16": "Sydney Thunder",
+   "balls": 89,
+   "econ": 8.56,
+   "wpo": 0.81,
+   "saved": 0.36
+  },
+  {
+   "name": "Spencer Johnson",
+   "teamThen": "Brisbane Heat",
+   "bbl16": "Brisbane Heat",
+   "balls": 78,
+   "econ": 8.92,
+   "wpo": 0.54,
+   "saved": -0.01
+  },
+  {
+   "name": "Chris Jordan",
+   "teamThen": "Hobart Hurricanes",
+   "bbl16": "Sydney Sixers",
+   "balls": 143,
+   "econ": 8.94,
+   "wpo": 0.34,
+   "saved": -0.02
+  },
+  {
+   "name": "Jack Edwards",
+   "teamThen": "Sydney Sixers",
+   "bbl16": "Sydney Sixers",
+   "balls": 116,
+   "econ": 9.31,
+   "wpo": 0.62,
+   "saved": -0.39
+  },
+  {
+   "name": "Peter Siddle",
+   "teamThen": "Melbourne Stars",
+   "bbl16": "Melbourne Stars",
+   "balls": 101,
+   "econ": 9.33,
+   "wpo": 0.65,
+   "saved": -0.41
+  },
+  {
+   "name": "Marcus Stoinis",
+   "teamThen": "Melbourne Stars",
+   "bbl16": "Melbourne Stars",
+   "balls": 62,
+   "econ": 9.39,
+   "wpo": 0.39,
+   "saved": -0.47
+  },
+  {
+   "name": "Lloyd Pope",
+   "teamThen": "Adelaide Strikers",
+   "bbl16": "Adelaide Strikers",
+   "balls": 72,
+   "econ": 9.5,
+   "wpo": 0.83,
+   "saved": -0.58
+  },
+  {
+   "name": "Riley Meredith",
+   "teamThen": "Hobart Hurricanes",
+   "bbl16": "Hobart Hurricanes",
+   "balls": 120,
+   "econ": 9.6,
+   "wpo": 0.55,
+   "saved": -0.68
+  },
+  {
+   "name": "Nathan Ellis",
+   "teamThen": "Hobart Hurricanes",
+   "bbl16": "Hobart Hurricanes",
+   "balls": 127,
+   "econ": 10.02,
+   "wpo": 0.61,
+   "saved": -1.1
+  },
+  {
+   "name": "Sean Abbott",
+   "teamThen": "Sydney Sixers",
+   "bbl16": "Sydney Sixers",
+   "balls": 105,
+   "econ": 10.06,
+   "wpo": 0.46,
+   "saved": -1.14
+  },
+  {
+   "name": "Andrew Tye",
+   "teamThen": "Perth Scorchers",
+   "bbl16": "not in a current squad",
+   "balls": 106,
+   "econ": 10.08,
+   "wpo": 0.51,
+   "saved": -1.16
+  },
+  {
+   "name": "Xavier Bartlett",
+   "teamThen": "Brisbane Heat",
+   "bbl16": "Brisbane Heat",
+   "balls": 146,
+   "econ": 10.6,
+   "wpo": 0.74,
+   "saved": -1.69
+  },
+  {
+   "name": "Jason Behrendorff",
+   "teamThen": "Perth Scorchers",
+   "bbl16": "Melbourne Renegades",
+   "balls": 91,
+   "econ": 10.62,
+   "wpo": 0.4,
+   "saved": -1.7
+  },
+  {
+   "name": "Paul Walter",
+   "teamThen": "Brisbane Heat",
+   "bbl16": "not in a current squad",
+   "balls": 72,
+   "econ": 10.92,
+   "wpo": 0.5,
+   "saved": -2.0
+  },
+  {
+   "name": "Will Sutherland",
+   "teamThen": "Melbourne Renegades",
+   "bbl16": "Melbourne Renegades",
+   "balls": 71,
+   "econ": 11.66,
+   "wpo": 0.42,
+   "saved": -2.74
+  }
+ ],
+ "denial": [
+  {
+   "name": "Joel Davies",
+   "teamThen": "Sydney Sixers",
+   "bbl16": "Sydney Sixers",
+   "balls": 240,
+   "pct": 7.9,
+   "expected": 13.3,
+   "denied": 5.4,
+   "margin": 4.3
+  },
+  {
+   "name": "Nikhil Chaudhary",
+   "teamThen": "Hobart Hurricanes",
+   "bbl16": "Hobart Hurricanes",
+   "balls": 294,
+   "pct": 9.9,
+   "expected": 14.1,
+   "denied": 4.3,
+   "margin": 4.0
+  },
+  {
+   "name": "Nathan Ellis",
+   "teamThen": "Hobart Hurricanes",
+   "bbl16": "Hobart Hurricanes",
+   "balls": 631,
+   "pct": 15.4,
+   "expected": 19.3,
+   "denied": 4.0,
+   "margin": 3.1
+  },
+  {
+   "name": "Matthew Kuhnemann",
+   "teamThen": "Brisbane Heat",
+   "bbl16": "Brisbane Heat",
+   "balls": 611,
+   "pct": 10.5,
+   "expected": 13.6,
+   "denied": 3.2,
+   "margin": 2.7
+  },
+  {
+   "name": "Adam Zampa",
+   "teamThen": "Melbourne Renegades",
+   "bbl16": "Hobart Hurricanes",
+   "balls": 480,
+   "pct": 11.7,
+   "expected": 14.6,
+   "denied": 3.0,
+   "margin": 3.2
+  },
+  {
+   "name": "Cameron Boyce",
+   "teamThen": "Adelaide Strikers",
+   "bbl16": "not in a current squad",
+   "balls": 413,
+   "pct": 10.4,
+   "expected": 13.2,
+   "denied": 2.8,
+   "margin": 3.3
+  },
+  {
+   "name": "Tanveer Sangha",
+   "teamThen": "Sydney Thunder",
+   "bbl16": "Sydney Thunder",
+   "balls": 474,
+   "pct": 10.5,
+   "expected": 13.1,
+   "denied": 2.6,
+   "margin": 3.0
+  },
+  {
+   "name": "Cooper Connolly",
+   "teamThen": "Perth Scorchers",
+   "bbl16": "Perth Scorchers",
+   "balls": 420,
+   "pct": 11.7,
+   "expected": 14.2,
+   "denied": 2.5,
+   "margin": 3.3
+  },
+  {
+   "name": "Glenn Maxwell",
+   "teamThen": "Melbourne Stars",
+   "bbl16": "Melbourne Stars",
+   "balls": 264,
+   "pct": 14.4,
+   "expected": 16.8,
+   "denied": 2.4,
+   "margin": 4.5
+  },
+  {
+   "name": "David Payne",
+   "teamThen": "Adelaide Strikers",
+   "bbl16": "not in a current squad",
+   "balls": 334,
+   "pct": 18.3,
+   "expected": 20.6,
+   "denied": 2.3,
+   "margin": 4.3
+  },
+  {
+   "name": "Peter Siddle",
+   "teamThen": "Melbourne Stars",
+   "bbl16": "Melbourne Stars",
+   "balls": 522,
+   "pct": 17.0,
+   "expected": 19.3,
+   "denied": 2.3,
+   "margin": 3.4
+  },
+  {
+   "name": "Spencer Johnson",
+   "teamThen": "Brisbane Heat",
+   "bbl16": "Brisbane Heat",
+   "balls": 402,
+   "pct": 16.9,
+   "expected": 19.0,
+   "denied": 2.0,
+   "margin": 3.8
+  }
+ ],
+ "overseas": [
+  {
+   "name": "Haris Rauf",
+   "teamThen": "Melbourne Stars",
+   "bbl16": "Adelaide Strikers",
+   "country": "Pakistan",
+   "records": [
+    {
+     "comp": "MLC",
+     "kind": "bat",
+     "runs": 86,
+     "sr": 88.0,
+     "balls": 98
+    },
+    {
+     "comp": "MLC",
+     "kind": "bowl",
+     "wkts": 31,
+     "econ": 8.9,
+     "balls": 585
+    },
+    {
+     "comp": "T20Is",
+     "kind": "bat",
+     "runs": 42,
+     "sr": 74.0,
+     "balls": 57
+    },
+    {
+     "comp": "T20Is",
+     "kind": "bowl",
+     "wkts": 46,
+     "econ": 9.0,
+     "balls": 624
+    }
+   ]
+  },
+  {
+   "name": "Tom Curran",
+   "teamThen": "Melbourne Stars",
+   "bbl16": "Brisbane Heat",
+   "country": "England",
+   "records": [
+    {
+     "comp": "ILT20",
+     "kind": "bat",
+     "runs": 157,
+     "sr": 141.0,
+     "balls": 111
+    },
+    {
+     "comp": "ILT20",
+     "kind": "bowl",
+     "wkts": 2,
+     "econ": 9.4,
+     "balls": 114
+    }
+   ]
+  },
+  {
+   "name": "Ben Manenti",
+   "teamThen": "Sydney Sixers",
+   "bbl16": "Melbourne Renegades",
+   "country": "Italy",
+   "records": [
+    {
+     "comp": "T20Is",
+     "kind": "bat",
+     "runs": 179,
+     "sr": 153.0,
+     "balls": 117
+    },
+    {
+     "comp": "T20Is",
+     "kind": "bowl",
+     "wkts": 7,
+     "econ": 6.9,
+     "balls": 156
+    }
+   ]
+  },
+  {
+   "name": "Finn Allen",
+   "teamThen": "Perth Scorchers",
+   "bbl16": "Melbourne Stars",
+   "country": "New Zealand",
+   "records": [
+    {
+     "comp": "IPL",
+     "kind": "bat",
+     "runs": 349,
+     "sr": 214.0,
+     "balls": 163
+    },
+    {
+     "comp": "MLC",
+     "kind": "bat",
+     "runs": 829,
+     "sr": 193.0,
+     "balls": 430
+    },
+    {
+     "comp": "T20Is",
+     "kind": "bat",
+     "runs": 1016,
+     "sr": 184.0,
+     "balls": 551
+    }
+   ]
+  },
+  {
+   "name": "Jamie Overton",
+   "teamThen": "Adelaide Strikers",
+   "bbl16": "Melbourne Stars",
+   "country": "England",
+   "records": [
+    {
+     "comp": "IPL",
+     "kind": "bat",
+     "runs": 151,
+     "sr": 162.0,
+     "balls": 93
+    },
+    {
+     "comp": "IPL",
+     "kind": "bowl",
+     "wkts": 14,
+     "econ": 9.8,
+     "balls": 204
+    },
+    {
+     "comp": "ILT20",
+     "kind": "bat",
+     "runs": 108,
+     "sr": 137.0,
+     "balls": 79
+    },
+    {
+     "comp": "ILT20",
+     "kind": "bowl",
+     "wkts": 10,
+     "econ": 8.4,
+     "balls": 219
+    },
+    {
+     "comp": "T20Is",
+     "kind": "bat",
+     "runs": 88,
+     "sr": 105.0,
+     "balls": 84
+    },
+    {
+     "comp": "T20Is",
+     "kind": "bowl",
+     "wkts": 31,
+     "econ": 7.8,
+     "balls": 413
+    }
+   ]
+  },
+  {
+   "name": "Chris Jordan",
+   "teamThen": "Hobart Hurricanes",
+   "bbl16": "Sydney Sixers",
+   "country": "England",
+   "records": [
+    {
+     "comp": "ILT20",
+     "kind": "bat",
+     "runs": 120,
+     "sr": 146.0,
+     "balls": 82
+    },
+    {
+     "comp": "ILT20",
+     "kind": "bowl",
+     "wkts": 15,
+     "econ": 8.4,
+     "balls": 268
+    },
+    {
+     "comp": "CPL",
+     "kind": "bat",
+     "runs": 43,
+     "sr": 116.0,
+     "balls": 37
+    },
+    {
+     "comp": "CPL",
+     "kind": "bowl",
+     "wkts": 6,
+     "econ": 9.0,
+     "balls": 102
+    },
+    {
+     "comp": "T20Is",
+     "kind": "bowl",
+     "wkts": 12,
+     "econ": 9.1,
+     "balls": 125
+    }
+   ]
+  },
+  {
+   "name": "Tim Seifert",
+   "teamThen": "Melbourne Renegades",
+   "bbl16": "Sydney Sixers",
+   "country": "New Zealand",
+   "records": [
+    {
+     "comp": "ILT20",
+     "kind": "bat",
+     "runs": 101,
+     "sr": 110.0,
+     "balls": 92
+    },
+    {
+     "comp": "CPL",
+     "kind": "bat",
+     "runs": 831,
+     "sr": 160.0,
+     "balls": 521
+    },
+    {
+     "comp": "MLC",
+     "kind": "bat",
+     "runs": 493,
+     "sr": 142.0,
+     "balls": 347
+    },
+    {
+     "comp": "T20Is",
+     "kind": "bat",
+     "runs": 1189,
+     "sr": 157.0,
+     "balls": 759
+    }
+   ]
+  },
+  {
+   "name": "Sam Billings",
+   "teamThen": "Sydney Thunder",
+   "bbl16": "Sydney Thunder",
+   "country": "England",
+   "records": [
+    {
+     "comp": "ILT20",
+     "kind": "bat",
+     "runs": 364,
+     "sr": 143.0,
+     "balls": 254
+    },
+    {
+     "comp": "CPL",
+     "kind": "bat",
+     "runs": 129,
+     "sr": 113.0,
+     "balls": 114
+    }
+   ]
+  },
+  {
+   "name": "Babar Azam",
+   "teamThen": "Sydney Sixers",
+   "bbl16": "not in a current squad",
+   "country": "Pakistan",
+   "records": [
+    {
+     "comp": "T20Is",
+     "kind": "bat",
+     "runs": 1111,
+     "sr": 127.0,
+     "balls": 876
+    }
+   ]
+  },
+  {
+   "name": "Colin Munro",
+   "teamThen": "Brisbane Heat",
+   "bbl16": "not in a current squad",
+   "country": "New Zealand",
+   "records": [
+    {
+     "comp": "ILT20",
+     "kind": "bat",
+     "runs": 189,
+     "sr": 114.0,
+     "balls": 166
+    },
+    {
+     "comp": "CPL",
+     "kind": "bat",
+     "runs": 736,
+     "sr": 144.0,
+     "balls": 510
+    },
+    {
+     "comp": "MLC",
+     "kind": "bat",
+     "runs": 438,
+     "sr": 127.0,
+     "balls": 346
+    }
+   ]
+  },
+  {
+   "name": "David Willey",
+   "teamThen": "Sydney Thunder",
+   "bbl16": "not in a current squad",
+   "country": "England",
+   "records": [
+    {
+     "comp": "ILT20",
+     "kind": "bat",
+     "runs": 192,
+     "sr": 103.0,
+     "balls": 186
+    },
+    {
+     "comp": "ILT20",
+     "kind": "bowl",
+     "wkts": 24,
+     "econ": 7.6,
+     "balls": 666
+    }
+   ]
+  },
+  {
+   "name": "Harry Manenti",
+   "teamThen": "Adelaide Strikers",
+   "bbl16": "not in a current squad",
+   "country": "Italy",
+   "records": [
+    {
+     "comp": "T20Is",
+     "kind": "bat",
+     "runs": 316,
+     "sr": 111.0,
+     "balls": 284
+    },
+    {
+     "comp": "T20Is",
+     "kind": "bowl",
+     "wkts": 15,
+     "econ": 6.6,
+     "balls": 198
+    }
+   ]
+  },
+  {
+   "name": "Hasan Ali",
+   "teamThen": "Adelaide Strikers",
+   "bbl16": "not in a current squad",
+   "country": "Pakistan",
+   "records": [
+    {
+     "comp": "T20Is",
+     "kind": "bowl",
+     "wkts": 12,
+     "econ": 11.3,
+     "balls": 140
+    }
+   ]
+  },
+  {
+   "name": "Luke Wood",
+   "teamThen": "Adelaide Strikers",
+   "bbl16": "not in a current squad",
+   "country": "England",
+   "records": [
+    {
+     "comp": "ILT20",
+     "kind": "bowl",
+     "wkts": 6,
+     "econ": 8.9,
+     "balls": 186
+    },
+    {
+     "comp": "T20Is",
+     "kind": "bowl",
+     "wkts": 11,
+     "econ": 8.7,
+     "balls": 198
+    }
+   ]
+  },
+  {
+   "name": "Mohammad Rizwan",
+   "teamThen": "Melbourne Renegades",
+   "bbl16": "not in a current squad",
+   "country": "Pakistan",
+   "records": [
+    {
+     "comp": "CPL",
+     "kind": "bat",
+     "runs": 227,
+     "sr": 128.0,
+     "balls": 178
+    },
+    {
+     "comp": "T20Is",
+     "kind": "bat",
+     "runs": 617,
+     "sr": 117.0,
+     "balls": 526
+    }
+   ]
+  },
+  {
+   "name": "Reece Topley",
+   "teamThen": "Sydney Thunder",
+   "bbl16": "not in a current squad",
+   "country": "England",
+   "records": [
+    {
+     "comp": "IPL",
+     "kind": "bowl",
+     "wkts": 4,
+     "econ": 11.6,
+     "balls": 108
+    },
+    {
+     "comp": "SA20",
+     "kind": "bowl",
+     "wkts": 13,
+     "econ": 8.4,
+     "balls": 234
+    },
+    {
+     "comp": "T20Is",
+     "kind": "bowl",
+     "wkts": 5,
+     "econ": 8.7,
+     "balls": 168
+    }
+   ]
+  },
+  {
+   "name": "Rehan Ahmed",
+   "teamThen": "Hobart Hurricanes",
+   "bbl16": "not in a current squad",
+   "country": "England",
+   "records": [
+    {
+     "comp": "ILT20",
+     "kind": "bat",
+     "runs": 50,
+     "sr": 135.0,
+     "balls": 37
+    },
+    {
+     "comp": "T20Is",
+     "kind": "bowl",
+     "wkts": 6,
+     "econ": 9.5,
+     "balls": 84
+    }
+   ]
+  },
+  {
+   "name": "Rishad Hossain",
+   "teamThen": "Hobart Hurricanes",
+   "bbl16": "not in a current squad",
+   "country": "Bangladesh",
+   "records": [
+    {
+     "comp": "T20Is",
+     "kind": "bat",
+     "runs": 215,
+     "sr": 126.0,
+     "balls": 170
+    },
+    {
+     "comp": "T20Is",
+     "kind": "bowl",
+     "wkts": 69,
+     "econ": 8.3,
+     "balls": 1081
+    }
+   ]
+  },
+  {
+   "name": "Sam Curran",
+   "teamThen": "Sydney Sixers",
+   "bbl16": "not in a current squad",
+   "country": "England",
+   "records": [
+    {
+     "comp": "IPL",
+     "kind": "bat",
+     "runs": 384,
+     "sr": 127.0,
+     "balls": 303
+    },
+    {
+     "comp": "IPL",
+     "kind": "bowl",
+     "wkts": 17,
+     "econ": 10.4,
+     "balls": 318
+    },
+    {
+     "comp": "SA20",
+     "kind": "bat",
+     "runs": 157,
+     "sr": 129.0,
+     "balls": 122
+    },
+    {
+     "comp": "SA20",
+     "kind": "bowl",
+     "wkts": 6,
+     "econ": 10.0,
+     "balls": 189
+    },
+    {
+     "comp": "ILT20",
+     "kind": "bat",
+     "runs": 808,
+     "sr": 134.0,
+     "balls": 601
+    },
+    {
+     "comp": "ILT20",
+     "kind": "bowl",
+     "wkts": 18,
+     "econ": 8.5,
+     "balls": 528
+    },
+    {
+     "comp": "T20Is",
+     "kind": "bat",
+     "runs": 484,
+     "sr": 137.0,
+     "balls": 354
+    },
+    {
+     "comp": "T20Is",
+     "kind": "bowl",
+     "wkts": 24,
+     "econ": 9.9,
+     "balls": 490
+    }
+   ]
+  },
+  {
+   "name": "Shadab Khan",
+   "teamThen": "Sydney Thunder",
+   "bbl16": "not in a current squad",
+   "country": "Pakistan",
+   "records": [
+    {
+     "comp": "CPL",
+     "kind": "bat",
+     "runs": 132,
+     "sr": 228.0,
+     "balls": 58
+    },
+    {
+     "comp": "CPL",
+     "kind": "bowl",
+     "wkts": 11,
+     "econ": 4.9,
+     "balls": 168
+    },
+    {
+     "comp": "T20Is",
+     "kind": "bat",
+     "runs": 440,
+     "sr": 152.0,
+     "balls": 289
+    },
+    {
+     "comp": "T20Is",
+     "kind": "bowl",
+     "wkts": 21,
+     "econ": 8.7,
+     "balls": 510
+    }
+   ]
+  },
+  {
+   "name": "Shaheen Shah Afridi",
+   "teamThen": "Brisbane Heat",
+   "bbl16": "not in a current squad",
+   "country": "Pakistan",
+   "records": [
+    {
+     "comp": "ILT20",
+     "kind": "bat",
+     "runs": 46,
+     "sr": 153.0,
+     "balls": 30
+    },
+    {
+     "comp": "ILT20",
+     "kind": "bowl",
+     "wkts": 6,
+     "econ": 8.7,
+     "balls": 120
+    },
+    {
+     "comp": "T20Is",
+     "kind": "bat",
+     "runs": 295,
+     "sr": 129.0,
+     "balls": 229
+    },
+    {
+     "comp": "T20Is",
+     "kind": "bowl",
+     "wkts": 69,
+     "econ": 8.2,
+     "balls": 1020
+    }
+   ]
+  },
+  {
+   "name": "Tabraiz Shamsi",
+   "teamThen": "Adelaide Strikers",
+   "bbl16": "not in a current squad",
+   "country": "South Africa",
+   "records": [
+    {
+     "comp": "SA20",
+     "kind": "bowl",
+     "wkts": 13,
+     "econ": 8.2,
+     "balls": 288
+    },
+    {
+     "comp": "ILT20",
+     "kind": "bowl",
+     "wkts": 4,
+     "econ": 8.1,
+     "balls": 102
+    },
+    {
+     "comp": "CPL",
+     "kind": "bowl",
+     "wkts": 22,
+     "econ": 7.8,
+     "balls": 360
+    },
+    {
+     "comp": "T20Is",
+     "kind": "bowl",
+     "wkts": 8,
+     "econ": 8.1,
+     "balls": 90
+    }
+   ]
+  },
+  {
+   "name": "Zaman Khan",
+   "teamThen": "Brisbane Heat",
+   "bbl16": "not in a current squad",
+   "country": "Pakistan",
+   "records": [
+    {
+     "comp": "MLC",
+     "kind": "bowl",
+     "wkts": 4,
+     "econ": 7.2,
+     "balls": 88
+    },
+    {
+     "comp": "T20Is",
+     "kind": "bowl",
+     "wkts": 3,
+     "econ": 8.8,
+     "balls": 72
+    }
+   ]
+  }
+ ],
+ "derbies": [
+  {
+   "pair": "Sydney Sixers v Sydney Thunder",
+   "matches": 29,
+   "since": "2012-01-08",
+   "Sydney Sixers": 19,
+   "Sydney Thunder": 7,
+   "no_result": 3,
+   "streak": "Sydney Sixers 2",
+   "last5": [
+    "16 Jan 2026: Sydney Sixers won by 5 wickets",
+    "20 Dec 2025: Sydney Sixers won by 47 runs",
+    "24 Jan 2025: Sydney Thunder won by 4 wickets",
+    "17 Jan 2025: No result",
+    "21 Dec 2024: Sydney Sixers won by 5 wickets"
+   ],
+   "highest": "232/5 by Sydney Thunder (2021)",
+   "finals": 1
+  },
+  {
+   "pair": "Melbourne Stars v Melbourne Renegades",
+   "matches": 29,
+   "since": "2012-12-07",
+   "Melbourne Stars": 18,
+   "Melbourne Renegades": 11,
+   "no_result": 0,
+   "streak": "Melbourne Stars 1",
+   "last5": [
+    "10 Jan 2026: Melbourne Stars won by 8 wickets",
+    "04 Jan 2026: Melbourne Renegades won by 4 wickets",
+    "12 Jan 2025: Melbourne Stars won by 42 runs",
+    "04 Jan 2025: Melbourne Stars won by 5 wickets",
+    "13 Jan 2024: Melbourne Renegades won by 6 wickets"
+   ],
+   "highest": "208/7 by Melbourne Stars (2013)",
+   "finals": 1
+  }
+ ],
+ "venues": [
+  {
+   "venue": "Adelaide Oval",
+   "matches": 38,
+   "avg_first_inns": 169.8,
+   "bat_first_won": 19,
+   "results": 38,
+   "highest": "251/5 Adelaide Strikers",
+   "highest_chase": "230 Adelaide Strikers",
+   "lowest_defended": "149 Adelaide Strikers"
+  },
+  {
+   "venue": "Bellerive Oval, Hobart",
+   "matches": 34,
+   "avg_first_inns": 165.9,
+   "bat_first_won": 17,
+   "results": 34,
+   "highest": "229/3 Perth Scorchers",
+   "highest_chase": "187 Hobart Hurricanes",
+   "lowest_defended": "114 Hobart Hurricanes"
+  },
+  {
+   "venue": "MCG, Melbourne",
+   "matches": 34,
+   "avg_first_inns": 159.0,
+   "bat_first_won": 14,
+   "results": 34,
+   "highest": "273/2 Melbourne Stars",
+   "highest_chase": "182 Sydney Sixers",
+   "lowest_defended": "141 Melbourne Renegades"
+  },
+  {
+   "venue": "Marvel Stadium, Melbourne",
+   "matches": 32,
+   "avg_first_inns": 168.1,
+   "bat_first_won": 14,
+   "results": 32,
+   "highest": "219/7 Perth Scorchers",
+   "highest_chase": "199 Melbourne Renegades",
+   "lowest_defended": "153 Melbourne Renegades"
+  },
+  {
+   "venue": "Perth Stadium",
+   "matches": 32,
+   "avg_first_inns": 158.8,
+   "bat_first_won": 13,
+   "results": 32,
+   "highest": "212/5 Perth Scorchers",
+   "highest_chase": "201 Sydney Sixers",
+   "lowest_defended": "147 Perth Scorchers"
+  },
+  {
+   "venue": "The Gabba, Brisbane",
+   "matches": 30,
+   "avg_first_inns": 174.1,
+   "bat_first_won": 15,
+   "results": 30,
+   "highest": "258/2 Brisbane Heat",
+   "highest_chase": "258 Brisbane Heat",
+   "lowest_defended": "132 Brisbane Heat"
+  },
+  {
+   "venue": "SCG, Sydney",
+   "matches": 28,
+   "avg_first_inns": 157.6,
+   "bat_first_won": 14,
+   "results": 26,
+   "highest": "220/3 Sydney Sixers",
+   "highest_chase": "198 Sydney Sixers",
+   "lowest_defended": "137 Sydney Sixers"
+  },
+  {
+   "venue": "Manuka Oval, Canberra",
+   "matches": 23,
+   "avg_first_inns": 165.3,
+   "bat_first_won": 8,
+   "results": 23,
+   "highest": "219/7 Sydney Thunder",
+   "highest_chase": "183 Sydney Thunder",
+   "lowest_defended": "151 Brisbane Heat"
+  },
+  {
+   "venue": "Showground Stadium, Sydney",
+   "matches": 11,
+   "avg_first_inns": 152.8,
+   "bat_first_won": 5,
+   "results": 10,
+   "highest": "203/5 Brisbane Heat",
+   "highest_chase": "155 Melbourne Stars",
+   "lowest_defended": "139 Adelaide Strikers"
+  },
+  {
+   "venue": "Metricon Stadium, Carrara",
+   "matches": 10,
+   "avg_first_inns": 153.8,
+   "bat_first_won": 3,
+   "results": 10,
+   "highest": "194/9 Sydney Sixers",
+   "highest_chase": "194 Sydney Sixers",
+   "lowest_defended": "115 Brisbane Heat"
+  }
+ ],
+ "chepauk": {
+  "venue": "Chepauk, Chennai",
+  "matches": 106,
+  "ipl": 98,
+  "t20i": 8,
+  "first": "2008",
+  "last": "2026-05-18",
+  "all": {
+   "label": "IPL + men's T20Is, 2008-2026",
+   "matches": 106,
+   "avg_first_inns": 167.3,
+   "n_first": 106,
+   "chasing_won": 49,
+   "results": 104,
+   "spin_share_balls": 43.5,
+   "spin_share_wkts": 40.9,
+   "type_known_pct": 66.6,
+   "rpo": {
+    "death": 9.6,
+    "middle": 7.55,
+    "powerplay": 8.24
+   }
+  },
+  "recent": {
+   "label": "since 2023",
+   "matches": 37,
+   "avg_first_inns": 176.1,
+   "n_first": 37,
+   "chasing_won": 22,
+   "results": 37,
+   "spin_share_balls": 40.5,
+   "spin_share_wkts": 37.2,
+   "type_known_pct": 95.5,
+   "rpo": {
+    "death": 10.12,
+    "middle": 7.9,
+    "powerplay": 9.17
+   }
+  },
+  "recent_par": 176.1,
+  "players_n": 6,
+  "players": [
+   {
+    "pid": "abb83e27",
+    "name": "Jonny Bairstow",
+    "team": "Melbourne Renegades",
+    "how": "name",
+    "matches": 7,
+    "runs": 257,
+    "balls": 181,
+    "outs": 6,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "runs_conceded": 0
+   },
+   {
+    "pid": "0a8fce53",
+    "name": "Mustafizur Rahman",
+    "team": "Melbourne Renegades",
+    "how": "name",
+    "matches": 6,
+    "runs": 0,
+    "balls": 0,
+    "outs": 0,
+    "wkts": 11,
+    "balls_bowled": 134,
+    "runs_conceded": 173
+   },
+   {
+    "pid": "9b6e1b3f",
+    "name": "Jake Fraser-McGurk",
+    "team": "Melbourne Renegades",
+    "how": "name",
+    "matches": 1,
+    "runs": 0,
+    "balls": 5,
+    "outs": 1,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "runs_conceded": 0
+   },
+   {
+    "pid": "4933f499",
+    "name": "Jason Behrendorff",
+    "team": "Melbourne Renegades",
+    "how": "name",
+    "matches": 1,
+    "runs": 0,
+    "balls": 0,
+    "outs": 0,
+    "wkts": 0,
+    "balls_bowled": 18,
+    "runs_conceded": 21
+   },
+   {
+    "pid": "3d8feaf8",
+    "name": "Mitchell Marsh",
+    "team": "Perth Scorchers",
+    "how": "name",
+    "matches": 3,
+    "runs": 17,
+    "balls": 18,
+    "outs": 3,
+    "wkts": 5,
+    "balls_bowled": 42,
+    "runs_conceded": 53
+   },
+   {
+    "pid": "fe366f34",
+    "name": "Cooper Connolly",
+    "team": "Perth Scorchers",
+    "how": "name",
+    "matches": 1,
+    "runs": 36,
+    "balls": 22,
+    "outs": 1,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "runs_conceded": 0
+   }
+  ]
+ },
+ "coverage": [
+  {
+   "season": "2020/21",
+   "matches": 61,
+   "finals": 5,
+   "first": "2020-12-10",
+   "last": "2021-02-06",
+   "no_result": 1.0
+  },
+  {
+   "season": "2021/22",
+   "matches": 60,
+   "finals": 5,
+   "first": "2021-12-05",
+   "last": "2022-01-28",
+   "no_result": 0.0
+  },
+  {
+   "season": "2022/23",
+   "matches": 61,
+   "finals": 5,
+   "first": "2022-12-13",
+   "last": "2023-02-04",
+   "no_result": 1.0
+  },
+  {
+   "season": "2023/24",
+   "matches": 41,
+   "finals": 4,
+   "first": "2023-12-07",
+   "last": "2024-01-24",
+   "no_result": 2.0
+  },
+  {
+   "season": "2024/25",
+   "matches": 42,
+   "finals": 4,
+   "first": "2024-12-15",
+   "last": "2025-01-27",
+   "no_result": 1.0
+  },
+  {
+   "season": "2025/26",
+   "matches": 44,
+   "finals": 4,
+   "first": "2025-12-14",
+   "last": "2026-01-25",
+   "no_result": 1.0
+  }
+ ],
+ "match1": "2026-12-12-melbourne-renegades-v-perth-scorchers-match-1",
+ "rules": [
+  {
+   "rule": "Opening powerplay: overs 1-4",
+   "status": "current for 2026-27",
+   "url": "https://www.cricket.com.au/news/4568917/"
+  },
+  {
+   "rule": "Power Surge: two overs, two fielders outside the circle",
+   "status": "current for 2026-27",
+   "url": "https://www.cricket.com.au/news/4568917/"
+  },
+  {
+   "rule": "Surge called by the batting side from the 11th over",
+   "status": "2020 introduction; not restated in 2026",
+   "url": "https://www.cricket.com.au/news/3305336/power-surges-bash-boosts-new-bbl-rules-revealed"
+  },
+  {
+   "rule": "84-minute innings timer; if it runs out, powerplay field restrictions for the rest of the innings",
+   "status": "current for 2026-27",
+   "url": "https://www.cricket.com.au/news/4568917/"
+  },
+  {
+   "rule": "Whether the surge must be taken by a set over",
+   "status": "not found in an official source",
+   "url": null
+  }
+ ],
+ "squadsSource": "https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder",
+ "_display": true
+}

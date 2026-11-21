@@ -202,44 +202,55 @@
  },
  "phases": {
   "labels": {
-   "powerplay": "Overs 1-6",
-   "middle": "7-15",
-   "death": "16-20"
+   "powerplay": "Powerplay (1-4)",
+   "middle": "Middle (5-16)",
+   "surge": "Power Surge (2 overs)",
+   "death": "Death (17-20)"
   },
   "teams": {
    "Perth Scorchers": {
     "batting": {
      "death": {
-      "rr": 9.55,
-      "wkts": 25,
-      "balls": 262
+      "rr": 9.07,
+      "wkts": 21,
+      "balls": 178
      },
      "middle": {
-      "rr": 8.93,
-      "wkts": 26,
-      "balls": 540
+      "rr": 8.06,
+      "wkts": 33,
+      "balls": 648
      },
      "powerplay": {
-      "rr": 8.42,
-      "wkts": 14,
-      "balls": 360
+      "rr": 8.82,
+      "wkts": 8,
+      "balls": 240
+     },
+     "surge": {
+      "rr": 14.62,
+      "wkts": 3,
+      "balls": 96
      }
     },
     "bowling": {
      "death": {
-      "rr": 7.9,
-      "wkts": 28,
-      "balls": 231
+      "rr": 8.39,
+      "wkts": 16,
+      "balls": 153
      },
      "middle": {
-      "rr": 7.54,
-      "wkts": 40,
-      "balls": 540
+      "rr": 7.12,
+      "wkts": 42,
+      "balls": 618
      },
      "powerplay": {
-      "rr": 7.83,
-      "wkts": 18,
-      "balls": 360
+      "rr": 8.4,
+      "wkts": 13,
+      "balls": 240
+     },
+     "surge": {
+      "rr": 8.5,
+      "wkts": 15,
+      "balls": 120
      }
     },
     "matches": 10
@@ -247,41 +258,52 @@
    "Brisbane Heat": {
     "batting": {
      "death": {
-      "rr": 10.37,
-      "wkts": 23,
-      "balls": 273
+      "rr": 9.45,
+      "wkts": 18,
+      "balls": 193
      },
      "middle": {
-      "rr": 8.67,
-      "wkts": 25,
-      "balls": 540
+      "rr": 8.49,
+      "wkts": 29,
+      "balls": 630
      },
      "powerplay": {
-      "rr": 8.17,
-      "wkts": 22,
-      "balls": 360
+      "rr": 8.75,
+      "wkts": 15,
+      "balls": 240
+     },
+     "surge": {
+      "rr": 10.75,
+      "wkts": 8,
+      "balls": 110
      }
     },
     "bowling": {
      "death": {
       "rr": 10.17,
-      "wkts": 26,
-      "balls": 253
+      "wkts": 20,
+      "balls": 177
      },
      "middle": {
-      "rr": 9.63,
-      "wkts": 23,
-      "balls": 535
+      "rr": 8.65,
+      "wkts": 27,
+      "balls": 619
      },
      "powerplay": {
-      "rr": 8.3,
-      "wkts": 11,
-      "balls": 360
+      "rr": 8.78,
+      "wkts": 8,
+      "balls": 240
+     },
+     "surge": {
+      "rr": 13.02,
+      "wkts": 5,
+      "balls": 112
      }
     },
     "matches": 10
    }
-  }
+  },
+  "note": "BBL phases: powerplay overs 1-4; Power Surge = the two overs the batting side took (from Cricsheet's powerplay records); middle 5-16 and death 17-20 outside the surge."
  },
  "paceSpin": {
   "Perth Scorchers": {

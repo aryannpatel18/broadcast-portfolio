@@ -203,44 +203,55 @@
  },
  "phases": {
   "labels": {
-   "powerplay": "Overs 1-6",
-   "middle": "7-15",
-   "death": "16-20"
+   "powerplay": "Powerplay (1-4)",
+   "middle": "Middle (5-16)",
+   "surge": "Power Surge (2 overs)",
+   "death": "Death (17-20)"
   },
   "teams": {
    "Sydney Thunder": {
     "batting": {
      "death": {
-      "rr": 9.83,
-      "wkts": 26,
-      "balls": 252
+      "rr": 9.77,
+      "wkts": 22,
+      "balls": 196
      },
      "middle": {
-      "rr": 8.51,
-      "wkts": 31,
-      "balls": 540
+      "rr": 7.68,
+      "wkts": 33,
+      "balls": 608
      },
      "powerplay": {
-      "rr": 7.95,
-      "wkts": 12,
-      "balls": 360
+      "rr": 8.8,
+      "wkts": 9,
+      "balls": 240
+     },
+     "surge": {
+      "rr": 11.5,
+      "wkts": 5,
+      "balls": 108
      }
     },
     "bowling": {
      "death": {
-      "rr": 10.32,
-      "wkts": 21,
-      "balls": 218
+      "rr": 9.54,
+      "wkts": 18,
+      "balls": 144
      },
      "middle": {
-      "rr": 9.45,
-      "wkts": 23,
-      "balls": 534
+      "rr": 8.58,
+      "wkts": 24,
+      "balls": 618
      },
      "powerplay": {
-      "rr": 9.53,
-      "wkts": 10,
-      "balls": 360
+      "rr": 10.55,
+      "wkts": 5,
+      "balls": 240
+     },
+     "surge": {
+      "rr": 13.8,
+      "wkts": 7,
+      "balls": 110
      }
     },
     "matches": 10
@@ -248,41 +259,52 @@
    "Sydney Sixers": {
     "batting": {
      "death": {
-      "rr": 9.97,
-      "wkts": 19,
-      "balls": 186
+      "rr": 9.12,
+      "wkts": 12,
+      "balls": 121
      },
      "middle": {
-      "rr": 7.93,
-      "wkts": 31,
-      "balls": 486
+      "rr": 7.38,
+      "wkts": 25,
+      "balls": 570
      },
      "powerplay": {
-      "rr": 7.41,
-      "wkts": 13,
-      "balls": 354
+      "rr": 7.78,
+      "wkts": 11,
+      "balls": 240
+     },
+     "surge": {
+      "rr": 12.13,
+      "wkts": 15,
+      "balls": 95
      }
     },
     "bowling": {
      "death": {
-      "rr": 8.39,
-      "wkts": 26,
-      "balls": 223
+      "rr": 8.34,
+      "wkts": 23,
+      "balls": 151
      },
      "middle": {
-      "rr": 7.2,
+      "rr": 6.65,
       "wkts": 29,
-      "balls": 486
+      "balls": 570
      },
      "powerplay": {
-      "rr": 8.09,
-      "wkts": 14,
-      "balls": 324
+      "rr": 8.56,
+      "wkts": 10,
+      "balls": 216
+     },
+     "surge": {
+      "rr": 11.38,
+      "wkts": 7,
+      "balls": 96
      }
     },
     "matches": 10
    }
-  }
+  },
+  "note": "BBL phases: powerplay overs 1-4; Power Surge = the two overs the batting side took (from Cricsheet's powerplay records); middle 5-16 and death 17-20 outside the surge."
  },
  "paceSpin": {
   "Sydney Thunder": {

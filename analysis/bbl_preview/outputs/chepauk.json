@@ -1,0 +1,42 @@
+{
+ "venue": "MA Chidambaram Stadium",
+ "matches": 106,
+ "ipl": 98,
+ "t20i": 8,
+ "first": "2008",
+ "last": "2026-05-18",
+ "all": {
+  "label": "IPL + men's T20Is, 2008-2026",
+  "matches": 106,
+  "avg_first_inns": 167.3,
+  "n_first": 106,
+  "chasing_won": 49,
+  "results": 104,
+  "spin_share_balls": 43.5,
+  "spin_share_wkts": 40.9,
+  "type_known_pct": 66.6,
+  "rpo": {
+   "death": 9.6,
+   "middle": 7.55,
+   "powerplay": 8.24
+  }
+ },
+ "recent": {
+  "label": "since 2023",
+  "matches": 37,
+  "avg_first_inns": 176.1,
+  "n_first": 37,
+  "chasing_won": 22,
+  "results": 37,
+  "spin_share_balls": 40.5,
+  "spin_share_wkts": 37.2,
+  "type_known_pct": 95.5,
+  "rpo": {
+   "death": 10.12,
+   "middle": 7.9,
+   "powerplay": 9.17
+  }
+ },
+ "recent_par": 176.1,
+ "players_n": 6
+}

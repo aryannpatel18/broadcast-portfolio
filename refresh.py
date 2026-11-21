@@ -92,6 +92,42 @@ def extract(comp: dict):
     return n
 
 
+# BBL Power Surge overs are only in Cricsheet's JSON files (powerplays per innings), not the csv2 ones.
+JSON_ZIPS = [{"key": "bbl", "zip": "bbl_json"}]
+
+
+def download_json(comp: dict, cache: dict) -> bool:
+    """Same as download(), for a JSON zip; extracted into data/raw_json/<key>."""
+    fake = {"key": comp["key"], "zip": comp["zip"]}
+    global RAW
+    raw, RAW = RAW, DATA / "raw_json"
+    try:
+        return download(fake, cache)
+    finally:
+        RAW = raw
+
+
+def extract_json(comp: dict):
+    """Extract only "<digits>.json" at the top level into a fresh folder, then swap it in (untrusted archive)."""
+    src = ZIPS / (comp["zip"] + ".zip")
+    stage = STAGING / (comp["key"] + "_json")
+    shutil.rmtree(stage, ignore_errors=True)
+    stage.mkdir(parents=True)
+    n = 0
+    with zipfile.ZipFile(src) as z:
+        for info in z.infolist():
+            name = info.filename
+            if "/" in name or "\\" in name or not name.endswith(".json") or not name[:-5].isdigit():
+                continue
+            (stage / name).write_bytes(z.read(info))
+            n += 1
+    dest = DATA / "raw_json" / comp["key"]
+    shutil.rmtree(dest, ignore_errors=True)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    stage.replace(dest)
+    return n
+
+
 def run(script: Path, *args):
     print(f"\n> {script.relative_to(ROOT)}")
     # -I: isolated mode, so nothing in the data folders can be imported by accident.
@@ -139,10 +175,20 @@ def main():
                 n = extract(comp)
                 print(f"  {'':<10} extracted {n} files")
             CACHE.write_text(json.dumps(cache, indent=1), encoding="utf-8")
+        for comp in JSON_ZIPS:
+            if download_json(comp, cache):
+                n = extract_json(comp)
+                print(f"  {'':<10} extracted {n} JSON files ({comp['key']} powerplays)")
+            CACHE.write_text(json.dumps(cache, indent=1), encoding="utf-8")
         shutil.rmtree(STAGING, ignore_errors=True)
 
     run(DATA / "pipeline.py")
     run(DATA / "validate.py")
+
+    # BBL Power Surge table (data/processed/bbl_powerplays.csv) from the JSON files, before packs use it
+    print("\n> BBL powerplays")
+    if subprocess.run([PY, "-c", "from packs.bbl import build_powerplays; d = build_powerplays(); print(f'  {len(d)} powerplay rows')"], cwd=ROOT).returncode:
+        raise SystemExit("STOPPED: BBL powerplays failed.")
 
     # Notes packs for every fixture from today (data/fixtures.csv). Provisional fixtures are built, not published.
     print("\n> make_packs.py")

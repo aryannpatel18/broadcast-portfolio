@@ -378,3 +378,62 @@ export function CaptainsCall({ x }) {
     </>
   );
 }
+
+/* BBL Power Surge (/bbl): runs an over in the two overs before, the two surge overs and the two after. x = bbl.json surge. */
+export function PowerSurgeCard({ x, seasons }) {
+  const rows = x.window, max = Math.max(...rows.map((r) => r.runs));
+  const lab = (r) => (r.rel < 0 ? `${-r.rel} before` : r.rel <= 1 ? `surge ${r.rel + 1}` : `${r.rel - 1} after`);
+  const before = rows.find((r) => r.rel === -1), s1 = rows.find((r) => r.rel === 0);
+  return (
+    <>
+      <StageTitle kicker={`Power Surge · BBL ${seasons}`} title="Two overs that change the innings"
+        sub={`${x.innings} complete two-over surges · runs and wickets an over, around the surge`} />
+      <div className="absolute left-[72px] right-[72px] top-[400px] bottom-[150px] flex items-end gap-8">
+        {rows.map((r) => {
+          const hot = r.rel === 0 || r.rel === 1;
+          return (
+            <div key={r.rel} className="flex-1 flex flex-col items-center justify-end h-full">
+              <div className="num leading-none" style={{ fontSize: 64, color: hot ? LIVE : INK }}>{r.runs.toFixed(1)}</div>
+              <div className="w-full mt-3" style={{ height: `${(r.runs / max) * 330}px`, background: hot ? LIVE : "#2a3552" }} />
+              <div className="display text-[30px] mt-4" style={{ color: hot ? LIVE : STEEL }}>{lab(r)}</div>
+              <div className="text-[24px]" style={{ color: STEEL }}>{r.wkts.toFixed(2)} wkts · {r.overs} overs</div>
+            </div>
+          );
+        })}
+      </div>
+      <div className="absolute left-[72px] right-[72px] top-[945px] text-[26px]" style={{ color: INK }}>
+        First surge over: {s1.runs.toFixed(1)} runs, {s1.wkts.toFixed(2)} wickets, against {before.runs.toFixed(1)} and {before.wkts.toFixed(2)} in the over before.
+      </div>
+    </>
+  );
+}
+
+/* BBL team card (/bbl): last season's record and phase run rates (batting v bowling) in BBL phases. t = one bbl.json team. */
+export function TeamCard({ t, season, league }) {
+  const P = [["powerplay", "Powerplay 1-4"], ["surge", "Power Surge"], ["middle", "Middle"], ["death", "Death 17-20"]];
+  return (
+    <>
+      <StageTitle kicker={`BBL ${season} · team card`} title={t.team}
+        sub={`Won ${t.won} of ${t.played}${t.nr ? `, ${t.nr} no result` : ""}${t.champion ? " · champions" : ""} · titles: ${t.titles.length}`} />
+      <div className="absolute left-[72px] right-[72px] top-[400px] grid grid-cols-4 gap-6">
+        {P.map(([k, l]) => {
+          const p = t.phases[k];
+          return (
+            <Panel key={k} style={{ padding: "28px 32px" }}>
+              <div className="display text-[30px]" style={{ color: STEEL }}>{l}</div>
+              <div className="num leading-none mt-4" style={{ fontSize: 88, color: k === "surge" ? LIVE : INK }}>{fmt(p.bat?.toFixed(1))}</div>
+              <div className="text-[24px] mt-1" style={{ color: STEEL }}>scored an over · {p.batBalls} balls</div>
+              <div className="num leading-none mt-5" style={{ fontSize: 60 }}>{fmt(p.bowl?.toFixed(1))}</div>
+              <div className="text-[24px] mt-1" style={{ color: STEEL }}>conceded · {p.bowlBalls} balls</div>
+              <div className="text-[24px] mt-3" style={{ color: STEEL }}>league {fmt(league[k]?.toFixed(1))}</div>
+            </Panel>
+          );
+        })}
+      </div>
+      <div className="absolute left-[72px] right-[72px] top-[905px] text-[28px]" style={{ color: INK }}>
+        Batting first: won {t.batFirst[0]} of {t.batFirst[1]} · chasing: won {t.chase[0]} of {t.chase[1]}
+        {t.surge ? <> · surge: {t.surge.runsLast} runs from its two overs on average, median start over {t.surge.startLast}</> : null}
+      </div>
+    </>
+  );
+}

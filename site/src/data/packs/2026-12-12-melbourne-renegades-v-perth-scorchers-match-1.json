@@ -1,6 +1,6 @@
 {
  "slug": "2026-12-12-melbourne-renegades-v-perth-scorchers-match-1",
- "published": false,
+ "published": true,
  "status": "official",
  "verified": false,
  "fixture": {
@@ -11,14 +11,15 @@
   "competition": "bbl",
   "team1": "Melbourne Renegades",
   "team2": "Perth Scorchers",
-  "venue": "MA Chidambaram Stadium",
+  "venue": "Chepauk, Chennai",
   "city": "Chennai",
   "series": "BBL|16",
   "match_no": "Match 1",
   "status": "official",
   "source_url": "https://www.cricket.com.au/matches/series/CA:4691/kfc-bbl-16",
   "notes": "CHECK: official page lists Chennai as the venue; confirm before publishing",
-  "slug": "2026-12-12-melbourne-renegades-v-perth-scorchers-match-1"
+  "slug": "2026-12-12-melbourne-renegades-v-perth-scorchers-match-1",
+  "venue_full": "MA Chidambaram Stadium"
  },
  "dataThrough": "2026-11-02",
  "scope": "in the BBL",
@@ -71,7 +72,10 @@
     "venue": "Perth Stadium",
     "result": "Perth Scorchers won by 13 runs"
    }
-  ]
+  ],
+  "last_turning": {
+   "none": "The last meeting is outside the scored matches (2023-26, full-length, full-member)."
+  }
  },
  "form": {
   "Melbourne Renegades": [
@@ -316,7 +320,7 @@
  "matchups": [
   {
    "batter": "AM Hardie",
-   "bowler": "A Zampa",
+   "bowler": "Adam Zampa",
    "team": "Perth Scorchers",
    "balls": 34,
    "runs": 55,
@@ -325,7 +329,7 @@
   },
   {
    "batter": "AJ Turner",
-   "bowler": "A Zampa",
+   "bowler": "Adam Zampa",
    "team": "Perth Scorchers",
    "balls": 32,
    "runs": 55,
@@ -334,7 +338,7 @@
   },
   {
    "batter": "AM Hardie",
-   "bowler": "W Sutherland",
+   "bowler": "Will Sutherland",
    "team": "Perth Scorchers",
    "balls": 31,
    "runs": 24,
@@ -345,7 +349,7 @@
  "players": {
   "Melbourne Renegades": [
    {
-    "player": "A Zampa",
+    "player": "Adam Zampa",
     "official": null,
     "data_since": "2012",
     "matches": 116,
@@ -381,7 +385,7 @@
     }
    },
    {
-    "player": "W Sutherland",
+    "player": "Will Sutherland",
     "official": null,
     "data_since": "2018",
     "matches": 69,
@@ -435,7 +439,7 @@
     }
    },
    {
-    "player": "J Brown",
+    "player": "Josh Brown",
     "official": null,
     "data_since": "2022",
     "matches": 42,
@@ -453,7 +457,7 @@
     }
    },
    {
-    "player": "J Fraser-McGurk",
+    "player": "Jake Fraser-McGurk",
     "official": null,
     "data_since": "2020",
     "matches": 52,
@@ -471,7 +475,7 @@
     }
    },
    {
-    "player": "TL Seifert",
+    "player": "Tim Seifert",
     "official": null,
     "data_since": "2024",
     "matches": 20,
@@ -599,7 +603,7 @@
   ],
   "Perth Scorchers": [
    {
-    "player": "JA Richardson",
+    "player": "Jhye Richardson",
     "official": null,
     "data_since": "2016",
     "matches": 80,
@@ -635,7 +639,7 @@
     }
    },
    {
-    "player": "MR Marsh",
+    "player": "Mitchell Marsh",
     "official": null,
     "data_since": "2011",
     "matches": 81,
@@ -671,7 +675,7 @@
     }
    },
    {
-    "player": "JP Inglis",
+    "player": "Josh Inglis",
     "official": null,
     "data_since": "2017",
     "matches": 77,
@@ -689,7 +693,7 @@
     }
    },
    {
-    "player": "C Connolly",
+    "player": "Cooper Connolly",
     "official": null,
     "data_since": "2023",
     "matches": 36,
@@ -707,7 +711,7 @@
     }
    },
    {
-    "player": "DA Payne",
+    "player": "David Payne",
     "official": null,
     "data_since": "2023",
     "matches": 22,
@@ -743,7 +747,7 @@
     }
    },
    {
-    "player": "FH Allen",
+    "player": "Finn Allen",
     "official": null,
     "data_since": "2024",
     "matches": 21,
@@ -779,7 +783,7 @@
     }
    },
    {
-    "player": "M Beardman",
+    "player": "Mahli Beardman",
     "official": null,
     "data_since": "2025",
     "matches": 13,
@@ -821,7 +825,7 @@
    {
     "id": "e9bef3cc9284",
     "kind": "type drought",
-    "text": "J Brown has faced 55 balls of pace in a row without being out to it, scoring 101 in the BBL (data since 2011).",
+    "text": "Josh Brown has faced 55 balls of pace in a row without being out to it, scoring 101 in the BBL (data since 2011).",
     "sample": "229 balls v pace (known types only)",
     "score": 1.42,
     "scope": "in Cricsheet data",
@@ -845,7 +849,7 @@
    {
     "id": "0adae2b54650",
     "kind": "fixture record",
-    "text": "The highest individual score in Melbourne Renegades v Perth Scorchers matches in the BBL (data since 2011) is 105 off 60 by M Klinger (2014).",
+    "text": "The highest individual score in Melbourne Renegades v Perth Scorchers matches in the BBL (data since 2011) is 105 off 60 by Michael Klinger (2014).",
     "sample": "24 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
@@ -857,5 +861,6 @@
   ],
   "all_count": 5,
   "dropped": []
- }
+ },
+ "_display": true
 }

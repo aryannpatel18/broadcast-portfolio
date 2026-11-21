@@ -199,44 +199,55 @@
  },
  "phases": {
   "labels": {
-   "powerplay": "Overs 1-6",
-   "middle": "7-15",
-   "death": "16-20"
+   "powerplay": "Powerplay (1-4)",
+   "middle": "Middle (5-16)",
+   "surge": "Power Surge (2 overs)",
+   "death": "Death (17-20)"
   },
   "teams": {
    "Melbourne Renegades": {
     "batting": {
      "death": {
-      "rr": 8.79,
-      "wkts": 30,
-      "balls": 280
+      "rr": 8.8,
+      "wkts": 25,
+      "balls": 178
      },
      "middle": {
-      "rr": 7.4,
-      "wkts": 31,
-      "balls": 540
+      "rr": 7.18,
+      "wkts": 35,
+      "balls": 642
      },
      "powerplay": {
-      "rr": 8.63,
-      "wkts": 15,
-      "balls": 360
+      "rr": 8.95,
+      "wkts": 11,
+      "balls": 240
+     },
+     "surge": {
+      "rr": 10.35,
+      "wkts": 5,
+      "balls": 120
      }
     },
     "bowling": {
      "death": {
-      "rr": 11.41,
-      "wkts": 15,
-      "balls": 172
+      "rr": 10.78,
+      "wkts": 13,
+      "balls": 123
      },
      "middle": {
-      "rr": 9.05,
-      "wkts": 30,
-      "balls": 514
+      "rr": 8.3,
+      "wkts": 28,
+      "balls": 576
      },
      "powerplay": {
-      "rr": 8.42,
-      "wkts": 12,
-      "balls": 360
+      "rr": 8.68,
+      "wkts": 9,
+      "balls": 240
+     },
+     "surge": {
+      "rr": 13.57,
+      "wkts": 7,
+      "balls": 107
      }
     },
     "matches": 10
@@ -244,41 +255,52 @@
    "Hobart Hurricanes": {
     "batting": {
      "death": {
-      "rr": 9.38,
-      "wkts": 15,
-      "balls": 172
+      "rr": 9.42,
+      "wkts": 13,
+      "balls": 130
      },
      "middle": {
-      "rr": 9.35,
-      "wkts": 27,
-      "balls": 449
+      "rr": 8.11,
+      "wkts": 24,
+      "balls": 497
      },
      "powerplay": {
-      "rr": 8.93,
-      "wkts": 15,
-      "balls": 324
+      "rr": 9.78,
+      "wkts": 12,
+      "balls": 216
+     },
+     "surge": {
+      "rr": 13.12,
+      "wkts": 8,
+      "balls": 102
      }
     },
     "bowling": {
      "death": {
-      "rr": 9.3,
-      "wkts": 23,
-      "balls": 240
+      "rr": 8.71,
+      "wkts": 16,
+      "balls": 168
      },
      "middle": {
-      "rr": 8.92,
-      "wkts": 21,
-      "balls": 438
+      "rr": 8.38,
+      "wkts": 26,
+      "balls": 528
      },
      "powerplay": {
-      "rr": 8.14,
-      "wkts": 18,
-      "balls": 354
+      "rr": 8.45,
+      "wkts": 13,
+      "balls": 240
+     },
+     "surge": {
+      "rr": 11.5,
+      "wkts": 7,
+      "balls": 96
      }
     },
     "matches": 10
    }
-  }
+  },
+  "note": "BBL phases: powerplay overs 1-4; Power Surge = the two overs the batting side took (from Cricsheet's powerplay records); middle 5-16 and death 17-20 outside the surge."
  },
  "paceSpin": {
   "Melbourne Renegades": {

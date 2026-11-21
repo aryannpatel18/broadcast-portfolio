@@ -202,44 +202,55 @@
  },
  "phases": {
   "labels": {
-   "powerplay": "Overs 1-6",
-   "middle": "7-15",
-   "death": "16-20"
+   "powerplay": "Powerplay (1-4)",
+   "middle": "Middle (5-16)",
+   "surge": "Power Surge (2 overs)",
+   "death": "Death (17-20)"
   },
   "teams": {
    "Adelaide Strikers": {
     "batting": {
      "death": {
-      "rr": 7.66,
-      "wkts": 25,
-      "balls": 221
+      "rr": 7.53,
+      "wkts": 18,
+      "balls": 161
      },
      "middle": {
-      "rr": 7.78,
-      "wkts": 31,
-      "balls": 516
+      "rr": 7.13,
+      "wkts": 32,
+      "balls": 577
      },
      "powerplay": {
-      "rr": 7.83,
-      "wkts": 19,
-      "balls": 360
+      "rr": 8.22,
+      "wkts": 14,
+      "balls": 240
+     },
+     "surge": {
+      "rr": 10.29,
+      "wkts": 11,
+      "balls": 119
      }
     },
     "bowling": {
      "death": {
-      "rr": 8.81,
-      "wkts": 21,
-      "balls": 239
+      "rr": 8.39,
+      "wkts": 18,
+      "balls": 166
      },
      "middle": {
-      "rr": 7.6,
-      "wkts": 32,
-      "balls": 540
+      "rr": 7.13,
+      "wkts": 35,
+      "balls": 618
      },
      "powerplay": {
-      "rr": 8.2,
-      "wkts": 18,
-      "balls": 360
+      "rr": 9.0,
+      "wkts": 11,
+      "balls": 240
+     },
+     "surge": {
+      "rr": 10.49,
+      "wkts": 7,
+      "balls": 115
      }
     },
     "matches": 10
@@ -247,41 +258,52 @@
    "Sydney Thunder": {
     "batting": {
      "death": {
-      "rr": 9.83,
-      "wkts": 26,
-      "balls": 252
+      "rr": 9.77,
+      "wkts": 22,
+      "balls": 196
      },
      "middle": {
-      "rr": 8.51,
-      "wkts": 31,
-      "balls": 540
+      "rr": 7.68,
+      "wkts": 33,
+      "balls": 608
      },
      "powerplay": {
-      "rr": 7.95,
-      "wkts": 12,
-      "balls": 360
+      "rr": 8.8,
+      "wkts": 9,
+      "balls": 240
+     },
+     "surge": {
+      "rr": 11.5,
+      "wkts": 5,
+      "balls": 108
      }
     },
     "bowling": {
      "death": {
-      "rr": 10.32,
-      "wkts": 21,
-      "balls": 218
+      "rr": 9.54,
+      "wkts": 18,
+      "balls": 144
      },
      "middle": {
-      "rr": 9.45,
-      "wkts": 23,
-      "balls": 534
+      "rr": 8.58,
+      "wkts": 24,
+      "balls": 618
      },
      "powerplay": {
-      "rr": 9.53,
-      "wkts": 10,
-      "balls": 360
+      "rr": 10.55,
+      "wkts": 5,
+      "balls": 240
+     },
+     "surge": {
+      "rr": 13.8,
+      "wkts": 7,
+      "balls": 110
      }
     },
     "matches": 10
    }
-  }
+  },
+  "note": "BBL phases: powerplay overs 1-4; Power Surge = the two overs the batting side took (from Cricsheet's powerplay records); middle 5-16 and death 17-20 outside the surge."
  },
  "paceSpin": {
   "Adelaide Strikers": {

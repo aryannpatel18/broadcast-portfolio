@@ -80,6 +80,12 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   gap > margin AND >= 2 pts, else "close call: either choice is reasonable"; agreement per team; EXPECTED VALUES ONLY on
   every output. Batting hand: `data/batting_hand.csv` from the hackathon players file (`data/external/`, copied read-only)
   via `analysis/names/batting_hand.py` (namelib rules executed from source, nothing written to cricket-portfolio).
+- **BBL|16 (/bbl, 21 Nov 2026):** `analysis/bbl_preview/` analysis.py -> swingers.py -> extra.py (squad status from
+  `data/bbl16_squads.csv`, cricket.com.au full squads; Chepauk venue + squad players there) -> write_findings.py.
+  `packs/bbl.py` BBL phases (PP 1-4, Power Surge from Cricsheet JSON powerplays, middle, death 17-20); refresh.py downloads
+  `bbl_json` into data/raw_json/bbl and builds `processed/bbl_powerplays.csv`. Site: `scripts/export_bbl.py` -> `bbl.json`
+  -> `pages/Bbl.jsx` + `PowerSurgeCard`, `TeamCard` graphics. RULES (Aryan): players-to-watch only from current squads
+  (others "not in a current squad"); death bowlers 60+ balls; Match 1 pack published (Chepauk).
 - **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
   Graphics package, Storylines, WPL, About/Contact.
 

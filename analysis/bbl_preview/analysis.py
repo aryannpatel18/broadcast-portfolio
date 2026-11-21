@@ -143,7 +143,7 @@ lgp["bnd"] = r3[r3.is_legal].assign(b=lambda z: z.is_four | z.is_six).groupby("b
 death = r3[(r3.bbl_phase == "death")]
 g = death.groupby("bowler_id").agg(balls=("is_legal", "sum"), runs=("bowler_runs", "sum"), w=("is_bowler_wicket", "sum"),
                                    team=("bowling_team", lambda s: s.mode().iloc[0]))
-g = g[g.balls >= 120]
+g = g[g.balls >= 60]   # Aryan, 21 Nov: 60+ death balls, sample shown
 g["econ"] = 6 * g.runs / g.balls
 g["wpo"] = 6 * g.w / g.balls
 g["runs_saved_per_over"] = 6 * lgp.loc["death", "rpb"] - g.econ

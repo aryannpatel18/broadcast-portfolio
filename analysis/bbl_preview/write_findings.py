@@ -23,6 +23,14 @@ SW = json.loads((O / "swingers" / "summary.json").read_text(encoding="utf-8"))["
 CAL = pd.read_csv(O / "swingers" / "calibration.csv")
 RO = pd.read_csv(O / "swingers" / "roles.csv")
 COV = pd.read_csv(O / "coverage_by_season.csv")
+SQ = pd.read_csv(O / "squad_status.csv").set_index("pid")
+CH = json.loads((O / "chepauk.json").read_text(encoding="utf-8"))
+CHP = pd.read_csv(O / "chepauk_players.csv")
+
+
+def squad(pid):
+    t = SQ.bbl16_team.get(pid) if pid in SQ.index else None
+    return t if isinstance(t, str) else "not in a current squad"
 PACK = json.loads((ROOT / "data" / "packs_draft" / "2026-12-12-melbourne-renegades-v-perth-scorchers-match-1.json").read_text(encoding="utf-8"))
 names = player_names()
 N = lambda s: full_name(s)
@@ -68,14 +76,15 @@ cal = tbl(["Look-up said", "Sides won", "Matches"], [[f"{100 * r.predicted:.0f}%
 
 def swt(per, role, top=True, k=6):
     t = RO[(RO.period == per) & (RO.role == role)].sort_values("adj", ascending=not top).head(k)
-    return tbl(["Player", "Team", "Role", "M", "Role-adjusted (wins)", "Verdict"],
-               [[N(names.get(r.pid, r.pid)), r.team, r.main_role, r.matches, f"{r.adj:+.2f} ± {r.adj_margin:.2f}", r.adj_verdict] for r in t.itertuples()])
+    t = t[[squad(p) != "not in a current squad" for p in t.pid]] if k else t
+    return tbl(["Player", "Team then", "BBL|16", "Role", "M", "Role-adjusted (wins)", "Verdict"],
+               [[N(names.get(r.pid, r.pid)), r.team, squad(r.pid), r.main_role, r.matches, f"{r.adj:+.2f} ± {r.adj_margin:.2f}", r.adj_verdict] for r in t.itertuples()])
 
 
-db = tbl(["Bowler", "Team", "Death balls", "Economy", "Wickets an over", "Runs saved an over v league"],
-         [[N(r.name), r.team, int(r.balls), f"{r.econ:.2f}", f"{r.wpo:.2f}", f"{r.runs_saved_per_over:+.2f}"] for r in DB.head(10).itertuples()])
-bd = tbl(["Bowler", "Team", "Balls", "Boundary %", "Expected % (his phases)", "Boundaries denied per 100 balls"],
-         [[N(r.name), r.team, int(r.balls), f"{r.boundary_pct:.1f}", f"{r.expected_pct:.1f}", f"{r.denied_per_100:+.1f} ± {1.96 * r.se:.1f}"] for r in BD.head(10).itertuples()])
+db = tbl(["Bowler", "Team then", "BBL|16", "Death balls", "Economy", "Wickets an over", "Runs saved an over v league"],
+         [[N(r.name), r.team, squad(r.bowler_id), int(r.balls), f"{r.econ:.2f}", f"{r.wpo:.2f}", f"{r.runs_saved_per_over:+.2f}"] for r in DB.itertuples()])
+bd = tbl(["Bowler", "Team then", "BBL|16", "Balls", "Boundary %", "Expected % (his phases)", "Boundaries denied per 100 balls"],
+         [[N(r.name), r.team, squad(r.bowler_id), int(r.balls), f"{r.boundary_pct:.1f}", f"{r.expected_pct:.1f}", f"{r.denied_per_100:+.1f} ± {1.96 * r.se:.1f}"] for r in BD.head(10).itertuples()])
 ov = OV.copy()
 LAB = {"ipl": "IPL", "sa20": "SA20", "ilt20": "ILT20", "cpl": "CPL", "mlc": "MLC", "t20i_m": "T20Is"}
 ovr = []
@@ -90,8 +99,8 @@ for (p, nm, team, country), g in ov.groupby(["pid", "name", "bbl_team", "country
         if not s.endswith(": "):
             parts.append(s)
     if parts:
-        ovr.append([N(nm), team, country, "; ".join(parts)])
-ovt = tbl(["Player", "BBL team", "Country (T20Is)", "Other leagues and T20Is since Jan 2024 (30+ balls faced / 60+ bowled)"], ovr)
+        ovr.append([N(nm), team, squad(p), country, "; ".join(parts)])
+ovt = tbl(["Player", "BBL team then", "BBL|16", "Country (T20Is)", "Other leagues and T20Is since Jan 2024 (30+ balls faced / 60+ bowled)"], ovr)
 der = "\n".join(f"- **{d['pair']}**: {d['matches']} matches since {d['since'][:4]}: " +
                 ", ".join(f"{k} {v}" for k, v in d.items() if k not in ("pair", "matches", "since", "no_result", "streak", "last5", "highest", "finals")) +
                 f", {d['no_result']} no result; {d['finals']} final{'s' if d['finals'] != 1 else ''} since 2015/16 (earlier seasons have no match numbers to tell finals apart). Current run: {d['streak']}. Highest total: {d['highest']}. Last meeting: {d['last5'][0]}."
@@ -106,6 +115,9 @@ bcity = B.city.dropna().unique()
 pph = PACK["phases"]
 pkt = tbl(["Team (last 10 matches)", "Side"] + list(pph["labels"].values()),
           [[t, side] + [f"{v[side].get(k, {}).get('rr', '–')} ({v[side].get(k, {}).get('wkts', '–')}w)" for k in pph["labels"]] for t, v in pph["teams"].items() for side in ("batting", "bowling")])
+chp = tbl(["Player", "BBL|16", "Matches there", "Batting", "Bowling"],
+          [[r.name, r.team, r.matches, (f"{r.runs} off {r.balls}" + (f", out {r.outs}" if r.outs else "")) if r.balls else "–",
+            (f"{r.wkts} for {r.runs_conceded} in {r.balls_bowled // 6}.{r.balls_bowled % 6} overs") if r.balls_bowled else "–"] for r in CHP.itertuples()])
 facts = "\n".join(f"- {N(f['text'])} ({f['sample']}; coverage: {f['coverage']})" for f in PACK["facts"]["top"])
 
 md = f"""# BBL|16 (2026-27) season preview: findings (for Aryan's review)
@@ -182,6 +194,12 @@ What happens around the surge (complete two-over surges; the overs before and af
 
 ## 4. Players to watch
 
+**Squads:** official BBL|16 lists from cricket.com.au's "Full squads" page (updated 19 Nov 2026), saved as
+`data/bbl16_squads.csv`. A player is linked to a squad by his full name, or by initials + surname when unique across all
+squads (a written-out first name must match exactly). "BBL|16" = his team this season; "not in a current squad" = not on
+any list (e.g. retired, unsigned). Tom Rogers is listed by both Melbourne clubs on that page, so stays unresolved. Player
+tables below show only players in a current squad where marked "squad players".
+
 **Match Swingers on the BBL** (same method as /swingers: a BBL-only look-up of past results, role-adjusted with BBL phases).
 Scored {SW['matches_in_tables']} of {SW['scored_matches']} matches since Jan 2023; accuracy {SW['brier']} (coin flip {SW['brier_coin_flip']}).
 History window: I tested 3, 5 and 8 seasons; 8 scored best and was best calibrated at the extremes, so the 2020 format change
@@ -191,21 +209,22 @@ matters less than having more history.
 
 Calibration is a little over-confident at the extremes (when it says 97%, sides won {100 * CAL.actual.iloc[-1]:.0f}%), close in the middle.
 
-Batters, {R3[0]}-{R3[-1]} (15+ matches), best role-adjusted:
+Batters, {R3[0]}-{R3[-1]} (15+ matches), best role-adjusted, squad players:
 
 {swt('2023/24-2025/26', 'bat')}
 
-Bowlers, {R3[0]}-{R3[-1]}:
+Bowlers, {R3[0]}-{R3[-1]}, squad players:
 
 {swt('2023/24-2025/26', 'bowl')}
 
-Last season ({LAST}, 6+ matches), batters then bowlers:
+Last season ({LAST}, 6+ matches), batters then bowlers, squad players:
 
 {swt('2025/26', 'bat')}
 
 {swt('2025/26', 'bowl')}
 
-**Best death bowlers** (overs 17-20 outside the surge, {R3[0]}-{R3[-1]}, 120+ balls; league death economy {S['death_league_rpo']}):
+**Death bowlers** (overs 17-20 outside the surge, {R3[0]}-{R3[-1]}, 60+ death balls, best economy first; league death economy
+{S['death_league_rpo']}; samples are small: 60 balls = 10 overs):
 
 {db}
 
@@ -245,6 +264,25 @@ Last season ({LAST}, 6+ matches), batters then bowlers:
 
 {pkt}
 
+**Chepauk, the first BBL match in India.** None of the BBL matches in the data was played in India (cities listed above). What the ground's
+men's T20 record says (IPL + men's T20Is; standard T20 phases, as these are IPL/T20I matches, not BBL):
+
+| | {CH['all']['label']} | {CH['recent']['label']} |
+|---|---|---|
+| Matches | {CH['all']['matches']} | {CH['recent']['matches']} |
+| Average first innings | {CH['all']['avg_first_inns']} | {CH['recent']['avg_first_inns']} |
+| Chasing side won | {CH['all']['chasing_won']} of {CH['all']['results']} | {CH['recent']['chasing_won']} of {CH['recent']['results']} |
+| Spin share of balls | {CH['all']['spin_share_balls']}% | {CH['recent']['spin_share_balls']}% |
+| Spin share of wickets | {CH['all']['spin_share_wkts']}% | {CH['recent']['spin_share_wkts']}% |
+| Run rate: powerplay / middle / death | {CH['all']['rpo']['powerplay']} / {CH['all']['rpo']['middle']} / {CH['all']['rpo']['death']} | {CH['recent']['rpo']['powerplay']} / {CH['recent']['rpo']['middle']} / {CH['recent']['rpo']['death']} |
+
+Bowler type known for {CH['all']['type_known_pct']}% of balls overall and {CH['recent']['type_known_pct']}% since 2023, so read
+the older spin shares as partial. Par for a first innings on recent form: about {CH['recent_par']:.0f} ({CH['recent']['matches']} matches).
+
+Renegades and Scorchers squad players at Chepauk (any T20 in the data):
+
+{chp}
+
 - Did you know (unique-stats engine):
 {facts}
 
@@ -252,11 +290,10 @@ The full pack is built (`data/packs_draft/{fx['slug']}.json`); it goes on the si
 
 ## 7. Names and limitations
 
-- Full names: 18 added from the eight Wikipedia BBL team player lists (one unique initial+surname match per team;
-  `analysis/names/add_bbl_names.py`). Four were matched from part of a page read as a summary, so check them before air:
-  Colin Munro, Mitchell Owen, David Payne, Mahli Beardman. Still shown with initials (no unique match on the team page
-  read): HJ Manenti, L Wood, T Shamsi, SH Johnson, CJ Jordan, A Zampa, OJ Peake, J Brown, PM Siddle, TK Curran,
-  RJW Topley, SW Billings, T Sangha.
+- Full names: the 13 earlier missing (Adam Zampa, Peter Siddle, Spencer Johnson, Tabraiz Shamsi, Chris Jordan, Tom Curran,
+  Reece Topley, Sam Billings, Tanveer Sangha, Luke Wood, Harry Manenti, Ollie Peake, Josh Brown) sourced from ESPNcricinfo
+  profiles, and the four summary matches confirmed there (`analysis/names/add_bbl_names2.py`). Earlier: 18 added from the eight Wikipedia BBL team player lists (one unique initial+surname match per team;
+  `analysis/names/add_bbl_names.py`).
 - BBL totals are "in the data": Cricsheet's BBL coverage isn't checked against an official match list; no-result matches
   and abandoned games without a ball aren't in phase stats.
 - Home grounds are inferred (most-played ground); the surge timing comparison is descriptive (teams choose when).

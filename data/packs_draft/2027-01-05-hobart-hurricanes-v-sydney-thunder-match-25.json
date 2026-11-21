@@ -202,44 +202,55 @@
  },
  "phases": {
   "labels": {
-   "powerplay": "Overs 1-6",
-   "middle": "7-15",
-   "death": "16-20"
+   "powerplay": "Powerplay (1-4)",
+   "middle": "Middle (5-16)",
+   "surge": "Power Surge (2 overs)",
+   "death": "Death (17-20)"
   },
   "teams": {
    "Hobart Hurricanes": {
     "batting": {
      "death": {
-      "rr": 9.38,
-      "wkts": 15,
-      "balls": 172
+      "rr": 9.42,
+      "wkts": 13,
+      "balls": 130
      },
      "middle": {
-      "rr": 9.35,
-      "wkts": 27,
-      "balls": 449
+      "rr": 8.11,
+      "wkts": 24,
+      "balls": 497
      },
      "powerplay": {
-      "rr": 8.93,
-      "wkts": 15,
-      "balls": 324
+      "rr": 9.78,
+      "wkts": 12,
+      "balls": 216
+     },
+     "surge": {
+      "rr": 13.12,
+      "wkts": 8,
+      "balls": 102
      }
     },
     "bowling": {
      "death": {
-      "rr": 9.3,
-      "wkts": 23,
-      "balls": 240
+      "rr": 8.71,
+      "wkts": 16,
+      "balls": 168
      },
      "middle": {
-      "rr": 8.92,
-      "wkts": 21,
-      "balls": 438
+      "rr": 8.38,
+      "wkts": 26,
+      "balls": 528
      },
      "powerplay": {
-      "rr": 8.14,
-      "wkts": 18,
-      "balls": 354
+      "rr": 8.45,
+      "wkts": 13,
+      "balls": 240
+     },
+     "surge": {
+      "rr": 11.5,
+      "wkts": 7,
+      "balls": 96
      }
     },
     "matches": 10
@@ -247,41 +258,52 @@
    "Sydney Thunder": {
     "batting": {
      "death": {
-      "rr": 9.83,
-      "wkts": 26,
-      "balls": 252
+      "rr": 9.77,
+      "wkts": 22,
+      "balls": 196
      },
      "middle": {
-      "rr": 8.51,
-      "wkts": 31,
-      "balls": 540
+      "rr": 7.68,
+      "wkts": 33,
+      "balls": 608
      },
      "powerplay": {
-      "rr": 7.95,
-      "wkts": 12,
-      "balls": 360
+      "rr": 8.8,
+      "wkts": 9,
+      "balls": 240
+     },
+     "surge": {
+      "rr": 11.5,
+      "wkts": 5,
+      "balls": 108
      }
     },
     "bowling": {
      "death": {
-      "rr": 10.32,
-      "wkts": 21,
-      "balls": 218
+      "rr": 9.54,
+      "wkts": 18,
+      "balls": 144
      },
      "middle": {
-      "rr": 9.45,
-      "wkts": 23,
-      "balls": 534
+      "rr": 8.58,
+      "wkts": 24,
+      "balls": 618
      },
      "powerplay": {
-      "rr": 9.53,
-      "wkts": 10,
-      "balls": 360
+      "rr": 10.55,
+      "wkts": 5,
+      "balls": 240
+     },
+     "surge": {
+      "rr": 13.8,
+      "wkts": 7,
+      "balls": 110
      }
     },
     "matches": 10
    }
-  }
+  },
+  "note": "BBL phases: powerplay overs 1-4; Power Surge = the two overs the batting side took (from Cricsheet's powerplay records); middle 5-16 and death 17-20 outside the surge."
  },
  "paceSpin": {
   "Hobart Hurricanes": {
