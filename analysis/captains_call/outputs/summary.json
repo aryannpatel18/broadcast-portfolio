@@ -1,0 +1,103 @@
+{
+ "wicket_worth_runs_death": 4.55,
+ "comps": {
+  "ipl": {
+   "label": "IPL",
+   "matches": 281,
+   "overs": 10873,
+   "agree_pct": 30.6,
+   "agree_keep_pct": 30.1,
+   "verdicts": {
+    "close call": 61.7,
+    "agree": 30.1,
+    "data's call": 8.2
+   },
+   "no_eligible_pct": 1.0,
+   "near_pct": 65.1,
+   "saving_flag_pct": 2.9,
+   "median_options": 4.0,
+   "chosen_exp_pts": -0.12,
+   "chosen_actual_pts": -0.48,
+   "by_phase_agree_keep": {
+    "death": 41.6,
+    "middle": 25.5,
+    "powerplay": 28.5
+   }
+  },
+  "t20i_m_full": {
+   "label": "Men's T20Is between full members",
+   "matches": 305,
+   "overs": 11597,
+   "agree_pct": 28.6,
+   "agree_keep_pct": 28.3,
+   "verdicts": {
+    "close call": 65.4,
+    "agree": 28.3,
+    "data's call": 6.3
+   },
+   "no_eligible_pct": 0.8,
+   "near_pct": 64.3,
+   "saving_flag_pct": 3.2,
+   "median_options": 4.0,
+   "chosen_exp_pts": 0.45,
+   "chosen_actual_pts": -0.25,
+   "by_phase_agree_keep": {
+    "death": 39.2,
+    "middle": 23.4,
+    "powerplay": 28.1
+   }
+  }
+ },
+ "biggest_2026": [
+  {
+   "comp": "ipl",
+   "text": "30 Apr 2026, Gujarat Titans bowling to Royal Challengers Bengaluru, over 18 (136/8): captain chose Arshad Khan (expected -25.3 pts for the bowling side), data's call Washington Sundar (-1.3 pts; gap 24.0 ± 9.7). The over went 7 runs, 0 wkt; bowling side's win chance moved -1.2 pts.",
+   "reason": "Washington Sundar: death 9.6 runs and 0.46 wickets an over (72 balls); Arshad Khan: 13.3 and 0.42 (56 balls). Matchups overall: v Washington Sundar x0.85 runs (231 balls v spin; 38 balls v spin); v Arshad Khan x1.00 (type unknown; type unknown)"
+  },
+  {
+   "comp": "ipl",
+   "text": "29 Apr 2026, Mumbai Indians bowling to Sunrisers Hyderabad, over 16 (chasing 244, 193/3): captain chose AM Ghazanfar (expected -6.5 pts for the bowling side), data's call Jasprit Bumrah (+7.9 pts; gap 14.4 ± 5.0). The over went 19 runs, 0 wkt; bowling side's win chance moved -21.1 pts.",
+   "reason": "Jasprit Bumrah: death 7.8 runs and 0.51 wickets an over (456 balls); AM Ghazanfar: 10.2 and 0.47 (67 balls). Matchups overall: v Jasprit Bumrah x0.95 runs (763 balls v pace; 230 balls v pace); v AM Ghazanfar x1.19 (682 balls v spin; 160 balls v spin)"
+  },
+  {
+   "comp": "ipl",
+   "text": "11 May 2026, Punjab Kings bowling to Delhi Capitals, over 19 (chasing 211, 194/6): captain chose Yash Thakur (expected -24.2 pts for the bowling side), data's call Cooper Connolly (-10.5 pts; gap 13.7 ± 11.0). The over went 22 runs, 1 wkt; bowling side's win chance moved -28.8 pts.",
+   "reason": "Cooper Connolly: death 10.0 runs and 0.43 wickets an over (67 balls); Yash Thakur: 11.6 and 0.40 (158 balls)"
+  },
+  {
+   "comp": "t20i_m_full",
+   "text": "22 Oct 2026, New Zealand bowling to India, over 20 (chasing 226, 218/6): captain chose Matt Henry (expected +9.6 pts for the bowling side), data's call LH Ferguson (+23.1 pts; gap 13.5 ± 9.9). The over went 12 runs, 0 wkt; bowling side's win chance moved -27.2 pts.",
+   "reason": "LH Ferguson: death 7.8 runs and 0.49 wickets an over (376 balls); Matt Henry: 10.0 and 0.64 (128 balls)"
+  },
+  {
+   "comp": "ipl",
+   "text": "18 Apr 2026, Royal Challengers Bengaluru bowling to Delhi Capitals, over 4 (chasing 176, 22/3): captain chose Rasikh Salam (expected -25.1 pts for the bowling side), data's call Josh Hazlewood (-12.0 pts; gap 13.1 ± 7.5). The over went 9 runs, 0 wkt; bowling side's win chance moved -19.8 pts.",
+   "reason": "Josh Hazlewood: powerplay 7.9 runs and 0.31 wickets an over (414 balls); Rasikh Salam: 10.9 and 0.22 (24 balls)"
+  },
+  {
+   "comp": "ipl",
+   "text": "26 Apr 2026, Kolkata Knight Riders bowling to Lucknow Super Giants, over 12 (chasing 156, 67/2): captain chose Kartik Tyagi (expected -11.7 pts for the bowling side), data's call Sunil Narine (-0.3 pts; gap 11.4 ± 4.0). The over went 7 runs, 0 wkt; bowling side's win chance moved -1.2 pts.",
+   "reason": "Sunil Narine: middle-overs 6.7 runs and 0.21 wickets an over (1926 balls); Kartik Tyagi: 10.5 and 0.23 (36 balls). Batting hand: Sunil Narine x1.06 runs v these batters' hands (left-hander (818 balls v that hand); left-hander (818 balls v that hand)); Kartik Tyagi x1.00. Matchups overall: v Sunil Narine x1.03 runs (215 balls v spin; 88 balls v this bowler); v Kartik Tyagi x1.09 (340 balls v pace; 1511 balls v pace)"
+  },
+  {
+   "comp": "ipl",
+   "text": "03 May 2026, Punjab Kings bowling to Gujarat Titans, over 19 (chasing 164, 147/5): captain chose Arshdeep Singh (expected -18.2 pts for the bowling side), data's call Cooper Connolly (-6.9 pts; gap 11.3 ± 9.6). The over went 6 runs, 1 wkt; bowling side's win chance moved +22.3 pts.",
+   "reason": "Cooper Connolly: death 10.0 runs and 0.43 wickets an over (67 balls); Arshdeep Singh: 11.5 and 0.47 (696 balls). Matchups overall: v Cooper Connolly x1.02 runs (113 balls v spin; 229 balls v spin); v Arshdeep Singh x1.11 (179 balls v pace; 348 balls v pace)"
+  },
+  {
+   "comp": "ipl",
+   "text": "24 May 2026, Delhi Capitals bowling to Kolkata Knight Riders, over 7 (chasing 204, 55/1): captain chose M Tiwari (expected -3.6 pts for the bowling side), data's call Kuldeep Singh Yadav (+7.7 pts; gap 11.3 ± 5.8). The over went 9 runs, 0 wkt; bowling side's win chance moved -2.9 pts.",
+   "reason": "Kuldeep Singh Yadav: middle-overs 8.3 runs and 0.34 wickets an over (1112 balls); M Tiwari: 9.3 and 0.26 (6 balls). Matchups overall: v Kuldeep Singh Yadav x0.85 runs (68 balls v spin; 266 balls v spin); v M Tiwari x0.99 (64 balls v pace; 360 balls v pace)"
+  },
+  {
+   "comp": "ipl",
+   "text": "30 Apr 2026, Gujarat Titans bowling to Royal Challengers Bengaluru, over 20 (155/8): captain chose Arshad Khan (expected -15.9 pts for the bowling side), data's call Washington Sundar (-4.7 pts; gap 11.2 ± 3.6). The over went 0 runs, 2 wkt; bowling side's win chance moved +3.9 pts.",
+   "reason": "Washington Sundar: death 9.6 runs and 0.46 wickets an over (72 balls); Arshad Khan: 13.3 and 0.42 (56 balls). Matchups overall: v Washington Sundar x0.85 runs (231 balls v spin; 38 balls v spin); v Arshad Khan x1.00 (type unknown; type unknown)"
+  },
+  {
+   "comp": "ipl",
+   "text": "28 Apr 2026, Punjab Kings bowling to Rajasthan Royals, over 18 (chasing 223, 188/4): captain chose Arshdeep Singh (expected -12.2 pts for the bowling side), data's call Cooper Connolly (-1.6 pts; gap 10.6 ± 6.4). The over went 17 runs, 0 wkt; bowling side's win chance moved -25.5 pts.",
+   "reason": "Cooper Connolly: death 10.0 runs and 0.43 wickets an over (67 balls); Arshdeep Singh: 11.3 and 0.49 (720 balls). Matchups overall: v Cooper Connolly x1.02 runs (170 balls v spin; 18 balls v spin); v Arshdeep Singh x1.17 (211 balls v pace; 65 balls v pace)"
+  }
+ ]
+}

@@ -72,6 +72,14 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   `turning_lines.json`; biggest ball per match (IPL, WPL, full-member T20Is, 2023-26); `TurningPoint` graphic;
   adds `h2h.last_turning` to packs (T20 only) and `meta.turning` to live.json. Names: `analysis/names/add_wiki_names.py`
   (Wikipedia team T20I lists, unique initial+surname match); 14 still unsure (listed there).
+- **Captain's Call (/captains-call, 21 Nov 2026):** `analysis/captains_call/` analysis.py (options per over from the
+  XI, league-relative phase records + batter v bowler/type + bowler v batting hand, shrunk; expected over -> win chance via
+  the Match Swingers look-up; last over valued properly) -> calls.py -> write_findings.py. Site: `scripts/export_captains.py`
+  -> `captains.json` + `captains/<id>.json` (lazy, compact) -> `pages/Captains.jsx` + `CaptainsCall` graphic.
+  RULES (Aryan, 21 Nov): data's call only with 60+ balls in the phase (else "little data in this phase"); shown only if
+  gap > margin AND >= 2 pts, else "close call: either choice is reasonable"; agreement per team; EXPECTED VALUES ONLY on
+  every output. Batting hand: `data/batting_hand.csv` from the hackathon players file (`data/external/`, copied read-only)
+  via `analysis/names/batting_hand.py` (namelib rules executed from source, nothing written to cricket-portfolio).
 - **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
   Graphics package, Storylines, WPL, About/Contact.
 

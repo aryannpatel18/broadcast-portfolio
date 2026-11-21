@@ -21,6 +21,7 @@ import Live from "./pages/Live.jsx";
 import Graphics from "./pages/Graphics.jsx";
 import Swingers from "./pages/Swingers.jsx";
 import Turning from "./pages/Turning.jsx";
+import Captains from "./pages/Captains.jsx";
 import { PAGES } from "./lib/pages.js";
 
 if (new URLSearchParams(location.search).has("static")) document.documentElement.classList.add("static");
@@ -37,7 +38,8 @@ createRoot(document.getElementById("root")).render(
           <Route path="/graphics" element={<Graphics />} />
           <Route path="/swingers" element={<Swingers />} />
           <Route path="/turning-points" element={<Turning />} />
-          {PAGES.filter((p) => !["/", "/upcoming", "/live", "/graphics", "/swingers", "/turning-points"].includes(p.path)).map((p) => (
+          <Route path="/captains-call" element={<Captains />} />
+          {PAGES.filter((p) => !["/", "/upcoming", "/live", "/graphics", "/swingers", "/turning-points", "/captains-call"].includes(p.path)).map((p) => (
             <Route key={p.path} path={p.path} element={<Placeholder page={p} />} />
           ))}
           <Route path="*" element={<Placeholder page={{ title: "Off air", blurb: "This page doesn't exist." }} />} />

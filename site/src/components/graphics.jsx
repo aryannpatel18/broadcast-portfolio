@@ -350,3 +350,31 @@ export function TurningPoint({ x, line }) {
     </>
   );
 }
+
+/* Captain's Call (/captains-call): one over, the captain's choice v the data's call, on expected values only.
+   x = an over from captains.json / captains/<id>.json (plus teams/comp/date for the title). */
+export function CaptainsCall({ x }) {
+  const sit = x.need != null ? `${x.bat} ${x.score}, needing ${x.need} off ${x.balls}` : `${x.bat} ${x.score}, ${x.balls} balls left`;
+  const Col = ({ label, name, exp, hot }) => (
+    <Panel style={{ flex: 1, padding: "34px 44px" }}>
+      <div className="display text-[30px]" style={{ color: STEEL }}>{label}</div>
+      <div className="display text-[64px] leading-none mt-3">{name}</div>
+      <div className="num leading-none mt-6" style={{ fontSize: 150, color: hot ? LIVE : INK }}>{exp > 0 ? "+" : ""}{exp.toFixed(1)}</div>
+      <div className="text-[26px] mt-2" style={{ color: STEEL }}>expected win-chance points for {x.bowl}</div>
+    </Panel>
+  );
+  return (
+    <>
+      <StageTitle kicker={`Captain's call · ${x.comp} · ${fmtDate(x.date)} · over ${x.over}`} title={`${x.bowl} v ${x.bat}`}
+        sub={`${sit} · ${x.phase} overs`} />
+      <div className="absolute left-[72px] right-[72px] top-[380px] flex gap-8">
+        <Col label="Captain's choice" name={x.actual} exp={x.actualExp} />
+        <Col label="Data's call" name={x.call} exp={x.callExp} hot />
+      </div>
+      <div className="absolute left-[72px] right-[72px] top-[800px] text-[28px] leading-snug" style={{ color: INK }}>
+        Gap {x.gap.toFixed(1)} ± {x.margin.toFixed(1)} points. The over went {x.runs} run{x.runs === 1 ? "" : "s"}, {x.wkts} wicket{x.wkts === 1 ? "" : "s"}.
+        <span style={{ color: STEEL }}> Expected values only: this does not say what {x.call} would have done.</span>
+      </div>
+    </>
+  );
+}
