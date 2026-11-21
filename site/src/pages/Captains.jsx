@@ -60,24 +60,8 @@ export default function Captains() {
         choice. <b>{NOTE}</b>
       </p>
 
-      {/* Lead */}
-      <section className="grid grid-cols-12 gap-x-4 md:gap-x-6 gap-y-6 mt-10">
-        <div className="col-span-12 lg:col-span-5">
-          <div className="rule2 mb-4" />
-          <div className="display text-sm text-live">Biggest clear call of 2026 · {L.comp} · {fmtDate(L.date)}</div>
-          <h2 className="head text-3xl md:text-5xl mt-2">{L.bowl} gave the {L.over === 20 ? "last" : ord(L.over)} over to {L.actual}; the data favoured {L.call}</h2>
-          <p className="mt-4 text-lg leading-relaxed">
-            {L.bat} {L.score}{L.need != null ? `, needing ${L.need} off ${L.balls}` : `, ${L.balls} balls left`}. Expected change in
-            {" "}{L.bowl}'s win chance: <span className="num">{sgn(L.actualExp)}</span> points with {L.actual}, <span className="num text-live">{sgn(L.callExp)}</span> with {L.call}
-            {" "}(gap {L.gap.toFixed(1)} ± {L.margin.toFixed(1)}). The over went {L.runs} runs, {L.wkts} wicket{L.wkts === 1 ? "" : "s"}. {L.result}.
-          </p>
-          <p className="text-sm text-steel mt-2">Why: {L.reason}</p>
-          <p className="text-sm text-steel mt-2">{NOTE} Why a captain might choose otherwise is a question for him, not a finding.</p>
-        </div>
-        <div className="col-span-12 lg:col-span-7 lg:pt-[23px]">
-          <Card x={leadOver} m={{ ...L }} />
-        </div>
-      </section>
+      {/* Lead story removed (Aryan, 21 Nov 2026) until the model uses cricket roles; see analysis/captains_call/findings.md */}
+      <p className="mt-6 cov cov-gap">Model under review: the data's calls are being reworked to respect bowling roles.</p>
 
       {/* Match picker + over by over */}
       <section className="mt-12">
