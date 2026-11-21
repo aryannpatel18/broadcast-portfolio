@@ -1,0 +1,256 @@
+{
+ "last_season": "2025/26",
+ "recent_seasons": [
+  "2023/24",
+  "2024/25",
+  "2025/26"
+ ],
+ "data_through": "2026-11-02",
+ "coverage": {
+  "2020/21": {
+   "matches": 61,
+   "finals": 5
+  },
+  "2021/22": {
+   "matches": 60,
+   "finals": 5
+  },
+  "2022/23": {
+   "matches": 61,
+   "finals": 5
+  },
+  "2023/24": {
+   "matches": 41,
+   "finals": 4
+  },
+  "2024/25": {
+   "matches": 42,
+   "finals": 4
+  },
+  "2025/26": {
+   "matches": 44,
+   "finals": 4
+  }
+ },
+ "league_rpo": {
+  "death": 9.09,
+  "middle": 7.89,
+  "powerplay": 8.79,
+  "surge": 11.6
+ },
+ "champion": {
+  "season": "2025/26",
+  "team": "Perth Scorchers",
+  "date": "2026-01-25"
+ },
+ "surge": {
+  "innings": 541,
+  "start_counts": {
+   "11": 78,
+   "12": 36,
+   "13": 65,
+   "14": 68,
+   "15": 96,
+   "16": 90,
+   "17": 77,
+   "18": 23,
+   "19": 8
+  },
+  "window": {
+   "-2": {
+    "runs": 7.53,
+    "wkts": 0.337,
+    "overs": 570
+   },
+   "-1": {
+    "runs": 7.79,
+    "wkts": 0.189,
+    "overs": 570
+   },
+   "0": {
+    "runs": 11.16,
+    "wkts": 0.444,
+    "overs": 570
+   },
+   "1": {
+    "runs": 10.53,
+    "wkts": 0.441,
+    "overs": 555
+   },
+   "2": {
+    "runs": 8.59,
+    "wkts": 0.509,
+    "overs": 529
+   },
+   "3": {
+    "runs": 9.14,
+    "wkts": 0.477,
+    "overs": 482
+   }
+  },
+  "timing": {
+   "overs 11-13": {
+    "innings": 179.0,
+    "surge_rpo": 11.26,
+    "surge_w": 0.85,
+    "at10": 76.47,
+    "w10": 2.74,
+    "from11": 83.58
+   },
+   "14-15": {
+    "innings": 164.0,
+    "surge_rpo": 10.76,
+    "surge_w": 0.86,
+    "at10": 75.33,
+    "w10": 2.75,
+    "from11": 85.21
+   },
+   "16-17": {
+    "innings": 167.0,
+    "surge_rpo": 10.3,
+    "surge_w": 0.92,
+    "at10": 75.37,
+    "w10": 2.44,
+    "from11": 82.35
+   },
+   "18-19": {
+    "innings": 31.0,
+    "surge_rpo": 11.85,
+    "surge_w": 1.06,
+    "at10": 79.77,
+    "w10": 2.71,
+    "from11": 85.77
+   }
+  },
+  "unrecorded_innings_pct": 4.4,
+  "by_innings": {
+   "1": {
+    "rpo": 11.18,
+    "wkts": 0.84,
+    "start": 15.0,
+    "n": 294
+   },
+   "2": {
+    "rpo": 10.45,
+    "wkts": 0.95,
+    "start": 14.0,
+    "n": 247
+   }
+  }
+ },
+ "death_league_rpo": 8.92,
+ "overseas_n": 24,
+ "derbies": [
+  {
+   "pair": "Sydney Sixers v Sydney Thunder",
+   "matches": 29,
+   "since": "2012-01-08",
+   "Sydney Sixers": 19,
+   "Sydney Thunder": 7,
+   "no_result": 3,
+   "streak": "Sydney Sixers 2",
+   "last5": [
+    "16 Jan 2026: Sydney Sixers won by 5 wickets",
+    "20 Dec 2025: Sydney Sixers won by 47 runs",
+    "24 Jan 2025: Sydney Thunder won by 4 wickets",
+    "17 Jan 2025: No result",
+    "21 Dec 2024: Sydney Sixers won by 5 wickets"
+   ],
+   "highest": "232/5 by Sydney Thunder (2021)",
+   "finals": 1
+  },
+  {
+   "pair": "Melbourne Stars v Melbourne Renegades",
+   "matches": 29,
+   "since": "2012-12-07",
+   "Melbourne Stars": 18,
+   "Melbourne Renegades": 11,
+   "no_result": 0,
+   "streak": "Melbourne Stars 1",
+   "last5": [
+    "10 Jan 2026: Melbourne Stars won by 8 wickets",
+    "04 Jan 2026: Melbourne Renegades won by 4 wickets",
+    "12 Jan 2025: Melbourne Stars won by 42 runs",
+    "04 Jan 2025: Melbourne Stars won by 5 wickets",
+    "13 Jan 2024: Melbourne Renegades won by 6 wickets"
+   ],
+   "highest": "208/7 by Melbourne Stars (2013)",
+   "finals": 1
+  }
+ ],
+ "streaks": {
+  "Adelaide Strikers": "1 win",
+  "Brisbane Heat": "1 defeat",
+  "Hobart Hurricanes": "1 defeat",
+  "Melbourne Renegades": "4 defeats",
+  "Melbourne Stars": "2 defeats",
+  "Perth Scorchers": "5 wins",
+  "Sydney Sixers": "1 defeat",
+  "Sydney Thunder": "1 defeat"
+ },
+ "titles": {
+  "Adelaide Strikers": {
+   "titles": [
+    "2017/18"
+   ],
+   "last_title": "2017/18",
+   "seasons_since": 8
+  },
+  "Brisbane Heat": {
+   "titles": [
+    "2012/13",
+    "2023/24"
+   ],
+   "last_title": "2023/24",
+   "seasons_since": 2
+  },
+  "Hobart Hurricanes": {
+   "titles": [
+    "2024/25"
+   ],
+   "last_title": "2024/25",
+   "seasons_since": 1
+  },
+  "Melbourne Renegades": {
+   "titles": [
+    "2018/19"
+   ],
+   "last_title": "2018/19",
+   "seasons_since": 7
+  },
+  "Melbourne Stars": {
+   "titles": [],
+   "last_title": null,
+   "seasons_since": null
+  },
+  "Perth Scorchers": {
+   "titles": [
+    "2013/14",
+    "2014/15",
+    "2016/17",
+    "2021/22",
+    "2022/23",
+    "2025/26"
+   ],
+   "last_title": "2025/26",
+   "seasons_since": 0
+  },
+  "Sydney Sixers": {
+   "titles": [
+    "2011/12",
+    "2019/20",
+    "2020/21"
+   ],
+   "last_title": "2020/21",
+   "seasons_since": 5
+  },
+  "Sydney Thunder": {
+   "titles": [
+    "2015/16"
+   ],
+   "last_title": "2015/16",
+   "seasons_since": 10
+  }
+ },
+ "first_season_in_data": "2011/12"
+}

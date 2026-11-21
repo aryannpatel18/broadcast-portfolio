@@ -145,12 +145,21 @@ def phases(fx, m, d, n=10):
     if fmt not in PHASES and fx.competition not in ("hundred_m", "hundred_w"):
         return None
     out = {"labels": PHASE_LABEL.get(fmt, PHASE_LABEL["T20"]), "teams": {}}
+    col_ph = "phase"
+    if fx.competition == "bbl":
+        # BBL phases, never the standard T20 ones: powerplay 1-4, Power Surge (the 2 overs taken), middle, death 17-20
+        from packs.bbl import LABELS, add_phase
+        d = add_phase(d)
+        d = d[d.bbl_phase != "pre-2020 format"]
+        col_ph = "bbl_phase"
+        out["labels"] = {k: LABELS[k] for k in ("powerplay", "middle", "surge", "death")}
+        out["note"] = "BBL phases: powerplay overs 1-4; Power Surge = the two overs the batting side took (from Cricsheet's powerplay records); middle 5-16 and death 17-20 outside the surge."
     for t in (fx.team1, fx.team2):
         ids = team_matches(m, t).tail(n).match_id
         td = d[d.match_id.isin(ids)]
         row = {}
         for side, col in (("batting", "batting_team"), ("bowling", "bowling_team")):
-            x = td[td[col] == t].groupby("phase").agg(runs=("total_runs", "sum"), lb=("is_legal", "sum"), w=("is_wicket", "sum"))
+            x = td[td[col] == t].groupby(col_ph).agg(runs=("total_runs", "sum"), lb=("is_legal", "sum"), w=("is_wicket", "sum"))
             row[side] = {p: {"rr": rnd(6 * r.runs / r.lb), "wkts": int(r.w), "balls": int(r.lb)} for p, r in x.iterrows() if r.lb}
         row["matches"] = len(ids)
         out["teams"][t] = row
