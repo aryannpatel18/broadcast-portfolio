@@ -1,0 +1,258 @@
+{
+ "last_season": "2026",
+ "seasons": [
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "data_through": "2026-11-02",
+ "squads": {
+  "players": 88,
+  "linked_wpl_players": 72,
+  "no_wpl_match_in_data": [
+   "Akshita Bhagat (Mumbai Indians)",
+   "Bharti Rawal (Mumbai Indians)",
+   "Deeya Yadav (Delhi Capitals)",
+   "Kirstie Gordon (Delhi Capitals)",
+   "Latika Inamdar (Mumbai Indians)",
+   "Mamatha Madiwala (Delhi Capitals)",
+   "Manali Dakshini (UP Warriorz)",
+   "Nazma Khan (Delhi Capitals)",
+   "Orla Prendergast (Gujarat Giants)",
+   "Prathyoosha Kumar (Royal Challengers Bengaluru)",
+   "Pratika Rawal (UP Warriorz)",
+   "Saanika Chalke (Mumbai Indians)",
+   "Samaira Raghav (Gujarat Giants)",
+   "Sushma Verma (UP Warriorz)",
+   "Tejal Hasabnis (Royal Challengers Bengaluru)",
+   "Uma Kashvi (Delhi Capitals)"
+  ]
+ },
+ "champions": {
+  "2023": "Mumbai Indians",
+  "2024": "Royal Challengers Bengaluru",
+  "2025": "Mumbai Indians",
+  "2026": "Royal Challengers Bengaluru"
+ },
+ "final_last": {
+  "match_id": "1513703",
+  "date": "2026-02-05",
+  "teams": [
+   "Delhi Capitals",
+   "Royal Challengers Bengaluru"
+  ],
+  "winner": "Royal Challengers Bengaluru",
+  "venue": "Kotambi Stadium, Vadodara"
+ },
+ "league_rpo_last": {
+  "death": 10.21,
+  "middle": 8.18,
+  "powerplay": 7.86
+ },
+ "death_league_rpo": 9.33,
+ "uncapped_n": 9,
+ "new_caps_n": 11,
+ "toss": {
+  "field_first": 67,
+  "matches": 87,
+  "won_after_fielding": 40,
+  "won_after_batting": 8,
+  "bat_n": 20
+ },
+ "h2h": [
+  {
+   "pair": "Delhi Capitals v Gujarat Giants",
+   "matches": 9,
+   "Delhi Capitals": 5,
+   "Gujarat Giants": 4,
+   "nr": 0,
+   "playoffs": 1,
+   "streak": "Delhi Capitals 1",
+   "last": "03 Feb 2026: Delhi Capitals won by 7 wickets"
+  },
+  {
+   "pair": "Delhi Capitals v Mumbai Indians",
+   "matches": 10,
+   "Delhi Capitals": 5,
+   "Mumbai Indians": 5,
+   "nr": 0,
+   "playoffs": 2,
+   "streak": "Delhi Capitals 1",
+   "last": "20 Jan 2026: Delhi Capitals won by 7 wickets"
+  },
+  {
+   "pair": "Delhi Capitals v Royal Challengers Bengaluru",
+   "matches": 10,
+   "Delhi Capitals": 6,
+   "Royal Challengers Bengaluru": 4,
+   "nr": 0,
+   "playoffs": 2,
+   "streak": "Royal Challengers Bengaluru 1",
+   "last": "05 Feb 2026: Royal Challengers Bengaluru won by 6 wickets"
+  },
+  {
+   "pair": "Delhi Capitals v UP Warriorz",
+   "matches": 8,
+   "Delhi Capitals": 6,
+   "UP Warriorz": 2,
+   "nr": 0,
+   "playoffs": 0,
+   "streak": "Delhi Capitals 2",
+   "last": "01 Feb 2026: Delhi Capitals won by 5 wickets"
+  },
+  {
+   "pair": "Gujarat Giants v Mumbai Indians",
+   "matches": 9,
+   "Gujarat Giants": 1,
+   "Mumbai Indians": 8,
+   "nr": 0,
+   "playoffs": 1,
+   "streak": "Gujarat Giants 1",
+   "last": "30 Jan 2026: Gujarat Giants won by 11 runs"
+  },
+  {
+   "pair": "Gujarat Giants v Royal Challengers Bengaluru",
+   "matches": 8,
+   "Gujarat Giants": 3,
+   "Royal Challengers Bengaluru": 5,
+   "nr": 0,
+   "playoffs": 0,
+   "streak": "Royal Challengers Bengaluru 2",
+   "last": "19 Jan 2026: Royal Challengers Bengaluru won by 61 runs"
+  },
+  {
+   "pair": "Gujarat Giants v UP Warriorz",
+   "matches": 8,
+   "Gujarat Giants": 5,
+   "UP Warriorz": 3,
+   "nr": 0,
+   "playoffs": 0,
+   "streak": "Gujarat Giants 5",
+   "last": "22 Jan 2026: Gujarat Giants won by 45 runs"
+  },
+  {
+   "pair": "Mumbai Indians v Royal Challengers Bengaluru",
+   "matches": 9,
+   "Mumbai Indians": 5,
+   "Royal Challengers Bengaluru": 4,
+   "nr": 0,
+   "playoffs": 1,
+   "streak": "Mumbai Indians 1",
+   "last": "26 Jan 2026: Mumbai Indians won by 15 runs"
+  },
+  {
+   "pair": "Mumbai Indians v UP Warriorz",
+   "matches": 9,
+   "Mumbai Indians": 5,
+   "UP Warriorz": 4,
+   "nr": 0,
+   "playoffs": 1,
+   "streak": "UP Warriorz 2",
+   "last": "17 Jan 2026: UP Warriorz won by 22 runs"
+  },
+  {
+   "pair": "Royal Challengers Bengaluru v UP Warriorz",
+   "matches": 8,
+   "Royal Challengers Bengaluru": 5,
+   "UP Warriorz": 2,
+   "nr": 1,
+   "playoffs": 0,
+   "streak": "Royal Challengers Bengaluru 2",
+   "last": "29 Jan 2026: Royal Challengers Bengaluru won by 8 wickets"
+  }
+ ],
+ "streaks": {
+  "Delhi Capitals": {
+   "current": "1 defeat",
+   "longest_win_run": 4,
+   "titles": [],
+   "finals": 4,
+   "seasons_without_title": 4
+  },
+  "Gujarat Giants": {
+   "current": "1 defeat",
+   "longest_win_run": 3,
+   "titles": [],
+   "finals": 0,
+   "seasons_without_title": 4
+  },
+  "Mumbai Indians": {
+   "current": "1 defeat",
+   "longest_win_run": 5,
+   "titles": [
+    "2023",
+    "2025"
+   ],
+   "finals": 2,
+   "seasons_without_title": 1
+  },
+  "Royal Challengers Bengaluru": {
+   "current": "2 wins",
+   "longest_win_run": 6,
+   "titles": [
+    "2024",
+    "2026"
+   ],
+   "finals": 2,
+   "seasons_without_title": 0
+  },
+  "UP Warriorz": {
+   "current": "3 defeats",
+   "longest_win_run": 2,
+   "titles": [],
+   "finals": 0,
+   "seasons_without_title": 4
+  }
+ },
+ "records": {
+  "hundreds": [
+   "Nat Sciver-Brunt 100 off 57, Mumbai Indians, 26 Jan 2026"
+  ],
+  "fivefors": [
+   "Tara Norris 5/29, Delhi Capitals, 05 Mar 2023",
+   "Kim Garth 5/36, Gujarat Giants, 05 Mar 2023",
+   "Marizanne Kapp 5/15, Delhi Capitals, 11 Mar 2023",
+   "Asha Sobhana 5/22, Royal Challengers Bengaluru, 24 Feb 2024",
+   "Ellyse Perry 6/15, Royal Challengers Bengaluru, 12 Mar 2024",
+   "Amelia Kerr 5/38, Mumbai Indians, 06 Mar 2025",
+   "Nandani Sharma 5/33, Delhi Capitals, 11 Jan 2026",
+   "Shreyanka Patil 5/23, Royal Challengers Bengaluru, 16 Jan 2026"
+  ],
+  "highest_totals": [
+   "225/5 UP Warriorz, 08 Mar 2025",
+   "223/2 Delhi Capitals, 05 Mar 2023",
+   "213/10 Royal Challengers Bengaluru, 08 Mar 2025"
+  ],
+  "highest_chases": [
+   "204/4 Royal Challengers Bengaluru, 05 Feb 2026",
+   "202/4 Royal Challengers Bengaluru, 14 Feb 2025",
+   "193/3 Mumbai Indians, 13 Jan 2026"
+  ],
+  "lowest_defended": [
+   "135/6 Royal Challengers Bengaluru, 15 Mar 2024",
+   "138/8 UP Warriorz, 08 Mar 2024",
+   "147/4 Gujarat Giants, 16 Mar 2023"
+  ],
+  "fastest_fifties": [
+   "Chinelle Henry 62 off 23, 22 Feb 2025",
+   "Bharti Fulmali 61 off 25, 10 Mar 2025",
+   "Grace Harris 59 off 26, 05 Mar 2023",
+   "Kiran Navgire 51 off 27, 19 Feb 2025",
+   "Richa Ghosh 64 off 27, 14 Feb 2025"
+  ]
+ },
+ "vadodara": {
+  "venue_in_data": [
+   "Kotambi Stadium, Vadodara"
+  ],
+  "matches": 17,
+  "teams": {
+   "Delhi Capitals": "6/9",
+   "Gujarat Giants": "4/8",
+   "Mumbai Indians": "2/5",
+   "Royal Challengers Bengaluru": "5/7",
+   "UP Warriorz": "0/5"
+  }
+ }
+}

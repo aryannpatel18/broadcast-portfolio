@@ -10,7 +10,7 @@ export const PAGES = [
   { path: "/storylines", title: "Stat storylines", blurb: "Talking points found in the data, with sample sizes." },
   { path: "/pre-match", title: "Pre-match notes", blurb: "A commentator's notes pack for the sample match." },
   { path: "/live", title: "Live notes", blurb: "The sample match replayed ball by ball, with the notes as they would be written." },
-  { path: "/wpl", title: "WPL", blurb: "A feature on the Women's Premier League." },
+  { path: "/wpl", title: "WPL 2027", blurb: "WPL season preview: the gap to the IPL at the death, five teams, players to watch and Match 1 in Vadodara." },
   { path: "/about", title: "About", blurb: "Former Baroda U-14 cricketer turned data analyst." },
   { path: "/contact", title: "Contact", blurb: "Get in touch." },
 ];

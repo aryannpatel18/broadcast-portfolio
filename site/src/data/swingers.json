@@ -4381,7 +4381,7 @@
         "rank": 4
        },
        {
-        "name": "JL Jonassen",
+        "name": "Jess Jonassen",
         "team": "Delhi Capitals",
         "role": "finisher",
         "matches": 18,
@@ -4397,7 +4397,7 @@
         "rank": 5
        },
        {
-        "name": "RP Yadav",
+        "name": "Radha Yadav",
         "team": "Royal Challengers Bengaluru",
         "role": "finisher",
         "matches": 15,
@@ -4430,7 +4430,7 @@
        },
        {
         "name": "Sophie Devine",
-        "team": "Royal Challengers Bangalore",
+        "team": "Royal Challengers Bengaluru",
         "role": "opener",
         "matches": 26,
         "adj": 0.68,
@@ -4511,7 +4511,7 @@
         "rank": 47
        },
        {
-        "name": "P Vastrakar",
+        "name": "Pooja Vastrakar",
         "team": "Mumbai Indians",
         "role": "finisher",
         "matches": 10,
@@ -4527,7 +4527,7 @@
         "rank": 46
        },
        {
-        "name": "S Sehrawat",
+        "name": "Shweta Sehrawat",
         "team": "UP Warriorz",
         "role": "finisher",
         "matches": 26,
@@ -4775,8 +4775,8 @@
         "rank": 8
        },
        {
-        "name": "S Molineux",
-        "team": "Royal Challengers Bangalore",
+        "name": "Sophie Molineux",
+        "team": "Royal Challengers Bengaluru",
         "role": "mostly powerplay",
         "matches": 10,
         "adj": 0.72,
@@ -4791,8 +4791,8 @@
         "rank": 9
        },
        {
-        "name": "SR Patil",
-        "team": "Royal Challengers Bangalore",
+        "name": "Shreyanka Patil",
+        "team": "Royal Challengers Bengaluru",
         "role": "mostly middle",
         "matches": 24,
         "adj": 0.68,
@@ -4858,7 +4858,7 @@
        },
        {
         "name": "Renuka Singh",
-        "team": "Royal Challengers Bangalore",
+        "team": "Royal Challengers Bengaluru",
         "role": "mostly powerplay",
         "matches": 31,
         "adj": -1.12,
@@ -4889,7 +4889,7 @@
         "rank": 38
        },
        {
-        "name": "K Goud",
+        "name": "Kranti Goud",
         "team": "UP Warriorz",
         "role": "mostly powerplay",
         "matches": 16,
@@ -5091,7 +5091,7 @@
         "rank": 7
        },
        {
-        "name": "NJ Carey",
+        "name": "Nicola Carey",
         "team": "Mumbai Indians",
         "role": "middle order",
         "matches": 6,
@@ -5237,7 +5237,7 @@
         "rank": 35
        },
        {
-        "name": "AB Sharma",
+        "name": "Anushka Sharma",
         "team": "Gujarat Giants",
         "role": "top order",
         "matches": 7,
@@ -5253,7 +5253,7 @@
         "rank": 34
        },
        {
-        "name": "S Sehrawat",
+        "name": "Shweta Sehrawat",
         "team": "UP Warriorz",
         "role": "finisher",
         "matches": 6,
@@ -5341,7 +5341,7 @@
         "rank": 2
        },
        {
-        "name": "LK Bell",
+        "name": "Lauren Bell",
         "team": "Royal Challengers Bengaluru",
         "role": "mostly powerplay",
         "matches": 9,
@@ -5389,7 +5389,7 @@
         "rank": 5
        },
        {
-        "name": "SG Satghare",
+        "name": "Sayali Satghare",
         "team": "Royal Challengers Bengaluru",
         "role": "mostly powerplay",
         "matches": 6,
@@ -5551,7 +5551,7 @@
         "rank": 29
        },
        {
-        "name": "K Goud",
+        "name": "Kranti Goud",
         "team": "UP Warriorz",
         "role": "mostly powerplay",
         "matches": 8,
@@ -5599,7 +5599,7 @@
         "rank": 26
        },
        {
-        "name": "S Asha",
+        "name": "Asha Sobhana",
         "team": "UP Warriorz",
         "role": "mostly middle",
         "matches": 8,
@@ -6678,7 +6678,7 @@
         "rank": 66
        },
        {
-        "name": "BS Fulmali",
+        "name": "Bharti Fulmali",
         "team": "India",
         "role": "finisher",
         "matches": 8,
@@ -6734,7 +6734,7 @@
         "rank": 1
        },
        {
-        "name": "N Shree Charani",
+        "name": "N Sree Charani",
         "team": "India",
         "role": "mostly middle",
         "matches": 20,

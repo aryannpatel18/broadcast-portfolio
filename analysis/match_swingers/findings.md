@@ -299,9 +299,9 @@ Matches scored: 86 of 88 (since 2023; 2 left out: too few similar past matches).
 | 5 | Beth Mooney | Gujarat Giants | 26 | +1.98 ± 1.49 | +0.076 ± 0.057 | 780 |
 | 6 | Meg Lanning | Delhi Capitals | 34 | +1.92 ± 1.49 | +0.056 ± 0.044 | 1200 |
 | 7 | Smriti Mandhana | Royal Challengers Bengaluru | 34 | +1.83 ± 1.71 | +0.054 ± 0.050 | 1023 |
-| 8 | Sophie Devine | Royal Challengers Bangalore | 26 | +1.37 ± 1.79 | +0.053 ± 0.069 | 645 |
+| 8 | Sophie Devine | Royal Challengers Bengaluru | 26 | +1.37 ± 1.79 | +0.053 ± 0.069 | 645 |
 | 9 | Ashleigh Gardner | Gujarat Giants | 33 | +1.10 ± 1.72 | +0.033 ± 0.052 | 811 |
-| 10 | JL Jonassen | Delhi Capitals | 18 | +0.98 ± 1.63 | +0.055 ± 0.091 | 295 |
+| 10 | Jess Jonassen | Delhi Capitals | 18 | +0.98 ± 1.63 | +0.055 ± 0.091 | 295 |
 
 
 Worst 10:
@@ -309,11 +309,11 @@ Worst 10:
 | # | Player | Team | Matches | Total swing (wins) | Per match | Runs |
 |---|---|---|---|---|---|---|
 | 1 | Deepti Sharma | UP Warriorz | 31 | -1.14 ± 1.09 | -0.037 ± 0.035 | 638 |
-| 2 | P Vastrakar | Mumbai Indians | 10 | -0.95 ± 1.15 | -0.095 ± 0.115 | 126 |
+| 2 | Pooja Vastrakar | Mumbai Indians | 10 | -0.95 ± 1.15 | -0.095 ± 0.115 | 126 |
 | 3 | S Rana | Delhi Capitals | 13 | -0.79 ± 0.86 | -0.061 ± 0.066 | 136 |
 | 4 | Marizanne Kapp | Delhi Capitals | 26 | -0.76 ± 1.28 | -0.029 ± 0.049 | 411 |
 | 5 | Simran Shaikh | UP Warriorz | 14 | -0.74 ± 0.44 | -0.053 ± 0.031 | 115 |
-| 6 | S Sehrawat | UP Warriorz | 26 | -0.73 ± 0.66 | -0.028 ± 0.025 | 307 |
+| 6 | Shweta Sehrawat | UP Warriorz | 26 | -0.73 ± 0.66 | -0.028 ± 0.025 | 307 |
 | 7 | Dayalan Hemalatha | Gujarat Giants | 22 | -0.63 ± 0.86 | -0.029 ± 0.039 | 304 |
 | 8 | Amelia Kerr | Mumbai Indians | 28 | -0.47 ± 1.03 | -0.017 ± 0.037 | 511 |
 | 9 | Phoebe Litchfield | Gujarat Giants | 20 | -0.37 ± 0.74 | -0.018 ± 0.037 | 442 |
@@ -330,12 +330,12 @@ Rank agreement with runs (Spearman): 0.56.
 | 2 | Hayley Matthews | Mumbai Indians | 33 | +0.67 ± 1.91 | +0.020 ± 0.058 | 46 |
 | 3 | Marizanne Kapp | Delhi Capitals | 33 | +0.63 ± 1.75 | +0.019 ± 0.053 | 38 |
 | 4 | Georgia Wareham | Royal Challengers Bengaluru | 27 | +0.57 ± 1.62 | +0.021 ± 0.060 | 27 |
-| 5 | S Molineux | Royal Challengers Bangalore | 10 | +0.36 ± 1.37 | +0.036 ± 0.137 | 12 |
+| 5 | Sophie Molineux | Royal Challengers Bengaluru | 10 | +0.36 ± 1.37 | +0.036 ± 0.137 | 12 |
 | 6 | Sophie Ecclestone | UP Warriorz | 33 | +0.27 ± 1.27 | +0.008 ± 0.039 | 43 |
-| 7 | S Asha | Royal Challengers Bangalore | 22 | +0.26 ± 1.72 | +0.012 ± 0.078 | 20 |
-| 8 | IECM Wong | Mumbai Indians | 11 | +0.24 ± 0.74 | +0.022 ± 0.067 | 18 |
+| 7 | Asha Sobhana | Royal Challengers Bengaluru | 22 | +0.26 ± 1.72 | +0.012 ± 0.078 | 20 |
+| 8 | Issy Wong | Mumbai Indians | 11 | +0.24 ± 0.74 | +0.022 ± 0.067 | 18 |
 | 9 | Kim Garth | Royal Challengers Bengaluru | 15 | +0.11 ± 1.05 | +0.007 ± 0.070 | 19 |
-| 10 | S Gupta | Mumbai Indians | 11 | +0.11 ± 0.64 | +0.010 ± 0.059 | 5 |
+| 10 | Sanskriti Gupta | Mumbai Indians | 11 | +0.11 ± 0.64 | +0.010 ± 0.059 | 5 |
 
 
 Worst 10:
@@ -345,10 +345,10 @@ Worst 10:
 | 1 | Nat Sciver-Brunt | Mumbai Indians | 35 | -2.23 ± 2.33 | -0.064 ± 0.067 | 40 |
 | 2 | Ashleigh Gardner | Gujarat Giants | 33 | -2.10 ± 1.46 | -0.064 ± 0.044 | 31 |
 | 3 | S Rana | Gujarat Giants | 25 | -2.08 ± 1.49 | -0.083 ± 0.060 | 13 |
-| 4 | Renuka Singh | Royal Challengers Bangalore | 31 | -1.93 ± 1.62 | -0.062 ± 0.052 | 20 |
+| 4 | Renuka Singh | Royal Challengers Bengaluru | 31 | -1.93 ± 1.62 | -0.062 ± 0.052 | 20 |
 | 5 | Annabel Sutherland | Delhi Capitals | 16 | -1.31 ± 1.81 | -0.082 ± 0.113 | 13 |
 | 6 | Rajeshwari Gayakwad | UP Warriorz | 24 | -1.29 ± 0.95 | -0.054 ± 0.040 | 24 |
-| 7 | K Goud | UP Warriorz | 16 | -1.09 ± 0.76 | -0.068 ± 0.047 | 9 |
+| 7 | Kranti Goud | UP Warriorz | 16 | -1.09 ± 0.76 | -0.068 ± 0.047 | 9 |
 | 8 | Deandra Dottin | Gujarat Giants | 11 | -0.96 ± 0.78 | -0.088 ± 0.071 | 11 |
 | 9 | K Anjali Sarvani | UP Warriorz | 14 | -0.89 ± 0.45 | -0.064 ± 0.032 | 7 |
 | 10 | TM McGrath | UP Warriorz | 11 | -0.77 ± 0.80 | -0.070 ± 0.073 | 5 |
@@ -527,8 +527,8 @@ What the average ball is worth by role (2023-26, in hundredths of a win per ball
 | Women's T20Is between full members | bowl | Chinelle Henry | mostly powerplay | -1.49 ± 1.13 | -1.06 ± 1.14 | clearly negative | within margin |
 | Women's T20Is between full members | bowl | Tuba Hassan | mostly middle | -1.14 ± 1.07 | -0.96 ± 1.07 | clearly negative | within margin |
 | Women's T20Is between full members | bowl | Amanjot Kaur | mostly middle | -0.66 ± 0.59 | -0.54 ± 0.59 | clearly negative | within margin |
-| Women's T20Is between full members | bowl | K Goud | mostly powerplay | -0.61 ± 0.54 | -0.33 ± 0.54 | clearly negative | within margin |
-| Women's T20Is between full members | bowl | S Molineux | mostly middle | +0.64 ± 0.72 | +0.92 ± 0.73 | within margin | clearly positive |
+| Women's T20Is between full members | bowl | Kranti Goud | mostly powerplay | -0.61 ± 0.54 | -0.33 ± 0.54 | clearly negative | within margin |
+| Women's T20Is between full members | bowl | Sophie Molineux | mostly middle | +0.64 ± 0.72 | +0.92 ± 0.73 | within margin | clearly positive |
 | Women's T20Is between full members | bowl | Annabel Sutherland | mostly middle | +1.22 ± 1.32 | +1.62 ± 1.33 | within margin | clearly positive |
 | Women's T20Is between full members | bowl | Linsey Smith | mostly powerplay | +1.56 ± 1.67 | +1.93 ± 1.68 | within margin | clearly positive |
 | WPL | bat | Yastika Bhatia | opener | -0.08 ± 0.85 | -0.85 ± 0.84 | within margin | clearly negative |
@@ -580,14 +580,14 @@ Biggest gaps (2023-26):
 - IPL: **Vaibhav Arora** (Kolkata Knight Riders) is 77 of 84 on swing but 20 on wickets (44 wickets, -1.31 wins).
 - IPL: **Mitchell Starc** (Delhi Capitals) is 80 of 84 on swing but 24 on wickets (42 wickets, -1.75 wins).
 - WPL: **Shikha Pandey** (Delhi Capitals) is 17 of 48 on swing but 43 on runs (120 runs, +0.67 wins).
-- WPL: **RP Yadav** (Royal Challengers Bengaluru) is 15 of 48 on swing but 38 on runs (188 runs, +0.78 wins).
-- WPL: **JL Jonassen** (Delhi Capitals) is 10 of 48 on swing but 32 on runs (295 runs, +0.98 wins).
+- WPL: **Radha Yadav** (Royal Challengers Bengaluru) is 15 of 48 on swing but 38 on runs (188 runs, +0.78 wins).
+- WPL: **Jess Jonassen** (Delhi Capitals) is 10 of 48 on swing but 32 on runs (295 runs, +0.98 wins).
 - WPL: **Deepti Sharma** (UP Warriorz) is 48 of 48 on swing but 16 on runs (638 runs, -1.14 wins).
 - WPL: **Amelia Kerr** (Mumbai Indians) is 41 of 48 on swing but 17 on runs (511 runs, -0.47 wins).
 - WPL: **Harleen Deol** (Gujarat Giants) is 36 of 48 on swing but 14 on runs (649 runs, -0.12 wins).
-- WPL: **S Gupta** (Mumbai Indians) is 10 of 42 on swing but 41 on wickets (5 wickets, +0.11 wins).
-- WPL: **S Molineux** (Royal Challengers Bangalore) is 5 of 42 on swing but 33 on wickets (12 wickets, +0.36 wins).
-- WPL: **P Vastrakar** (Mumbai Indians) is 12 of 42 on swing but 39 on wickets (7 wickets, +0.08 wins).
+- WPL: **Sanskriti Gupta** (Mumbai Indians) is 10 of 42 on swing but 41 on wickets (5 wickets, +0.11 wins).
+- WPL: **Sophie Molineux** (Royal Challengers Bengaluru) is 5 of 42 on swing but 33 on wickets (12 wickets, +0.36 wins).
+- WPL: **Pooja Vastrakar** (Mumbai Indians) is 12 of 42 on swing but 39 on wickets (7 wickets, +0.08 wins).
 - WPL: **Nat Sciver-Brunt** (Mumbai Indians) is 42 of 42 on swing but 4 on wickets (40 wickets, -2.23 wins).
 - WPL: **Ashleigh Gardner** (Gujarat Giants) is 41 of 42 on swing but 9 on wickets (31 wickets, -2.10 wins).
 - WPL: **Deepti Sharma** (UP Warriorz) is 32 of 42 on swing but 7 on wickets (34 wickets, -0.73 wins).

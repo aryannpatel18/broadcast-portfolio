@@ -409,13 +409,13 @@ export function PowerSurgeCard({ x, seasons }) {
 }
 
 /* BBL team card (/bbl): last season's record and phase run rates (batting v bowling) in BBL phases. t = one bbl.json team. */
-export function TeamCard({ t, season, league }) {
-  const P = [["powerplay", "Powerplay 1-4"], ["surge", "Power Surge"], ["middle", "Middle"], ["death", "Death 17-20"]];
+const BBL_PHASES = [["powerplay", "Powerplay 1-4"], ["surge", "Power Surge"], ["middle", "Middle"], ["death", "Death 17-20"]];
+export function TeamCard({ t, season, league, comp = "BBL", P = BBL_PHASES, foot }) {
   return (
     <>
-      <StageTitle kicker={`BBL ${season} · team card`} title={t.team}
+      <StageTitle kicker={`${comp} ${season} · team card`} title={t.team}
         sub={`Won ${t.won} of ${t.played}${t.nr ? `, ${t.nr} no result` : ""}${t.champion ? " · champions" : ""} · titles: ${t.titles.length}`} />
-      <div className="absolute left-[72px] right-[72px] top-[400px] grid grid-cols-4 gap-6">
+      <div className={`absolute left-[72px] right-[72px] top-[400px] grid gap-6 ${P.length === 3 ? "grid-cols-3" : "grid-cols-4"}`}>
         {P.map(([k, l]) => {
           const p = t.phases[k];
           return (
@@ -431,8 +431,42 @@ export function TeamCard({ t, season, league }) {
         })}
       </div>
       <div className="absolute left-[72px] right-[72px] top-[905px] text-[28px]" style={{ color: INK }}>
-        Batting first: won {t.batFirst[0]} of {t.batFirst[1]} · chasing: won {t.chase[0]} of {t.chase[1]}
+        {foot || <>Batting first: won {t.batFirst[0]} of {t.batFirst[1]} · chasing: won {t.chase[0]} of {t.chase[1]}</>}
         {t.surge ? <> · surge: {t.surge.runsLast} runs from its two overs on average, median start over {t.surge.startLast}</> : null}
+      </div>
+    </>
+  );
+}
+
+/* WPL v men's IPL phase gap (/wpl). Two competitions side by side, never one mixed stat. x = wpl.json gap. */
+export function PhaseGapCard({ x }) {
+  const L = { powerplay: "Powerplay 1-6", middle: "Middle 7-15", death: "Death 16-20" };
+  const max = Math.max(...x.rows.map((r) => r.ipl));
+  return (
+    <>
+      <StageTitle kicker={`WPL v men's IPL · ${x.season} · runs an over`} title="The gap closes at the death"
+        sub={`Two competitions compared phase by phase · WPL ${x.wplMatches} matches, IPL ${x.iplMatches} matches`} />
+      <div className="absolute left-[72px] right-[72px] top-[390px] grid grid-cols-3 gap-10">
+        {x.rows.map((r) => (
+          <div key={r.phase}>
+            <div className="display text-[32px]" style={{ color: STEEL }}>{L[r.phase]}</div>
+            {[["WPL", r.wpl, r.wplBalls, LIVE], ["IPL (men)", r.ipl, r.iplBalls, INK]].map(([c, v, b, col]) => (
+              <div key={c} className="mt-5">
+                <div className="flex items-baseline justify-between text-[26px]" style={{ color: STEEL }}>
+                  <span className="display">{c}</span><span>{b} balls</span>
+                </div>
+                <div className="flex items-center gap-4 mt-1">
+                  <div style={{ height: 34, width: `${(v / max) * 78}%`, background: col === LIVE ? LIVE : "#2a3552" }} />
+                  <span className="num text-[48px]" style={{ color: col }}>{v.toFixed(2)}</span>
+                </div>
+              </div>
+            ))}
+            <div className="mt-6 text-[30px]" style={{ color: INK }}>gap <span className="num" style={{ color: LIVE, fontSize: 64 }}>{r.gap.toFixed(2)}</span></div>
+          </div>
+        ))}
+      </div>
+      <div className="absolute left-[72px] right-[72px] top-[930px] text-[26px]" style={{ color: INK }}>
+        Powerplay gap {x.first.pp.toFixed(2)} in {x.first.season}, {x.last.pp.toFixed(2)} in {x.season} · death gap {x.first.death.toFixed(2)}, then {x.last.death.toFixed(2)}
       </div>
     </>
   );

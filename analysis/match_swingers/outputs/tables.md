@@ -124,7 +124,7 @@ Rank agreement with runs (Spearman): 0.60.
 | 7 | Liam Dawson | England | 11 | +0.37 ± 0.71 | +0.034 ± 0.064 | 18 |
 | 8 | Jamie Overton | England | 8 | +0.35 ± 0.50 | +0.044 ± 0.062 | 12 |
 | 9 | Maheesh Theekshana | Sri Lanka | 14 | +0.33 ± 1.36 | +0.024 ± 0.097 | 16 |
-| 10 | A Zampa | Australia | 9 | +0.27 ± 0.56 | +0.030 ± 0.063 | 15 |
+| 10 | Adam Zampa | Australia | 9 | +0.27 ± 0.56 | +0.030 ± 0.063 | 15 |
 
 
 Worst 10:
@@ -307,9 +307,9 @@ Matches scored: 86 of 88 (since 2023; 2 left out: too few similar past matches).
 | 5 | Beth Mooney | Gujarat Giants | 26 | +1.98 ± 1.49 | +0.076 ± 0.057 | 780 |
 | 6 | Meg Lanning | Delhi Capitals | 34 | +1.92 ± 1.49 | +0.056 ± 0.044 | 1200 |
 | 7 | Smriti Mandhana | Royal Challengers Bengaluru | 34 | +1.83 ± 1.71 | +0.054 ± 0.050 | 1023 |
-| 8 | Sophie Devine | Royal Challengers Bangalore | 26 | +1.37 ± 1.79 | +0.053 ± 0.069 | 645 |
+| 8 | Sophie Devine | Royal Challengers Bengaluru | 26 | +1.37 ± 1.79 | +0.053 ± 0.069 | 645 |
 | 9 | Ashleigh Gardner | Gujarat Giants | 33 | +1.10 ± 1.72 | +0.033 ± 0.052 | 811 |
-| 10 | JL Jonassen | Delhi Capitals | 18 | +0.98 ± 1.63 | +0.055 ± 0.091 | 295 |
+| 10 | Jess Jonassen | Delhi Capitals | 18 | +0.98 ± 1.63 | +0.055 ± 0.091 | 295 |
 
 
 Worst 10:
@@ -317,11 +317,11 @@ Worst 10:
 | # | Player | Team | Matches | Total swing (wins) | Per match | Runs |
 |---|---|---|---|---|---|---|
 | 1 | Deepti Sharma | UP Warriorz | 31 | -1.14 ± 1.09 | -0.037 ± 0.035 | 638 |
-| 2 | P Vastrakar | Mumbai Indians | 10 | -0.95 ± 1.15 | -0.095 ± 0.115 | 126 |
+| 2 | Pooja Vastrakar | Mumbai Indians | 10 | -0.95 ± 1.15 | -0.095 ± 0.115 | 126 |
 | 3 | S Rana | Delhi Capitals | 13 | -0.79 ± 0.86 | -0.061 ± 0.066 | 136 |
 | 4 | Marizanne Kapp | Delhi Capitals | 26 | -0.76 ± 1.28 | -0.029 ± 0.049 | 411 |
 | 5 | Simran Shaikh | UP Warriorz | 14 | -0.74 ± 0.44 | -0.053 ± 0.031 | 115 |
-| 6 | S Sehrawat | UP Warriorz | 26 | -0.73 ± 0.66 | -0.028 ± 0.025 | 307 |
+| 6 | Shweta Sehrawat | UP Warriorz | 26 | -0.73 ± 0.66 | -0.028 ± 0.025 | 307 |
 | 7 | Dayalan Hemalatha | Gujarat Giants | 22 | -0.63 ± 0.86 | -0.029 ± 0.039 | 304 |
 | 8 | Amelia Kerr | Mumbai Indians | 28 | -0.47 ± 1.03 | -0.017 ± 0.037 | 511 |
 | 9 | Phoebe Litchfield | Gujarat Giants | 20 | -0.37 ± 0.74 | -0.018 ± 0.037 | 442 |
@@ -339,12 +339,12 @@ Rank agreement with runs (Spearman): 0.56.
 | 2 | Hayley Matthews | Mumbai Indians | 33 | +0.67 ± 1.91 | +0.020 ± 0.058 | 46 |
 | 3 | Marizanne Kapp | Delhi Capitals | 33 | +0.63 ± 1.75 | +0.019 ± 0.053 | 38 |
 | 4 | Georgia Wareham | Royal Challengers Bengaluru | 27 | +0.57 ± 1.62 | +0.021 ± 0.060 | 27 |
-| 5 | S Molineux | Royal Challengers Bangalore | 10 | +0.36 ± 1.37 | +0.036 ± 0.137 | 12 |
+| 5 | Sophie Molineux | Royal Challengers Bengaluru | 10 | +0.36 ± 1.37 | +0.036 ± 0.137 | 12 |
 | 6 | Sophie Ecclestone | UP Warriorz | 33 | +0.27 ± 1.27 | +0.008 ± 0.039 | 43 |
-| 7 | S Asha | Royal Challengers Bangalore | 22 | +0.26 ± 1.72 | +0.012 ± 0.078 | 20 |
-| 8 | IECM Wong | Mumbai Indians | 11 | +0.24 ± 0.74 | +0.022 ± 0.067 | 18 |
+| 7 | Asha Sobhana | Royal Challengers Bengaluru | 22 | +0.26 ± 1.72 | +0.012 ± 0.078 | 20 |
+| 8 | Issy Wong | Mumbai Indians | 11 | +0.24 ± 0.74 | +0.022 ± 0.067 | 18 |
 | 9 | Kim Garth | Royal Challengers Bengaluru | 15 | +0.11 ± 1.05 | +0.007 ± 0.070 | 19 |
-| 10 | S Gupta | Mumbai Indians | 11 | +0.11 ± 0.64 | +0.010 ± 0.059 | 5 |
+| 10 | Sanskriti Gupta | Mumbai Indians | 11 | +0.11 ± 0.64 | +0.010 ± 0.059 | 5 |
 
 
 Worst 10:
@@ -354,10 +354,10 @@ Worst 10:
 | 1 | Nat Sciver-Brunt | Mumbai Indians | 35 | -2.23 ± 2.33 | -0.064 ± 0.067 | 40 |
 | 2 | Ashleigh Gardner | Gujarat Giants | 33 | -2.10 ± 1.46 | -0.064 ± 0.044 | 31 |
 | 3 | S Rana | Gujarat Giants | 25 | -2.08 ± 1.49 | -0.083 ± 0.060 | 13 |
-| 4 | Renuka Singh | Royal Challengers Bangalore | 31 | -1.93 ± 1.62 | -0.062 ± 0.052 | 20 |
+| 4 | Renuka Singh | Royal Challengers Bengaluru | 31 | -1.93 ± 1.62 | -0.062 ± 0.052 | 20 |
 | 5 | Annabel Sutherland | Delhi Capitals | 16 | -1.31 ± 1.81 | -0.082 ± 0.113 | 13 |
 | 6 | Rajeshwari Gayakwad | UP Warriorz | 24 | -1.29 ± 0.95 | -0.054 ± 0.040 | 24 |
-| 7 | K Goud | UP Warriorz | 16 | -1.09 ± 0.76 | -0.068 ± 0.047 | 9 |
+| 7 | Kranti Goud | UP Warriorz | 16 | -1.09 ± 0.76 | -0.068 ± 0.047 | 9 |
 | 8 | Deandra Dottin | Gujarat Giants | 11 | -0.96 ± 0.78 | -0.088 ± 0.071 | 11 |
 | 9 | K Anjali Sarvani | UP Warriorz | 14 | -0.89 ± 0.45 | -0.064 ± 0.032 | 7 |
 | 10 | TM McGrath | UP Warriorz | 11 | -0.77 ± 0.80 | -0.070 ± 0.073 | 5 |
@@ -377,7 +377,7 @@ Rank agreement with wickets (Spearman): 0.22.
 | 5 | Jemimah Rodrigues | Delhi Capitals | 10 | +0.66 ± 0.85 | +0.066 ± 0.085 | 264 |
 | 6 | Laura Wolvaardt | Delhi Capitals | 10 | +0.65 ± 0.69 | +0.065 ± 0.069 | 317 |
 | 7 | Harmanpreet Kaur | Mumbai Indians | 8 | +0.62 ± 0.68 | +0.077 ± 0.085 | 342 |
-| 8 | L Lee | Delhi Capitals | 10 | +0.61 ± 0.87 | +0.061 ± 0.087 | 320 |
+| 8 | Lizelle Lee | Delhi Capitals | 10 | +0.61 ± 0.87 | +0.061 ± 0.087 | 320 |
 | 9 | Beth Mooney | Gujarat Giants | 9 | +0.59 ± 0.41 | +0.065 ± 0.045 | 258 |
 | 10 | Nat Sciver-Brunt | Mumbai Indians | 7 | +0.58 ± 0.84 | +0.082 ± 0.120 | 321 |
 
@@ -388,7 +388,7 @@ Worst 10:
 |---|---|---|---|---|---|---|
 | 1 | Marizanne Kapp | Delhi Capitals | 9 | -0.57 ± 0.58 | -0.063 ± 0.065 | 49 |
 | 2 | Richa Ghosh | Royal Challengers Bengaluru | 8 | -0.25 ± 0.42 | -0.031 ± 0.052 | 189 |
-| 3 | S Sehrawat | UP Warriorz | 6 | -0.24 ± 0.26 | -0.041 ± 0.044 | 46 |
+| 3 | Shweta Sehrawat | UP Warriorz | 6 | -0.24 ± 0.26 | -0.041 ± 0.044 | 46 |
 | 4 | Sophie Ecclestone | UP Warriorz | 6 | -0.23 ± 0.21 | -0.039 ± 0.035 | 26 |
 | 5 | Gunalan Kamalini | Mumbai Indians | 5 | -0.23 ± 0.35 | -0.046 ± 0.070 | 75 |
 | 6 | Kanika Ahuja | Gujarat Giants | 7 | -0.23 ± 0.40 | -0.032 ± 0.057 | 71 |
@@ -409,12 +409,12 @@ Rank agreement with runs (Spearman): 0.67.
 | 2 | Amelia Kerr | Mumbai Indians | 7 | +0.36 ± 1.42 | +0.051 ± 0.202 | 14 |
 | 3 | Minnu Mani | Delhi Capitals | 9 | +0.33 ± 0.47 | +0.037 ± 0.052 | 6 |
 | 4 | Georgia Wareham | Gujarat Giants | 8 | +0.26 ± 0.41 | +0.033 ± 0.052 | 7 |
-| 5 | LK Bell | Royal Challengers Bengaluru | 9 | +0.17 ± 0.42 | +0.019 ± 0.047 | 12 |
-| 6 | SG Satghare | Royal Challengers Bengaluru | 6 | +0.13 ± 0.59 | +0.022 ± 0.098 | 9 |
+| 5 | Lauren Bell | Royal Challengers Bengaluru | 9 | +0.17 ± 0.42 | +0.019 ± 0.047 | 12 |
+| 6 | Sayali Satghare | Royal Challengers Bengaluru | 6 | +0.13 ± 0.59 | +0.022 ± 0.098 | 9 |
 | 7 | Sophie Ecclestone | UP Warriorz | 8 | +0.01 ± 0.71 | +0.001 ± 0.088 | 7 |
 | 8 | Rajeshwari Gayakwad | Gujarat Giants | 7 | -0.02 ± 0.63 | -0.003 ± 0.090 | 11 |
 | 9 | Nandani Sharma | Delhi Capitals | 10 | -0.10 ± 0.36 | -0.010 ± 0.036 | 17 |
-| 10 | NJ Carey | Mumbai Indians | 6 | -0.10 ± 0.47 | -0.017 ± 0.078 | 7 |
+| 10 | Nicola Carey | Mumbai Indians | 6 | -0.10 ± 0.47 | -0.017 ± 0.078 | 7 |
 
 
 Worst 10:
@@ -426,10 +426,10 @@ Worst 10:
 | 3 | Ashleigh Gardner | Gujarat Giants | 9 | -0.87 ± 0.84 | -0.097 ± 0.094 | 6 |
 | 4 | Kashvee Gautam | Gujarat Giants | 9 | -0.81 ± 1.17 | -0.091 ± 0.130 | 8 |
 | 5 | Amanjot Kaur | Mumbai Indians | 7 | -0.68 ± 0.70 | -0.097 ± 0.100 | 4 |
-| 6 | K Goud | UP Warriorz | 8 | -0.59 ± 0.57 | -0.073 ± 0.071 | 3 |
+| 6 | Kranti Goud | UP Warriorz | 8 | -0.59 ± 0.57 | -0.073 ± 0.071 | 3 |
 | 7 | Nadine de Klerk | Royal Challengers Bengaluru | 9 | -0.56 ± 1.01 | -0.062 ± 0.113 | 16 |
 | 8 | Shikha Pandey | UP Warriorz | 8 | -0.54 ± 0.77 | -0.067 ± 0.097 | 7 |
-| 9 | N Shree Charani | Delhi Capitals | 10 | -0.49 ± 1.00 | -0.049 ± 0.100 | 14 |
+| 9 | N Sree Charani | Delhi Capitals | 10 | -0.49 ± 1.00 | -0.049 ± 0.100 | 14 |
 | 10 | Chloe Tryon | UP Warriorz | 5 | -0.46 ± 0.64 | -0.092 ± 0.129 | 2 |
 
 
@@ -525,7 +525,7 @@ Rank agreement with wickets (Spearman): 0.25.
 | 6 | H Madavi | Sri Lanka | 14 | +1.18 ± 1.67 | +0.084 ± 0.119 | 309 |
 | 7 | AC Jayangani | Sri Lanka | 16 | +1.03 ± 1.10 | +0.064 ± 0.069 | 597 |
 | 8 | Fatima Sana | Pakistan | 13 | +1.00 ± 1.22 | +0.077 ± 0.094 | 492 |
-| 9 | G Voll | Australia | 12 | +0.87 ± 0.89 | +0.073 ± 0.074 | 377 |
+| 9 | Georgia Voll | Australia | 12 | +0.87 ± 0.89 | +0.073 ± 0.074 | 377 |
 | 10 | Muneeba Ali | Pakistan | 15 | +0.85 ± 0.89 | +0.057 ± 0.059 | 378 |
 
 
@@ -539,7 +539,7 @@ Worst 10:
 | 4 | Tazmin Brits | South Africa | 14 | -0.61 ± 0.50 | -0.044 ± 0.035 | 310 |
 | 5 | Deandra Dottin | West Indies | 11 | -0.61 ± 0.58 | -0.055 ± 0.052 | 210 |
 | 6 | Sobhana Mostary | Bangladesh | 11 | -0.51 ± 0.67 | -0.047 ± 0.061 | 215 |
-| 7 | BS Fulmali | India | 8 | -0.51 ± 0.27 | -0.063 ± 0.034 | 68 |
+| 7 | Bharti Fulmali | India | 8 | -0.51 ± 0.27 | -0.063 ± 0.034 | 68 |
 | 8 | Saira Jabeen | Pakistan | 11 | -0.50 ± 0.98 | -0.045 ± 0.089 | 198 |
 | 9 | Modester Mupachikwa | Zimbabwe | 9 | -0.47 ± 0.45 | -0.052 ± 0.050 | 108 |
 | 10 | Nadine de Klerk | South Africa | 12 | -0.45 ± 0.78 | -0.038 ± 0.065 | 185 |
@@ -554,7 +554,7 @@ Rank agreement with runs (Spearman): 0.53.
 |---|---|---|---|---|---|---|
 | 1 | Linsey Smith | England | 11 | +0.77 ± 0.84 | +0.070 ± 0.076 | 11 |
 | 2 | Rabeya Khan | Bangladesh | 9 | +0.65 ± 0.89 | +0.072 ± 0.098 | 5 |
-| 3 | N Shree Charani | India | 20 | +0.55 ± 1.04 | +0.027 ± 0.052 | 37 |
+| 3 | N Sree Charani | India | 20 | +0.55 ± 1.04 | +0.027 ± 0.052 | 37 |
 | 4 | AC Jayangani | Sri Lanka | 16 | +0.54 ± 0.92 | +0.034 ± 0.057 | 17 |
 | 5 | Jess Kerr | New Zealand | 17 | +0.42 ± 1.19 | +0.025 ± 0.070 | 21 |
 | 6 | Kim Garth | Australia | 12 | +0.35 ± 0.91 | +0.029 ± 0.076 | 11 |

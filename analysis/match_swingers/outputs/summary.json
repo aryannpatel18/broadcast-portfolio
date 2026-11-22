@@ -30,7 +30,7 @@
    "median_abs_swing_six": 0.037,
    "p95_abs_swing_six_1st_inns": 0.072,
    "median_past_matches_per_lookup": 918.7190974121721,
-   "seconds": 208
+   "seconds": 170
   },
   "ipl": {
    "label": "IPL",
@@ -57,7 +57,7 @@
    "median_abs_swing_six": 0.03,
    "p95_abs_swing_six_1st_inns": 0.104,
    "median_past_matches_per_lookup": 158.89969952718786,
-   "seconds": 56
+   "seconds": 53
   },
   "wpl": {
    "label": "WPL",
@@ -85,7 +85,7 @@
    "median_abs_swing_six": 0.032,
    "p95_abs_swing_six_1st_inns": 0.102,
    "median_past_matches_per_lookup": 206.33649379295557,
-   "seconds": 30
+   "seconds": 31
   },
   "t20i_w": {
    "label": "Women's T20Is",
@@ -112,7 +112,7 @@
    "median_abs_swing_six": 0.042,
    "p95_abs_swing_six_1st_inns": 0.095,
    "median_past_matches_per_lookup": 519.388224774489,
-   "seconds": 207
+   "seconds": 162
   },
   "t20i_m_full": {
    "label": "Men's T20Is between full members",
@@ -139,7 +139,7 @@
    "median_abs_swing_six": 0.026,
    "p95_abs_swing_six_1st_inns": 0.089,
    "median_past_matches_per_lookup": 262.0251983421206,
-   "seconds": 179
+   "seconds": 176
   },
   "t20i_w_full": {
    "label": "Women's T20Is between full members",
@@ -166,7 +166,7 @@
    "median_abs_swing_six": 0.045,
    "p95_abs_swing_six_1st_inns": 0.116,
    "median_past_matches_per_lookup": 193.70855702922827,
-   "seconds": 163
+   "seconds": 159
   }
  }
 }

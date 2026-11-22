@@ -86,6 +86,13 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   `bbl_json` into data/raw_json/bbl and builds `processed/bbl_powerplays.csv`. Site: `scripts/export_bbl.py` -> `bbl.json`
   -> `pages/Bbl.jsx` + `PowerSurgeCard`, `TeamCard` graphics. RULES (Aryan): players-to-watch only from current squads
   (others "not in a current squad"); death bowlers 60+ balls; Match 1 pack published (Chepauk).
+- **WPL 2027 (/wpl, 22 Nov 2026):** `analysis/wpl_preview/` squads.py (official 2027 squads PDF -> `data/wpl27_squads.csv`,
+  text in `data/external/wpl27_squads_pdf.txt`) -> analysis.py (reads Match Swingers roles.csv: rerun that first) ->
+  write_findings.py. Site: `scripts/export_wpl.py` -> `wpl.json` -> `pages/Wpl.jsx` + `PhaseGapCard` graphic; `TeamCard` takes
+  `comp`/`P` (phases)/`foot`. Match 1 RCB v MI, Kotambi Stadium, Vadodara (ground confirmed by Aryan, 22 Nov), 14 Jan 2027.
+  RULES (Aryan): WPL v men's IPL only side by side, never one stat; swing "indicative"; Match 1 pack stays a DRAFT (not in
+  published_packs.csv) until squads, captains, coverage audit and top facts are checked. RCB "Bangalore" -> "Bengaluru"
+  rename for the WPL in competitions.py. WPL names: `analysis/names/add_wpl_names.py`.
 - **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
   Graphics package, Storylines, WPL, About/Contact.
 
