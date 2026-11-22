@@ -219,7 +219,7 @@ export default function Swingers() {
             <li>No fielding credit: catches, drops and run outs aren't credited to fielders.</li>
             <li>Most error margins are as wide as the totals: only players beyond theirs get a verdict.</li>
             <li>T20I totals are "in the data": Cricsheet withholds Afghanistan matches and some others; league coverage not checked.</li>
-            <li>WPL is indicative (2 seasons); its look-up also uses past WBBL matches.</li>
+            <li>WPL is indicative: 4 seasons, smaller sample than the IPL; its look-up also uses past WBBL matches.</li>
             <li>Reasons for a gap (why a player swings more or less than their numbers suggest) are hypotheses, not findings.</li>
           </ul>
         </div>

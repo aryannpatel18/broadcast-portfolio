@@ -22,7 +22,7 @@ function Graphic({ x, lines }) {
   return (
     <Stage id={`turning-${x.id}`} dataThrough={meta.dataThrough} filename={`turning-point-${x.id}`}
       footer={{ source: "Cricsheet ball-by-ball", sample: `${x.comp}, ${fmtDate(x.date)}`,
-                coverage: x.indicative ? "WPL win chances indicative (2 seasons)" : "win chance = look-up of past matches",
+                coverage: x.indicative ? "WPL win chances indicative: 4 seasons, smaller sample than the IPL" : "win chance = look-up of past matches",
                 note: "Turning point = the ball that changed the batting side's win chance most." }}>
       <TurningPoint x={x} line={lines[String(x.id)]} />
     </Stage>

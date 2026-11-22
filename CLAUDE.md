@@ -62,8 +62,8 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   look-up) -> roles.py (role-adjusted: bowlers v same phase mix, batters v same batting position) -> report.py /
   write_findings.py -> findings.md. Site: `scripts/export_swingers.py` -> `swingers.json` -> `pages/Swingers.jsx`
   (+ `SwingerCard` in graphics.jsx). RULES (Aryan, 21 Nov): run outs and other non-bowler dismissals, byes, leg-byes and
-  penalties = "team / not credited" (shown); T20Is default to full members, all teams a toggle; WPL "indicative (2
-  seasons)"; "clearly positive/negative" ONLY beyond the role-adjusted 95% margin; reasons for gaps stay hypotheses.
+  penalties = "team / not credited" (shown); T20Is default to full members, all teams a toggle; WPL "indicative: 4
+  seasons, smaller sample than the IPL" (Aryan, 22 Nov); "clearly positive/negative" ONLY beyond the role-adjusted 95% margin; reasons for gaps stay hypotheses.
   Lead story (21 Nov) = biggest POSITIVE gap (swing rank above runs/wickets rank), clearly positive only, from IPL, WPL
   or India players in full-member T20Is; negative verdicts never headline.
   LOOK-UP FIX (21 Nov): rare states never widen the runs window; the chase window narrows in the last 15 balls; any
@@ -93,6 +93,12 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   RULES (Aryan): WPL v men's IPL only side by side, never one stat; swing "indicative"; Match 1 pack stays a DRAFT (not in
   published_packs.csv) until squads, captains, coverage audit and top facts are checked. RCB "Bangalore" -> "Bengaluru"
   rename for the WPL in competitions.py. WPL names: `analysis/names/add_wpl_names.py`.
+- **Stat Storylines (/storylines, 22 Nov 2026):** `analysis/storylines/analysis.py` reads ONLY the generated site JSON (+ deliveries
+  for matchup dismissals) -> outputs/stories.json + findings.md. `scripts/export_storylines.py` (in data.mjs, before
+  export_display) reruns it each refresh -> `storylines.json`. 11 stories (approved order; Smith v Jadeja #11), audience tag
+  australia/india/wpl, filter `/storylines?for=...`. Milestones read from the CURRENT pack each refresh, show "as of", hidden once
+  passed or gone. "To verify" stories keep the tag until every line is ticked in `analysis/verify/storylines.md` (rewritten
+  each refresh, ticks kept; scorecard = espncricinfo.com/ci/engine/match/<id>.html).
 - **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
   Graphics package, Storylines, WPL, About/Contact.
 

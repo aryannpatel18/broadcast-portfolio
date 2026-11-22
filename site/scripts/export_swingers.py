@@ -30,7 +30,7 @@ COMPS = [
     {"key": "t20i_m_full", "label": "Men's T20Is", "view": "Full members", "alt": "t20i_m", "group": "Men's T20Is"},
     {"key": "t20i_m", "label": "Men's T20Is", "view": "All teams", "alt": "t20i_m_full", "group": "Men's T20Is", "hidden": True},
     {"key": "ipl", "label": "IPL", "group": "IPL"},
-    {"key": "wpl", "label": "WPL", "group": "WPL", "note": "indicative (2 seasons)"},
+    {"key": "wpl", "label": "WPL", "group": "WPL", "note": "indicative: 4 seasons, smaller sample than the IPL"},
     {"key": "t20i_w_full", "label": "Women's T20Is", "view": "Full members", "alt": "t20i_w", "group": "Women's T20Is"},
     {"key": "t20i_w", "label": "Women's T20Is", "view": "All teams", "alt": "t20i_w_full", "group": "Women's T20Is", "hidden": True},
 ]

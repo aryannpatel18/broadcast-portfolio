@@ -265,7 +265,7 @@ Patterns worth a storyline (to check on video before saying on air):
 ## Decisions (Aryan, 21 Nov 2026)
 1. Run outs and other non-bowler dismissals: "team / not credited" bucket, shown on the page. Other rules kept.
 2. T20Is: full-member view is the default; all-teams is a toggle.
-3. WPL: kept, labelled "indicative (2 seasons)".
+3. WPL: kept, labelled "indicative: 4 seasons, smaller sample than the IPL".
 4. Clearly positive / negative on the site only beyond the role-adjusted margin; hypotheses stay labelled.
 """
 (H / "findings.md").write_text(md, encoding="utf-8")

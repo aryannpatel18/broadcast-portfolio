@@ -266,7 +266,7 @@ export function Milestones({ g }) {
             <div className="display flex items-center px-8 text-[44px] w-[560px]" style={{ background: LIVE, color: "#05070d" }}>{m.player}</div>
             <Panel style={{ flex: 1, padding: "24px 44px", display: "flex", alignItems: "center", gap: 40 }}>
               <span className="num text-[110px] leading-none">{m.needs}</span>
-              <span className="text-[40px]">to reach <b>{m.what}</b><br /><span className="text-[26px] opacity-70">{m.now.toLocaleString("en-IN")} now · official total to {m.as_of} + later matches</span></span>
+              <span className="text-[40px]">to reach <b>{m.what}</b><br /><span className="text-[26px] opacity-70">{m.now.toLocaleString("en-IN")} now · official total to {m.as_of}{m.later === false ? "" : " + later matches"}</span></span>
             </Panel>
           </div>
         ))}
