@@ -1,13 +1,19 @@
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import index from "../data/packs/index.json";
 import meta from "../data/meta.json";
 import { fmtDate } from "../lib/format.js";
 
 // Packs are built for every fixture; only official (confirmed) fixtures are published.
+// ?for=india = India's home season: fixtures listed with India as the home side ("India v ..."), any format or gender.
+const FILTERS = { india: { label: "India home season", test: (p) => p.teams.startsWith("India v") } };
+
 export default function Upcoming() {
+  const [q, setQ] = useSearchParams();
+  const f = FILTERS[q.get("for")] ? q.get("for") : null;
+  const pool = f ? index.filter(FILTERS[f].test) : index;
   const today = new Date().toISOString().slice(0, 10);
-  const published = index.filter((p) => p.published);
-  const waiting = index.filter((p) => !p.published && p.date >= today).length; // provisional or awaiting review
+  const published = pool.filter((p) => p.published);
+  const waiting = pool.filter((p) => !p.published && p.date >= today).length; // provisional or awaiting review
   const upcoming = published.filter((p) => p.date >= today);
   const past = published.filter((p) => p.date < today);
 
@@ -19,7 +25,12 @@ export default function Upcoming() {
 
   return (
     <section className="mx-auto max-w-[1200px] px-4 pt-12">
-      <h1 className="head text-[2.6rem] md:text-[4rem] anim-rise">Upcoming</h1>
+      <h1 className="head text-[2.6rem] md:text-[4rem] anim-rise">{f ? FILTERS[f].label : "Upcoming"}</h1>
+      <div className="flex flex-wrap gap-2 mt-4" role="group" aria-label="Filter fixtures">
+        {[[null, "All fixtures"], ...Object.entries(FILTERS).map(([k, v]) => [k, v.label])].map(([k, l]) => (
+          <button key={l} aria-pressed={f === k} onClick={() => setQ(k ? { for: k } : {}, { replace: true })}
+            className={`display text-xs px-3 py-2 border ${f === k ? "bg-panel text-panel-ink border-acc" : "border-rule"}`}>{l}</button>))}
+      </div>
       <p className="mt-4 text-lg max-w-2xl">
         A notes pack for every confirmed fixture: head to head, form, venue, matchups and the unusual facts worth saying on air.
         Built from data through {fmtDate(meta.dataThrough)}; rebuilt on every refresh.

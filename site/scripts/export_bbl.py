@@ -53,19 +53,22 @@ for r in T.itertuples():
 W = pd.read_csv(A / "surge_window.csv")
 TM = pd.read_csv(A / "surge_timing.csv")
 RO = pd.read_csv(A / "swingers" / "roles.csv")
+sys.path.insert(0, str(SITE / "scripts"))
+import hub_common as H  # noqa: E402
+ST = H.player_stats("bbl", S["recent_seasons"])
 swing = {}
 for per in RO.period.unique():
     for role in ("bat", "bowl"):
         t = RO[(RO.period == per) & (RO.role == role)].sort_values("adj", ascending=False)
         rows = [{"name": names.get(x.pid, x.pid), "teamThen": x.team, "bbl16": squad(x.pid), "role": x.main_role, "matches": int(x.matches),
-                 "adj": r2(x.adj), "margin": r2(x.adj_margin), "verdict": x.adj_verdict} for x in t.itertuples()]
+                 "adj": r2(x.adj), "margin": r2(x.adj_margin), "verdict": x.adj_verdict, "nums": H.nums(ST, x.pid, role)} for x in t.itertuples()]
         swing[f"{per}|{role}"] = {"n": len(rows), "squad": [x for x in rows if x["bbl16"] != NOT][:8], "out": [x for x in rows if x["bbl16"] == NOT][:4]}
 DB = pd.read_csv(A / "death_bowlers.csv")
 death = [{"name": r.name, "teamThen": r.team, "bbl16": squad(r.bowler_id), "balls": int(r.balls), "econ": r2(r.econ), "wpo": r2(r.wpo),
-          "saved": r2(r.runs_saved_per_over)} for r in DB.itertuples()]
+          "saved": r2(r.runs_saved_per_over), "nums": H.nums(ST, r.bowler_id, "bowl")} for r in DB.itertuples()]
 BD = pd.read_csv(A / "boundary_denial.csv")
 denial = [{"name": r.name, "teamThen": r.team, "bbl16": squad(r.bowler_id), "balls": int(r.balls), "pct": r2(r.boundary_pct, 1),
-           "expected": r2(r.expected_pct, 1), "denied": r2(r.denied_per_100, 1), "margin": r2(1.96 * r.se, 1)} for r in BD.head(12).itertuples()]
+           "expected": r2(r.expected_pct, 1), "denied": r2(r.denied_per_100, 1), "margin": r2(1.96 * r.se, 1), "nums": H.nums(ST, r.bowler_id, "bowl")} for r in BD.head(12).itertuples()]
 OV = pd.read_csv(A / "overseas_other_leagues.csv")
 LAB = {"ipl": "IPL", "sa20": "SA20", "ilt20": "ILT20", "cpl": "CPL", "mlc": "MLC", "t20i_m": "T20Is"}
 overseas = []
@@ -104,5 +107,15 @@ out = {
     ],
     "squadsSource": "https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder",
 }
+# ---- season hub (23 Nov): fixtures, squads, key players, venue cards, team colours (scripts/hub_common.py)
+span = f"{S['recent_seasons'][0]}-{S['recent_seasons'][-1]}"
+out["span"] = span
+out["fixtures"] = H.fixtures("bbl", "BBL|16")
+SQ16 = pd.read_csv(ROOT / "data" / "bbl16_squads.csv")
+out["squads"] = {t: g.player.tolist() for t, g in SQ16.groupby("team")}
+out["colours"] = H.colours("bbl")
+inpids = SQ.reset_index().groupby("bbl16_team").pid.apply(list).to_dict()
+out["keyPlayers"] = H.key_players(inpids, None, RO[RO.period == span], ST, names, span)
+out["venueCards"] = H.venue_cards("bbl", S["recent_seasons"], label=f"BBL {span}")
 (SITE / "src" / "data" / "bbl.json").write_text(json.dumps(out, ensure_ascii=False, default=str), encoding="utf-8")
 print(f"  bbl.json: {len(teams)} teams, {len(death)} death bowlers, {len(overseas)} overseas")

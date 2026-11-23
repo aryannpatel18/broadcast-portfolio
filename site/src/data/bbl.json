@@ -723,7 +723,13 @@
      "matches": 23,
      "adj": 1.51,
      "margin": 1.3,
-     "verdict": "clearly positive"
+     "verdict": "clearly positive",
+     "nums": {
+      "runs": 647,
+      "bf": 331,
+      "sr": 195.5,
+      "m": 24
+     }
     },
     {
      "name": "Max Bryant",
@@ -733,7 +739,13 @@
      "matches": 23,
      "adj": 1.11,
      "margin": 1.83,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 575,
+      "bf": 360,
+      "sr": 159.7,
+      "m": 24
+     }
     },
     {
      "name": "Tim David",
@@ -743,7 +755,13 @@
      "matches": 20,
      "adj": 1.11,
      "margin": 1.63,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 464,
+      "bf": 299,
+      "sr": 155.2,
+      "m": 22
+     }
     },
     {
      "name": "Finn Allen",
@@ -753,7 +771,13 @@
      "matches": 20,
      "adj": 1.07,
      "margin": 0.82,
-     "verdict": "clearly positive"
+     "verdict": "clearly positive",
+     "nums": {
+      "runs": 647,
+      "bf": 351,
+      "sr": 184.3,
+      "m": 21
+     }
     },
     {
      "name": "Matt Renshaw",
@@ -763,7 +787,13 @@
      "matches": 26,
      "adj": 0.98,
      "margin": 1.08,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 779,
+      "bf": 518,
+      "sr": 150.4,
+      "m": 29
+     }
     },
     {
      "name": "Ben McDermott",
@@ -773,7 +803,13 @@
      "matches": 25,
      "adj": 0.89,
      "margin": 1.34,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 769,
+      "bf": 559,
+      "sr": 137.6,
+      "m": 27
+     }
     },
     {
      "name": "Glenn Maxwell",
@@ -783,7 +819,13 @@
      "matches": 22,
      "adj": 0.78,
      "margin": 1.35,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 644,
+      "bf": 377,
+      "sr": 170.8,
+      "m": 29
+     }
     },
     {
      "name": "Marcus Stoinis",
@@ -793,7 +835,13 @@
      "matches": 25,
      "adj": 0.75,
      "margin": 1.41,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 753,
+      "bf": 576,
+      "sr": 130.7,
+      "m": 32
+     }
     }
    ],
    "out": [
@@ -805,7 +853,13 @@
      "matches": 19,
      "adj": 0.83,
      "margin": 1.13,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 489,
+      "bf": 292,
+      "sr": 167.5,
+      "m": 21
+     }
     },
     {
      "name": "Matthew Wade",
@@ -815,7 +869,13 @@
      "matches": 22,
      "adj": 0.79,
      "margin": 1.51,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 515,
+      "bf": 345,
+      "sr": 149.3,
+      "m": 24
+     }
     },
     {
      "name": "MC Henriques",
@@ -825,7 +885,13 @@
      "matches": 30,
      "adj": 0.29,
      "margin": 2.71,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 678,
+      "bf": 571,
+      "sr": 118.7,
+      "m": 33
+     }
     },
     {
      "name": "CA Lynn",
@@ -835,7 +901,13 @@
      "matches": 24,
      "adj": 0.26,
      "margin": 1.13,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 712,
+      "bf": 456,
+      "sr": 156.1,
+      "m": 24
+     }
     }
    ]
   },
@@ -850,7 +922,13 @@
      "matches": 21,
      "adj": 1.57,
      "margin": 0.84,
-     "verdict": "clearly positive"
+     "verdict": "clearly positive",
+     "nums": {
+      "wkts": 31,
+      "bb": 522,
+      "econ": 7.61,
+      "m": 25
+     }
     },
     {
      "name": "Spencer Johnson",
@@ -860,7 +938,13 @@
      "matches": 15,
      "adj": 1.48,
      "margin": 1.21,
-     "verdict": "clearly positive"
+     "verdict": "clearly positive",
+     "nums": {
+      "wkts": 32,
+      "bb": 402,
+      "econ": 7.55,
+      "m": 18
+     }
     },
     {
      "name": "Cooper Connolly",
@@ -870,7 +954,13 @@
      "matches": 26,
      "adj": 1.01,
      "margin": 0.96,
-     "verdict": "clearly positive"
+     "verdict": "clearly positive",
+     "nums": {
+      "wkts": 27,
+      "bb": 420,
+      "econ": 6.83,
+      "m": 33
+     }
     },
     {
      "name": "Jason Behrendorff",
@@ -880,7 +970,13 @@
      "matches": 25,
      "adj": 0.9,
      "margin": 1.55,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 38,
+      "bb": 577,
+      "econ": 8.04,
+      "m": 27
+     }
     },
     {
      "name": "Todd Murphy",
@@ -890,7 +986,13 @@
      "matches": 16,
      "adj": 0.88,
      "margin": 0.85,
-     "verdict": "clearly positive"
+     "verdict": "clearly positive",
+     "nums": {
+      "wkts": 12,
+      "bb": 228,
+      "econ": 7.42,
+      "m": 20
+     }
     },
     {
      "name": "Jhye Richardson",
@@ -900,7 +1002,13 @@
      "matches": 19,
      "adj": 0.8,
      "margin": 1.38,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 25,
+      "bb": 430,
+      "econ": 8.92,
+      "m": 19
+     }
     },
     {
      "name": "Matthew Kuhnemann",
@@ -910,7 +1018,13 @@
      "matches": 25,
      "adj": 0.79,
      "margin": 1.48,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 26,
+      "bb": 611,
+      "econ": 7.65,
+      "m": 28
+     }
     },
     {
      "name": "Lloyd Pope",
@@ -920,7 +1034,13 @@
      "matches": 26,
      "adj": 0.61,
      "margin": 2.26,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 43,
+      "bb": 546,
+      "econ": 8.66,
+      "m": 26
+     }
     }
    ],
    "out": [
@@ -932,7 +1052,13 @@
      "matches": 19,
      "adj": 0.87,
      "margin": 1.46,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 20,
+      "bb": 413,
+      "econ": 7.45,
+      "m": 20
+     }
     },
     {
      "name": "David Payne",
@@ -942,7 +1068,13 @@
      "matches": 16,
      "adj": 0.31,
      "margin": 0.97,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 23,
+      "bb": 334,
+      "econ": 8.17,
+      "m": 16
+     }
     },
     {
      "name": "Andrew Tye",
@@ -952,7 +1084,13 @@
      "matches": 16,
      "adj": -1.43,
      "margin": 1.42,
-     "verdict": "clearly negative"
+     "verdict": "clearly negative",
+     "nums": {
+      "wkts": 18,
+      "bb": 382,
+      "econ": 8.87,
+      "m": 17
+     }
     }
    ]
   },
@@ -967,7 +1105,13 @@
      "matches": 6,
      "adj": 0.75,
      "margin": 1.54,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 184,
+      "bf": 134,
+      "sr": 137.3,
+      "m": 7
+     }
     },
     {
      "name": "Max Bryant",
@@ -977,7 +1121,13 @@
      "matches": 10,
      "adj": 0.57,
      "margin": 1.37,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 575,
+      "bf": 360,
+      "sr": 159.7,
+      "m": 24
+     }
     },
     {
      "name": "Joel Davies",
@@ -987,7 +1137,13 @@
      "matches": 8,
      "adj": 0.56,
      "margin": 0.56,
-     "verdict": "clearly positive"
+     "verdict": "clearly positive",
+     "nums": {
+      "runs": 179,
+      "bf": 111,
+      "sr": 161.3,
+      "m": 19
+     }
     },
     {
      "name": "Marcus Stoinis",
@@ -997,7 +1153,13 @@
      "matches": 7,
      "adj": 0.55,
      "margin": 0.48,
-     "verdict": "clearly positive"
+     "verdict": "clearly positive",
+     "nums": {
+      "runs": 753,
+      "bf": 576,
+      "sr": 130.7,
+      "m": 32
+     }
     },
     {
      "name": "Finn Allen",
@@ -1007,7 +1169,13 @@
      "matches": 10,
      "adj": 0.53,
      "margin": 0.55,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 647,
+      "bf": 351,
+      "sr": 184.3,
+      "m": 21
+     }
     },
     {
      "name": "AJ Turner",
@@ -1017,7 +1185,13 @@
      "matches": 11,
      "adj": 0.52,
      "margin": 0.99,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 502,
+      "bf": 313,
+      "sr": 160.4,
+      "m": 24
+     }
     },
     {
      "name": "AM Hardie",
@@ -1027,7 +1201,13 @@
      "matches": 11,
      "adj": 0.47,
      "margin": 0.84,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 793,
+      "bf": 606,
+      "sr": 130.9,
+      "m": 30
+     }
     },
     {
      "name": "Will Sutherland",
@@ -1037,7 +1217,13 @@
      "matches": 9,
      "adj": 0.42,
      "margin": 1.38,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 423,
+      "bf": 315,
+      "sr": 134.3,
+      "m": 29
+     }
     }
    ],
    "out": [
@@ -1049,7 +1235,13 @@
      "matches": 8,
      "adj": 0.66,
      "margin": 1.17,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 515,
+      "bf": 345,
+      "sr": 149.3,
+      "m": 24
+     }
     },
     {
      "name": "Hassan Khan",
@@ -1059,7 +1251,13 @@
      "matches": 9,
      "adj": 0.32,
      "margin": 0.29,
-     "verdict": "clearly positive"
+     "verdict": "clearly positive",
+     "nums": {
+      "runs": 179,
+      "bf": 134,
+      "sr": 133.6,
+      "m": 11
+     }
     },
     {
      "name": "LJ Evans",
@@ -1069,7 +1267,13 @@
      "matches": 6,
      "adj": 0.12,
      "margin": 0.38,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 489,
+      "bf": 292,
+      "sr": 167.5,
+      "m": 21
+     }
     },
     {
      "name": "Hasan Ali",
@@ -1079,7 +1283,13 @@
      "matches": 6,
      "adj": -0.07,
      "margin": 0.62,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 26,
+      "bf": 19,
+      "sr": 136.8,
+      "m": 8
+     }
     }
    ]
   },
@@ -1094,7 +1304,13 @@
      "matches": 10,
      "adj": 0.79,
      "margin": 0.6,
-     "verdict": "clearly positive"
+     "verdict": "clearly positive",
+     "nums": {
+      "wkts": 16,
+      "bb": 246,
+      "econ": 7.98,
+      "m": 13
+     }
     },
     {
      "name": "Jamie Overton",
@@ -1104,7 +1320,13 @@
      "matches": 9,
      "adj": 0.75,
      "margin": 1.16,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 39,
+      "bb": 576,
+      "econ": 8.36,
+      "m": 28
+     }
     },
     {
      "name": "Peter Siddle",
@@ -1114,7 +1336,13 @@
      "matches": 10,
      "adj": 0.74,
      "margin": 0.49,
-     "verdict": "clearly positive"
+     "verdict": "clearly positive",
+     "nums": {
+      "wkts": 31,
+      "bb": 522,
+      "econ": 7.61,
+      "m": 25
+     }
     },
     {
      "name": "Jack Edwards",
@@ -1124,7 +1352,13 @@
      "matches": 11,
      "adj": 0.61,
      "margin": 0.75,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 38,
+      "bb": 662,
+      "econ": 7.93,
+      "m": 33
+     }
     },
     {
      "name": "Joel Davies",
@@ -1134,7 +1368,13 @@
      "matches": 11,
      "adj": 0.47,
      "margin": 0.63,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 15,
+      "bb": 240,
+      "econ": 6.7,
+      "m": 19
+     }
     },
     {
      "name": "JS Paris",
@@ -1144,7 +1384,13 @@
      "matches": 6,
      "adj": 0.45,
      "margin": 0.98,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 26,
+      "bb": 428,
+      "econ": 8.26,
+      "m": 22
+     }
     },
     {
      "name": "Jhye Richardson",
@@ -1154,7 +1400,13 @@
      "matches": 7,
      "adj": 0.45,
      "margin": 1.04,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 25,
+      "bb": 430,
+      "econ": 8.92,
+      "m": 19
+     }
     },
     {
      "name": "Matt Renshaw",
@@ -1164,7 +1416,13 @@
      "matches": 8,
      "adj": 0.43,
      "margin": 0.34,
-     "verdict": "clearly positive"
+     "verdict": "clearly positive",
+     "nums": {
+      "wkts": 5,
+      "bb": 85,
+      "econ": 6.85,
+      "m": 29
+     }
     }
    ],
    "out": [
@@ -1176,7 +1434,13 @@
      "matches": 6,
      "adj": 0.59,
      "margin": 0.43,
-     "verdict": "clearly positive"
+     "verdict": "clearly positive",
+     "nums": {
+      "wkts": 23,
+      "bb": 334,
+      "econ": 8.17,
+      "m": 16
+     }
     },
     {
      "name": "Rishad Hossain",
@@ -1186,7 +1450,13 @@
      "matches": 10,
      "adj": 0.33,
      "margin": 0.44,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 15,
+      "bb": 240,
+      "econ": 7.82,
+      "m": 11
+     }
     },
     {
      "name": "Hassan Khan",
@@ -1196,7 +1466,13 @@
      "matches": 9,
      "adj": 0.27,
      "margin": 0.51,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 6,
+      "bb": 176,
+      "econ": 8.32,
+      "m": 11
+     }
     },
     {
      "name": "Hasan Ali",
@@ -1206,7 +1482,13 @@
      "matches": 8,
      "adj": 0.09,
      "margin": 0.89,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 9,
+      "bb": 174,
+      "econ": 8.0,
+      "m": 8
+     }
     }
    ]
   }
@@ -1219,7 +1501,13 @@
    "balls": 68,
    "econ": 6.53,
    "wpo": 0.88,
-   "saved": 2.39
+   "saved": 2.39,
+   "nums": {
+    "wkts": 24,
+    "bb": 480,
+    "econ": 7.55,
+    "m": 22
+   }
   },
   {
    "name": "Haris Rauf",
@@ -1228,7 +1516,13 @@
    "balls": 64,
    "econ": 7.22,
    "wpo": 1.22,
-   "saved": 1.7
+   "saved": 1.7,
+   "nums": {
+    "wkts": 26,
+    "bb": 316,
+    "econ": 8.18,
+    "m": 15
+   }
   },
   {
    "name": "David Payne",
@@ -1237,7 +1531,13 @@
    "balls": 76,
    "econ": 7.5,
    "wpo": 0.63,
-   "saved": 1.42
+   "saved": 1.42,
+   "nums": {
+    "wkts": 23,
+    "bb": 334,
+    "econ": 8.17,
+    "m": 16
+   }
   },
   {
    "name": "Ben Dwarshuis",
@@ -1246,7 +1546,13 @@
    "balls": 136,
    "econ": 8.07,
    "wpo": 0.66,
-   "saved": 0.84
+   "saved": 0.84,
+   "nums": {
+    "wkts": 47,
+    "bb": 706,
+    "econ": 8.01,
+    "m": 33
+   }
   },
   {
    "name": "Jamie Overton",
@@ -1255,7 +1561,13 @@
    "balls": 114,
    "econ": 8.16,
    "wpo": 0.53,
-   "saved": 0.76
+   "saved": 0.76,
+   "nums": {
+    "wkts": 39,
+    "bb": 576,
+    "econ": 8.36,
+    "m": 28
+   }
   },
   {
    "name": "Tom Rogers",
@@ -1264,7 +1576,13 @@
    "balls": 63,
    "econ": 8.19,
    "wpo": 0.48,
-   "saved": 0.73
+   "saved": 0.73,
+   "nums": {
+    "wkts": 24,
+    "bb": 405,
+    "econ": 8.49,
+    "m": 19
+   }
   },
   {
    "name": "Jhye Richardson",
@@ -1273,7 +1591,13 @@
    "balls": 64,
    "econ": 8.53,
    "wpo": 0.56,
-   "saved": 0.39
+   "saved": 0.39,
+   "nums": {
+    "wkts": 25,
+    "bb": 430,
+    "econ": 8.92,
+    "m": 19
+   }
   },
   {
    "name": "Daniel Sams",
@@ -1282,7 +1606,13 @@
    "balls": 89,
    "econ": 8.56,
    "wpo": 0.81,
-   "saved": 0.36
+   "saved": 0.36,
+   "nums": {
+    "wkts": 28,
+    "bb": 457,
+    "econ": 9.4,
+    "m": 24
+   }
   },
   {
    "name": "Spencer Johnson",
@@ -1291,7 +1621,13 @@
    "balls": 78,
    "econ": 8.92,
    "wpo": 0.54,
-   "saved": -0.01
+   "saved": -0.01,
+   "nums": {
+    "wkts": 32,
+    "bb": 402,
+    "econ": 7.55,
+    "m": 18
+   }
   },
   {
    "name": "Chris Jordan",
@@ -1300,7 +1636,13 @@
    "balls": 143,
    "econ": 8.94,
    "wpo": 0.34,
-   "saved": -0.02
+   "saved": -0.02,
+   "nums": {
+    "wkts": 23,
+    "bb": 587,
+    "econ": 8.76,
+    "m": 30
+   }
   },
   {
    "name": "Jack Edwards",
@@ -1309,7 +1651,13 @@
    "balls": 116,
    "econ": 9.31,
    "wpo": 0.62,
-   "saved": -0.39
+   "saved": -0.39,
+   "nums": {
+    "wkts": 38,
+    "bb": 662,
+    "econ": 7.93,
+    "m": 33
+   }
   },
   {
    "name": "Peter Siddle",
@@ -1318,7 +1666,13 @@
    "balls": 101,
    "econ": 9.33,
    "wpo": 0.65,
-   "saved": -0.41
+   "saved": -0.41,
+   "nums": {
+    "wkts": 31,
+    "bb": 522,
+    "econ": 7.61,
+    "m": 25
+   }
   },
   {
    "name": "Marcus Stoinis",
@@ -1327,7 +1681,13 @@
    "balls": 62,
    "econ": 9.39,
    "wpo": 0.39,
-   "saved": -0.47
+   "saved": -0.47,
+   "nums": {
+    "wkts": 21,
+    "bb": 416,
+    "econ": 7.95,
+    "m": 32
+   }
   },
   {
    "name": "Lloyd Pope",
@@ -1336,7 +1696,13 @@
    "balls": 72,
    "econ": 9.5,
    "wpo": 0.83,
-   "saved": -0.58
+   "saved": -0.58,
+   "nums": {
+    "wkts": 43,
+    "bb": 546,
+    "econ": 8.66,
+    "m": 26
+   }
   },
   {
    "name": "Riley Meredith",
@@ -1345,7 +1711,13 @@
    "balls": 120,
    "econ": 9.6,
    "wpo": 0.55,
-   "saved": -0.68
+   "saved": -0.68,
+   "nums": {
+    "wkts": 37,
+    "bb": 644,
+    "econ": 8.9,
+    "m": 31
+   }
   },
   {
    "name": "Nathan Ellis",
@@ -1354,7 +1726,13 @@
    "balls": 127,
    "econ": 10.02,
    "wpo": 0.61,
-   "saved": -1.1
+   "saved": -1.1,
+   "nums": {
+    "wkts": 39,
+    "bb": 631,
+    "econ": 8.39,
+    "m": 29
+   }
   },
   {
    "name": "Sean Abbott",
@@ -1363,7 +1741,13 @@
    "balls": 105,
    "econ": 10.06,
    "wpo": 0.46,
-   "saved": -1.14
+   "saved": -1.14,
+   "nums": {
+    "wkts": 32,
+    "bb": 522,
+    "econ": 8.61,
+    "m": 24
+   }
   },
   {
    "name": "Andrew Tye",
@@ -1372,7 +1756,13 @@
    "balls": 106,
    "econ": 10.08,
    "wpo": 0.51,
-   "saved": -1.16
+   "saved": -1.16,
+   "nums": {
+    "wkts": 18,
+    "bb": 382,
+    "econ": 8.87,
+    "m": 17
+   }
   },
   {
    "name": "Xavier Bartlett",
@@ -1381,7 +1771,13 @@
    "balls": 146,
    "econ": 10.6,
    "wpo": 0.74,
-   "saved": -1.69
+   "saved": -1.69,
+   "nums": {
+    "wkts": 47,
+    "bb": 680,
+    "econ": 8.86,
+    "m": 30
+   }
   },
   {
    "name": "Jason Behrendorff",
@@ -1390,7 +1786,13 @@
    "balls": 91,
    "econ": 10.62,
    "wpo": 0.4,
-   "saved": -1.7
+   "saved": -1.7,
+   "nums": {
+    "wkts": 38,
+    "bb": 577,
+    "econ": 8.04,
+    "m": 27
+   }
   },
   {
    "name": "Paul Walter",
@@ -1399,7 +1801,13 @@
    "balls": 72,
    "econ": 10.92,
    "wpo": 0.5,
-   "saved": -2.0
+   "saved": -2.0,
+   "nums": {
+    "wkts": 21,
+    "bb": 318,
+    "econ": 8.81,
+    "m": 17
+   }
   },
   {
    "name": "Will Sutherland",
@@ -1408,7 +1816,13 @@
    "balls": 71,
    "econ": 11.66,
    "wpo": 0.42,
-   "saved": -2.74
+   "saved": -2.74,
+   "nums": {
+    "wkts": 23,
+    "bb": 524,
+    "econ": 8.59,
+    "m": 29
+   }
   }
  ],
  "denial": [
@@ -1420,7 +1834,13 @@
    "pct": 7.9,
    "expected": 13.3,
    "denied": 5.4,
-   "margin": 4.3
+   "margin": 4.3,
+   "nums": {
+    "wkts": 15,
+    "bb": 240,
+    "econ": 6.7,
+    "m": 19
+   }
   },
   {
    "name": "Nikhil Chaudhary",
@@ -1430,7 +1850,13 @@
    "pct": 9.9,
    "expected": 14.1,
    "denied": 4.3,
-   "margin": 4.0
+   "margin": 4.0,
+   "nums": {
+    "wkts": 9,
+    "bb": 294,
+    "econ": 7.12,
+    "m": 30
+   }
   },
   {
    "name": "Nathan Ellis",
@@ -1440,7 +1866,13 @@
    "pct": 15.4,
    "expected": 19.3,
    "denied": 4.0,
-   "margin": 3.1
+   "margin": 3.1,
+   "nums": {
+    "wkts": 39,
+    "bb": 631,
+    "econ": 8.39,
+    "m": 29
+   }
   },
   {
    "name": "Matthew Kuhnemann",
@@ -1450,7 +1882,13 @@
    "pct": 10.5,
    "expected": 13.6,
    "denied": 3.2,
-   "margin": 2.7
+   "margin": 2.7,
+   "nums": {
+    "wkts": 26,
+    "bb": 611,
+    "econ": 7.65,
+    "m": 28
+   }
   },
   {
    "name": "Adam Zampa",
@@ -1460,7 +1898,13 @@
    "pct": 11.7,
    "expected": 14.6,
    "denied": 3.0,
-   "margin": 3.2
+   "margin": 3.2,
+   "nums": {
+    "wkts": 24,
+    "bb": 480,
+    "econ": 7.55,
+    "m": 22
+   }
   },
   {
    "name": "Cameron Boyce",
@@ -1470,7 +1914,13 @@
    "pct": 10.4,
    "expected": 13.2,
    "denied": 2.8,
-   "margin": 3.3
+   "margin": 3.3,
+   "nums": {
+    "wkts": 20,
+    "bb": 413,
+    "econ": 7.45,
+    "m": 20
+   }
   },
   {
    "name": "Tanveer Sangha",
@@ -1480,7 +1930,13 @@
    "pct": 10.5,
    "expected": 13.1,
    "denied": 2.6,
-   "margin": 3.0
+   "margin": 3.0,
+   "nums": {
+    "wkts": 18,
+    "bb": 474,
+    "econ": 7.29,
+    "m": 22
+   }
   },
   {
    "name": "Cooper Connolly",
@@ -1490,7 +1946,13 @@
    "pct": 11.7,
    "expected": 14.2,
    "denied": 2.5,
-   "margin": 3.3
+   "margin": 3.3,
+   "nums": {
+    "wkts": 27,
+    "bb": 420,
+    "econ": 6.83,
+    "m": 33
+   }
   },
   {
    "name": "Glenn Maxwell",
@@ -1500,7 +1962,13 @@
    "pct": 14.4,
    "expected": 16.8,
    "denied": 2.4,
-   "margin": 4.5
+   "margin": 4.5,
+   "nums": {
+    "wkts": 10,
+    "bb": 264,
+    "econ": 8.09,
+    "m": 29
+   }
   },
   {
    "name": "David Payne",
@@ -1510,7 +1978,13 @@
    "pct": 18.3,
    "expected": 20.6,
    "denied": 2.3,
-   "margin": 4.3
+   "margin": 4.3,
+   "nums": {
+    "wkts": 23,
+    "bb": 334,
+    "econ": 8.17,
+    "m": 16
+   }
   },
   {
    "name": "Peter Siddle",
@@ -1520,7 +1994,13 @@
    "pct": 17.0,
    "expected": 19.3,
    "denied": 2.3,
-   "margin": 3.4
+   "margin": 3.4,
+   "nums": {
+    "wkts": 31,
+    "bb": 522,
+    "econ": 7.61,
+    "m": 25
+   }
   },
   {
    "name": "Spencer Johnson",
@@ -1530,7 +2010,13 @@
    "pct": 16.9,
    "expected": 19.0,
    "denied": 2.0,
-   "margin": 3.8
+   "margin": 3.8,
+   "nums": {
+    "wkts": 32,
+    "bb": 402,
+    "econ": 7.55,
+    "m": 18
+   }
   }
  ],
  "overseas": [
@@ -2550,5 +3036,1437 @@
   }
  ],
  "squadsSource": "https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder",
+ "span": "2023/24-2025/26",
+ "fixtures": [
+  {
+   "date": "2026-12-12",
+   "team1": "Melbourne Renegades",
+   "team2": "Perth Scorchers",
+   "venue": "Chepauk, Chennai",
+   "city": "Chennai",
+   "matchNo": "Match 1",
+   "status": "official",
+   "slug": "2026-12-12-melbourne-renegades-v-perth-scorchers-match-1",
+   "pack": "published",
+   "source": "https://www.cricket.com.au/matches/series/CA:4691/kfc-bbl-16"
+  },
+  {
+   "date": "2026-12-15",
+   "team1": "Brisbane Heat",
+   "team2": "Sydney Sixers",
+   "venue": "The Gabba, Brisbane",
+   "city": "Brisbane",
+   "matchNo": "Match 2",
+   "status": "official",
+   "slug": "2026-12-15-brisbane-heat-v-sydney-sixers-match-2",
+   "pack": "draft",
+   "source": "https://www.cricket.com.au/matches/series/CA:4691/kfc-bbl-16"
+  },
+  {
+   "date": "2026-12-16",
+   "team1": "Sydney Thunder",
+   "team2": "Adelaide Strikers",
+   "venue": "Manuka Oval, Canberra",
+   "city": "Canberra",
+   "matchNo": "Match 3",
+   "status": "official",
+   "slug": "2026-12-16-sydney-thunder-v-adelaide-strikers-match-3",
+   "pack": "draft",
+   "source": "https://www.cricket.com.au/matches/series/CA:4691/kfc-bbl-16"
+  },
+  {
+   "date": "2026-12-17",
+   "team1": "Hobart Hurricanes",
+   "team2": "Brisbane Heat",
+   "venue": "Bellerive Oval, Hobart",
+   "city": "Hobart",
+   "matchNo": "Match 4",
+   "status": "official",
+   "slug": "2026-12-17-hobart-hurricanes-v-brisbane-heat-match-4",
+   "pack": "draft",
+   "source": "https://www.cricket.com.au/matches/series/CA:4691/kfc-bbl-16"
+  },
+  {
+   "date": "2026-12-18",
+   "team1": "Melbourne Stars",
+   "team2": "Adelaide Strikers",
+   "venue": "MCG, Melbourne",
+   "city": "Melbourne",
+   "matchNo": "Match 5",
+   "status": "official",
+   "slug": "2026-12-18-melbourne-stars-v-adelaide-strikers-match-5",
+   "pack": "draft",
+   "source": "https://www.cricket.com.au/matches/series/CA:4691/kfc-bbl-16"
+  },
+  {
+   "date": "2026-12-19",
+   "team1": "Sydney Thunder",
+   "team2": "Sydney Sixers",
+   "venue": "Showground Stadium, Sydney",
+   "city": "Sydney",
+   "matchNo": "Match 6",
+   "status": "official",
+   "slug": "2026-12-19-sydney-thunder-v-sydney-sixers-match-6",
+   "pack": "draft",
+   "source": "https://www.cricket.com.au/matches/series/CA:4691/kfc-bbl-16"
+  },
+  {
+   "date": "2026-12-20",
+   "team1": "Perth Scorchers",
+   "team2": "Hobart Hurricanes",
+   "venue": "Perth Stadium",
+   "city": "Perth",
+   "matchNo": "Match 7",
+   "status": "official",
+   "slug": "2026-12-20-perth-scorchers-v-hobart-hurricanes-match-7",
+   "pack": "draft",
+   "source": "https://www.cricket.com.au/matches/series/CA:4691/kfc-bbl-16"
+  },
+  {
+   "date": "2026-12-21",
+   "team1": "Melbourne Stars",
+   "team2": "Brisbane Heat",
+   "venue": "Junction Oval, Melbourne",
+   "city": "Melbourne",
+   "matchNo": "Match 8",
+   "status": "official",
+   "slug": "2026-12-21-melbourne-stars-v-brisbane-heat-match-8",
+   "pack": "draft",
+   "source": "https://www.cricket.com.au/matches/series/CA:4691/kfc-bbl-16"
+  },
+  {
+   "date": "2026-12-22",
+   "team1": "Sydney Sixers",
+   "team2": "Melbourne Renegades",
+   "venue": "SCG, Sydney",
+   "city": "Sydney",
+   "matchNo": "Match 9",
+   "status": "official",
+   "slug": "2026-12-22-sydney-sixers-v-melbourne-renegades-match-9",
+   "pack": "draft",
+   "source": "https://www.cricket.com.au/matches/series/CA:4691/kfc-bbl-16"
+  },
+  {
+   "date": "2026-12-23",
+   "team1": "Adelaide Strikers",
+   "team2": "Sydney Thunder",
+   "venue": "Adelaide Oval",
+   "city": "Adelaide",
+   "matchNo": "Match 10",
+   "status": "official",
+   "slug": "2026-12-23-adelaide-strikers-v-sydney-thunder-match-10",
+   "pack": "draft",
+   "source": "https://www.cricket.com.au/matches/series/CA:4691/kfc-bbl-16"
+  },
+  {
+   "date": "2026-12-24",
+   "team1": "Melbourne Renegades",
+   "team2": "Hobart Hurricanes",
+   "venue": "Junction Oval, Melbourne",
+   "city": "Melbourne",
+   "matchNo": "Match 11",
+   "status": "official",
+   "slug": "2026-12-24-melbourne-renegades-v-hobart-hurricanes-match-11",
+   "pack": "draft",
+   "source": "https://www.cricket.com.au/matches/series/CA:4691/kfc-bbl-16"
+  },
+  {
+   "date": "2026-12-26",
+   "team1": "Sydney Sixers",
+   "team2": "Brisbane Heat",
+   "venue": "SCG, Sydney",
+   "city": "Sydney",
+   "matchNo": "Match 12",
+   "status": "official",
+   "slug": "2026-12-26-sydney-sixers-v-brisbane-heat-match-12",
+   "pack": "draft",
+   "source": "https://www.cricket.com.au/matches/series/CA:4691/kfc-bbl-16"
+  },
+  {
+   "date": "2026-12-26",
+   "team1": "Perth Scorchers",
+   "team2": "Melbourne Stars",
+   "venue": "Perth Stadium",
+   "city": "Perth",
+   "matchNo": "Match 13",
+   "status": "official",
+   "slug": "2026-12-26-perth-scorchers-v-melbourne-stars-match-13",
+   "pack": "draft",
+   "source": "https://www.cricket.com.au/matches/series/CA:4691/kfc-bbl-16"
+  },
+  {
+   "date": "2026-12-27",
+   "team1": "Sydney Thunder",
+   "team2": "Melbourne Renegades",
+   "venue": "Showground Stadium, Sydney",
+   "city": "Sydney",
+   "matchNo": "Match 14",
+   "status": "provisional",
+   "slug": "2026-12-27-sydney-thunder-v-melbourne-renegades-match-14",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2026-12-28",
+   "team1": "Brisbane Heat",
+   "team2": "Adelaide Strikers",
+   "venue": "The Gabba, Brisbane",
+   "city": "Brisbane",
+   "matchNo": "Match 15",
+   "status": "provisional",
+   "slug": "2026-12-28-brisbane-heat-v-adelaide-strikers-match-15",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2026-12-29",
+   "team1": "Hobart Hurricanes",
+   "team2": "Melbourne Stars",
+   "venue": "Bellerive Oval, Hobart",
+   "city": "Hobart",
+   "matchNo": "Match 16",
+   "status": "provisional",
+   "slug": "2026-12-29-hobart-hurricanes-v-melbourne-stars-match-16",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2026-12-30",
+   "team1": "Perth Scorchers",
+   "team2": "Sydney Thunder",
+   "venue": "Perth Stadium",
+   "city": "Perth",
+   "matchNo": "Match 17",
+   "status": "provisional",
+   "slug": "2026-12-30-perth-scorchers-v-sydney-thunder-match-17",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2026-12-31",
+   "team1": "Adelaide Strikers",
+   "team2": "Melbourne Stars",
+   "venue": "Adelaide Oval",
+   "city": "Adelaide",
+   "matchNo": "Match 18",
+   "status": "provisional",
+   "slug": "2026-12-31-adelaide-strikers-v-melbourne-stars-match-18",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-01",
+   "team1": "Melbourne Renegades",
+   "team2": "Sydney Sixers",
+   "venue": "MCG, Melbourne",
+   "city": "Melbourne",
+   "matchNo": "Match 19",
+   "status": "provisional",
+   "slug": "2027-01-01-melbourne-renegades-v-sydney-sixers-match-19",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-01",
+   "team1": "Brisbane Heat",
+   "team2": "Hobart Hurricanes",
+   "venue": "The Gabba, Brisbane",
+   "city": "Brisbane",
+   "matchNo": "Match 20",
+   "status": "provisional",
+   "slug": "2027-01-01-brisbane-heat-v-hobart-hurricanes-match-20",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-02",
+   "team1": "Sydney Thunder",
+   "team2": "Perth Scorchers",
+   "venue": "Showground Stadium, Sydney",
+   "city": "Sydney",
+   "matchNo": "Match 21",
+   "status": "provisional",
+   "slug": "2027-01-02-sydney-thunder-v-perth-scorchers-match-21",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-03",
+   "team1": "Sydney Sixers",
+   "team2": "Adelaide Strikers",
+   "venue": "Manuka Oval, Canberra",
+   "city": "Canberra",
+   "matchNo": "Match 22",
+   "status": "provisional",
+   "slug": "2027-01-03-sydney-sixers-v-adelaide-strikers-match-22",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-04",
+   "team1": "Melbourne Stars",
+   "team2": "Melbourne Renegades",
+   "venue": "MCG, Melbourne",
+   "city": "Melbourne",
+   "matchNo": "Match 23",
+   "status": "provisional",
+   "slug": "2027-01-04-melbourne-stars-v-melbourne-renegades-match-23",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-04",
+   "team1": "Perth Scorchers",
+   "team2": "Brisbane Heat",
+   "venue": "Perth Stadium",
+   "city": "Perth",
+   "matchNo": "Match 24",
+   "status": "provisional",
+   "slug": "2027-01-04-perth-scorchers-v-brisbane-heat-match-24",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-05",
+   "team1": "Hobart Hurricanes",
+   "team2": "Sydney Thunder",
+   "venue": "Bellerive Oval, Hobart",
+   "city": "Hobart",
+   "matchNo": "Match 25",
+   "status": "provisional",
+   "slug": "2027-01-05-hobart-hurricanes-v-sydney-thunder-match-25",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-06",
+   "team1": "Adelaide Strikers",
+   "team2": "Melbourne Renegades",
+   "venue": "Adelaide Oval",
+   "city": "Adelaide",
+   "matchNo": "Match 26",
+   "status": "provisional",
+   "slug": "2027-01-06-adelaide-strikers-v-melbourne-renegades-match-26",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-07",
+   "team1": "Melbourne Stars",
+   "team2": "Sydney Sixers",
+   "venue": "MCG, Melbourne",
+   "city": "Melbourne",
+   "matchNo": "Match 27",
+   "status": "provisional",
+   "slug": "2027-01-07-melbourne-stars-v-sydney-sixers-match-27",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-08",
+   "team1": "Brisbane Heat",
+   "team2": "Perth Scorchers",
+   "venue": "The Gabba, Brisbane",
+   "city": "Brisbane",
+   "matchNo": "Match 28",
+   "status": "provisional",
+   "slug": "2027-01-08-brisbane-heat-v-perth-scorchers-match-28",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-09",
+   "team1": "Hobart Hurricanes",
+   "team2": "Adelaide Strikers",
+   "venue": "York Park, Launceston",
+   "city": "Launceston",
+   "matchNo": "Match 29",
+   "status": "provisional",
+   "slug": "2027-01-09-hobart-hurricanes-v-adelaide-strikers-match-29",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-10",
+   "team1": "Sydney Sixers",
+   "team2": "Perth Scorchers",
+   "venue": "SCG, Sydney",
+   "city": "Sydney",
+   "matchNo": "Match 30",
+   "status": "provisional",
+   "slug": "2027-01-10-sydney-sixers-v-perth-scorchers-match-30",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-10",
+   "team1": "Melbourne Renegades",
+   "team2": "Brisbane Heat",
+   "venue": "Junction Oval, Melbourne",
+   "city": "Melbourne",
+   "matchNo": "Match 31",
+   "status": "provisional",
+   "slug": "2027-01-10-melbourne-renegades-v-brisbane-heat-match-31",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-11",
+   "team1": "Sydney Thunder",
+   "team2": "Melbourne Stars",
+   "venue": "Manuka Oval, Canberra",
+   "city": "Canberra",
+   "matchNo": "Match 32",
+   "status": "provisional",
+   "slug": "2027-01-11-sydney-thunder-v-melbourne-stars-match-32",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-12",
+   "team1": "Adelaide Strikers",
+   "team2": "Hobart Hurricanes",
+   "venue": "Adelaide Oval",
+   "city": "Adelaide",
+   "matchNo": "Match 33",
+   "status": "provisional",
+   "slug": "2027-01-12-adelaide-strikers-v-hobart-hurricanes-match-33",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-13",
+   "team1": "Perth Scorchers",
+   "team2": "Melbourne Renegades",
+   "venue": "Perth Stadium",
+   "city": "Perth",
+   "matchNo": "Match 34",
+   "status": "provisional",
+   "slug": "2027-01-13-perth-scorchers-v-melbourne-renegades-match-34",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-14",
+   "team1": "Melbourne Stars",
+   "team2": "Hobart Hurricanes",
+   "venue": "MCG, Melbourne",
+   "city": "Melbourne",
+   "matchNo": "Match 35",
+   "status": "provisional",
+   "slug": "2027-01-14-melbourne-stars-v-hobart-hurricanes-match-35",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-15",
+   "team1": "Sydney Sixers",
+   "team2": "Sydney Thunder",
+   "venue": "SCG, Sydney",
+   "city": "Sydney",
+   "matchNo": "Match 36",
+   "status": "provisional",
+   "slug": "2027-01-15-sydney-sixers-v-sydney-thunder-match-36",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-16",
+   "team1": "Adelaide Strikers",
+   "team2": "Perth Scorchers",
+   "venue": "Adelaide Oval",
+   "city": "Adelaide",
+   "matchNo": "Match 37",
+   "status": "provisional",
+   "slug": "2027-01-16-adelaide-strikers-v-perth-scorchers-match-37",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-16",
+   "team1": "Melbourne Renegades",
+   "team2": "Melbourne Stars",
+   "venue": "MCG, Melbourne",
+   "city": "Melbourne",
+   "matchNo": "Match 38",
+   "status": "provisional",
+   "slug": "2027-01-16-melbourne-renegades-v-melbourne-stars-match-38",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-17",
+   "team1": "Hobart Hurricanes",
+   "team2": "Sydney Sixers",
+   "venue": "Bellerive Oval, Hobart",
+   "city": "Hobart",
+   "matchNo": "Match 39",
+   "status": "provisional",
+   "slug": "2027-01-17-hobart-hurricanes-v-sydney-sixers-match-39",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-17",
+   "team1": "Brisbane Heat",
+   "team2": "Sydney Thunder",
+   "venue": "The Gabba, Brisbane",
+   "city": "Brisbane",
+   "matchNo": "Match 40",
+   "status": "provisional",
+   "slug": "2027-01-17-brisbane-heat-v-sydney-thunder-match-40",
+   "pack": "draft",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-19",
+   "team1": "TBD",
+   "team2": "TBD",
+   "venue": "TBD",
+   "city": "TBD",
+   "matchNo": "Qualifier",
+   "status": "provisional",
+   "slug": "2027-01-19-tbd-v-tbd-qualifier",
+   "pack": "none",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-20",
+   "team1": "TBD",
+   "team2": "TBD",
+   "venue": "TBD",
+   "city": "TBD",
+   "matchNo": "Knockout",
+   "status": "provisional",
+   "slug": "2027-01-20-tbd-v-tbd-knockout",
+   "pack": "none",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-23",
+   "team1": "TBD",
+   "team2": "TBD",
+   "venue": "TBD",
+   "city": "TBD",
+   "matchNo": "Challenger",
+   "status": "provisional",
+   "slug": "2027-01-23-tbd-v-tbd-challenger",
+   "pack": "none",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  },
+  {
+   "date": "2027-01-26",
+   "team1": "TBD",
+   "team2": "TBD",
+   "venue": "TBD",
+   "city": "TBD",
+   "matchNo": "Final",
+   "status": "provisional",
+   "slug": "2027-01-26-tbd-v-tbd-final",
+   "pack": "none",
+   "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Big_Bash_League_season"
+  }
+ ],
+ "squads": {
+  "Adelaide Strikers": [
+   "Lachie Bangs",
+   "Alex Carey",
+   "Mark Chapman",
+   "Mackenzie Harvey",
+   "Thomas Kelly",
+   "Nathan McAndrew",
+   "Lloyd Pope",
+   "Haris Rauf",
+   "Jason Sangha",
+   "Liam Scott",
+   "Harjas Singh",
+   "Matt Short",
+   "Ben Stokes",
+   "Tom Straker",
+   "Henry Thornton",
+   "Jerrssis Wadia"
+  ],
+  "Brisbane Heat": [
+   "Tom Balkin",
+   "Xavier Bartlett",
+   "Max Bryant",
+   "Tom Curran",
+   "Lachlan Hearne",
+   "Bevon Jacobs",
+   "Spencer Johnson",
+   "Usman Khawaja",
+   "Marnus Labuschagne",
+   "Matt Kuhnemann",
+   "Nathan McSweeney",
+   "Michael Neser",
+   "Oli Patterson",
+   "Jimmy Peirson",
+   "Matthew Renshaw",
+   "Tim Robinson",
+   "Callum Vidler",
+   "Hugh Weibgen",
+   "Jack Wildermuth"
+  ],
+  "Hobart Hurricanes": [
+   "Marcus Bean",
+   "Iain Carlisle",
+   "Nikhil Chaudhary",
+   "Tim David",
+   "Nathan Ellis",
+   "Nick Hobson",
+   "Shai Hope",
+   "Ben McDermott",
+   "Riley Meredith",
+   "Mitch Owen",
+   "Will Prestwidge",
+   "Billy Stanlake",
+   "Tim Ward",
+   "Jake Weatherald",
+   "Beau Webster",
+   "Adam Zampa"
+  ],
+  "Melbourne Renegades": [
+   "Michael Archer",
+   "Jonny Bairstow",
+   "Jason Behrendorff",
+   "Michael Bracewell",
+   "Josh Brown",
+   "Harry Dixon",
+   "Brendan Doggett",
+   "Sam Elliott",
+   "Jake Fraser-McGurk",
+   "Matt Hennig",
+   "Caleb Jewell",
+   "Ben Manenti",
+   "Ollie Peake",
+   "Mustafizur Rahman",
+   "Tom Rogers",
+   "Callum Stow",
+   "Will Sutherland"
+  ],
+  "Melbourne Stars": [
+   "Finn Allen",
+   "Austin Anlezark",
+   "Hilton Cartwright",
+   "Sam Harper",
+   "Liam Hatcher",
+   "Campbell Kellaway",
+   "Blake Macdonald",
+   "Glenn Maxwell",
+   "Tom Rogers",
+   "Peter Siddle",
+   "Mark Steketee",
+   "Marcus Stoinis",
+   "Mitch Swepson",
+   "Tom Whitney",
+   "Todd Murphy",
+   "Jamie Overton",
+   "Craig Overton"
+  ],
+  "Perth Scorchers": [
+   "Ashton Agar",
+   "Mahli Beardman",
+   "Cooper Connolly",
+   "Brody Couch",
+   "Zak Crawley",
+   "Joel Curtis",
+   "Aneurin Donald",
+   "Albert Esterhuysen",
+   "Aaron Hardie",
+   "Calvin Harrison",
+   "Mitch Marsh",
+   "Will Malajczuk",
+   "Lance Morris",
+   "Joel Paris",
+   "Jhye Richardson",
+   "Ashton Turner"
+  ],
+  "Sydney Sixers": [
+   "Sean Abbott",
+   "Jafer Chohan",
+   "Joel Davies",
+   "Ollie Davies",
+   "Ben Dwarshuis",
+   "Jack Edwards",
+   "Chris Jordan",
+   "Hayden Kerr",
+   "Riley Kingsell",
+   "Fergus O'Neill",
+   "Josh Philippe",
+   "Corey Rocchiccioli",
+   "Jake Scott",
+   "Tim Seifert",
+   "Lachlan Shaw",
+   "Jordan Silk",
+   "Steve Smith"
+  ],
+  "Sydney Thunder": [
+   "Wes Agar",
+   "Cameron Bancroft",
+   "Trent Boult",
+   "Sam Billings",
+   "Hugo Burdon",
+   "Lockie Ferguson",
+   "Matt Gilkes",
+   "Chris Green",
+   "Ryan Hadley",
+   "Harry Hoekstra",
+   "Sam Konstas",
+   "Nic Maddinson",
+   "Aidan O'Connor",
+   "Will Salzmann",
+   "Daniel Sams",
+   "Tanveer Sangha",
+   "David Warner"
+  ]
+ },
+ "colours": {
+  "Adelaide Strikers": {
+   "primary": "#0072CE",
+   "secondary": "#FFFFFF"
+  },
+  "Brisbane Heat": {
+   "primary": "#00A3AD",
+   "secondary": "#E4002B"
+  },
+  "Hobart Hurricanes": {
+   "primary": "#6F2C91",
+   "secondary": "#F7A800"
+  },
+  "Melbourne Renegades": {
+   "primary": "#E4002B",
+   "secondary": "#141414"
+  },
+  "Melbourne Stars": {
+   "primary": "#00A651",
+   "secondary": "#FFFFFF"
+  },
+  "Perth Scorchers": {
+   "primary": "#F26522",
+   "secondary": "#141414"
+  },
+  "Sydney Sixers": {
+   "primary": "#E6007E",
+   "secondary": "#FFFFFF"
+  },
+  "Sydney Thunder": {
+   "primary": "#8DC63F",
+   "secondary": "#141414"
+  }
+ },
+ "keyPlayers": {
+  "Adelaide Strikers": [
+   {
+    "name": "Matt Short",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 0.5,
+    "margin": 1.17,
+    "verdict": "within margin",
+    "role": "opener",
+    "nums": {
+     "runs": 1057,
+     "bf": 702,
+     "sr": 150.6,
+     "m": 28
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
+    "name": "L Scott",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 0.33,
+    "margin": 0.87,
+    "verdict": "within margin",
+    "role": "middle order",
+    "nums": {
+     "runs": 397,
+     "bf": 279,
+     "sr": 142.3,
+     "m": 15
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
+    "name": "Lloyd Pope",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.61,
+    "margin": 2.26,
+    "verdict": "within margin",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 43,
+     "bb": 546,
+     "econ": 8.66,
+     "m": 26
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
+    "name": "N McAndrew",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": -0.8,
+    "margin": 0.94,
+    "verdict": "within margin",
+    "role": "mostly powerplay",
+    "nums": {
+     "wkts": 21,
+     "bb": 400,
+     "econ": 9.39,
+     "m": 22
+    },
+    "span": "2023/24-2025/26"
+   }
+  ],
+  "Brisbane Heat": [
+   {
+    "name": "Max Bryant",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 1.11,
+    "margin": 1.83,
+    "verdict": "within margin",
+    "role": "middle order",
+    "nums": {
+     "runs": 575,
+     "bf": 360,
+     "sr": 159.7,
+     "m": 24
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
+    "name": "Matt Renshaw",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 0.98,
+    "margin": 1.08,
+    "verdict": "within margin",
+    "role": "middle order",
+    "nums": {
+     "runs": 779,
+     "bf": 518,
+     "sr": 150.4,
+     "m": 29
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
+    "name": "Spencer Johnson",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 1.48,
+    "margin": 1.21,
+    "verdict": "clearly positive",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 32,
+     "bb": 402,
+     "econ": 7.55,
+     "m": 18
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
+    "name": "Matthew Kuhnemann",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.79,
+    "margin": 1.48,
+    "verdict": "within margin",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 26,
+     "bb": 611,
+     "econ": 7.65,
+     "m": 28
+    },
+    "span": "2023/24-2025/26"
+   }
+  ],
+  "Hobart Hurricanes": [
+   {
+    "name": "Mitchell Owen",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 1.51,
+    "margin": 1.3,
+    "verdict": "clearly positive",
+    "role": "opener",
+    "nums": {
+     "runs": 647,
+     "bf": 331,
+     "sr": 195.5,
+     "m": 24
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
+    "name": "Tim David",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 1.11,
+    "margin": 1.63,
+    "verdict": "within margin",
+    "role": "middle order",
+    "nums": {
+     "runs": 464,
+     "bf": 299,
+     "sr": 155.2,
+     "m": 22
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
+    "name": "Nathan Ellis",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.42,
+    "margin": 1.2,
+    "verdict": "within margin",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 39,
+     "bb": 631,
+     "econ": 8.39,
+     "m": 29
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
+    "name": "Adam Zampa",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.39,
+    "margin": 1.14,
+    "verdict": "within margin",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 24,
+     "bb": 480,
+     "econ": 7.55,
+     "m": 22
+    },
+    "span": "2023/24-2025/26"
+   }
+  ],
+  "Melbourne Renegades": [
+   {
+    "name": "Josh Brown",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 0.59,
+    "margin": 1.19,
+    "verdict": "within margin",
+    "role": "opener",
+    "nums": {
+     "runs": 860,
+     "bf": 568,
+     "sr": 151.4,
+     "m": 28
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
+    "name": "Jake Fraser-McGurk",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 0.51,
+    "margin": 1.95,
+    "verdict": "within margin",
+    "role": "top order",
+    "nums": {
+     "runs": 608,
+     "bf": 416,
+     "sr": 146.2,
+     "m": 28
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
+    "name": "Jason Behrendorff",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.9,
+    "margin": 1.55,
+    "verdict": "within margin",
+    "role": "mostly powerplay",
+    "nums": {
+     "wkts": 38,
+     "bb": 577,
+     "econ": 8.04,
+     "m": 27
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
+    "name": "Tom Rogers",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": -0.63,
+    "margin": 1.44,
+    "verdict": "within margin",
+    "role": "mostly powerplay",
+    "nums": {
+     "wkts": 24,
+     "bb": 405,
+     "econ": 8.49,
+     "m": 19
+    },
+    "span": "2023/24-2025/26"
+   }
+  ],
+  "Melbourne Stars": [
+   {
+    "name": "Finn Allen",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 1.07,
+    "margin": 0.82,
+    "verdict": "clearly positive",
+    "role": "opener",
+    "nums": {
+     "runs": 647,
+     "bf": 351,
+     "sr": 184.3,
+     "m": 21
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
+    "name": "Glenn Maxwell",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 0.78,
+    "margin": 1.35,
+    "verdict": "within margin",
+    "role": "middle order",
+    "nums": {
+     "runs": 644,
+     "bf": 377,
+     "sr": 170.8,
+     "m": 29
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
+    "name": "Peter Siddle",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 1.57,
+    "margin": 0.84,
+    "verdict": "clearly positive",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 31,
+     "bb": 522,
+     "econ": 7.61,
+     "m": 25
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
+    "name": "Todd Murphy",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.88,
+    "margin": 0.85,
+    "verdict": "clearly positive",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 12,
+     "bb": 228,
+     "econ": 7.42,
+     "m": 20
+    },
+    "span": "2023/24-2025/26"
+   }
+  ],
+  "Perth Scorchers": [
+   {
+    "name": "AM Hardie",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 0.67,
+    "margin": 1.33,
+    "verdict": "within margin",
+    "role": "top order",
+    "nums": {
+     "runs": 793,
+     "bf": 606,
+     "sr": 130.9,
+     "m": 30
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
+    "name": "AJ Turner",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 0.15,
+    "margin": 1.1,
+    "verdict": "within margin",
+    "role": "middle order",
+    "nums": {
+     "runs": 502,
+     "bf": 313,
+     "sr": 160.4,
+     "m": 24
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
+    "name": "Jhye Richardson",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.8,
+    "margin": 1.38,
+    "verdict": "within margin",
+    "role": "mostly powerplay",
+    "nums": {
+     "wkts": 25,
+     "bb": 430,
+     "econ": 8.92,
+     "m": 19
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
+    "name": "LR Morris",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.54,
+    "margin": 1.53,
+    "verdict": "within margin",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 28,
+     "bb": 374,
+     "econ": 8.02,
+     "m": 17
+    },
+    "span": "2023/24-2025/26"
+   }
+  ],
+  "Sydney Sixers": [
+   {
+    "name": "Tim Seifert",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": -0.16,
+    "margin": 0.99,
+    "verdict": "within margin",
+    "role": "opener",
+    "nums": {
+     "runs": 485,
+     "bf": 355,
+     "sr": 136.6,
+     "m": 20
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
+    "name": "JR Philippe",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": -0.3,
+    "margin": 0.79,
+    "verdict": "within margin",
+    "role": "top order",
+    "nums": {
+     "runs": 744,
+     "bf": 560,
+     "sr": 132.9,
+     "m": 33
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
+    "name": "Jack Edwards",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.52,
+    "margin": 1.33,
+    "verdict": "within margin",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 38,
+     "bb": 662,
+     "econ": 7.93,
+     "m": 33
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
+    "name": "Ben Dwarshuis",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.47,
+    "margin": 1.46,
+    "verdict": "within margin",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 47,
+     "bb": 706,
+     "econ": 8.01,
+     "m": 33
+    },
+    "span": "2023/24-2025/26"
+   }
+  ],
+  "Sydney Thunder": [
+   {
+    "name": "David Warner",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 0.17,
+    "margin": 1.3,
+    "verdict": "within margin",
+    "role": "opener",
+    "nums": {
+     "runs": 888,
+     "bf": 616,
+     "sr": 144.2,
+     "m": 22
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
+    "name": "Sam Billings",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": -0.06,
+    "margin": 1.1,
+    "verdict": "within margin",
+    "role": "middle order",
+    "nums": {
+     "runs": 620,
+     "bf": 463,
+     "sr": 133.9,
+     "m": 28
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
+    "name": "Tanveer Sangha",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": -0.08,
+    "margin": 0.93,
+    "verdict": "within margin",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 18,
+     "bb": 474,
+     "econ": 7.29,
+     "m": 22
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
+    "name": "CJ Green",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": -0.1,
+    "margin": 2.18,
+    "verdict": "within margin",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 21,
+     "bb": 606,
+     "econ": 7.59,
+     "m": 30
+    },
+    "span": "2023/24-2025/26"
+   }
+  ]
+ },
+ "venueCards": [
+  {
+   "venue": "Bellerive Oval, Hobart",
+   "label": "BBL 2023/24-2025/26",
+   "matches": 17,
+   "par": 167.8,
+   "batFirstWon": 6,
+   "chaseWon": 11,
+   "results": 17,
+   "spinPct": 38.1,
+   "typeKnownPct": 88.8,
+   "first": "2023-12-23",
+   "last": "2026-01-21"
+  },
+  {
+   "venue": "Perth Stadium",
+   "label": "BBL 2023/24-2025/26",
+   "matches": 17,
+   "par": 155.6,
+   "batFirstWon": 6,
+   "chaseWon": 11,
+   "results": 17,
+   "spinPct": 28.3,
+   "typeKnownPct": 86.1,
+   "first": "2023-12-20",
+   "last": "2026-01-25"
+  },
+  {
+   "venue": "SCG, Sydney",
+   "label": "BBL 2023/24-2025/26",
+   "matches": 15,
+   "par": 152.9,
+   "batFirstWon": 6,
+   "chaseWon": 7,
+   "results": 13,
+   "spinPct": 26.3,
+   "typeKnownPct": 79.2,
+   "first": "2023-12-08",
+   "last": "2026-01-23"
+  },
+  {
+   "venue": "Adelaide Oval",
+   "label": "BBL 2023/24-2025/26",
+   "matches": 14,
+   "par": 174.9,
+   "batFirstWon": 5,
+   "chaseWon": 9,
+   "results": 14,
+   "spinPct": 37.2,
+   "typeKnownPct": 85.7,
+   "first": "2023-12-19",
+   "last": "2026-01-17"
+  },
+  {
+   "venue": "The Gabba, Brisbane",
+   "label": "BBL 2023/24-2025/26",
+   "matches": 14,
+   "par": 180.4,
+   "batFirstWon": 5,
+   "chaseWon": 9,
+   "results": 14,
+   "spinPct": 34.5,
+   "typeKnownPct": 88.5,
+   "first": "2023-12-07",
+   "last": "2026-01-18"
+  },
+  {
+   "venue": "MCG, Melbourne",
+   "label": "BBL 2023/24-2025/26",
+   "matches": 12,
+   "par": 149.0,
+   "batFirstWon": 3,
+   "chaseWon": 9,
+   "results": 12,
+   "spinPct": 30.8,
+   "typeKnownPct": 89.4,
+   "first": "2023-12-13",
+   "last": "2026-01-13"
+  },
+  {
+   "venue": "Marvel Stadium, Melbourne",
+   "label": "BBL 2023/24-2025/26",
+   "matches": 11,
+   "par": 165.3,
+   "batFirstWon": 2,
+   "chaseWon": 9,
+   "results": 11,
+   "spinPct": 30.8,
+   "typeKnownPct": 86.5,
+   "first": "2023-12-21",
+   "last": "2026-01-15"
+  },
+  {
+   "venue": "Showground Stadium, Sydney",
+   "label": "BBL 2023/24-2025/26",
+   "matches": 10,
+   "par": 167.5,
+   "batFirstWon": 5,
+   "chaseWon": 4,
+   "results": 9,
+   "spinPct": 35.9,
+   "typeKnownPct": 86.0,
+   "first": "2023-12-30",
+   "last": "2026-01-12"
+  },
+  {
+   "venue": "Manuka Oval, Canberra",
+   "label": "BBL 2023/24-2025/26",
+   "matches": 6,
+   "par": 162.7,
+   "batFirstWon": 3,
+   "chaseWon": 3,
+   "results": 6,
+   "spinPct": 44.5,
+   "typeKnownPct": 90.9,
+   "first": "2023-12-12",
+   "last": "2025-12-28"
+  },
+  {
+   "venue": "GMHBA Stadium, South Geelong, Victoria",
+   "label": "BBL 2023/24-2025/26",
+   "matches": 4,
+   "par": 115.2,
+   "batFirstWon": 1,
+   "chaseWon": 2,
+   "results": 3,
+   "spinPct": 22.8,
+   "typeKnownPct": 81.4,
+   "first": "2023-12-10",
+   "last": "2025-12-21"
+  },
+  {
+   "venue": "Heritage Bank Stadium, Carrara",
+   "label": "BBL 2023/24-2025/26",
+   "matches": 2,
+   "par": 183.0,
+   "batFirstWon": 2,
+   "chaseWon": 0,
+   "results": 2,
+   "spinPct": 29.8,
+   "typeKnownPct": 85.8,
+   "first": "2024-01-19",
+   "last": "2024-01-22"
+  },
+  {
+   "venue": "International Sports Stadium, Coffs Harbour",
+   "label": "BBL 2023/24-2025/26",
+   "matches": 2,
+   "par": 127.5,
+   "batFirstWon": 0,
+   "chaseWon": 2,
+   "results": 2,
+   "spinPct": 31.9,
+   "typeKnownPct": 81.3,
+   "first": "2024-01-03",
+   "last": "2026-01-05"
+  },
+  {
+   "venue": "Lavington Sports Oval, Albury",
+   "label": "BBL 2023/24-2025/26",
+   "matches": 1,
+   "par": 172.0,
+   "batFirstWon": 0,
+   "chaseWon": 1,
+   "results": 1,
+   "spinPct": 34.8,
+   "typeKnownPct": 100.0,
+   "first": "2023-12-23",
+   "last": "2023-12-23"
+  },
+  {
+   "venue": "York Park, Launceston",
+   "label": "BBL 2023/24-2025/26",
+   "matches": 1,
+   "par": 135.0,
+   "batFirstWon": 0,
+   "chaseWon": 1,
+   "results": 1,
+   "spinPct": 12.0,
+   "typeKnownPct": 84.7,
+   "first": "2023-12-11",
+   "last": "2023-12-11"
+  }
+ ],
  "_display": true
 }

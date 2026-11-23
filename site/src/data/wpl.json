@@ -634,7 +634,13 @@
      "matches": 30,
      "adj": 2.42,
      "margin": 2.18,
-     "verdict": "clearly positive"
+     "verdict": "clearly positive",
+     "nums": {
+      "runs": 818,
+      "bf": 547,
+      "sr": 149.5,
+      "m": 31
+     }
     },
     {
      "name": "Nat Sciver-Brunt",
@@ -643,7 +649,13 @@
      "matches": 35,
      "adj": 2.15,
      "margin": 1.68,
-     "verdict": "clearly positive"
+     "verdict": "clearly positive",
+     "nums": {
+      "runs": 1348,
+      "bf": 936,
+      "sr": 144.0,
+      "m": 36
+     }
     },
     {
      "name": "Harmanpreet Kaur",
@@ -652,7 +664,13 @@
      "matches": 33,
      "adj": 1.72,
      "margin": 2.32,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 1193,
+      "bf": 820,
+      "sr": 145.5,
+      "m": 34
+     }
     },
     {
      "name": "Beth Mooney",
@@ -661,7 +679,13 @@
      "matches": 26,
      "adj": 0.87,
      "margin": 1.24,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 780,
+      "bf": 601,
+      "sr": 129.8,
+      "m": 27
+     }
     },
     {
      "name": "Jess Jonassen",
@@ -670,7 +694,13 @@
      "matches": 18,
      "adj": 0.87,
      "margin": 1.58,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 295,
+      "bf": 213,
+      "sr": 138.5,
+      "m": 24
+     }
     },
     {
      "name": "Radha Yadav",
@@ -679,7 +709,13 @@
      "matches": 15,
      "adj": 0.74,
      "margin": 1.55,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 188,
+      "bf": 132,
+      "sr": 142.4,
+      "m": 28
+     }
     },
     {
      "name": "Shafali Verma",
@@ -688,7 +724,13 @@
      "matches": 36,
      "adj": 0.69,
      "margin": 0.92,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 1124,
+      "bf": 739,
+      "sr": 152.1,
+      "m": 37
+     }
     },
     {
      "name": "Sophie Devine",
@@ -697,7 +739,13 @@
      "matches": 26,
      "adj": 0.68,
      "margin": 1.66,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 645,
+      "bf": 426,
+      "sr": 151.4,
+      "m": 27
+     }
     }
    ]
   },
@@ -712,7 +760,13 @@
      "matches": 22,
      "adj": 1.98,
      "margin": 2.41,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 26,
+      "bb": 389,
+      "econ": 8.33,
+      "m": 27
+     }
     },
     {
      "name": "Hayley Matthews",
@@ -721,7 +775,13 @@
      "matches": 33,
      "adj": 1.7,
      "margin": 1.91,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 46,
+      "bb": 680,
+      "econ": 7.61,
+      "m": 34
+     }
     },
     {
      "name": "Marizanne Kapp",
@@ -730,7 +790,13 @@
      "matches": 33,
      "adj": 1.67,
      "margin": 1.74,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 38,
+      "bb": 798,
+      "econ": 6.05,
+      "m": 34
+     }
     },
     {
      "name": "Sophie Ecclestone",
@@ -739,7 +805,13 @@
      "matches": 33,
      "adj": 1.38,
      "margin": 1.27,
-     "verdict": "clearly positive"
+     "verdict": "clearly positive",
+     "nums": {
+      "wkts": 43,
+      "bb": 762,
+      "econ": 6.87,
+      "m": 33
+     }
     },
     {
      "name": "Georgia Wareham",
@@ -748,7 +820,13 @@
      "matches": 27,
      "adj": 1.21,
      "margin": 1.66,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 27,
+      "bb": 492,
+      "econ": 8.76,
+      "m": 28
+     }
     },
     {
      "name": "Shikha Pandey",
@@ -757,7 +835,13 @@
      "matches": 34,
      "adj": 1.06,
      "margin": 1.48,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 37,
+      "bb": 780,
+      "econ": 7.2,
+      "m": 35
+     }
     },
     {
      "name": "Shabnim Ismail",
@@ -766,7 +850,13 @@
      "matches": 27,
      "adj": 0.8,
      "margin": 1.25,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 26,
+      "bb": 639,
+      "econ": 6.66,
+      "m": 27
+     }
     },
     {
      "name": "Amelia Kerr",
@@ -775,7 +865,13 @@
      "matches": 35,
      "adj": 0.79,
      "margin": 2.04,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 54,
+      "bb": 730,
+      "econ": 7.61,
+      "m": 36
+     }
     }
    ]
   },
@@ -790,7 +886,13 @@
      "matches": 6,
      "adj": 0.97,
      "margin": 2.0,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 134,
+      "bf": 98,
+      "sr": 136.7,
+      "m": 10
+     }
     },
     {
      "name": "Grace Harris",
@@ -799,7 +901,13 @@
      "matches": 9,
      "adj": 0.6,
      "margin": 0.82,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 818,
+      "bf": 547,
+      "sr": 149.5,
+      "m": 31
+     }
     },
     {
      "name": "Smriti Mandhana",
@@ -808,7 +916,13 @@
      "matches": 9,
      "adj": 0.56,
      "margin": 1.0,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 1023,
+      "bf": 748,
+      "sr": 136.8,
+      "m": 35
+     }
     },
     {
      "name": "Jemimah Rodrigues",
@@ -817,7 +931,13 @@
      "matches": 10,
      "adj": 0.52,
      "margin": 0.83,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 771,
+      "bf": 549,
+      "sr": 140.4,
+      "m": 34
+     }
     },
     {
      "name": "Harmanpreet Kaur",
@@ -826,7 +946,13 @@
      "matches": 8,
      "adj": 0.44,
      "margin": 0.65,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 1193,
+      "bf": 820,
+      "sr": 145.5,
+      "m": 34
+     }
     },
     {
      "name": "Sophie Devine",
@@ -835,7 +961,13 @@
      "matches": 9,
      "adj": 0.4,
      "margin": 1.17,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 645,
+      "bf": 426,
+      "sr": 151.4,
+      "m": 27
+     }
     },
     {
      "name": "Shikha Pandey",
@@ -844,7 +976,13 @@
      "matches": 5,
      "adj": 0.36,
      "margin": 0.27,
-     "verdict": "clearly positive"
+     "verdict": "clearly positive",
+     "nums": {
+      "runs": 120,
+      "bf": 100,
+      "sr": 120.0,
+      "m": 35
+     }
     },
     {
      "name": "Nicola Carey",
@@ -853,7 +991,13 @@
      "matches": 6,
      "adj": 0.29,
      "margin": 0.74,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "runs": 149,
+      "bf": 105,
+      "sr": 141.9,
+      "m": 6
+     }
     }
    ]
   },
@@ -868,7 +1012,13 @@
      "matches": 9,
      "adj": 2.05,
      "margin": 2.2,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 26,
+      "bb": 389,
+      "econ": 8.33,
+      "m": 27
+     }
     },
     {
      "name": "Amelia Kerr",
@@ -877,7 +1027,13 @@
      "matches": 7,
      "adj": 0.6,
      "margin": 1.41,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 54,
+      "bb": 730,
+      "econ": 7.61,
+      "m": 36
+     }
     },
     {
      "name": "Lauren Bell",
@@ -886,7 +1042,13 @@
      "matches": 9,
      "adj": 0.54,
      "margin": 0.43,
-     "verdict": "clearly positive"
+     "verdict": "clearly positive",
+     "nums": {
+      "wkts": 12,
+      "bb": 216,
+      "econ": 5.53,
+      "m": 9
+     }
     },
     {
      "name": "Minnu Mani",
@@ -895,7 +1057,13 @@
      "matches": 9,
      "adj": 0.49,
      "margin": 0.48,
-     "verdict": "clearly positive"
+     "verdict": "clearly positive",
+     "nums": {
+      "wkts": 15,
+      "bb": 300,
+      "econ": 7.62,
+      "m": 25
+     }
     },
     {
      "name": "Georgia Wareham",
@@ -904,7 +1072,13 @@
      "matches": 8,
      "adj": 0.43,
      "margin": 0.49,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 27,
+      "bb": 492,
+      "econ": 8.76,
+      "m": 28
+     }
     },
     {
      "name": "Sayali Satghare",
@@ -913,7 +1087,13 @@
      "matches": 6,
      "adj": 0.37,
      "margin": 0.61,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 10,
+      "bb": 156,
+      "econ": 9.19,
+      "m": 10
+     }
     },
     {
      "name": "Nandani Sharma",
@@ -922,7 +1102,13 @@
      "matches": 10,
      "adj": 0.32,
      "margin": 0.37,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 17,
+      "bb": 228,
+      "econ": 8.32,
+      "m": 10
+     }
     },
     {
      "name": "Sophie Ecclestone",
@@ -931,7 +1117,13 @@
      "matches": 8,
      "adj": 0.27,
      "margin": 0.7,
-     "verdict": "within margin"
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 43,
+      "bb": 762,
+      "econ": 6.87,
+      "m": 33
+     }
     }
    ]
   }
@@ -948,7 +1140,13 @@
    "matches": 8,
    "econ": 7.2,
    "wpo": 0.6,
-   "saved": 2.13
+   "saved": 2.13,
+   "nums": {
+    "wkts": 12,
+    "bb": 228,
+    "econ": 7.32,
+    "m": 10
+   }
   },
   {
    "name": "Nandani Sharma",
@@ -957,7 +1155,13 @@
    "matches": 10,
    "econ": 7.67,
    "wpo": 0.8,
-   "saved": 1.66
+   "saved": 1.66,
+   "nums": {
+    "wkts": 17,
+    "bb": 228,
+    "econ": 8.32,
+    "m": 10
+   }
   },
   {
    "name": "Hayley Matthews",
@@ -966,7 +1170,13 @@
    "matches": 23,
    "econ": 8.04,
    "wpo": 0.43,
-   "saved": 1.29
+   "saved": 1.29,
+   "nums": {
+    "wkts": 46,
+    "bb": 680,
+    "econ": 7.61,
+    "m": 34
+   }
   },
   {
    "name": "Sophie Ecclestone",
@@ -975,7 +1185,13 @@
    "matches": 29,
    "econ": 8.09,
    "wpo": 0.55,
-   "saved": 1.24
+   "saved": 1.24,
+   "nums": {
+    "wkts": 43,
+    "bb": 762,
+    "econ": 6.87,
+    "m": 33
+   }
   },
   {
    "name": "Saika Ishaque",
@@ -984,7 +1200,13 @@
    "matches": 14,
    "econ": 8.21,
    "wpo": 0.57,
-   "saved": 1.12
+   "saved": 1.12,
+   "nums": {
+    "wkts": 25,
+    "bb": 413,
+    "econ": 7.7,
+    "m": 23
+   }
   },
   {
    "name": "Shreyanka Patil",
@@ -993,7 +1215,13 @@
    "matches": 18,
    "econ": 8.24,
    "wpo": 0.69,
-   "saved": 1.08
+   "saved": 1.08,
+   "nums": {
+    "wkts": 30,
+    "bb": 429,
+    "econ": 8.73,
+    "m": 24
+   }
   },
   {
    "name": "Minnu Mani",
@@ -1002,7 +1230,13 @@
    "matches": 11,
    "econ": 8.25,
    "wpo": 0.42,
-   "saved": 1.08
+   "saved": 1.08,
+   "nums": {
+    "wkts": 15,
+    "bb": 300,
+    "econ": 7.62,
+    "m": 25
+   }
   },
   {
    "name": "Amelia Kerr",
@@ -1011,7 +1245,13 @@
    "matches": 26,
    "econ": 8.43,
    "wpo": 0.63,
-   "saved": 0.9
+   "saved": 0.9,
+   "nums": {
+    "wkts": 54,
+    "bb": 730,
+    "econ": 7.61,
+    "m": 36
+   }
   },
   {
    "name": "Alice Capsey",
@@ -1020,7 +1260,13 @@
    "matches": 7,
    "econ": 8.57,
    "wpo": 0.48,
-   "saved": 0.76
+   "saved": 0.76,
+   "nums": {
+    "wkts": 11,
+    "bb": 189,
+    "econ": 7.14,
+    "m": 17
+   }
   },
   {
    "name": "Georgia Wareham",
@@ -1029,7 +1275,13 @@
    "matches": 18,
    "econ": 8.74,
    "wpo": 0.67,
-   "saved": 0.59
+   "saved": 0.59,
+   "nums": {
+    "wkts": 27,
+    "bb": 492,
+    "econ": 8.76,
+    "m": 28
+   }
   },
   {
    "name": "Shikha Pandey",
@@ -1038,7 +1290,13 @@
    "matches": 24,
    "econ": 8.75,
    "wpo": 0.44,
-   "saved": 0.58
+   "saved": 0.58,
+   "nums": {
+    "wkts": 37,
+    "bb": 780,
+    "econ": 7.2,
+    "m": 35
+   }
   },
   {
    "name": "Asha Sobhana",
@@ -1047,7 +1305,13 @@
    "matches": 11,
    "econ": 8.91,
    "wpo": 0.55,
-   "saved": 0.42
+   "saved": 0.42,
+   "nums": {
+    "wkts": 20,
+    "bb": 366,
+    "econ": 8.1,
+    "m": 23
+   }
   }
  ],
  "denial": [
@@ -1059,7 +1323,13 @@
    "expected": 20.0,
    "denied": 4.8,
    "margin": 2.8,
-   "clear": true
+   "clear": true,
+   "nums": {
+    "wkts": 38,
+    "bb": 798,
+    "econ": 6.05,
+    "m": 34
+   }
   },
   {
    "name": "Minnu Mani",
@@ -1069,7 +1339,13 @@
    "expected": 18.9,
    "denied": 4.2,
    "margin": 4.4,
-   "clear": false
+   "clear": false,
+   "nums": {
+    "wkts": 15,
+    "bb": 300,
+    "econ": 7.62,
+    "m": 25
+   }
   },
   {
    "name": "Sophie Ecclestone",
@@ -1079,7 +1355,13 @@
    "expected": 19.5,
    "denied": 3.7,
    "margin": 2.8,
-   "clear": true
+   "clear": true,
+   "nums": {
+    "wkts": 43,
+    "bb": 762,
+    "econ": 6.87,
+    "m": 33
+   }
   },
   {
    "name": "Jess Jonassen",
@@ -1089,7 +1371,13 @@
    "expected": 20.2,
    "denied": 3.7,
    "margin": 3.4,
-   "clear": true
+   "clear": true,
+   "nums": {
+    "wkts": 33,
+    "bb": 531,
+    "econ": 7.74,
+    "m": 24
+   }
   },
   {
    "name": "Hayley Matthews",
@@ -1099,7 +1387,13 @@
    "expected": 19.8,
    "denied": 2.9,
    "margin": 3.0,
-   "clear": false
+   "clear": false,
+   "nums": {
+    "wkts": 46,
+    "bb": 680,
+    "econ": 7.61,
+    "m": 34
+   }
   },
   {
    "name": "Shikha Pandey",
@@ -1109,7 +1403,13 @@
    "expected": 20.2,
    "denied": 2.8,
    "margin": 2.8,
-   "clear": false
+   "clear": false,
+   "nums": {
+    "wkts": 37,
+    "bb": 780,
+    "econ": 7.2,
+    "m": 35
+   }
   },
   {
    "name": "Shabnim Ismail",
@@ -1119,7 +1419,13 @@
    "expected": 19.9,
    "denied": 2.1,
    "margin": 3.1,
-   "clear": false
+   "clear": false,
+   "nums": {
+    "wkts": 26,
+    "bb": 639,
+    "econ": 6.66,
+    "m": 27
+   }
   },
   {
    "name": "Arundhati Reddy",
@@ -1129,7 +1435,13 @@
    "expected": 19.1,
    "denied": 1.9,
    "margin": 3.6,
-   "clear": false
+   "clear": false,
+   "nums": {
+    "wkts": 16,
+    "bb": 449,
+    "econ": 8.41,
+    "m": 25
+   }
   },
   {
    "name": "Deepti Sharma",
@@ -1139,7 +1451,13 @@
    "expected": 19.7,
    "denied": 1.9,
    "margin": 2.9,
-   "clear": false
+   "clear": false,
+   "nums": {
+    "wkts": 34,
+    "bb": 722,
+    "econ": 8.4,
+    "m": 33
+   }
   },
   {
    "name": "Tanuja Kanwer",
@@ -1149,7 +1467,13 @@
    "expected": 19.3,
    "denied": 1.7,
    "margin": 3.2,
-   "clear": false
+   "clear": false,
+   "nums": {
+    "wkts": 23,
+    "bb": 595,
+    "econ": 8.02,
+    "m": 32
+   }
   },
   {
    "name": "Nat Sciver-Brunt",
@@ -1159,7 +1483,13 @@
    "expected": 19.9,
    "denied": 1.2,
    "margin": 2.9,
-   "clear": false
+   "clear": false,
+   "nums": {
+    "wkts": 40,
+    "bb": 714,
+    "econ": 8.07,
+    "m": 36
+   }
   },
   {
    "name": "N Sree Charani",
@@ -1169,7 +1499,13 @@
    "expected": 18.7,
    "denied": 1.2,
    "margin": 4.6,
-   "clear": false
+   "clear": false,
+   "nums": {
+    "wkts": 18,
+    "bb": 274,
+    "econ": 8.41,
+    "m": 12
+   }
   }
  ],
  "overseas": [
@@ -2813,6 +3149,850 @@
    "Sushma Verma (UP Warriorz)",
    "Tejal Hasabnis (Royal Challengers Bengaluru)",
    "Uma Kashvi (Delhi Capitals)"
+  ]
+ },
+ "fixtures": [
+  {
+   "date": "2027-01-14",
+   "team1": "Royal Challengers Bengaluru",
+   "team2": "Mumbai Indians",
+   "venue": "Kotambi Stadium, Vadodara",
+   "city": "Vadodara",
+   "matchNo": "Match 1",
+   "status": "official",
+   "slug": "2027-01-14-royal-challengers-bengaluru-v-mumbai-indians-match-1",
+   "pack": "draft",
+   "source": "https://www.wplt20.com/news/article/tata-wpl-2027-vadodara-and-mumbai-to-host-fifth-edition"
+  }
+ ],
+ "squadList": {
+  "Delhi Capitals": [
+   {
+    "name": "Annabel Sutherland",
+    "overseas": true
+   },
+   {
+    "name": "Chinelle Henry",
+    "overseas": true
+   },
+   {
+    "name": "Deeya Yadav",
+    "overseas": false
+   },
+   {
+    "name": "Jemimah Rodrigues",
+    "overseas": false
+   },
+   {
+    "name": "Kiran Navgire",
+    "overseas": false
+   },
+   {
+    "name": "Kirstie Gordon",
+    "overseas": true
+   },
+   {
+    "name": "Laura Wolvaardt",
+    "overseas": true
+   },
+   {
+    "name": "Lucy Hamilton",
+    "overseas": true
+   },
+   {
+    "name": "Mamatha Madiwala",
+    "overseas": false
+   },
+   {
+    "name": "Marizanne Kapp",
+    "overseas": true
+   },
+   {
+    "name": "Minnu Mani",
+    "overseas": false
+   },
+   {
+    "name": "N Sree Charani",
+    "overseas": false
+   },
+   {
+    "name": "Nandni Sharma",
+    "overseas": false
+   },
+   {
+    "name": "Nazma Khan",
+    "overseas": false
+   },
+   {
+    "name": "Niki Prasad",
+    "overseas": false
+   },
+   {
+    "name": "Shafali Verma",
+    "overseas": false
+   },
+   {
+    "name": "Uma Kashvi",
+    "overseas": false
+   }
+  ],
+  "Gujarat Giants": [
+   {
+    "name": "Anushka Sharma",
+    "overseas": false
+   },
+   {
+    "name": "Ashleigh Gardner",
+    "overseas": true
+   },
+   {
+    "name": "Beth Mooney",
+    "overseas": true
+   },
+   {
+    "name": "Bharti Fulmali",
+    "overseas": false
+   },
+   {
+    "name": "G. Kamalini",
+    "overseas": false
+   },
+   {
+    "name": "Georgia Wareham",
+    "overseas": true
+   },
+   {
+    "name": "Happy Kumari",
+    "overseas": false
+   },
+   {
+    "name": "Jintimani Kalita",
+    "overseas": false
+   },
+   {
+    "name": "Kanika Ahuja",
+    "overseas": false
+   },
+   {
+    "name": "Kashvee Gautam",
+    "overseas": false
+   },
+   {
+    "name": "Kim Garth",
+    "overseas": true
+   },
+   {
+    "name": "Orla Prendergast",
+    "overseas": true
+   },
+   {
+    "name": "Rajeshwari Gayakwad",
+    "overseas": false
+   },
+   {
+    "name": "Renuka Singh",
+    "overseas": false
+   },
+   {
+    "name": "Samaira Raghav",
+    "overseas": false
+   },
+   {
+    "name": "Sophie Devine",
+    "overseas": true
+   },
+   {
+    "name": "Tanuja Kanwer",
+    "overseas": false
+   },
+   {
+    "name": "Yastika Bhatia",
+    "overseas": false
+   }
+  ],
+  "Mumbai Indians": [
+   {
+    "name": "Akshita Bhagat",
+    "overseas": false
+   },
+   {
+    "name": "Amanjot Kaur",
+    "overseas": false
+   },
+   {
+    "name": "Amelia Kerr",
+    "overseas": true
+   },
+   {
+    "name": "Bharti Rawal",
+    "overseas": false
+   },
+   {
+    "name": "Disha Kasat",
+    "overseas": false
+   },
+   {
+    "name": "Harmanpreet Kaur",
+    "overseas": false
+   },
+   {
+    "name": "Hayley Matthews",
+    "overseas": true
+   },
+   {
+    "name": "Latika Inamdar",
+    "overseas": false
+   },
+   {
+    "name": "Natalie Sciver",
+    "overseas": true
+   },
+   {
+    "name": "Nicola Carey",
+    "overseas": true
+   },
+   {
+    "name": "Rahila Firdous",
+    "overseas": false
+   },
+   {
+    "name": "S Sajana",
+    "overseas": false
+   },
+   {
+    "name": "Saanika Chalke",
+    "overseas": false
+   },
+   {
+    "name": "Sanskriti Gupta",
+    "overseas": false
+   },
+   {
+    "name": "Shabnim Ismail",
+    "overseas": true
+   },
+   {
+    "name": "Shweta Sehrawat",
+    "overseas": false
+   },
+   {
+    "name": "Tara Norris",
+    "overseas": true
+   },
+   {
+    "name": "Vaishnavi Sharma",
+    "overseas": false
+   }
+  ],
+  "Royal Challengers Bengaluru": [
+   {
+    "name": "Arundhati Reddy",
+    "overseas": false
+   },
+   {
+    "name": "Chloe Tryon",
+    "overseas": true
+   },
+   {
+    "name": "Ellyse Perry",
+    "overseas": true
+   },
+   {
+    "name": "Georgia Voll",
+    "overseas": true
+   },
+   {
+    "name": "Jess Jonassen",
+    "overseas": true
+   },
+   {
+    "name": "Lauren Bell",
+    "overseas": true
+   },
+   {
+    "name": "Nadine De Klerk",
+    "overseas": true
+   },
+   {
+    "name": "Pooja Vastrakar",
+    "overseas": false
+   },
+   {
+    "name": "Prathyoosha Kumar",
+    "overseas": false
+   },
+   {
+    "name": "Prema Rawat",
+    "overseas": false
+   },
+   {
+    "name": "Radha Yadav",
+    "overseas": false
+   },
+   {
+    "name": "Richa Ghosh",
+    "overseas": false
+   },
+   {
+    "name": "Sayali Satghare",
+    "overseas": false
+   },
+   {
+    "name": "Shreyanka Patil",
+    "overseas": false
+   },
+   {
+    "name": "Smriti Mandhana",
+    "overseas": false
+   },
+   {
+    "name": "Tejal Hasabnis",
+    "overseas": false
+   },
+   {
+    "name": "Vrinda Dinesh",
+    "overseas": false
+   }
+  ],
+  "UP Warriorz": [
+   {
+    "name": "Asha Sobhana",
+    "overseas": false
+   },
+   {
+    "name": "Deepti Sharma",
+    "overseas": false
+   },
+   {
+    "name": "Grace Harris",
+    "overseas": true
+   },
+   {
+    "name": "Harleen Deol",
+    "overseas": false
+   },
+   {
+    "name": "Kathryn Bryce",
+    "overseas": true
+   },
+   {
+    "name": "Kranti Goud",
+    "overseas": false
+   },
+   {
+    "name": "Manali Dakshini",
+    "overseas": false
+   },
+   {
+    "name": "Meg Lanning",
+    "overseas": true
+   },
+   {
+    "name": "Phoebe Litchfield",
+    "overseas": true
+   },
+   {
+    "name": "Pratika Rawal",
+    "overseas": false
+   },
+   {
+    "name": "Sahana Pawar",
+    "overseas": false
+   },
+   {
+    "name": "Shikha Pandey",
+    "overseas": false
+   },
+   {
+    "name": "Shipra Giri",
+    "overseas": false
+   },
+   {
+    "name": "Simran Shaikh",
+    "overseas": false
+   },
+   {
+    "name": "Sneh Rana",
+    "overseas": false
+   },
+   {
+    "name": "Sophie Ecclestone",
+    "overseas": true
+   },
+   {
+    "name": "Sophie Molineux",
+    "overseas": true
+   },
+   {
+    "name": "Sushma Verma",
+    "overseas": false
+   }
+  ]
+ },
+ "squadSource": "https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf",
+ "colours": {
+  "Delhi Capitals": {
+   "primary": "#17449B",
+   "secondary": "#EF1B23"
+  },
+  "Gujarat Giants": {
+   "primary": "#F26722",
+   "secondary": "#1B2133"
+  },
+  "Mumbai Indians": {
+   "primary": "#004BA0",
+   "secondary": "#D1AB3E"
+  },
+  "Royal Challengers Bengaluru": {
+   "primary": "#D1171B",
+   "secondary": "#141414"
+  },
+  "UP Warriorz": {
+   "primary": "#7A2E8E",
+   "secondary": "#F7D417"
+  }
+ },
+ "keyPlayers": {
+  "Delhi Capitals": [
+   {
+    "name": "Shafali Verma",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 0.69,
+    "margin": 0.92,
+    "verdict": "within margin",
+    "role": "opener",
+    "nums": {
+     "runs": 1124,
+     "bf": 739,
+     "sr": 152.1,
+     "m": 37
+    },
+    "span": "2023-26"
+   },
+   {
+    "name": "Laura Wolvaardt",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 0.08,
+    "margin": 0.91,
+    "verdict": "within margin",
+    "role": "opener",
+    "nums": {
+     "runs": 659,
+     "bf": 506,
+     "sr": 130.2,
+     "m": 23
+    },
+    "span": "2023-26"
+   },
+   {
+    "name": "Marizanne Kapp",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 1.67,
+    "margin": 1.74,
+    "verdict": "within margin",
+    "role": "mostly powerplay",
+    "nums": {
+     "wkts": 38,
+     "bb": 798,
+     "econ": 6.05,
+     "m": 34
+    },
+    "span": "2023-26"
+   },
+   {
+    "name": "Minnu Mani",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.42,
+    "margin": 0.72,
+    "verdict": "within margin",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 15,
+     "bb": 300,
+     "econ": 7.62,
+     "m": 25
+    },
+    "span": "2023-26"
+   }
+  ],
+  "Gujarat Giants": [
+   {
+    "name": "Beth Mooney",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 0.87,
+    "margin": 1.24,
+    "verdict": "within margin",
+    "role": "opener",
+    "nums": {
+     "runs": 780,
+     "bf": 601,
+     "sr": 129.8,
+     "m": 27
+    },
+    "span": "2023-26"
+   },
+   {
+    "name": "Sophie Devine",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 0.68,
+    "margin": 1.66,
+    "verdict": "within margin",
+    "role": "opener",
+    "nums": {
+     "runs": 645,
+     "bf": 426,
+     "sr": 151.4,
+     "m": 27
+    },
+    "span": "2023-26"
+   },
+   {
+    "name": "Georgia Wareham",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 1.21,
+    "margin": 1.66,
+    "verdict": "within margin",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 27,
+     "bb": 492,
+     "econ": 8.76,
+     "m": 28
+    },
+    "span": "2023-26"
+   },
+   {
+    "name": "Kim Garth",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.58,
+    "margin": 1.06,
+    "verdict": "within margin",
+    "role": "mostly powerplay",
+    "nums": {
+     "wkts": 19,
+     "bb": 324,
+     "econ": 8.06,
+     "m": 15
+    },
+    "span": "2023-26"
+   }
+  ],
+  "Mumbai Indians": [
+   {
+    "name": "Nat Sciver-Brunt",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 2.15,
+    "margin": 1.68,
+    "verdict": "clearly positive",
+    "role": "top order",
+    "nums": {
+     "runs": 1348,
+     "bf": 936,
+     "sr": 144.0,
+     "m": 36
+    },
+    "span": "2023-26"
+   },
+   {
+    "name": "Harmanpreet Kaur",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 1.72,
+    "margin": 2.32,
+    "verdict": "within margin",
+    "role": "middle order",
+    "nums": {
+     "runs": 1193,
+     "bf": 820,
+     "sr": 145.5,
+     "m": 34
+    },
+    "span": "2023-26"
+   },
+   {
+    "name": "Shabnim Ismail",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.8,
+    "margin": 1.25,
+    "verdict": "within margin",
+    "role": "mostly powerplay",
+    "nums": {
+     "wkts": 26,
+     "bb": 639,
+     "econ": 6.66,
+     "m": 27
+    },
+    "span": "2023-26"
+   },
+   {
+    "name": "Amelia Kerr",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.79,
+    "margin": 2.04,
+    "verdict": "within margin",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 54,
+     "bb": 730,
+     "econ": 7.61,
+     "m": 36
+    },
+    "span": "2023-26"
+   }
+  ],
+  "Royal Challengers Bengaluru": [
+   {
+    "name": "Richa Ghosh",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 0.63,
+    "margin": 1.6,
+    "verdict": "within margin",
+    "role": "middle order",
+    "nums": {
+     "runs": 814,
+     "bf": 539,
+     "sr": 151.0,
+     "m": 32
+    },
+    "span": "2023-26"
+   },
+   {
+    "name": "Smriti Mandhana",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 0.5,
+    "margin": 1.5,
+    "verdict": "within margin",
+    "role": "opener",
+    "nums": {
+     "runs": 1023,
+     "bf": 748,
+     "sr": 136.8,
+     "m": 35
+    },
+    "span": "2023-26"
+   },
+   {
+    "name": "Shreyanka Patil",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.68,
+    "margin": 1.48,
+    "verdict": "within margin",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 30,
+     "bb": 429,
+     "econ": 8.73,
+     "m": 24
+    },
+    "span": "2023-26"
+   },
+   {
+    "name": "Jess Jonassen",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.58,
+    "margin": 1.14,
+    "verdict": "within margin",
+    "role": "mostly death",
+    "nums": {
+     "wkts": 33,
+     "bb": 531,
+     "econ": 7.74,
+     "m": 24
+    },
+    "span": "2023-26"
+   }
+  ],
+  "UP Warriorz": [
+   {
+    "name": "Grace Harris",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 2.42,
+    "margin": 2.18,
+    "verdict": "clearly positive",
+    "role": "opener",
+    "nums": {
+     "runs": 818,
+     "bf": 547,
+     "sr": 149.5,
+     "m": 31
+    },
+    "span": "2023-26"
+   },
+   {
+    "name": "Meg Lanning",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 0.22,
+    "margin": 1.32,
+    "verdict": "within margin",
+    "role": "opener",
+    "nums": {
+     "runs": 1200,
+     "bf": 947,
+     "sr": 126.7,
+     "m": 35
+    },
+    "span": "2023-26"
+   },
+   {
+    "name": "Sophie Ecclestone",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 1.38,
+    "margin": 1.27,
+    "verdict": "clearly positive",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 43,
+     "bb": 762,
+     "econ": 6.87,
+     "m": 33
+    },
+    "span": "2023-26"
+   },
+   {
+    "name": "Shikha Pandey",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 1.06,
+    "margin": 1.48,
+    "verdict": "within margin",
+    "role": "mostly powerplay",
+    "nums": {
+     "wkts": 37,
+     "bb": 780,
+     "econ": 7.2,
+     "m": 35
+    },
+    "span": "2023-26"
+   }
+  ]
+ },
+ "venueCards": [
+  {
+   "venue": "Dr DY Patil Sports Academy, Navi Mumbai",
+   "label": "WPL 2023-26",
+   "matches": 22,
+   "par": 162.5,
+   "batFirstWon": 8,
+   "chaseWon": 14,
+   "results": 22,
+   "spinPct": null,
+   "typeKnownPct": 0.0,
+   "first": "2023-03-04",
+   "last": "2026-01-17"
+  },
+  {
+   "venue": "Chinnaswamy Stadium, Bengaluru",
+   "label": "WPL 2023-26",
+   "matches": 19,
+   "par": 150.4,
+   "batFirstWon": 5,
+   "chaseWon": 13,
+   "results": 18,
+   "spinPct": null,
+   "typeKnownPct": 0.0,
+   "first": "2024-02-23",
+   "last": "2025-03-01"
+  },
+  {
+   "venue": "Kotambi Stadium, Vadodara",
+   "label": "WPL 2023-26",
+   "matches": 17,
+   "par": 159.1,
+   "batFirstWon": 5,
+   "chaseWon": 12,
+   "results": 17,
+   "spinPct": null,
+   "typeKnownPct": 0.0,
+   "first": "2025-02-14",
+   "last": "2026-02-05"
+  },
+  {
+   "venue": "Brabourne Stadium, Mumbai",
+   "label": "WPL 2023-26",
+   "matches": 15,
+   "par": 170.7,
+   "batFirstWon": 8,
+   "chaseWon": 7,
+   "results": 15,
+   "spinPct": null,
+   "typeKnownPct": 0.0,
+   "first": "2023-03-05",
+   "last": "2025-03-15"
+  },
+  {
+   "venue": "Arun Jaitley Stadium",
+   "label": "WPL 2023-26",
+   "matches": 11,
+   "par": 154.5,
+   "batFirstWon": 7,
+   "chaseWon": 4,
+   "results": 11,
+   "spinPct": null,
+   "typeKnownPct": 0.0,
+   "first": "2024-03-05",
+   "last": "2024-03-17"
+  },
+  {
+   "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+   "label": "WPL 2023-26",
+   "matches": 4,
+   "par": 184.5,
+   "batFirstWon": 2,
+   "chaseWon": 2,
+   "results": 4,
+   "spinPct": null,
+   "typeKnownPct": 0.0,
+   "first": "2025-03-03",
+   "last": "2025-03-08"
+  }
+ ],
+ "wankhede": {
+  "wpl": 0,
+  "cards": [
+   {
+    "venue": "Wankhede, Mumbai",
+    "label": "Women's T20Is (all in the data)",
+    "matches": 4,
+    "par": 136.5,
+    "batFirstWon": 2,
+    "chaseWon": 2,
+    "results": 4,
+    "spinPct": null,
+    "typeKnownPct": 0.0,
+    "first": "2016-03-31",
+    "last": "2023-12-10"
+   },
+   {
+    "venue": "Wankhede, Mumbai",
+    "label": "Men's IPL 2023-26",
+    "matches": 28,
+    "par": 195.2,
+    "batFirstWon": 12,
+    "chaseWon": 16,
+    "results": 28,
+    "spinPct": 32.5,
+    "typeKnownPct": 98.1,
+    "first": "2023-04-08",
+    "last": "2026-05-24"
+   }
   ]
  },
  "_display": true

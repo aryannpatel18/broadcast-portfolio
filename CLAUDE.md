@@ -209,7 +209,18 @@ Replaces the first "on air" brief (`docs/design-brief.md`, kept for history).
   only as stripes (`Stage.jsx`, `graphics.jsx`).
 - Coverage shown with ONE small tag (`components/Cov.jsx`): clear / may be incomplete / not checked.
 - Banned: gradient blobs on the page, glassmorphism, emoji, icon-in-circle grids, purple, drop shadows, generic copy,
-  any real channel's look.
+  any real channel's look. **Exception (Aryan, 23 Nov 2026):** purple is allowed for team identity only (Hobart Hurricanes,
+  UP Warriorz) as stripes and chips.
+- **Team colours:** `data/team_colours.csv` (BBL + WPL; confirmed by Aryan 23 Nov 2026), used ONLY as stripes and chips
+  (`components/hub.jsx` Stripe/TeamChip), never as page or panel colours.
+- **Navigation (23 Nov 2026):** grouped, sticky (`components/NavV2.jsx`, groups from `lib/pages.js`): Match Centre, Leagues
+  (BBL|16, WPL 2027, India home season = `/upcoming?for=india`), Analysis, Graphics, About, Contact button. Keyboard:
+  Enter/Space/ArrowDown open, arrows move, Esc closes. Mobile: full-screen grouped menu. Plan: `docs/nav-hubs-plan.md`.
+- **Season hubs (/bbl, /wpl):** shared `components/hub.jsx`; sections Overview, Teams, Players, Venues, Fixtures, Stats,
+  Method (sticky sub-nav). Paragraphs 1-2 lines, detail in "More" (`<details>`); Method collapsed. Data via
+  `site/scripts/hub_common.py` (plain player numbers, key players = 2 batters + 2 bowlers by main skill, ranked by swing else
+  runs/wickets; venue cards with renamed grounds merged via grounds.csv; fixtures with pack status; colours). Wankhede has no
+  WPL match: its cards are women's T20Is and men's IPL, labelled. Women's bowler types not in the data: spin share blank.
 - Home (`pages/Home.jsx`, data `home.json` from `scripts/export_home.py`): lead = next published pack that has a fact
   with coverage "clear" (headline from its best clear fact; flagged facts below with their tag), matchup card with every
   dismissal and SR v this bowler v all bowlers of that style, live-notes sample with run rate v par.

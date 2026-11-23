@@ -110,21 +110,24 @@ dc_story = {"finals": dc["finals"], "titles": len(dc["titles"]), "lost": [{"seas
 
 # players
 SW = pd.read_csv(A / "swingers.csv")
+sys.path.insert(0, str(SITE / "scripts"))
+import hub_common as H  # noqa: E402
+ST = H.player_stats("wpl", SEAS)
 swing = {}
 for per in SW.period.astype(str).unique():
     for role in ("bat", "bowl"):
         t = SW[(SW.period.astype(str) == per) & (SW.role == role)].sort_values("adj", ascending=False)
         swing[f"{per}|{role}"] = {"n": int(len(t)), "min": int(t.min_matches.iloc[0]) if len(t) else None, "rows": [
             {"name": x.name, "squad": x.squad27 if isinstance(x.squad27, str) else "not in a 2027 squad", "role": x.main_role,
-             "matches": int(x.matches), "adj": r2(x.adj), "margin": r2(x.adj_margin), "verdict": x.adj_verdict} for x in t.head(8).itertuples()]}
+             "matches": int(x.matches), "adj": r2(x.adj), "margin": r2(x.adj_margin), "verdict": x.adj_verdict, "nums": H.nums(ST, x.pid, role)} for x in t.head(8).itertuples()]}
 periods = sorted(SW.period.astype(str).unique(), key=len, reverse=True)
 
 DB = pd.read_csv(A / "death_bowlers.csv")
-death = [{"name": r.name, "squad": r.squad27, "balls": int(r.balls), "matches": int(r.matches), "econ": r2(r.econ), "wpo": r2(r.wpo), "saved": r2(r.saved_per_over)}
+death = [{"name": r.name, "squad": r.squad27, "balls": int(r.balls), "matches": int(r.matches), "econ": r2(r.econ), "wpo": r2(r.wpo), "saved": r2(r.saved_per_over), "nums": H.nums(ST, r.bowler_id, "bowl")}
          for r in DB.sort_values("saved_per_over", ascending=False).head(12).itertuples()]
 BD = pd.read_csv(A / "boundary_denial.csv")
 denial = [{"name": r.name, "squad": r.squad27, "balls": int(r.balls), "pct": r2(r.boundary_pct, 1), "expected": r2(r.expected_pct, 1),
-           "denied": r2(r.denied_per_100, 1), "margin": r2(r.margin, 1), "clear": bool(r.denied_per_100 > r.margin)}
+           "denied": r2(r.denied_per_100, 1), "margin": r2(r.margin, 1), "clear": bool(r.denied_per_100 > r.margin), "nums": H.nums(ST, r.bowler_id, "bowl")}
           for r in BD.sort_values("denied_per_100", ascending=False).head(12).itertuples()]
 
 OV = pd.read_csv(A / "overseas_other.csv")
@@ -179,5 +182,19 @@ out = {"rivalry": rivalry, "bestBowling": best, "dataThrough": S["data_through"]
        "swing": swing, "periods": periods, "death": death, "denial": denial, "overseas": ov, "uncapped": uncapped, "newCaps": newcaps,
        "seasonTrend": seasons, "toss": S["toss"], "h2h": S["h2h"], "records": S["records"], "streaks": S["streaks"], "venues": venues,
        "vadodara": S["vadodara"], "coverage": coverage, "squads": S["squads"]}
+# ---- season hub (23 Nov): fixtures, squads, key players, venue cards, team colours (scripts/hub_common.py)
+from packs.data import player_names  # noqa: E402
+out["fixtures"] = H.fixtures("wpl", "TATA WPL 2027")
+SQ27 = pd.read_csv(ROOT / "data" / "wpl27_squads.csv")
+out["squadList"] = {t: [{"name": " ".join(r.player.split()), "overseas": bool(r.overseas)} for r in g.itertuples()] for t, g in SQ27.groupby("team")}
+out["squadSource"] = URL["squads"]
+out["colours"] = H.colours("wpl")
+SS = pd.read_csv(A / "squad_status.csv")
+SS = SS[SS.team.isin(SQ27.team.unique())]
+out["keyPlayers"] = H.key_players(SS.groupby("team").pid.apply(list).to_dict(), None, SW[SW.period.astype(str) == SPAN], ST, player_names(), SPAN)
+WK = "Wankhede Stadium, Mumbai"
+out["venueCards"] = H.venue_cards("wpl", SEAS, label=f"WPL {SPAN}")
+out["wankhede"] = {"wpl": 0, "cards": H.venue_cards("t20i_w", sorted(matches()[matches().comp == "t20i_w"].season.astype(str).unique()), [WK], "Women's T20Is (all in the data)")
+                   + H.venue_cards("ipl", [str(y) for y in range(2023, 2027)], [WK], "Men's IPL 2023-26")}
 (SITE / "src" / "data" / "wpl.json").write_text(json.dumps(out, indent=1, default=str), encoding="utf-8")
 print(f"  wpl: {len(teams)} teams, {len(ov)} overseas, {len(uncapped)} uncapped, {len(newcaps)} newly capped")

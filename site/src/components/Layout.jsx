@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
-import { NavLink, Outlet, Link } from "react-router-dom";
+import { Outlet, Link } from "react-router-dom";
+import NavV2 from "./NavV2.jsx";
 import meta from "../data/meta.json";
-import { PAGES } from "../lib/pages.js";
 import { fmtDate } from "../lib/format.js";
 
 // "Match-day Edition" (docs/design-brief-v2.md): newspaper masthead, ticker under it, data panels below.
@@ -44,35 +44,23 @@ function Ticker() {
 export default function Layout() {
   return (
     <div className="min-h-screen flex flex-col">
-      <header className="mx-auto w-full max-w-[1200px] px-4 pt-5">
+      <header className="mx-auto w-full max-w-[1200px] px-4 pt-3 md:pt-5">
         <div className="display text-[11px] flex flex-wrap items-center justify-between gap-2">
           <span>The broadcast notebook</span>
           <span className="flex items-center gap-4">
             <span>Data through <span className="num">{fmtDate(meta.dataThrough)}</span></span>
-            <Link to="/contact" className="border-b-2 border-current hover:text-live">Contact</Link>
             <ThemeToggle />
           </span>
         </div>
         <div className="rule2 mt-2" />
-        <Link to="/" className="block text-center py-3">
-          <span className="head block text-[2.75rem] md:text-[4.25rem]">Aryan Patel</span>
-          <span className="display block text-[11px] md:text-[13px] mt-1 text-steel">Broadcast stats &amp; graphics · former Baroda U-14 cricketer</span>
+        <Link to="/" className="block text-center py-1.5 md:py-3">
+          <span className="head block text-[2rem] md:text-[4.25rem] leading-tight">Aryan Patel</span>
+          <span className="display block text-[10px] md:text-[13px] md:mt-1 text-steel">Broadcast stats &amp; graphics · former Baroda U-14 cricketer</span>
         </Link>
         <div className="rule2" />
-        <nav className="overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden border-b border-rule">
-          <ul className="flex md:justify-center gap-1 min-w-max py-1">
-            {PAGES.filter((p) => p.nav !== false).map((p) => (
-              <li key={p.path}>
-                <NavLink to={p.path}
-                  className={({ isActive }) => `display text-[12px] px-2.5 py-1.5 inline-block ${isActive ? "bg-live" : "hover:text-live"}`}>
-                  {p.title}
-                </NavLink>
-              </li>
-            ))}
-          </ul>
-        </nav>
         <Ticker />
       </header>
+      <NavV2 />
       <main className="flex-1">
         <Outlet />
       </main>
