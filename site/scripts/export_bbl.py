@@ -117,5 +117,12 @@ out["colours"] = H.colours("bbl")
 inpids = SQ.reset_index().groupby("bbl16_team").pid.apply(list).to_dict()
 out["keyPlayers"] = H.key_players(inpids, None, RO[RO.period == span], ST, names, span)
 out["venueCards"] = H.venue_cards("bbl", S["recent_seasons"], label=f"BBL {span}")
+hosts = {f["venue"] for f in out["fixtures"]}
+for v in out["venueCards"]:
+    v["host"] = v["venue"] in hosts  # hosts a BBL|16 fixture (fixtures.csv venue = grounds.csv key)
+missing = hosts - {v["venue"] for v in out["venueCards"]} - {"TBD", "MA Chidambaram Stadium"}
+out["noCard"] = sorted(missing)
+if missing:
+    print("  bbl: BBL|16 grounds with no BBL match in the span:", sorted(missing))
 (SITE / "src" / "data" / "bbl.json").write_text(json.dumps(out, ensure_ascii=False, default=str), encoding="utf-8")
 print(f"  bbl.json: {len(teams)} teams, {len(death)} death bowlers, {len(overseas)} overseas")

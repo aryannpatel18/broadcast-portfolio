@@ -4296,7 +4296,8 @@
    "spinPct": 38.1,
    "typeKnownPct": 88.8,
    "first": "2023-12-23",
-   "last": "2026-01-21"
+   "last": "2026-01-21",
+   "host": true
   },
   {
    "venue": "Perth Stadium",
@@ -4309,7 +4310,8 @@
    "spinPct": 28.3,
    "typeKnownPct": 86.1,
    "first": "2023-12-20",
-   "last": "2026-01-25"
+   "last": "2026-01-25",
+   "host": true
   },
   {
    "venue": "SCG, Sydney",
@@ -4322,7 +4324,8 @@
    "spinPct": 26.3,
    "typeKnownPct": 79.2,
    "first": "2023-12-08",
-   "last": "2026-01-23"
+   "last": "2026-01-23",
+   "host": true
   },
   {
    "venue": "Adelaide Oval",
@@ -4335,7 +4338,8 @@
    "spinPct": 37.2,
    "typeKnownPct": 85.7,
    "first": "2023-12-19",
-   "last": "2026-01-17"
+   "last": "2026-01-17",
+   "host": true
   },
   {
    "venue": "The Gabba, Brisbane",
@@ -4348,7 +4352,8 @@
    "spinPct": 34.5,
    "typeKnownPct": 88.5,
    "first": "2023-12-07",
-   "last": "2026-01-18"
+   "last": "2026-01-18",
+   "host": true
   },
   {
    "venue": "MCG, Melbourne",
@@ -4361,7 +4366,8 @@
    "spinPct": 30.8,
    "typeKnownPct": 89.4,
    "first": "2023-12-13",
-   "last": "2026-01-13"
+   "last": "2026-01-13",
+   "host": true
   },
   {
    "venue": "Marvel Stadium, Melbourne",
@@ -4374,7 +4380,8 @@
    "spinPct": 30.8,
    "typeKnownPct": 86.5,
    "first": "2023-12-21",
-   "last": "2026-01-15"
+   "last": "2026-01-15",
+   "host": false
   },
   {
    "venue": "Showground Stadium, Sydney",
@@ -4387,7 +4394,8 @@
    "spinPct": 35.9,
    "typeKnownPct": 86.0,
    "first": "2023-12-30",
-   "last": "2026-01-12"
+   "last": "2026-01-12",
+   "host": true
   },
   {
    "venue": "Manuka Oval, Canberra",
@@ -4400,7 +4408,8 @@
    "spinPct": 44.5,
    "typeKnownPct": 90.9,
    "first": "2023-12-12",
-   "last": "2025-12-28"
+   "last": "2025-12-28",
+   "host": true
   },
   {
    "venue": "GMHBA Stadium, South Geelong, Victoria",
@@ -4413,7 +4422,8 @@
    "spinPct": 22.8,
    "typeKnownPct": 81.4,
    "first": "2023-12-10",
-   "last": "2025-12-21"
+   "last": "2025-12-21",
+   "host": false
   },
   {
    "venue": "Heritage Bank Stadium, Carrara",
@@ -4426,7 +4436,8 @@
    "spinPct": 29.8,
    "typeKnownPct": 85.8,
    "first": "2024-01-19",
-   "last": "2024-01-22"
+   "last": "2024-01-22",
+   "host": false
   },
   {
    "venue": "International Sports Stadium, Coffs Harbour",
@@ -4439,7 +4450,8 @@
    "spinPct": 31.9,
    "typeKnownPct": 81.3,
    "first": "2024-01-03",
-   "last": "2026-01-05"
+   "last": "2026-01-05",
+   "host": false
   },
   {
    "venue": "Lavington Sports Oval, Albury",
@@ -4452,7 +4464,8 @@
    "spinPct": 34.8,
    "typeKnownPct": 100.0,
    "first": "2023-12-23",
-   "last": "2023-12-23"
+   "last": "2023-12-23",
+   "host": false
   },
   {
    "venue": "York Park, Launceston",
@@ -4465,8 +4478,12 @@
    "spinPct": 12.0,
    "typeKnownPct": 84.7,
    "first": "2023-12-11",
-   "last": "2023-12-11"
+   "last": "2023-12-11",
+   "host": true
   }
+ ],
+ "noCard": [
+  "Junction Oval, Melbourne"
  ],
  "_display": true
 }

@@ -201,6 +201,11 @@ export function GraphicToggle({ id, filename, footer, children }) {
   );
 }
 
+export const TYPE_MIN = 80; // bowler type known for under 80% of balls -> "may be incomplete" (footnote: TypeNote)
+export function TypeNote() {
+  return <p className="text-[12px] text-steel mt-2">* Spin share counts only balls whose bowler type is known; under {TYPE_MIN}% known, it may be incomplete.</p>;
+}
+
 export function VenueCard({ v, tag, extra }) {
   return (
     <div className="data-panel cut p-4 flex flex-col">
@@ -214,7 +219,7 @@ export function VenueCard({ v, tag, extra }) {
         <div className="col-span-2"><dt className="opacity-70 display text-[10px]">Spin share of balls</dt>
           <dd>{v.spinPct == null ? <span className="cov cov-unchecked">bowler types not in the data yet</span>
             : <><span className="num text-[18px]">{f1(v.spinPct)}%</span> <span className="text-[11px] opacity-75">(type known for {f1(v.typeKnownPct)}% of balls)</span>
-              {v.typeKnownPct < 90 ? <span className="cov cov-gap ml-1">may be incomplete</span> : null}</>}</dd></div>
+              {v.typeKnownPct < TYPE_MIN ? <span className="cov cov-gap ml-1">may be incomplete*</span> : null}</>}</dd></div>
       </dl>
       {tag ? <div className="mt-3">{tag}</div> : null}
       {extra ? <div className="text-[12px] mt-2 opacity-80">{extra}</div> : null}

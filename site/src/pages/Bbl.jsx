@@ -7,7 +7,7 @@ import meta from "../data/meta.json";
 import Stage from "../components/Stage.jsx";
 import { PowerSurgeCard, TeamCard } from "../components/graphics.jsx";
 import { Btn, cardNums, f1, f2, Fixtures, GraphicToggle, Hero, KeyPlayers, Method, More, PhaseBars, PlayerCard, SectionHead, sgn, StatStrip,
-  Stripe, SubNav, Table, VenueCard, pct } from "../components/hub.jsx";
+  Stripe, SubNav, Table, TypeNote, VenueCard, pct } from "../components/hub.jsx";
 import { fmtDate } from "../lib/format.js";
 
 const C = data.colours;
@@ -116,12 +116,17 @@ function Venues() {
     batFirstWon: ch.all.results - ch.all.chasing_won, chaseWon: ch.all.chasing_won, results: ch.all.results, spinPct: ch.all.spin_share_balls, typeKnownPct: ch.all.type_known_pct };
   return (
     <>
-      <SectionHead id="venues" kicker={`Venues · BBL ${SPAN}`} title="Where the runs are">One card per ground; Chepauk uses men's IPL and T20I matches, as no BBL game has been played there.</SectionHead>
+      <SectionHead id="venues" kicker={`Venues · BBL ${SPAN}`} title="Where the runs are">The BBL|16 grounds; Chepauk uses men's IPL and T20I matches, as no BBL game has been played there.</SectionHead>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
         <VenueCard v={chCard} tag={<span className="cov cov-gap">not BBL: IPL + T20Is, {ch.first}-{ch.last.slice(0, 4)}</span>}
           extra={<>Recent par about {Math.round(ch.recent_par)} ({ch.recent.matches} matches since 2023). <Link className="underline" to={`/packs/${data.match1}`}>Match 1 pack →</Link></>} />
-        {data.venueCards.map((v) => <VenueCard key={v.venue} v={v} />)}
+        {data.venueCards.filter((v) => v.host).map((v) => <VenueCard key={v.venue} v={v} />)}
       </div>
+      {data.noCard?.length ? <p className="text-[13px] mt-3">Also hosting BBL|16: {data.noCard.join(", ")}, with no BBL match in {SPAN} in the data, so no card.</p> : null}
+      <TypeNote />
+      <More label={`More: other BBL grounds in ${SPAN} (${data.venueCards.filter((v) => !v.host).length})`}>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">{data.venueCards.filter((v) => !v.host).map((v) => <VenueCard key={v.venue} v={v} />)}</div>
+      </More>
       <More label="More: Chepauk in detail, and squad players there">
         <Table head={["", ch.all.label, ch.recent.label]} min={520}
           rows={[["Matches", ch.all.matches, ch.recent.matches], ["Avg first innings", f1(ch.all.avg_first_inns), f1(ch.recent.avg_first_inns)],

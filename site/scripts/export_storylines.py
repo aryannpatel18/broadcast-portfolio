@@ -9,11 +9,14 @@ Writes src/data/storylines.json. Must run after the other exports (data.mjs orde
 import json
 import re
 import runpy
+import sys
 from pathlib import Path
 
 SITE = Path(__file__).resolve().parents[1]
 ROOT = SITE.parent
 AN = ROOT / "analysis" / "storylines"
+sys.path.insert(0, str(ROOT))
+from packs.display import apply  # noqa: E402  (packs are read before export_display.py runs)
 runpy.run_path(str(AN / "analysis.py"), run_name="__main__")
 data = json.loads((AN / "outputs" / "stories.json").read_text(encoding="utf-8"))
 S = data["stories"]
@@ -51,7 +54,7 @@ for s in S:
         p = SITE / "src" / "data" / "packs" / f"{m['pack']}.json"
         cur = None
         if p.exists():
-            pk = json.loads(p.read_text(encoding="utf-8"))
+            pk = apply(json.loads(p.read_text(encoding="utf-8")))
             cur = next((x for x in pk.get("milestones", []) if m["player"] in x["player"] and x["what"] == m["what"]), None)
         if cur is None or cur["needs"] <= 0:
             print(f"  storylines: milestone hidden ({m['player']} {m['what']}: passed or no longer in the pack)")

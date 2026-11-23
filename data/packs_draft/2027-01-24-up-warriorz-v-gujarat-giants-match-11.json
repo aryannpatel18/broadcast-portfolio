@@ -1,0 +1,929 @@
+{
+ "slug": "2027-01-24-up-warriorz-v-gujarat-giants-match-11",
+ "published": false,
+ "status": "official",
+ "verified": false,
+ "fixture": {
+  "date": "2027-01-24",
+  "end_date": null,
+  "format": "T20",
+  "gender": "female",
+  "competition": "wpl",
+  "team1": "UP Warriorz",
+  "team2": "Gujarat Giants",
+  "venue": "Kotambi Stadium, Vadodara",
+  "city": "Vadodara",
+  "series": "TATA WPL 2027",
+  "match_no": "Match 11",
+  "status": "official",
+  "source_url": "https://www.wplt20.com/cms/files/vnnp2s7xqnss/hirRCGHhg7hoLrEfALEkB/58dbe35f7511d66b68d036b70e10a472/TATA_WPL_2027_Schedule_02.pdf",
+  "notes": "7:30 PM IST; official schedule PDF (Schedule_02, read with pdftotext)",
+  "slug": "2027-01-24-up-warriorz-v-gujarat-giants-match-11"
+ },
+ "dataThrough": "2026-11-02",
+ "scope": "in the WPL",
+ "squads": {
+  "UP Warriorz": {
+   "source": "players from the last 2 matches: 29 Jan 2026, 01 Feb 2026",
+   "n": 14
+  },
+  "Gujarat Giants": {
+   "source": "players from the last 2 matches: 30 Jan 2026, 03 Feb 2026",
+   "n": 11
+  }
+ },
+ "h2h": {
+  "matches": 8,
+  "wins": {
+   "UP Warriorz": 3,
+   "Gujarat Giants": 5
+  },
+  "other": 0,
+  "since": "2023-03-05",
+  "last5": [
+   {
+    "date": "2026-01-22",
+    "match_id": 1513695,
+    "venue": "Kotambi Stadium, Vadodara",
+    "result": "Gujarat Giants won by 45 runs"
+   },
+   {
+    "date": "2026-01-10",
+    "match_id": 1513683,
+    "venue": "Dr DY Patil Sports Academy, Navi Mumbai",
+    "result": "Gujarat Giants won by 10 runs"
+   },
+   {
+    "date": "2025-03-03",
+    "match_id": 1469312,
+    "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+    "result": "Gujarat Giants won by 81 runs"
+   },
+   {
+    "date": "2025-02-16",
+    "match_id": 1469300,
+    "venue": "Kotambi Stadium, Vadodara",
+    "result": "Gujarat Giants won by 6 wickets"
+   },
+   {
+    "date": "2024-03-11",
+    "match_id": 1417733,
+    "venue": "Arun Jaitley Stadium",
+    "result": "Gujarat Giants won by 8 runs"
+   }
+  ]
+ },
+ "form": {
+  "UP Warriorz": [
+   {
+    "date": "2026-02-01",
+    "opp": "Delhi Capitals",
+    "res": "L",
+    "result": "Delhi Capitals won by 5 wickets"
+   },
+   {
+    "date": "2026-01-29",
+    "opp": "Royal Challengers Bengaluru",
+    "res": "L",
+    "result": "Royal Challengers Bengaluru won by 8 wickets"
+   },
+   {
+    "date": "2026-01-22",
+    "opp": "Gujarat Giants",
+    "res": "L",
+    "result": "Gujarat Giants won by 45 runs"
+   },
+   {
+    "date": "2026-01-17",
+    "opp": "Mumbai Indians",
+    "res": "W",
+    "result": "UP Warriorz won by 22 runs"
+   },
+   {
+    "date": "2026-01-15",
+    "opp": "Mumbai Indians",
+    "res": "W",
+    "result": "UP Warriorz won by 7 wickets"
+   }
+  ],
+  "Gujarat Giants": [
+   {
+    "date": "2026-02-03",
+    "opp": "Delhi Capitals",
+    "res": "L",
+    "result": "Delhi Capitals won by 7 wickets"
+   },
+   {
+    "date": "2026-01-30",
+    "opp": "Mumbai Indians",
+    "res": "W",
+    "result": "Gujarat Giants won by 11 runs"
+   },
+   {
+    "date": "2026-01-27",
+    "opp": "Delhi Capitals",
+    "res": "W",
+    "result": "Gujarat Giants won by 3 runs"
+   },
+   {
+    "date": "2026-01-22",
+    "opp": "UP Warriorz",
+    "res": "W",
+    "result": "Gujarat Giants won by 45 runs"
+   },
+   {
+    "date": "2026-01-19",
+    "opp": "Royal Challengers Bengaluru",
+    "res": "L",
+    "result": "Royal Challengers Bengaluru won by 61 runs"
+   }
+  ]
+ },
+ "series": {
+  "played": 0
+ },
+ "captains": [
+  {
+   "team": "UP Warriorz",
+   "captain": null,
+   "note": "not in captains.csv"
+  },
+  {
+   "team": "Gujarat Giants",
+   "captain": null,
+   "note": "not in captains.csv"
+  }
+ ],
+ "venue": {
+  "matched": true,
+  "names": [
+   "Kotambi Stadium, Vadodara"
+  ],
+  "matches": 17,
+  "first": "2025-02-14",
+  "teams": {
+   "UP Warriorz": {
+    "played": 5,
+    "won": 0
+   },
+   "Gujarat Giants": {
+    "played": 8,
+    "won": 4
+   }
+  },
+  "highest": {
+   "runs": 204,
+   "wkts": 4,
+   "team": "Royal Challengers Bengaluru",
+   "date": "2026-02-05"
+  },
+  "avg_first_innings": 159.1,
+  "n_first_innings": 17,
+  "par_recent": {
+   "avg": 159.1,
+   "n": 17,
+   "years": 5
+  },
+  "results": {
+   "bat_first_won": 5,
+   "chase_won": 12,
+   "n": 17
+  },
+  "toss": {
+   "chose_bat": 1,
+   "chose_field": 16,
+   "toss_winner_won": 13,
+   "n": 17
+  },
+  "highest_chase": {
+   "runs": 204,
+   "team": "Royal Challengers Bengaluru"
+  }
+ },
+ "phases": {
+  "labels": {
+   "powerplay": "Overs 1-6",
+   "middle": "7-15",
+   "death": "16-20"
+  },
+  "teams": {
+   "UP Warriorz": {
+    "batting": {
+     "death": {
+      "rr": 8.41,
+      "wkts": 29,
+      "balls": 274
+     },
+     "middle": {
+      "rr": 8.12,
+      "wkts": 34,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 7.93,
+      "wkts": 9,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 10.01,
+      "wkts": 18,
+      "balls": 220
+     },
+     "middle": {
+      "rr": 8.65,
+      "wkts": 20,
+      "balls": 512
+     },
+     "powerplay": {
+      "rr": 8.72,
+      "wkts": 10,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   },
+   "Gujarat Giants": {
+    "batting": {
+     "death": {
+      "rr": 9.72,
+      "wkts": 33,
+      "balls": 289
+     },
+     "middle": {
+      "rr": 7.97,
+      "wkts": 24,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 8.63,
+      "wkts": 18,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 12.12,
+      "wkts": 23,
+      "balls": 255
+     },
+     "middle": {
+      "rr": 8.8,
+      "wkts": 21,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 7.75,
+      "wkts": 17,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   }
+  }
+ },
+ "paceSpin": {
+  "UP Warriorz": {
+   "matches": 10,
+   "pace": {
+    "runs": 264,
+    "balls": 218,
+    "outs": 15,
+    "sr": 121.1,
+    "avg": 17.6
+   },
+   "spin": {
+    "runs": 232,
+    "balls": 180,
+    "outs": 16,
+    "sr": 128.89,
+    "avg": 14.5
+   },
+   "unknown": {
+    "runs": 1015,
+    "balls": 780,
+    "outs": 37,
+    "sr": 130.13,
+    "avg": 27.43
+   }
+  },
+  "Gujarat Giants": {
+   "matches": 10,
+   "pace": {
+    "runs": 366,
+    "balls": 277,
+    "outs": 15,
+    "sr": 132.13,
+    "avg": 24.4
+   },
+   "spin": {
+    "runs": 286,
+    "balls": 204,
+    "outs": 14,
+    "sr": 140.2,
+    "avg": 20.43
+   },
+   "unknown": {
+    "runs": 955,
+    "balls": 711,
+    "outs": 39,
+    "sr": 134.32,
+    "avg": 24.49
+   }
+  }
+ },
+ "matchups": [
+  {
+   "batter": "MM Lanning",
+   "bowler": "Renuka Singh",
+   "team": "Delhi Capitals",
+   "balls": 53,
+   "runs": 53,
+   "outs": 1,
+   "sr": 100.0
+  },
+  {
+   "batter": "A Gardner",
+   "bowler": "S Ecclestone",
+   "team": "Gujarat Giants",
+   "balls": 43,
+   "runs": 56,
+   "outs": 2,
+   "sr": 130.23
+  },
+  {
+   "batter": "SFM Devine",
+   "bowler": "S Pandey",
+   "team": "Royal Challengers Bengaluru",
+   "balls": 43,
+   "runs": 61,
+   "outs": 3,
+   "sr": 141.86
+  },
+  {
+   "batter": "BL Mooney",
+   "bowler": "DB Sharma",
+   "team": "Gujarat Giants",
+   "balls": 34,
+   "runs": 52,
+   "outs": 0,
+   "sr": 152.94
+  },
+  {
+   "batter": "A Gardner",
+   "bowler": "DB Sharma",
+   "team": "Gujarat Giants",
+   "balls": 32,
+   "runs": 44,
+   "outs": 2,
+   "sr": 137.5
+  },
+  {
+   "batter": "BL Mooney",
+   "bowler": "S Ecclestone",
+   "team": "Gujarat Giants",
+   "balls": 31,
+   "runs": 57,
+   "outs": 3,
+   "sr": 183.87
+  },
+  {
+   "batter": "MM Lanning",
+   "bowler": "RS Gayakwad",
+   "team": "Delhi Capitals",
+   "balls": 30,
+   "runs": 54,
+   "outs": 1,
+   "sr": 180.0
+  }
+ ],
+ "players": {
+  "UP Warriorz": [
+   {
+    "player": "DB Sharma",
+    "official": null,
+    "data_since": "2023",
+    "matches": 33,
+    "runs": 638,
+    "balls": 541,
+    "outs": 24,
+    "sr": 117.93,
+    "wkts": 34,
+    "balls_bowled": 722,
+    "econ": 8.4,
+    "last10": {
+     "inns": 10,
+     "runs": 165,
+     "balls": 145
+    }
+   },
+   {
+    "player": "S Ecclestone",
+    "official": null,
+    "data_since": "2023",
+    "matches": 33,
+    "runs": 213,
+    "balls": 196,
+    "outs": 21,
+    "sr": 108.67,
+    "wkts": 43,
+    "balls_bowled": 762,
+    "econ": 6.87,
+    "last10": {
+     "inns": 10,
+     "runs": 75,
+     "balls": 81
+    }
+   },
+   {
+    "player": "MM Lanning",
+    "official": null,
+    "data_since": "2023",
+    "matches": 35,
+    "runs": 1200,
+    "balls": 947,
+    "outs": 32,
+    "sr": 126.72,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 353,
+     "balls": 264
+    }
+   },
+   {
+    "player": "S Pandey",
+    "official": null,
+    "data_since": "2023",
+    "matches": 35,
+    "runs": 120,
+    "balls": 100,
+    "outs": 5,
+    "sr": 120.0,
+    "wkts": 37,
+    "balls_bowled": 780,
+    "econ": 7.2,
+    "last10": {
+     "inns": 10,
+     "runs": 63,
+     "balls": 56
+    }
+   },
+   {
+    "player": "H Deol",
+    "official": null,
+    "data_since": "2023",
+    "matches": 28,
+    "runs": 649,
+    "balls": 561,
+    "outs": 23,
+    "sr": 115.69,
+    "wkts": 1,
+    "balls_bowled": 30,
+    "econ": 10.8,
+    "last10": {
+     "inns": 10,
+     "runs": 199,
+     "balls": 170
+    }
+   },
+   {
+    "player": "S Asha",
+    "official": null,
+    "data_since": "2023",
+    "matches": 23,
+    "runs": 55,
+    "balls": 44,
+    "outs": 4,
+    "sr": 125.0,
+    "wkts": 20,
+    "balls_bowled": 366,
+    "econ": 8.1,
+    "last10": {
+     "inns": 9,
+     "runs": 55,
+     "balls": 44
+    }
+   },
+   {
+    "player": "DJS Dottin",
+    "official": null,
+    "data_since": "2025",
+    "matches": 11,
+    "runs": 199,
+    "balls": 147,
+    "outs": 8,
+    "sr": 135.37,
+    "wkts": 11,
+    "balls_bowled": 232,
+    "econ": 9.28,
+    "last10": {
+     "inns": 10,
+     "runs": 174,
+     "balls": 134
+    }
+   },
+   {
+    "player": "S Sehrawat",
+    "official": null,
+    "data_since": "2023",
+    "matches": 26,
+    "runs": 307,
+    "balls": 298,
+    "outs": 25,
+    "sr": 103.02,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 101,
+     "balls": 95
+    }
+   },
+   {
+    "player": "K Goud",
+    "official": null,
+    "data_since": "2025",
+    "matches": 16,
+    "runs": 9,
+    "balls": 9,
+    "outs": 1,
+    "sr": 100.0,
+    "wkts": 9,
+    "balls_bowled": 270,
+    "econ": 8.78,
+    "last10": {
+     "inns": 5,
+     "runs": 9,
+     "balls": 9
+    }
+   },
+   {
+    "player": "CL Tryon",
+    "official": null,
+    "data_since": "2026",
+    "matches": 5,
+    "runs": 85,
+    "balls": 56,
+    "outs": 3,
+    "sr": 151.79,
+    "wkts": 2,
+    "balls_bowled": 66,
+    "econ": 10.55,
+    "last10": {
+     "inns": 5,
+     "runs": 85,
+     "balls": 56
+    }
+   },
+   {
+    "player": "Simran Shaikh",
+    "official": null,
+    "data_since": "2023",
+    "matches": 14,
+    "runs": 115,
+    "balls": 117,
+    "outs": 12,
+    "sr": 98.29,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 98,
+     "balls": 95
+    }
+   },
+   {
+    "player": "CR Knott",
+    "official": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 12,
+    "balls": 12,
+    "outs": 1,
+    "sr": 100.0,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 1,
+     "runs": 12,
+     "balls": 12
+    }
+   },
+   {
+    "player": "SR Giri",
+    "official": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 9,
+    "balls": 8,
+    "outs": 1,
+    "sr": 112.5,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 1,
+     "runs": 9,
+     "balls": 8
+    }
+   },
+   {
+    "player": "AE Jones",
+    "official": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 1,
+    "balls": 2,
+    "outs": 1,
+    "sr": 50.0,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 1,
+     "runs": 1,
+     "balls": 2
+    }
+   }
+  ],
+  "Gujarat Giants": [
+   {
+    "player": "A Gardner",
+    "official": null,
+    "data_since": "2023",
+    "matches": 34,
+    "runs": 811,
+    "balls": 572,
+    "outs": 32,
+    "sr": 141.78,
+    "wkts": 31,
+    "balls_bowled": 639,
+    "econ": 8.74,
+    "last10": {
+     "inns": 10,
+     "runs": 252,
+     "balls": 176
+    }
+   },
+   {
+    "player": "SFM Devine",
+    "official": null,
+    "data_since": "2023",
+    "matches": 27,
+    "runs": 645,
+    "balls": 426,
+    "outs": 25,
+    "sr": 151.41,
+    "wkts": 26,
+    "balls_bowled": 389,
+    "econ": 8.33,
+    "last10": {
+     "inns": 10,
+     "runs": 275,
+     "balls": 191
+    }
+   },
+   {
+    "player": "G Wareham",
+    "official": null,
+    "data_since": "2023",
+    "matches": 28,
+    "runs": 412,
+    "balls": 295,
+    "outs": 15,
+    "sr": 139.66,
+    "wkts": 27,
+    "balls_bowled": 492,
+    "econ": 8.76,
+    "last10": {
+     "inns": 10,
+     "runs": 226,
+     "balls": 148
+    }
+   },
+   {
+    "player": "BL Mooney",
+    "official": null,
+    "data_since": "2023",
+    "matches": 27,
+    "runs": 780,
+    "balls": 601,
+    "outs": 23,
+    "sr": 129.78,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 264,
+     "balls": 216
+    }
+   },
+   {
+    "player": "TP Kanwar",
+    "official": null,
+    "data_since": "2023",
+    "matches": 32,
+    "runs": 168,
+    "balls": 160,
+    "outs": 13,
+    "sr": 105.0,
+    "wkts": 23,
+    "balls_bowled": 595,
+    "econ": 8.02,
+    "last10": {
+     "inns": 10,
+     "runs": 110,
+     "balls": 94
+    }
+   },
+   {
+    "player": "RS Gayakwad",
+    "official": null,
+    "data_since": "2023",
+    "matches": 25,
+    "runs": 8,
+    "balls": 15,
+    "outs": 2,
+    "sr": 53.33,
+    "wkts": 24,
+    "balls_bowled": 486,
+    "econ": 8.46,
+    "last10": {
+     "inns": 5,
+     "runs": 8,
+     "balls": 15
+    }
+   },
+   {
+    "player": "KS Gautam",
+    "official": null,
+    "data_since": "2025",
+    "matches": 18,
+    "runs": 110,
+    "balls": 90,
+    "outs": 10,
+    "sr": 122.22,
+    "wkts": 19,
+    "balls_bowled": 360,
+    "econ": 7.95,
+    "last10": {
+     "inns": 10,
+     "runs": 90,
+     "balls": 75
+    }
+   },
+   {
+    "player": "Renuka Singh",
+    "official": null,
+    "data_since": "2023",
+    "matches": 32,
+    "runs": 19,
+    "balls": 30,
+    "outs": 6,
+    "sr": 63.33,
+    "wkts": 20,
+    "balls_bowled": 592,
+    "econ": 8.28,
+    "last10": {
+     "inns": 9,
+     "runs": 19,
+     "balls": 30
+    }
+   },
+   {
+    "player": "KS Ahuja",
+    "official": null,
+    "data_since": "2023",
+    "matches": 20,
+    "runs": 250,
+    "balls": 200,
+    "outs": 18,
+    "sr": 125.0,
+    "wkts": 3,
+    "balls_bowled": 54,
+    "econ": 8.0,
+    "last10": {
+     "inns": 10,
+     "runs": 114,
+     "balls": 101
+    }
+   },
+   {
+    "player": "BS Fulmali",
+    "official": null,
+    "data_since": "2024",
+    "matches": 16,
+    "runs": 316,
+    "balls": 211,
+    "outs": 10,
+    "sr": 149.76,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 149,
+     "balls": 101
+    }
+   },
+   {
+    "player": "AB Sharma",
+    "official": null,
+    "data_since": "2026",
+    "matches": 7,
+    "runs": 177,
+    "balls": 137,
+    "outs": 7,
+    "sr": 129.2,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 7,
+     "runs": 177,
+     "balls": 137
+    }
+   }
+  ]
+ },
+ "milestones": [],
+ "officialCoverage": {
+  "format": null,
+  "note": "no official career totals for league matches; no milestones"
+ },
+ "milestonesDropped": [],
+ "facts": {
+  "top": [
+   {
+    "id": "245aed41d7b5",
+    "kind": "type drought",
+    "text": "BL Mooney has faced 111 balls of pace in a row without being out to it, scoring 147 in the WPL (data since 2023).",
+    "sample": "116 balls v pace (known types only)",
+    "score": 2.32,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-02-25"
+   },
+   {
+    "id": "cab32c045a23",
+    "kind": "head to head",
+    "text": "UP Warriorz have not beaten Gujarat Giants in the WPL (data since 2023) since March 2024: 5 matches without a win.",
+    "sample": "8 meetings",
+    "score": 1.51,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2024-03-11"
+   },
+   {
+    "id": "dff701be4eda",
+    "kind": "venue record",
+    "text": "UP Warriorz have not won any of their 5 matches at Kotambi Stadium, Vadodara in the WPL (data since 2023).",
+    "sample": "5 matches",
+    "score": 1.51,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-02-16"
+   },
+   {
+    "id": "8058bafc9621",
+    "kind": "fixture record",
+    "text": "The highest total in UP Warriorz v Gujarat Giants matches in the WPL (data since 2023) is 207/4 by Gujarat Giants (2026).",
+    "sample": "8 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-03-05"
+   },
+   {
+    "id": "e8b625353415",
+    "kind": "fixture record",
+    "text": "The highest individual score in UP Warriorz v Gujarat Giants matches in the WPL (data since 2023) is 96 off 59 by BL Mooney (2025).",
+    "sample": "8 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-03-05"
+   }
+  ],
+  "all_count": 6,
+  "dropped": []
+ }
+}

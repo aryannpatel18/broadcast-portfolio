@@ -1,0 +1,57 @@
+                        2027 SEASON SCHEDULE
+                        wplt20.com
+
+MATCH NO DAY DAY DATE   TIME    HOME TEAM                          AWAY TEAM             VENUE
+
+1   1 Thu 14 Jan 2027 7:30 PM Royal Challengers Bengaluru          Mumbai Indians        Vadodra
+
+2   2 Fri 15 Jan 2027 7:30 PM   Gujarat Giants                     UP Warriorz           Vadodra
+
+3   3 Sat 16 Jan 2027 7:30 PM   Delhi Capitals              Royal Challengers Bengaluru  Vadodra
+
+4   4 Sun 17 Jan 2027 7:30 PM   UP Warriorz                        Mumbai Indians        Vadodra
+
+5   5 Mon 18 Jan 2027 7:30 PM   Gujarat Giants                     Delhi Capitals        Vadodra
+
+6   6 Tue 19 Jan 2027 7:30 PM Royal Challengers Bengaluru          UP Warriorz           Vadodra
+
+7   7 Wed 20 Jan 2027 7:30 PM   Gujarat Giants                     Mumbai Indians        Vadodra
+
+8   8 Thu 21 Jan 2027 7:30 PM   UP Warriorz                        Delhi Capitals        Vadodra
+
+9   9 Fri 22 Jan 2027 7:30 PM   Gujarat Giants              Royal Challengers Bengaluru  Vadodra
+
+10  10 Sat 23 Jan 2027 7:30 PM  Delhi Capitals                     Mumbai Indians        Vadodra
+
+11  11 Sun 24 Jan 2027 7:30 PM  UP Warriorz                        Gujarat Giants        Vadodra
+
+    12 Mon 25 Jan 2027  -       -                                  -                     -
+
+12  13 Tue 26 Jan 2027 7:30 PM  Mumbai Indians              Royal Challengers Bengaluru Mumbai-Wankhede
+
+13  14 Wed 27 Jan 2027 7:30 PM  Delhi Capitals                     Gujarat Giants        Mumbai-Wankhede
+
+14  15 Thu 28 Jan 2027 7:30 PM  Mumbai Indians                     UP Warriorz           Mumbai-Wankhede
+
+15  16 Fri 29 Jan 2027 7:30 PM Royal Challengers Bengaluru         Delhi Capitals        Mumbai-Wankhede
+
+16  17 Sat 30 Jan 2027 7:30 PM  Mumbai Indians                     Gujarat Giants        Mumbai-Wankhede
+
+17  18 Sun 31 Jan 2027 7:30 PM  UP Warriorz                 Royal Challengers Bengaluru Mumbai-Wankhede
+
+18  19 Mon 01 Feb 2027 7:30 PM  Mumbai Indians                     Delhi Capitals        Mumbai-Wankhede
+
+19  20 Tue 02 Feb 2027 7:30 PM Royal Challengers Bengaluru         Gujarat Giants        Mumbai-Wankhede
+
+20  21 Wed 03 Feb 2027 7:30 PM  Delhi Capitals                     UP Warriorz           Mumbai-Wankhede
+
+    22 Thu 04 Feb 2027  -       -                                  -                                  -
+                                                                                         Mumbai-Wankhede
+21  23 Fri 05 Feb 2027 7:30 PM                  Eliminator
+
+    24 Sat 06 Feb 2027  -       -                                  -                     -
+
+22  25 Sun 07 Feb 2027 7:30 PM                              Final                        Mumbai-Wankhede
+
+Please note that this schedule may be subject to change for any reason as may be required in the sole discretion of BCCI
+

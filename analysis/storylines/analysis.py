@@ -12,7 +12,12 @@ O.mkdir(exist_ok=True)
 
 
 def J(p):
-    return json.loads((D / p).read_text(encoding="utf-8"))
+    # in a refresh this runs before export_display.py, so apply the display layer (full names, short grounds) here too
+    import sys
+    sys.path.insert(0, str(R))
+    from packs.display import apply
+    o = json.loads((D / p).read_text(encoding="utf-8"))
+    return o if isinstance(o, dict) and o.get("_display") else apply(o)
 
 
 meta, sw, cap, tu, bbl, wpl = J("meta.json"), J("swingers.json"), J("captains.json"), J("turning.json"), J("bbl.json"), J("wpl.json")

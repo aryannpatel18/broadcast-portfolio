@@ -7,7 +7,7 @@ import meta from "../data/meta.json";
 import Stage from "../components/Stage.jsx";
 import { PhaseGapCard, TeamCard } from "../components/graphics.jsx";
 import { Btn, cardNums, f1, f2, Fixtures, GraphicToggle, Hero, KeyPlayers, Method, More, PhaseBars, PlayerCard, SectionHead, sgn, StatStrip,
-  Stripe, SubNav, Table, VenueCard, pct } from "../components/hub.jsx";
+  Stripe, SubNav, Table, TypeNote, VenueCard, pct } from "../components/hub.jsx";
 import { fmtDate } from "../lib/format.js";
 
 const C = data.colours;
@@ -138,8 +138,11 @@ function Venues() {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
         {data.venueCards.filter((v) => v.venue.startsWith("Kotambi")).map((v) => <VenueCard key={v.venue} v={{ ...v, label: `2027 host · ${v.label}` }} tag={<span className="cov cov-clear">WPL</span>} />)}
         {wk.map((v) => <VenueCard key={v.label} v={{ ...v, label: `2027 host · ${v.label}` }} tag={<span className="cov cov-gap">not WPL: {v.label.toLowerCase()}</span>} />)}
-        {data.venueCards.filter((v) => !v.venue.startsWith("Kotambi")).map((v) => <VenueCard key={v.venue} v={v} />)}
       </div>
+      <TypeNote />
+      <More label={`More: past WPL grounds (${data.venueCards.filter((v) => !v.venue.startsWith("Kotambi")).length})`}>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">{data.venueCards.filter((v) => !v.venue.startsWith("Kotambi")).map((v) => <VenueCard key={v.venue} v={v} />)}</div>
+      </More>
       <p className="text-[12px] text-steel mt-2">Bowler types for women's cricket are not in the data yet, so spin shares are blank. Men's IPL numbers are shown only for the ground, never mixed with the WPL.</p>
       <More label={`More: every WPL ground, highest totals (${data.venues.length})`}>
         <Table head={["Ground", "Seasons", "M", "Avg 1st inns", "Bat first won", "Highest"]} right={[2, 3, 5]} min={720}
@@ -209,7 +212,7 @@ export default function Wpl() {
       <Teams />
       <Players />
       <Venues />
-      <SectionHead id="fixtures" kicker="Fixtures · TATA WPL 2027" title={`${data.fixtures.length} confirmed so far`}>Only Match 1 is in the fixture list; the full schedule PDF could not be read (to confirm).</SectionHead>
+      <SectionHead id="fixtures" kicker="Fixtures · TATA WPL 2027" title={`${data.fixtures.length} fixtures`}>From the official schedule (all 7:30 PM IST); each links to its notes pack once published.</SectionHead>
       <Fixtures rows={data.fixtures} colours={C} />
       <More label="Season 2027: official announcements">
         <Table head={["", "WPL 2027", "Status", "Source"]} min={620}

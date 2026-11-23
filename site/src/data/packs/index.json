@@ -144,11 +144,29 @@
   "published": false
  },
  {
+  "slug": "2027-02-03-delhi-capitals-v-up-warriorz-match-20",
+  "date": "2027-02-03",
+  "series": "TATA WPL 2027",
+  "teams": "Delhi Capitals v UP Warriorz",
+  "match": "Match 20",
+  "status": "official",
+  "published": false
+ },
+ {
   "slug": "2027-02-02-mi-cape-town-v-durban-s-super-giants-match-17",
   "date": "2027-02-02",
   "series": "SA20 Season 5",
   "teams": "MI Cape Town v Durban's Super Giants",
   "match": "Match 17",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-02-02-royal-challengers-bengaluru-v-gujarat-giants-match-19",
+  "date": "2027-02-02",
+  "series": "TATA WPL 2027",
+  "teams": "Royal Challengers Bengaluru v Gujarat Giants",
+  "match": "Match 19",
   "status": "official",
   "published": false
  },
@@ -162,11 +180,29 @@
   "published": false
  },
  {
+  "slug": "2027-02-01-mumbai-indians-v-delhi-capitals-match-18",
+  "date": "2027-02-01",
+  "series": "TATA WPL 2027",
+  "teams": "Mumbai Indians v Delhi Capitals",
+  "match": "Match 18",
+  "status": "official",
+  "published": false
+ },
+ {
   "slug": "2027-01-31-pretoria-capitals-v-paarl-royals-match-16",
   "date": "2027-01-31",
   "series": "SA20 Season 5",
   "teams": "Pretoria Capitals v Paarl Royals",
   "match": "Match 16",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-31-up-warriorz-v-royal-challengers-bengaluru-match-17",
+  "date": "2027-01-31",
+  "series": "TATA WPL 2027",
+  "teams": "UP Warriorz v Royal Challengers Bengaluru",
+  "match": "Match 17",
   "status": "official",
   "published": false
  },
@@ -189,6 +225,15 @@
   "published": false
  },
  {
+  "slug": "2027-01-30-mumbai-indians-v-gujarat-giants-match-16",
+  "date": "2027-01-30",
+  "series": "TATA WPL 2027",
+  "teams": "Mumbai Indians v Gujarat Giants",
+  "match": "Match 16",
+  "status": "official",
+  "published": false
+ },
+ {
   "slug": "2027-01-29-paarl-royals-v-pretoria-capitals-match-13",
   "date": "2027-01-29",
   "series": "SA20 Season 5",
@@ -207,11 +252,29 @@
   "published": false
  },
  {
+  "slug": "2027-01-29-royal-challengers-bengaluru-v-delhi-capitals-match-15",
+  "date": "2027-01-29",
+  "series": "TATA WPL 2027",
+  "teams": "Royal Challengers Bengaluru v Delhi Capitals",
+  "match": "Match 15",
+  "status": "official",
+  "published": false
+ },
+ {
   "slug": "2027-01-28-sunrisers-eastern-cape-v-joburg-super-kings-match-12",
   "date": "2027-01-28",
   "series": "SA20 Season 5",
   "teams": "Sunrisers Eastern Cape v Joburg Super Kings",
   "match": "Match 12",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-28-mumbai-indians-v-up-warriorz-match-14",
+  "date": "2027-01-28",
+  "series": "TATA WPL 2027",
+  "teams": "Mumbai Indians v UP Warriorz",
+  "match": "Match 14",
   "status": "official",
   "published": false
  },
@@ -225,6 +288,15 @@
   "published": false
  },
  {
+  "slug": "2027-01-27-delhi-capitals-v-gujarat-giants-match-13",
+  "date": "2027-01-27",
+  "series": "TATA WPL 2027",
+  "teams": "Delhi Capitals v Gujarat Giants",
+  "match": "Match 13",
+  "status": "official",
+  "published": false
+ },
+ {
   "slug": "2027-01-26-pretoria-capitals-v-sunrisers-eastern-cape-match-10",
   "date": "2027-01-26",
   "series": "SA20 Season 5",
@@ -234,11 +306,29 @@
   "published": false
  },
  {
+  "slug": "2027-01-26-mumbai-indians-v-royal-challengers-bengaluru-match-12",
+  "date": "2027-01-26",
+  "series": "TATA WPL 2027",
+  "teams": "Mumbai Indians v Royal Challengers Bengaluru",
+  "match": "Match 12",
+  "status": "official",
+  "published": false
+ },
+ {
   "slug": "2027-01-24-paarl-royals-v-mi-cape-town-match-9",
   "date": "2027-01-24",
   "series": "SA20 Season 5",
   "teams": "Paarl Royals v MI Cape Town",
   "match": "Match 9",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-24-up-warriorz-v-gujarat-giants-match-11",
+  "date": "2027-01-24",
+  "series": "TATA WPL 2027",
+  "teams": "UP Warriorz v Gujarat Giants",
+  "match": "Match 11",
   "status": "official",
   "published": false
  },
@@ -261,11 +351,29 @@
   "published": false
  },
  {
+  "slug": "2027-01-23-delhi-capitals-v-mumbai-indians-match-10",
+  "date": "2027-01-23",
+  "series": "TATA WPL 2027",
+  "teams": "Delhi Capitals v Mumbai Indians",
+  "match": "Match 10",
+  "status": "official",
+  "published": false
+ },
+ {
   "slug": "2027-01-22-mi-cape-town-v-paarl-royals-match-6",
   "date": "2027-01-22",
   "series": "SA20 Season 5",
   "teams": "MI Cape Town v Paarl Royals",
   "match": "Match 6",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-22-gujarat-giants-v-royal-challengers-bengaluru-match-9",
+  "date": "2027-01-22",
+  "series": "TATA WPL 2027",
+  "teams": "Gujarat Giants v Royal Challengers Bengaluru",
+  "match": "Match 9",
   "status": "official",
   "published": false
  },
@@ -288,11 +396,29 @@
   "published": true
  },
  {
+  "slug": "2027-01-21-up-warriorz-v-delhi-capitals-match-8",
+  "date": "2027-01-21",
+  "series": "TATA WPL 2027",
+  "teams": "UP Warriorz v Delhi Capitals",
+  "match": "Match 8",
+  "status": "official",
+  "published": false
+ },
+ {
   "slug": "2027-01-20-mi-cape-town-v-joburg-super-kings-match-4",
   "date": "2027-01-20",
   "series": "SA20 Season 5",
   "teams": "MI Cape Town v Joburg Super Kings",
   "match": "Match 4",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-20-gujarat-giants-v-mumbai-indians-match-7",
+  "date": "2027-01-20",
+  "series": "TATA WPL 2027",
+  "teams": "Gujarat Giants v Mumbai Indians",
+  "match": "Match 7",
   "status": "official",
   "published": false
  },
@@ -306,11 +432,29 @@
   "published": false
  },
  {
+  "slug": "2027-01-19-royal-challengers-bengaluru-v-up-warriorz-match-6",
+  "date": "2027-01-19",
+  "series": "TATA WPL 2027",
+  "teams": "Royal Challengers Bengaluru v UP Warriorz",
+  "match": "Match 6",
+  "status": "official",
+  "published": false
+ },
+ {
   "slug": "2027-01-18-paarl-royals-v-joburg-super-kings-match-2",
   "date": "2027-01-18",
   "series": "SA20 Season 5",
   "teams": "Paarl Royals v Joburg Super Kings",
   "match": "Match 2",
+  "status": "official",
+  "published": false
+ },
+ {
+  "slug": "2027-01-18-gujarat-giants-v-delhi-capitals-match-5",
+  "date": "2027-01-18",
+  "series": "TATA WPL 2027",
+  "teams": "Gujarat Giants v Delhi Capitals",
+  "match": "Match 5",
   "status": "official",
   "published": false
  },
@@ -342,6 +486,15 @@
   "published": false
  },
  {
+  "slug": "2027-01-17-up-warriorz-v-mumbai-indians-match-4",
+  "date": "2027-01-17",
+  "series": "TATA WPL 2027",
+  "teams": "UP Warriorz v Mumbai Indians",
+  "match": "Match 4",
+  "status": "official",
+  "published": false
+ },
+ {
   "slug": "2027-01-16-adelaide-strikers-v-perth-scorchers-match-37",
   "date": "2027-01-16",
   "series": "BBL|16",
@@ -360,6 +513,15 @@
   "published": false
  },
  {
+  "slug": "2027-01-16-delhi-capitals-v-royal-challengers-bengaluru-match-3",
+  "date": "2027-01-16",
+  "series": "TATA WPL 2027",
+  "teams": "Delhi Capitals v Royal Challengers Bengaluru",
+  "match": "Match 3",
+  "status": "official",
+  "published": false
+ },
+ {
   "slug": "2027-01-15-sydney-sixers-v-sydney-thunder-match-36",
   "date": "2027-01-15",
   "series": "BBL|16",
@@ -375,6 +537,15 @@
   "teams": "South Africa v England",
   "match": "3rd ODI",
   "status": "provisional",
+  "published": false
+ },
+ {
+  "slug": "2027-01-15-gujarat-giants-v-up-warriorz-match-2",
+  "date": "2027-01-15",
+  "series": "TATA WPL 2027",
+  "teams": "Gujarat Giants v UP Warriorz",
+  "match": "Match 2",
+  "status": "official",
   "published": false
  },
  {

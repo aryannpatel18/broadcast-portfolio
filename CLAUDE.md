@@ -220,7 +220,9 @@ Replaces the first "on air" brief (`docs/design-brief.md`, kept for history).
   Method (sticky sub-nav). Paragraphs 1-2 lines, detail in "More" (`<details>`); Method collapsed. Data via
   `site/scripts/hub_common.py` (plain player numbers, key players = 2 batters + 2 bowlers by main skill, ranked by swing else
   runs/wickets; venue cards with renamed grounds merged via grounds.csv; fixtures with pack status; colours). Wankhede has no
-  WPL match: its cards are women's T20Is and men's IPL, labelled. Women's bowler types not in the data: spin share blank.
+  WPL match: its cards are women's T20Is and men's IPL, labelled. Venue cards: full cards only for grounds hosting this
+  season's fixtures, others under "More"; "may be incomplete" only under 80% bowler-type coverage (footnote). WPL 2027:
+  all 22 fixtures from the official schedule PDF (read with pdftotext; text in data/external/wpl27_schedule_pdf.txt). Women's bowler types not in the data: spin share blank.
 - Home (`pages/Home.jsx`, data `home.json` from `scripts/export_home.py`): lead = next published pack that has a fact
   with coverage "clear" (headline from its best clear fact; flagged facts below with their tag), matchup card with every
   dismissal and SR v this bowler v all bowlers of that style, live-notes sample with run rate v par.
