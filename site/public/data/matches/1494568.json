@@ -1,0 +1,238 @@
+{
+ "id": 1494568,
+ "date": "2025-12-13",
+ "comp": "wbbl",
+ "compLabel": "WBBL",
+ "teams": [
+  "Perth Scorchers",
+  "Hobart Hurricanes"
+ ],
+ "event": "Women's Big Bash League",
+ "matchNo": null,
+ "result": "Hobart Hurricanes won by 8 wickets",
+ "venue": "Bellerive Oval, Hobart",
+ "season": "2025/26",
+ "format": "T20",
+ "city": "Hobart",
+ "toss": "Perth Scorchers won the toss and chose to bat",
+ "pom": "Lizelle Lee",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1494568.html",
+ "innings": [
+  {
+   "team": "Perth Scorchers",
+   "runs": 137,
+   "wkts": 5,
+   "overs": "20.0",
+   "extras": 6,
+   "bat": [
+    {
+     "name": "Sophie Devine",
+     "runs": 34,
+     "balls": 29,
+     "4s": 2,
+     "6s": 2,
+     "out": "stumped"
+    },
+    {
+     "name": "Beth Mooney",
+     "runs": 33,
+     "balls": 26,
+     "4s": 4,
+     "6s": 1,
+     "out": "bowled"
+    },
+    {
+     "name": "PJ Scholfield",
+     "runs": 27,
+     "balls": 22,
+     "4s": 4,
+     "6s": 0,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Linsey Smith",
+     "overs": "2.0",
+     "runs": 8,
+     "wkts": 2
+    },
+    {
+     "name": "H Graham",
+     "overs": "4.0",
+     "runs": 26,
+     "wkts": 2
+    },
+    {
+     "name": "LG Smith",
+     "overs": "1.0",
+     "runs": 8,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Hobart Hurricanes",
+   "runs": 141,
+   "wkts": 2,
+   "overs": "15.0",
+   "extras": 7,
+   "bat": [
+    {
+     "name": "Lizelle Lee",
+     "runs": 77,
+     "balls": 44,
+     "4s": 10,
+     "6s": 4,
+     "out": "not out"
+    },
+    {
+     "name": "Nat Sciver-Brunt",
+     "runs": 35,
+     "balls": 27,
+     "4s": 4,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "DN Wyatt",
+     "runs": 16,
+     "balls": 15,
+     "4s": 3,
+     "6s": 0,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "AL Edgar",
+     "overs": "2.0",
+     "runs": 13,
+     "wkts": 1
+    },
+    {
+     "name": "L Mills",
+     "overs": "2.0",
+     "runs": 22,
+     "wkts": 1
+    },
+    {
+     "name": "R Strange",
+     "overs": "1.0",
+     "runs": 10,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Perth Scorchers",
+   "runs": [
+    4,
+    9,
+    19,
+    27,
+    30,
+    38,
+    47,
+    52,
+    55,
+    63,
+    68,
+    76,
+    79,
+    91,
+    98,
+    106,
+    113,
+    121,
+    134,
+    137
+   ],
+   "wkts": [
+    6,
+    8,
+    11,
+    13,
+    17
+   ]
+  },
+  {
+   "team": "Hobart Hurricanes",
+   "runs": [
+    12,
+    24,
+    32,
+    38,
+    49,
+    52,
+    62,
+    65,
+    67,
+    81,
+    99,
+    112,
+    122,
+    132,
+    141
+   ],
+   "wkts": [
+    6,
+    14
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Perth Scorchers",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 38,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 6.33
+    },
+    {
+     "phase": "middle",
+     "runs": 60,
+     "wkts": 3,
+     "balls": 54,
+     "rpo": 6.67
+    },
+    {
+     "phase": "death",
+     "runs": 39,
+     "wkts": 1,
+     "balls": 30,
+     "rpo": 7.8
+    }
+   ]
+  },
+  {
+   "team": "Hobart Hurricanes",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 52,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 8.67
+    },
+    {
+     "phase": "middle",
+     "runs": 89,
+     "wkts": 1,
+     "balls": 54,
+     "rpo": 9.89
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

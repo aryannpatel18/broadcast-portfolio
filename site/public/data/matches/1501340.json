@@ -1,0 +1,257 @@
+{
+ "id": 1501340,
+ "date": "2025-12-21",
+ "comp": "ilt20",
+ "compLabel": "ILT20",
+ "teams": [
+  "Gulf Giants",
+  "Dubai Capitals"
+ ],
+ "event": "International League T20",
+ "matchNo": "23",
+ "result": "Dubai Capitals won by 6 wickets",
+ "venue": "Zayed Stadium, Abu Dhabi",
+ "season": "2025/26",
+ "format": "T20",
+ "city": "Abu Dhabi",
+ "toss": "Dubai Capitals won the toss and chose to field",
+ "pom": "Mustafizur Rahman",
+ "hub": "ilt20",
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1501340.html",
+ "innings": [
+  {
+   "team": "Gulf Giants",
+   "runs": 156,
+   "wkts": 10,
+   "overs": "19.5",
+   "extras": 5,
+   "bat": [
+    {
+     "name": "Azmatullah Omarzai",
+     "runs": 43,
+     "balls": 26,
+     "4s": 3,
+     "6s": 3,
+     "out": "bowled"
+    },
+    {
+     "name": "JM Vince",
+     "runs": 36,
+     "balls": 34,
+     "4s": 4,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Rahmanullah Gurbaz",
+     "runs": 25,
+     "balls": 11,
+     "4s": 1,
+     "6s": 3,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Mustafizur Rahman",
+     "overs": "3.5",
+     "runs": 34,
+     "wkts": 3
+    },
+    {
+     "name": "Haider Ali",
+     "overs": "4.0",
+     "runs": 24,
+     "wkts": 2
+    },
+    {
+     "name": "JDS Neesham",
+     "overs": "1.0",
+     "runs": 7,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Dubai Capitals",
+   "runs": 162,
+   "wkts": 4,
+   "overs": "19.2",
+   "extras": 11,
+   "bat": [
+    {
+     "name": "Shayan Jahangir",
+     "runs": 48,
+     "balls": 44,
+     "4s": 5,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Rovman Powell",
+     "runs": 47,
+     "balls": 31,
+     "4s": 1,
+     "6s": 3,
+     "out": "not out"
+    },
+    {
+     "name": "Mohammad Nabi",
+     "runs": 25,
+     "balls": 14,
+     "4s": 2,
+     "6s": 1,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Azmatullah Omarzai",
+     "overs": "4.0",
+     "runs": 27,
+     "wkts": 2
+    },
+    {
+     "name": "FJ Klaassen",
+     "overs": "4.0",
+     "runs": 25,
+     "wkts": 1
+    },
+    {
+     "name": "Tabraiz Shamsi",
+     "overs": "4.0",
+     "runs": 37,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Gulf Giants",
+   "runs": [
+    14,
+    27,
+    39,
+    46,
+    48,
+    53,
+    56,
+    61,
+    67,
+    75,
+    83,
+    96,
+    110,
+    116,
+    117,
+    125,
+    134,
+    145,
+    152,
+    156
+   ],
+   "wkts": [
+    4,
+    5,
+    6,
+    14,
+    14,
+    14,
+    19,
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "team": "Dubai Capitals",
+   "runs": [
+    2,
+    7,
+    23,
+    33,
+    35,
+    42,
+    48,
+    53,
+    61,
+    68,
+    77,
+    88,
+    97,
+    100,
+    109,
+    117,
+    128,
+    140,
+    151,
+    162
+   ],
+   "wkts": [
+    5,
+    5,
+    10,
+    15
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Gulf Giants",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 53,
+     "wkts": 3,
+     "balls": 36,
+     "rpo": 8.83
+    },
+    {
+     "phase": "middle",
+     "runs": 64,
+     "wkts": 3,
+     "balls": 54,
+     "rpo": 7.11
+    },
+    {
+     "phase": "death",
+     "runs": 39,
+     "wkts": 4,
+     "balls": 29,
+     "rpo": 8.07
+    }
+   ]
+  },
+  {
+   "team": "Dubai Capitals",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 42,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 7.0
+    },
+    {
+     "phase": "middle",
+     "runs": 67,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 7.44
+    },
+    {
+     "phase": "death",
+     "runs": 53,
+     "wkts": 0,
+     "balls": 26,
+     "rpo": 12.23
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

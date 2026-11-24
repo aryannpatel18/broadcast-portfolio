@@ -1,0 +1,239 @@
+{
+ "id": 1449769,
+ "date": "2025-06-11",
+ "comp": "test_m",
+ "compLabel": "Men's Test",
+ "teams": [
+  "Australia",
+  "South Africa"
+ ],
+ "event": "ICC World Test Championship",
+ "matchNo": null,
+ "result": "South Africa won by 5 wickets",
+ "venue": "Lord's",
+ "season": "2025",
+ "format": "Test",
+ "city": "London",
+ "toss": "South Africa won the toss and chose to field",
+ "pom": "Aiden Markram",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1449769.html",
+ "innings": [
+  {
+   "team": "Australia",
+   "runs": 212,
+   "wkts": 10,
+   "overs": "56.4",
+   "extras": 17,
+   "bat": [
+    {
+     "name": "Beau Webster",
+     "runs": 72,
+     "balls": 92,
+     "4s": 11,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Steven Smith",
+     "runs": 66,
+     "balls": 112,
+     "4s": 10,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Alex Carey",
+     "runs": 23,
+     "balls": 31,
+     "4s": 4,
+     "6s": 0,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Kagiso Rabada",
+     "overs": "15.4",
+     "runs": 51,
+     "wkts": 5
+    },
+    {
+     "name": "Marco Jansen",
+     "overs": "14.0",
+     "runs": 49,
+     "wkts": 3
+    },
+    {
+     "name": "Aiden Markram",
+     "overs": "2.0",
+     "runs": 5,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "South Africa",
+   "runs": 138,
+   "wkts": 10,
+   "overs": "57.1",
+   "extras": 12,
+   "bat": [
+    {
+     "name": "DG Bedingham",
+     "runs": 45,
+     "balls": 111,
+     "4s": 6,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "T Bavuma",
+     "runs": 36,
+     "balls": 84,
+     "4s": 4,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Ryan Rickelton",
+     "runs": 16,
+     "balls": 23,
+     "4s": 3,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Pat Cummins",
+     "overs": "18.1",
+     "runs": 28,
+     "wkts": 6
+    },
+    {
+     "name": "Mitchell Starc",
+     "overs": "13.0",
+     "runs": 41,
+     "wkts": 2
+    },
+    {
+     "name": "Josh Hazlewood",
+     "overs": "15.0",
+     "runs": 27,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Australia",
+   "runs": 207,
+   "wkts": 10,
+   "overs": "65.0",
+   "extras": 22,
+   "bat": [
+    {
+     "name": "Mitchell Starc",
+     "runs": 58,
+     "balls": 136,
+     "4s": 5,
+     "6s": 0,
+     "out": "not out"
+    },
+    {
+     "name": "Alex Carey",
+     "runs": 43,
+     "balls": 50,
+     "4s": 5,
+     "6s": 0,
+     "out": "lbw"
+    },
+    {
+     "name": "Marnus Labuschagne",
+     "runs": 22,
+     "balls": 64,
+     "4s": 2,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Kagiso Rabada",
+     "overs": "18.0",
+     "runs": 59,
+     "wkts": 4
+    },
+    {
+     "name": "Lungi Ngidi",
+     "overs": "13.0",
+     "runs": 38,
+     "wkts": 3
+    },
+    {
+     "name": "Aiden Markram",
+     "overs": "2.0",
+     "runs": 5,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "South Africa",
+   "runs": 282,
+   "wkts": 5,
+   "overs": "83.4",
+   "extras": 14,
+   "bat": [
+    {
+     "name": "Aiden Markram",
+     "runs": 136,
+     "balls": 207,
+     "4s": 14,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "T Bavuma",
+     "runs": 66,
+     "balls": 134,
+     "4s": 5,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "PWA Mulder",
+     "runs": 27,
+     "balls": 50,
+     "4s": 5,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Mitchell Starc",
+     "overs": "14.4",
+     "runs": 66,
+     "wkts": 3
+    },
+    {
+     "name": "Josh Hazlewood",
+     "overs": "19.0",
+     "runs": 58,
+     "wkts": 1
+    },
+    {
+     "name": "Pat Cummins",
+     "overs": "17.0",
+     "runs": 59,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

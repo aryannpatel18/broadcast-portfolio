@@ -1,0 +1,252 @@
+{
+ "id": 1482008,
+ "date": "2025-06-26",
+ "comp": "mlc",
+ "compLabel": "MLC",
+ "teams": [
+  "Los Angeles Knight Riders",
+  "Washington Freedom"
+ ],
+ "event": "Major League Cricket",
+ "matchNo": "17",
+ "result": "Washington Freedom won by 5 wickets",
+ "venue": "Grand Prairie Stadium, Dallas",
+ "season": "2025",
+ "format": "T20",
+ "city": "Dallas",
+ "toss": "Washington Freedom won the toss and chose to field",
+ "pom": "Mitchell Owen",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1482008.html",
+ "innings": [
+  {
+   "team": "Los Angeles Knight Riders",
+   "runs": 213,
+   "wkts": 4,
+   "overs": "20.0",
+   "extras": 7,
+   "bat": [
+    {
+     "name": "ADS Fletcher",
+     "runs": 104,
+     "balls": 60,
+     "4s": 7,
+     "6s": 6,
+     "out": "retired out"
+    },
+    {
+     "name": "UBT Chand",
+     "runs": 41,
+     "balls": 30,
+     "4s": 3,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Andre Russell",
+     "runs": 30,
+     "balls": 13,
+     "4s": 0,
+     "6s": 3,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "IG Holland",
+     "overs": "3.0",
+     "runs": 25,
+     "wkts": 2
+    },
+    {
+     "name": "Jack Edwards",
+     "overs": "4.0",
+     "runs": 40,
+     "wkts": 1
+    },
+    {
+     "name": "MR Adair",
+     "overs": "1.0",
+     "runs": 9,
+     "wkts": 0
+    }
+   ]
+  },
+  {
+   "team": "Washington Freedom",
+   "runs": 214,
+   "wkts": 5,
+   "overs": "20.0",
+   "extras": 15,
+   "bat": [
+    {
+     "name": "Mitchell Owen",
+     "runs": 43,
+     "balls": 16,
+     "4s": 3,
+     "6s": 4,
+     "out": "bowled"
+    },
+    {
+     "name": "Glenn Maxwell",
+     "runs": 42,
+     "balls": 23,
+     "4s": 2,
+     "6s": 3,
+     "out": "bowled"
+    },
+    {
+     "name": "Glenn Phillips",
+     "runs": 33,
+     "balls": 23,
+     "4s": 2,
+     "6s": 2,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Tanveer Sangha",
+     "overs": "4.0",
+     "runs": 35,
+     "wkts": 2
+    },
+    {
+     "name": "SC van Schalkwyk",
+     "overs": "4.0",
+     "runs": 33,
+     "wkts": 1
+    },
+    {
+     "name": "Ali Khan",
+     "overs": "4.0",
+     "runs": 47,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Los Angeles Knight Riders",
+   "runs": [
+    13,
+    22,
+    30,
+    48,
+    57,
+    67,
+    83,
+    91,
+    101,
+    111,
+    122,
+    128,
+    133,
+    150,
+    154,
+    160,
+    176,
+    190,
+    202,
+    213
+   ],
+   "wkts": [
+    13,
+    15,
+    18,
+    19
+   ]
+  },
+  {
+   "team": "Washington Freedom",
+   "runs": [
+    5,
+    25,
+    47,
+    51,
+    63,
+    73,
+    81,
+    90,
+    100,
+    114,
+    121,
+    132,
+    151,
+    154,
+    164,
+    174,
+    186,
+    199,
+    207,
+    214
+   ],
+   "wkts": [
+    4,
+    8,
+    12,
+    14,
+    14
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Los Angeles Knight Riders",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 67,
+     "wkts": 0,
+     "balls": 36,
+     "rpo": 11.17
+    },
+    {
+     "phase": "middle",
+     "runs": 87,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 9.67
+    },
+    {
+     "phase": "death",
+     "runs": 59,
+     "wkts": 2,
+     "balls": 30,
+     "rpo": 11.8
+    }
+   ]
+  },
+  {
+   "team": "Washington Freedom",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 73,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 12.17
+    },
+    {
+     "phase": "middle",
+     "runs": 91,
+     "wkts": 4,
+     "balls": 54,
+     "rpo": 10.11
+    },
+    {
+     "phase": "death",
+     "runs": 50,
+     "wkts": 0,
+     "balls": 30,
+     "rpo": 10.0
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

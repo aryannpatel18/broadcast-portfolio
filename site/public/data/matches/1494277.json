@@ -1,0 +1,255 @@
+{
+ "id": 1494277,
+ "date": "2026-01-15",
+ "comp": "sa20",
+ "compLabel": "SA20",
+ "teams": [
+  "Pretoria Capitals",
+  "Paarl Royals"
+ ],
+ "event": "SA20",
+ "matchNo": "25",
+ "result": "Paarl Royals won by 6 wickets",
+ "venue": "SuperSport Park, Centurion",
+ "season": "2025/26",
+ "format": "T20",
+ "city": "Centurion",
+ "toss": "Pretoria Capitals won the toss and chose to bat",
+ "pom": "OEG Baartman",
+ "hub": "sa20",
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1494277.html",
+ "innings": [
+  {
+   "team": "Pretoria Capitals",
+   "runs": 127,
+   "wkts": 10,
+   "overs": "19.1",
+   "extras": 19,
+   "bat": [
+    {
+     "name": "Sherfane Rutherford",
+     "runs": 29,
+     "balls": 20,
+     "4s": 1,
+     "6s": 3,
+     "out": "caught"
+    },
+    {
+     "name": "Shai Hope",
+     "runs": 25,
+     "balls": 34,
+     "4s": 0,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Dewald Brevis",
+     "runs": 21,
+     "balls": 20,
+     "4s": 0,
+     "6s": 2,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "OEG Baartman",
+     "overs": "4.0",
+     "runs": 16,
+     "wkts": 5
+    },
+    {
+     "name": "GC Viljoen",
+     "overs": "3.1",
+     "runs": 17,
+     "wkts": 2
+    },
+    {
+     "name": "Sikandar Raza",
+     "overs": "4.0",
+     "runs": 29,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "Paarl Royals",
+   "runs": 128,
+   "wkts": 4,
+   "overs": "15.1",
+   "extras": 5,
+   "bat": [
+    {
+     "name": "RA Herman",
+     "runs": 46,
+     "balls": 29,
+     "4s": 5,
+     "6s": 3,
+     "out": "caught"
+    },
+    {
+     "name": "DW Lawrence",
+     "runs": 41,
+     "balls": 32,
+     "4s": 3,
+     "6s": 2,
+     "out": "bowled"
+    },
+    {
+     "name": "David Miller",
+     "runs": 28,
+     "balls": 16,
+     "4s": 5,
+     "6s": 0,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "LB Williams",
+     "overs": "3.0",
+     "runs": 28,
+     "wkts": 2
+    },
+    {
+     "name": "Lungi Ngidi",
+     "overs": "4.0",
+     "runs": 24,
+     "wkts": 1
+    },
+    {
+     "name": "GG Peters",
+     "overs": "3.1",
+     "runs": 27,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Pretoria Capitals",
+   "runs": [
+    8,
+    19,
+    30,
+    32,
+    34,
+    40,
+    43,
+    47,
+    60,
+    68,
+    74,
+    78,
+    90,
+    99,
+    107,
+    110,
+    113,
+    126,
+    126,
+    127
+   ],
+   "wkts": [
+    4,
+    4,
+    7,
+    12,
+    16,
+    17,
+    19,
+    19,
+    19,
+    20
+   ]
+  },
+  {
+   "team": "Paarl Royals",
+   "runs": [
+    5,
+    9,
+    17,
+    26,
+    32,
+    40,
+    46,
+    55,
+    69,
+    73,
+    81,
+    88,
+    108,
+    123,
+    127,
+    128
+   ],
+   "wkts": [
+    2,
+    4,
+    9,
+    15
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Pretoria Capitals",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 40,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 6.67
+    },
+    {
+     "phase": "middle",
+     "runs": 67,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 7.44
+    },
+    {
+     "phase": "death",
+     "runs": 20,
+     "wkts": 6,
+     "balls": 25,
+     "rpo": 4.8
+    }
+   ]
+  },
+  {
+   "team": "Paarl Royals",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 40,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 6.67
+    },
+    {
+     "phase": "middle",
+     "runs": 87,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 9.67
+    },
+    {
+     "phase": "death",
+     "runs": 1,
+     "wkts": 0,
+     "balls": 1,
+     "rpo": 6.0
+    }
+   ]
+  }
+ ],
+ "facts": [
+  "OEG Baartman's 5 wickets are the most in an innings at SuperSport Park, Centurion in SA20 matches in the data (since 2023; previous most 4)."
+ ],
+ "win": null,
+ "_display": true
+}

@@ -1,0 +1,256 @@
+{
+ "id": 1462176,
+ "date": "2025-01-13",
+ "comp": "ilt20",
+ "compLabel": "ILT20",
+ "teams": [
+  "MI Emirates",
+  "Dubai Capitals"
+ ],
+ "event": "International League T20",
+ "matchNo": "4",
+ "result": "MI Emirates won by 26 runs",
+ "venue": "Zayed Stadium, Abu Dhabi",
+ "season": "2024/25",
+ "format": "T20",
+ "city": "Abu Dhabi",
+ "toss": "Dubai Capitals won the toss and chose to field",
+ "pom": "T Banton",
+ "hub": "ilt20",
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1462176.html",
+ "innings": [
+  {
+   "team": "MI Emirates",
+   "runs": 187,
+   "wkts": 7,
+   "overs": "20.0",
+   "extras": 4,
+   "bat": [
+    {
+     "name": "T Banton",
+     "runs": 74,
+     "balls": 52,
+     "4s": 9,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "Nicholas Pooran",
+     "runs": 59,
+     "balls": 29,
+     "4s": 2,
+     "6s": 6,
+     "out": "caught"
+    },
+    {
+     "name": "KA Pollard",
+     "runs": 22,
+     "balls": 19,
+     "4s": 2,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Gulbadin Naib",
+     "overs": "3.0",
+     "runs": 18,
+     "wkts": 3
+    },
+    {
+     "name": "OP Stone",
+     "overs": "4.0",
+     "runs": 31,
+     "wkts": 2
+    },
+    {
+     "name": "PVD Chameera",
+     "overs": "4.0",
+     "runs": 43,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Dubai Capitals",
+   "runs": 161,
+   "wkts": 6,
+   "overs": "20.0",
+   "extras": 7,
+   "bat": [
+    {
+     "name": "Shai Hope",
+     "runs": 101,
+     "balls": 59,
+     "4s": 11,
+     "6s": 3,
+     "out": "caught"
+    },
+    {
+     "name": "BJ McMullen",
+     "runs": 16,
+     "balls": 19,
+     "4s": 1,
+     "6s": 0,
+     "out": "stumped"
+    },
+    {
+     "name": "Gulbadin Naib",
+     "runs": 12,
+     "balls": 8,
+     "4s": 1,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Fazalhaq Farooqi",
+     "overs": "4.0",
+     "runs": 22,
+     "wkts": 2
+    },
+    {
+     "name": "AS Joseph",
+     "overs": "4.0",
+     "runs": 43,
+     "wkts": 2
+    },
+    {
+     "name": "AM Ghazanfar",
+     "overs": "2.0",
+     "runs": 24,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "MI Emirates",
+   "runs": [
+    5,
+    14,
+    20,
+    32,
+    47,
+    50,
+    59,
+    67,
+    76,
+    86,
+    97,
+    118,
+    125,
+    134,
+    152,
+    163,
+    167,
+    170,
+    185,
+    187
+   ],
+   "wkts": [
+    2,
+    5,
+    15,
+    18,
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "team": "Dubai Capitals",
+   "runs": [
+    9,
+    18,
+    26,
+    35,
+    39,
+    54,
+    59,
+    65,
+    73,
+    77,
+    91,
+    97,
+    106,
+    116,
+    122,
+    137,
+    140,
+    150,
+    152,
+    161
+   ],
+   "wkts": [
+    6,
+    14,
+    16,
+    17,
+    17,
+    18
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "MI Emirates",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 50,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 8.33
+    },
+    {
+     "phase": "middle",
+     "runs": 102,
+     "wkts": 1,
+     "balls": 54,
+     "rpo": 11.33
+    },
+    {
+     "phase": "death",
+     "runs": 35,
+     "wkts": 4,
+     "balls": 30,
+     "rpo": 7.0
+    }
+   ]
+  },
+  {
+   "team": "Dubai Capitals",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 54,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 9.0
+    },
+    {
+     "phase": "middle",
+     "runs": 68,
+     "wkts": 1,
+     "balls": 54,
+     "rpo": 7.56
+    },
+    {
+     "phase": "death",
+     "runs": 39,
+     "wkts": 4,
+     "balls": 30,
+     "rpo": 7.8
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

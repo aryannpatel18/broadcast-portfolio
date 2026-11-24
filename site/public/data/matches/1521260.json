@@ -1,0 +1,231 @@
+{
+ "id": 1521260,
+ "date": "2026-08-11",
+ "comp": "hundred_m",
+ "compLabel": "The Hundred (men)",
+ "teams": [
+  "Sunrisers Leeds",
+  "Manchester Super Giants"
+ ],
+ "event": "The Hundred Men's Competition",
+ "matchNo": "30",
+ "result": "Manchester Super Giants won by 10 wickets",
+ "venue": "Old Trafford",
+ "season": "2026",
+ "format": "100",
+ "city": "Manchester",
+ "toss": "Manchester Super Giants won the toss and chose to field",
+ "pom": "Tim Seifert",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1521260.html",
+ "innings": [
+  {
+   "team": "Sunrisers Leeds",
+   "runs": 127,
+   "wkts": 10,
+   "overs": "20.0",
+   "extras": 4,
+   "bat": [
+    {
+     "name": "Mitchell Marsh",
+     "runs": 32,
+     "balls": 23,
+     "4s": 5,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Z Crawley",
+     "runs": 31,
+     "balls": 28,
+     "4s": 1,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Ryan Rickelton",
+     "runs": 17,
+     "balls": 7,
+     "4s": 1,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "AAP Atkinson",
+     "overs": "4.0",
+     "runs": 30,
+     "wkts": 3
+    },
+    {
+     "name": "S Baker",
+     "overs": "4.0",
+     "runs": 22,
+     "wkts": 2
+    },
+    {
+     "name": "Paul Walter",
+     "overs": "1.0",
+     "runs": 4,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Manchester Super Giants",
+   "runs": 128,
+   "wkts": 0,
+   "overs": "13.2",
+   "extras": 4,
+   "bat": [
+    {
+     "name": "Tim Seifert",
+     "runs": 80,
+     "balls": 40,
+     "4s": 5,
+     "6s": 7,
+     "out": "not out"
+    },
+    {
+     "name": "Paul Walter",
+     "runs": 44,
+     "balls": 28,
+     "4s": 3,
+     "6s": 3,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "TE Lawes",
+     "overs": "1.0",
+     "runs": 9,
+     "wkts": 0
+    },
+    {
+     "name": "Nathan Ellis",
+     "overs": "4.0",
+     "runs": 18,
+     "wkts": 0
+    },
+    {
+     "name": "MJ Potts",
+     "overs": "3.0",
+     "runs": 25,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Sunrisers Leeds",
+   "runs": [
+    9,
+    15,
+    23,
+    36,
+    47,
+    50,
+    54,
+    64,
+    73,
+    76,
+    83,
+    86,
+    94,
+    98,
+    107,
+    111,
+    113,
+    121,
+    124,
+    127
+   ],
+   "wkts": [
+    5,
+    8,
+    10,
+    14,
+    16,
+    18,
+    19,
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "team": "Manchester Super Giants",
+   "runs": [
+    6,
+    29,
+    34,
+    41,
+    44,
+    53,
+    62,
+    65,
+    74,
+    82,
+    101,
+    108,
+    118,
+    128
+   ],
+   "wkts": []
+  }
+ ],
+ "phases": [
+  {
+   "team": "Sunrisers Leeds",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 47,
+     "wkts": 1,
+     "balls": 25,
+     "rpo": 11.28
+    },
+    {
+     "phase": "middle",
+     "runs": 60,
+     "wkts": 3,
+     "balls": 50,
+     "rpo": 7.2
+    },
+    {
+     "phase": "death",
+     "runs": 20,
+     "wkts": 6,
+     "balls": 25,
+     "rpo": 4.8
+    }
+   ]
+  },
+  {
+   "team": "Manchester Super Giants",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 44,
+     "wkts": 0,
+     "balls": 25,
+     "rpo": 10.56
+    },
+    {
+     "phase": "middle",
+     "runs": 84,
+     "wkts": 0,
+     "balls": 42,
+     "rpo": 12.0
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

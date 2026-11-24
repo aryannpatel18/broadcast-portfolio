@@ -1,0 +1,318 @@
+{
+ "id": 1488250,
+ "date": "2025-09-20",
+ "comp": "odi_w",
+ "compLabel": "Women's ODI",
+ "teams": [
+  "Australia",
+  "India"
+ ],
+ "event": "Australia Women tour of India",
+ "matchNo": "3",
+ "result": "Australia won by 43 runs",
+ "venue": "Arun Jaitley Stadium",
+ "season": "2025/26",
+ "format": "ODI",
+ "city": "Delhi",
+ "toss": "Australia won the toss and chose to bat",
+ "pom": "Beth Mooney",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1488250.html",
+ "innings": [
+  {
+   "team": "Australia",
+   "runs": 412,
+   "wkts": 10,
+   "overs": "47.5",
+   "extras": 11,
+   "bat": [
+    {
+     "name": "Beth Mooney",
+     "runs": 138,
+     "balls": 75,
+     "4s": 23,
+     "6s": 1,
+     "out": "run out"
+    },
+    {
+     "name": "Georgia Voll",
+     "runs": 81,
+     "balls": 68,
+     "4s": 14,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Ellyse Perry",
+     "runs": 68,
+     "balls": 72,
+     "4s": 7,
+     "6s": 2,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Arundhati Reddy",
+     "overs": "8.5",
+     "runs": 86,
+     "wkts": 3
+    },
+    {
+     "name": "Deepti Sharma",
+     "overs": "10.0",
+     "runs": 75,
+     "wkts": 2
+    },
+    {
+     "name": "Renuka Singh",
+     "overs": "9.0",
+     "runs": 79,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "India",
+   "runs": 369,
+   "wkts": 10,
+   "overs": "47.0",
+   "extras": 20,
+   "bat": [
+    {
+     "name": "Smriti Mandhana",
+     "runs": 125,
+     "balls": 63,
+     "4s": 17,
+     "6s": 5,
+     "out": "caught"
+    },
+    {
+     "name": "Deepti Sharma",
+     "runs": 72,
+     "balls": 58,
+     "4s": 5,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "Harmanpreet Kaur",
+     "runs": 52,
+     "balls": 35,
+     "4s": 8,
+     "6s": 0,
+     "out": "lbw"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Kim Garth",
+     "overs": "9.0",
+     "runs": 69,
+     "wkts": 3
+    },
+    {
+     "name": "ML Schutt",
+     "overs": "7.0",
+     "runs": 53,
+     "wkts": 2
+    },
+    {
+     "name": "Grace Harris",
+     "overs": "2.0",
+     "runs": 20,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Australia",
+   "runs": [
+    9,
+    20,
+    30,
+    39,
+    48,
+    50,
+    58,
+    62,
+    71,
+    77,
+    82,
+    93,
+    98,
+    105,
+    114,
+    122,
+    125,
+    131,
+    141,
+    147,
+    150,
+    153,
+    160,
+    167,
+    178,
+    185,
+    195,
+    209,
+    213,
+    222,
+    230,
+    244,
+    256,
+    260,
+    269,
+    280,
+    294,
+    312,
+    319,
+    334,
+    349,
+    355,
+    362,
+    377,
+    380,
+    388,
+    405,
+    412
+   ],
+   "wkts": [
+    5,
+    22,
+    33,
+    41,
+    45,
+    45,
+    45,
+    47,
+    48,
+    48
+   ]
+  },
+  {
+   "team": "India",
+   "runs": [
+    13,
+    19,
+    32,
+    32,
+    52,
+    69,
+    78,
+    85,
+    85,
+    96,
+    108,
+    121,
+    133,
+    145,
+    153,
+    164,
+    170,
+    184,
+    190,
+    204,
+    216,
+    222,
+    231,
+    235,
+    242,
+    247,
+    250,
+    257,
+    261,
+    265,
+    271,
+    278,
+    287,
+    291,
+    298,
+    309,
+    315,
+    325,
+    330,
+    339,
+    343,
+    352,
+    355,
+    359,
+    364,
+    366,
+    369
+   ],
+   "wkts": [
+    4,
+    9,
+    21,
+    22,
+    24,
+    29,
+    34,
+    43,
+    46,
+    47
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Australia",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 77,
+     "wkts": 1,
+     "balls": 60,
+     "rpo": 7.7
+    },
+    {
+     "phase": "middle",
+     "runs": 257,
+     "wkts": 2,
+     "balls": 180,
+     "rpo": 8.57
+    },
+    {
+     "phase": "death",
+     "runs": 78,
+     "wkts": 7,
+     "balls": 47,
+     "rpo": 9.96
+    }
+   ]
+  },
+  {
+   "team": "India",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 96,
+     "wkts": 2,
+     "balls": 60,
+     "rpo": 9.6
+    },
+    {
+     "phase": "middle",
+     "runs": 243,
+     "wkts": 5,
+     "balls": 180,
+     "rpo": 8.1
+    },
+    {
+     "phase": "death",
+     "runs": 30,
+     "wkts": 3,
+     "balls": 42,
+     "rpo": 4.29
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

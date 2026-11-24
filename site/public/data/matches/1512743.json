@@ -1,0 +1,248 @@
+{
+ "id": 1512743,
+ "date": "2026-02-15",
+ "comp": "t20i_m",
+ "compLabel": "Men's T20I",
+ "teams": [
+  "Nepal",
+  "West Indies"
+ ],
+ "event": "ICC Men's T20 World Cup",
+ "matchNo": "25",
+ "result": "West Indies won by 9 wickets",
+ "venue": "Wankhede, Mumbai",
+ "season": "2025/26",
+ "format": "T20",
+ "city": "Mumbai",
+ "toss": "West Indies won the toss and chose to field",
+ "pom": "Jason Holder",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1512743.html",
+ "innings": [
+  {
+   "team": "Nepal",
+   "runs": 133,
+   "wkts": 8,
+   "overs": "20.0",
+   "extras": 5,
+   "bat": [
+    {
+     "name": "DS Airee",
+     "runs": 58,
+     "balls": 47,
+     "4s": 3,
+     "6s": 3,
+     "out": "caught"
+    },
+    {
+     "name": "Sompal Kami",
+     "runs": 26,
+     "balls": 15,
+     "4s": 4,
+     "6s": 0,
+     "out": "not out"
+    },
+    {
+     "name": "Lokesh Bam",
+     "runs": 13,
+     "balls": 15,
+     "4s": 2,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Jason Holder",
+     "overs": "4.0",
+     "runs": 27,
+     "wkts": 4
+    },
+    {
+     "name": "MW Forde",
+     "overs": "4.0",
+     "runs": 10,
+     "wkts": 1
+    },
+    {
+     "name": "Roston Chase",
+     "overs": "2.0",
+     "runs": 10,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "West Indies",
+   "runs": 134,
+   "wkts": 1,
+   "overs": "15.2",
+   "extras": 5,
+   "bat": [
+    {
+     "name": "Shai Hope",
+     "runs": 61,
+     "balls": 44,
+     "4s": 5,
+     "6s": 3,
+     "out": "not out"
+    },
+    {
+     "name": "Shimron Hetmeyer",
+     "runs": 46,
+     "balls": 32,
+     "4s": 4,
+     "6s": 2,
+     "out": "not out"
+    },
+    {
+     "name": "Brandon King",
+     "runs": 22,
+     "balls": 17,
+     "4s": 4,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "NK Yadav",
+     "overs": "3.0",
+     "runs": 24,
+     "wkts": 1
+    },
+    {
+     "name": "Karan KC",
+     "overs": "2.0",
+     "runs": 12,
+     "wkts": 0
+    },
+    {
+     "name": "K Bhurtel",
+     "overs": "2.0",
+     "runs": 18,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Nepal",
+   "runs": [
+    2,
+    7,
+    17,
+    17,
+    19,
+    22,
+    25,
+    27,
+    33,
+    42,
+    46,
+    54,
+    59,
+    68,
+    73,
+    82,
+    92,
+    108,
+    126,
+    133
+   ],
+   "wkts": [
+    1,
+    4,
+    5,
+    7,
+    11,
+    15,
+    20,
+    20
+   ]
+  },
+  {
+   "team": "West Indies",
+   "runs": [
+    6,
+    15,
+    21,
+    26,
+    40,
+    44,
+    53,
+    61,
+    73,
+    79,
+    85,
+    100,
+    112,
+    116,
+    133,
+    134
+   ],
+   "wkts": [
+    6
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Nepal",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 22,
+     "wkts": 3,
+     "balls": 36,
+     "rpo": 3.67
+    },
+    {
+     "phase": "middle",
+     "runs": 51,
+     "wkts": 3,
+     "balls": 54,
+     "rpo": 5.67
+    },
+    {
+     "phase": "death",
+     "runs": 60,
+     "wkts": 2,
+     "balls": 30,
+     "rpo": 12.0
+    }
+   ]
+  },
+  {
+   "team": "West Indies",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 44,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 7.33
+    },
+    {
+     "phase": "middle",
+     "runs": 89,
+     "wkts": 0,
+     "balls": 54,
+     "rpo": 9.89
+    },
+    {
+     "phase": "death",
+     "runs": 1,
+     "wkts": 0,
+     "balls": 2,
+     "rpo": 3.0
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

@@ -1,0 +1,222 @@
+{
+ "id": 1550475,
+ "date": "2026-09-17",
+ "comp": "t20i_w",
+ "compLabel": "Women's T20I",
+ "teams": [
+  "Thailand",
+  "Pakistan"
+ ],
+ "event": "Asian Games Women's Cricket Competition",
+ "matchNo": null,
+ "result": "Pakistan won by 3 wickets",
+ "venue": "Korogi Sports Park",
+ "season": "2026",
+ "format": "T20",
+ "city": "Nisshin",
+ "toss": "Pakistan won the toss and chose to field",
+ "pom": null,
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1550475.html",
+ "innings": [
+  {
+   "team": "Thailand",
+   "runs": 91,
+   "wkts": 4,
+   "overs": "11.0",
+   "extras": 7,
+   "bat": [
+    {
+     "name": "N Koncharoenkai",
+     "runs": 49,
+     "balls": 38,
+     "4s": 7,
+     "6s": 0,
+     "out": "lbw"
+    },
+    {
+     "name": "P Maya",
+     "runs": 15,
+     "balls": 16,
+     "4s": 1,
+     "6s": 0,
+     "out": "retired out"
+    },
+    {
+     "name": "N Chaiwai",
+     "runs": 10,
+     "balls": 3,
+     "4s": 1,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Fatima Sana",
+     "overs": "3.0",
+     "runs": 22,
+     "wkts": 2
+    },
+    {
+     "name": "Nashra Sandhu",
+     "overs": "2.0",
+     "runs": 19,
+     "wkts": 1
+    },
+    {
+     "name": "Tasmia Rubab",
+     "overs": "2.0",
+     "runs": 11,
+     "wkts": 0
+    }
+   ]
+  },
+  {
+   "team": "Pakistan",
+   "runs": 92,
+   "wkts": 7,
+   "overs": "10.4",
+   "extras": 0,
+   "bat": [
+    {
+     "name": "Shawaal Zulfiqar",
+     "runs": 25,
+     "balls": 14,
+     "4s": 3,
+     "6s": 1,
+     "out": "caught and bowled"
+    },
+    {
+     "name": "Fatima Sana",
+     "runs": 21,
+     "balls": 13,
+     "4s": 3,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Gull Feroza",
+     "runs": 16,
+     "balls": 13,
+     "4s": 1,
+     "6s": 0,
+     "out": "stumped"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "O Kamchomphu",
+     "overs": "3.0",
+     "runs": 37,
+     "wkts": 3
+    },
+    {
+     "name": "S Chaturongrattana",
+     "overs": "2.0",
+     "runs": 23,
+     "wkts": 2
+    },
+    {
+     "name": "S Laomi",
+     "overs": "2.0",
+     "runs": 3,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Thailand",
+   "runs": [
+    3,
+    9,
+    17,
+    24,
+    31,
+    41,
+    49,
+    63,
+    72,
+    84,
+    91
+   ],
+   "wkts": [
+    2,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "team": "Pakistan",
+   "runs": [
+    12,
+    22,
+    33,
+    37,
+    39,
+    47,
+    48,
+    73,
+    76,
+    88,
+    92
+   ],
+   "wkts": [
+    4,
+    5,
+    6,
+    6,
+    9,
+    10,
+    10
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Thailand",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 41,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 6.83
+    },
+    {
+     "phase": "middle",
+     "runs": 50,
+     "wkts": 3,
+     "balls": 30,
+     "rpo": 10.0
+    }
+   ]
+  },
+  {
+   "team": "Pakistan",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 47,
+     "wkts": 4,
+     "balls": 36,
+     "rpo": 7.83
+    },
+    {
+     "phase": "middle",
+     "runs": 45,
+     "wkts": 3,
+     "balls": 28,
+     "rpo": 9.64
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

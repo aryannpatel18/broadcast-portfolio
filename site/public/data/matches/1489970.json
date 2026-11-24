@@ -1,0 +1,230 @@
+{
+ "id": 1489970,
+ "date": "2025-09-30",
+ "comp": "t20i_m",
+ "compLabel": "Men's T20I",
+ "teams": [
+  "Nepal",
+  "West Indies"
+ ],
+ "event": "Nepal v West Indies T20I Series",
+ "matchNo": "3",
+ "result": "West Indies won by 10 wickets",
+ "venue": "Sharjah Stadium",
+ "season": "2025",
+ "format": "T20",
+ "city": "Sharjah",
+ "toss": "West Indies won the toss and chose to field",
+ "pom": "RR Simmonds",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1489970.html",
+ "innings": [
+  {
+   "team": "Nepal",
+   "runs": 122,
+   "wkts": 10,
+   "overs": "19.5",
+   "extras": 8,
+   "bat": [
+    {
+     "name": "K Bhurtel",
+     "runs": 39,
+     "balls": 29,
+     "4s": 2,
+     "6s": 3,
+     "out": "caught"
+    },
+    {
+     "name": "RK Paudel",
+     "runs": 17,
+     "balls": 19,
+     "4s": 0,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "S Jora",
+     "runs": 14,
+     "balls": 15,
+     "4s": 0,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "RR Simmonds",
+     "overs": "3.0",
+     "runs": 15,
+     "wkts": 4
+    },
+    {
+     "name": "J Blades",
+     "overs": "3.5",
+     "runs": 20,
+     "wkts": 2
+    },
+    {
+     "name": "Jason Holder",
+     "overs": "3.0",
+     "runs": 19,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "West Indies",
+   "runs": 123,
+   "wkts": 0,
+   "overs": "12.2",
+   "extras": 8,
+   "bat": [
+    {
+     "name": "AA Jangoo",
+     "runs": 74,
+     "balls": 45,
+     "4s": 5,
+     "6s": 6,
+     "out": "not out"
+    },
+    {
+     "name": "AWJ Auguste",
+     "runs": 41,
+     "balls": 29,
+     "4s": 4,
+     "6s": 2,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Sompal Kami",
+     "overs": "2.2",
+     "runs": 17,
+     "wkts": 0
+    },
+    {
+     "name": "K Bhurtel",
+     "overs": "2.0",
+     "runs": 17,
+     "wkts": 0
+    },
+    {
+     "name": "RK Paudel",
+     "overs": "2.0",
+     "runs": 18,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Nepal",
+   "runs": [
+    4,
+    8,
+    17,
+    26,
+    31,
+    37,
+    41,
+    45,
+    51,
+    60,
+    65,
+    75,
+    77,
+    85,
+    94,
+    99,
+    109,
+    114,
+    118,
+    122
+   ],
+   "wkts": [
+    7,
+    10,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19,
+    19,
+    20
+   ]
+  },
+  {
+   "team": "West Indies",
+   "runs": [
+    9,
+    24,
+    30,
+    39,
+    43,
+    47,
+    53,
+    55,
+    73,
+    80,
+    95,
+    116,
+    123
+   ],
+   "wkts": []
+  }
+ ],
+ "phases": [
+  {
+   "team": "Nepal",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 37,
+     "wkts": 0,
+     "balls": 36,
+     "rpo": 6.17
+    },
+    {
+     "phase": "middle",
+     "runs": 57,
+     "wkts": 5,
+     "balls": 54,
+     "rpo": 6.33
+    },
+    {
+     "phase": "death",
+     "runs": 28,
+     "wkts": 5,
+     "balls": 29,
+     "rpo": 5.79
+    }
+   ]
+  },
+  {
+   "team": "West Indies",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 47,
+     "wkts": 0,
+     "balls": 36,
+     "rpo": 7.83
+    },
+    {
+     "phase": "middle",
+     "runs": 76,
+     "wkts": 0,
+     "balls": 38,
+     "rpo": 12.0
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

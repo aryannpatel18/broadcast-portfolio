@@ -1,0 +1,253 @@
+{
+ "id": 1534192,
+ "date": "2026-08-22",
+ "comp": "cpl",
+ "compLabel": "CPL",
+ "teams": [
+  "Trinbago Knight Riders",
+  "Antigua and Barbuda Falcons"
+ ],
+ "event": "Caribbean Premier League",
+ "matchNo": "14",
+ "result": "Antigua and Barbuda Falcons won by 5 wickets",
+ "venue": "Sir Vivian Richards Stadium, North Sound, Antigua",
+ "season": "2026",
+ "format": "T20",
+ "city": "North Sound",
+ "toss": "Antigua and Barbuda Falcons won the toss and chose to field",
+ "pom": "Shadab Khan",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1534192.html",
+ "innings": [
+  {
+   "team": "Trinbago Knight Riders",
+   "runs": 165,
+   "wkts": 6,
+   "overs": "20.0",
+   "extras": 18,
+   "bat": [
+    {
+     "name": "Colin Munro",
+     "runs": 46,
+     "balls": 33,
+     "4s": 2,
+     "6s": 4,
+     "out": "bowled"
+    },
+    {
+     "name": "Nicholas Pooran",
+     "runs": 43,
+     "balls": 17,
+     "4s": 6,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "Sunil Narine",
+     "runs": 19,
+     "balls": 15,
+     "4s": 2,
+     "6s": 1,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "RRS Cornwall",
+     "overs": "2.0",
+     "runs": 17,
+     "wkts": 2
+    },
+    {
+     "name": "JM James",
+     "overs": "4.0",
+     "runs": 23,
+     "wkts": 2
+    },
+    {
+     "name": "Shadab Khan",
+     "overs": "4.0",
+     "runs": 8,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Antigua and Barbuda Falcons",
+   "runs": 168,
+   "wkts": 5,
+   "overs": "18.3",
+   "extras": 15,
+   "bat": [
+    {
+     "name": "Shadab Khan",
+     "runs": 52,
+     "balls": 20,
+     "4s": 2,
+     "6s": 5,
+     "out": "not out"
+    },
+    {
+     "name": "MDKJ Perera",
+     "runs": 34,
+     "balls": 24,
+     "4s": 3,
+     "6s": 1,
+     "out": "not out"
+    },
+    {
+     "name": "AA Jangoo",
+     "runs": 31,
+     "balls": 36,
+     "4s": 1,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "T Hinds",
+     "overs": "2.3",
+     "runs": 36,
+     "wkts": 2
+    },
+    {
+     "name": "KA Pollard",
+     "overs": "1.1",
+     "runs": 7,
+     "wkts": 1
+    },
+    {
+     "name": "Usman Tariq",
+     "overs": "4.0",
+     "runs": 35,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Trinbago Knight Riders",
+   "runs": [
+    8,
+    17,
+    34,
+    42,
+    60,
+    73,
+    80,
+    84,
+    87,
+    96,
+    97,
+    110,
+    118,
+    123,
+    123,
+    129,
+    137,
+    147,
+    155,
+    165
+   ],
+   "wkts": [
+    4,
+    8,
+    10,
+    11,
+    16,
+    17
+   ]
+  },
+  {
+   "team": "Antigua and Barbuda Falcons",
+   "runs": [
+    14,
+    16,
+    18,
+    27,
+    32,
+    33,
+    42,
+    45,
+    59,
+    64,
+    73,
+    78,
+    92,
+    98,
+    104,
+    117,
+    128,
+    155,
+    168
+   ],
+   "wkts": [
+    2,
+    7,
+    9,
+    13,
+    14
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Trinbago Knight Riders",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 73,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 12.17
+    },
+    {
+     "phase": "middle",
+     "runs": 50,
+     "wkts": 3,
+     "balls": 54,
+     "rpo": 5.56
+    },
+    {
+     "phase": "death",
+     "runs": 42,
+     "wkts": 2,
+     "balls": 30,
+     "rpo": 8.4
+    }
+   ]
+  },
+  {
+   "team": "Antigua and Barbuda Falcons",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 33,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 5.5
+    },
+    {
+     "phase": "middle",
+     "runs": 71,
+     "wkts": 4,
+     "balls": 54,
+     "rpo": 7.89
+    },
+    {
+     "phase": "death",
+     "runs": 64,
+     "wkts": 0,
+     "balls": 21,
+     "rpo": 18.29
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

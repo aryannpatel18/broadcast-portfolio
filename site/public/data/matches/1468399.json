@@ -1,0 +1,288 @@
+{
+ "id": 1468399,
+ "date": "2025-01-19",
+ "comp": "odi_w",
+ "compLabel": "Women's ODI",
+ "teams": [
+  "Bangladesh",
+  "West Indies"
+ ],
+ "event": "Bangladesh Women tour of West Indies",
+ "matchNo": "1",
+ "result": "West Indies won by 9 wickets",
+ "venue": "Warner Park, St Kitts",
+ "season": "2024/25",
+ "format": "ODI",
+ "city": "Basseterre",
+ "toss": "West Indies won the toss and chose to field",
+ "pom": "Hayley Matthews",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1468399.html",
+ "innings": [
+  {
+   "team": "Bangladesh",
+   "runs": 198,
+   "wkts": 9,
+   "overs": "50.0",
+   "extras": 11,
+   "bat": [
+    {
+     "name": "Sharmin Akhter",
+     "runs": 42,
+     "balls": 70,
+     "4s": 4,
+     "6s": 0,
+     "out": "bowled"
+    },
+    {
+     "name": "Murshida Khatun",
+     "runs": 40,
+     "balls": 53,
+     "4s": 5,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Sobhana Mostary",
+     "runs": 35,
+     "balls": 50,
+     "4s": 2,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Deandra Dottin",
+     "overs": "10.0",
+     "runs": 40,
+     "wkts": 3
+    },
+    {
+     "name": "AA Alleyne",
+     "overs": "5.0",
+     "runs": 22,
+     "wkts": 2
+    },
+    {
+     "name": "Hayley Matthews",
+     "overs": "10.0",
+     "runs": 41,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "West Indies",
+   "runs": 202,
+   "wkts": 1,
+   "overs": "31.4",
+   "extras": 14,
+   "bat": [
+    {
+     "name": "Hayley Matthews",
+     "runs": 104,
+     "balls": 93,
+     "4s": 16,
+     "6s": 0,
+     "out": "not out"
+    },
+    {
+     "name": "Q Joseph",
+     "runs": 70,
+     "balls": 79,
+     "4s": 6,
+     "6s": 4,
+     "out": "caught"
+    },
+    {
+     "name": "SA Campbelle",
+     "runs": 14,
+     "balls": 18,
+     "4s": 0,
+     "6s": 0,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Rabeya Khan",
+     "overs": "7.4",
+     "runs": 38,
+     "wkts": 1
+    },
+    {
+     "name": "Sobhana Mostary",
+     "overs": "2.0",
+     "runs": 17,
+     "wkts": 0
+    },
+    {
+     "name": "Shorna Akter",
+     "overs": "2.0",
+     "runs": 18,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Bangladesh",
+   "runs": [
+    2,
+    7,
+    9,
+    14,
+    19,
+    20,
+    25,
+    26,
+    30,
+    34,
+    36,
+    38,
+    45,
+    53,
+    55,
+    59,
+    67,
+    73,
+    78,
+    81,
+    84,
+    87,
+    87,
+    92,
+    95,
+    101,
+    103,
+    106,
+    110,
+    113,
+    116,
+    121,
+    123,
+    125,
+    126,
+    128,
+    137,
+    146,
+    149,
+    150,
+    150,
+    154,
+    167,
+    172,
+    177,
+    180,
+    184,
+    186,
+    189,
+    198
+   ],
+   "wkts": [
+    7,
+    18,
+    31,
+    34,
+    46,
+    46,
+    47,
+    49,
+    50
+   ]
+  },
+  {
+   "team": "West Indies",
+   "runs": [
+    1,
+    4,
+    8,
+    17,
+    20,
+    36,
+    39,
+    48,
+    48,
+    53,
+    62,
+    67,
+    73,
+    79,
+    90,
+    97,
+    101,
+    109,
+    112,
+    122,
+    130,
+    138,
+    150,
+    154,
+    162,
+    165,
+    175,
+    180,
+    187,
+    191,
+    195,
+    202
+   ],
+   "wkts": [
+    26
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Bangladesh",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 34,
+     "wkts": 1,
+     "balls": 60,
+     "rpo": 3.4
+    },
+    {
+     "phase": "middle",
+     "runs": 116,
+     "wkts": 3,
+     "balls": 180,
+     "rpo": 3.87
+    },
+    {
+     "phase": "death",
+     "runs": 48,
+     "wkts": 5,
+     "balls": 60,
+     "rpo": 4.8
+    }
+   ]
+  },
+  {
+   "team": "West Indies",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 53,
+     "wkts": 0,
+     "balls": 60,
+     "rpo": 5.3
+    },
+    {
+     "phase": "middle",
+     "runs": 149,
+     "wkts": 1,
+     "balls": 130,
+     "rpo": 6.88
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

@@ -1,0 +1,257 @@
+{
+ "id": 1494558,
+ "date": "2025-12-02",
+ "comp": "wbbl",
+ "compLabel": "WBBL",
+ "teams": [
+  "Perth Scorchers",
+  "Melbourne Renegades"
+ ],
+ "event": "Women's Big Bash League",
+ "matchNo": "33",
+ "result": "Perth Scorchers won by 30 runs",
+ "venue": "WACA, Perth",
+ "season": "2025/26",
+ "format": "T20",
+ "city": "Perth",
+ "toss": "Melbourne Renegades won the toss and chose to field",
+ "pom": "Sophie Devine",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1494558.html",
+ "innings": [
+  {
+   "team": "Perth Scorchers",
+   "runs": 184,
+   "wkts": 5,
+   "overs": "20.0",
+   "extras": 9,
+   "bat": [
+    {
+     "name": "Sophie Devine",
+     "runs": 40,
+     "balls": 28,
+     "4s": 2,
+     "6s": 3,
+     "out": "caught"
+    },
+    {
+     "name": "M Darke",
+     "runs": 36,
+     "balls": 32,
+     "4s": 4,
+     "6s": 0,
+     "out": "bowled"
+    },
+    {
+     "name": "FG Kemp",
+     "runs": 28,
+     "balls": 13,
+     "4s": 5,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Issy Wong",
+     "overs": "4.0",
+     "runs": 34,
+     "wkts": 2
+    },
+    {
+     "name": "Alice Capsey",
+     "overs": "1.0",
+     "runs": 5,
+     "wkts": 1
+    },
+    {
+     "name": "Georgia Wareham",
+     "overs": "4.0",
+     "runs": 25,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Melbourne Renegades",
+   "runs": 154,
+   "wkts": 9,
+   "overs": "20.0",
+   "extras": 8,
+   "bat": [
+    {
+     "name": "Georgia Wareham",
+     "runs": 43,
+     "balls": 32,
+     "4s": 5,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "N Faltum",
+     "runs": 28,
+     "balls": 22,
+     "4s": 4,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "T Flintoff",
+     "runs": 19,
+     "balls": 10,
+     "4s": 3,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Sophie Devine",
+     "overs": "4.0",
+     "runs": 25,
+     "wkts": 4
+    },
+    {
+     "name": "A King",
+     "overs": "3.0",
+     "runs": 29,
+     "wkts": 2
+    },
+    {
+     "name": "L Mills",
+     "overs": "2.0",
+     "runs": 19,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Perth Scorchers",
+   "runs": [
+    12,
+    19,
+    27,
+    33,
+    39,
+    42,
+    49,
+    56,
+    67,
+    74,
+    83,
+    94,
+    109,
+    117,
+    122,
+    130,
+    150,
+    153,
+    168,
+    184
+   ],
+   "wkts": [
+    3,
+    8,
+    15,
+    16,
+    18
+   ]
+  },
+  {
+   "team": "Melbourne Renegades",
+   "runs": [
+    2,
+    6,
+    15,
+    26,
+    29,
+    35,
+    40,
+    53,
+    57,
+    65,
+    82,
+    92,
+    99,
+    112,
+    121,
+    128,
+    134,
+    138,
+    148,
+    154
+   ],
+   "wkts": [
+    1,
+    2,
+    4,
+    6,
+    13,
+    15,
+    18,
+    20,
+    20
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Perth Scorchers",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 42,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 7.0
+    },
+    {
+     "phase": "middle",
+     "runs": 80,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 8.89
+    },
+    {
+     "phase": "death",
+     "runs": 62,
+     "wkts": 2,
+     "balls": 30,
+     "rpo": 12.4
+    }
+   ]
+  },
+  {
+   "team": "Melbourne Renegades",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 35,
+     "wkts": 4,
+     "balls": 36,
+     "rpo": 5.83
+    },
+    {
+     "phase": "middle",
+     "runs": 86,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 9.56
+    },
+    {
+     "phase": "death",
+     "runs": 33,
+     "wkts": 3,
+     "balls": 30,
+     "rpo": 6.6
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

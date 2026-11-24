@@ -1,0 +1,260 @@
+{
+ "id": 1502166,
+ "date": "2025-09-18",
+ "comp": "t20i_m",
+ "compLabel": "Men's T20I",
+ "teams": [
+  "Namibia",
+  "Zimbabwe"
+ ],
+ "event": "Namibia tour of Zimbabwe",
+ "matchNo": "3",
+ "result": "Namibia won by 28 runs",
+ "venue": "Queens Sports Club, Bulawayo",
+ "season": "2025/26",
+ "format": "T20",
+ "city": "Bulawayo",
+ "toss": "Namibia won the toss and chose to bat",
+ "pom": "JN Frylinck",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1502166.html",
+ "innings": [
+  {
+   "team": "Namibia",
+   "runs": 204,
+   "wkts": 7,
+   "overs": "20.0",
+   "extras": 13,
+   "bat": [
+    {
+     "name": "JN Frylinck",
+     "runs": 77,
+     "balls": 31,
+     "4s": 8,
+     "6s": 6,
+     "out": "caught"
+    },
+    {
+     "name": "R Trumpelmann",
+     "runs": 46,
+     "balls": 24,
+     "4s": 3,
+     "6s": 4,
+     "out": "bowled"
+    },
+    {
+     "name": "A Busing-Volschenk",
+     "runs": 20,
+     "balls": 11,
+     "4s": 0,
+     "6s": 2,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Sikandar Raza",
+     "overs": "4.0",
+     "runs": 25,
+     "wkts": 3
+    },
+    {
+     "name": "WP Masakadza",
+     "overs": "3.0",
+     "runs": 28,
+     "wkts": 1
+    },
+    {
+     "name": "Tinotenda Maposa",
+     "overs": "4.0",
+     "runs": 39,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Zimbabwe",
+   "runs": 176,
+   "wkts": 10,
+   "overs": "19.5",
+   "extras": 5,
+   "bat": [
+    {
+     "name": "SC Williams",
+     "runs": 77,
+     "balls": 45,
+     "4s": 10,
+     "6s": 2,
+     "out": "lbw"
+    },
+    {
+     "name": "Ryan Burl",
+     "runs": 32,
+     "balls": 24,
+     "4s": 3,
+     "6s": 1,
+     "out": "caught and bowled"
+    },
+    {
+     "name": "T Musekiwa",
+     "runs": 13,
+     "balls": 11,
+     "4s": 1,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "JJ Smit",
+     "overs": "4.0",
+     "runs": 29,
+     "wkts": 4
+    },
+    {
+     "name": "MG Erasmus",
+     "overs": "4.0",
+     "runs": 39,
+     "wkts": 2
+    },
+    {
+     "name": "R Trumpelmann",
+     "overs": "4.0",
+     "runs": 39,
+     "wkts": 2
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Namibia",
+   "runs": [
+    16,
+    35,
+    44,
+    70,
+    74,
+    85,
+    88,
+    93,
+    104,
+    109,
+    115,
+    118,
+    123,
+    134,
+    144,
+    154,
+    161,
+    172,
+    195,
+    204
+   ],
+   "wkts": [
+    5,
+    9,
+    9,
+    10,
+    13,
+    15,
+    20
+   ]
+  },
+  {
+   "team": "Zimbabwe",
+   "runs": [
+    13,
+    19,
+    30,
+    36,
+    42,
+    44,
+    53,
+    59,
+    69,
+    74,
+    82,
+    94,
+    105,
+    112,
+    122,
+    135,
+    151,
+    162,
+    169,
+    176
+   ],
+   "wkts": [
+    1,
+    2,
+    4,
+    6,
+    14,
+    17,
+    18,
+    18,
+    19,
+    20
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Namibia",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 85,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 14.17
+    },
+    {
+     "phase": "middle",
+     "runs": 59,
+     "wkts": 5,
+     "balls": 54,
+     "rpo": 6.56
+    },
+    {
+     "phase": "death",
+     "runs": 60,
+     "wkts": 1,
+     "balls": 30,
+     "rpo": 12.0
+    }
+   ]
+  },
+  {
+   "team": "Zimbabwe",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 44,
+     "wkts": 4,
+     "balls": 36,
+     "rpo": 7.33
+    },
+    {
+     "phase": "middle",
+     "runs": 78,
+     "wkts": 1,
+     "balls": 54,
+     "rpo": 8.67
+    },
+    {
+     "phase": "death",
+     "runs": 54,
+     "wkts": 5,
+     "balls": 29,
+     "rpo": 11.17
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

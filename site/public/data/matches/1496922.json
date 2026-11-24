@@ -1,0 +1,251 @@
+{
+ "id": 1496922,
+ "date": "2025-09-11",
+ "comp": "t20i_m",
+ "compLabel": "Men's T20I",
+ "teams": [
+  "Hong Kong",
+  "Bangladesh"
+ ],
+ "event": "Men's T20 Asia Cup",
+ "matchNo": "3",
+ "result": "Bangladesh won by 7 wickets",
+ "venue": "Zayed Stadium, Abu Dhabi",
+ "season": "2025",
+ "format": "T20",
+ "city": "Abu Dhabi",
+ "toss": "Bangladesh won the toss and chose to field",
+ "pom": "Liton Das",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1496922.html",
+ "innings": [
+  {
+   "team": "Hong Kong",
+   "runs": 143,
+   "wkts": 7,
+   "overs": "20.0",
+   "extras": 14,
+   "bat": [
+    {
+     "name": "Nizakat Khan",
+     "runs": 42,
+     "balls": 40,
+     "4s": 2,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Zeeshan Ali",
+     "runs": 30,
+     "balls": 34,
+     "4s": 3,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Yasim Murtaza",
+     "runs": 28,
+     "balls": 19,
+     "4s": 2,
+     "6s": 2,
+     "out": "run out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Tanzim Hasan Sakib",
+     "overs": "4.0",
+     "runs": 21,
+     "wkts": 2
+    },
+    {
+     "name": "Rishad Hossain",
+     "overs": "4.0",
+     "runs": 31,
+     "wkts": 2
+    },
+    {
+     "name": "Taskin Ahmed",
+     "overs": "4.0",
+     "runs": 38,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "Bangladesh",
+   "runs": 144,
+   "wkts": 3,
+   "overs": "17.4",
+   "extras": 17,
+   "bat": [
+    {
+     "name": "Liton Das",
+     "runs": 59,
+     "balls": 39,
+     "4s": 6,
+     "6s": 1,
+     "out": "bowled"
+    },
+    {
+     "name": "Towhid Hridoy",
+     "runs": 35,
+     "balls": 36,
+     "4s": 1,
+     "6s": 0,
+     "out": "not out"
+    },
+    {
+     "name": "Parvez Hossain Emon",
+     "runs": 19,
+     "balls": 14,
+     "4s": 2,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Ateeq Iqbal",
+     "overs": "3.4",
+     "runs": 14,
+     "wkts": 2
+    },
+    {
+     "name": "A Shukla",
+     "overs": "3.0",
+     "runs": 32,
+     "wkts": 1
+    },
+    {
+     "name": "KD Shah",
+     "overs": "1.0",
+     "runs": 11,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Hong Kong",
+   "runs": [
+    2,
+    13,
+    16,
+    24,
+    31,
+    34,
+    37,
+    45,
+    58,
+    64,
+    71,
+    71,
+    78,
+    89,
+    101,
+    107,
+    117,
+    125,
+    134,
+    143
+   ],
+   "wkts": [
+    2,
+    5,
+    12,
+    18,
+    19,
+    19,
+    20
+   ]
+  },
+  {
+   "team": "Bangladesh",
+   "runs": [
+    9,
+    13,
+    24,
+    32,
+    46,
+    51,
+    62,
+    66,
+    70,
+    74,
+    82,
+    89,
+    100,
+    112,
+    122,
+    138,
+    142,
+    144
+   ],
+   "wkts": [
+    3,
+    6,
+    18
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Hong Kong",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 34,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 5.67
+    },
+    {
+     "phase": "middle",
+     "runs": 67,
+     "wkts": 1,
+     "balls": 54,
+     "rpo": 7.44
+    },
+    {
+     "phase": "death",
+     "runs": 42,
+     "wkts": 4,
+     "balls": 30,
+     "rpo": 8.4
+    }
+   ]
+  },
+  {
+   "team": "Bangladesh",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 51,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 8.5
+    },
+    {
+     "phase": "middle",
+     "runs": 71,
+     "wkts": 0,
+     "balls": 54,
+     "rpo": 7.89
+    },
+    {
+     "phase": "death",
+     "runs": 22,
+     "wkts": 1,
+     "balls": 16,
+     "rpo": 8.25
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

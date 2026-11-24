@@ -1,0 +1,317 @@
+{
+ "id": 1490432,
+ "date": "2025-10-19",
+ "comp": "odi_w",
+ "compLabel": "Women's ODI",
+ "teams": [
+  "England",
+  "India"
+ ],
+ "event": "ICC Women's World Cup",
+ "matchNo": "20",
+ "result": "England won by 4 runs",
+ "venue": "Holkar Cricket Stadium, Indore",
+ "season": "2025/26",
+ "format": "ODI",
+ "city": "Indore",
+ "toss": "England won the toss and chose to bat",
+ "pom": "HC Knight",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1490432.html",
+ "innings": [
+  {
+   "team": "England",
+   "runs": 288,
+   "wkts": 8,
+   "overs": "50.0",
+   "extras": 13,
+   "bat": [
+    {
+     "name": "HC Knight",
+     "runs": 109,
+     "balls": 91,
+     "4s": 15,
+     "6s": 1,
+     "out": "run out"
+    },
+    {
+     "name": "AE Jones",
+     "runs": 56,
+     "balls": 68,
+     "4s": 8,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Nat Sciver-Brunt",
+     "runs": 38,
+     "balls": 49,
+     "4s": 4,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Deepti Sharma",
+     "overs": "10.0",
+     "runs": 51,
+     "wkts": 4
+    },
+    {
+     "name": "N Sree Charani",
+     "overs": "10.0",
+     "runs": 68,
+     "wkts": 2
+    },
+    {
+     "name": "Amanjot Kaur",
+     "overs": "4.0",
+     "runs": 26,
+     "wkts": 0
+    }
+   ]
+  },
+  {
+   "team": "India",
+   "runs": 284,
+   "wkts": 6,
+   "overs": "50.0",
+   "extras": 10,
+   "bat": [
+    {
+     "name": "Smriti Mandhana",
+     "runs": 88,
+     "balls": 94,
+     "4s": 8,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Harmanpreet Kaur",
+     "runs": 70,
+     "balls": 70,
+     "4s": 10,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Deepti Sharma",
+     "runs": 50,
+     "balls": 57,
+     "4s": 5,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Nat Sciver-Brunt",
+     "overs": "8.0",
+     "runs": 47,
+     "wkts": 2
+    },
+    {
+     "name": "Linsey Smith",
+     "overs": "10.0",
+     "runs": 40,
+     "wkts": 1
+    },
+    {
+     "name": "Lauren Bell",
+     "overs": "9.0",
+     "runs": 52,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "England",
+   "runs": [
+    6,
+    11,
+    13,
+    21,
+    24,
+    31,
+    35,
+    37,
+    41,
+    44,
+    50,
+    52,
+    62,
+    66,
+    69,
+    73,
+    79,
+    84,
+    90,
+    92,
+    98,
+    104,
+    110,
+    113,
+    120,
+    126,
+    128,
+    133,
+    136,
+    137,
+    145,
+    156,
+    165,
+    170,
+    180,
+    187,
+    194,
+    208,
+    211,
+    214,
+    218,
+    226,
+    234,
+    246,
+    252,
+    255,
+    260,
+    269,
+    277,
+    288
+   ],
+   "wkts": [
+    16,
+    22,
+    39,
+    45,
+    46,
+    47,
+    49,
+    50
+   ]
+  },
+  {
+   "team": "India",
+   "runs": [
+    4,
+    6,
+    13,
+    16,
+    17,
+    18,
+    27,
+    29,
+    34,
+    42,
+    48,
+    52,
+    59,
+    70,
+    75,
+    80,
+    86,
+    93,
+    99,
+    104,
+    109,
+    114,
+    120,
+    123,
+    125,
+    131,
+    140,
+    149,
+    158,
+    163,
+    170,
+    177,
+    180,
+    186,
+    193,
+    200,
+    206,
+    218,
+    223,
+    227,
+    233,
+    235,
+    241,
+    247,
+    253,
+    257,
+    262,
+    266,
+    275,
+    284
+   ],
+   "wkts": [
+    3,
+    10,
+    31,
+    42,
+    46,
+    47
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "England",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 44,
+     "wkts": 0,
+     "balls": 60,
+     "rpo": 4.4
+    },
+    {
+     "phase": "middle",
+     "runs": 170,
+     "wkts": 3,
+     "balls": 180,
+     "rpo": 5.67
+    },
+    {
+     "phase": "death",
+     "runs": 74,
+     "wkts": 5,
+     "balls": 60,
+     "rpo": 7.4
+    }
+   ]
+  },
+  {
+   "team": "India",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 42,
+     "wkts": 2,
+     "balls": 60,
+     "rpo": 4.2
+    },
+    {
+     "phase": "middle",
+     "runs": 185,
+     "wkts": 1,
+     "balls": 180,
+     "rpo": 6.17
+    },
+    {
+     "phase": "death",
+     "runs": 57,
+     "wkts": 3,
+     "balls": 60,
+     "rpo": 5.7
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

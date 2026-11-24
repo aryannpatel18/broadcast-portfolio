@@ -1,0 +1,246 @@
+{
+ "id": 1521240,
+ "date": "2026-07-28",
+ "comp": "hundred_m",
+ "compLabel": "The Hundred (men)",
+ "teams": [
+  "Manchester Super Giants",
+  "Sunrisers Leeds"
+ ],
+ "event": "The Hundred Men's Competition",
+ "matchNo": "10",
+ "result": "Sunrisers Leeds won by 8 wickets",
+ "venue": "Headingley",
+ "season": "2026",
+ "format": "100",
+ "city": "Leeds",
+ "toss": "Sunrisers Leeds won the toss and chose to field",
+ "pom": "Mitchell Marsh",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1521240.html",
+ "innings": [
+  {
+   "team": "Manchester Super Giants",
+   "runs": 181,
+   "wkts": 3,
+   "overs": "20.0",
+   "extras": 5,
+   "bat": [
+    {
+     "name": "Jos Buttler",
+     "runs": 63,
+     "balls": 33,
+     "4s": 5,
+     "6s": 4,
+     "out": "not out"
+    },
+    {
+     "name": "Heinrich Klaasen",
+     "runs": 53,
+     "balls": 27,
+     "4s": 5,
+     "6s": 3,
+     "out": "caught"
+    },
+    {
+     "name": "Aiden Markram",
+     "runs": 32,
+     "balls": 23,
+     "4s": 4,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Nathan Ellis",
+     "overs": "4.0",
+     "runs": 32,
+     "wkts": 2
+    },
+    {
+     "name": "BA Carse",
+     "overs": "4.0",
+     "runs": 47,
+     "wkts": 1
+    },
+    {
+     "name": "DW Lawrence",
+     "overs": "1.0",
+     "runs": 4,
+     "wkts": 0
+    }
+   ]
+  },
+  {
+   "team": "Sunrisers Leeds",
+   "runs": 186,
+   "wkts": 2,
+   "overs": "17.3",
+   "extras": 12,
+   "bat": [
+    {
+     "name": "Mitchell Marsh",
+     "runs": 63,
+     "balls": 26,
+     "4s": 6,
+     "6s": 5,
+     "out": "bowled"
+    },
+    {
+     "name": "Z Crawley",
+     "runs": 56,
+     "balls": 34,
+     "4s": 5,
+     "6s": 3,
+     "out": "not out"
+    },
+    {
+     "name": "Harry Brook",
+     "runs": 42,
+     "balls": 17,
+     "4s": 0,
+     "6s": 6,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "S Baker",
+     "overs": "4.0",
+     "runs": 30,
+     "wkts": 1
+    },
+    {
+     "name": "JC Tongue",
+     "overs": "3.0",
+     "runs": 40,
+     "wkts": 1
+    },
+    {
+     "name": "AAP Atkinson",
+     "overs": "4.0",
+     "runs": 29,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Manchester Super Giants",
+   "runs": [
+    6,
+    17,
+    21,
+    29,
+    41,
+    45,
+    50,
+    54,
+    65,
+    74,
+    78,
+    86,
+    90,
+    97,
+    110,
+    131,
+    148,
+    155,
+    167,
+    181
+   ],
+   "wkts": [
+    5,
+    11,
+    20
+   ]
+  },
+  {
+   "team": "Sunrisers Leeds",
+   "runs": [
+    5,
+    11,
+    18,
+    26,
+    34,
+    46,
+    55,
+    67,
+    89,
+    103,
+    116,
+    120,
+    131,
+    150,
+    166,
+    170,
+    178,
+    186
+   ],
+   "wkts": [
+    4,
+    12
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Manchester Super Giants",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 41,
+     "wkts": 1,
+     "balls": 25,
+     "rpo": 9.84
+    },
+    {
+     "phase": "middle",
+     "runs": 69,
+     "wkts": 1,
+     "balls": 50,
+     "rpo": 8.28
+    },
+    {
+     "phase": "death",
+     "runs": 71,
+     "wkts": 1,
+     "balls": 25,
+     "rpo": 17.04
+    }
+   ]
+  },
+  {
+   "team": "Sunrisers Leeds",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 34,
+     "wkts": 1,
+     "balls": 25,
+     "rpo": 8.16
+    },
+    {
+     "phase": "middle",
+     "runs": 132,
+     "wkts": 1,
+     "balls": 50,
+     "rpo": 15.84
+    },
+    {
+     "phase": "death",
+     "runs": 20,
+     "wkts": 0,
+     "balls": 13,
+     "rpo": 9.23
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

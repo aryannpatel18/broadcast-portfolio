@@ -1,0 +1,249 @@
+{
+ "id": 1521211,
+ "date": "2026-08-01",
+ "comp": "hundred_w",
+ "compLabel": "The Hundred (women)",
+ "teams": [
+  "Welsh Fire",
+  "Birmingham Phoenix"
+ ],
+ "event": "The Hundred Women's Competition",
+ "matchNo": "15",
+ "result": "Birmingham Phoenix won by 7 wickets",
+ "venue": "Edgbaston",
+ "season": "2026",
+ "format": "100",
+ "city": "Birmingham",
+ "toss": "Birmingham Phoenix won the toss and chose to field",
+ "pom": "Ellyse Perry",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1521211.html",
+ "innings": [
+  {
+   "team": "Welsh Fire",
+   "runs": 144,
+   "wkts": 3,
+   "overs": "20.0",
+   "extras": 3,
+   "bat": [
+    {
+     "name": "Georgia Voll",
+     "runs": 78,
+     "balls": 55,
+     "4s": 9,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "Sophie Devine",
+     "runs": 35,
+     "balls": 19,
+     "4s": 2,
+     "6s": 3,
+     "out": "not out"
+    },
+    {
+     "name": "EM McCaughan",
+     "runs": 19,
+     "balls": 16,
+     "4s": 3,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Alice Capsey",
+     "overs": "3.0",
+     "runs": 24,
+     "wkts": 2
+    },
+    {
+     "name": "Linsey Smith",
+     "overs": "4.0",
+     "runs": 38,
+     "wkts": 1
+    },
+    {
+     "name": "Fatima Sana",
+     "overs": "2.0",
+     "runs": 9,
+     "wkts": 0
+    }
+   ]
+  },
+  {
+   "team": "Birmingham Phoenix",
+   "runs": 145,
+   "wkts": 3,
+   "overs": "19.4",
+   "extras": 6,
+   "bat": [
+    {
+     "name": "Ellyse Perry",
+     "runs": 68,
+     "balls": 46,
+     "4s": 9,
+     "6s": 1,
+     "out": "not out"
+    },
+    {
+     "name": "Alice Capsey",
+     "runs": 51,
+     "balls": 29,
+     "4s": 7,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "TT Beaumont",
+     "runs": 14,
+     "balls": 12,
+     "4s": 1,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Georgia Voll",
+     "overs": "2.0",
+     "runs": 9,
+     "wkts": 1
+    },
+    {
+     "name": "G Potts",
+     "overs": "3.0",
+     "runs": 18,
+     "wkts": 1
+    },
+    {
+     "name": "Georgia Wareham",
+     "overs": "4.0",
+     "runs": 30,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Welsh Fire",
+   "runs": [
+    6,
+    16,
+    19,
+    22,
+    25,
+    37,
+    51,
+    57,
+    63,
+    66,
+    78,
+    85,
+    96,
+    103,
+    106,
+    108,
+    116,
+    123,
+    134,
+    144
+   ],
+   "wkts": [
+    9,
+    13,
+    19
+   ]
+  },
+  {
+   "team": "Birmingham Phoenix",
+   "runs": [
+    2,
+    10,
+    18,
+    25,
+    33,
+    36,
+    45,
+    48,
+    56,
+    71,
+    75,
+    88,
+    96,
+    105,
+    109,
+    120,
+    121,
+    125,
+    133,
+    145
+   ],
+   "wkts": [
+    1,
+    6,
+    17
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Welsh Fire",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 25,
+     "wkts": 0,
+     "balls": 25,
+     "rpo": 6.0
+    },
+    {
+     "phase": "middle",
+     "runs": 81,
+     "wkts": 2,
+     "balls": 50,
+     "rpo": 9.72
+    },
+    {
+     "phase": "death",
+     "runs": 38,
+     "wkts": 1,
+     "balls": 25,
+     "rpo": 9.12
+    }
+   ]
+  },
+  {
+   "team": "Birmingham Phoenix",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 33,
+     "wkts": 1,
+     "balls": 25,
+     "rpo": 7.92
+    },
+    {
+     "phase": "middle",
+     "runs": 76,
+     "wkts": 1,
+     "balls": 50,
+     "rpo": 9.12
+    },
+    {
+     "phase": "death",
+     "runs": 36,
+     "wkts": 1,
+     "balls": 24,
+     "rpo": 9.0
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

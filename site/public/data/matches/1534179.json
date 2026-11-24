@@ -1,0 +1,258 @@
+{
+ "id": 1534179,
+ "date": "2026-08-07",
+ "comp": "cpl",
+ "compLabel": "CPL",
+ "teams": [
+  "Jamaica Kingsmen",
+  "Antigua and Barbuda Falcons"
+ ],
+ "event": "Caribbean Premier League",
+ "matchNo": "1",
+ "result": "Antigua and Barbuda Falcons won by 2 wickets",
+ "venue": "Arnos Vale Ground, Kingstown",
+ "season": "2026",
+ "format": "T20",
+ "city": "Kingstown",
+ "toss": "Antigua and Barbuda Falcons won the toss and chose to field",
+ "pom": "AS Joseph",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1534179.html",
+ "innings": [
+  {
+   "team": "Jamaica Kingsmen",
+   "runs": 167,
+   "wkts": 7,
+   "overs": "20.0",
+   "extras": 22,
+   "bat": [
+    {
+     "name": "Rovman Powell",
+     "runs": 47,
+     "balls": 37,
+     "4s": 2,
+     "6s": 3,
+     "out": "caught"
+    },
+    {
+     "name": "RR Hendricks",
+     "runs": 42,
+     "balls": 25,
+     "4s": 3,
+     "6s": 4,
+     "out": "bowled"
+    },
+    {
+     "name": "KMA Paul",
+     "runs": 16,
+     "balls": 6,
+     "4s": 2,
+     "6s": 1,
+     "out": "run out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "AS Joseph",
+     "overs": "4.0",
+     "runs": 34,
+     "wkts": 3
+    },
+    {
+     "name": "Usama Mir",
+     "overs": "4.0",
+     "runs": 17,
+     "wkts": 1
+    },
+    {
+     "name": "JNT Seales",
+     "overs": "4.0",
+     "runs": 19,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Antigua and Barbuda Falcons",
+   "runs": 168,
+   "wkts": 8,
+   "overs": "20.0",
+   "extras": 10,
+   "bat": [
+    {
+     "name": "Tajinder Singh",
+     "runs": 62,
+     "balls": 37,
+     "4s": 7,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "TB Robinson",
+     "runs": 40,
+     "balls": 30,
+     "4s": 2,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "RRS Cornwall",
+     "runs": 24,
+     "balls": 21,
+     "4s": 2,
+     "6s": 2,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "KMA Paul",
+     "overs": "4.0",
+     "runs": 29,
+     "wkts": 3
+    },
+    {
+     "name": "Andre Russell",
+     "overs": "4.0",
+     "runs": 34,
+     "wkts": 2
+    },
+    {
+     "name": "Hunain Shah",
+     "overs": "4.0",
+     "runs": 38,
+     "wkts": 2
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Jamaica Kingsmen",
+   "runs": [
+    10,
+    15,
+    17,
+    23,
+    26,
+    54,
+    56,
+    62,
+    66,
+    72,
+    86,
+    91,
+    95,
+    104,
+    110,
+    113,
+    125,
+    141,
+    157,
+    167
+   ],
+   "wkts": [
+    5,
+    7,
+    8,
+    14,
+    17,
+    19,
+    20
+   ]
+  },
+  {
+   "team": "Antigua and Barbuda Falcons",
+   "runs": [
+    6,
+    13,
+    19,
+    28,
+    36,
+    46,
+    54,
+    65,
+    72,
+    80,
+    85,
+    98,
+    107,
+    116,
+    125,
+    129,
+    148,
+    154,
+    162,
+    168
+   ],
+   "wkts": [
+    3,
+    7,
+    15,
+    16,
+    18,
+    19,
+    20,
+    20
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Jamaica Kingsmen",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 54,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 9.0
+    },
+    {
+     "phase": "middle",
+     "runs": 56,
+     "wkts": 3,
+     "balls": 54,
+     "rpo": 6.22
+    },
+    {
+     "phase": "death",
+     "runs": 57,
+     "wkts": 3,
+     "balls": 30,
+     "rpo": 11.4
+    }
+   ]
+  },
+  {
+   "team": "Antigua and Barbuda Falcons",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 46,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 7.67
+    },
+    {
+     "phase": "middle",
+     "runs": 79,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 8.78
+    },
+    {
+     "phase": "death",
+     "runs": 43,
+     "wkts": 5,
+     "balls": 30,
+     "rpo": 8.6
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

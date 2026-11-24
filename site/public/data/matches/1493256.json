@@ -1,0 +1,257 @@
+{
+ "id": 1493256,
+ "date": "2026-01-01",
+ "comp": "bbl",
+ "compLabel": "BBL",
+ "teams": [
+  "Perth Scorchers",
+  "Hobart Hurricanes"
+ ],
+ "event": "Big Bash League",
+ "matchNo": "19",
+ "result": "Perth Scorchers won by 40 runs",
+ "venue": "Bellerive Oval, Hobart",
+ "season": "2025/26",
+ "format": "T20",
+ "city": "Hobart",
+ "toss": "Hobart Hurricanes won the toss and chose to field",
+ "pom": "Mitchell Marsh",
+ "hub": "bbl",
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1493256.html",
+ "innings": [
+  {
+   "team": "Perth Scorchers",
+   "runs": 229,
+   "wkts": 3,
+   "overs": "20.0",
+   "extras": 12,
+   "bat": [
+    {
+     "name": "Mitchell Marsh",
+     "runs": 102,
+     "balls": 58,
+     "4s": 11,
+     "6s": 5,
+     "out": "caught"
+    },
+    {
+     "name": "AM Hardie",
+     "runs": 94,
+     "balls": 43,
+     "4s": 9,
+     "6s": 5,
+     "out": "not out"
+    },
+    {
+     "name": "Finn Allen",
+     "runs": 16,
+     "balls": 10,
+     "4s": 3,
+     "6s": 0,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Nathan Ellis",
+     "overs": "4.0",
+     "runs": 44,
+     "wkts": 2
+    },
+    {
+     "name": "Mitchell Owen",
+     "overs": "2.0",
+     "runs": 26,
+     "wkts": 1
+    },
+    {
+     "name": "Rehan Ahmed",
+     "overs": "2.0",
+     "runs": 16,
+     "wkts": 0
+    }
+   ]
+  },
+  {
+   "team": "Hobart Hurricanes",
+   "runs": 189,
+   "wkts": 9,
+   "overs": "20.0",
+   "extras": 11,
+   "bat": [
+    {
+     "name": "Nikhil Chaudhary",
+     "runs": 31,
+     "balls": 15,
+     "4s": 5,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Matthew Wade",
+     "runs": 29,
+     "balls": 14,
+     "4s": 2,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "TP Ward",
+     "runs": 27,
+     "balls": 17,
+     "4s": 4,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "AC Agar",
+     "overs": "4.0",
+     "runs": 38,
+     "wkts": 3
+    },
+    {
+     "name": "AM Hardie",
+     "overs": "3.0",
+     "runs": 27,
+     "wkts": 2
+    },
+    {
+     "name": "JS Paris",
+     "overs": "3.0",
+     "runs": 36,
+     "wkts": 2
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Perth Scorchers",
+   "runs": [
+    10,
+    22,
+    28,
+    46,
+    53,
+    57,
+    61,
+    68,
+    71,
+    80,
+    92,
+    118,
+    130,
+    152,
+    169,
+    181,
+    195,
+    203,
+    217,
+    229
+   ],
+   "wkts": [
+    3,
+    6,
+    20
+   ]
+  },
+  {
+   "team": "Hobart Hurricanes",
+   "runs": [
+    9,
+    14,
+    26,
+    36,
+    38,
+    43,
+    61,
+    66,
+    76,
+    88,
+    107,
+    126,
+    131,
+    142,
+    149,
+    155,
+    160,
+    172,
+    182,
+    189
+   ],
+   "wkts": [
+    2,
+    5,
+    8,
+    9,
+    13,
+    14,
+    16,
+    18,
+    20
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Perth Scorchers",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 57,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 9.5
+    },
+    {
+     "phase": "middle",
+     "runs": 112,
+     "wkts": 0,
+     "balls": 54,
+     "rpo": 12.44
+    },
+    {
+     "phase": "death",
+     "runs": 60,
+     "wkts": 1,
+     "balls": 30,
+     "rpo": 12.0
+    }
+   ]
+  },
+  {
+   "team": "Hobart Hurricanes",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 43,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 7.17
+    },
+    {
+     "phase": "middle",
+     "runs": 106,
+     "wkts": 4,
+     "balls": 54,
+     "rpo": 11.78
+    },
+    {
+     "phase": "death",
+     "runs": 40,
+     "wkts": 3,
+     "balls": 30,
+     "rpo": 8.0
+    }
+   ]
+  }
+ ],
+ "facts": [
+  "Perth Scorchers's 229 is the highest total at Bellerive Oval, Hobart in BBL matches in the data (since 2011, 67 earlier matches; previous best 212)."
+ ],
+ "win": null,
+ "_display": true
+}

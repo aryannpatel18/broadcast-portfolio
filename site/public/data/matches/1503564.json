@@ -1,0 +1,317 @@
+{
+ "id": 1503564,
+ "date": "2025-10-02",
+ "comp": "odi_w",
+ "compLabel": "Women's ODI",
+ "teams": [
+  "United Arab Emirates",
+  "Zimbabwe"
+ ],
+ "event": "United Arab Emirates Women tour of Zimbabwe",
+ "matchNo": "4",
+ "result": "United Arab Emirates won by 45 runs",
+ "venue": "Queens Sports Club, Bulawayo",
+ "season": "2025/26",
+ "format": "ODI",
+ "city": "Bulawayo",
+ "toss": "Zimbabwe won the toss and chose to field",
+ "pom": "ER Oza",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1503564.html",
+ "innings": [
+  {
+   "team": "United Arab Emirates",
+   "runs": 274,
+   "wkts": 7,
+   "overs": "50.0",
+   "extras": 42,
+   "bat": [
+    {
+     "name": "ER Oza",
+     "runs": 82,
+     "balls": 95,
+     "4s": 9,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Theertha Satish",
+     "runs": 66,
+     "balls": 99,
+     "4s": 6,
+     "6s": 0,
+     "out": "bowled"
+    },
+    {
+     "name": "Rinitha Rajith",
+     "runs": 26,
+     "balls": 46,
+     "4s": 1,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "L Tshuma",
+     "overs": "8.0",
+     "runs": 42,
+     "wkts": 2
+    },
+    {
+     "name": "J Nkomo",
+     "overs": "5.0",
+     "runs": 28,
+     "wkts": 1
+    },
+    {
+     "name": "L Phiri",
+     "overs": "8.0",
+     "runs": 42,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Zimbabwe",
+   "runs": 229,
+   "wkts": 7,
+   "overs": "50.0",
+   "extras": 9,
+   "bat": [
+    {
+     "name": "J Nkomo",
+     "runs": 76,
+     "balls": 98,
+     "4s": 3,
+     "6s": 0,
+     "out": "bowled"
+    },
+    {
+     "name": "L Phiri",
+     "runs": 48,
+     "balls": 60,
+     "4s": 2,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "L Tshuma",
+     "runs": 32,
+     "balls": 34,
+     "4s": 6,
+     "6s": 0,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "S Kotte",
+     "overs": "10.0",
+     "runs": 35,
+     "wkts": 2
+    },
+    {
+     "name": "S Dharnidharka",
+     "overs": "10.0",
+     "runs": 47,
+     "wkts": 2
+    },
+    {
+     "name": "ER Oza",
+     "overs": "10.0",
+     "runs": 56,
+     "wkts": 2
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "United Arab Emirates",
+   "runs": [
+    4,
+    12,
+    14,
+    20,
+    23,
+    29,
+    39,
+    41,
+    47,
+    56,
+    62,
+    64,
+    67,
+    77,
+    83,
+    83,
+    85,
+    89,
+    97,
+    99,
+    105,
+    107,
+    110,
+    117,
+    124,
+    132,
+    142,
+    145,
+    154,
+    165,
+    169,
+    172,
+    174,
+    179,
+    186,
+    190,
+    195,
+    201,
+    206,
+    213,
+    220,
+    227,
+    234,
+    237,
+    241,
+    247,
+    250,
+    258,
+    269,
+    274
+   ],
+   "wkts": [
+    31,
+    36,
+    42,
+    45,
+    47,
+    48,
+    50
+   ]
+  },
+  {
+   "team": "Zimbabwe",
+   "runs": [
+    2,
+    6,
+    9,
+    10,
+    12,
+    17,
+    22,
+    31,
+    36,
+    38,
+    40,
+    46,
+    54,
+    54,
+    58,
+    60,
+    63,
+    70,
+    73,
+    75,
+    79,
+    84,
+    86,
+    91,
+    94,
+    99,
+    104,
+    105,
+    110,
+    112,
+    116,
+    123,
+    124,
+    127,
+    133,
+    139,
+    149,
+    156,
+    162,
+    167,
+    178,
+    186,
+    191,
+    196,
+    202,
+    207,
+    210,
+    218,
+    224,
+    229
+   ],
+   "wkts": [
+    1,
+    14,
+    23,
+    24,
+    44,
+    45,
+    46
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "United Arab Emirates",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 56,
+     "wkts": 0,
+     "balls": 60,
+     "rpo": 5.6
+    },
+    {
+     "phase": "middle",
+     "runs": 157,
+     "wkts": 2,
+     "balls": 180,
+     "rpo": 5.23
+    },
+    {
+     "phase": "death",
+     "runs": 61,
+     "wkts": 5,
+     "balls": 60,
+     "rpo": 6.1
+    }
+   ]
+  },
+  {
+   "team": "Zimbabwe",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 38,
+     "wkts": 1,
+     "balls": 60,
+     "rpo": 3.8
+    },
+    {
+     "phase": "middle",
+     "runs": 129,
+     "wkts": 3,
+     "balls": 180,
+     "rpo": 4.3
+    },
+    {
+     "phase": "death",
+     "runs": 62,
+     "wkts": 3,
+     "balls": 60,
+     "rpo": 6.2
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

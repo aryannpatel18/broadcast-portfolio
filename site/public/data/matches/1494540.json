@@ -1,0 +1,250 @@
+{
+ "id": 1494540,
+ "date": "2025-11-19",
+ "comp": "wbbl",
+ "compLabel": "WBBL",
+ "teams": [
+  "Perth Scorchers",
+  "Sydney Thunder"
+ ],
+ "event": "Women's Big Bash League",
+ "matchNo": "15",
+ "result": "Sydney Thunder won by 9 wickets",
+ "venue": "Drummoyne Oval, Sydney",
+ "season": "2025/26",
+ "format": "T20",
+ "city": "Sydney",
+ "toss": "Sydney Thunder won the toss and chose to field",
+ "pom": "T Wilson",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1494540.html",
+ "innings": [
+  {
+   "team": "Perth Scorchers",
+   "runs": 150,
+   "wkts": 7,
+   "overs": "20.0",
+   "extras": 11,
+   "bat": [
+    {
+     "name": "KM Mack",
+     "runs": 79,
+     "balls": 57,
+     "4s": 9,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Beth Mooney",
+     "runs": 17,
+     "balls": 25,
+     "4s": 1,
+     "6s": 0,
+     "out": "bowled"
+    },
+    {
+     "name": "M Hinkley",
+     "runs": 15,
+     "balls": 18,
+     "4s": 1,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "SL Bates",
+     "overs": "4.0",
+     "runs": 18,
+     "wkts": 1
+    },
+    {
+     "name": "AC Jayangani",
+     "overs": "3.0",
+     "runs": 21,
+     "wkts": 1
+    },
+    {
+     "name": "T Peschel",
+     "overs": "4.0",
+     "runs": 22,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Sydney Thunder",
+   "runs": 154,
+   "wkts": 1,
+   "overs": "18.2",
+   "extras": 6,
+   "bat": [
+    {
+     "name": "T Wilson",
+     "runs": 55,
+     "balls": 44,
+     "4s": 6,
+     "6s": 0,
+     "out": "not out"
+    },
+    {
+     "name": "Phoebe Litchfield",
+     "runs": 50,
+     "balls": 35,
+     "4s": 5,
+     "6s": 1,
+     "out": "not out"
+    },
+    {
+     "name": "Georgia Voll",
+     "runs": 43,
+     "balls": 31,
+     "4s": 7,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "L Mills",
+     "overs": "3.0",
+     "runs": 19,
+     "wkts": 1
+    },
+    {
+     "name": "A King",
+     "overs": "2.0",
+     "runs": 19,
+     "wkts": 0
+    },
+    {
+     "name": "R Strange",
+     "overs": "2.2",
+     "runs": 20,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Perth Scorchers",
+   "runs": [
+    4,
+    9,
+    23,
+    26,
+    34,
+    41,
+    49,
+    58,
+    70,
+    76,
+    81,
+    94,
+    98,
+    100,
+    108,
+    114,
+    125,
+    131,
+    141,
+    150
+   ],
+   "wkts": [
+    11,
+    12,
+    12,
+    14,
+    18,
+    20,
+    20
+   ]
+  },
+  {
+   "team": "Sydney Thunder",
+   "runs": [
+    8,
+    18,
+    30,
+    36,
+    41,
+    55,
+    60,
+    68,
+    72,
+    80,
+    87,
+    93,
+    98,
+    103,
+    114,
+    122,
+    134,
+    144,
+    154
+   ],
+   "wkts": [
+    9
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Perth Scorchers",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 41,
+     "wkts": 0,
+     "balls": 36,
+     "rpo": 6.83
+    },
+    {
+     "phase": "middle",
+     "runs": 67,
+     "wkts": 4,
+     "balls": 54,
+     "rpo": 7.44
+    },
+    {
+     "phase": "death",
+     "runs": 42,
+     "wkts": 3,
+     "balls": 30,
+     "rpo": 8.4
+    }
+   ]
+  },
+  {
+   "team": "Sydney Thunder",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 55,
+     "wkts": 0,
+     "balls": 36,
+     "rpo": 9.17
+    },
+    {
+     "phase": "middle",
+     "runs": 59,
+     "wkts": 1,
+     "balls": 54,
+     "rpo": 6.56
+    },
+    {
+     "phase": "death",
+     "runs": 40,
+     "wkts": 0,
+     "balls": 20,
+     "rpo": 12.0
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

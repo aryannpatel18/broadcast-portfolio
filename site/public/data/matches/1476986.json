@@ -1,0 +1,321 @@
+{
+ "id": 1476986,
+ "date": "2025-05-11",
+ "comp": "odi_w",
+ "compLabel": "Women's ODI",
+ "teams": [
+  "India",
+  "Sri Lanka"
+ ],
+ "event": "Sri Lanka Women's ODI Tri-Series",
+ "matchNo": null,
+ "result": "India won by 97 runs",
+ "venue": "R Premadasa Stadium, Colombo",
+ "season": "2025",
+ "format": "ODI",
+ "city": "Colombo",
+ "toss": "India won the toss and chose to bat",
+ "pom": "Smriti Mandhana",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1476986.html",
+ "innings": [
+  {
+   "team": "India",
+   "runs": 342,
+   "wkts": 7,
+   "overs": "50.0",
+   "extras": 18,
+   "bat": [
+    {
+     "name": "Smriti Mandhana",
+     "runs": 116,
+     "balls": 101,
+     "4s": 15,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "Harleen Deol",
+     "runs": 47,
+     "balls": 56,
+     "4s": 4,
+     "6s": 0,
+     "out": "caught and bowled"
+    },
+    {
+     "name": "Jemimah Rodrigues",
+     "runs": 44,
+     "balls": 29,
+     "4s": 4,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "BMSM Kumari",
+     "overs": "10.0",
+     "runs": 59,
+     "wkts": 2
+    },
+    {
+     "name": "D Vihanga",
+     "overs": "10.0",
+     "runs": 69,
+     "wkts": 2
+    },
+    {
+     "name": "M Madara",
+     "overs": "10.0",
+     "runs": 74,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "Sri Lanka",
+   "runs": 245,
+   "wkts": 10,
+   "overs": "48.2",
+   "extras": 16,
+   "bat": [
+    {
+     "name": "AC Jayangani",
+     "runs": 51,
+     "balls": 66,
+     "4s": 6,
+     "6s": 1,
+     "out": "bowled"
+    },
+    {
+     "name": "Nilakshi de Silva",
+     "runs": 48,
+     "balls": 58,
+     "4s": 5,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "RMVD Gunaratne",
+     "runs": 36,
+     "balls": 41,
+     "4s": 5,
+     "6s": 0,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "S Rana",
+     "overs": "9.2",
+     "runs": 38,
+     "wkts": 4
+    },
+    {
+     "name": "Amanjot Kaur",
+     "overs": "8.0",
+     "runs": 54,
+     "wkts": 3
+    },
+    {
+     "name": "N Sree Charani",
+     "overs": "10.0",
+     "runs": 55,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "India",
+   "runs": [
+    1,
+    3,
+    7,
+    9,
+    14,
+    26,
+    31,
+    33,
+    39,
+    45,
+    49,
+    53,
+    64,
+    68,
+    70,
+    71,
+    75,
+    83,
+    85,
+    90,
+    96,
+    101,
+    107,
+    109,
+    120,
+    132,
+    135,
+    142,
+    150,
+    156,
+    173,
+    182,
+    193,
+    198,
+    204,
+    215,
+    221,
+    229,
+    240,
+    252,
+    262,
+    267,
+    276,
+    288,
+    296,
+    304,
+    311,
+    322,
+    327,
+    342
+   ],
+   "wkts": [
+    15,
+    33,
+    37,
+    42,
+    45,
+    46,
+    50
+   ]
+  },
+  {
+   "team": "Sri Lanka",
+   "runs": [
+    2,
+    3,
+    13,
+    17,
+    25,
+    33,
+    36,
+    45,
+    47,
+    49,
+    53,
+    58,
+    65,
+    68,
+    75,
+    78,
+    83,
+    94,
+    97,
+    100,
+    109,
+    113,
+    121,
+    121,
+    127,
+    131,
+    134,
+    141,
+    150,
+    153,
+    161,
+    164,
+    173,
+    178,
+    181,
+    183,
+    189,
+    192,
+    197,
+    204,
+    207,
+    219,
+    224,
+    228,
+    235,
+    242,
+    244,
+    245,
+    245
+   ],
+   "wkts": [
+    1,
+    14,
+    24,
+    33,
+    34,
+    35,
+    38,
+    47,
+    47,
+    49
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "India",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 45,
+     "wkts": 0,
+     "balls": 60,
+     "rpo": 4.5
+    },
+    {
+     "phase": "middle",
+     "runs": 207,
+     "wkts": 3,
+     "balls": 180,
+     "rpo": 6.9
+    },
+    {
+     "phase": "death",
+     "runs": 90,
+     "wkts": 4,
+     "balls": 60,
+     "rpo": 9.0
+    }
+   ]
+  },
+  {
+   "team": "Sri Lanka",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 49,
+     "wkts": 1,
+     "balls": 60,
+     "rpo": 4.9
+    },
+    {
+     "phase": "middle",
+     "runs": 155,
+     "wkts": 6,
+     "balls": 180,
+     "rpo": 5.17
+    },
+    {
+     "phase": "death",
+     "runs": 41,
+     "wkts": 3,
+     "balls": 50,
+     "rpo": 4.92
+    }
+   ]
+  }
+ ],
+ "facts": [
+  "India's 342 is the highest total at R Premadasa Stadium, Colombo in Women's ODI matches in the data (since 2016, 9 earlier matches; previous best 337)."
+ ],
+ "win": null,
+ "_display": true
+}

@@ -1,0 +1,255 @@
+{
+ "id": 1443086,
+ "date": "2025-01-11",
+ "comp": "bbl",
+ "compLabel": "BBL",
+ "teams": [
+  "Sydney Sixers",
+  "Perth Scorchers"
+ ],
+ "event": "Big Bash League",
+ "matchNo": "30",
+ "result": "Sydney Sixers won by 14 runs",
+ "venue": "SCG, Sydney",
+ "season": "2024/25",
+ "format": "T20",
+ "city": "Sydney",
+ "toss": "Perth Scorchers won the toss and chose to field",
+ "pom": "Steven Smith",
+ "hub": "bbl",
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1443086.html",
+ "innings": [
+  {
+   "team": "Sydney Sixers",
+   "runs": 220,
+   "wkts": 3,
+   "overs": "20.0",
+   "extras": 9,
+   "bat": [
+    {
+     "name": "Steven Smith",
+     "runs": 121,
+     "balls": 64,
+     "4s": 10,
+     "6s": 7,
+     "out": "not out"
+    },
+    {
+     "name": "MC Henriques",
+     "runs": 46,
+     "balls": 28,
+     "4s": 6,
+     "6s": 2,
+     "out": "lbw"
+    },
+    {
+     "name": "Ben Dwarshuis",
+     "runs": 23,
+     "balls": 7,
+     "4s": 1,
+     "6s": 3,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "AC Agar",
+     "overs": "4.0",
+     "runs": 27,
+     "wkts": 1
+    },
+    {
+     "name": "Cooper Connolly",
+     "overs": "3.0",
+     "runs": 27,
+     "wkts": 1
+    },
+    {
+     "name": "Jason Behrendorff",
+     "overs": "4.0",
+     "runs": 39,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Perth Scorchers",
+   "runs": 206,
+   "wkts": 7,
+   "overs": "20.0",
+   "extras": 10,
+   "bat": [
+    {
+     "name": "AJ Turner",
+     "runs": 66,
+     "balls": 32,
+     "4s": 6,
+     "6s": 2,
+     "out": "not out"
+    },
+    {
+     "name": "S Fanning",
+     "runs": 41,
+     "balls": 29,
+     "4s": 2,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "Cooper Connolly",
+     "runs": 33,
+     "balls": 23,
+     "4s": 3,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Sean Abbott",
+     "overs": "4.0",
+     "runs": 43,
+     "wkts": 4
+    },
+    {
+     "name": "MC Henriques",
+     "overs": "1.0",
+     "runs": 7,
+     "wkts": 1
+    },
+    {
+     "name": "Ben Dwarshuis",
+     "overs": "4.0",
+     "runs": 37,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Sydney Sixers",
+   "runs": [
+    10,
+    16,
+    18,
+    19,
+    24,
+    37,
+    48,
+    51,
+    68,
+    80,
+    84,
+    96,
+    120,
+    131,
+    142,
+    154,
+    162,
+    183,
+    198,
+    220
+   ],
+   "wkts": [
+    4,
+    8,
+    17
+   ]
+  },
+  {
+   "team": "Perth Scorchers",
+   "runs": [
+    6,
+    20,
+    32,
+    39,
+    44,
+    50,
+    62,
+    76,
+    88,
+    94,
+    99,
+    109,
+    119,
+    129,
+    140,
+    155,
+    166,
+    186,
+    198,
+    206
+   ],
+   "wkts": [
+    4,
+    4,
+    10,
+    11,
+    13,
+    14,
+    20
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Sydney Sixers",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 37,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 6.17
+    },
+    {
+     "phase": "middle",
+     "runs": 105,
+     "wkts": 1,
+     "balls": 54,
+     "rpo": 11.67
+    },
+    {
+     "phase": "death",
+     "runs": 78,
+     "wkts": 1,
+     "balls": 30,
+     "rpo": 15.6
+    }
+   ]
+  },
+  {
+   "team": "Perth Scorchers",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 50,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 8.33
+    },
+    {
+     "phase": "middle",
+     "runs": 90,
+     "wkts": 4,
+     "balls": 54,
+     "rpo": 10.0
+    },
+    {
+     "phase": "death",
+     "runs": 66,
+     "wkts": 1,
+     "balls": 30,
+     "rpo": 13.2
+    }
+   ]
+  }
+ ],
+ "facts": [
+  "Sydney Sixers's 220 is the highest total at SCG, Sydney in BBL matches in the data (since 2011, 62 earlier matches; previous best 213)."
+ ],
+ "win": null,
+ "_display": true
+}

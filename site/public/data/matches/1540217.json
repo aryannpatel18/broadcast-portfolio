@@ -1,0 +1,254 @@
+{
+ "id": 1540217,
+ "date": "2026-09-12",
+ "comp": "wcpl",
+ "compLabel": "WCPL",
+ "teams": [
+  "Barbados Tridents",
+  "Jamaica Empress"
+ ],
+ "event": "Women's Caribbean Premier League",
+ "matchNo": "5",
+ "result": "Barbados Tridents won by 3 runs",
+ "venue": "Kensington Oval",
+ "season": "2026",
+ "format": "T20",
+ "city": "Bridgetown",
+ "toss": "Barbados Tridents won the toss and chose to bat",
+ "pom": "Suzie Bates",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1540217.html",
+ "innings": [
+  {
+   "team": "Barbados Tridents",
+   "runs": 140,
+   "wkts": 7,
+   "overs": "20.0",
+   "extras": 11,
+   "bat": [
+    {
+     "name": "Suzie Bates",
+     "runs": 39,
+     "balls": 28,
+     "4s": 3,
+     "6s": 1,
+     "out": "not out"
+    },
+    {
+     "name": "ML Green",
+     "runs": 39,
+     "balls": 36,
+     "4s": 1,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "Hayley Matthews",
+     "runs": 21,
+     "balls": 23,
+     "4s": 3,
+     "6s": 0,
+     "out": "caught and bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "SR Taylor",
+     "overs": "4.0",
+     "runs": 29,
+     "wkts": 4
+    },
+    {
+     "name": "Chinelle Henry",
+     "overs": "2.0",
+     "runs": 16,
+     "wkts": 1
+    },
+    {
+     "name": "Nonkululeko Mlaba",
+     "overs": "4.0",
+     "runs": 16,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Jamaica Empress",
+   "runs": 137,
+   "wkts": 4,
+   "overs": "20.0",
+   "extras": 10,
+   "bat": [
+    {
+     "name": "Meg Lanning",
+     "runs": 57,
+     "balls": 46,
+     "4s": 8,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "A Hunter",
+     "runs": 47,
+     "balls": 45,
+     "4s": 6,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "SR Taylor",
+     "runs": 8,
+     "balls": 7,
+     "4s": 1,
+     "6s": 0,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "CS Fraser",
+     "overs": "2.0",
+     "runs": 13,
+     "wkts": 1
+    },
+    {
+     "name": "Suzie Bates",
+     "overs": "4.0",
+     "runs": 18,
+     "wkts": 1
+    },
+    {
+     "name": "Afy Fletcher",
+     "overs": "4.0",
+     "runs": 23,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Barbados Tridents",
+   "runs": [
+    10,
+    17,
+    26,
+    31,
+    40,
+    41,
+    47,
+    54,
+    56,
+    59,
+    63,
+    66,
+    70,
+    75,
+    81,
+    88,
+    101,
+    111,
+    128,
+    140
+   ],
+   "wkts": [
+    4,
+    5,
+    9,
+    10,
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "team": "Jamaica Empress",
+   "runs": [
+    9,
+    20,
+    29,
+    47,
+    55,
+    62,
+    75,
+    80,
+    85,
+    92,
+    96,
+    101,
+    104,
+    109,
+    114,
+    115,
+    117,
+    127,
+    132,
+    137
+   ],
+   "wkts": [
+    13,
+    16,
+    18,
+    19
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Barbados Tridents",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 41,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 6.83
+    },
+    {
+     "phase": "middle",
+     "runs": 40,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 4.44
+    },
+    {
+     "phase": "death",
+     "runs": 59,
+     "wkts": 3,
+     "balls": 30,
+     "rpo": 11.8
+    }
+   ]
+  },
+  {
+   "team": "Jamaica Empress",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 62,
+     "wkts": 0,
+     "balls": 36,
+     "rpo": 10.33
+    },
+    {
+     "phase": "middle",
+     "runs": 52,
+     "wkts": 1,
+     "balls": 54,
+     "rpo": 5.78
+    },
+    {
+     "phase": "death",
+     "runs": 23,
+     "wkts": 3,
+     "balls": 30,
+     "rpo": 4.6
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

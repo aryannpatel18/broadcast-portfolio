@@ -1,0 +1,310 @@
+{
+ "id": 1466418,
+ "date": "2025-02-23",
+ "comp": "odi_m",
+ "compLabel": "Men's ODI",
+ "teams": [
+  "Pakistan",
+  "India"
+ ],
+ "event": "ICC Champions Trophy",
+ "matchNo": "5",
+ "result": "India won by 6 wickets",
+ "venue": "Dubai International Stadium",
+ "season": "2024/25",
+ "format": "ODI",
+ "city": "Dubai",
+ "toss": "Pakistan won the toss and chose to bat",
+ "pom": "Virat Kohli",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1466418.html",
+ "innings": [
+  {
+   "team": "Pakistan",
+   "runs": 241,
+   "wkts": 10,
+   "overs": "49.4",
+   "extras": 17,
+   "bat": [
+    {
+     "name": "Saud Shakeel",
+     "runs": 62,
+     "balls": 76,
+     "4s": 5,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Mohammad Rizwan",
+     "runs": 46,
+     "balls": 77,
+     "4s": 3,
+     "6s": 0,
+     "out": "bowled"
+    },
+    {
+     "name": "Khushdil Shah",
+     "runs": 38,
+     "balls": 39,
+     "4s": 0,
+     "6s": 2,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Kuldeep Singh Yadav",
+     "overs": "9.0",
+     "runs": 40,
+     "wkts": 3
+    },
+    {
+     "name": "Hardik Pandya",
+     "overs": "8.0",
+     "runs": 31,
+     "wkts": 2
+    },
+    {
+     "name": "Harshit Rana",
+     "overs": "7.4",
+     "runs": 30,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "India",
+   "runs": 244,
+   "wkts": 4,
+   "overs": "42.3",
+   "extras": 11,
+   "bat": [
+    {
+     "name": "Virat Kohli",
+     "runs": 100,
+     "balls": 111,
+     "4s": 7,
+     "6s": 0,
+     "out": "not out"
+    },
+    {
+     "name": "Shreyas Iyer",
+     "runs": 56,
+     "balls": 67,
+     "4s": 5,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Shubman Gill",
+     "runs": 46,
+     "balls": 52,
+     "4s": 7,
+     "6s": 0,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Shaheen Shah Afridi",
+     "overs": "8.0",
+     "runs": 74,
+     "wkts": 2
+    },
+    {
+     "name": "Abrar Ahmed",
+     "overs": "10.0",
+     "runs": 28,
+     "wkts": 1
+    },
+    {
+     "name": "Khushdil Shah",
+     "overs": "7.3",
+     "runs": 43,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Pakistan",
+   "runs": [
+    6,
+    10,
+    14,
+    22,
+    25,
+    26,
+    31,
+    37,
+    47,
+    52,
+    55,
+    58,
+    59,
+    61,
+    63,
+    70,
+    72,
+    74,
+    77,
+    79,
+    82,
+    86,
+    90,
+    94,
+    99,
+    107,
+    116,
+    121,
+    126,
+    129,
+    137,
+    142,
+    150,
+    154,
+    160,
+    165,
+    167,
+    170,
+    177,
+    183,
+    188,
+    197,
+    200,
+    206,
+    212,
+    219,
+    222,
+    227,
+    241,
+    241
+   ],
+   "wkts": [
+    9,
+    10,
+    34,
+    35,
+    37,
+    43,
+    43,
+    47,
+    49,
+    50
+   ]
+  },
+  {
+   "team": "India",
+   "runs": [
+    2,
+    12,
+    20,
+    26,
+    31,
+    32,
+    46,
+    49,
+    63,
+    64,
+    67,
+    70,
+    84,
+    87,
+    89,
+    93,
+    99,
+    102,
+    107,
+    109,
+    115,
+    118,
+    123,
+    124,
+    126,
+    128,
+    136,
+    140,
+    150,
+    160,
+    168,
+    175,
+    179,
+    185,
+    189,
+    200,
+    201,
+    209,
+    215,
+    223,
+    225,
+    238,
+    244
+   ],
+   "wkts": [
+    5,
+    18,
+    39,
+    40
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Pakistan",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 52,
+     "wkts": 2,
+     "balls": 60,
+     "rpo": 5.2
+    },
+    {
+     "phase": "middle",
+     "runs": 131,
+     "wkts": 3,
+     "balls": 180,
+     "rpo": 4.37
+    },
+    {
+     "phase": "death",
+     "runs": 58,
+     "wkts": 5,
+     "balls": 58,
+     "rpo": 6.0
+    }
+   ]
+  },
+  {
+   "team": "India",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 64,
+     "wkts": 1,
+     "balls": 60,
+     "rpo": 6.4
+    },
+    {
+     "phase": "middle",
+     "runs": 159,
+     "wkts": 3,
+     "balls": 180,
+     "rpo": 5.3
+    },
+    {
+     "phase": "death",
+     "runs": 21,
+     "wkts": 0,
+     "balls": 15,
+     "rpo": 8.4
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

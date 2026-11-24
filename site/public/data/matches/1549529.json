@@ -1,0 +1,250 @@
+{
+ "id": 1549529,
+ "date": "2026-09-04",
+ "comp": "t20i_m",
+ "compLabel": "Men's T20I",
+ "teams": [
+  "South Africa",
+  "Namibia"
+ ],
+ "event": "Namibia T20I Tri-Series",
+ "matchNo": "6",
+ "result": "South Africa won by 11 runs",
+ "venue": "Namibia Cricket Ground, Windhoek",
+ "season": "2026",
+ "format": "T20",
+ "city": "Windhoek",
+ "toss": "Namibia won the toss and chose to field",
+ "pom": "LG Pretorius",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1549529.html",
+ "innings": [
+  {
+   "team": "South Africa",
+   "runs": 228,
+   "wkts": 4,
+   "overs": "20.0",
+   "extras": 8,
+   "bat": [
+    {
+     "name": "LG Pretorius",
+     "runs": 101,
+     "balls": 53,
+     "4s": 5,
+     "6s": 8,
+     "out": "bowled"
+    },
+    {
+     "name": "C Esterhuizen",
+     "runs": 88,
+     "balls": 40,
+     "4s": 6,
+     "6s": 8,
+     "out": "bowled"
+    },
+    {
+     "name": "RA Herman",
+     "runs": 26,
+     "balls": 21,
+     "4s": 3,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "JC Balt",
+     "overs": "4.0",
+     "runs": 31,
+     "wkts": 2
+    },
+    {
+     "name": "MG Erasmus",
+     "overs": "3.0",
+     "runs": 28,
+     "wkts": 1
+    },
+    {
+     "name": "R Trumpelmann",
+     "overs": "4.0",
+     "runs": 38,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Namibia",
+   "runs": 217,
+   "wkts": 2,
+   "overs": "20.0",
+   "extras": 24,
+   "bat": [
+    {
+     "name": "JN Frylinck",
+     "runs": 72,
+     "balls": 36,
+     "4s": 6,
+     "6s": 5,
+     "out": "caught"
+    },
+    {
+     "name": "L Steenkamp",
+     "runs": 61,
+     "balls": 44,
+     "4s": 5,
+     "6s": 3,
+     "out": "retired hurt"
+    },
+    {
+     "name": "MG Erasmus",
+     "runs": 30,
+     "balls": 26,
+     "4s": 1,
+     "6s": 1,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "N Mokoena",
+     "overs": "4.0",
+     "runs": 43,
+     "wkts": 2
+    },
+    {
+     "name": "A Simelane",
+     "overs": "2.0",
+     "runs": 28,
+     "wkts": 1
+    },
+    {
+     "name": "N Peter",
+     "overs": "3.0",
+     "runs": 26,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "South Africa",
+   "runs": [
+    2,
+    16,
+    26,
+    45,
+    58,
+    70,
+    81,
+    90,
+    114,
+    127,
+    150,
+    159,
+    172,
+    175,
+    187,
+    197,
+    204,
+    211,
+    215,
+    228
+   ],
+   "wkts": [
+    12,
+    14,
+    19,
+    20
+   ]
+  },
+  {
+   "team": "Namibia",
+   "runs": [
+    10,
+    20,
+    33,
+    44,
+    49,
+    67,
+    79,
+    92,
+    101,
+    110,
+    120,
+    124,
+    132,
+    147,
+    157,
+    167,
+    178,
+    192,
+    205,
+    217
+   ],
+   "wkts": [
+    11,
+    18,
+    20
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "South Africa",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 70,
+     "wkts": 0,
+     "balls": 36,
+     "rpo": 11.67
+    },
+    {
+     "phase": "middle",
+     "runs": 117,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 13.0
+    },
+    {
+     "phase": "death",
+     "runs": 41,
+     "wkts": 2,
+     "balls": 30,
+     "rpo": 8.2
+    }
+   ]
+  },
+  {
+   "team": "Namibia",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 67,
+     "wkts": 0,
+     "balls": 36,
+     "rpo": 11.17
+    },
+    {
+     "phase": "middle",
+     "runs": 90,
+     "wkts": 1,
+     "balls": 54,
+     "rpo": 10.0
+    },
+    {
+     "phase": "death",
+     "runs": 60,
+     "wkts": 2,
+     "balls": 30,
+     "rpo": 12.0
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

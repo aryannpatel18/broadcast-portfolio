@@ -1,0 +1,215 @@
+{
+ "id": 1493279,
+ "date": "2026-01-21",
+ "comp": "bbl",
+ "compLabel": "BBL",
+ "teams": [
+  "Hobart Hurricanes",
+  "Melbourne Stars"
+ ],
+ "event": "Big Bash League",
+ "matchNo": null,
+ "result": "Hobart Hurricanes won by 3 runs",
+ "venue": "Bellerive Oval, Hobart",
+ "season": "2025/26",
+ "format": "T20",
+ "city": "Hobart",
+ "toss": "Melbourne Stars won the toss and chose to field",
+ "pom": "Beau Webster",
+ "hub": "bbl",
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1493279.html",
+ "innings": [
+  {
+   "team": "Hobart Hurricanes",
+   "runs": 114,
+   "wkts": 5,
+   "overs": "10.0",
+   "extras": 10,
+   "bat": [
+    {
+     "name": "Beau Webster",
+     "runs": 47,
+     "balls": 26,
+     "4s": 3,
+     "6s": 3,
+     "out": "caught"
+    },
+    {
+     "name": "Nikhil Chaudhary",
+     "runs": 24,
+     "balls": 11,
+     "4s": 0,
+     "6s": 3,
+     "out": "caught"
+    },
+    {
+     "name": "Ben McDermott",
+     "runs": 12,
+     "balls": 7,
+     "4s": 2,
+     "6s": 0,
+     "out": "lbw"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Haris Rauf",
+     "overs": "2.0",
+     "runs": 27,
+     "wkts": 2
+    },
+    {
+     "name": "Marcus Stoinis",
+     "overs": "1.0",
+     "runs": 6,
+     "wkts": 1
+    },
+    {
+     "name": "Glenn Maxwell",
+     "overs": "1.0",
+     "runs": 9,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Melbourne Stars",
+   "runs": 81,
+   "wkts": 4,
+   "overs": "7.0",
+   "extras": 3,
+   "bat": [
+    {
+     "name": "JM Clarke",
+     "runs": 31,
+     "balls": 17,
+     "4s": 4,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "HWR Cartwright",
+     "runs": 15,
+     "balls": 4,
+     "4s": 2,
+     "6s": 1,
+     "out": "not out"
+    },
+    {
+     "name": "SB Harper",
+     "runs": 10,
+     "balls": 6,
+     "4s": 1,
+     "6s": 0,
+     "out": "retired out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Riley Meredith",
+     "overs": "2.0",
+     "runs": 19,
+     "wkts": 2
+    },
+    {
+     "name": "Mitchell Owen",
+     "overs": "1.0",
+     "runs": 22,
+     "wkts": 1
+    },
+    {
+     "name": "Nikhil Chaudhary",
+     "overs": "1.0",
+     "runs": 5,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Hobart Hurricanes",
+   "runs": [
+    9,
+    24,
+    34,
+    46,
+    52,
+    58,
+    64,
+    75,
+    93,
+    114
+   ],
+   "wkts": [
+    1,
+    4,
+    6,
+    9,
+    10
+   ]
+  },
+  {
+   "team": "Melbourne Stars",
+   "runs": [
+    5,
+    9,
+    20,
+    33,
+    48,
+    59,
+    81
+   ],
+   "wkts": [
+    2,
+    5,
+    6,
+    7
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Hobart Hurricanes",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 58,
+     "wkts": 3,
+     "balls": 36,
+     "rpo": 9.67
+    },
+    {
+     "phase": "middle",
+     "runs": 56,
+     "wkts": 2,
+     "balls": 24,
+     "rpo": 14.0
+    }
+   ]
+  },
+  {
+   "team": "Melbourne Stars",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 59,
+     "wkts": 3,
+     "balls": 36,
+     "rpo": 9.83
+    },
+    {
+     "phase": "middle",
+     "runs": 22,
+     "wkts": 1,
+     "balls": 6,
+     "rpo": 22.0
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

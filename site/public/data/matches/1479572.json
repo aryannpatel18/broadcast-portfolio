@@ -1,0 +1,239 @@
+{
+ "id": 1479572,
+ "date": "2025-11-22",
+ "comp": "test_m",
+ "compLabel": "Men's Test",
+ "teams": [
+  "South Africa",
+  "India"
+ ],
+ "event": "South Africa tour of India",
+ "matchNo": "2",
+ "result": "South Africa won by 408 runs",
+ "venue": "Barsapara Stadium, Guwahati",
+ "season": "2025/26",
+ "format": "Test",
+ "city": "Guwahati",
+ "toss": "South Africa won the toss and chose to bat",
+ "pom": "Marco Jansen",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1479572.html",
+ "innings": [
+  {
+   "team": "South Africa",
+   "runs": 489,
+   "wkts": 10,
+   "overs": "151.1",
+   "extras": 21,
+   "bat": [
+    {
+     "name": "S Muthusamy",
+     "runs": 109,
+     "balls": 206,
+     "4s": 10,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "Marco Jansen",
+     "runs": 93,
+     "balls": 91,
+     "4s": 6,
+     "6s": 7,
+     "out": "bowled"
+    },
+    {
+     "name": "Tristan Stubbs",
+     "runs": 49,
+     "balls": 112,
+     "4s": 4,
+     "6s": 2,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Kuldeep Singh Yadav",
+     "overs": "29.1",
+     "runs": 115,
+     "wkts": 4
+    },
+    {
+     "name": "Jasprit Bumrah",
+     "overs": "32.0",
+     "runs": 75,
+     "wkts": 2
+    },
+    {
+     "name": "Ravindra Jadeja",
+     "overs": "28.0",
+     "runs": 94,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "India",
+   "runs": 201,
+   "wkts": 10,
+   "overs": "83.5",
+   "extras": 9,
+   "bat": [
+    {
+     "name": "Yashasvi Bhupendra Jaiswal",
+     "runs": 58,
+     "balls": 97,
+     "4s": 7,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Washington Sundar",
+     "runs": 48,
+     "balls": 92,
+     "4s": 2,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "KL Rahul",
+     "runs": 22,
+     "balls": 63,
+     "4s": 2,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Marco Jansen",
+     "overs": "19.5",
+     "runs": 48,
+     "wkts": 6
+    },
+    {
+     "name": "SR Harmer",
+     "overs": "27.0",
+     "runs": 64,
+     "wkts": 3
+    },
+    {
+     "name": "Keshav Maharaj",
+     "overs": "15.0",
+     "runs": 39,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "South Africa",
+   "runs": 260,
+   "wkts": 5,
+   "overs": "78.3",
+   "extras": 15,
+   "bat": [
+    {
+     "name": "Tristan Stubbs",
+     "runs": 94,
+     "balls": 180,
+     "4s": 9,
+     "6s": 1,
+     "out": "bowled"
+    },
+    {
+     "name": "T de Zorzi",
+     "runs": 49,
+     "balls": 68,
+     "4s": 4,
+     "6s": 1,
+     "out": "lbw"
+    },
+    {
+     "name": "Ryan Rickelton",
+     "runs": 35,
+     "balls": 64,
+     "4s": 4,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Ravindra Jadeja",
+     "overs": "28.3",
+     "runs": 62,
+     "wkts": 4
+    },
+    {
+     "name": "Washington Sundar",
+     "overs": "22.0",
+     "runs": 67,
+     "wkts": 1
+    },
+    {
+     "name": "Yashasvi Bhupendra Jaiswal",
+     "overs": "1.0",
+     "runs": 9,
+     "wkts": 0
+    }
+   ]
+  },
+  {
+   "team": "India",
+   "runs": 140,
+   "wkts": 10,
+   "overs": "63.5",
+   "extras": 16,
+   "bat": [
+    {
+     "name": "Ravindra Jadeja",
+     "runs": 54,
+     "balls": 87,
+     "4s": 4,
+     "6s": 2,
+     "out": "stumped"
+    },
+    {
+     "name": "Washington Sundar",
+     "runs": 16,
+     "balls": 44,
+     "4s": 2,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Sai Sudharsan",
+     "runs": 14,
+     "balls": 139,
+     "4s": 1,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "SR Harmer",
+     "overs": "23.0",
+     "runs": 37,
+     "wkts": 6
+    },
+    {
+     "name": "Keshav Maharaj",
+     "overs": "12.5",
+     "runs": 37,
+     "wkts": 2
+    },
+    {
+     "name": "S Muthusamy",
+     "overs": "7.0",
+     "runs": 21,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

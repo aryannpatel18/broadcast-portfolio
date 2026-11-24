@@ -1,0 +1,306 @@
+{
+ "id": 1490419,
+ "date": "2025-10-06",
+ "comp": "odi_w",
+ "compLabel": "Women's ODI",
+ "teams": [
+  "New Zealand",
+  "South Africa"
+ ],
+ "event": "ICC Women's World Cup",
+ "matchNo": "7",
+ "result": "South Africa won by 6 wickets",
+ "venue": "Holkar Cricket Stadium, Indore",
+ "season": "2025/26",
+ "format": "ODI",
+ "city": "Indore",
+ "toss": "New Zealand won the toss and chose to bat",
+ "pom": "Tazmin Brits",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1490419.html",
+ "innings": [
+  {
+   "team": "New Zealand",
+   "runs": 231,
+   "wkts": 10,
+   "overs": "47.5",
+   "extras": 21,
+   "bat": [
+    {
+     "name": "Sophie Devine",
+     "runs": 85,
+     "balls": 98,
+     "4s": 9,
+     "6s": 0,
+     "out": "bowled"
+    },
+    {
+     "name": "Brooke Halliday",
+     "runs": 45,
+     "balls": 37,
+     "4s": 6,
+     "6s": 0,
+     "out": "caught and bowled"
+    },
+    {
+     "name": "GE Plimmer",
+     "runs": 31,
+     "balls": 68,
+     "4s": 4,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Nonkululeko Mlaba",
+     "overs": "10.0",
+     "runs": 40,
+     "wkts": 4
+    },
+    {
+     "name": "Chloe Tryon",
+     "overs": "3.0",
+     "runs": 24,
+     "wkts": 1
+    },
+    {
+     "name": "Ayabonga Khaka",
+     "overs": "7.5",
+     "runs": 31,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "South Africa",
+   "runs": 234,
+   "wkts": 4,
+   "overs": "40.5",
+   "extras": 16,
+   "bat": [
+    {
+     "name": "Tazmin Brits",
+     "runs": 101,
+     "balls": 89,
+     "4s": 15,
+     "6s": 1,
+     "out": "bowled"
+    },
+    {
+     "name": "S Luus",
+     "runs": 83,
+     "balls": 114,
+     "4s": 10,
+     "6s": 1,
+     "out": "not out"
+    },
+    {
+     "name": "Laura Wolvaardt",
+     "runs": 14,
+     "balls": 10,
+     "4s": 3,
+     "6s": 0,
+     "out": "lbw"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Amelia Kerr",
+     "overs": "10.0",
+     "runs": 62,
+     "wkts": 2
+    },
+    {
+     "name": "LMM Tahuhu",
+     "overs": "6.0",
+     "runs": 27,
+     "wkts": 1
+    },
+    {
+     "name": "Jess Kerr",
+     "overs": "7.0",
+     "runs": 41,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "New Zealand",
+   "runs": [
+    5,
+    5,
+    9,
+    17,
+    17,
+    22,
+    24,
+    28,
+    32,
+    38,
+    40,
+    42,
+    44,
+    50,
+    51,
+    53,
+    63,
+    72,
+    78,
+    83,
+    86,
+    88,
+    96,
+    99,
+    101,
+    105,
+    109,
+    119,
+    121,
+    131,
+    138,
+    148,
+    155,
+    159,
+    164,
+    168,
+    179,
+    187,
+    189,
+    195,
+    201,
+    206,
+    212,
+    219,
+    221,
+    224,
+    226,
+    231
+   ],
+   "wkts": [
+    1,
+    13,
+    26,
+    39,
+    41,
+    44,
+    45,
+    46,
+    47,
+    48
+   ]
+  },
+  {
+   "team": "South Africa",
+   "runs": [
+    9,
+    18,
+    26,
+    29,
+    36,
+    40,
+    41,
+    45,
+    52,
+    54,
+    64,
+    66,
+    74,
+    82,
+    93,
+    99,
+    106,
+    107,
+    114,
+    119,
+    122,
+    131,
+    139,
+    151,
+    156,
+    159,
+    166,
+    173,
+    178,
+    182,
+    185,
+    191,
+    196,
+    202,
+    207,
+    212,
+    213,
+    214,
+    222,
+    228,
+    234
+   ],
+   "wkts": [
+    3,
+    32,
+    35,
+    37
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "New Zealand",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 38,
+     "wkts": 1,
+     "balls": 60,
+     "rpo": 3.8
+    },
+    {
+     "phase": "middle",
+     "runs": 157,
+     "wkts": 3,
+     "balls": 180,
+     "rpo": 5.23
+    },
+    {
+     "phase": "death",
+     "runs": 36,
+     "wkts": 6,
+     "balls": 47,
+     "rpo": 4.6
+    }
+   ]
+  },
+  {
+   "team": "South Africa",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 54,
+     "wkts": 1,
+     "balls": 60,
+     "rpo": 5.4
+    },
+    {
+     "phase": "middle",
+     "runs": 174,
+     "wkts": 3,
+     "balls": 180,
+     "rpo": 5.8
+    },
+    {
+     "phase": "death",
+     "runs": 6,
+     "wkts": 0,
+     "balls": 5,
+     "rpo": 7.2
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

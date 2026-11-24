@@ -110,6 +110,10 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   Venues, Fixtures, Results, Stats, Method. National hubs (India men/women, Australia men) by format since 2025; leagues
   (IPL, SA20, ILT20) computed; BBL and WPL are instances that pass their own hero + sections as slots (bbl.json/wpl.json).
   Venue cards on national hubs = that format's home fixtures only.
+- **Stage 3 (results):** `scripts/export_matches.py` -> `public/data/matches/<id>.json` + `index.json` (incremental: `_manifest.json`
+  hashes; bump VERSION to rewrite all). Scope: 2025 on, all our leagues, internationals with a full member (12 ICC full
+  members in FULL). Win chance / turning point / swingers only for IPL, WPL, full-member T20Is. Ground-record facts need 5+
+  earlier matches at the ground. Pages: `/matches/results` (filters comp/season/team, 40 a page), `/matches/:id` (Match.jsx).
 - **PACKS AUTO-PUBLISH (Aryan, 24 Nov 2026):** `make_packs.py auto_checks()`: official + source URL + teams known + ground in
   grounds.csv + no CHECK note + coverage tag on every fact + no exact count on a gap + milestones from career_totals.csv.
   Pass -> published, badge "auto-checked"; `verified` = yes -> "verified"; `hold` = yes in published_packs.csv keeps it back.

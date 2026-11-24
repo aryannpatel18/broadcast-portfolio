@@ -1,0 +1,256 @@
+{
+ "id": 1521262,
+ "date": "2026-08-12",
+ "comp": "hundred_m",
+ "compLabel": "The Hundred (men)",
+ "teams": [
+  "MI London",
+  "Birmingham Phoenix"
+ ],
+ "event": "The Hundred Men's Competition",
+ "matchNo": "32",
+ "result": "MI London won by 2 runs",
+ "venue": "Edgbaston",
+ "season": "2026",
+ "format": "100",
+ "city": "Birmingham",
+ "toss": "Birmingham Phoenix won the toss and chose to field",
+ "pom": "RJ Gleeson",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1521262.html",
+ "innings": [
+  {
+   "team": "MI London",
+   "runs": 157,
+   "wkts": 6,
+   "overs": "20.0",
+   "extras": 5,
+   "bat": [
+    {
+     "name": "Nicholas Pooran",
+     "runs": 36,
+     "balls": 21,
+     "4s": 2,
+     "6s": 3,
+     "out": "caught"
+    },
+    {
+     "name": "Jason Roy",
+     "runs": 26,
+     "balls": 21,
+     "4s": 2,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "OFM Sykes",
+     "runs": 23,
+     "balls": 14,
+     "4s": 3,
+     "6s": 0,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Rehan Ahmed",
+     "overs": "3.0",
+     "runs": 7,
+     "wkts": 2
+    },
+    {
+     "name": "CP Wood",
+     "overs": "4.0",
+     "runs": 28,
+     "wkts": 2
+    },
+    {
+     "name": "JA Thompson",
+     "overs": "3.0",
+     "runs": 24,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Birmingham Phoenix",
+   "runs": 155,
+   "wkts": 7,
+   "overs": "20.0",
+   "extras": 11,
+   "bat": [
+    {
+     "name": "JJ Weatherley",
+     "runs": 42,
+     "balls": 31,
+     "4s": 5,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Rehan Ahmed",
+     "runs": 23,
+     "balls": 11,
+     "4s": 2,
+     "6s": 2,
+     "out": "run out"
+    },
+    {
+     "name": "JA Thompson",
+     "runs": 23,
+     "balls": 13,
+     "4s": 1,
+     "6s": 2,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "RJ Gleeson",
+     "overs": "4.0",
+     "runs": 29,
+     "wkts": 2
+    },
+    {
+     "name": "Sam Curran",
+     "overs": "4.0",
+     "runs": 37,
+     "wkts": 2
+    },
+    {
+     "name": "Sikandar Raza",
+     "overs": "3.0",
+     "runs": 16,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "MI London",
+   "runs": [
+    11,
+    13,
+    22,
+    33,
+    48,
+    48,
+    51,
+    60,
+    63,
+    67,
+    80,
+    86,
+    95,
+    109,
+    113,
+    119,
+    125,
+    132,
+    146,
+    157
+   ],
+   "wkts": [
+    2,
+    5,
+    6,
+    12,
+    15,
+    17
+   ]
+  },
+  {
+   "team": "Birmingham Phoenix",
+   "runs": [
+    2,
+    6,
+    22,
+    24,
+    34,
+    41,
+    45,
+    59,
+    69,
+    75,
+    81,
+    87,
+    96,
+    100,
+    105,
+    114,
+    121,
+    132,
+    145,
+    155
+   ],
+   "wkts": [
+    1,
+    4,
+    4,
+    11,
+    15,
+    16,
+    20
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "MI London",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 48,
+     "wkts": 2,
+     "balls": 25,
+     "rpo": 11.52
+    },
+    {
+     "phase": "middle",
+     "runs": 65,
+     "wkts": 3,
+     "balls": 50,
+     "rpo": 7.8
+    },
+    {
+     "phase": "death",
+     "runs": 44,
+     "wkts": 1,
+     "balls": 25,
+     "rpo": 10.56
+    }
+   ]
+  },
+  {
+   "team": "Birmingham Phoenix",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 34,
+     "wkts": 3,
+     "balls": 25,
+     "rpo": 8.16
+    },
+    {
+     "phase": "middle",
+     "runs": 71,
+     "wkts": 2,
+     "balls": 50,
+     "rpo": 8.52
+    },
+    {
+     "phase": "death",
+     "runs": 50,
+     "wkts": 2,
+     "balls": 25,
+     "rpo": 12.0
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

@@ -1,0 +1,258 @@
+{
+ "id": 1534205,
+ "date": "2026-09-05",
+ "comp": "cpl",
+ "compLabel": "CPL",
+ "teams": [
+  "Trinbago Knight Riders",
+  "Barbados Tridents"
+ ],
+ "event": "Caribbean Premier League",
+ "matchNo": "27",
+ "result": "Trinbago Knight Riders won by 35 runs",
+ "venue": "Kensington Oval",
+ "season": "2026",
+ "format": "T20",
+ "city": "Bridgetown",
+ "toss": "Barbados Tridents won the toss and chose to field",
+ "pom": "Sunil Narine",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1534205.html",
+ "innings": [
+  {
+   "team": "Trinbago Knight Riders",
+   "runs": 147,
+   "wkts": 6,
+   "overs": "20.0",
+   "extras": 11,
+   "bat": [
+    {
+     "name": "Nicholas Pooran",
+     "runs": 59,
+     "balls": 37,
+     "4s": 2,
+     "6s": 7,
+     "out": "caught"
+    },
+    {
+     "name": "Colin Munro",
+     "runs": 38,
+     "balls": 32,
+     "4s": 3,
+     "6s": 2,
+     "out": "bowled"
+    },
+    {
+     "name": "KA Pollard",
+     "runs": 15,
+     "balls": 13,
+     "4s": 2,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Gudakesh Motie",
+     "overs": "2.0",
+     "runs": 29,
+     "wkts": 3
+    },
+    {
+     "name": "Mujeeb Ur Rahman",
+     "overs": "4.0",
+     "runs": 22,
+     "wkts": 2
+    },
+    {
+     "name": "JJ Pollard",
+     "overs": "3.0",
+     "runs": 31,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Barbados Tridents",
+   "runs": 112,
+   "wkts": 10,
+   "overs": "18.3",
+   "extras": 3,
+   "bat": [
+    {
+     "name": "ZN Carter",
+     "runs": 21,
+     "balls": 20,
+     "4s": 4,
+     "6s": 0,
+     "out": "bowled"
+    },
+    {
+     "name": "Sherfane Rutherford",
+     "runs": 21,
+     "balls": 24,
+     "4s": 2,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Daniel Sams",
+     "runs": 17,
+     "balls": 14,
+     "4s": 0,
+     "6s": 2,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Sunil Narine",
+     "overs": "3.3",
+     "runs": 12,
+     "wkts": 4
+    },
+    {
+     "name": "JU Goolie",
+     "overs": "4.0",
+     "runs": 20,
+     "wkts": 3
+    },
+    {
+     "name": "CBRLS Kumara",
+     "overs": "4.0",
+     "runs": 30,
+     "wkts": 2
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Trinbago Knight Riders",
+   "runs": [
+    6,
+    12,
+    14,
+    24,
+    25,
+    28,
+    36,
+    53,
+    72,
+    80,
+    82,
+    91,
+    92,
+    110,
+    116,
+    127,
+    128,
+    134,
+    142,
+    147
+   ],
+   "wkts": [
+    4,
+    11,
+    14,
+    16,
+    16,
+    17
+   ]
+  },
+  {
+   "team": "Barbados Tridents",
+   "runs": [
+    6,
+    14,
+    18,
+    30,
+    31,
+    35,
+    37,
+    44,
+    46,
+    54,
+    73,
+    75,
+    77,
+    91,
+    95,
+    102,
+    108,
+    111,
+    112
+   ],
+   "wkts": [
+    3,
+    3,
+    5,
+    6,
+    10,
+    12,
+    15,
+    16,
+    18,
+    19
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Trinbago Knight Riders",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 28,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 4.67
+    },
+    {
+     "phase": "middle",
+     "runs": 88,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 9.78
+    },
+    {
+     "phase": "death",
+     "runs": 31,
+     "wkts": 3,
+     "balls": 30,
+     "rpo": 6.2
+    }
+   ]
+  },
+  {
+   "team": "Barbados Tridents",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 35,
+     "wkts": 4,
+     "balls": 36,
+     "rpo": 5.83
+    },
+    {
+     "phase": "middle",
+     "runs": 60,
+     "wkts": 3,
+     "balls": 54,
+     "rpo": 6.67
+    },
+    {
+     "phase": "death",
+     "runs": 17,
+     "wkts": 3,
+     "balls": 21,
+     "rpo": 4.86
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

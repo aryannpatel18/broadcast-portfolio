@@ -1,0 +1,241 @@
+{
+ "id": 1501320,
+ "date": "2025-12-04",
+ "comp": "ilt20",
+ "compLabel": "ILT20",
+ "teams": [
+  "MI Emirates",
+  "Gulf Giants"
+ ],
+ "event": "International League T20",
+ "matchNo": "3",
+ "result": "Gulf Giants won by 6 wickets",
+ "venue": "Dubai International Stadium",
+ "season": "2025/26",
+ "format": "T20",
+ "city": "Dubai",
+ "toss": "Gulf Giants won the toss and chose to field",
+ "pom": "Pathum Nissanka",
+ "hub": "ilt20",
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1501320.html",
+ "innings": [
+  {
+   "team": "MI Emirates",
+   "runs": 163,
+   "wkts": 6,
+   "overs": "20.0",
+   "extras": 10,
+   "bat": [
+    {
+     "name": "KA Pollard",
+     "runs": 50,
+     "balls": 33,
+     "4s": 0,
+     "6s": 4,
+     "out": "caught"
+    },
+    {
+     "name": "Nicholas Pooran",
+     "runs": 46,
+     "balls": 39,
+     "4s": 3,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "Romario Shepherd",
+     "runs": 18,
+     "balls": 6,
+     "4s": 2,
+     "6s": 1,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Azmatullah Omarzai",
+     "overs": "4.0",
+     "runs": 32,
+     "wkts": 2
+    },
+    {
+     "name": "Nuwan Thushara",
+     "overs": "4.0",
+     "runs": 41,
+     "wkts": 2
+    },
+    {
+     "name": "Moeen Ali",
+     "overs": "2.0",
+     "runs": 13,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Gulf Giants",
+   "runs": 164,
+   "wkts": 4,
+   "overs": "14.4",
+   "extras": 10,
+   "bat": [
+    {
+     "name": "Pathum Nissanka",
+     "runs": 81,
+     "balls": 42,
+     "4s": 6,
+     "6s": 4,
+     "out": "caught and bowled"
+    },
+    {
+     "name": "Azmatullah Omarzai",
+     "runs": 39,
+     "balls": 16,
+     "4s": 1,
+     "6s": 4,
+     "out": "not out"
+    },
+    {
+     "name": "Moeen Ali",
+     "runs": 26,
+     "balls": 21,
+     "4s": 1,
+     "6s": 2,
+     "out": "run out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "CR Woakes",
+     "overs": "4.0",
+     "runs": 49,
+     "wkts": 2
+    },
+    {
+     "name": "AM Ghazanfar",
+     "overs": "2.4",
+     "runs": 18,
+     "wkts": 1
+    },
+    {
+     "name": "Muhammad Rohid",
+     "overs": "2.0",
+     "runs": 20,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "MI Emirates",
+   "runs": [
+    2,
+    10,
+    17,
+    24,
+    30,
+    36,
+    41,
+    49,
+    53,
+    58,
+    61,
+    66,
+    86,
+    100,
+    105,
+    117,
+    131,
+    136,
+    155,
+    163
+   ],
+   "wkts": [
+    1,
+    3,
+    5,
+    10,
+    18,
+    20
+   ]
+  },
+  {
+   "team": "Gulf Giants",
+   "runs": [
+    8,
+    16,
+    25,
+    25,
+    39,
+    54,
+    61,
+    67,
+    81,
+    86,
+    98,
+    121,
+    138,
+    157,
+    164
+   ],
+   "wkts": [
+    1,
+    3,
+    8,
+    15
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "MI Emirates",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 36,
+     "wkts": 3,
+     "balls": 36,
+     "rpo": 6.0
+    },
+    {
+     "phase": "middle",
+     "runs": 69,
+     "wkts": 1,
+     "balls": 54,
+     "rpo": 7.67
+    },
+    {
+     "phase": "death",
+     "runs": 58,
+     "wkts": 2,
+     "balls": 30,
+     "rpo": 11.6
+    }
+   ]
+  },
+  {
+   "team": "Gulf Giants",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 54,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 9.0
+    },
+    {
+     "phase": "middle",
+     "runs": 110,
+     "wkts": 2,
+     "balls": 52,
+     "rpo": 12.69
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

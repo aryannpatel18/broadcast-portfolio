@@ -1,0 +1,254 @@
+{
+ "id": 1550476,
+ "date": "2026-09-18",
+ "comp": "t20i_w",
+ "compLabel": "Women's T20I",
+ "teams": [
+  "Sri Lanka",
+  "Malaysia"
+ ],
+ "event": "Asian Games Women's Cricket Competition",
+ "matchNo": null,
+ "result": "Sri Lanka won by 86 runs",
+ "venue": "Korogi Sports Park",
+ "season": "2026",
+ "format": "T20",
+ "city": "Nisshin",
+ "toss": "Sri Lanka won the toss and chose to bat",
+ "pom": null,
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1550476.html",
+ "innings": [
+  {
+   "team": "Sri Lanka",
+   "runs": 160,
+   "wkts": 4,
+   "overs": "20.0",
+   "extras": 2,
+   "bat": [
+    {
+     "name": "AC Jayangani",
+     "runs": 63,
+     "balls": 37,
+     "4s": 7,
+     "6s": 3,
+     "out": "caught"
+    },
+    {
+     "name": "WK Dilhari",
+     "runs": 44,
+     "balls": 27,
+     "4s": 6,
+     "6s": 0,
+     "out": "not out"
+    },
+    {
+     "name": "H Madavi",
+     "runs": 25,
+     "balls": 18,
+     "4s": 3,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Nurin Imanina",
+     "overs": "4.0",
+     "runs": 29,
+     "wkts": 3
+    },
+    {
+     "name": "SM Dhanusri",
+     "overs": "2.0",
+     "runs": 15,
+     "wkts": 0
+    },
+    {
+     "name": "WA Duraisingam",
+     "overs": "2.0",
+     "runs": 16,
+     "wkts": 0
+    }
+   ]
+  },
+  {
+   "team": "Malaysia",
+   "runs": 74,
+   "wkts": 7,
+   "overs": "20.0",
+   "extras": 7,
+   "bat": [
+    {
+     "name": "WA Duraisingam",
+     "runs": 28,
+     "balls": 47,
+     "4s": 2,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Mahirah Izzati Ismail",
+     "runs": 24,
+     "balls": 42,
+     "4s": 1,
+     "6s": 0,
+     "out": "caught and bowled"
+    },
+    {
+     "name": "Wan Julia",
+     "runs": 9,
+     "balls": 18,
+     "4s": 2,
+     "6s": 0,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "AC Jayangani",
+     "overs": "2.0",
+     "runs": 3,
+     "wkts": 2
+    },
+    {
+     "name": "WK Dilhari",
+     "overs": "3.0",
+     "runs": 4,
+     "wkts": 2
+    },
+    {
+     "name": "M Ayodhya",
+     "overs": "3.0",
+     "runs": 15,
+     "wkts": 2
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Sri Lanka",
+   "runs": [
+    2,
+    6,
+    7,
+    10,
+    30,
+    38,
+    46,
+    48,
+    61,
+    72,
+    84,
+    90,
+    94,
+    100,
+    108,
+    116,
+    124,
+    136,
+    151,
+    160
+   ],
+   "wkts": [
+    3,
+    12,
+    14,
+    20
+   ]
+  },
+  {
+   "team": "Malaysia",
+   "runs": [
+    5,
+    8,
+    15,
+    20,
+    24,
+    25,
+    28,
+    28,
+    33,
+    38,
+    41,
+    45,
+    50,
+    54,
+    56,
+    59,
+    60,
+    65,
+    67,
+    74
+   ],
+   "wkts": [
+    1,
+    6,
+    6,
+    19,
+    19,
+    20,
+    20
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Sri Lanka",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 38,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 6.33
+    },
+    {
+     "phase": "middle",
+     "runs": 70,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 7.78
+    },
+    {
+     "phase": "death",
+     "runs": 52,
+     "wkts": 1,
+     "balls": 30,
+     "rpo": 10.4
+    }
+   ]
+  },
+  {
+   "team": "Malaysia",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 25,
+     "wkts": 3,
+     "balls": 36,
+     "rpo": 4.17
+    },
+    {
+     "phase": "middle",
+     "runs": 31,
+     "wkts": 0,
+     "balls": 54,
+     "rpo": 3.44
+    },
+    {
+     "phase": "death",
+     "runs": 18,
+     "wkts": 4,
+     "balls": 30,
+     "rpo": 3.6
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

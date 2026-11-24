@@ -1,0 +1,283 @@
+{
+ "id": 1448356,
+ "date": "2025-09-07",
+ "comp": "odi_m",
+ "compLabel": "Men's ODI",
+ "teams": [
+  "England",
+  "South Africa"
+ ],
+ "event": "South Africa tour of England",
+ "matchNo": "3",
+ "result": "England won by 342 runs",
+ "venue": "The Rose Bowl, Southampton",
+ "season": "2025",
+ "format": "ODI",
+ "city": "Southampton",
+ "toss": "South Africa won the toss and chose to field",
+ "pom": "Jofra Archer",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1448356.html",
+ "innings": [
+  {
+   "team": "England",
+   "runs": 414,
+   "wkts": 5,
+   "overs": "50.0",
+   "extras": 27,
+   "bat": [
+    {
+     "name": "Jacob Bethell",
+     "runs": 110,
+     "balls": 82,
+     "4s": 13,
+     "6s": 3,
+     "out": "stumped"
+    },
+    {
+     "name": "JE Root",
+     "runs": 100,
+     "balls": 96,
+     "4s": 6,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Jos Buttler",
+     "runs": 62,
+     "balls": 32,
+     "4s": 8,
+     "6s": 1,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Keshav Maharaj",
+     "overs": "8.0",
+     "runs": 61,
+     "wkts": 2
+    },
+    {
+     "name": "Corbin Bosch",
+     "overs": "10.0",
+     "runs": 79,
+     "wkts": 2
+    },
+    {
+     "name": "Dewald Brevis",
+     "overs": "4.0",
+     "runs": 28,
+     "wkts": 0
+    }
+   ]
+  },
+  {
+   "team": "South Africa",
+   "runs": 72,
+   "wkts": 9,
+   "overs": "20.5",
+   "extras": 7,
+   "bat": [
+    {
+     "name": "Corbin Bosch",
+     "runs": 20,
+     "balls": 32,
+     "4s": 3,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Keshav Maharaj",
+     "runs": 17,
+     "balls": 17,
+     "4s": 2,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Tristan Stubbs",
+     "runs": 10,
+     "balls": 22,
+     "4s": 1,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Jofra Archer",
+     "overs": "9.0",
+     "runs": 18,
+     "wkts": 4
+    },
+    {
+     "name": "Adil Rashid",
+     "overs": "3.5",
+     "runs": 13,
+     "wkts": 3
+    },
+    {
+     "name": "BA Carse",
+     "overs": "6.0",
+     "runs": 33,
+     "wkts": 2
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "England",
+   "runs": [
+    3,
+    7,
+    20,
+    29,
+    35,
+    40,
+    49,
+    58,
+    62,
+    67,
+    70,
+    78,
+    92,
+    102,
+    110,
+    116,
+    119,
+    128,
+    137,
+    139,
+    147,
+    154,
+    163,
+    172,
+    179,
+    184,
+    191,
+    194,
+    196,
+    200,
+    209,
+    218,
+    221,
+    232,
+    246,
+    254,
+    259,
+    268,
+    284,
+    299,
+    302,
+    322,
+    328,
+    339,
+    354,
+    364,
+    372,
+    387,
+    397,
+    414
+   ],
+   "wkts": [
+    9,
+    17,
+    41,
+    41,
+    47
+   ]
+  },
+  {
+   "team": "South Africa",
+   "runs": [
+    0,
+    6,
+    6,
+    6,
+    7,
+    8,
+    12,
+    18,
+    18,
+    24,
+    28,
+    42,
+    43,
+    48,
+    49,
+    52,
+    57,
+    62,
+    69,
+    72,
+    72
+   ],
+   "wkts": [
+    1,
+    2,
+    3,
+    5,
+    9,
+    10,
+    15,
+    17,
+    21
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "England",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 67,
+     "wkts": 1,
+     "balls": 60,
+     "rpo": 6.7
+    },
+    {
+     "phase": "middle",
+     "runs": 232,
+     "wkts": 1,
+     "balls": 180,
+     "rpo": 7.73
+    },
+    {
+     "phase": "death",
+     "runs": 115,
+     "wkts": 3,
+     "balls": 60,
+     "rpo": 11.5
+    }
+   ]
+  },
+  {
+   "team": "South Africa",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 24,
+     "wkts": 6,
+     "balls": 60,
+     "rpo": 2.4
+    },
+    {
+     "phase": "middle",
+     "runs": 48,
+     "wkts": 3,
+     "balls": 65,
+     "rpo": 4.43
+    }
+   ]
+  }
+ ],
+ "facts": [
+  "England's 414 is the highest total at The Rose Bowl, Southampton in Men's ODI matches in the data (since 2003, 29 earlier matches; previous best 373)."
+ ],
+ "win": null,
+ "_display": true
+}

@@ -1,0 +1,256 @@
+{
+ "id": 1534194,
+ "date": "2026-08-25",
+ "comp": "cpl",
+ "compLabel": "CPL",
+ "teams": [
+  "Antigua and Barbuda Falcons",
+  "Barbados Tridents"
+ ],
+ "event": "Caribbean Premier League",
+ "matchNo": "16",
+ "result": "Antigua and Barbuda Falcons won by 30 runs",
+ "venue": "Sir Vivian Richards Stadium, North Sound, Antigua",
+ "season": "2026",
+ "format": "T20",
+ "city": "North Sound",
+ "toss": "Barbados Tridents won the toss and chose to field",
+ "pom": "JM James",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1534194.html",
+ "innings": [
+  {
+   "team": "Antigua and Barbuda Falcons",
+   "runs": 155,
+   "wkts": 5,
+   "overs": "20.0",
+   "extras": 13,
+   "bat": [
+    {
+     "name": "Moeen Ali",
+     "runs": 56,
+     "balls": 37,
+     "4s": 3,
+     "6s": 4,
+     "out": "not out"
+    },
+    {
+     "name": "K Gore",
+     "runs": 27,
+     "balls": 23,
+     "4s": 3,
+     "6s": 1,
+     "out": "bowled"
+    },
+    {
+     "name": "AA Jangoo",
+     "runs": 26,
+     "balls": 24,
+     "4s": 1,
+     "6s": 1,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Mujeeb Ur Rahman",
+     "overs": "4.0",
+     "runs": 32,
+     "wkts": 2
+    },
+    {
+     "name": "Gudakesh Motie",
+     "overs": "4.0",
+     "runs": 25,
+     "wkts": 1
+    },
+    {
+     "name": "RR Simmonds",
+     "overs": "4.0",
+     "runs": 34,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Barbados Tridents",
+   "runs": 125,
+   "wkts": 10,
+   "overs": "18.0",
+   "extras": 11,
+   "bat": [
+    {
+     "name": "RA Clarke",
+     "runs": 27,
+     "balls": 26,
+     "4s": 4,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "KA Anderson",
+     "runs": 22,
+     "balls": 16,
+     "4s": 2,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "ZN Carter",
+     "runs": 17,
+     "balls": 10,
+     "4s": 1,
+     "6s": 2,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "JM James",
+     "overs": "3.0",
+     "runs": 18,
+     "wkts": 3
+    },
+    {
+     "name": "AS Joseph",
+     "overs": "2.0",
+     "runs": 12,
+     "wkts": 2
+    },
+    {
+     "name": "Shadab Khan",
+     "overs": "4.0",
+     "runs": 23,
+     "wkts": 2
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Antigua and Barbuda Falcons",
+   "runs": [
+    1,
+    6,
+    16,
+    22,
+    29,
+    40,
+    43,
+    45,
+    56,
+    61,
+    66,
+    71,
+    80,
+    83,
+    93,
+    102,
+    106,
+    121,
+    135,
+    155
+   ],
+   "wkts": [
+    1,
+    6,
+    9,
+    11,
+    14
+   ]
+  },
+  {
+   "team": "Barbados Tridents",
+   "runs": [
+    12,
+    23,
+    24,
+    29,
+    34,
+    45,
+    52,
+    55,
+    60,
+    68,
+    77,
+    88,
+    93,
+    95,
+    103,
+    112,
+    117,
+    125
+   ],
+   "wkts": [
+    4,
+    6,
+    8,
+    13,
+    13,
+    14,
+    14,
+    17,
+    18,
+    18
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Antigua and Barbuda Falcons",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 40,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 6.67
+    },
+    {
+     "phase": "middle",
+     "runs": 53,
+     "wkts": 3,
+     "balls": 54,
+     "rpo": 5.89
+    },
+    {
+     "phase": "death",
+     "runs": 62,
+     "wkts": 0,
+     "balls": 30,
+     "rpo": 12.4
+    }
+   ]
+  },
+  {
+   "team": "Barbados Tridents",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 45,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 7.5
+    },
+    {
+     "phase": "middle",
+     "runs": 58,
+     "wkts": 5,
+     "balls": 54,
+     "rpo": 6.44
+    },
+    {
+     "phase": "death",
+     "runs": 22,
+     "wkts": 3,
+     "balls": 18,
+     "rpo": 7.33
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

@@ -1,0 +1,223 @@
+{
+ "id": 1494535,
+ "date": "2025-11-15",
+ "comp": "wbbl",
+ "compLabel": "WBBL",
+ "teams": [
+  "Hobart Hurricanes",
+  "Brisbane Heat"
+ ],
+ "event": "Women's Big Bash League",
+ "matchNo": "10",
+ "result": "Hobart Hurricanes won by 16 runs",
+ "venue": "Drummoyne Oval, Sydney",
+ "season": "2025/26",
+ "format": "T20",
+ "city": "Sydney",
+ "toss": "Brisbane Heat won the toss and chose to field",
+ "pom": "Lizelle Lee",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1494535.html",
+ "innings": [
+  {
+   "team": "Hobart Hurricanes",
+   "runs": 114,
+   "wkts": 1,
+   "overs": "12.0",
+   "extras": 9,
+   "bat": [
+    {
+     "name": "Lizelle Lee",
+     "runs": 59,
+     "balls": 45,
+     "4s": 6,
+     "6s": 3,
+     "out": "not out"
+    },
+    {
+     "name": "DN Wyatt",
+     "runs": 44,
+     "balls": 26,
+     "4s": 5,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "Nicola Carey",
+     "runs": 2,
+     "balls": 2,
+     "4s": 0,
+     "6s": 0,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Jess Jonassen",
+     "overs": "3.0",
+     "runs": 12,
+     "wkts": 1
+    },
+    {
+     "name": "Grace Harris",
+     "overs": "1.0",
+     "runs": 8,
+     "wkts": 0
+    },
+    {
+     "name": "CR Knott",
+     "overs": "1.0",
+     "runs": 14,
+     "wkts": 0
+    }
+   ]
+  },
+  {
+   "team": "Brisbane Heat",
+   "runs": 108,
+   "wkts": 9,
+   "overs": "12.0",
+   "extras": 3,
+   "bat": [
+    {
+     "name": "Grace Harris",
+     "runs": 28,
+     "balls": 21,
+     "4s": 5,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Jemimah Rodrigues",
+     "runs": 20,
+     "balls": 12,
+     "4s": 3,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Jess Jonassen",
+     "runs": 18,
+     "balls": 13,
+     "4s": 2,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Nicola Carey",
+     "overs": "2.0",
+     "runs": 10,
+     "wkts": 2
+    },
+    {
+     "name": "M Strano",
+     "overs": "2.0",
+     "runs": 17,
+     "wkts": 2
+    },
+    {
+     "name": "H Graham",
+     "overs": "3.0",
+     "runs": 25,
+     "wkts": 2
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Hobart Hurricanes",
+   "runs": [
+    9,
+    25,
+    31,
+    31,
+    42,
+    45,
+    51,
+    59,
+    79,
+    93,
+    103,
+    114
+   ],
+   "wkts": [
+    12
+   ]
+  },
+  {
+   "team": "Brisbane Heat",
+   "runs": [
+    2,
+    19,
+    28,
+    38,
+    49,
+    57,
+    68,
+    71,
+    87,
+    90,
+    96,
+    108
+   ],
+   "wkts": [
+    2,
+    5,
+    8,
+    8,
+    10,
+    10,
+    11,
+    11,
+    12
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Hobart Hurricanes",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 45,
+     "wkts": 0,
+     "balls": 36,
+     "rpo": 7.5
+    },
+    {
+     "phase": "middle",
+     "runs": 69,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 11.5
+    }
+   ]
+  },
+  {
+   "team": "Brisbane Heat",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 57,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 9.5
+    },
+    {
+     "phase": "middle",
+     "runs": 51,
+     "wkts": 7,
+     "balls": 36,
+     "rpo": 8.5
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

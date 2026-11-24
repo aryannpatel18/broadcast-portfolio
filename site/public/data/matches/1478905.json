@@ -1,0 +1,317 @@
+{
+ "id": 1478905,
+ "date": "2025-10-23",
+ "comp": "odi_m",
+ "compLabel": "Men's ODI",
+ "teams": [
+  "India",
+  "Australia"
+ ],
+ "event": "India tour of Australia",
+ "matchNo": "2",
+ "result": "Australia won by 2 wickets",
+ "venue": "Adelaide Oval",
+ "season": "2025/26",
+ "format": "ODI",
+ "city": "Adelaide",
+ "toss": "Australia won the toss and chose to field",
+ "pom": "Adam Zampa",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1478905.html",
+ "innings": [
+  {
+   "team": "India",
+   "runs": 264,
+   "wkts": 9,
+   "overs": "50.0",
+   "extras": 9,
+   "bat": [
+    {
+     "name": "Rohit Sharma",
+     "runs": 73,
+     "balls": 97,
+     "4s": 7,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "Shreyas Iyer",
+     "runs": 61,
+     "balls": 77,
+     "4s": 7,
+     "6s": 0,
+     "out": "bowled"
+    },
+    {
+     "name": "Axar Patel",
+     "runs": 44,
+     "balls": 41,
+     "4s": 5,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Adam Zampa",
+     "overs": "10.0",
+     "runs": 60,
+     "wkts": 4
+    },
+    {
+     "name": "Xavier Bartlett",
+     "overs": "10.0",
+     "runs": 39,
+     "wkts": 3
+    },
+    {
+     "name": "Mitchell Starc",
+     "overs": "10.0",
+     "runs": 62,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "Australia",
+   "runs": 265,
+   "wkts": 8,
+   "overs": "46.2",
+   "extras": 9,
+   "bat": [
+    {
+     "name": "Matt Short",
+     "runs": 74,
+     "balls": 78,
+     "4s": 4,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "Cooper Connolly",
+     "runs": 61,
+     "balls": 53,
+     "4s": 5,
+     "6s": 1,
+     "out": "not out"
+    },
+    {
+     "name": "Mitchell Owen",
+     "runs": 36,
+     "balls": 23,
+     "4s": 2,
+     "6s": 3,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Washington Sundar",
+     "overs": "7.0",
+     "runs": 37,
+     "wkts": 2
+    },
+    {
+     "name": "Arshdeep Singh",
+     "overs": "8.2",
+     "runs": 41,
+     "wkts": 2
+    },
+    {
+     "name": "Harshit Rana",
+     "overs": "8.0",
+     "runs": 59,
+     "wkts": 2
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "India",
+   "runs": [
+    1,
+    1,
+    11,
+    11,
+    14,
+    17,
+    17,
+    22,
+    24,
+    29,
+    33,
+    37,
+    41,
+    46,
+    50,
+    56,
+    59,
+    66,
+    83,
+    86,
+    92,
+    94,
+    99,
+    105,
+    112,
+    115,
+    117,
+    129,
+    135,
+    137,
+    143,
+    156,
+    161,
+    163,
+    168,
+    170,
+    177,
+    180,
+    186,
+    198,
+    208,
+    213,
+    217,
+    223,
+    226,
+    229,
+    245,
+    255,
+    259,
+    264
+   ],
+   "wkts": [
+    7,
+    7,
+    30,
+    33,
+    37,
+    42,
+    45,
+    45,
+    50
+   ]
+  },
+  {
+   "team": "Australia",
+   "runs": [
+    4,
+    5,
+    8,
+    10,
+    11,
+    15,
+    26,
+    32,
+    33,
+    42,
+    48,
+    53,
+    57,
+    65,
+    71,
+    76,
+    81,
+    93,
+    96,
+    103,
+    107,
+    110,
+    112,
+    117,
+    126,
+    130,
+    132,
+    135,
+    139,
+    141,
+    145,
+    155,
+    163,
+    166,
+    175,
+    187,
+    190,
+    204,
+    207,
+    216,
+    229,
+    243,
+    248,
+    252,
+    255,
+    260,
+    265
+   ],
+   "wkts": [
+    8,
+    13,
+    22,
+    27,
+    36,
+    43,
+    45,
+    46
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "India",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 29,
+     "wkts": 2,
+     "balls": 60,
+     "rpo": 2.9
+    },
+    {
+     "phase": "middle",
+     "runs": 169,
+     "wkts": 3,
+     "balls": 180,
+     "rpo": 5.63
+    },
+    {
+     "phase": "death",
+     "runs": 66,
+     "wkts": 4,
+     "balls": 60,
+     "rpo": 6.6
+    }
+   ]
+  },
+  {
+   "team": "Australia",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 42,
+     "wkts": 1,
+     "balls": 60,
+     "rpo": 4.2
+    },
+    {
+     "phase": "middle",
+     "runs": 174,
+     "wkts": 4,
+     "balls": 180,
+     "rpo": 5.8
+    },
+    {
+     "phase": "death",
+     "runs": 49,
+     "wkts": 3,
+     "balls": 38,
+     "rpo": 7.74
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

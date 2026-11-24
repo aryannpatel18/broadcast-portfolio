@@ -1,0 +1,144 @@
+{
+ "id": 1496574,
+ "date": "2026-07-01",
+ "comp": "t20i_m",
+ "compLabel": "Men's T20I",
+ "teams": [
+  "India",
+  "England"
+ ],
+ "event": "India tour of England",
+ "matchNo": "1",
+ "result": "No result",
+ "venue": "Riverside Ground, Chester-le-Street",
+ "season": "2026",
+ "format": "T20",
+ "city": "Chester-le-Street",
+ "toss": "India won the toss and chose to bat",
+ "pom": null,
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1496574.html",
+ "innings": [
+  {
+   "team": "India",
+   "runs": 189,
+   "wkts": 7,
+   "overs": "20.0",
+   "extras": 3,
+   "bat": [
+    {
+     "name": "Shreyas Iyer",
+     "runs": 68,
+     "balls": 47,
+     "4s": 6,
+     "6s": 1,
+     "out": "lbw"
+    },
+    {
+     "name": "Abhishek Sharma",
+     "runs": 59,
+     "balls": 24,
+     "4s": 6,
+     "6s": 4,
+     "out": "lbw"
+    },
+    {
+     "name": "Shivam Dube",
+     "runs": 42,
+     "balls": 21,
+     "4s": 2,
+     "6s": 3,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "S Mahmood",
+     "overs": "4.0",
+     "runs": 33,
+     "wkts": 3
+    },
+    {
+     "name": "Sam Curran",
+     "overs": "3.0",
+     "runs": 25,
+     "wkts": 1
+    },
+    {
+     "name": "Adil Rashid",
+     "overs": "4.0",
+     "runs": 39,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "India",
+   "runs": [
+    5,
+    6,
+    15,
+    36,
+    52,
+    61,
+    72,
+    87,
+    92,
+    99,
+    105,
+    111,
+    121,
+    125,
+    135,
+    149,
+    158,
+    165,
+    179,
+    189
+   ],
+   "wkts": [
+    2,
+    2,
+    9,
+    14,
+    18,
+    19,
+    20
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "India",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 61,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 10.17
+    },
+    {
+     "phase": "middle",
+     "runs": 74,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 8.22
+    },
+    {
+     "phase": "death",
+     "runs": 54,
+     "wkts": 3,
+     "balls": 30,
+     "rpo": 10.8
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

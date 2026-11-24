@@ -1,0 +1,303 @@
+{
+ "id": 1485507,
+ "date": "2025-07-08",
+ "comp": "odi_m",
+ "compLabel": "Men's ODI",
+ "teams": [
+  "Sri Lanka",
+  "Bangladesh"
+ ],
+ "event": "Bangladesh tour of Sri Lanka",
+ "matchNo": "3",
+ "result": "Sri Lanka won by 99 runs",
+ "venue": "Pallekele Stadium, Kandy",
+ "season": "2025",
+ "format": "ODI",
+ "city": "Kandy",
+ "toss": "Sri Lanka won the toss and chose to bat",
+ "pom": "Kusal Mendis",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1485507.html",
+ "innings": [
+  {
+   "team": "Sri Lanka",
+   "runs": 285,
+   "wkts": 7,
+   "overs": "50.0",
+   "extras": 5,
+   "bat": [
+    {
+     "name": "Kusal Mendis",
+     "runs": 124,
+     "balls": 114,
+     "4s": 18,
+     "6s": 0,
+     "out": "caught and bowled"
+    },
+    {
+     "name": "KIC Asalanka",
+     "runs": 58,
+     "balls": 68,
+     "4s": 9,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Pathum Nissanka",
+     "runs": 35,
+     "balls": 47,
+     "4s": 4,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Mehedi Hasan Miraz",
+     "overs": "10.0",
+     "runs": 48,
+     "wkts": 2
+    },
+    {
+     "name": "Taskin Ahmed",
+     "overs": "10.0",
+     "runs": 51,
+     "wkts": 2
+    },
+    {
+     "name": "Shamim Hossain",
+     "overs": "4.0",
+     "runs": 30,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Bangladesh",
+   "runs": 186,
+   "wkts": 10,
+   "overs": "39.4",
+   "extras": 9,
+   "bat": [
+    {
+     "name": "Towhid Hridoy",
+     "runs": 51,
+     "balls": 78,
+     "4s": 3,
+     "6s": 1,
+     "out": "bowled"
+    },
+    {
+     "name": "Mehedi Hasan Miraz",
+     "runs": 28,
+     "balls": 25,
+     "4s": 4,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Parvez Hossain Emon",
+     "runs": 28,
+     "balls": 44,
+     "4s": 4,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Asitha Fernando",
+     "overs": "7.0",
+     "runs": 33,
+     "wkts": 3
+    },
+    {
+     "name": "PVD Chameera",
+     "overs": "8.0",
+     "runs": 51,
+     "wkts": 3
+    },
+    {
+     "name": "Dunith Wellalage",
+     "overs": "8.0",
+     "runs": 33,
+     "wkts": 2
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Sri Lanka",
+   "runs": [
+    7,
+    12,
+    13,
+    21,
+    26,
+    33,
+    36,
+    41,
+    50,
+    51,
+    54,
+    58,
+    65,
+    66,
+    69,
+    71,
+    79,
+    84,
+    90,
+    95,
+    100,
+    103,
+    108,
+    116,
+    120,
+    128,
+    133,
+    138,
+    142,
+    147,
+    156,
+    166,
+    172,
+    182,
+    189,
+    193,
+    199,
+    205,
+    214,
+    222,
+    225,
+    231,
+    233,
+    241,
+    249,
+    256,
+    259,
+    270,
+    281,
+    285
+   ],
+   "wkts": [
+    4,
+    15,
+    21,
+    41,
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "team": "Bangladesh",
+   "runs": [
+    9,
+    15,
+    19,
+    20,
+    25,
+    33,
+    35,
+    47,
+    51,
+    55,
+    55,
+    57,
+    61,
+    64,
+    66,
+    74,
+    81,
+    89,
+    94,
+    102,
+    105,
+    109,
+    110,
+    117,
+    121,
+    122,
+    124,
+    124,
+    134,
+    137,
+    142,
+    153,
+    157,
+    159,
+    165,
+    170,
+    171,
+    176,
+    182,
+    186
+   ],
+   "wkts": [
+    3,
+    4,
+    14,
+    21,
+    28,
+    33,
+    35,
+    37,
+    39,
+    40
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Sri Lanka",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 51,
+     "wkts": 1,
+     "balls": 60,
+     "rpo": 5.1
+    },
+    {
+     "phase": "middle",
+     "runs": 171,
+     "wkts": 2,
+     "balls": 180,
+     "rpo": 5.7
+    },
+    {
+     "phase": "death",
+     "runs": 63,
+     "wkts": 4,
+     "balls": 60,
+     "rpo": 6.3
+    }
+   ]
+  },
+  {
+   "team": "Bangladesh",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 55,
+     "wkts": 2,
+     "balls": 60,
+     "rpo": 5.5
+    },
+    {
+     "phase": "middle",
+     "runs": 131,
+     "wkts": 8,
+     "balls": 178,
+     "rpo": 4.42
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

@@ -1,0 +1,225 @@
+{
+ "id": 1478918,
+ "date": "2026-03-06",
+ "comp": "test_w",
+ "compLabel": "Women's Test",
+ "teams": [
+  "India",
+  "Australia"
+ ],
+ "event": "India Women tour of Australia",
+ "matchNo": null,
+ "result": "Australia won by 10 wickets",
+ "venue": "WACA, Perth",
+ "season": "2025/26",
+ "format": "Test",
+ "city": "Perth",
+ "toss": "Australia won the toss and chose to field",
+ "pom": "Annabel Sutherland",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1478918.html",
+ "innings": [
+  {
+   "team": "India",
+   "runs": 198,
+   "wkts": 10,
+   "overs": "62.4",
+   "extras": 5,
+   "bat": [
+    {
+     "name": "Jemimah Rodrigues",
+     "runs": 52,
+     "balls": 84,
+     "4s": 7,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Shafali Verma",
+     "runs": 35,
+     "balls": 48,
+     "4s": 6,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Kashvee Gautam",
+     "runs": 34,
+     "balls": 54,
+     "4s": 3,
+     "6s": 0,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Annabel Sutherland",
+     "overs": "17.0",
+     "runs": 46,
+     "wkts": 4
+    },
+    {
+     "name": "LK Hamilton",
+     "overs": "11.0",
+     "runs": 31,
+     "wkts": 3
+    },
+    {
+     "name": "D Brown",
+     "overs": "12.4",
+     "runs": 41,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "Australia",
+   "runs": 323,
+   "wkts": 10,
+   "overs": "90.4",
+   "extras": 17,
+   "bat": [
+    {
+     "name": "Annabel Sutherland",
+     "runs": 129,
+     "balls": 171,
+     "4s": 17,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Ellyse Perry",
+     "runs": 76,
+     "balls": 116,
+     "4s": 10,
+     "6s": 1,
+     "out": "lbw"
+    },
+    {
+     "name": "LK Hamilton",
+     "runs": 23,
+     "balls": 54,
+     "4s": 3,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Sayali Satghare",
+     "overs": "18.4",
+     "runs": 50,
+     "wkts": 4
+    },
+    {
+     "name": "Deepti Sharma",
+     "overs": "17.0",
+     "runs": 67,
+     "wkts": 2
+    },
+    {
+     "name": "Kranti Goud",
+     "overs": "22.0",
+     "runs": 72,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "India",
+   "runs": 149,
+   "wkts": 10,
+   "overs": "48.2",
+   "extras": 12,
+   "bat": [
+    {
+     "name": "Pratika Rawal",
+     "runs": 63,
+     "balls": 137,
+     "4s": 8,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "S Rana",
+     "runs": 30,
+     "balls": 54,
+     "4s": 3,
+     "6s": 0,
+     "out": "bowled"
+    },
+    {
+     "name": "Jemimah Rodrigues",
+     "runs": 14,
+     "balls": 15,
+     "4s": 3,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "LK Hamilton",
+     "overs": "8.0",
+     "runs": 32,
+     "wkts": 3
+    },
+    {
+     "name": "Ashleigh Gardner",
+     "overs": "4.2",
+     "runs": 8,
+     "wkts": 2
+    },
+    {
+     "name": "Annabel Sutherland",
+     "overs": "6.0",
+     "runs": 15,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "Australia",
+   "runs": 28,
+   "wkts": 0,
+   "overs": "4.3",
+   "extras": 1,
+   "bat": [
+    {
+     "name": "Georgia Voll",
+     "runs": 16,
+     "balls": 13,
+     "4s": 4,
+     "6s": 0,
+     "out": "not out"
+    },
+    {
+     "name": "Phoebe Litchfield",
+     "runs": 11,
+     "balls": 14,
+     "4s": 1,
+     "6s": 0,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Sayali Satghare",
+     "overs": "2.0",
+     "runs": 7,
+     "wkts": 0
+    },
+    {
+     "name": "Kashvee Gautam",
+     "overs": "2.3",
+     "runs": 20,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

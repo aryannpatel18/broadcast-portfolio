@@ -1,0 +1,258 @@
+{
+ "id": 1462186,
+ "date": "2025-01-21",
+ "comp": "ilt20",
+ "compLabel": "ILT20",
+ "teams": [
+  "MI Emirates",
+  "Abu Dhabi Knight Riders"
+ ],
+ "event": "International League T20",
+ "matchNo": "14",
+ "result": "MI Emirates won by 28 runs",
+ "venue": "Zayed Stadium, Abu Dhabi",
+ "season": "2024/25",
+ "format": "T20",
+ "city": "Abu Dhabi",
+ "toss": "Abu Dhabi Knight Riders won the toss and chose to field",
+ "pom": "Romario Shepherd",
+ "hub": "ilt20",
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1462186.html",
+ "innings": [
+  {
+   "team": "MI Emirates",
+   "runs": 186,
+   "wkts": 6,
+   "overs": "20.0",
+   "extras": 16,
+   "bat": [
+    {
+     "name": "Nicholas Pooran",
+     "runs": 49,
+     "balls": 26,
+     "4s": 5,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "Romario Shepherd",
+     "runs": 38,
+     "balls": 13,
+     "4s": 4,
+     "6s": 3,
+     "out": "not out"
+    },
+    {
+     "name": "Waseem Muhammad",
+     "runs": 38,
+     "balls": 35,
+     "4s": 1,
+     "6s": 3,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Jason Holder",
+     "overs": "4.0",
+     "runs": 38,
+     "wkts": 2
+    },
+    {
+     "name": "Ali Khan",
+     "overs": "4.0",
+     "runs": 58,
+     "wkts": 2
+    },
+    {
+     "name": "Ibrar Ahmad",
+     "overs": "2.0",
+     "runs": 21,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Abu Dhabi Knight Riders",
+   "runs": 158,
+   "wkts": 9,
+   "overs": "20.0",
+   "extras": 25,
+   "bat": [
+    {
+     "name": "Andre Russell",
+     "runs": 37,
+     "balls": 23,
+     "4s": 3,
+     "6s": 3,
+     "out": "not out"
+    },
+    {
+     "name": "AGS Gous",
+     "runs": 34,
+     "balls": 34,
+     "4s": 2,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Kyle Mayers",
+     "runs": 22,
+     "balls": 14,
+     "4s": 0,
+     "6s": 3,
+     "out": "run out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Romario Shepherd",
+     "overs": "2.0",
+     "runs": 14,
+     "wkts": 2
+    },
+    {
+     "name": "AS Joseph",
+     "overs": "4.0",
+     "runs": 33,
+     "wkts": 2
+    },
+    {
+     "name": "Waqar Salamkheil",
+     "overs": "3.0",
+     "runs": 13,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "MI Emirates",
+   "runs": [
+    4,
+    13,
+    24,
+    30,
+    38,
+    46,
+    62,
+    69,
+    76,
+    80,
+    85,
+    92,
+    97,
+    105,
+    111,
+    120,
+    126,
+    140,
+    159,
+    186
+   ],
+   "wkts": [
+    6,
+    10,
+    11,
+    14,
+    16,
+    19
+   ]
+  },
+  {
+   "team": "Abu Dhabi Knight Riders",
+   "runs": [
+    12,
+    20,
+    30,
+    45,
+    48,
+    56,
+    60,
+    67,
+    73,
+    76,
+    81,
+    83,
+    88,
+    96,
+    112,
+    123,
+    136,
+    145,
+    154,
+    158
+   ],
+   "wkts": [
+    4,
+    5,
+    6,
+    6,
+    12,
+    13,
+    18,
+    19,
+    20
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "MI Emirates",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 46,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 7.67
+    },
+    {
+     "phase": "middle",
+     "runs": 65,
+     "wkts": 3,
+     "balls": 54,
+     "rpo": 7.22
+    },
+    {
+     "phase": "death",
+     "runs": 75,
+     "wkts": 2,
+     "balls": 30,
+     "rpo": 15.0
+    }
+   ]
+  },
+  {
+   "team": "Abu Dhabi Knight Riders",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 56,
+     "wkts": 4,
+     "balls": 36,
+     "rpo": 9.33
+    },
+    {
+     "phase": "middle",
+     "runs": 56,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 6.22
+    },
+    {
+     "phase": "death",
+     "runs": 46,
+     "wkts": 3,
+     "balls": 30,
+     "rpo": 9.2
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

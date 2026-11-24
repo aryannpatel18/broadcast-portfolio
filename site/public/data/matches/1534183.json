@@ -1,0 +1,254 @@
+{
+ "id": 1534183,
+ "date": "2026-08-12",
+ "comp": "cpl",
+ "compLabel": "CPL",
+ "teams": [
+  "St Lucia Kings",
+  "St Kitts and Nevis Patriots"
+ ],
+ "event": "Caribbean Premier League",
+ "matchNo": "5",
+ "result": "St Kitts and Nevis Patriots won by 5 wickets",
+ "venue": "Darren Sammy National Cricket Stadium, Gros Islet, St Lucia",
+ "season": "2026",
+ "format": "T20",
+ "city": "Gros Islet",
+ "toss": "St Lucia Kings won the toss and chose to bat",
+ "pom": "ADS Fletcher",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1534183.html",
+ "innings": [
+  {
+   "team": "St Lucia Kings",
+   "runs": 155,
+   "wkts": 8,
+   "overs": "20.0",
+   "extras": 5,
+   "bat": [
+    {
+     "name": "J Andrew",
+     "runs": 58,
+     "balls": 42,
+     "4s": 2,
+     "6s": 4,
+     "out": "bowled"
+    },
+    {
+     "name": "K Pooran",
+     "runs": 54,
+     "balls": 30,
+     "4s": 7,
+     "6s": 3,
+     "out": "run out"
+    },
+    {
+     "name": "KIC Asalanka",
+     "runs": 14,
+     "balls": 11,
+     "4s": 1,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Jason Holder",
+     "overs": "4.0",
+     "runs": 20,
+     "wkts": 3
+    },
+    {
+     "name": "SN Netravalkar",
+     "overs": "4.0",
+     "runs": 32,
+     "wkts": 3
+    },
+    {
+     "name": "OC McCoy",
+     "overs": "4.0",
+     "runs": 34,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "St Kitts and Nevis Patriots",
+   "runs": 156,
+   "wkts": 5,
+   "overs": "17.4",
+   "extras": 10,
+   "bat": [
+    {
+     "name": "ADS Fletcher",
+     "runs": 48,
+     "balls": 41,
+     "4s": 3,
+     "6s": 1,
+     "out": "not out"
+    },
+    {
+     "name": "Kyle Mayers",
+     "runs": 32,
+     "balls": 16,
+     "4s": 3,
+     "6s": 3,
+     "out": "caught"
+    },
+    {
+     "name": "KO Wickham",
+     "runs": 19,
+     "balls": 20,
+     "4s": 1,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Maheesh Theekshana",
+     "overs": "4.0",
+     "runs": 22,
+     "wkts": 2
+    },
+    {
+     "name": "J Bishop",
+     "overs": "4.0",
+     "runs": 25,
+     "wkts": 1
+    },
+    {
+     "name": "Roston Chase",
+     "overs": "4.0",
+     "runs": 32,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "St Lucia Kings",
+   "runs": [
+    4,
+    12,
+    12,
+    20,
+    44,
+    57,
+    65,
+    69,
+    72,
+    82,
+    94,
+    105,
+    109,
+    117,
+    133,
+    135,
+    139,
+    141,
+    149,
+    155
+   ],
+   "wkts": [
+    1,
+    3,
+    11,
+    16,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "team": "St Kitts and Nevis Patriots",
+   "runs": [
+    13,
+    23,
+    24,
+    51,
+    54,
+    59,
+    68,
+    73,
+    79,
+    90,
+    97,
+    105,
+    115,
+    123,
+    134,
+    138,
+    146,
+    156
+   ],
+   "wkts": [
+    2,
+    5,
+    11,
+    14,
+    16
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "St Lucia Kings",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 57,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 9.5
+    },
+    {
+     "phase": "middle",
+     "runs": 76,
+     "wkts": 1,
+     "balls": 54,
+     "rpo": 8.44
+    },
+    {
+     "phase": "death",
+     "runs": 22,
+     "wkts": 5,
+     "balls": 30,
+     "rpo": 4.4
+    }
+   ]
+  },
+  {
+   "team": "St Kitts and Nevis Patriots",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 59,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 9.83
+    },
+    {
+     "phase": "middle",
+     "runs": 75,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 8.33
+    },
+    {
+     "phase": "death",
+     "runs": 22,
+     "wkts": 1,
+     "balls": 16,
+     "rpo": 8.25
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

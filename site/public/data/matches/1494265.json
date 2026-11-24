@@ -1,0 +1,241 @@
+{
+ "id": 1494265,
+ "date": "2026-01-04",
+ "comp": "sa20",
+ "compLabel": "SA20",
+ "teams": [
+  "MI Cape Town",
+  "Paarl Royals"
+ ],
+ "event": "SA20",
+ "matchNo": "13",
+ "result": "Paarl Royals won by 7 wickets",
+ "venue": "Newlands, Cape Town",
+ "season": "2025/26",
+ "format": "T20",
+ "city": "Cape Town",
+ "toss": "MI Cape Town won the toss and chose to bat",
+ "pom": "Sikandar Raza",
+ "hub": "sa20",
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1494265.html",
+ "innings": [
+  {
+   "team": "MI Cape Town",
+   "runs": 88,
+   "wkts": 10,
+   "overs": "18.4",
+   "extras": 3,
+   "bat": [
+    {
+     "name": "RR Hendricks",
+     "runs": 18,
+     "balls": 24,
+     "4s": 1,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Ryan Rickelton",
+     "runs": 17,
+     "balls": 18,
+     "4s": 1,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Nicholas Pooran",
+     "runs": 17,
+     "balls": 25,
+     "4s": 2,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Sikandar Raza",
+     "overs": "4.0",
+     "runs": 13,
+     "wkts": 4
+    },
+    {
+     "name": "OEG Baartman",
+     "overs": "2.4",
+     "runs": 8,
+     "wkts": 2
+    },
+    {
+     "name": "N Mokoena",
+     "overs": "3.0",
+     "runs": 10,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "Paarl Royals",
+   "runs": 90,
+   "wkts": 3,
+   "overs": "13.0",
+   "extras": 8,
+   "bat": [
+    {
+     "name": "AM Tribe",
+     "runs": 34,
+     "balls": 28,
+     "4s": 3,
+     "6s": 2,
+     "out": "bowled"
+    },
+    {
+     "name": "David Miller",
+     "runs": 19,
+     "balls": 9,
+     "4s": 2,
+     "6s": 1,
+     "out": "not out"
+    },
+    {
+     "name": "RA Herman",
+     "runs": 18,
+     "balls": 24,
+     "4s": 2,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Corbin Bosch",
+     "overs": "2.0",
+     "runs": 9,
+     "wkts": 1
+    },
+    {
+     "name": "Trent Boult",
+     "overs": "3.0",
+     "runs": 22,
+     "wkts": 1
+    },
+    {
+     "name": "Rashid Khan",
+     "overs": "4.0",
+     "runs": 28,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "MI Cape Town",
+   "runs": [
+    3,
+    5,
+    20,
+    22,
+    27,
+    33,
+    35,
+    38,
+    45,
+    53,
+    56,
+    61,
+    63,
+    73,
+    79,
+    81,
+    85,
+    85,
+    88
+   ],
+   "wkts": [
+    5,
+    6,
+    11,
+    13,
+    16,
+    17,
+    17,
+    18,
+    19,
+    19
+   ]
+  },
+  {
+   "team": "Paarl Royals",
+   "runs": [
+    3,
+    4,
+    9,
+    20,
+    35,
+    46,
+    55,
+    58,
+    59,
+    66,
+    70,
+    76,
+    90
+   ],
+   "wkts": [
+    1,
+    8,
+    11
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "MI Cape Town",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 33,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 5.5
+    },
+    {
+     "phase": "middle",
+     "runs": 46,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 5.11
+    },
+    {
+     "phase": "death",
+     "runs": 9,
+     "wkts": 6,
+     "balls": 22,
+     "rpo": 2.45
+    }
+   ]
+  },
+  {
+   "team": "Paarl Royals",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 46,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 7.67
+    },
+    {
+     "phase": "middle",
+     "runs": 44,
+     "wkts": 2,
+     "balls": 42,
+     "rpo": 6.29
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

@@ -1,0 +1,256 @@
+{
+ "id": 1501318,
+ "date": "2025-12-02",
+ "comp": "ilt20",
+ "compLabel": "ILT20",
+ "teams": [
+  "Dubai Capitals",
+  "Desert Vipers"
+ ],
+ "event": "International League T20",
+ "matchNo": "1",
+ "result": "Desert Vipers won by 4 wickets",
+ "venue": "Dubai International Stadium",
+ "season": "2025/26",
+ "format": "T20",
+ "city": "Dubai",
+ "toss": "Desert Vipers won the toss and chose to field",
+ "pom": "AGS Gous",
+ "hub": "ilt20",
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1501318.html",
+ "innings": [
+  {
+   "team": "Dubai Capitals",
+   "runs": 150,
+   "wkts": 8,
+   "overs": "20.0",
+   "extras": 14,
+   "bat": [
+    {
+     "name": "Rovman Powell",
+     "runs": 39,
+     "balls": 22,
+     "4s": 4,
+     "6s": 2,
+     "out": "bowled"
+    },
+    {
+     "name": "Mohammad Nabi",
+     "runs": 29,
+     "balls": 23,
+     "4s": 2,
+     "6s": 2,
+     "out": "bowled"
+    },
+    {
+     "name": "Shayan Jahangir",
+     "runs": 19,
+     "balls": 15,
+     "4s": 3,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Noor Ahmad",
+     "overs": "4.0",
+     "runs": 25,
+     "wkts": 2
+    },
+    {
+     "name": "David Payne",
+     "overs": "4.0",
+     "runs": 26,
+     "wkts": 2
+    },
+    {
+     "name": "Khuzaima Tanveer",
+     "overs": "4.0",
+     "runs": 35,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "Desert Vipers",
+   "runs": 151,
+   "wkts": 6,
+   "overs": "19.0",
+   "extras": 3,
+   "bat": [
+    {
+     "name": "AGS Gous",
+     "runs": 58,
+     "balls": 36,
+     "4s": 6,
+     "6s": 3,
+     "out": "bowled"
+    },
+    {
+     "name": "Fakhar Zaman",
+     "runs": 26,
+     "balls": 15,
+     "4s": 1,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "DW Lawrence",
+     "runs": 19,
+     "balls": 16,
+     "4s": 1,
+     "6s": 0,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Waqar Salamkheil",
+     "overs": "4.0",
+     "runs": 18,
+     "wkts": 2
+    },
+    {
+     "name": "SW Currie",
+     "overs": "4.0",
+     "runs": 36,
+     "wkts": 2
+    },
+    {
+     "name": "Mohammad Nabi",
+     "overs": "3.0",
+     "runs": 21,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Dubai Capitals",
+   "runs": [
+    7,
+    13,
+    23,
+    28,
+    31,
+    32,
+    42,
+    52,
+    59,
+    62,
+    67,
+    74,
+    74,
+    85,
+    102,
+    110,
+    117,
+    131,
+    137,
+    150
+   ],
+   "wkts": [
+    3,
+    4,
+    6,
+    7,
+    12,
+    15,
+    19,
+    20
+   ]
+  },
+  {
+   "team": "Desert Vipers",
+   "runs": [
+    9,
+    16,
+    23,
+    44,
+    51,
+    64,
+    67,
+    75,
+    79,
+    87,
+    90,
+    101,
+    109,
+    118,
+    128,
+    132,
+    137,
+    143,
+    151
+   ],
+   "wkts": [
+    5,
+    10,
+    13,
+    13,
+    15,
+    17
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Dubai Capitals",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 32,
+     "wkts": 3,
+     "balls": 36,
+     "rpo": 5.33
+    },
+    {
+     "phase": "middle",
+     "runs": 70,
+     "wkts": 3,
+     "balls": 54,
+     "rpo": 7.78
+    },
+    {
+     "phase": "death",
+     "runs": 48,
+     "wkts": 2,
+     "balls": 30,
+     "rpo": 9.6
+    }
+   ]
+  },
+  {
+   "team": "Desert Vipers",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 64,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 10.67
+    },
+    {
+     "phase": "middle",
+     "runs": 64,
+     "wkts": 4,
+     "balls": 54,
+     "rpo": 7.11
+    },
+    {
+     "phase": "death",
+     "runs": 23,
+     "wkts": 1,
+     "balls": 24,
+     "rpo": 5.75
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

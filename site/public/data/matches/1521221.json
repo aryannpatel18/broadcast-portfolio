@@ -1,0 +1,246 @@
+{
+ "id": 1521221,
+ "date": "2026-08-08",
+ "comp": "hundred_w",
+ "compLabel": "The Hundred (women)",
+ "teams": [
+  "MI London",
+  "Trent Rockets"
+ ],
+ "event": "The Hundred Women's Competition",
+ "matchNo": "25",
+ "result": "Trent Rockets won by 9 wickets",
+ "venue": "The Oval",
+ "season": "2026",
+ "format": "100",
+ "city": "London",
+ "toss": "Trent Rockets won the toss and chose to field",
+ "pom": "Nat Sciver-Brunt",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1521221.html",
+ "innings": [
+  {
+   "team": "MI London",
+   "runs": 121,
+   "wkts": 5,
+   "overs": "20.0",
+   "extras": 5,
+   "bat": [
+    {
+     "name": "KM Chathli",
+     "runs": 31,
+     "balls": 27,
+     "4s": 5,
+     "6s": 0,
+     "out": "lbw"
+    },
+    {
+     "name": "AZ Monaghan",
+     "runs": 27,
+     "balls": 21,
+     "4s": 2,
+     "6s": 0,
+     "out": "not out"
+    },
+    {
+     "name": "Chinelle Henry",
+     "runs": 27,
+     "balls": 21,
+     "4s": 4,
+     "6s": 0,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "SL Bates",
+     "overs": "4.0",
+     "runs": 13,
+     "wkts": 3
+    },
+    {
+     "name": "CN Phillips",
+     "overs": "4.0",
+     "runs": 24,
+     "wkts": 1
+    },
+    {
+     "name": "GA Elwiss",
+     "overs": "4.0",
+     "runs": 25,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Trent Rockets",
+   "runs": 125,
+   "wkts": 1,
+   "overs": "16.2",
+   "extras": 4,
+   "bat": [
+    {
+     "name": "Nat Sciver-Brunt",
+     "runs": 67,
+     "balls": 36,
+     "4s": 9,
+     "6s": 1,
+     "out": "not out"
+    },
+    {
+     "name": "Beth Mooney",
+     "runs": 54,
+     "balls": 44,
+     "4s": 6,
+     "6s": 0,
+     "out": "not out"
+    },
+    {
+     "name": "SIR Dunkley",
+     "runs": 0,
+     "balls": 3,
+     "4s": 0,
+     "6s": 0,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Tara Norris",
+     "overs": "4.0",
+     "runs": 26,
+     "wkts": 1
+    },
+    {
+     "name": "K Moore",
+     "overs": "1.0",
+     "runs": 8,
+     "wkts": 0
+    },
+    {
+     "name": "A Stonehouse",
+     "overs": "1.0",
+     "runs": 9,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "MI London",
+   "runs": [
+    5,
+    10,
+    12,
+    19,
+    28,
+    32,
+    38,
+    40,
+    48,
+    49,
+    63,
+    69,
+    73,
+    76,
+    81,
+    92,
+    96,
+    107,
+    114,
+    121
+   ],
+   "wkts": [
+    6,
+    8,
+    10,
+    10,
+    14
+   ]
+  },
+  {
+   "team": "Trent Rockets",
+   "runs": [
+    2,
+    7,
+    15,
+    21,
+    27,
+    39,
+    43,
+    52,
+    58,
+    68,
+    75,
+    84,
+    94,
+    108,
+    113,
+    120,
+    125
+   ],
+   "wkts": [
+    2
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "MI London",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 28,
+     "wkts": 0,
+     "balls": 25,
+     "rpo": 6.72
+    },
+    {
+     "phase": "middle",
+     "runs": 53,
+     "wkts": 5,
+     "balls": 50,
+     "rpo": 6.36
+    },
+    {
+     "phase": "death",
+     "runs": 40,
+     "wkts": 0,
+     "balls": 25,
+     "rpo": 9.6
+    }
+   ]
+  },
+  {
+   "team": "Trent Rockets",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 27,
+     "wkts": 1,
+     "balls": 25,
+     "rpo": 6.48
+    },
+    {
+     "phase": "middle",
+     "runs": 86,
+     "wkts": 0,
+     "balls": 50,
+     "rpo": 10.32
+    },
+    {
+     "phase": "death",
+     "runs": 12,
+     "wkts": 0,
+     "balls": 7,
+     "rpo": 10.29
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

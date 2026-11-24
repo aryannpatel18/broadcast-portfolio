@@ -1,0 +1,255 @@
+{
+ "id": 1528566,
+ "date": "2026-06-26",
+ "comp": "mlc",
+ "compLabel": "MLC",
+ "teams": [
+  "MI New York",
+  "Texas Super Kings"
+ ],
+ "event": "Major League Cricket",
+ "matchNo": "10",
+ "result": "Texas Super Kings won by 6 wickets",
+ "venue": "Oakland Coliseum, Oakland",
+ "season": "2026",
+ "format": "T20",
+ "city": "Oakland",
+ "toss": "Texas Super Kings won the toss and chose to field",
+ "pom": "Donovan Ferreira",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1528566.html",
+ "innings": [
+  {
+   "team": "MI New York",
+   "runs": 127,
+   "wkts": 9,
+   "overs": "20.0",
+   "extras": 6,
+   "bat": [
+    {
+     "name": "Sunny Patel",
+     "runs": 26,
+     "balls": 24,
+     "4s": 3,
+     "6s": 0,
+     "out": "not out"
+    },
+    {
+     "name": "Corbin Bosch",
+     "runs": 24,
+     "balls": 27,
+     "4s": 2,
+     "6s": 0,
+     "out": "bowled"
+    },
+    {
+     "name": "Tajinder Singh",
+     "runs": 22,
+     "balls": 10,
+     "4s": 2,
+     "6s": 2,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Donovan Ferreira",
+     "overs": "4.0",
+     "runs": 14,
+     "wkts": 3
+    },
+    {
+     "name": "Adam Milne",
+     "overs": "4.0",
+     "runs": 22,
+     "wkts": 2
+    },
+    {
+     "name": "PWA Mulder",
+     "overs": "2.0",
+     "runs": 17,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Texas Super Kings",
+   "runs": 132,
+   "wkts": 4,
+   "overs": "19.0",
+   "extras": 4,
+   "bat": [
+    {
+     "name": "SR Mukkamalla",
+     "runs": 38,
+     "balls": 37,
+     "4s": 3,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "Milind Kumar",
+     "runs": 22,
+     "balls": 17,
+     "4s": 2,
+     "6s": 0,
+     "out": "run out"
+    },
+    {
+     "name": "PWA Mulder",
+     "runs": 19,
+     "balls": 15,
+     "4s": 2,
+     "6s": 1,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "R Ugarkar",
+     "overs": "4.0",
+     "runs": 16,
+     "wkts": 2
+    },
+    {
+     "name": "Tajinder Singh",
+     "overs": "4.0",
+     "runs": 29,
+     "wkts": 1
+    },
+    {
+     "name": "Sunny Patel",
+     "overs": "1.0",
+     "runs": 10,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "MI New York",
+   "runs": [
+    10,
+    12,
+    20,
+    25,
+    32,
+    50,
+    53,
+    56,
+    59,
+    63,
+    63,
+    64,
+    68,
+    77,
+    84,
+    88,
+    99,
+    106,
+    117,
+    127
+   ],
+   "wkts": [
+    2,
+    4,
+    6,
+    7,
+    7,
+    11,
+    12,
+    17,
+    20
+   ]
+  },
+  {
+   "team": "Texas Super Kings",
+   "runs": [
+    3,
+    9,
+    21,
+    28,
+    37,
+    39,
+    49,
+    56,
+    58,
+    62,
+    67,
+    73,
+    77,
+    89,
+    96,
+    99,
+    109,
+    120,
+    132
+   ],
+   "wkts": [
+    4,
+    10,
+    14,
+    16
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "MI New York",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 50,
+     "wkts": 3,
+     "balls": 36,
+     "rpo": 8.33
+    },
+    {
+     "phase": "middle",
+     "runs": 34,
+     "wkts": 4,
+     "balls": 54,
+     "rpo": 3.78
+    },
+    {
+     "phase": "death",
+     "runs": 43,
+     "wkts": 2,
+     "balls": 30,
+     "rpo": 8.6
+    }
+   ]
+  },
+  {
+   "team": "Texas Super Kings",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 39,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 6.5
+    },
+    {
+     "phase": "middle",
+     "runs": 57,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 6.33
+    },
+    {
+     "phase": "death",
+     "runs": 36,
+     "wkts": 1,
+     "balls": 24,
+     "rpo": 9.0
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

@@ -1,0 +1,252 @@
+{
+ "id": 1471004,
+ "date": "2025-08-07",
+ "comp": "hundred_m",
+ "compLabel": "The Hundred (men)",
+ "teams": [
+  "Welsh Fire",
+  "Northern Superchargers"
+ ],
+ "event": "The Hundred Men's Competition",
+ "matchNo": "3",
+ "result": "Northern Superchargers won by 8 wickets",
+ "venue": "Headingley",
+ "season": "2025",
+ "format": "100",
+ "city": "Leeds",
+ "toss": "Northern Superchargers won the toss and chose to field",
+ "pom": "Z Crawley",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1471004.html",
+ "innings": [
+  {
+   "team": "Welsh Fire",
+   "runs": 143,
+   "wkts": 9,
+   "overs": "20.0",
+   "extras": 3,
+   "bat": [
+    {
+     "name": "Jonny Bairstow",
+     "runs": 42,
+     "balls": 23,
+     "4s": 7,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Steven Smith",
+     "runs": 29,
+     "balls": 18,
+     "4s": 2,
+     "6s": 1,
+     "out": "bowled"
+    },
+    {
+     "name": "TB Abell",
+     "runs": 18,
+     "balls": 11,
+     "4s": 3,
+     "6s": 0,
+     "out": "run out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Adil Rashid",
+     "overs": "4.0",
+     "runs": 25,
+     "wkts": 2
+    },
+    {
+     "name": "Imad Wasim",
+     "overs": "4.0",
+     "runs": 26,
+     "wkts": 2
+    },
+    {
+     "name": "MJ Potts",
+     "overs": "3.0",
+     "runs": 26,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "Northern Superchargers",
+   "runs": 147,
+   "wkts": 2,
+   "overs": "17.4",
+   "extras": 10,
+   "bat": [
+    {
+     "name": "Z Crawley",
+     "runs": 67,
+     "balls": 38,
+     "4s": 5,
+     "6s": 4,
+     "out": "not out"
+    },
+    {
+     "name": "DJ Malan",
+     "runs": 41,
+     "balls": 29,
+     "4s": 4,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "Harry Brook",
+     "runs": 25,
+     "balls": 15,
+     "4s": 1,
+     "6s": 2,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Riley Meredith",
+     "overs": "4.0",
+     "runs": 33,
+     "wkts": 2
+    },
+    {
+     "name": "SA Zaib",
+     "overs": "1.0",
+     "runs": 5,
+     "wkts": 0
+    },
+    {
+     "name": "LWP Wells",
+     "overs": "1.0",
+     "runs": 8,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Welsh Fire",
+   "runs": [
+    6,
+    13,
+    23,
+    34,
+    46,
+    52,
+    61,
+    68,
+    78,
+    82,
+    89,
+    96,
+    101,
+    103,
+    110,
+    122,
+    127,
+    133,
+    136,
+    143
+   ],
+   "wkts": [
+    8,
+    8,
+    9,
+    13,
+    14,
+    17,
+    18,
+    18,
+    19
+   ]
+  },
+  {
+   "team": "Northern Superchargers",
+   "runs": [
+    5,
+    19,
+    31,
+    35,
+    52,
+    60,
+    68,
+    76,
+    85,
+    90,
+    95,
+    100,
+    106,
+    111,
+    120,
+    125,
+    140,
+    147
+   ],
+   "wkts": [
+    11,
+    13
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Welsh Fire",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 46,
+     "wkts": 0,
+     "balls": 25,
+     "rpo": 11.04
+    },
+    {
+     "phase": "middle",
+     "runs": 64,
+     "wkts": 5,
+     "balls": 50,
+     "rpo": 7.68
+    },
+    {
+     "phase": "death",
+     "runs": 33,
+     "wkts": 4,
+     "balls": 25,
+     "rpo": 7.92
+    }
+   ]
+  },
+  {
+   "team": "Northern Superchargers",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 52,
+     "wkts": 0,
+     "balls": 25,
+     "rpo": 12.48
+    },
+    {
+     "phase": "middle",
+     "runs": 68,
+     "wkts": 2,
+     "balls": 50,
+     "rpo": 8.16
+    },
+    {
+     "phase": "death",
+     "runs": 27,
+     "wkts": 0,
+     "balls": 14,
+     "rpo": 11.57
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

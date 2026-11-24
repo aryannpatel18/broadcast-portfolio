@@ -1,0 +1,253 @@
+{
+ "id": 1528563,
+ "date": "2026-06-21",
+ "comp": "mlc",
+ "compLabel": "MLC",
+ "teams": [
+  "Texas Super Kings",
+  "MI New York"
+ ],
+ "event": "Major League Cricket",
+ "matchNo": "7",
+ "result": "MI New York won by 8 wickets",
+ "venue": "Grand Prairie Stadium, Dallas",
+ "season": "2026",
+ "format": "T20",
+ "city": "Dallas",
+ "toss": "MI New York won the toss and chose to field",
+ "pom": "Corbin Bosch",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1528563.html",
+ "innings": [
+  {
+   "team": "Texas Super Kings",
+   "runs": 158,
+   "wkts": 10,
+   "overs": "19.2",
+   "extras": 10,
+   "bat": [
+    {
+     "name": "Shubham Ranjane",
+     "runs": 49,
+     "balls": 36,
+     "4s": 4,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Milind Kumar",
+     "runs": 39,
+     "balls": 30,
+     "4s": 4,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "SR Mukkamalla",
+     "runs": 17,
+     "balls": 14,
+     "4s": 3,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Corbin Bosch",
+     "overs": "4.0",
+     "runs": 29,
+     "wkts": 4
+    },
+    {
+     "name": "Trent Boult",
+     "overs": "3.2",
+     "runs": 18,
+     "wkts": 3
+    },
+    {
+     "name": "Romario Shepherd",
+     "overs": "3.0",
+     "runs": 28,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "MI New York",
+   "runs": 162,
+   "wkts": 2,
+   "overs": "17.4",
+   "extras": 15,
+   "bat": [
+    {
+     "name": "Nicholas Pooran",
+     "runs": 68,
+     "balls": 46,
+     "4s": 6,
+     "6s": 3,
+     "out": "not out"
+    },
+    {
+     "name": "MD Patel",
+     "runs": 46,
+     "balls": 34,
+     "4s": 4,
+     "6s": 1,
+     "out": "lbw"
+    },
+    {
+     "name": "Quinton de Kock",
+     "runs": 26,
+     "balls": 16,
+     "4s": 2,
+     "6s": 2,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Amshi de Silva",
+     "overs": "3.0",
+     "runs": 29,
+     "wkts": 1
+    },
+    {
+     "name": "GC Viljoen",
+     "overs": "3.1",
+     "runs": 29,
+     "wkts": 1
+    },
+    {
+     "name": "PWA Mulder",
+     "overs": "1.3",
+     "runs": 20,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Texas Super Kings",
+   "runs": [
+    1,
+    13,
+    20,
+    26,
+    35,
+    47,
+    59,
+    64,
+    72,
+    80,
+    86,
+    96,
+    104,
+    113,
+    121,
+    133,
+    145,
+    148,
+    157,
+    158
+   ],
+   "wkts": [
+    1,
+    3,
+    6,
+    13,
+    15,
+    17,
+    18,
+    18,
+    20,
+    20
+   ]
+  },
+  {
+   "team": "MI New York",
+   "runs": [
+    14,
+    19,
+    27,
+    37,
+    49,
+    56,
+    65,
+    70,
+    76,
+    83,
+    89,
+    105,
+    114,
+    116,
+    125,
+    133,
+    141,
+    162
+   ],
+   "wkts": [
+    6,
+    13
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Texas Super Kings",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 47,
+     "wkts": 3,
+     "balls": 36,
+     "rpo": 7.83
+    },
+    {
+     "phase": "middle",
+     "runs": 74,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 8.22
+    },
+    {
+     "phase": "death",
+     "runs": 37,
+     "wkts": 5,
+     "balls": 26,
+     "rpo": 8.54
+    }
+   ]
+  },
+  {
+   "team": "MI New York",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 56,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 9.33
+    },
+    {
+     "phase": "middle",
+     "runs": 69,
+     "wkts": 1,
+     "balls": 54,
+     "rpo": 7.67
+    },
+    {
+     "phase": "death",
+     "runs": 37,
+     "wkts": 0,
+     "balls": 16,
+     "rpo": 13.88
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

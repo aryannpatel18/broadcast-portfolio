@@ -1,0 +1,258 @@
+{
+ "id": 1471033,
+ "date": "2025-08-28",
+ "comp": "hundred_m",
+ "compLabel": "The Hundred (men)",
+ "teams": [
+  "Southern Brave",
+  "Welsh Fire"
+ ],
+ "event": "The Hundred Men's Competition",
+ "matchNo": "32",
+ "result": "Southern Brave won by 4 runs",
+ "venue": "The Rose Bowl, Southampton",
+ "season": "2025",
+ "format": "100",
+ "city": "Southampton",
+ "toss": "Welsh Fire won the toss and chose to field",
+ "pom": "C Overton",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1471033.html",
+ "innings": [
+  {
+   "team": "Southern Brave",
+   "runs": 167,
+   "wkts": 7,
+   "overs": "20.0",
+   "extras": 10,
+   "bat": [
+    {
+     "name": "Jason Roy",
+     "runs": 70,
+     "balls": 39,
+     "4s": 6,
+     "6s": 5,
+     "out": "caught"
+    },
+    {
+     "name": "JL du Plooy",
+     "runs": 30,
+     "balls": 21,
+     "4s": 2,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "C Overton",
+     "runs": 18,
+     "balls": 11,
+     "4s": 3,
+     "6s": 0,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "David Payne",
+     "overs": "4.0",
+     "runs": 17,
+     "wkts": 2
+    },
+    {
+     "name": "Riley Meredith",
+     "overs": "4.0",
+     "runs": 50,
+     "wkts": 2
+    },
+    {
+     "name": "J Hull",
+     "overs": "3.0",
+     "runs": 24,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Welsh Fire",
+   "runs": 163,
+   "wkts": 6,
+   "overs": "20.0",
+   "extras": 9,
+   "bat": [
+    {
+     "name": "Tom Kohler-Cadmore",
+     "runs": 84,
+     "balls": 46,
+     "4s": 3,
+     "6s": 7,
+     "out": "bowled"
+    },
+    {
+     "name": "BI Kellaway",
+     "runs": 33,
+     "balls": 20,
+     "4s": 3,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "TB Abell",
+     "runs": 20,
+     "balls": 15,
+     "4s": 2,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "C Overton",
+     "overs": "4.0",
+     "runs": 22,
+     "wkts": 3
+    },
+    {
+     "name": "JA Thompson",
+     "overs": "4.0",
+     "runs": 29,
+     "wkts": 2
+    },
+    {
+     "name": "JM Coles",
+     "overs": "4.0",
+     "runs": 45,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Southern Brave",
+   "runs": [
+    3,
+    9,
+    16,
+    27,
+    34,
+    37,
+    53,
+    67,
+    74,
+    79,
+    85,
+    89,
+    97,
+    111,
+    127,
+    128,
+    132,
+    143,
+    149,
+    167
+   ],
+   "wkts": [
+    2,
+    3,
+    6,
+    12,
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "team": "Welsh Fire",
+   "runs": [
+    5,
+    8,
+    13,
+    20,
+    24,
+    31,
+    42,
+    51,
+    59,
+    67,
+    79,
+    86,
+    102,
+    109,
+    119,
+    132,
+    140,
+    145,
+    150,
+    163
+   ],
+   "wkts": [
+    1,
+    1,
+    3,
+    9,
+    16,
+    20
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Southern Brave",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 34,
+     "wkts": 2,
+     "balls": 25,
+     "rpo": 8.16
+    },
+    {
+     "phase": "middle",
+     "runs": 93,
+     "wkts": 3,
+     "balls": 50,
+     "rpo": 11.16
+    },
+    {
+     "phase": "death",
+     "runs": 40,
+     "wkts": 2,
+     "balls": 25,
+     "rpo": 9.6
+    }
+   ]
+  },
+  {
+   "team": "Welsh Fire",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 24,
+     "wkts": 3,
+     "balls": 25,
+     "rpo": 5.76
+    },
+    {
+     "phase": "middle",
+     "runs": 95,
+     "wkts": 1,
+     "balls": 50,
+     "rpo": 11.4
+    },
+    {
+     "phase": "death",
+     "runs": 44,
+     "wkts": 2,
+     "balls": 25,
+     "rpo": 10.56
+    }
+   ]
+  }
+ ],
+ "facts": [
+  "Tom Kohler-Cadmore's 84 is the highest score at The Rose Bowl, Southampton in The Hundred (men) matches in the data (since 2021; previous best 73)."
+ ],
+ "win": null,
+ "_display": true
+}

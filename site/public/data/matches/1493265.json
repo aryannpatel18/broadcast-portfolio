@@ -1,0 +1,258 @@
+{
+ "id": 1493265,
+ "date": "2026-01-09",
+ "comp": "bbl",
+ "compLabel": "BBL",
+ "teams": [
+  "Hobart Hurricanes",
+  "Adelaide Strikers"
+ ],
+ "event": "Big Bash League",
+ "matchNo": "28",
+ "result": "Hobart Hurricanes won by 37 runs",
+ "venue": "Bellerive Oval, Hobart",
+ "season": "2025/26",
+ "format": "T20",
+ "city": "Hobart",
+ "toss": "Adelaide Strikers won the toss and chose to field",
+ "pom": "Nathan Ellis",
+ "hub": "bbl",
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1493265.html",
+ "innings": [
+  {
+   "team": "Hobart Hurricanes",
+   "runs": 178,
+   "wkts": 6,
+   "overs": "20.0",
+   "extras": 9,
+   "bat": [
+    {
+     "name": "Mitchell Owen",
+     "runs": 33,
+     "balls": 9,
+     "4s": 2,
+     "6s": 4,
+     "out": "caught"
+    },
+    {
+     "name": "Rehan Ahmed",
+     "runs": 29,
+     "balls": 17,
+     "4s": 2,
+     "6s": 2,
+     "out": "bowled"
+    },
+    {
+     "name": "Matthew Wade",
+     "runs": 27,
+     "balls": 19,
+     "4s": 2,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Jamie Overton",
+     "overs": "2.0",
+     "runs": 13,
+     "wkts": 2
+    },
+    {
+     "name": "Luke Wood",
+     "overs": "4.0",
+     "runs": 48,
+     "wkts": 2
+    },
+    {
+     "name": "Tabraiz Shamsi",
+     "overs": "4.0",
+     "runs": 19,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Adelaide Strikers",
+   "runs": 141,
+   "wkts": 9,
+   "overs": "20.0",
+   "extras": 14,
+   "bat": [
+    {
+     "name": "L Scott",
+     "runs": 91,
+     "balls": 58,
+     "4s": 6,
+     "6s": 5,
+     "out": "not out"
+    },
+    {
+     "name": "Luke Wood",
+     "runs": 11,
+     "balls": 16,
+     "4s": 1,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Jamie Overton",
+     "runs": 8,
+     "balls": 7,
+     "4s": 0,
+     "6s": 1,
+     "out": "stumped"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Rishad Hossain",
+     "overs": "4.0",
+     "runs": 26,
+     "wkts": 3
+    },
+    {
+     "name": "Nathan Ellis",
+     "overs": "2.0",
+     "runs": 7,
+     "wkts": 2
+    },
+    {
+     "name": "Riley Meredith",
+     "overs": "3.0",
+     "runs": 16,
+     "wkts": 2
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Hobart Hurricanes",
+   "runs": [
+    8,
+    29,
+    50,
+    55,
+    62,
+    72,
+    82,
+    84,
+    86,
+    96,
+    101,
+    106,
+    114,
+    123,
+    130,
+    138,
+    151,
+    160,
+    165,
+    178
+   ],
+   "wkts": [
+    3,
+    7,
+    8,
+    14,
+    14,
+    20
+   ]
+  },
+  {
+   "team": "Adelaide Strikers",
+   "runs": [
+    7,
+    7,
+    8,
+    19,
+    21,
+    31,
+    38,
+    48,
+    59,
+    63,
+    66,
+    72,
+    83,
+    93,
+    95,
+    107,
+    110,
+    118,
+    126,
+    141
+   ],
+   "wkts": [
+    2,
+    2,
+    3,
+    3,
+    6,
+    9,
+    10,
+    15,
+    19
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Hobart Hurricanes",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 72,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 12.0
+    },
+    {
+     "phase": "middle",
+     "runs": 58,
+     "wkts": 4,
+     "balls": 54,
+     "rpo": 6.44
+    },
+    {
+     "phase": "death",
+     "runs": 48,
+     "wkts": 1,
+     "balls": 30,
+     "rpo": 9.6
+    }
+   ]
+  },
+  {
+   "team": "Adelaide Strikers",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 31,
+     "wkts": 5,
+     "balls": 36,
+     "rpo": 5.17
+    },
+    {
+     "phase": "middle",
+     "runs": 64,
+     "wkts": 3,
+     "balls": 54,
+     "rpo": 7.11
+    },
+    {
+     "phase": "death",
+     "runs": 46,
+     "wkts": 1,
+     "balls": 30,
+     "rpo": 9.2
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

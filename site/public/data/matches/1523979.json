@@ -1,0 +1,319 @@
+{
+ "id": 1523979,
+ "date": "2026-02-22",
+ "comp": "odi_w",
+ "compLabel": "Women's ODI",
+ "teams": [
+  "Sri Lanka",
+  "West Indies"
+ ],
+ "event": "Sri Lanka Women tour of West Indies",
+ "matchNo": "2",
+ "result": "Sri Lanka won by 14 runs",
+ "venue": "National Cricket Stadium, St George's, Grenada",
+ "season": "2025/26",
+ "format": "ODI",
+ "city": "St George's",
+ "toss": "West Indies won the toss and chose to field",
+ "pom": "RMVD Gunaratne",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1523979.html",
+ "innings": [
+  {
+   "team": "Sri Lanka",
+   "runs": 208,
+   "wkts": 10,
+   "overs": "47.1",
+   "extras": 14,
+   "bat": [
+    {
+     "name": "RMVD Gunaratne",
+     "runs": 58,
+     "balls": 66,
+     "4s": 5,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "H Madavi",
+     "runs": 35,
+     "balls": 64,
+     "4s": 2,
+     "6s": 0,
+     "out": "bowled"
+    },
+    {
+     "name": "AC Jayangani",
+     "runs": 32,
+     "balls": 41,
+     "4s": 6,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Karishma Ramharack",
+     "overs": "9.1",
+     "runs": 26,
+     "wkts": 3
+    },
+    {
+     "name": "Afy Fletcher",
+     "overs": "10.0",
+     "runs": 40,
+     "wkts": 2
+    },
+    {
+     "name": "Hayley Matthews",
+     "overs": "10.0",
+     "runs": 44,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "West Indies",
+   "runs": 194,
+   "wkts": 10,
+   "overs": "48.0",
+   "extras": 8,
+   "bat": [
+    {
+     "name": "J Glasgow",
+     "runs": 50,
+     "balls": 69,
+     "4s": 5,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "SA Campbelle",
+     "runs": 30,
+     "balls": 35,
+     "4s": 3,
+     "6s": 0,
+     "out": "stumped"
+    },
+    {
+     "name": "SR Taylor",
+     "runs": 27,
+     "balls": 45,
+     "4s": 3,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "BMSM Kumari",
+     "overs": "10.0",
+     "runs": 38,
+     "wkts": 3
+    },
+    {
+     "name": "I Ranaweera",
+     "overs": "10.0",
+     "runs": 44,
+     "wkts": 3
+    },
+    {
+     "name": "D Vihanga",
+     "overs": "10.0",
+     "runs": 33,
+     "wkts": 2
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Sri Lanka",
+   "runs": [
+    7,
+    11,
+    12,
+    13,
+    27,
+    32,
+    32,
+    37,
+    39,
+    43,
+    44,
+    46,
+    54,
+    54,
+    60,
+    63,
+    65,
+    67,
+    74,
+    76,
+    80,
+    83,
+    88,
+    92,
+    98,
+    107,
+    109,
+    112,
+    121,
+    127,
+    131,
+    134,
+    145,
+    154,
+    158,
+    171,
+    172,
+    177,
+    178,
+    184,
+    185,
+    190,
+    195,
+    199,
+    201,
+    206,
+    208,
+    208
+   ],
+   "wkts": [
+    9,
+    18,
+    27,
+    30,
+    36,
+    38,
+    41,
+    44,
+    46,
+    48
+   ]
+  },
+  {
+   "team": "West Indies",
+   "runs": [
+    1,
+    2,
+    7,
+    13,
+    14,
+    20,
+    24,
+    25,
+    29,
+    30,
+    31,
+    34,
+    37,
+    43,
+    47,
+    48,
+    52,
+    55,
+    59,
+    63,
+    67,
+    74,
+    81,
+    89,
+    93,
+    93,
+    102,
+    106,
+    114,
+    116,
+    120,
+    126,
+    128,
+    132,
+    135,
+    137,
+    141,
+    146,
+    152,
+    155,
+    158,
+    164,
+    167,
+    173,
+    181,
+    189,
+    192,
+    194
+   ],
+   "wkts": [
+    10,
+    11,
+    22,
+    25,
+    26,
+    30,
+    31,
+    39,
+    47,
+    48
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Sri Lanka",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 43,
+     "wkts": 1,
+     "balls": 60,
+     "rpo": 4.3
+    },
+    {
+     "phase": "middle",
+     "runs": 141,
+     "wkts": 5,
+     "balls": 180,
+     "rpo": 4.7
+    },
+    {
+     "phase": "death",
+     "runs": 24,
+     "wkts": 4,
+     "balls": 43,
+     "rpo": 3.35
+    }
+   ]
+  },
+  {
+   "team": "West Indies",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 30,
+     "wkts": 1,
+     "balls": 60,
+     "rpo": 3.0
+    },
+    {
+     "phase": "middle",
+     "runs": 125,
+     "wkts": 7,
+     "balls": 180,
+     "rpo": 4.17
+    },
+    {
+     "phase": "death",
+     "runs": 39,
+     "wkts": 2,
+     "balls": 48,
+     "rpo": 4.88
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

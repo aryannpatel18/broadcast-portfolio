@@ -16,7 +16,16 @@ export function useCrumb(label) {
   useEffect(() => { set(label); return () => set(null); }, [label]);
 }
 
+// dynamic routes whose parent page isn't a path prefix
+const PARENT = [[/^\/matches\/\d+$/, "/matches/results"], [/^\/players\/.+/, "/players"]];
+
 function chain(path) {
+  const forced = PARENT.find(([re]) => re.test(path));
+  if (forced && byPath[forced[1]]) {
+    const pg = byPath[forced[1]];
+    const g = GROUPS.find((x) => x.id === pg.group);
+    return [[...(g && g.label !== pg.title ? [{ path: g.index ? g.path : null, title: g.label }] : []), pg], { path: null }];
+  }
   const page = PAGES.filter((p) => p.path !== "/" && (path === p.path || path.startsWith(p.path + "/"))).sort((a, b) => b.path.length - a.path.length)[0];
   if (!page) return [];
   const out = [];

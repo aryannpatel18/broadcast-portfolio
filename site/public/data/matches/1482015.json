@@ -1,0 +1,251 @@
+{
+ "id": 1482015,
+ "date": "2025-07-03",
+ "comp": "mlc",
+ "compLabel": "MLC",
+ "teams": [
+  "Los Angeles Knight Riders",
+  "MI New York"
+ ],
+ "event": "Major League Cricket",
+ "matchNo": "24",
+ "result": "MI New York won by 8 wickets",
+ "venue": "Central Broward Regional Park Stadium Turf Ground, Lauderhill",
+ "season": "2025",
+ "format": "T20",
+ "city": "Lauderhill",
+ "toss": "MI New York won the toss and chose to field",
+ "pom": "Trent Boult",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1482015.html",
+ "innings": [
+  {
+   "team": "Los Angeles Knight Riders",
+   "runs": 154,
+   "wkts": 8,
+   "overs": "20.0",
+   "extras": 7,
+   "bat": [
+    {
+     "name": "Sherfane Rutherford",
+     "runs": 86,
+     "balls": 44,
+     "4s": 5,
+     "6s": 6,
+     "out": "caught"
+    },
+    {
+     "name": "Andre Russell",
+     "runs": 15,
+     "balls": 10,
+     "4s": 2,
+     "6s": 1,
+     "out": "bowled"
+    },
+    {
+     "name": "ADS Fletcher",
+     "runs": 11,
+     "balls": 15,
+     "4s": 2,
+     "6s": 0,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Trent Boult",
+     "overs": "4.0",
+     "runs": 17,
+     "wkts": 4
+    },
+    {
+     "name": "KA Pollard",
+     "overs": "3.0",
+     "runs": 15,
+     "wkts": 2
+    },
+    {
+     "name": "NP Kenjige",
+     "overs": "2.0",
+     "runs": 25,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "MI New York",
+   "runs": 155,
+   "wkts": 2,
+   "overs": "17.5",
+   "extras": 12,
+   "bat": [
+    {
+     "name": "Nicholas Pooran",
+     "runs": 62,
+     "balls": 47,
+     "4s": 6,
+     "6s": 2,
+     "out": "not out"
+    },
+    {
+     "name": "MD Patel",
+     "runs": 56,
+     "balls": 44,
+     "4s": 6,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "KA Pollard",
+     "runs": 14,
+     "balls": 6,
+     "4s": 0,
+     "6s": 2,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Sunil Narine",
+     "overs": "4.0",
+     "runs": 26,
+     "wkts": 1
+    },
+    {
+     "name": "Andre Russell",
+     "overs": "4.0",
+     "runs": 43,
+     "wkts": 1
+    },
+    {
+     "name": "SC van Schalkwyk",
+     "overs": "3.0",
+     "runs": 18,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Los Angeles Knight Riders",
+   "runs": [
+    2,
+    17,
+    22,
+    25,
+    29,
+    35,
+    43,
+    47,
+    63,
+    71,
+    75,
+    93,
+    98,
+    103,
+    113,
+    118,
+    128,
+    143,
+    149,
+    154
+   ],
+   "wkts": [
+    1,
+    3,
+    5,
+    10,
+    14,
+    16,
+    18,
+    19
+   ]
+  },
+  {
+   "team": "MI New York",
+   "runs": [
+    11,
+    20,
+    23,
+    26,
+    37,
+    39,
+    49,
+    59,
+    61,
+    73,
+    84,
+    94,
+    100,
+    107,
+    118,
+    124,
+    140,
+    155
+   ],
+   "wkts": [
+    3,
+    17
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Los Angeles Knight Riders",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 35,
+     "wkts": 3,
+     "balls": 36,
+     "rpo": 5.83
+    },
+    {
+     "phase": "middle",
+     "runs": 78,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 8.67
+    },
+    {
+     "phase": "death",
+     "runs": 41,
+     "wkts": 3,
+     "balls": 30,
+     "rpo": 8.2
+    }
+   ]
+  },
+  {
+   "team": "MI New York",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 39,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 6.5
+    },
+    {
+     "phase": "middle",
+     "runs": 79,
+     "wkts": 0,
+     "balls": 54,
+     "rpo": 8.78
+    },
+    {
+     "phase": "death",
+     "runs": 37,
+     "wkts": 1,
+     "balls": 17,
+     "rpo": 13.06
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

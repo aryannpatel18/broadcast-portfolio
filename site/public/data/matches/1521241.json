@@ -1,0 +1,239 @@
+{
+ "id": 1521241,
+ "date": "2026-07-29",
+ "comp": "hundred_m",
+ "compLabel": "The Hundred (men)",
+ "teams": [
+  "Welsh Fire",
+  "Trent Rockets"
+ ],
+ "event": "The Hundred Men's Competition",
+ "matchNo": "11",
+ "result": "Trent Rockets won by 9 wickets",
+ "venue": "Sophia Gardens, Cardiff",
+ "season": "2026",
+ "format": "100",
+ "city": "Cardiff",
+ "toss": "Trent Rockets won the toss and chose to field",
+ "pom": "BM Duckett",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1521241.html",
+ "innings": [
+  {
+   "team": "Welsh Fire",
+   "runs": 122,
+   "wkts": 7,
+   "overs": "20.0",
+   "extras": 7,
+   "bat": [
+    {
+     "name": "Matt Short",
+     "runs": 36,
+     "balls": 26,
+     "4s": 1,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "JM Cox",
+     "runs": 33,
+     "balls": 16,
+     "4s": 0,
+     "6s": 4,
+     "out": "caught"
+    },
+    {
+     "name": "Rachin Ravindra",
+     "runs": 16,
+     "balls": 16,
+     "4s": 1,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Mitchell Santner",
+     "overs": "4.0",
+     "runs": 35,
+     "wkts": 3
+    },
+    {
+     "name": "Matt Henry",
+     "overs": "3.0",
+     "runs": 16,
+     "wkts": 2
+    },
+    {
+     "name": "Mohammad Amir",
+     "overs": "4.0",
+     "runs": 21,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Trent Rockets",
+   "runs": 126,
+   "wkts": 1,
+   "overs": "14.2",
+   "extras": 10,
+   "bat": [
+    {
+     "name": "BM Duckett",
+     "runs": 52,
+     "balls": 45,
+     "4s": 8,
+     "6s": 0,
+     "out": "not out"
+    },
+    {
+     "name": "Finn Allen",
+     "runs": 33,
+     "balls": 19,
+     "4s": 3,
+     "6s": 2,
+     "out": "lbw"
+    },
+    {
+     "name": "T Banton",
+     "runs": 31,
+     "balls": 15,
+     "4s": 4,
+     "6s": 1,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Rachin Ravindra",
+     "overs": "1.0",
+     "runs": 4,
+     "wkts": 1
+    },
+    {
+     "name": "LH Ferguson",
+     "overs": "2.0",
+     "runs": 20,
+     "wkts": 0
+    },
+    {
+     "name": "CR Woakes",
+     "overs": "3.0",
+     "runs": 21,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Welsh Fire",
+   "runs": [
+    5,
+    10,
+    17,
+    19,
+    26,
+    28,
+    32,
+    39,
+    48,
+    59,
+    62,
+    70,
+    72,
+    78,
+    83,
+    92,
+    110,
+    112,
+    117,
+    122
+   ],
+   "wkts": [
+    3,
+    5,
+    11,
+    13,
+    13,
+    17,
+    18
+   ]
+  },
+  {
+   "team": "Trent Rockets",
+   "runs": [
+    4,
+    12,
+    22,
+    37,
+    42,
+    59,
+    66,
+    72,
+    76,
+    85,
+    95,
+    102,
+    113,
+    120,
+    126
+   ],
+   "wkts": [
+    9
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Welsh Fire",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 26,
+     "wkts": 2,
+     "balls": 25,
+     "rpo": 6.24
+    },
+    {
+     "phase": "middle",
+     "runs": 57,
+     "wkts": 3,
+     "balls": 50,
+     "rpo": 6.84
+    },
+    {
+     "phase": "death",
+     "runs": 39,
+     "wkts": 2,
+     "balls": 25,
+     "rpo": 9.36
+    }
+   ]
+  },
+  {
+   "team": "Trent Rockets",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 42,
+     "wkts": 0,
+     "balls": 25,
+     "rpo": 10.08
+    },
+    {
+     "phase": "middle",
+     "runs": 84,
+     "wkts": 1,
+     "balls": 47,
+     "rpo": 10.72
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

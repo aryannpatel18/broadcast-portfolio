@@ -1,0 +1,312 @@
+{
+ "id": 1478901,
+ "date": "2025-08-19",
+ "comp": "odi_m",
+ "compLabel": "Men's ODI",
+ "teams": [
+  "South Africa",
+  "Australia"
+ ],
+ "event": "South Africa tour of Australia",
+ "matchNo": "1",
+ "result": "South Africa won by 98 runs",
+ "venue": "Cazalys Stadium, Cairns",
+ "season": "2025",
+ "format": "ODI",
+ "city": "Cairns",
+ "toss": "Australia won the toss and chose to field",
+ "pom": "Keshav Maharaj",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1478901.html",
+ "innings": [
+  {
+   "team": "South Africa",
+   "runs": 296,
+   "wkts": 8,
+   "overs": "50.0",
+   "extras": 7,
+   "bat": [
+    {
+     "name": "Aiden Markram",
+     "runs": 82,
+     "balls": 81,
+     "4s": 9,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "T Bavuma",
+     "runs": 65,
+     "balls": 74,
+     "4s": 5,
+     "6s": 0,
+     "out": "bowled"
+    },
+    {
+     "name": "MP Breetzke",
+     "runs": 57,
+     "balls": 56,
+     "4s": 7,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Travis Head",
+     "overs": "9.0",
+     "runs": 57,
+     "wkts": 4
+    },
+    {
+     "name": "Ben Dwarshuis",
+     "overs": "9.0",
+     "runs": 53,
+     "wkts": 2
+    },
+    {
+     "name": "Adam Zampa",
+     "overs": "10.0",
+     "runs": 58,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Australia",
+   "runs": 198,
+   "wkts": 10,
+   "overs": "40.5",
+   "extras": 11,
+   "bat": [
+    {
+     "name": "Mitchell Marsh",
+     "runs": 88,
+     "balls": 96,
+     "4s": 10,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Ben Dwarshuis",
+     "runs": 33,
+     "balls": 52,
+     "4s": 3,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Travis Head",
+     "runs": 27,
+     "balls": 24,
+     "4s": 6,
+     "6s": 0,
+     "out": "stumped"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Keshav Maharaj",
+     "overs": "10.0",
+     "runs": 33,
+     "wkts": 5
+    },
+    {
+     "name": "Lungi Ngidi",
+     "overs": "4.5",
+     "runs": 28,
+     "wkts": 2
+    },
+    {
+     "name": "Nandre Burger",
+     "overs": "8.0",
+     "runs": 54,
+     "wkts": 2
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "South Africa",
+   "runs": [
+    0,
+    6,
+    11,
+    16,
+    20,
+    25,
+    32,
+    41,
+    54,
+    56,
+    62,
+    67,
+    71,
+    76,
+    80,
+    85,
+    92,
+    95,
+    106,
+    114,
+    119,
+    124,
+    130,
+    132,
+    133,
+    136,
+    139,
+    149,
+    155,
+    160,
+    164,
+    169,
+    179,
+    184,
+    191,
+    195,
+    202,
+    206,
+    216,
+    223,
+    232,
+    236,
+    242,
+    253,
+    264,
+    271,
+    275,
+    281,
+    285,
+    296
+   ],
+   "wkts": [
+    17,
+    24,
+    40,
+    41,
+    41,
+    46,
+    49,
+    49
+   ]
+  },
+  {
+   "team": "Australia",
+   "runs": [
+    4,
+    14,
+    24,
+    29,
+    50,
+    53,
+    60,
+    61,
+    63,
+    67,
+    70,
+    75,
+    75,
+    79,
+    83,
+    89,
+    93,
+    94,
+    98,
+    103,
+    109,
+    116,
+    121,
+    124,
+    126,
+    133,
+    136,
+    142,
+    153,
+    155,
+    157,
+    160,
+    161,
+    163,
+    168,
+    174,
+    174,
+    180,
+    185,
+    196,
+    198
+   ],
+   "wkts": [
+    8,
+    9,
+    11,
+    13,
+    13,
+    17,
+    33,
+    37,
+    41,
+    41
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "South Africa",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 56,
+     "wkts": 0,
+     "balls": 60,
+     "rpo": 5.6
+    },
+    {
+     "phase": "middle",
+     "runs": 167,
+     "wkts": 3,
+     "balls": 180,
+     "rpo": 5.57
+    },
+    {
+     "phase": "death",
+     "runs": 73,
+     "wkts": 5,
+     "balls": 60,
+     "rpo": 7.3
+    }
+   ]
+  },
+  {
+   "team": "Australia",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 67,
+     "wkts": 2,
+     "balls": 60,
+     "rpo": 6.7
+    },
+    {
+     "phase": "middle",
+     "runs": 129,
+     "wkts": 6,
+     "balls": 180,
+     "rpo": 4.3
+    },
+    {
+     "phase": "death",
+     "runs": 2,
+     "wkts": 2,
+     "balls": 5,
+     "rpo": 2.4
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

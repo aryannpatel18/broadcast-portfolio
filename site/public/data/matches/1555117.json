@@ -1,0 +1,298 @@
+{
+ "id": 1555117,
+ "date": "2026-10-17",
+ "comp": "odi_m",
+ "compLabel": "Men's ODI",
+ "teams": [
+  "Zimbabwe",
+  "Bangladesh"
+ ],
+ "event": "UAE ODI Tri-Series",
+ "matchNo": "1",
+ "result": "Zimbabwe won by 99 runs",
+ "venue": "Zayed Stadium, Abu Dhabi",
+ "season": "2026/27",
+ "format": "ODI",
+ "city": "Abu Dhabi",
+ "toss": "Zimbabwe won the toss and chose to bat",
+ "pom": "CR Ervine",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1555117.html",
+ "innings": [
+  {
+   "team": "Zimbabwe",
+   "runs": 271,
+   "wkts": 8,
+   "overs": "50.0",
+   "extras": 7,
+   "bat": [
+    {
+     "name": "CR Ervine",
+     "runs": 93,
+     "balls": 106,
+     "4s": 9,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "BRM Taylor",
+     "runs": 81,
+     "balls": 101,
+     "4s": 10,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "WP Masakadza",
+     "runs": 21,
+     "balls": 15,
+     "4s": 0,
+     "6s": 2,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Taskin Ahmed",
+     "overs": "10.0",
+     "runs": 44,
+     "wkts": 3
+    },
+    {
+     "name": "Saif Hassan",
+     "overs": "3.0",
+     "runs": 17,
+     "wkts": 2
+    },
+    {
+     "name": "Shoriful Islam",
+     "overs": "10.0",
+     "runs": 47,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "Bangladesh",
+   "runs": 172,
+   "wkts": 10,
+   "overs": "33.4",
+   "extras": 13,
+   "bat": [
+    {
+     "name": "Tanzid Hasan",
+     "runs": 46,
+     "balls": 38,
+     "4s": 9,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Saif Hassan",
+     "runs": 26,
+     "balls": 37,
+     "4s": 3,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Rishad Hossain",
+     "runs": 23,
+     "balls": 33,
+     "4s": 4,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "B Evans",
+     "overs": "6.4",
+     "runs": 45,
+     "wkts": 4
+    },
+    {
+     "name": "WP Masakadza",
+     "overs": "6.0",
+     "runs": 18,
+     "wkts": 2
+    },
+    {
+     "name": "Sikandar Raza",
+     "overs": "7.0",
+     "runs": 28,
+     "wkts": 2
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Zimbabwe",
+   "runs": [
+    0,
+    1,
+    7,
+    17,
+    22,
+    22,
+    24,
+    28,
+    28,
+    30,
+    35,
+    45,
+    57,
+    60,
+    61,
+    72,
+    72,
+    74,
+    80,
+    86,
+    89,
+    93,
+    102,
+    109,
+    114,
+    125,
+    135,
+    139,
+    143,
+    149,
+    153,
+    153,
+    160,
+    161,
+    169,
+    173,
+    178,
+    182,
+    188,
+    201,
+    207,
+    214,
+    222,
+    225,
+    233,
+    235,
+    245,
+    251,
+    260,
+    271
+   ],
+   "wkts": [
+    1,
+    5,
+    7,
+    37,
+    39,
+    43,
+    44,
+    46
+   ]
+  },
+  {
+   "team": "Bangladesh",
+   "runs": [
+    7,
+    16,
+    20,
+    33,
+    37,
+    47,
+    48,
+    54,
+    55,
+    66,
+    72,
+    84,
+    87,
+    87,
+    91,
+    94,
+    101,
+    105,
+    106,
+    108,
+    112,
+    118,
+    122,
+    123,
+    125,
+    127,
+    129,
+    129,
+    132,
+    141,
+    144,
+    161,
+    167,
+    172
+   ],
+   "wkts": [
+    7,
+    10,
+    11,
+    17,
+    22,
+    24,
+    28,
+    28,
+    33,
+    34
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Zimbabwe",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 30,
+     "wkts": 3,
+     "balls": 60,
+     "rpo": 3.0
+    },
+    {
+     "phase": "middle",
+     "runs": 171,
+     "wkts": 2,
+     "balls": 180,
+     "rpo": 5.7
+    },
+    {
+     "phase": "death",
+     "runs": 70,
+     "wkts": 3,
+     "balls": 60,
+     "rpo": 7.0
+    }
+   ]
+  },
+  {
+   "team": "Bangladesh",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 66,
+     "wkts": 2,
+     "balls": 60,
+     "rpo": 6.6
+    },
+    {
+     "phase": "middle",
+     "runs": 106,
+     "wkts": 8,
+     "balls": 142,
+     "rpo": 4.48
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

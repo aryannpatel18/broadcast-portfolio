@@ -1,0 +1,251 @@
+{
+ "id": 1501350,
+ "date": "2026-01-02",
+ "comp": "ilt20",
+ "compLabel": "ILT20",
+ "teams": [
+  "Abu Dhabi Knight Riders",
+  "MI Emirates"
+ ],
+ "event": "International League T20",
+ "matchNo": null,
+ "result": "MI Emirates won by 7 wickets",
+ "venue": "Sharjah Stadium",
+ "season": "2025/26",
+ "format": "T20",
+ "city": "Sharjah",
+ "toss": "MI Emirates won the toss and chose to field",
+ "pom": "Shakib Al Hasan",
+ "hub": "ilt20",
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1501350.html",
+ "innings": [
+  {
+   "team": "Abu Dhabi Knight Riders",
+   "runs": 120,
+   "wkts": 8,
+   "overs": "20.0",
+   "extras": 10,
+   "bat": [
+    {
+     "name": "A Sharafu",
+     "runs": 50,
+     "balls": 40,
+     "4s": 2,
+     "6s": 3,
+     "out": "not out"
+    },
+    {
+     "name": "AD Hales",
+     "runs": 29,
+     "balls": 36,
+     "4s": 3,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "BJ McMullen",
+     "runs": 13,
+     "balls": 8,
+     "4s": 1,
+     "6s": 1,
+     "out": "lbw"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "AM Ghazanfar",
+     "overs": "4.0",
+     "runs": 24,
+     "wkts": 3
+    },
+    {
+     "name": "Muhammad Rohid",
+     "overs": "4.0",
+     "runs": 19,
+     "wkts": 2
+    },
+    {
+     "name": "Fazalhaq Farooqi",
+     "overs": "4.0",
+     "runs": 30,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "MI Emirates",
+   "runs": 122,
+   "wkts": 3,
+   "overs": "16.1",
+   "extras": 5,
+   "bat": [
+    {
+     "name": "T Banton",
+     "runs": 64,
+     "balls": 53,
+     "4s": 7,
+     "6s": 1,
+     "out": "not out"
+    },
+    {
+     "name": "Shakib Al Hasan",
+     "runs": 38,
+     "balls": 24,
+     "4s": 5,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Waseem Muhammad",
+     "runs": 10,
+     "balls": 14,
+     "4s": 1,
+     "6s": 0,
+     "out": "lbw"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Ajay Kumar",
+     "overs": "3.0",
+     "runs": 13,
+     "wkts": 2
+    },
+    {
+     "name": "Sunil Narine",
+     "overs": "4.0",
+     "runs": 20,
+     "wkts": 1
+    },
+    {
+     "name": "Andre Russell",
+     "overs": "1.0",
+     "runs": 6,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Abu Dhabi Knight Riders",
+   "runs": [
+    2,
+    8,
+    17,
+    21,
+    27,
+    31,
+    38,
+    41,
+    46,
+    50,
+    58,
+    71,
+    76,
+    80,
+    83,
+    88,
+    100,
+    111,
+    115,
+    120
+   ],
+   "wkts": [
+    2,
+    4,
+    7,
+    14,
+    17,
+    18,
+    18,
+    19
+   ]
+  },
+  {
+   "team": "MI Emirates",
+   "runs": [
+    2,
+    7,
+    14,
+    17,
+    25,
+    26,
+    36,
+    44,
+    49,
+    57,
+    69,
+    86,
+    92,
+    95,
+    113,
+    118,
+    122
+   ],
+   "wkts": [
+    2,
+    8,
+    16
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Abu Dhabi Knight Riders",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 31,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 5.17
+    },
+    {
+     "phase": "middle",
+     "runs": 52,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 5.78
+    },
+    {
+     "phase": "death",
+     "runs": 37,
+     "wkts": 4,
+     "balls": 30,
+     "rpo": 7.4
+    }
+   ]
+  },
+  {
+   "team": "MI Emirates",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 26,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 4.33
+    },
+    {
+     "phase": "middle",
+     "runs": 87,
+     "wkts": 1,
+     "balls": 54,
+     "rpo": 9.67
+    },
+    {
+     "phase": "death",
+     "runs": 9,
+     "wkts": 1,
+     "balls": 7,
+     "rpo": 7.71
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

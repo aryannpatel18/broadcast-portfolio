@@ -1,0 +1,128 @@
+{
+ "id": 1443573,
+ "date": "2025-03-18",
+ "comp": "t20i_w",
+ "compLabel": "Women's T20I",
+ "teams": [
+  "New Zealand",
+  "Sri Lanka"
+ ],
+ "event": "Sri Lanka Women tour of New Zealand",
+ "matchNo": "3",
+ "result": "No result",
+ "venue": "University Oval, Dunedin",
+ "season": "2024/25",
+ "format": "T20",
+ "city": "Dunedin",
+ "toss": "Sri Lanka won the toss and chose to field",
+ "pom": null,
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1443573.html",
+ "innings": [
+  {
+   "team": "New Zealand",
+   "runs": 101,
+   "wkts": 3,
+   "overs": "14.1",
+   "extras": 3,
+   "bat": [
+    {
+     "name": "GE Plimmer",
+     "runs": 46,
+     "balls": 37,
+     "4s": 3,
+     "6s": 2,
+     "out": "not out"
+    },
+    {
+     "name": "Suzie Bates",
+     "runs": 31,
+     "balls": 28,
+     "4s": 3,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "IG Sharp",
+     "runs": 17,
+     "balls": 14,
+     "4s": 1,
+     "6s": 0,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "AC Jayangani",
+     "overs": "3.0",
+     "runs": 19,
+     "wkts": 1
+    },
+    {
+     "name": "WK Dilhari",
+     "overs": "3.0",
+     "runs": 21,
+     "wkts": 1
+    },
+    {
+     "name": "SIP Fernando",
+     "overs": "3.0",
+     "runs": 27,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "New Zealand",
+   "runs": [
+    7,
+    10,
+    17,
+    20,
+    28,
+    42,
+    53,
+    60,
+    64,
+    69,
+    75,
+    84,
+    92,
+    99,
+    101
+   ],
+   "wkts": [
+    9,
+    10,
+    11
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "New Zealand",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 42,
+     "wkts": 0,
+     "balls": 36,
+     "rpo": 7.0
+    },
+    {
+     "phase": "middle",
+     "runs": 59,
+     "wkts": 3,
+     "balls": 49,
+     "rpo": 7.22
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

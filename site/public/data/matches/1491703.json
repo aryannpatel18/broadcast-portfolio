@@ -1,0 +1,250 @@
+{
+ "id": 1491703,
+ "date": "2026-03-08",
+ "comp": "odi_w",
+ "compLabel": "Women's ODI",
+ "teams": [
+  "Zimbabwe",
+  "New Zealand"
+ ],
+ "event": "Zimbabwe Women tour of New Zealand",
+ "matchNo": "2",
+ "result": "New Zealand won by 8 wickets",
+ "venue": "University Oval, Dunedin",
+ "season": "2025/26",
+ "format": "ODI",
+ "city": "Dunedin",
+ "toss": "New Zealand won the toss and chose to field",
+ "pom": "Amelia Kerr",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1491703.html",
+ "innings": [
+  {
+   "team": "Zimbabwe",
+   "runs": 102,
+   "wkts": 9,
+   "overs": "29.1",
+   "extras": 19,
+   "bat": [
+    {
+     "name": "Modester Mupachikwa",
+     "runs": 32,
+     "balls": 51,
+     "4s": 4,
+     "6s": 0,
+     "out": "stumped"
+    },
+    {
+     "name": "A Mazvishaya",
+     "runs": 13,
+     "balls": 20,
+     "4s": 2,
+     "6s": 0,
+     "out": "stumped"
+    },
+    {
+     "name": "Tendai Makusha",
+     "runs": 12,
+     "balls": 18,
+     "4s": 2,
+     "6s": 0,
+     "out": "caught and bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Amelia Kerr",
+     "overs": "9.1",
+     "runs": 34,
+     "wkts": 7
+    },
+    {
+     "name": "MM Penfold",
+     "overs": "4.0",
+     "runs": 17,
+     "wkts": 3
+    },
+    {
+     "name": "Nensi Patel",
+     "overs": "3.0",
+     "runs": 8,
+     "wkts": 0
+    }
+   ]
+  },
+  {
+   "team": "New Zealand",
+   "runs": 106,
+   "wkts": 2,
+   "overs": "16.2",
+   "extras": 7,
+   "bat": [
+    {
+     "name": "Amelia Kerr",
+     "runs": 45,
+     "balls": 40,
+     "4s": 6,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "ML Green",
+     "runs": 27,
+     "balls": 29,
+     "4s": 4,
+     "6s": 0,
+     "out": "not out"
+    },
+    {
+     "name": "IC Gaze",
+     "runs": 20,
+     "balls": 22,
+     "4s": 4,
+     "6s": 0,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "C Chatonzwa",
+     "overs": "2.0",
+     "runs": 13,
+     "wkts": 1
+    },
+    {
+     "name": "A Mazvishaya",
+     "overs": "4.0",
+     "runs": 28,
+     "wkts": 1
+    },
+    {
+     "name": "L Tshuma",
+     "overs": "1.0",
+     "runs": 6,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Zimbabwe",
+   "runs": [
+    2,
+    5,
+    9,
+    13,
+    19,
+    20,
+    25,
+    28,
+    32,
+    34,
+    40,
+    45,
+    47,
+    48,
+    48,
+    54,
+    63,
+    66,
+    69,
+    69,
+    73,
+    74,
+    76,
+    79,
+    81,
+    94,
+    95,
+    97,
+    102,
+    102
+   ],
+   "wkts": [
+    11,
+    15,
+    15,
+    18,
+    20,
+    22,
+    22,
+    24,
+    28,
+    30
+   ]
+  },
+  {
+   "team": "New Zealand",
+   "runs": [
+    5,
+    14,
+    18,
+    26,
+    31,
+    34,
+    35,
+    38,
+    48,
+    53,
+    57,
+    74,
+    83,
+    89,
+    95,
+    102,
+    106
+   ],
+   "wkts": [
+    6,
+    13
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Zimbabwe",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 34,
+     "wkts": 0,
+     "balls": 60,
+     "rpo": 3.4
+    },
+    {
+     "phase": "middle",
+     "runs": 68,
+     "wkts": 10,
+     "balls": 115,
+     "rpo": 3.55
+    }
+   ]
+  },
+  {
+   "team": "New Zealand",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 53,
+     "wkts": 1,
+     "balls": 60,
+     "rpo": 5.3
+    },
+    {
+     "phase": "middle",
+     "runs": 53,
+     "wkts": 1,
+     "balls": 38,
+     "rpo": 8.37
+    }
+   ]
+  }
+ ],
+ "facts": [
+  "Amelia Kerr's 7 wickets are the most in an innings at University Oval, Dunedin in Women's ODI matches in the data (since 2021; previous most 4)."
+ ],
+ "win": null,
+ "_display": true
+}

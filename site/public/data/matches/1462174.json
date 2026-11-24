@@ -1,0 +1,250 @@
+{
+ "id": 1462174,
+ "date": "2025-01-12",
+ "comp": "ilt20",
+ "compLabel": "ILT20",
+ "teams": [
+  "Abu Dhabi Knight Riders",
+  "Desert Vipers"
+ ],
+ "event": "International League T20",
+ "matchNo": "2",
+ "result": "Desert Vipers won by 7 wickets",
+ "venue": "Zayed Stadium, Abu Dhabi",
+ "season": "2024/25",
+ "format": "T20",
+ "city": "Abu Dhabi",
+ "toss": "Desert Vipers won the toss and chose to field",
+ "pom": "DW Lawrence",
+ "hub": "ilt20",
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1462174.html",
+ "innings": [
+  {
+   "team": "Abu Dhabi Knight Riders",
+   "runs": 166,
+   "wkts": 5,
+   "overs": "20.0",
+   "extras": 5,
+   "bat": [
+    {
+     "name": "Philip Salt",
+     "runs": 71,
+     "balls": 49,
+     "4s": 5,
+     "6s": 4,
+     "out": "not out"
+    },
+    {
+     "name": "A Sharafu",
+     "runs": 46,
+     "balls": 34,
+     "4s": 4,
+     "6s": 1,
+     "out": "retired out"
+    },
+    {
+     "name": "Andre Russell",
+     "runs": 30,
+     "balls": 14,
+     "4s": 2,
+     "6s": 3,
+     "out": "run out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "LH Ferguson",
+     "overs": "4.0",
+     "runs": 26,
+     "wkts": 1
+    },
+    {
+     "name": "Mohammad Amir",
+     "overs": "4.0",
+     "runs": 29,
+     "wkts": 1
+    },
+    {
+     "name": "Luke Wood",
+     "overs": "4.0",
+     "runs": 27,
+     "wkts": 0
+    }
+   ]
+  },
+  {
+   "team": "Desert Vipers",
+   "runs": 168,
+   "wkts": 3,
+   "overs": "18.4",
+   "extras": 6,
+   "bat": [
+    {
+     "name": "DW Lawrence",
+     "runs": 70,
+     "balls": 39,
+     "4s": 7,
+     "6s": 3,
+     "out": "caught"
+    },
+    {
+     "name": "Sam Curran",
+     "runs": 50,
+     "balls": 37,
+     "4s": 2,
+     "6s": 1,
+     "out": "not out"
+    },
+    {
+     "name": "Fakhar Zaman",
+     "runs": 23,
+     "balls": 15,
+     "4s": 3,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Andre Russell",
+     "overs": "2.0",
+     "runs": 15,
+     "wkts": 1
+    },
+    {
+     "name": "Shahid Bhutta",
+     "overs": "3.0",
+     "runs": 27,
+     "wkts": 1
+    },
+    {
+     "name": "Sunil Narine",
+     "overs": "4.0",
+     "runs": 29,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Abu Dhabi Knight Riders",
+   "runs": [
+    2,
+    11,
+    13,
+    19,
+    22,
+    29,
+    39,
+    42,
+    49,
+    56,
+    66,
+    74,
+    80,
+    95,
+    106,
+    115,
+    125,
+    144,
+    161,
+    166
+   ],
+   "wkts": [
+    3,
+    5,
+    7,
+    17,
+    20
+   ]
+  },
+  {
+   "team": "Desert Vipers",
+   "runs": [
+    2,
+    7,
+    13,
+    22,
+    32,
+    46,
+    55,
+    59,
+    64,
+    69,
+    85,
+    96,
+    108,
+    113,
+    125,
+    140,
+    150,
+    157,
+    168
+   ],
+   "wkts": [
+    5,
+    8,
+    18
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Abu Dhabi Knight Riders",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 29,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 4.83
+    },
+    {
+     "phase": "middle",
+     "runs": 77,
+     "wkts": 1,
+     "balls": 54,
+     "rpo": 8.56
+    },
+    {
+     "phase": "death",
+     "runs": 60,
+     "wkts": 2,
+     "balls": 30,
+     "rpo": 12.0
+    }
+   ]
+  },
+  {
+   "team": "Desert Vipers",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 46,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 7.67
+    },
+    {
+     "phase": "middle",
+     "runs": 79,
+     "wkts": 1,
+     "balls": 54,
+     "rpo": 8.78
+    },
+    {
+     "phase": "death",
+     "runs": 43,
+     "wkts": 1,
+     "balls": 22,
+     "rpo": 11.73
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

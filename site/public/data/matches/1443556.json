@@ -1,0 +1,296 @@
+{
+ "id": 1443556,
+ "date": "2025-04-05",
+ "comp": "odi_m",
+ "compLabel": "Men's ODI",
+ "teams": [
+  "New Zealand",
+  "Pakistan"
+ ],
+ "event": "Pakistan tour of New Zealand",
+ "matchNo": "3",
+ "result": "New Zealand won by 43 runs",
+ "venue": "Bay Oval, Mount Maunganui",
+ "season": "2024/25",
+ "format": "ODI",
+ "city": "Mount Maunganui",
+ "toss": "Pakistan won the toss and chose to field",
+ "pom": "Michael Bracewell",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1443556.html",
+ "innings": [
+  {
+   "team": "New Zealand",
+   "runs": 264,
+   "wkts": 8,
+   "overs": "42.0",
+   "extras": 20,
+   "bat": [
+    {
+     "name": "Michael Bracewell",
+     "runs": 59,
+     "balls": 40,
+     "4s": 1,
+     "6s": 6,
+     "out": "caught"
+    },
+    {
+     "name": "RA Mariu",
+     "runs": 58,
+     "balls": 61,
+     "4s": 6,
+     "6s": 2,
+     "out": "lbw"
+    },
+    {
+     "name": "Daryl Mitchell",
+     "runs": 43,
+     "balls": 53,
+     "4s": 3,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Akif Javed",
+     "overs": "8.0",
+     "runs": 62,
+     "wkts": 4
+    },
+    {
+     "name": "Naseem Shah",
+     "overs": "9.0",
+     "runs": 54,
+     "wkts": 2
+    },
+    {
+     "name": "Faheem Ashraf",
+     "overs": "5.0",
+     "runs": 31,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Pakistan",
+   "runs": 221,
+   "wkts": 9,
+   "overs": "40.0",
+   "extras": 21,
+   "bat": [
+    {
+     "name": "Babar Azam",
+     "runs": 50,
+     "balls": 58,
+     "4s": 4,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Mohammad Rizwan",
+     "runs": 37,
+     "balls": 32,
+     "4s": 2,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Tayyab Tahir",
+     "runs": 33,
+     "balls": 31,
+     "4s": 2,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "BV Sears",
+     "overs": "9.0",
+     "runs": 34,
+     "wkts": 5
+    },
+    {
+     "name": "Jacob Duffy",
+     "overs": "7.0",
+     "runs": 40,
+     "wkts": 2
+    },
+    {
+     "name": "MA Abbas",
+     "overs": "3.0",
+     "runs": 16,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "New Zealand",
+   "runs": [
+    1,
+    11,
+    13,
+    19,
+    24,
+    30,
+    41,
+    46,
+    54,
+    61,
+    65,
+    67,
+    71,
+    75,
+    83,
+    87,
+    91,
+    91,
+    97,
+    102,
+    109,
+    115,
+    117,
+    127,
+    131,
+    136,
+    139,
+    141,
+    145,
+    154,
+    164,
+    165,
+    172,
+    181,
+    199,
+    207,
+    211,
+    216,
+    230,
+    242,
+    251,
+    264
+   ],
+   "wkts": [
+    3,
+    18,
+    21,
+    32,
+    35,
+    38,
+    41,
+    42
+   ]
+  },
+  {
+   "team": "Pakistan",
+   "runs": [
+    2,
+    4,
+    9,
+    15,
+    17,
+    23,
+    30,
+    34,
+    36,
+    37,
+    42,
+    55,
+    59,
+    62,
+    66,
+    72,
+    74,
+    77,
+    84,
+    88,
+    95,
+    99,
+    106,
+    109,
+    117,
+    127,
+    135,
+    143,
+    147,
+    152,
+    162,
+    167,
+    174,
+    178,
+    187,
+    196,
+    210,
+    214,
+    219,
+    221
+   ],
+   "wkts": [
+    17,
+    22,
+    24,
+    27,
+    33,
+    34,
+    38,
+    38,
+    39,
+    40
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "New Zealand",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 61,
+     "wkts": 1,
+     "balls": 60,
+     "rpo": 6.1
+    },
+    {
+     "phase": "middle",
+     "runs": 181,
+     "wkts": 5,
+     "balls": 180,
+     "rpo": 6.03
+    },
+    {
+     "phase": "death",
+     "runs": 22,
+     "wkts": 2,
+     "balls": 12,
+     "rpo": 11.0
+    }
+   ]
+  },
+  {
+   "team": "Pakistan",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 37,
+     "wkts": 0,
+     "balls": 60,
+     "rpo": 3.7
+    },
+    {
+     "phase": "middle",
+     "runs": 184,
+     "wkts": 10,
+     "balls": 180,
+     "rpo": 6.13
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

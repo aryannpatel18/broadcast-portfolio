@@ -1,0 +1,258 @@
+{
+ "id": 1471048,
+ "date": "2025-08-14",
+ "comp": "hundred_w",
+ "compLabel": "The Hundred (women)",
+ "teams": [
+  "Trent Rockets",
+  "London Spirit"
+ ],
+ "event": "The Hundred Women's Competition",
+ "matchNo": "13",
+ "result": "Trent Rockets won by 33 runs",
+ "venue": "Lord's",
+ "season": "2025",
+ "format": "100",
+ "city": "London",
+ "toss": "London Spirit won the toss and chose to field",
+ "pom": "Nat Sciver-Brunt",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1471048.html",
+ "innings": [
+  {
+   "team": "Trent Rockets",
+   "runs": 149,
+   "wkts": 6,
+   "overs": "20.0",
+   "extras": 2,
+   "bat": [
+    {
+     "name": "Nat Sciver-Brunt",
+     "runs": 51,
+     "balls": 29,
+     "4s": 4,
+     "6s": 2,
+     "out": "not out"
+    },
+    {
+     "name": "BF Smith",
+     "runs": 42,
+     "balls": 23,
+     "4s": 7,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Ashleigh Gardner",
+     "runs": 25,
+     "balls": 22,
+     "4s": 2,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "E Gray",
+     "overs": "4.0",
+     "runs": 19,
+     "wkts": 4
+    },
+    {
+     "name": "Sarah Glenn",
+     "overs": "4.0",
+     "runs": 20,
+     "wkts": 1
+    },
+    {
+     "name": "Issy Wong",
+     "overs": "4.0",
+     "runs": 26,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "London Spirit",
+   "runs": 116,
+   "wkts": 10,
+   "overs": "19.0",
+   "extras": 3,
+   "bat": [
+    {
+     "name": "CR Knott",
+     "runs": 33,
+     "balls": 25,
+     "4s": 3,
+     "6s": 1,
+     "out": "stumped"
+    },
+    {
+     "name": "CL Griffith",
+     "runs": 20,
+     "balls": 11,
+     "4s": 4,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "KM Chathli",
+     "runs": 19,
+     "balls": 15,
+     "4s": 3,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "KL Gordon",
+     "overs": "4.0",
+     "runs": 15,
+     "wkts": 4
+    },
+    {
+     "name": "Ashleigh Gardner",
+     "overs": "3.0",
+     "runs": 14,
+     "wkts": 2
+    },
+    {
+     "name": "H Graham",
+     "overs": "4.0",
+     "runs": 28,
+     "wkts": 2
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Trent Rockets",
+   "runs": [
+    1,
+    13,
+    27,
+    34,
+    52,
+    56,
+    62,
+    64,
+    67,
+    75,
+    88,
+    96,
+    103,
+    105,
+    115,
+    123,
+    129,
+    131,
+    136,
+    149
+   ],
+   "wkts": [
+    8,
+    8,
+    17,
+    18,
+    18,
+    19
+   ]
+  },
+  {
+   "team": "London Spirit",
+   "runs": [
+    8,
+    13,
+    17,
+    20,
+    26,
+    34,
+    38,
+    45,
+    54,
+    61,
+    63,
+    69,
+    73,
+    89,
+    95,
+    97,
+    104,
+    112,
+    116
+   ],
+   "wkts": [
+    5,
+    7,
+    9,
+    11,
+    12,
+    13,
+    15,
+    16,
+    19,
+    19
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Trent Rockets",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 52,
+     "wkts": 0,
+     "balls": 25,
+     "rpo": 12.48
+    },
+    {
+     "phase": "middle",
+     "runs": 63,
+     "wkts": 2,
+     "balls": 50,
+     "rpo": 7.56
+    },
+    {
+     "phase": "death",
+     "runs": 34,
+     "wkts": 4,
+     "balls": 25,
+     "rpo": 8.16
+    }
+   ]
+  },
+  {
+   "team": "London Spirit",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 26,
+     "wkts": 1,
+     "balls": 25,
+     "rpo": 6.24
+    },
+    {
+     "phase": "middle",
+     "runs": 69,
+     "wkts": 6,
+     "balls": 50,
+     "rpo": 8.28
+    },
+    {
+     "phase": "death",
+     "runs": 21,
+     "wkts": 3,
+     "balls": 20,
+     "rpo": 6.3
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

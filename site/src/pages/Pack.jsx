@@ -150,7 +150,7 @@ export default function Pack() {
           {t1} <span className="num">{p.h2h.wins[t1]}</span> <span className="text-steel">–</span> <span className="num">{p.h2h.wins[t2]}</span> {t2}
           <span className="text-steel text-lg ml-3">{p.h2h.matches} matches{p.h2h.other ? `, ${p.h2h.other} other` : ""}</span>
         </p>
-        <Table cols={[{ k: "date", label: "Date", f: (r) => fmtDate(r.date) }, { k: "venue", label: "Venue" }, { k: "result", label: "Result" }]} rows={p.h2h.last5} />
+        <Table cols={[{ k: "date", label: "Date", f: (r) => fmtDate(r.date) }, { k: "venue", label: "Venue" }, { k: "result", label: "Result", f: (r) => (r.date >= "2025-01-01" && r.match_id ? <Link className="underline" to={`/matches/${r.match_id}`}>{r.result}</Link> : r.result) }]} rows={p.h2h.last5} />
         {p.h2h.last_turning && (
           <div className="mt-4 data-panel cut px-4 py-3 break-inside-avoid">
             <div className="display text-[11px] opacity-70">Last meeting's turning point{p.h2h.last_turning.date ? ` · ${fmtDate(p.h2h.last_turning.date)}` : ""}</div>

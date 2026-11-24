@@ -1,0 +1,265 @@
+{
+ "id": 1490434,
+ "date": "2025-10-21",
+ "comp": "odi_w",
+ "compLabel": "Women's ODI",
+ "teams": [
+  "South Africa",
+  "Pakistan"
+ ],
+ "event": "ICC Women's World Cup",
+ "matchNo": "22",
+ "result": "South Africa won by 150 runs",
+ "venue": "R Premadasa Stadium, Colombo",
+ "season": "2025/26",
+ "format": "ODI",
+ "city": "Colombo",
+ "toss": "Pakistan won the toss and chose to field",
+ "pom": "Marizanne Kapp",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1490434.html",
+ "innings": [
+  {
+   "team": "South Africa",
+   "runs": 312,
+   "wkts": 9,
+   "overs": "40.0",
+   "extras": 22,
+   "bat": [
+    {
+     "name": "Laura Wolvaardt",
+     "runs": 90,
+     "balls": 82,
+     "4s": 10,
+     "6s": 2,
+     "out": "stumped"
+    },
+    {
+     "name": "Marizanne Kapp",
+     "runs": 68,
+     "balls": 43,
+     "4s": 6,
+     "6s": 3,
+     "out": "not out"
+    },
+    {
+     "name": "S Luus",
+     "runs": 61,
+     "balls": 59,
+     "4s": 8,
+     "6s": 2,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Nashra Sandhu",
+     "overs": "8.0",
+     "runs": 45,
+     "wkts": 3
+    },
+    {
+     "name": "Sadia Iqbal",
+     "overs": "8.0",
+     "runs": 63,
+     "wkts": 3
+    },
+    {
+     "name": "Fatima Sana",
+     "overs": "8.0",
+     "runs": 69,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Pakistan",
+   "runs": 83,
+   "wkts": 7,
+   "overs": "20.0",
+   "extras": 9,
+   "bat": [
+    {
+     "name": "Sidra Nawaz",
+     "runs": 22,
+     "balls": 33,
+     "4s": 2,
+     "6s": 0,
+     "out": "not out"
+    },
+    {
+     "name": "Natalia Pervaiz",
+     "runs": 20,
+     "balls": 24,
+     "4s": 3,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Sidra Ameen",
+     "runs": 13,
+     "balls": 24,
+     "4s": 2,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Marizanne Kapp",
+     "overs": "5.0",
+     "runs": 20,
+     "wkts": 3
+    },
+    {
+     "name": "N Shangase",
+     "overs": "4.0",
+     "runs": 19,
+     "wkts": 2
+    },
+    {
+     "name": "Ayabonga Khaka",
+     "overs": "4.0",
+     "runs": 14,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "South Africa",
+   "runs": [
+    4,
+    6,
+    9,
+    19,
+    30,
+    35,
+    44,
+    53,
+    58,
+    62,
+    71,
+    78,
+    86,
+    98,
+    105,
+    112,
+    123,
+    130,
+    135,
+    139,
+    141,
+    149,
+    152,
+    156,
+    164,
+    172,
+    183,
+    189,
+    204,
+    210,
+    212,
+    218,
+    221,
+    235,
+    240,
+    253,
+    263,
+    276,
+    301,
+    312
+   ],
+   "wkts": [
+    2,
+    17,
+    22,
+    31,
+    31,
+    36,
+    40,
+    40,
+    40
+   ]
+  },
+  {
+   "team": "Pakistan",
+   "runs": [
+    5,
+    11,
+    16,
+    22,
+    27,
+    30,
+    32,
+    32,
+    35,
+    35,
+    42,
+    48,
+    52,
+    60,
+    66,
+    68,
+    70,
+    72,
+    76,
+    83
+   ],
+   "wkts": [
+    2,
+    7,
+    7,
+    9,
+    15,
+    17,
+    20
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "South Africa",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 62,
+     "wkts": 1,
+     "balls": 60,
+     "rpo": 6.2
+    },
+    {
+     "phase": "middle",
+     "runs": 250,
+     "wkts": 8,
+     "balls": 180,
+     "rpo": 8.33
+    }
+   ]
+  },
+  {
+   "team": "Pakistan",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 35,
+     "wkts": 4,
+     "balls": 60,
+     "rpo": 3.5
+    },
+    {
+     "phase": "middle",
+     "runs": 48,
+     "wkts": 3,
+     "balls": 60,
+     "rpo": 4.8
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

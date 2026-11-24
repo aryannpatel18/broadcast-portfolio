@@ -1,0 +1,257 @@
+{
+ "id": 1489957,
+ "date": "2025-09-16",
+ "comp": "wcpl",
+ "compLabel": "WCPL",
+ "teams": [
+  "Trinbago Knight Riders",
+  "Barbados Royals"
+ ],
+ "event": "Women's Caribbean Premier League",
+ "matchNo": "6",
+ "result": "Barbados Royals won by 7 wickets",
+ "venue": "Providence Stadium, Guyana",
+ "season": "2025",
+ "format": "T20",
+ "city": "Providence",
+ "toss": "Trinbago Knight Riders won the toss and chose to bat",
+ "pom": "AC Jayangani",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1489957.html",
+ "innings": [
+  {
+   "team": "Trinbago Knight Riders",
+   "runs": 148,
+   "wkts": 8,
+   "overs": "20.0",
+   "extras": 9,
+   "bat": [
+    {
+     "name": "Jess Jonassen",
+     "runs": 71,
+     "balls": 52,
+     "4s": 9,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Shikha Pandey",
+     "runs": 24,
+     "balls": 21,
+     "4s": 2,
+     "6s": 0,
+     "out": "run out"
+    },
+    {
+     "name": "Z James",
+     "runs": 17,
+     "balls": 21,
+     "4s": 1,
+     "6s": 1,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Chinelle Henry",
+     "overs": "4.0",
+     "runs": 25,
+     "wkts": 3
+    },
+    {
+     "name": "SS Connell",
+     "overs": "4.0",
+     "runs": 33,
+     "wkts": 2
+    },
+    {
+     "name": "AA Alleyne",
+     "overs": "4.0",
+     "runs": 37,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Barbados Royals",
+   "runs": 149,
+   "wkts": 3,
+   "overs": "19.1",
+   "extras": 9,
+   "bat": [
+    {
+     "name": "AC Jayangani",
+     "runs": 89,
+     "balls": 71,
+     "4s": 10,
+     "6s": 3,
+     "out": "bowled"
+    },
+    {
+     "name": "C Webb",
+     "runs": 50,
+     "balls": 42,
+     "4s": 4,
+     "6s": 1,
+     "out": "not out"
+    },
+    {
+     "name": "Kycia A Knight",
+     "runs": 1,
+     "balls": 2,
+     "4s": 0,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Shikha Pandey",
+     "overs": "3.1",
+     "runs": 19,
+     "wkts": 2
+    },
+    {
+     "name": "Jess Jonassen",
+     "overs": "4.0",
+     "runs": 27,
+     "wkts": 1
+    },
+    {
+     "name": "SL Dangore",
+     "overs": "1.0",
+     "runs": 11,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Trinbago Knight Riders",
+   "runs": [
+    1,
+    6,
+    15,
+    22,
+    32,
+    41,
+    44,
+    50,
+    55,
+    60,
+    66,
+    73,
+    91,
+    96,
+    105,
+    109,
+    120,
+    131,
+    140,
+    148
+   ],
+   "wkts": [
+    1,
+    5,
+    11,
+    16,
+    18,
+    19,
+    20,
+    20
+   ]
+  },
+  {
+   "team": "Barbados Royals",
+   "runs": [
+    3,
+    9,
+    14,
+    19,
+    36,
+    39,
+    48,
+    59,
+    65,
+    72,
+    84,
+    88,
+    96,
+    100,
+    105,
+    114,
+    119,
+    136,
+    147,
+    149
+   ],
+   "wkts": [
+    1,
+    1,
+    19
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Trinbago Knight Riders",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 41,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 6.83
+    },
+    {
+     "phase": "middle",
+     "runs": 64,
+     "wkts": 1,
+     "balls": 54,
+     "rpo": 7.11
+    },
+    {
+     "phase": "death",
+     "runs": 43,
+     "wkts": 5,
+     "balls": 30,
+     "rpo": 8.6
+    }
+   ]
+  },
+  {
+   "team": "Barbados Royals",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 39,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 6.5
+    },
+    {
+     "phase": "middle",
+     "runs": 66,
+     "wkts": 0,
+     "balls": 54,
+     "rpo": 7.33
+    },
+    {
+     "phase": "death",
+     "runs": 44,
+     "wkts": 1,
+     "balls": 25,
+     "rpo": 10.56
+    }
+   ]
+  }
+ ],
+ "facts": [
+  "Jess Jonassen's 71 is the highest score at Providence Stadium, Guyana in WCPL matches in the data (since 2025; previous best 63).",
+  "AC Jayangani's 89 is the highest score at Providence Stadium, Guyana in WCPL matches in the data (since 2025; previous best 63)."
+ ],
+ "win": null,
+ "_display": true
+}

@@ -1,0 +1,251 @@
+{
+ "id": 1521247,
+ "date": "2026-08-02",
+ "comp": "hundred_m",
+ "compLabel": "The Hundred (men)",
+ "teams": [
+  "Trent Rockets",
+  "Sunrisers Leeds"
+ ],
+ "event": "The Hundred Men's Competition",
+ "matchNo": "17",
+ "result": "Trent Rockets won by 5 runs",
+ "venue": "Trent Bridge",
+ "season": "2026",
+ "format": "100",
+ "city": "Nottingham",
+ "toss": "Trent Rockets won the toss and chose to bat",
+ "pom": "BM Duckett",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1521247.html",
+ "innings": [
+  {
+   "team": "Trent Rockets",
+   "runs": 146,
+   "wkts": 4,
+   "overs": "20.0",
+   "extras": 6,
+   "bat": [
+    {
+     "name": "BM Duckett",
+     "runs": 64,
+     "balls": 47,
+     "4s": 9,
+     "6s": 0,
+     "out": "bowled"
+    },
+    {
+     "name": "AHT Donald",
+     "runs": 40,
+     "balls": 19,
+     "4s": 3,
+     "6s": 3,
+     "out": "caught"
+    },
+    {
+     "name": "Tim David",
+     "runs": 24,
+     "balls": 22,
+     "4s": 1,
+     "6s": 1,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "BA Carse",
+     "overs": "4.0",
+     "runs": 20,
+     "wkts": 2
+    },
+    {
+     "name": "Abrar Ahmed",
+     "overs": "4.0",
+     "runs": 23,
+     "wkts": 1
+    },
+    {
+     "name": "Nathan Ellis",
+     "overs": "4.0",
+     "runs": 26,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Sunrisers Leeds",
+   "runs": 141,
+   "wkts": 4,
+   "overs": "20.0",
+   "extras": 4,
+   "bat": [
+    {
+     "name": "Harry Brook",
+     "runs": 46,
+     "balls": 33,
+     "4s": 4,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Mitchell Marsh",
+     "runs": 41,
+     "balls": 35,
+     "4s": 2,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "Z Crawley",
+     "runs": 26,
+     "balls": 16,
+     "4s": 4,
+     "6s": 1,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Mohammad Amir",
+     "overs": "4.0",
+     "runs": 20,
+     "wkts": 2
+    },
+    {
+     "name": "C Overton",
+     "overs": "2.0",
+     "runs": 11,
+     "wkts": 1
+    },
+    {
+     "name": "Mitchell Santner",
+     "overs": "3.0",
+     "runs": 27,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Trent Rockets",
+   "runs": [
+    4,
+    7,
+    21,
+    29,
+    39,
+    46,
+    57,
+    63,
+    69,
+    73,
+    80,
+    86,
+    89,
+    109,
+    115,
+    118,
+    123,
+    130,
+    136,
+    146
+   ],
+   "wkts": [
+    2,
+    9,
+    12,
+    19
+   ]
+  },
+  {
+   "team": "Sunrisers Leeds",
+   "runs": [
+    7,
+    12,
+    22,
+    28,
+    32,
+    37,
+    48,
+    56,
+    66,
+    71,
+    79,
+    88,
+    94,
+    101,
+    106,
+    112,
+    117,
+    122,
+    131,
+    141
+   ],
+   "wkts": [
+    2,
+    7,
+    17,
+    18
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Trent Rockets",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 39,
+     "wkts": 1,
+     "balls": 25,
+     "rpo": 9.36
+    },
+    {
+     "phase": "middle",
+     "runs": 76,
+     "wkts": 2,
+     "balls": 50,
+     "rpo": 9.12
+    },
+    {
+     "phase": "death",
+     "runs": 31,
+     "wkts": 1,
+     "balls": 25,
+     "rpo": 7.44
+    }
+   ]
+  },
+  {
+   "team": "Sunrisers Leeds",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 32,
+     "wkts": 1,
+     "balls": 25,
+     "rpo": 7.68
+    },
+    {
+     "phase": "middle",
+     "runs": 74,
+     "wkts": 1,
+     "balls": 50,
+     "rpo": 8.88
+    },
+    {
+     "phase": "death",
+     "runs": 35,
+     "wkts": 2,
+     "balls": 25,
+     "rpo": 8.4
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

@@ -1,0 +1,254 @@
+{
+ "id": 1494565,
+ "date": "2025-12-07",
+ "comp": "wbbl",
+ "compLabel": "WBBL",
+ "teams": [
+  "Sydney Sixers",
+  "Adelaide Strikers"
+ ],
+ "event": "Women's Big Bash League",
+ "matchNo": "40",
+ "result": "Sydney Sixers won by 1 run",
+ "venue": "North Sydney Oval",
+ "season": "2025/26",
+ "format": "T20",
+ "city": "Sydney",
+ "toss": "Adelaide Strikers won the toss and chose to field",
+ "pom": "Ellyse Perry",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1494565.html",
+ "innings": [
+  {
+   "team": "Sydney Sixers",
+   "runs": 173,
+   "wkts": 4,
+   "overs": "20.0",
+   "extras": 3,
+   "bat": [
+    {
+     "name": "Ellyse Perry",
+     "runs": 111,
+     "balls": 71,
+     "4s": 16,
+     "6s": 3,
+     "out": "caught"
+    },
+    {
+     "name": "SIR Dunkley",
+     "runs": 54,
+     "balls": 40,
+     "4s": 9,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Ashleigh Gardner",
+     "runs": 4,
+     "balls": 8,
+     "4s": 0,
+     "6s": 0,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "E Larosa",
+     "overs": "4.0",
+     "runs": 20,
+     "wkts": 4
+    },
+    {
+     "name": "JL Barsby",
+     "overs": "1.0",
+     "runs": 9,
+     "wkts": 0
+    },
+    {
+     "name": "A Wellington",
+     "overs": "4.0",
+     "runs": 27,
+     "wkts": 0
+    }
+   ]
+  },
+  {
+   "team": "Adelaide Strikers",
+   "runs": 172,
+   "wkts": 7,
+   "overs": "20.0",
+   "extras": 6,
+   "bat": [
+    {
+     "name": "BE Patterson",
+     "runs": 65,
+     "balls": 35,
+     "4s": 6,
+     "6s": 4,
+     "out": "not out"
+    },
+    {
+     "name": "A Wellington",
+     "runs": 31,
+     "balls": 20,
+     "4s": 5,
+     "6s": 1,
+     "out": "bowled"
+    },
+    {
+     "name": "M Penna",
+     "runs": 31,
+     "balls": 26,
+     "4s": 5,
+     "6s": 0,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Ashleigh Gardner",
+     "overs": "4.0",
+     "runs": 30,
+     "wkts": 2
+    },
+    {
+     "name": "L Cheatle",
+     "overs": "4.0",
+     "runs": 39,
+     "wkts": 2
+    },
+    {
+     "name": "C Bray",
+     "overs": "2.0",
+     "runs": 18,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Sydney Sixers",
+   "runs": [
+    13,
+    26,
+    30,
+    36,
+    41,
+    47,
+    57,
+    66,
+    73,
+    81,
+    90,
+    101,
+    107,
+    123,
+    135,
+    141,
+    150,
+    162,
+    172,
+    173
+   ],
+   "wkts": [
+    16,
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "team": "Adelaide Strikers",
+   "runs": [
+    3,
+    10,
+    25,
+    32,
+    38,
+    40,
+    44,
+    50,
+    53,
+    60,
+    67,
+    73,
+    84,
+    90,
+    104,
+    120,
+    139,
+    147,
+    156,
+    172
+   ],
+   "wkts": [
+    5,
+    8,
+    11,
+    14,
+    14,
+    20,
+    20
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Sydney Sixers",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 47,
+     "wkts": 0,
+     "balls": 36,
+     "rpo": 7.83
+    },
+    {
+     "phase": "middle",
+     "runs": 88,
+     "wkts": 0,
+     "balls": 54,
+     "rpo": 9.78
+    },
+    {
+     "phase": "death",
+     "runs": 38,
+     "wkts": 4,
+     "balls": 30,
+     "rpo": 7.6
+    }
+   ]
+  },
+  {
+   "team": "Adelaide Strikers",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 40,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 6.67
+    },
+    {
+     "phase": "middle",
+     "runs": 64,
+     "wkts": 4,
+     "balls": 54,
+     "rpo": 7.11
+    },
+    {
+     "phase": "death",
+     "runs": 68,
+     "wkts": 2,
+     "balls": 30,
+     "rpo": 13.6
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

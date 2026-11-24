@@ -1,0 +1,254 @@
+{
+ "id": 1493243,
+ "date": "2025-12-19",
+ "comp": "bbl",
+ "compLabel": "BBL",
+ "teams": [
+  "Perth Scorchers",
+  "Brisbane Heat"
+ ],
+ "event": "Big Bash League",
+ "matchNo": "6",
+ "result": "Brisbane Heat won by 8 wickets",
+ "venue": "The Gabba, Brisbane",
+ "season": "2025/26",
+ "format": "T20",
+ "city": "Brisbane",
+ "toss": "Brisbane Heat won the toss and chose to field",
+ "pom": "Matt Renshaw",
+ "hub": "bbl",
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1493243.html",
+ "innings": [
+  {
+   "team": "Perth Scorchers",
+   "runs": 257,
+   "wkts": 6,
+   "overs": "20.0",
+   "extras": 21,
+   "bat": [
+    {
+     "name": "Finn Allen",
+     "runs": 79,
+     "balls": 38,
+     "4s": 3,
+     "6s": 8,
+     "out": "caught"
+    },
+    {
+     "name": "Cooper Connolly",
+     "runs": 77,
+     "balls": 37,
+     "4s": 6,
+     "6s": 6,
+     "out": "caught"
+    },
+    {
+     "name": "NR Hobson",
+     "runs": 26,
+     "balls": 11,
+     "4s": 3,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Xavier Bartlett",
+     "overs": "4.0",
+     "runs": 44,
+     "wkts": 2
+    },
+    {
+     "name": "JD Wildermuth",
+     "overs": "4.0",
+     "runs": 47,
+     "wkts": 1
+    },
+    {
+     "name": "Shaheen Shah Afridi",
+     "overs": "4.0",
+     "runs": 49,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Brisbane Heat",
+   "runs": 258,
+   "wkts": 1,
+   "overs": "19.5",
+   "extras": 18,
+   "bat": [
+    {
+     "name": "JD Wildermuth",
+     "runs": 110,
+     "balls": 54,
+     "4s": 5,
+     "6s": 9,
+     "out": "not out"
+    },
+    {
+     "name": "Matt Renshaw",
+     "runs": 102,
+     "balls": 51,
+     "4s": 5,
+     "6s": 9,
+     "out": "run out"
+    },
+    {
+     "name": "Max Bryant",
+     "runs": 28,
+     "balls": 16,
+     "4s": 4,
+     "6s": 0,
+     "out": "retired hurt"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Jhye Richardson",
+     "overs": "4.0",
+     "runs": 49,
+     "wkts": 1
+    },
+    {
+     "name": "Cooper Connolly",
+     "overs": "2.0",
+     "runs": 12,
+     "wkts": 0
+    },
+    {
+     "name": "JS Paris",
+     "overs": "4.0",
+     "runs": 40,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Perth Scorchers",
+   "runs": [
+    8,
+    16,
+    25,
+    40,
+    50,
+    58,
+    81,
+    90,
+    98,
+    116,
+    126,
+    150,
+    165,
+    175,
+    186,
+    196,
+    213,
+    223,
+    245,
+    257
+   ],
+   "wkts": [
+    2,
+    12,
+    15,
+    16,
+    17,
+    20
+   ]
+  },
+  {
+   "team": "Brisbane Heat",
+   "runs": [
+    8,
+    31,
+    45,
+    54,
+    63,
+    79,
+    95,
+    104,
+    114,
+    131,
+    153,
+    173,
+    184,
+    190,
+    203,
+    213,
+    225,
+    239,
+    249,
+    258
+   ],
+   "wkts": [
+    1,
+    16
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Perth Scorchers",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 58,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 9.67
+    },
+    {
+     "phase": "middle",
+     "runs": 128,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 14.22
+    },
+    {
+     "phase": "death",
+     "runs": 71,
+     "wkts": 3,
+     "balls": 30,
+     "rpo": 14.2
+    }
+   ]
+  },
+  {
+   "team": "Brisbane Heat",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 79,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 13.17
+    },
+    {
+     "phase": "middle",
+     "runs": 124,
+     "wkts": 0,
+     "balls": 54,
+     "rpo": 13.78
+    },
+    {
+     "phase": "death",
+     "runs": 55,
+     "wkts": 1,
+     "balls": 29,
+     "rpo": 11.38
+    }
+   ]
+  }
+ ],
+ "facts": [
+  "Perth Scorchers's 257 is the highest total at The Gabba, Brisbane in BBL matches in the data (since 2011, 62 earlier matches; previous best 224).",
+  "Brisbane Heat's 258 is the highest total at The Gabba, Brisbane in BBL matches in the data (since 2011, 62 earlier matches; previous best 224)."
+ ],
+ "win": null,
+ "_display": true
+}

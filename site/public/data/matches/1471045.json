@@ -1,0 +1,256 @@
+{
+ "id": 1471045,
+ "date": "2025-08-12",
+ "comp": "hundred_w",
+ "compLabel": "The Hundred (women)",
+ "teams": [
+  "Oval Invincibles",
+  "Birmingham Phoenix"
+ ],
+ "event": "The Hundred Women's Competition",
+ "matchNo": "10",
+ "result": "Oval Invincibles won by 22 runs",
+ "venue": "Edgbaston",
+ "season": "2025",
+ "format": "100",
+ "city": "Birmingham",
+ "toss": "Oval Invincibles won the toss and chose to bat",
+ "pom": "Alice Capsey",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1471045.html",
+ "innings": [
+  {
+   "team": "Oval Invincibles",
+   "runs": 174,
+   "wkts": 5,
+   "overs": "20.0",
+   "extras": 11,
+   "bat": [
+    {
+     "name": "Alice Capsey",
+     "runs": 52,
+     "balls": 29,
+     "4s": 8,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Meg Lanning",
+     "runs": 36,
+     "balls": 19,
+     "4s": 6,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "L Winfield-Hill",
+     "runs": 33,
+     "balls": 27,
+     "4s": 5,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "HL Baker",
+     "overs": "4.0",
+     "runs": 24,
+     "wkts": 2
+    },
+    {
+     "name": "EL Arlott",
+     "overs": "3.0",
+     "runs": 25,
+     "wkts": 2
+    },
+    {
+     "name": "ML Schutt",
+     "overs": "4.0",
+     "runs": 34,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Birmingham Phoenix",
+   "runs": 152,
+   "wkts": 6,
+   "overs": "20.0",
+   "extras": 8,
+   "bat": [
+    {
+     "name": "A Lister",
+     "runs": 33,
+     "balls": 18,
+     "4s": 4,
+     "6s": 1,
+     "out": "not out"
+    },
+    {
+     "name": "Ellyse Perry",
+     "runs": 29,
+     "balls": 16,
+     "4s": 3,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "EL Lamb",
+     "runs": 25,
+     "balls": 19,
+     "4s": 2,
+     "6s": 0,
+     "out": "run out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "A Wellington",
+     "overs": "4.0",
+     "runs": 27,
+     "wkts": 2
+    },
+    {
+     "name": "Marizanne Kapp",
+     "overs": "4.0",
+     "runs": 22,
+     "wkts": 1
+    },
+    {
+     "name": "R MacDonald-Gay",
+     "overs": "4.0",
+     "runs": 23,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Oval Invincibles",
+   "runs": [
+    3,
+    12,
+    30,
+    50,
+    54,
+    65,
+    72,
+    76,
+    85,
+    91,
+    95,
+    102,
+    109,
+    113,
+    124,
+    133,
+    142,
+    151,
+    162,
+    174
+   ],
+   "wkts": [
+    8,
+    11,
+    14,
+    20,
+    20
+   ]
+  },
+  {
+   "team": "Birmingham Phoenix",
+   "runs": [
+    6,
+    15,
+    24,
+    29,
+    35,
+    47,
+    51,
+    60,
+    67,
+    72,
+    80,
+    84,
+    93,
+    102,
+    106,
+    114,
+    125,
+    134,
+    141,
+    152
+   ],
+   "wkts": [
+    4,
+    5,
+    11,
+    12,
+    19,
+    20
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Oval Invincibles",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 54,
+     "wkts": 0,
+     "balls": 25,
+     "rpo": 12.96
+    },
+    {
+     "phase": "middle",
+     "runs": 70,
+     "wkts": 3,
+     "balls": 50,
+     "rpo": 8.4
+    },
+    {
+     "phase": "death",
+     "runs": 50,
+     "wkts": 2,
+     "balls": 25,
+     "rpo": 12.0
+    }
+   ]
+  },
+  {
+   "team": "Birmingham Phoenix",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 35,
+     "wkts": 2,
+     "balls": 25,
+     "rpo": 8.4
+    },
+    {
+     "phase": "middle",
+     "runs": 71,
+     "wkts": 2,
+     "balls": 50,
+     "rpo": 8.52
+    },
+    {
+     "phase": "death",
+     "runs": 46,
+     "wkts": 2,
+     "balls": 25,
+     "rpo": 11.04
+    }
+   ]
+  }
+ ],
+ "facts": [
+  "Oval Invincibles's 174 is the highest total at Edgbaston in The Hundred (women) matches in the data (since 2021, 15 earlier matches; previous best 172)."
+ ],
+ "win": null,
+ "_display": true
+}

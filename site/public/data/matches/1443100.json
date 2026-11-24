@@ -1,0 +1,241 @@
+{
+ "id": 1443100,
+ "date": "2025-01-27",
+ "comp": "bbl",
+ "compLabel": "BBL",
+ "teams": [
+  "Sydney Thunder",
+  "Hobart Hurricanes"
+ ],
+ "event": "Big Bash League",
+ "matchNo": null,
+ "result": "Hobart Hurricanes won by 7 wickets",
+ "venue": "Bellerive Oval, Hobart",
+ "season": "2024/25",
+ "format": "T20",
+ "city": "Hobart",
+ "toss": "Hobart Hurricanes won the toss and chose to field",
+ "pom": "Mitchell Owen",
+ "hub": "bbl",
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1443100.html",
+ "innings": [
+  {
+   "team": "Sydney Thunder",
+   "runs": 182,
+   "wkts": 7,
+   "overs": "20.0",
+   "extras": 3,
+   "bat": [
+    {
+     "name": "JJS Sangha",
+     "runs": 67,
+     "balls": 42,
+     "4s": 5,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "David Warner",
+     "runs": 48,
+     "balls": 32,
+     "4s": 5,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "O Davies",
+     "runs": 26,
+     "balls": 19,
+     "4s": 1,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Nathan Ellis",
+     "overs": "4.0",
+     "runs": 23,
+     "wkts": 3
+    },
+    {
+     "name": "Riley Meredith",
+     "overs": "4.0",
+     "runs": 27,
+     "wkts": 3
+    },
+    {
+     "name": "Nikhil Chaudhary",
+     "overs": "2.0",
+     "runs": 22,
+     "wkts": 0
+    }
+   ]
+  },
+  {
+   "team": "Hobart Hurricanes",
+   "runs": 185,
+   "wkts": 3,
+   "overs": "14.1",
+   "extras": 13,
+   "bat": [
+    {
+     "name": "Mitchell Owen",
+     "runs": 108,
+     "balls": 42,
+     "4s": 6,
+     "6s": 11,
+     "out": "caught"
+    },
+    {
+     "name": "Matthew Wade",
+     "runs": 32,
+     "balls": 17,
+     "4s": 5,
+     "6s": 1,
+     "out": "not out"
+    },
+    {
+     "name": "Ben McDermott",
+     "runs": 18,
+     "balls": 12,
+     "4s": 2,
+     "6s": 0,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Tanveer Sangha",
+     "overs": "4.0",
+     "runs": 43,
+     "wkts": 2
+    },
+    {
+     "name": "TD Andrews",
+     "overs": "3.0",
+     "runs": 30,
+     "wkts": 1
+    },
+    {
+     "name": "CJ Green",
+     "overs": "3.0",
+     "runs": 33,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Sydney Thunder",
+   "runs": [
+    2,
+    16,
+    32,
+    40,
+    48,
+    58,
+    62,
+    73,
+    89,
+    97,
+    99,
+    109,
+    120,
+    132,
+    139,
+    146,
+    160,
+    166,
+    168,
+    182
+   ],
+   "wkts": [
+    11,
+    11,
+    15,
+    16,
+    19,
+    19,
+    20
+   ]
+  },
+  {
+   "team": "Hobart Hurricanes",
+   "runs": [
+    23,
+    40,
+    62,
+    74,
+    85,
+    98,
+    109,
+    111,
+    118,
+    138,
+    144,
+    152,
+    164,
+    181,
+    185
+   ],
+   "wkts": [
+    8,
+    8,
+    11
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Sydney Thunder",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 58,
+     "wkts": 0,
+     "balls": 36,
+     "rpo": 9.67
+    },
+    {
+     "phase": "middle",
+     "runs": 81,
+     "wkts": 3,
+     "balls": 54,
+     "rpo": 9.0
+    },
+    {
+     "phase": "death",
+     "runs": 43,
+     "wkts": 4,
+     "balls": 30,
+     "rpo": 8.6
+    }
+   ]
+  },
+  {
+   "team": "Hobart Hurricanes",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 98,
+     "wkts": 0,
+     "balls": 36,
+     "rpo": 16.33
+    },
+    {
+     "phase": "middle",
+     "runs": 87,
+     "wkts": 3,
+     "balls": 49,
+     "rpo": 10.65
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

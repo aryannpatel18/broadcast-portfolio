@@ -1,0 +1,255 @@
+{
+ "id": 1449652,
+ "date": "2025-01-24",
+ "comp": "sa20",
+ "compLabel": "SA20",
+ "teams": [
+  "Sunrisers Eastern Cape",
+  "Joburg Super Kings"
+ ],
+ "event": "SA20",
+ "matchNo": "19",
+ "result": "Sunrisers Eastern Cape won by 14 runs",
+ "venue": "St George's Park, Gqeberha",
+ "season": "2024/25",
+ "format": "T20",
+ "city": "Gqeberha",
+ "toss": "Sunrisers Eastern Cape won the toss and chose to bat",
+ "pom": "Marco Jansen",
+ "hub": "sa20",
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1449652.html",
+ "innings": [
+  {
+   "team": "Sunrisers Eastern Cape",
+   "runs": 165,
+   "wkts": 4,
+   "overs": "20.0",
+   "extras": 10,
+   "bat": [
+    {
+     "name": "Aiden Markram",
+     "runs": 43,
+     "balls": 29,
+     "4s": 4,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "DG Bedingham",
+     "runs": 37,
+     "balls": 34,
+     "4s": 4,
+     "6s": 0,
+     "out": "lbw"
+    },
+    {
+     "name": "Tristan Stubbs",
+     "runs": 35,
+     "balls": 22,
+     "4s": 1,
+     "6s": 2,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "E Jones",
+     "overs": "4.0",
+     "runs": 38,
+     "wkts": 2
+    },
+    {
+     "name": "L Sipamla",
+     "overs": "4.0",
+     "runs": 29,
+     "wkts": 1
+    },
+    {
+     "name": "GC Viljoen",
+     "overs": "4.0",
+     "runs": 36,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Joburg Super Kings",
+   "runs": 151,
+   "wkts": 8,
+   "overs": "20.0",
+   "extras": 12,
+   "bat": [
+    {
+     "name": "Devon Conway",
+     "runs": 43,
+     "balls": 40,
+     "4s": 5,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Faf du Plessis",
+     "runs": 27,
+     "balls": 18,
+     "4s": 5,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "JL du Plooy",
+     "runs": 19,
+     "balls": 16,
+     "4s": 0,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Marco Jansen",
+     "overs": "4.0",
+     "runs": 19,
+     "wkts": 2
+    },
+    {
+     "name": "OEG Baartman",
+     "overs": "4.0",
+     "runs": 32,
+     "wkts": 2
+    },
+    {
+     "name": "RJ Gleeson",
+     "overs": "4.0",
+     "runs": 37,
+     "wkts": 2
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Sunrisers Eastern Cape",
+   "runs": [
+    9,
+    13,
+    17,
+    31,
+    34,
+    38,
+    47,
+    56,
+    63,
+    68,
+    77,
+    91,
+    100,
+    105,
+    113,
+    123,
+    131,
+    141,
+    152,
+    165
+   ],
+   "wkts": [
+    2,
+    8,
+    14,
+    16
+   ]
+  },
+  {
+   "team": "Joburg Super Kings",
+   "runs": [
+    2,
+    9,
+    13,
+    25,
+    34,
+    48,
+    55,
+    61,
+    67,
+    77,
+    85,
+    89,
+    94,
+    100,
+    110,
+    115,
+    122,
+    131,
+    141,
+    151
+   ],
+   "wkts": [
+    5,
+    11,
+    15,
+    16,
+    18,
+    18,
+    19,
+    19
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Sunrisers Eastern Cape",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 38,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 6.33
+    },
+    {
+     "phase": "middle",
+     "runs": 75,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 8.33
+    },
+    {
+     "phase": "death",
+     "runs": 52,
+     "wkts": 1,
+     "balls": 30,
+     "rpo": 10.4
+    }
+   ]
+  },
+  {
+   "team": "Joburg Super Kings",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 48,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 8.0
+    },
+    {
+     "phase": "middle",
+     "runs": 62,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 6.89
+    },
+    {
+     "phase": "death",
+     "runs": 41,
+     "wkts": 5,
+     "balls": 30,
+     "rpo": 8.2
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

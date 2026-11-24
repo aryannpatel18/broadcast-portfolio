@@ -1,0 +1,258 @@
+{
+ "id": 1515228,
+ "date": "2026-01-28",
+ "comp": "t20i_w",
+ "compLabel": "Women's T20I",
+ "teams": [
+  "Scotland",
+  "Ireland"
+ ],
+ "event": "Women's T20 World Cup Qualifier",
+ "matchNo": "21",
+ "result": "Scotland won by 39 runs",
+ "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+ "season": "2025/26",
+ "format": "T20",
+ "city": "Kirtipur",
+ "toss": "Ireland won the toss and chose to field",
+ "pom": "Kathryn Bryce",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1515228.html",
+ "innings": [
+  {
+   "team": "Scotland",
+   "runs": 160,
+   "wkts": 5,
+   "overs": "20.0",
+   "extras": 4,
+   "bat": [
+    {
+     "name": "SJ Bryce",
+     "runs": 47,
+     "balls": 31,
+     "4s": 5,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "K Fraser",
+     "runs": 36,
+     "balls": 26,
+     "4s": 4,
+     "6s": 2,
+     "out": "bowled"
+    },
+    {
+     "name": "Kathryn Bryce",
+     "runs": 30,
+     "balls": 23,
+     "4s": 5,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "J Maguire",
+     "overs": "4.0",
+     "runs": 20,
+     "wkts": 2
+    },
+    {
+     "name": "LA McBride",
+     "overs": "4.0",
+     "runs": 27,
+     "wkts": 1
+    },
+    {
+     "name": "AN Kelly",
+     "overs": "4.0",
+     "runs": 35,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Ireland",
+   "runs": 121,
+   "wkts": 10,
+   "overs": "19.2",
+   "extras": 8,
+   "bat": [
+    {
+     "name": "Gaby Lewis",
+     "runs": 41,
+     "balls": 37,
+     "4s": 4,
+     "6s": 2,
+     "out": "bowled"
+    },
+    {
+     "name": "L Little",
+     "runs": 17,
+     "balls": 13,
+     "4s": 1,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "L Paul",
+     "runs": 15,
+     "balls": 18,
+     "4s": 2,
+     "6s": 0,
+     "out": "lbw"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Kathryn Bryce",
+     "overs": "4.0",
+     "runs": 21,
+     "wkts": 4
+    },
+    {
+     "name": "AH Maqsood",
+     "overs": "4.0",
+     "runs": 23,
+     "wkts": 2
+    },
+    {
+     "name": "K Fraser",
+     "overs": "4.0",
+     "runs": 17,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Scotland",
+   "runs": [
+    1,
+    14,
+    15,
+    19,
+    29,
+    41,
+    52,
+    60,
+    63,
+    74,
+    81,
+    85,
+    90,
+    97,
+    110,
+    112,
+    121,
+    129,
+    150,
+    160
+   ],
+   "wkts": [
+    5,
+    9,
+    12,
+    16,
+    20
+   ]
+  },
+  {
+   "team": "Ireland",
+   "runs": [
+    1,
+    7,
+    14,
+    22,
+    34,
+    41,
+    45,
+    53,
+    59,
+    63,
+    72,
+    77,
+    83,
+    85,
+    95,
+    102,
+    109,
+    115,
+    120,
+    121
+   ],
+   "wkts": [
+    1,
+    3,
+    10,
+    13,
+    14,
+    16,
+    17,
+    18,
+    19,
+    20
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Scotland",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 41,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 6.83
+    },
+    {
+     "phase": "middle",
+     "runs": 69,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 7.67
+    },
+    {
+     "phase": "death",
+     "runs": 50,
+     "wkts": 2,
+     "balls": 30,
+     "rpo": 10.0
+    }
+   ]
+  },
+  {
+   "team": "Ireland",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 41,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 6.83
+    },
+    {
+     "phase": "middle",
+     "runs": 54,
+     "wkts": 3,
+     "balls": 54,
+     "rpo": 6.0
+    },
+    {
+     "phase": "death",
+     "runs": 26,
+     "wkts": 5,
+     "balls": 26,
+     "rpo": 6.0
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

@@ -1,0 +1,257 @@
+{
+ "id": 1471036,
+ "date": "2025-08-05",
+ "comp": "hundred_w",
+ "compLabel": "The Hundred (women)",
+ "teams": [
+  "London Spirit",
+  "Oval Invincibles"
+ ],
+ "event": "The Hundred Women's Competition",
+ "matchNo": "1",
+ "result": "London Spirit won by 17 runs",
+ "venue": "Lord's",
+ "season": "2025",
+ "format": "100",
+ "city": "London",
+ "toss": "Oval Invincibles won the toss and chose to field",
+ "pom": "Grace Harris",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1471036.html",
+ "innings": [
+  {
+   "team": "London Spirit",
+   "runs": 176,
+   "wkts": 5,
+   "overs": "20.0",
+   "extras": 14,
+   "bat": [
+    {
+     "name": "Grace Harris",
+     "runs": 89,
+     "balls": 42,
+     "4s": 7,
+     "6s": 6,
+     "out": "not out"
+    },
+    {
+     "name": "CL Griffith",
+     "runs": 50,
+     "balls": 29,
+     "4s": 6,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "KM Chathli",
+     "runs": 19,
+     "balls": 14,
+     "4s": 2,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Marizanne Kapp",
+     "overs": "4.0",
+     "runs": 23,
+     "wkts": 2
+    },
+    {
+     "name": "NE Farrant",
+     "overs": "4.0",
+     "runs": 39,
+     "wkts": 2
+    },
+    {
+     "name": "Sophia Smale",
+     "overs": "3.0",
+     "runs": 27,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Oval Invincibles",
+   "runs": 159,
+   "wkts": 4,
+   "overs": "20.0",
+   "extras": 7,
+   "bat": [
+    {
+     "name": "Meg Lanning",
+     "runs": 85,
+     "balls": 51,
+     "4s": 7,
+     "6s": 5,
+     "out": "caught"
+    },
+    {
+     "name": "Marizanne Kapp",
+     "runs": 33,
+     "balls": 21,
+     "4s": 3,
+     "6s": 1,
+     "out": "bowled"
+    },
+    {
+     "name": "Alice Capsey",
+     "runs": 22,
+     "balls": 13,
+     "4s": 3,
+     "6s": 1,
+     "out": "lbw"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Issy Wong",
+     "overs": "4.0",
+     "runs": 26,
+     "wkts": 2
+    },
+    {
+     "name": "Tara Norris",
+     "overs": "2.0",
+     "runs": 3,
+     "wkts": 1
+    },
+    {
+     "name": "Sarah Glenn",
+     "overs": "4.0",
+     "runs": 28,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "London Spirit",
+   "runs": [
+    2,
+    8,
+    23,
+    25,
+    38,
+    41,
+    56,
+    59,
+    72,
+    83,
+    92,
+    102,
+    110,
+    123,
+    128,
+    140,
+    156,
+    164,
+    172,
+    176
+   ],
+   "wkts": [
+    2,
+    6,
+    16,
+    19,
+    20
+   ]
+  },
+  {
+   "team": "Oval Invincibles",
+   "runs": [
+    1,
+    3,
+    11,
+    20,
+    31,
+    37,
+    39,
+    48,
+    53,
+    58,
+    71,
+    81,
+    87,
+    105,
+    110,
+    120,
+    129,
+    150,
+    156,
+    159
+   ],
+   "wkts": [
+    1,
+    6,
+    16,
+    19
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "London Spirit",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 38,
+     "wkts": 1,
+     "balls": 25,
+     "rpo": 9.12
+    },
+    {
+     "phase": "middle",
+     "runs": 90,
+     "wkts": 1,
+     "balls": 50,
+     "rpo": 10.8
+    },
+    {
+     "phase": "death",
+     "runs": 48,
+     "wkts": 3,
+     "balls": 25,
+     "rpo": 11.52
+    }
+   ]
+  },
+  {
+   "team": "Oval Invincibles",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 31,
+     "wkts": 1,
+     "balls": 25,
+     "rpo": 7.44
+    },
+    {
+     "phase": "middle",
+     "runs": 79,
+     "wkts": 1,
+     "balls": 50,
+     "rpo": 9.48
+    },
+    {
+     "phase": "death",
+     "runs": 49,
+     "wkts": 2,
+     "balls": 25,
+     "rpo": 11.76
+    }
+   ]
+  }
+ ],
+ "facts": [
+  "London Spirit's 176 is the highest total at Lord's in The Hundred (women) matches in the data (since 2021, 18 earlier matches; previous best 151).",
+  "Oval Invincibles's 159 is the highest total at Lord's in The Hundred (women) matches in the data (since 2021, 18 earlier matches; previous best 151).",
+  "Meg Lanning's 85 is the highest score at Lord's in The Hundred (women) matches in the data (since 2021; previous best 81).",
+  "Grace Harris's 89 is the highest score at Lord's in The Hundred (women) matches in the data (since 2021; previous best 81)."
+ ],
+ "win": null,
+ "_display": true
+}

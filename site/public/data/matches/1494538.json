@@ -1,0 +1,255 @@
+{
+ "id": 1494538,
+ "date": "2025-11-16",
+ "comp": "wbbl",
+ "compLabel": "WBBL",
+ "teams": [
+  "Melbourne Stars",
+  "Melbourne Renegades"
+ ],
+ "event": "Women's Big Bash League",
+ "matchNo": "13",
+ "result": "Melbourne Renegades won by 4 wickets",
+ "venue": "Junction Oval, Melbourne",
+ "season": "2025/26",
+ "format": "T20",
+ "city": "Melbourne",
+ "toss": "Melbourne Renegades won the toss and chose to field",
+ "pom": "Deandra Dottin",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1494538.html",
+ "innings": [
+  {
+   "team": "Melbourne Stars",
+   "runs": 141,
+   "wkts": 7,
+   "overs": "20.0",
+   "extras": 7,
+   "bat": [
+    {
+     "name": "R McKenna",
+     "runs": 32,
+     "balls": 32,
+     "4s": 5,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Kim Garth",
+     "runs": 29,
+     "balls": 19,
+     "4s": 4,
+     "6s": 0,
+     "out": "caught and bowled"
+    },
+    {
+     "name": "Annabel Sutherland",
+     "runs": 29,
+     "balls": 27,
+     "4s": 3,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Deandra Dottin",
+     "overs": "3.0",
+     "runs": 20,
+     "wkts": 3
+    },
+    {
+     "name": "MH Illingworth",
+     "overs": "2.0",
+     "runs": 7,
+     "wkts": 1
+    },
+    {
+     "name": "Georgia Wareham",
+     "overs": "4.0",
+     "runs": 18,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Melbourne Renegades",
+   "runs": 145,
+   "wkts": 6,
+   "overs": "18.5",
+   "extras": 5,
+   "bat": [
+    {
+     "name": "C Webb",
+     "runs": 37,
+     "balls": 36,
+     "4s": 4,
+     "6s": 0,
+     "out": "lbw"
+    },
+    {
+     "name": "Sophie Molineux",
+     "runs": 32,
+     "balls": 32,
+     "4s": 5,
+     "6s": 0,
+     "out": "stumped"
+    },
+    {
+     "name": "Georgia Wareham",
+     "runs": 19,
+     "balls": 14,
+     "4s": 2,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Kim Garth",
+     "overs": "3.0",
+     "runs": 16,
+     "wkts": 2
+    },
+    {
+     "name": "ML Gibson",
+     "overs": "4.0",
+     "runs": 31,
+     "wkts": 2
+    },
+    {
+     "name": "Marizanne Kapp",
+     "overs": "3.0",
+     "runs": 24,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Melbourne Stars",
+   "runs": [
+    6,
+    11,
+    20,
+    22,
+    27,
+    37,
+    41,
+    48,
+    58,
+    59,
+    65,
+    76,
+    88,
+    95,
+    98,
+    109,
+    112,
+    120,
+    131,
+    141
+   ],
+   "wkts": [
+    4,
+    7,
+    10,
+    14,
+    15,
+    18,
+    20
+   ]
+  },
+  {
+   "team": "Melbourne Renegades",
+   "runs": [
+    9,
+    10,
+    19,
+    22,
+    32,
+    45,
+    53,
+    59,
+    61,
+    67,
+    72,
+    82,
+    86,
+    91,
+    104,
+    113,
+    122,
+    130,
+    145
+   ],
+   "wkts": [
+    2,
+    10,
+    13,
+    15,
+    16,
+    17
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Melbourne Stars",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 37,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 6.17
+    },
+    {
+     "phase": "middle",
+     "runs": 61,
+     "wkts": 4,
+     "balls": 54,
+     "rpo": 6.78
+    },
+    {
+     "phase": "death",
+     "runs": 43,
+     "wkts": 2,
+     "balls": 30,
+     "rpo": 8.6
+    }
+   ]
+  },
+  {
+   "team": "Melbourne Renegades",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 45,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 7.5
+    },
+    {
+     "phase": "middle",
+     "runs": 59,
+     "wkts": 3,
+     "balls": 54,
+     "rpo": 6.56
+    },
+    {
+     "phase": "death",
+     "runs": 41,
+     "wkts": 2,
+     "balls": 23,
+     "rpo": 10.7
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

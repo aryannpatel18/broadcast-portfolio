@@ -1,0 +1,294 @@
+{
+ "id": 1496552,
+ "date": "2026-09-01",
+ "comp": "odi_w",
+ "compLabel": "Women's ODI",
+ "teams": [
+  "Ireland",
+  "England"
+ ],
+ "event": "Ireland Women tour of England",
+ "matchNo": "1",
+ "result": "England won by 6 wickets",
+ "venue": "Grace Road, Leicester",
+ "season": "2026",
+ "format": "ODI",
+ "city": "Leicester",
+ "toss": "England won the toss and chose to field",
+ "pom": "ME Bouchier",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1496552.html",
+ "innings": [
+  {
+   "team": "Ireland",
+   "runs": 281,
+   "wkts": 5,
+   "overs": "50.0",
+   "extras": 33,
+   "bat": [
+    {
+     "name": "Gaby Lewis",
+     "runs": 69,
+     "balls": 89,
+     "4s": 8,
+     "6s": 0,
+     "out": "bowled"
+    },
+    {
+     "name": "A Hunter",
+     "runs": 62,
+     "balls": 90,
+     "4s": 5,
+     "6s": 0,
+     "out": "bowled"
+    },
+    {
+     "name": "R Stokell",
+     "runs": 54,
+     "balls": 48,
+     "4s": 7,
+     "6s": 0,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Charlie Dean",
+     "overs": "10.0",
+     "runs": 44,
+     "wkts": 2
+    },
+    {
+     "name": "Issy Wong",
+     "overs": "10.0",
+     "runs": 57,
+     "wkts": 2
+    },
+    {
+     "name": "MK Villiers",
+     "overs": "8.0",
+     "runs": 46,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "England",
+   "runs": 283,
+   "wkts": 4,
+   "overs": "38.1",
+   "extras": 19,
+   "bat": [
+    {
+     "name": "ME Bouchier",
+     "runs": 104,
+     "balls": 95,
+     "4s": 11,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "SIR Dunkley",
+     "runs": 73,
+     "balls": 61,
+     "4s": 13,
+     "6s": 0,
+     "out": "caught and bowled"
+    },
+    {
+     "name": "Alice Capsey",
+     "runs": 41,
+     "balls": 40,
+     "4s": 4,
+     "6s": 1,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Cara Murray",
+     "overs": "9.0",
+     "runs": 58,
+     "wkts": 3
+    },
+    {
+     "name": "AN Kelly",
+     "overs": "6.0",
+     "runs": 38,
+     "wkts": 1
+    },
+    {
+     "name": "Orla Prendergast",
+     "overs": "6.0",
+     "runs": 35,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Ireland",
+   "runs": [
+    4,
+    5,
+    11,
+    13,
+    23,
+    29,
+    30,
+    34,
+    42,
+    51,
+    55,
+    62,
+    65,
+    69,
+    73,
+    79,
+    80,
+    84,
+    93,
+    97,
+    104,
+    110,
+    115,
+    120,
+    127,
+    136,
+    139,
+    144,
+    146,
+    149,
+    152,
+    156,
+    172,
+    174,
+    181,
+    182,
+    189,
+    192,
+    196,
+    204,
+    214,
+    221,
+    232,
+    235,
+    246,
+    257,
+    260,
+    266,
+    272,
+    281
+   ],
+   "wkts": [
+    5,
+    30,
+    34,
+    37,
+    49
+   ]
+  },
+  {
+   "team": "England",
+   "runs": [
+    8,
+    14,
+    14,
+    20,
+    23,
+    39,
+    51,
+    62,
+    68,
+    72,
+    77,
+    86,
+    96,
+    99,
+    107,
+    113,
+    125,
+    135,
+    142,
+    144,
+    157,
+    163,
+    172,
+    176,
+    182,
+    191,
+    200,
+    208,
+    215,
+    216,
+    223,
+    228,
+    239,
+    255,
+    257,
+    260,
+    269,
+    279,
+    283
+   ],
+   "wkts": [
+    20,
+    24,
+    32,
+    38
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Ireland",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 51,
+     "wkts": 1,
+     "balls": 60,
+     "rpo": 5.1
+    },
+    {
+     "phase": "middle",
+     "runs": 153,
+     "wkts": 3,
+     "balls": 180,
+     "rpo": 5.1
+    },
+    {
+     "phase": "death",
+     "runs": 77,
+     "wkts": 1,
+     "balls": 60,
+     "rpo": 7.7
+    }
+   ]
+  },
+  {
+   "team": "England",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 72,
+     "wkts": 0,
+     "balls": 60,
+     "rpo": 7.2
+    },
+    {
+     "phase": "middle",
+     "runs": 211,
+     "wkts": 4,
+     "balls": 169,
+     "rpo": 7.49
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

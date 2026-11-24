@@ -1,0 +1,143 @@
+{
+ "id": 1494269,
+ "date": "2026-01-08",
+ "comp": "sa20",
+ "compLabel": "SA20",
+ "teams": [
+  "Joburg Super Kings",
+  "Paarl Royals"
+ ],
+ "event": "SA20",
+ "matchNo": "17",
+ "result": "No result",
+ "venue": "Wanderers, Johannesburg",
+ "season": "2025/26",
+ "format": "T20",
+ "city": "Johannesburg",
+ "toss": "Paarl Royals won the toss and chose to field",
+ "pom": null,
+ "hub": "sa20",
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1494269.html",
+ "innings": [
+  {
+   "team": "Joburg Super Kings",
+   "runs": 187,
+   "wkts": 6,
+   "overs": "20.0",
+   "extras": 2,
+   "bat": [
+    {
+     "name": "JM Vince",
+     "runs": 75,
+     "balls": 43,
+     "4s": 9,
+     "6s": 3,
+     "out": "bowled"
+    },
+    {
+     "name": "Faf du Plessis",
+     "runs": 39,
+     "balls": 24,
+     "4s": 6,
+     "6s": 1,
+     "out": "bowled"
+    },
+    {
+     "name": "M De Villiers",
+     "runs": 30,
+     "balls": 22,
+     "4s": 3,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Sikandar Raza",
+     "overs": "4.0",
+     "runs": 26,
+     "wkts": 2
+    },
+    {
+     "name": "GC Viljoen",
+     "overs": "4.0",
+     "runs": 37,
+     "wkts": 1
+    },
+    {
+     "name": "Mujeeb Ur Rahman",
+     "overs": "4.0",
+     "runs": 40,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Joburg Super Kings",
+   "runs": [
+    4,
+    15,
+    28,
+    33,
+    52,
+    64,
+    73,
+    78,
+    88,
+    91,
+    101,
+    112,
+    124,
+    131,
+    145,
+    152,
+    158,
+    169,
+    175,
+    187
+   ],
+   "wkts": [
+    8,
+    14,
+    16,
+    17,
+    18,
+    19
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Joburg Super Kings",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 64,
+     "wkts": 0,
+     "balls": 36,
+     "rpo": 10.67
+    },
+    {
+     "phase": "middle",
+     "runs": 81,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 9.0
+    },
+    {
+     "phase": "death",
+     "runs": 42,
+     "wkts": 4,
+     "balls": 30,
+     "rpo": 8.4
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

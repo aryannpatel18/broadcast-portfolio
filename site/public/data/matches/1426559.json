@@ -1,0 +1,239 @@
+{
+ "id": 1426559,
+ "date": "2025-01-03",
+ "comp": "test_m",
+ "compLabel": "Men's Test",
+ "teams": [
+  "India",
+  "Australia"
+ ],
+ "event": "India tour of Australia",
+ "matchNo": "5",
+ "result": "Australia won by 6 wickets",
+ "venue": "SCG, Sydney",
+ "season": "2024/25",
+ "format": "Test",
+ "city": "Sydney",
+ "toss": "India won the toss and chose to bat",
+ "pom": "Scott Boland",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1426559.html",
+ "innings": [
+  {
+   "team": "India",
+   "runs": 185,
+   "wkts": 10,
+   "overs": "72.2",
+   "extras": 26,
+   "bat": [
+    {
+     "name": "Rishabh Pant",
+     "runs": 40,
+     "balls": 98,
+     "4s": 3,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Ravindra Jadeja",
+     "runs": 26,
+     "balls": 95,
+     "4s": 3,
+     "6s": 0,
+     "out": "lbw"
+    },
+    {
+     "name": "Jasprit Bumrah",
+     "runs": 22,
+     "balls": 17,
+     "4s": 3,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Scott Boland",
+     "overs": "20.0",
+     "runs": 31,
+     "wkts": 4
+    },
+    {
+     "name": "Mitchell Starc",
+     "overs": "18.0",
+     "runs": 49,
+     "wkts": 3
+    },
+    {
+     "name": "Pat Cummins",
+     "overs": "15.2",
+     "runs": 37,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "Australia",
+   "runs": 181,
+   "wkts": 10,
+   "overs": "51.0",
+   "extras": 12,
+   "bat": [
+    {
+     "name": "Beau Webster",
+     "runs": 57,
+     "balls": 105,
+     "4s": 5,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Steven Smith",
+     "runs": 33,
+     "balls": 57,
+     "4s": 4,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "S Konstas",
+     "runs": 23,
+     "balls": 38,
+     "4s": 3,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Prasidh Krishna",
+     "overs": "15.0",
+     "runs": 42,
+     "wkts": 3
+    },
+    {
+     "name": "Mohammed Siraj",
+     "overs": "16.0",
+     "runs": 51,
+     "wkts": 3
+    },
+    {
+     "name": "Nithish Kumar Reddy",
+     "overs": "7.0",
+     "runs": 32,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "India",
+   "runs": 157,
+   "wkts": 10,
+   "overs": "39.5",
+   "extras": 8,
+   "bat": [
+    {
+     "name": "Rishabh Pant",
+     "runs": 61,
+     "balls": 33,
+     "4s": 6,
+     "6s": 4,
+     "out": "caught"
+    },
+    {
+     "name": "Yashasvi Bhupendra Jaiswal",
+     "runs": 22,
+     "balls": 35,
+     "4s": 4,
+     "6s": 0,
+     "out": "bowled"
+    },
+    {
+     "name": "Shubman Gill",
+     "runs": 13,
+     "balls": 15,
+     "4s": 2,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Scott Boland",
+     "overs": "16.5",
+     "runs": 45,
+     "wkts": 6
+    },
+    {
+     "name": "Pat Cummins",
+     "overs": "15.0",
+     "runs": 44,
+     "wkts": 3
+    },
+    {
+     "name": "Beau Webster",
+     "overs": "4.0",
+     "runs": 24,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Australia",
+   "runs": 162,
+   "wkts": 4,
+   "overs": "27.0",
+   "extras": 16,
+   "bat": [
+    {
+     "name": "UT Khawaja",
+     "runs": 41,
+     "balls": 45,
+     "4s": 4,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Beau Webster",
+     "runs": 39,
+     "balls": 34,
+     "4s": 6,
+     "6s": 0,
+     "out": "not out"
+    },
+    {
+     "name": "Travis Head",
+     "runs": 34,
+     "balls": 38,
+     "4s": 4,
+     "6s": 0,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Prasidh Krishna",
+     "overs": "12.0",
+     "runs": 65,
+     "wkts": 3
+    },
+    {
+     "name": "Mohammed Siraj",
+     "overs": "12.0",
+     "runs": 69,
+     "wkts": 1
+    },
+    {
+     "name": "Nithish Kumar Reddy",
+     "overs": "2.0",
+     "runs": 10,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

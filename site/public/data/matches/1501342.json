@@ -1,0 +1,258 @@
+{
+ "id": 1501342,
+ "date": "2025-12-22",
+ "comp": "ilt20",
+ "compLabel": "ILT20",
+ "teams": [
+  "Abu Dhabi Knight Riders",
+  "Sharjah Warriorz"
+ ],
+ "event": "International League T20",
+ "matchNo": "25",
+ "result": "Sharjah Warriorz won by 4 wickets",
+ "venue": "Zayed Stadium, Abu Dhabi",
+ "season": "2025/26",
+ "format": "T20",
+ "city": "Abu Dhabi",
+ "toss": "Abu Dhabi Knight Riders won the toss and chose to bat",
+ "pom": "Adil Rashid",
+ "hub": "ilt20",
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1501342.html",
+ "innings": [
+  {
+   "team": "Abu Dhabi Knight Riders",
+   "runs": 134,
+   "wkts": 9,
+   "overs": "20.0",
+   "extras": 6,
+   "bat": [
+    {
+     "name": "Sherfane Rutherford",
+     "runs": 44,
+     "balls": 36,
+     "4s": 4,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "UBT Chand",
+     "runs": 24,
+     "balls": 22,
+     "4s": 2,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "A Sharafu",
+     "runs": 19,
+     "balls": 25,
+     "4s": 2,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Adil Rashid",
+     "overs": "4.0",
+     "runs": 18,
+     "wkts": 3
+    },
+    {
+     "name": "Wasim Akram",
+     "overs": "3.0",
+     "runs": 12,
+     "wkts": 2
+    },
+    {
+     "name": "Taskin Ahmed",
+     "overs": "4.0",
+     "runs": 41,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "Sharjah Warriorz",
+   "runs": 135,
+   "wkts": 6,
+   "overs": "20.0",
+   "extras": 12,
+   "bat": [
+    {
+     "name": "JEK Rew",
+     "runs": 42,
+     "balls": 29,
+     "4s": 4,
+     "6s": 1,
+     "out": "not out"
+    },
+    {
+     "name": "Tom Kohler-Cadmore",
+     "runs": 30,
+     "balls": 35,
+     "4s": 3,
+     "6s": 0,
+     "out": "lbw"
+    },
+    {
+     "name": "Sikandar Raza",
+     "runs": 28,
+     "balls": 25,
+     "4s": 1,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Jason Holder",
+     "overs": "4.0",
+     "runs": 25,
+     "wkts": 2
+    },
+    {
+     "name": "Ajay Kumar",
+     "overs": "4.0",
+     "runs": 29,
+     "wkts": 2
+    },
+    {
+     "name": "Sunil Narine",
+     "overs": "4.0",
+     "runs": 14,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Abu Dhabi Knight Riders",
+   "runs": [
+    4,
+    6,
+    10,
+    10,
+    18,
+    28,
+    37,
+    42,
+    48,
+    51,
+    61,
+    65,
+    70,
+    75,
+    90,
+    95,
+    101,
+    104,
+    129,
+    134
+   ],
+   "wkts": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    17,
+    18,
+    20,
+    20
+   ]
+  },
+  {
+   "team": "Sharjah Warriorz",
+   "runs": [
+    2,
+    7,
+    11,
+    17,
+    31,
+    38,
+    43,
+    47,
+    51,
+    58,
+    61,
+    65,
+    68,
+    78,
+    91,
+    105,
+    112,
+    122,
+    123,
+    135
+   ],
+   "wkts": [
+    2,
+    3,
+    8,
+    13,
+    18,
+    19
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Abu Dhabi Knight Riders",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 28,
+     "wkts": 4,
+     "balls": 36,
+     "rpo": 4.67
+    },
+    {
+     "phase": "middle",
+     "runs": 62,
+     "wkts": 1,
+     "balls": 54,
+     "rpo": 6.89
+    },
+    {
+     "phase": "death",
+     "runs": 44,
+     "wkts": 4,
+     "balls": 30,
+     "rpo": 8.8
+    }
+   ]
+  },
+  {
+   "team": "Sharjah Warriorz",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 38,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 6.33
+    },
+    {
+     "phase": "middle",
+     "runs": 53,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 5.89
+    },
+    {
+     "phase": "death",
+     "runs": 44,
+     "wkts": 2,
+     "balls": 30,
+     "rpo": 8.8
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

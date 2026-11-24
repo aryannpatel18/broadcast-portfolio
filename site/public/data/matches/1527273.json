@@ -1,0 +1,239 @@
+{
+ "id": 1527273,
+ "date": "2026-08-13",
+ "comp": "test_m",
+ "compLabel": "Men's Test",
+ "teams": [
+  "Australia",
+  "Bangladesh"
+ ],
+ "event": "Bangladesh tour of Australia",
+ "matchNo": "1",
+ "result": "Bangladesh won by 9 wickets",
+ "venue": "Marrara Cricket Ground, Darwin",
+ "season": "2026",
+ "format": "Test",
+ "city": "Darwin",
+ "toss": "Australia won the toss and chose to bat",
+ "pom": "Hasan Mahmud",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1527273.html",
+ "innings": [
+  {
+   "team": "Australia",
+   "runs": 198,
+   "wkts": 10,
+   "overs": "53.0",
+   "extras": 16,
+   "bat": [
+    {
+     "name": "Steven Smith",
+     "runs": 71,
+     "balls": 109,
+     "4s": 7,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "J Weatherald",
+     "runs": 23,
+     "balls": 37,
+     "4s": 4,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Travis Head",
+     "runs": 22,
+     "balls": 39,
+     "4s": 3,
+     "6s": 0,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Hasan Mahmud",
+     "overs": "17.0",
+     "runs": 55,
+     "wkts": 6
+    },
+    {
+     "name": "Ebadat Hossain",
+     "overs": "11.0",
+     "runs": 39,
+     "wkts": 2
+    },
+    {
+     "name": "Taskin Ahmed",
+     "overs": "16.0",
+     "runs": 55,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "Bangladesh",
+   "runs": 426,
+   "wkts": 10,
+   "overs": "138.0",
+   "extras": 19,
+   "bat": [
+    {
+     "name": "Tanzid Hasan",
+     "runs": 101,
+     "balls": 197,
+     "4s": 8,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Nazmul Hossain Shanto",
+     "runs": 84,
+     "balls": 126,
+     "4s": 7,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Mehedi Hasan Miraz",
+     "runs": 65,
+     "balls": 154,
+     "4s": 5,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Josh Hazlewood",
+     "overs": "28.0",
+     "runs": 89,
+     "wkts": 6
+    },
+    {
+     "name": "Mitchell Starc",
+     "overs": "26.0",
+     "runs": 79,
+     "wkts": 2
+    },
+    {
+     "name": "Pat Cummins",
+     "overs": "27.0",
+     "runs": 75,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Australia",
+   "runs": 284,
+   "wkts": 10,
+   "overs": "95.1",
+   "extras": 12,
+   "bat": [
+    {
+     "name": "Cameron Green",
+     "runs": 104,
+     "balls": 201,
+     "4s": 4,
+     "6s": 1,
+     "out": "bowled"
+    },
+    {
+     "name": "Steven Smith",
+     "runs": 44,
+     "balls": 88,
+     "4s": 5,
+     "6s": 0,
+     "out": "caught and bowled"
+    },
+    {
+     "name": "Marnus Labuschagne",
+     "runs": 31,
+     "balls": 59,
+     "4s": 2,
+     "6s": 0,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Mehedi Hasan Miraz",
+     "overs": "33.1",
+     "runs": 66,
+     "wkts": 5
+    },
+    {
+     "name": "Hasan Mahmud",
+     "overs": "19.0",
+     "runs": 56,
+     "wkts": 3
+    },
+    {
+     "name": "Taijul Islam",
+     "overs": "17.0",
+     "runs": 51,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Bangladesh",
+   "runs": 57,
+   "wkts": 1,
+   "overs": "14.2",
+   "extras": 2,
+   "bat": [
+    {
+     "name": "Mominul Haque",
+     "runs": 30,
+     "balls": 39,
+     "4s": 2,
+     "6s": 0,
+     "out": "not out"
+    },
+    {
+     "name": "Shadman Islam",
+     "runs": 25,
+     "balls": 42,
+     "4s": 4,
+     "6s": 0,
+     "out": "not out"
+    },
+    {
+     "name": "Tanzid Hasan",
+     "runs": 0,
+     "balls": 5,
+     "4s": 0,
+     "6s": 0,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Josh Hazlewood",
+     "overs": "3.0",
+     "runs": 5,
+     "wkts": 1
+    },
+    {
+     "name": "Beau Webster",
+     "overs": "2.2",
+     "runs": 12,
+     "wkts": 0
+    },
+    {
+     "name": "Mitchell Starc",
+     "overs": "4.0",
+     "runs": 15,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

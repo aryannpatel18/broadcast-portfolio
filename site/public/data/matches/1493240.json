@@ -1,0 +1,255 @@
+{
+ "id": 1493240,
+ "date": "2025-12-16",
+ "comp": "bbl",
+ "compLabel": "BBL",
+ "teams": [
+  "Sydney Thunder",
+  "Hobart Hurricanes"
+ ],
+ "event": "Big Bash League",
+ "matchNo": "3",
+ "result": "Hobart Hurricanes won by 4 wickets",
+ "venue": "Bellerive Oval, Hobart",
+ "season": "2025/26",
+ "format": "T20",
+ "city": "Hobart",
+ "toss": "Hobart Hurricanes won the toss and chose to field",
+ "pom": "Chris Jordan",
+ "hub": "bbl",
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1493240.html",
+ "innings": [
+  {
+   "team": "Sydney Thunder",
+   "runs": 180,
+   "wkts": 6,
+   "overs": "20.0",
+   "extras": 5,
+   "bat": [
+    {
+     "name": "CT Bancroft",
+     "runs": 61,
+     "balls": 44,
+     "4s": 4,
+     "6s": 1,
+     "out": "bowled"
+    },
+    {
+     "name": "Shadab Khan",
+     "runs": 34,
+     "balls": 24,
+     "4s": 2,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "S Konstas",
+     "runs": 28,
+     "balls": 25,
+     "4s": 2,
+     "6s": 1,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "B Stanlake",
+     "overs": "4.0",
+     "runs": 34,
+     "wkts": 3
+    },
+    {
+     "name": "Chris Jordan",
+     "overs": "4.0",
+     "runs": 36,
+     "wkts": 2
+    },
+    {
+     "name": "Nathan Ellis",
+     "overs": "4.0",
+     "runs": 39,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Hobart Hurricanes",
+   "runs": 181,
+   "wkts": 6,
+   "overs": "19.5",
+   "extras": 5,
+   "bat": [
+    {
+     "name": "Nikhil Chaudhary",
+     "runs": 41,
+     "balls": 31,
+     "4s": 1,
+     "6s": 3,
+     "out": "caught"
+    },
+    {
+     "name": "Ben McDermott",
+     "runs": 38,
+     "balls": 24,
+     "4s": 1,
+     "6s": 3,
+     "out": "bowled"
+    },
+    {
+     "name": "Mitchell Owen",
+     "runs": 32,
+     "balls": 14,
+     "4s": 6,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Shadab Khan",
+     "overs": "4.0",
+     "runs": 36,
+     "wkts": 2
+    },
+    {
+     "name": "N McAndrew",
+     "overs": "2.0",
+     "runs": 21,
+     "wkts": 1
+    },
+    {
+     "name": "Tanveer Sangha",
+     "overs": "4.0",
+     "runs": 26,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Sydney Thunder",
+   "runs": [
+    9,
+    24,
+    39,
+    46,
+    52,
+    62,
+    66,
+    71,
+    76,
+    79,
+    86,
+    94,
+    102,
+    112,
+    118,
+    130,
+    139,
+    156,
+    168,
+    180
+   ],
+   "wkts": [
+    2,
+    8,
+    10,
+    10,
+    17,
+    20
+   ]
+  },
+  {
+   "team": "Hobart Hurricanes",
+   "runs": [
+    16,
+    25,
+    37,
+    47,
+    50,
+    57,
+    65,
+    75,
+    84,
+    98,
+    109,
+    113,
+    129,
+    141,
+    149,
+    153,
+    159,
+    168,
+    177,
+    181
+   ],
+   "wkts": [
+    5,
+    11,
+    13,
+    14,
+    16,
+    19
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Sydney Thunder",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 62,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 10.33
+    },
+    {
+     "phase": "middle",
+     "runs": 56,
+     "wkts": 3,
+     "balls": 54,
+     "rpo": 6.22
+    },
+    {
+     "phase": "death",
+     "runs": 62,
+     "wkts": 2,
+     "balls": 30,
+     "rpo": 12.4
+    }
+   ]
+  },
+  {
+   "team": "Hobart Hurricanes",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 57,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 9.5
+    },
+    {
+     "phase": "middle",
+     "runs": 92,
+     "wkts": 3,
+     "balls": 54,
+     "rpo": 10.22
+    },
+    {
+     "phase": "death",
+     "runs": 32,
+     "wkts": 2,
+     "balls": 29,
+     "rpo": 6.62
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

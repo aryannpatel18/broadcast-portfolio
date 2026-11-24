@@ -1,0 +1,236 @@
+{
+ "id": 1534193,
+ "date": "2026-08-23",
+ "comp": "cpl",
+ "compLabel": "CPL",
+ "teams": [
+  "Antigua and Barbuda Falcons",
+  "Guyana Amazon Warriors"
+ ],
+ "event": "Caribbean Premier League",
+ "matchNo": "15",
+ "result": "Guyana Amazon Warriors won by 7 wickets",
+ "venue": "Sir Vivian Richards Stadium, North Sound, Antigua",
+ "season": "2026",
+ "format": "T20",
+ "city": "North Sound",
+ "toss": "Guyana Amazon Warriors won the toss and chose to field",
+ "pom": "K Pierre",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1534193.html",
+ "innings": [
+  {
+   "team": "Antigua and Barbuda Falcons",
+   "runs": 116,
+   "wkts": 10,
+   "overs": "17.0",
+   "extras": 5,
+   "bat": [
+    {
+     "name": "AA Jangoo",
+     "runs": 37,
+     "balls": 29,
+     "4s": 2,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "Hassan Nawaz",
+     "runs": 20,
+     "balls": 16,
+     "4s": 4,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "MDKJ Perera",
+     "runs": 16,
+     "balls": 21,
+     "4s": 1,
+     "6s": 0,
+     "out": "run out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Shamar Joseph",
+     "overs": "3.0",
+     "runs": 22,
+     "wkts": 3
+    },
+    {
+     "name": "Imran Tahir",
+     "overs": "3.0",
+     "runs": 15,
+     "wkts": 2
+    },
+    {
+     "name": "K Pierre",
+     "overs": "2.0",
+     "runs": 19,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "Guyana Amazon Warriors",
+   "runs": 121,
+   "wkts": 3,
+   "overs": "9.5",
+   "extras": 7,
+   "bat": [
+    {
+     "name": "Shimron Hetmeyer",
+     "runs": 49,
+     "balls": 19,
+     "4s": 1,
+     "6s": 6,
+     "out": "caught"
+    },
+    {
+     "name": "Shai Hope",
+     "runs": 47,
+     "balls": 26,
+     "4s": 2,
+     "6s": 4,
+     "out": "not out"
+    },
+    {
+     "name": "Glenn Phillips",
+     "runs": 11,
+     "balls": 8,
+     "4s": 2,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "JNT Seales",
+     "overs": "3.0",
+     "runs": 21,
+     "wkts": 1
+    },
+    {
+     "name": "SK Springer",
+     "overs": "0.5",
+     "runs": 24,
+     "wkts": 1
+    },
+    {
+     "name": "AS Joseph",
+     "overs": "3.0",
+     "runs": 33,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Antigua and Barbuda Falcons",
+   "runs": [
+    11,
+    20,
+    23,
+    33,
+    38,
+    49,
+    61,
+    69,
+    73,
+    77,
+    82,
+    94,
+    101,
+    105,
+    110,
+    113,
+    116
+   ],
+   "wkts": [
+    2,
+    4,
+    8,
+    12,
+    13,
+    15,
+    16,
+    16,
+    17,
+    17
+   ]
+  },
+  {
+   "team": "Guyana Amazon Warriors",
+   "runs": [
+    14,
+    15,
+    16,
+    23,
+    41,
+    55,
+    70,
+    81,
+    97,
+    121
+   ],
+   "wkts": [
+    2,
+    3,
+    10
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Antigua and Barbuda Falcons",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 49,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 8.17
+    },
+    {
+     "phase": "middle",
+     "runs": 61,
+     "wkts": 4,
+     "balls": 54,
+     "rpo": 6.78
+    },
+    {
+     "phase": "death",
+     "runs": 6,
+     "wkts": 4,
+     "balls": 12,
+     "rpo": 3.0
+    }
+   ]
+  },
+  {
+   "team": "Guyana Amazon Warriors",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 55,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 9.17
+    },
+    {
+     "phase": "middle",
+     "runs": 66,
+     "wkts": 1,
+     "balls": 23,
+     "rpo": 17.22
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

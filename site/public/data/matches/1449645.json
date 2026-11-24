@@ -1,0 +1,250 @@
+{
+ "id": 1449645,
+ "date": "2025-01-18",
+ "comp": "sa20",
+ "compLabel": "SA20",
+ "teams": [
+  "Pretoria Capitals",
+  "Paarl Royals"
+ ],
+ "event": "SA20",
+ "matchNo": "12",
+ "result": "Paarl Royals won by 8 wickets",
+ "venue": "SuperSport Park, Centurion",
+ "season": "2024/25",
+ "format": "T20",
+ "city": "Centurion",
+ "toss": "Pretoria Capitals won the toss and chose to bat",
+ "pom": "JE Root",
+ "hub": "sa20",
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1449645.html",
+ "innings": [
+  {
+   "team": "Pretoria Capitals",
+   "runs": 212,
+   "wkts": 5,
+   "overs": "20.0",
+   "extras": 14,
+   "bat": [
+    {
+     "name": "WCF Smeed",
+     "runs": 54,
+     "balls": 34,
+     "4s": 5,
+     "6s": 3,
+     "out": "caught"
+    },
+    {
+     "name": "K Verreynne",
+     "runs": 45,
+     "balls": 23,
+     "4s": 2,
+     "6s": 4,
+     "out": "lbw"
+    },
+    {
+     "name": "Rahmanullah Gurbaz",
+     "runs": 42,
+     "balls": 29,
+     "4s": 3,
+     "6s": 2,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Mujeeb Ur Rahman",
+     "overs": "4.0",
+     "runs": 28,
+     "wkts": 2
+    },
+    {
+     "name": "Dayyaan Galiem",
+     "overs": "4.0",
+     "runs": 41,
+     "wkts": 2
+    },
+    {
+     "name": "Eshan Malinga",
+     "overs": "4.0",
+     "runs": 47,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Paarl Royals",
+   "runs": 213,
+   "wkts": 2,
+   "overs": "19.4",
+   "extras": 17,
+   "bat": [
+    {
+     "name": "JE Root",
+     "runs": 92,
+     "balls": 60,
+     "4s": 11,
+     "6s": 2,
+     "out": "not out"
+    },
+    {
+     "name": "RA Herman",
+     "runs": 56,
+     "balls": 33,
+     "4s": 5,
+     "6s": 3,
+     "out": "caught"
+    },
+    {
+     "name": "David Miller",
+     "runs": 48,
+     "balls": 24,
+     "4s": 4,
+     "6s": 2,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Will Jacks",
+     "overs": "4.0",
+     "runs": 33,
+     "wkts": 1
+    },
+    {
+     "name": "JDS Neesham",
+     "overs": "3.4",
+     "runs": 40,
+     "wkts": 1
+    },
+    {
+     "name": "S Muthusamy",
+     "overs": "2.0",
+     "runs": 26,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Pretoria Capitals",
+   "runs": [
+    8,
+    18,
+    24,
+    32,
+    45,
+    57,
+    69,
+    78,
+    90,
+    94,
+    104,
+    115,
+    132,
+    138,
+    148,
+    159,
+    164,
+    179,
+    188,
+    212
+   ],
+   "wkts": [
+    3,
+    10,
+    14,
+    17,
+    18
+   ]
+  },
+  {
+   "team": "Paarl Royals",
+   "runs": [
+    4,
+    10,
+    21,
+    29,
+    44,
+    58,
+    71,
+    75,
+    90,
+    101,
+    114,
+    127,
+    136,
+    144,
+    159,
+    173,
+    186,
+    196,
+    205,
+    213
+   ],
+   "wkts": [
+    1,
+    12
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Pretoria Capitals",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 57,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 9.5
+    },
+    {
+     "phase": "middle",
+     "runs": 91,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 10.11
+    },
+    {
+     "phase": "death",
+     "runs": 64,
+     "wkts": 2,
+     "balls": 30,
+     "rpo": 12.8
+    }
+   ]
+  },
+  {
+   "team": "Paarl Royals",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 58,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 9.67
+    },
+    {
+     "phase": "middle",
+     "runs": 101,
+     "wkts": 1,
+     "balls": 54,
+     "rpo": 11.22
+    },
+    {
+     "phase": "death",
+     "runs": 54,
+     "wkts": 0,
+     "balls": 28,
+     "rpo": 11.57
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

@@ -1,0 +1,244 @@
+{
+ "id": 1515219,
+ "date": "2026-01-22",
+ "comp": "t20i_w",
+ "compLabel": "Women's T20I",
+ "teams": [
+  "Zimbabwe",
+  "Scotland"
+ ],
+ "event": "Women's T20 World Cup Qualifier",
+ "matchNo": "12",
+ "result": "Scotland won by 5 wickets",
+ "venue": "Mulpani Cricket Ground",
+ "season": "2025/26",
+ "format": "T20",
+ "city": "Kathmandu",
+ "toss": "Zimbabwe won the toss and chose to bat",
+ "pom": "Kathryn Bryce",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1515219.html",
+ "innings": [
+  {
+   "team": "Zimbabwe",
+   "runs": 101,
+   "wkts": 10,
+   "overs": "18.4",
+   "extras": 9,
+   "bat": [
+    {
+     "name": "Modester Mupachikwa",
+     "runs": 30,
+     "balls": 40,
+     "4s": 1,
+     "6s": 0,
+     "out": "not out"
+    },
+    {
+     "name": "CT Dhururu",
+     "runs": 22,
+     "balls": 20,
+     "4s": 2,
+     "6s": 0,
+     "out": "stumped"
+    },
+    {
+     "name": "K Ndlovu",
+     "runs": 11,
+     "balls": 12,
+     "4s": 2,
+     "6s": 0,
+     "out": "stumped"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "AH Maqsood",
+     "overs": "3.0",
+     "runs": 14,
+     "wkts": 2
+    },
+    {
+     "name": "R Slater",
+     "overs": "3.0",
+     "runs": 15,
+     "wkts": 2
+    },
+    {
+     "name": "Kathryn Bryce",
+     "overs": "4.0",
+     "runs": 19,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "Scotland",
+   "runs": 105,
+   "wkts": 5,
+   "overs": "13.4",
+   "extras": 2,
+   "bat": [
+    {
+     "name": "K Fraser",
+     "runs": 44,
+     "balls": 30,
+     "4s": 7,
+     "6s": 1,
+     "out": "run out"
+    },
+    {
+     "name": "Kathryn Bryce",
+     "runs": 23,
+     "balls": 13,
+     "4s": 5,
+     "6s": 0,
+     "out": "bowled"
+    },
+    {
+     "name": "PA Chatterji",
+     "runs": 15,
+     "balls": 11,
+     "4s": 2,
+     "6s": 0,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "L Tshuma",
+     "overs": "3.4",
+     "runs": 25,
+     "wkts": 3
+    },
+    {
+     "name": "Nyasha Gwanzura",
+     "overs": "2.0",
+     "runs": 16,
+     "wkts": 1
+    },
+    {
+     "name": "A Mazvishaya",
+     "overs": "1.0",
+     "runs": 12,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Zimbabwe",
+   "runs": [
+    8,
+    13,
+    20,
+    25,
+    34,
+    37,
+    39,
+    46,
+    54,
+    57,
+    61,
+    65,
+    73,
+    78,
+    83,
+    87,
+    94,
+    96,
+    101
+   ],
+   "wkts": [
+    2,
+    4,
+    7,
+    8,
+    15,
+    15,
+    16,
+    18,
+    18,
+    19
+   ]
+  },
+  {
+   "team": "Scotland",
+   "runs": [
+    1,
+    2,
+    15,
+    22,
+    35,
+    44,
+    56,
+    60,
+    69,
+    76,
+    85,
+    89,
+    95,
+    105
+   ],
+   "wkts": [
+    4,
+    8,
+    10,
+    10,
+    11
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Zimbabwe",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 37,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 6.17
+    },
+    {
+     "phase": "middle",
+     "runs": 46,
+     "wkts": 4,
+     "balls": 54,
+     "rpo": 5.11
+    },
+    {
+     "phase": "death",
+     "runs": 18,
+     "wkts": 4,
+     "balls": 22,
+     "rpo": 4.91
+    }
+   ]
+  },
+  {
+   "team": "Scotland",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 44,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 7.33
+    },
+    {
+     "phase": "middle",
+     "runs": 61,
+     "wkts": 4,
+     "balls": 46,
+     "rpo": 7.96
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

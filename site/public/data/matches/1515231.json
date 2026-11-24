@@ -1,0 +1,259 @@
+{
+ "id": 1515231,
+ "date": "2026-01-30",
+ "comp": "t20i_w",
+ "compLabel": "Women's T20I",
+ "teams": [
+  "Bangladesh",
+  "Scotland"
+ ],
+ "event": "Women's T20 World Cup Qualifier",
+ "matchNo": "24",
+ "result": "Bangladesh won by 90 runs",
+ "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+ "season": "2025/26",
+ "format": "T20",
+ "city": "Kirtipur",
+ "toss": "Bangladesh won the toss and chose to bat",
+ "pom": "Nigar Sultana",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1515231.html",
+ "innings": [
+  {
+   "team": "Bangladesh",
+   "runs": 191,
+   "wkts": 5,
+   "overs": "20.0",
+   "extras": 7,
+   "bat": [
+    {
+     "name": "Nigar Sultana",
+     "runs": 56,
+     "balls": 35,
+     "4s": 5,
+     "6s": 3,
+     "out": "not out"
+    },
+    {
+     "name": "Sobhana Mostary",
+     "runs": 47,
+     "balls": 23,
+     "4s": 7,
+     "6s": 2,
+     "out": "bowled"
+    },
+    {
+     "name": "Dilara Akter",
+     "runs": 39,
+     "balls": 28,
+     "4s": 6,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "K Fraser",
+     "overs": "4.0",
+     "runs": 39,
+     "wkts": 1
+    },
+    {
+     "name": "PA Chatterji",
+     "overs": "4.0",
+     "runs": 40,
+     "wkts": 1
+    },
+    {
+     "name": "C Abel",
+     "overs": "4.0",
+     "runs": 44,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Scotland",
+   "runs": 101,
+   "wkts": 9,
+   "overs": "20.0",
+   "extras": 4,
+   "bat": [
+    {
+     "name": "PN Sproul",
+     "runs": 27,
+     "balls": 23,
+     "4s": 3,
+     "6s": 0,
+     "out": "not out"
+    },
+    {
+     "name": "M McColl",
+     "runs": 20,
+     "balls": 22,
+     "4s": 2,
+     "6s": 0,
+     "out": "run out"
+    },
+    {
+     "name": "PA Chatterji",
+     "runs": 14,
+     "balls": 15,
+     "4s": 2,
+     "6s": 0,
+     "out": "caught and bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Marufa Akter",
+     "overs": "4.0",
+     "runs": 25,
+     "wkts": 3
+    },
+    {
+     "name": "Shorna Akter",
+     "overs": "4.0",
+     "runs": 13,
+     "wkts": 2
+    },
+    {
+     "name": "Rabeya Khan",
+     "overs": "4.0",
+     "runs": 18,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Bangladesh",
+   "runs": [
+    4,
+    18,
+    24,
+    30,
+    42,
+    47,
+    59,
+    67,
+    69,
+    78,
+    86,
+    93,
+    98,
+    111,
+    122,
+    127,
+    145,
+    158,
+    180,
+    191
+   ],
+   "wkts": [
+    8,
+    9,
+    11,
+    20,
+    20
+   ]
+  },
+  {
+   "team": "Scotland",
+   "runs": [
+    4,
+    9,
+    12,
+    18,
+    27,
+    35,
+    39,
+    44,
+    49,
+    57,
+    62,
+    64,
+    70,
+    71,
+    74,
+    78,
+    79,
+    85,
+    95,
+    101
+   ],
+   "wkts": [
+    1,
+    3,
+    6,
+    6,
+    7,
+    12,
+    14,
+    16,
+    17
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Bangladesh",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 47,
+     "wkts": 0,
+     "balls": 36,
+     "rpo": 7.83
+    },
+    {
+     "phase": "middle",
+     "runs": 75,
+     "wkts": 3,
+     "balls": 54,
+     "rpo": 8.33
+    },
+    {
+     "phase": "death",
+     "runs": 69,
+     "wkts": 2,
+     "balls": 30,
+     "rpo": 13.8
+    }
+   ]
+  },
+  {
+   "team": "Scotland",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 35,
+     "wkts": 4,
+     "balls": 36,
+     "rpo": 5.83
+    },
+    {
+     "phase": "middle",
+     "runs": 39,
+     "wkts": 3,
+     "balls": 54,
+     "rpo": 4.33
+    },
+    {
+     "phase": "death",
+     "runs": 27,
+     "wkts": 2,
+     "balls": 30,
+     "rpo": 5.4
+    }
+   ]
+  }
+ ],
+ "facts": [
+  "Bangladesh's 191 is the highest total at Tribhuvan University International Cricket Ground, Kirtipur in Women's T20I matches in the data (since 2022, 26 earlier matches; previous best 168)."
+ ],
+ "win": null,
+ "_display": true
+}

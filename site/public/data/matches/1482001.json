@@ -1,0 +1,248 @@
+{
+ "id": 1482001,
+ "date": "2025-06-20",
+ "comp": "mlc",
+ "compLabel": "MLC",
+ "teams": [
+  "Texas Super Kings",
+  "San Francisco Unicorns"
+ ],
+ "event": "Major League Cricket",
+ "matchNo": "10",
+ "result": "San Francisco Unicorns won by 7 wickets",
+ "venue": "Grand Prairie Stadium, Dallas",
+ "season": "2025",
+ "format": "T20",
+ "city": "Dallas",
+ "toss": "San Francisco Unicorns won the toss and chose to field",
+ "pom": "Matt Short",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1482001.html",
+ "innings": [
+  {
+   "team": "Texas Super Kings",
+   "runs": 198,
+   "wkts": 5,
+   "overs": "20.0",
+   "extras": 7,
+   "bat": [
+    {
+     "name": "Faf du Plessis",
+     "runs": 100,
+     "balls": 51,
+     "4s": 6,
+     "6s": 7,
+     "out": "caught"
+    },
+    {
+     "name": "SR Mukkamalla",
+     "runs": 38,
+     "balls": 24,
+     "4s": 3,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "Devon Conway",
+     "runs": 23,
+     "balls": 23,
+     "4s": 1,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Xavier Bartlett",
+     "overs": "4.0",
+     "runs": 31,
+     "wkts": 2
+    },
+    {
+     "name": "Haris Rauf",
+     "overs": "4.0",
+     "runs": 34,
+     "wkts": 2
+    },
+    {
+     "name": "Hassan Khan",
+     "overs": "2.0",
+     "runs": 24,
+     "wkts": 0
+    }
+   ]
+  },
+  {
+   "team": "San Francisco Unicorns",
+   "runs": 202,
+   "wkts": 3,
+   "overs": "16.1",
+   "extras": 13,
+   "bat": [
+    {
+     "name": "Finn Allen",
+     "runs": 78,
+     "balls": 35,
+     "4s": 4,
+     "6s": 8,
+     "out": "caught"
+    },
+    {
+     "name": "Matt Short",
+     "runs": 61,
+     "balls": 29,
+     "4s": 6,
+     "6s": 4,
+     "out": "caught"
+    },
+    {
+     "name": "Jake Fraser-McGurk",
+     "runs": 37,
+     "balls": 25,
+     "4s": 3,
+     "6s": 2,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Adam Milne",
+     "overs": "3.0",
+     "runs": 24,
+     "wkts": 1
+    },
+    {
+     "name": "Mohammad Mohsin",
+     "overs": "2.0",
+     "runs": 29,
+     "wkts": 1
+    },
+    {
+     "name": "Daryl Mitchell",
+     "overs": "2.1",
+     "runs": 31,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Texas Super Kings",
+   "runs": [
+    6,
+    16,
+    27,
+    41,
+    52,
+    71,
+    78,
+    90,
+    97,
+    106,
+    115,
+    130,
+    135,
+    149,
+    160,
+    166,
+    168,
+    177,
+    188,
+    198
+   ],
+   "wkts": [
+    10,
+    16,
+    17,
+    18,
+    20
+   ]
+  },
+  {
+   "team": "San Francisco Unicorns",
+   "runs": [
+    12,
+    19,
+    35,
+    45,
+    68,
+    83,
+    98,
+    110,
+    122,
+    138,
+    150,
+    165,
+    172,
+    176,
+    184,
+    198,
+    202
+   ],
+   "wkts": [
+    9,
+    13,
+    16
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Texas Super Kings",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 71,
+     "wkts": 0,
+     "balls": 36,
+     "rpo": 11.83
+    },
+    {
+     "phase": "middle",
+     "runs": 89,
+     "wkts": 1,
+     "balls": 54,
+     "rpo": 9.89
+    },
+    {
+     "phase": "death",
+     "runs": 38,
+     "wkts": 4,
+     "balls": 30,
+     "rpo": 7.6
+    }
+   ]
+  },
+  {
+   "team": "San Francisco Unicorns",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 83,
+     "wkts": 0,
+     "balls": 36,
+     "rpo": 13.83
+    },
+    {
+     "phase": "middle",
+     "runs": 101,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 11.22
+    },
+    {
+     "phase": "death",
+     "runs": 18,
+     "wkts": 1,
+     "balls": 7,
+     "rpo": 15.43
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

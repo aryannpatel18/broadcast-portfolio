@@ -1,0 +1,253 @@
+{
+ "id": 1521231,
+ "date": "2026-07-21",
+ "comp": "hundred_m",
+ "compLabel": "The Hundred (men)",
+ "teams": [
+  "Sunrisers Leeds",
+  "MI London"
+ ],
+ "event": "The Hundred Men's Competition",
+ "matchNo": "1",
+ "result": "MI London won by 7 wickets",
+ "venue": "The Oval",
+ "season": "2026",
+ "format": "100",
+ "city": "London",
+ "toss": "MI London won the toss and chose to field",
+ "pom": "Nicholas Pooran",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1521231.html",
+ "innings": [
+  {
+   "team": "Sunrisers Leeds",
+   "runs": 143,
+   "wkts": 10,
+   "overs": "19.4",
+   "extras": 3,
+   "bat": [
+    {
+     "name": "Mitchell Marsh",
+     "runs": 41,
+     "balls": 27,
+     "4s": 3,
+     "6s": 3,
+     "out": "caught"
+    },
+    {
+     "name": "TP Alsop",
+     "runs": 31,
+     "balls": 18,
+     "4s": 0,
+     "6s": 3,
+     "out": "lbw"
+    },
+    {
+     "name": "Ryan Rickelton",
+     "runs": 25,
+     "balls": 16,
+     "4s": 1,
+     "6s": 3,
+     "out": "lbw"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "RJ Gleeson",
+     "overs": "3.4",
+     "runs": 25,
+     "wkts": 4
+    },
+    {
+     "name": "Sam Curran",
+     "overs": "3.0",
+     "runs": 27,
+     "wkts": 2
+    },
+    {
+     "name": "Trent Boult",
+     "overs": "4.0",
+     "runs": 17,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "MI London",
+   "runs": 144,
+   "wkts": 3,
+   "overs": "16.4",
+   "extras": 7,
+   "bat": [
+    {
+     "name": "Sam Curran",
+     "runs": 60,
+     "balls": 39,
+     "4s": 5,
+     "6s": 3,
+     "out": "not out"
+    },
+    {
+     "name": "Nicholas Pooran",
+     "runs": 58,
+     "balls": 22,
+     "4s": 5,
+     "6s": 5,
+     "out": "not out"
+    },
+    {
+     "name": "JM Vince",
+     "runs": 17,
+     "balls": 18,
+     "4s": 2,
+     "6s": 0,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "BA Carse",
+     "overs": "4.0",
+     "runs": 18,
+     "wkts": 2
+    },
+    {
+     "name": "Nathan Ellis",
+     "overs": "4.0",
+     "runs": 22,
+     "wkts": 1
+    },
+    {
+     "name": "DW Lawrence",
+     "overs": "1.0",
+     "runs": 13,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Sunrisers Leeds",
+   "runs": [
+    2,
+    9,
+    23,
+    33,
+    40,
+    41,
+    49,
+    57,
+    67,
+    76,
+    84,
+    87,
+    90,
+    95,
+    99,
+    109,
+    121,
+    132,
+    136,
+    143
+   ],
+   "wkts": [
+    5,
+    8,
+    12,
+    13,
+    14,
+    14,
+    17,
+    19,
+    19,
+    20
+   ]
+  },
+  {
+   "team": "MI London",
+   "runs": [
+    4,
+    8,
+    9,
+    13,
+    23,
+    33,
+    40,
+    49,
+    52,
+    58,
+    75,
+    88,
+    99,
+    106,
+    127,
+    133,
+    144
+   ],
+   "wkts": [
+    2,
+    2,
+    9
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Sunrisers Leeds",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 40,
+     "wkts": 1,
+     "balls": 25,
+     "rpo": 9.6
+    },
+    {
+     "phase": "middle",
+     "runs": 59,
+     "wkts": 5,
+     "balls": 50,
+     "rpo": 7.08
+    },
+    {
+     "phase": "death",
+     "runs": 44,
+     "wkts": 4,
+     "balls": 24,
+     "rpo": 11.0
+    }
+   ]
+  },
+  {
+   "team": "MI London",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 23,
+     "wkts": 2,
+     "balls": 25,
+     "rpo": 5.52
+    },
+    {
+     "phase": "middle",
+     "runs": 104,
+     "wkts": 1,
+     "balls": 50,
+     "rpo": 12.48
+    },
+    {
+     "phase": "death",
+     "runs": 17,
+     "wkts": 0,
+     "balls": 9,
+     "rpo": 11.33
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

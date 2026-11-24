@@ -1,0 +1,458 @@
+{
+ "id": 1554979,
+ "date": "2026-10-05",
+ "comp": "t20i_w",
+ "compLabel": "Women's T20I",
+ "teams": [
+  "Zimbabwe",
+  "West Indies"
+ ],
+ "event": "West Indies Women tour of Zimbabwe",
+ "matchNo": "2",
+ "result": "West Indies won by 8 wickets",
+ "venue": "Takashinga Sports Club, Highfield, Harare",
+ "season": "2026",
+ "format": "T20",
+ "city": "Harare",
+ "toss": "West Indies won the toss and chose to field",
+ "pom": "E Brathwaite",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1554979.html",
+ "innings": [
+  {
+   "team": "Zimbabwe",
+   "runs": 106,
+   "wkts": 7,
+   "overs": "20.0",
+   "extras": 2,
+   "bat": [
+    {
+     "name": "Beloved Biza",
+     "runs": 35,
+     "balls": 35,
+     "4s": 3,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "K Ndlovu",
+     "runs": 25,
+     "balls": 28,
+     "4s": 2,
+     "6s": 1,
+     "out": "lbw"
+    },
+    {
+     "name": "CS Mugeri-Tiripano",
+     "runs": 25,
+     "balls": 28,
+     "4s": 2,
+     "6s": 0,
+     "out": "run out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "JKC Claxton",
+     "overs": "2.0",
+     "runs": 14,
+     "wkts": 3
+    },
+    {
+     "name": "SR Taylor",
+     "overs": "3.0",
+     "runs": 12,
+     "wkts": 1
+    },
+    {
+     "name": "Afy Fletcher",
+     "overs": "4.0",
+     "runs": 19,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "West Indies",
+   "runs": 108,
+   "wkts": 2,
+   "overs": "9.1",
+   "extras": 15,
+   "bat": [
+    {
+     "name": "E Brathwaite",
+     "runs": 57,
+     "balls": 23,
+     "4s": 3,
+     "6s": 6,
+     "out": "caught"
+    },
+    {
+     "name": "RMAU Grimmond",
+     "runs": 23,
+     "balls": 16,
+     "4s": 2,
+     "6s": 2,
+     "out": "not out"
+    },
+    {
+     "name": "SR Taylor",
+     "runs": 9,
+     "balls": 9,
+     "4s": 2,
+     "6s": 0,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "C Mutasa",
+     "overs": "1.1",
+     "runs": 15,
+     "wkts": 1
+    },
+    {
+     "name": "Kudzai Chigora",
+     "overs": "4.0",
+     "runs": 36,
+     "wkts": 1
+    },
+    {
+     "name": "L Phiri",
+     "overs": "1.0",
+     "runs": 13,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Zimbabwe",
+   "runs": [
+    8,
+    13,
+    17,
+    21,
+    28,
+    35,
+    41,
+    45,
+    51,
+    61,
+    64,
+    69,
+    79,
+    81,
+    85,
+    90,
+    94,
+    99,
+    102,
+    106
+   ],
+   "wkts": [
+    9,
+    13,
+    13,
+    16,
+    18,
+    20,
+    20
+   ]
+  },
+  {
+   "team": "West Indies",
+   "runs": [
+    16,
+    21,
+    27,
+    50,
+    58,
+    69,
+    78,
+    91,
+    104,
+    108
+   ],
+   "wkts": [
+    3,
+    6
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Zimbabwe",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 35,
+     "wkts": 0,
+     "balls": 36,
+     "rpo": 5.83
+    },
+    {
+     "phase": "middle",
+     "runs": 50,
+     "wkts": 3,
+     "balls": 54,
+     "rpo": 5.56
+    },
+    {
+     "phase": "death",
+     "runs": 21,
+     "wkts": 4,
+     "balls": 30,
+     "rpo": 4.2
+    }
+   ]
+  },
+  {
+   "team": "West Indies",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 69,
+     "wkts": 2,
+     "balls": 36,
+     "rpo": 11.5
+    },
+    {
+     "phase": "middle",
+     "runs": 39,
+     "wkts": 0,
+     "balls": 19,
+     "rpo": 12.32
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": {
+  "line": [
+   47.7,
+   47.9,
+   47.8,
+   48.0,
+   47.8,
+   50.0,
+   51.1,
+   50.9,
+   51.0,
+   51.0,
+   50.9,
+   50.7,
+   50.6,
+   50.6,
+   50.5,
+   49.7,
+   49.0,
+   48.6,
+   48.5,
+   47.9,
+   48.2,
+   48.5,
+   47.9,
+   47.8,
+   47.4,
+   49.3,
+   48.6,
+   48.4,
+   47.0,
+   46.1,
+   46.9,
+   47.8,
+   47.5,
+   54.1,
+   53.0,
+   51.8,
+   50.2,
+   49.6,
+   47.8,
+   50.9,
+   49.4,
+   47.7,
+   47.4,
+   47.3,
+   48.6,
+   48.4,
+   46.8,
+   45.0,
+   42.8,
+   41.8,
+   42.4,
+   41.2,
+   44.0,
+   43.5,
+   42.4,
+   45.4,
+   47.0,
+   48.7,
+   48.9,
+   47.9,
+   48.5,
+   48.0,
+   49.0,
+   48.4,
+   49.2,
+   49.6,
+   48.4,
+   49.5,
+   49.0,
+   47.3,
+   46.9,
+   45.5,
+   45.8,
+   46.9,
+   49.2,
+   50.4,
+   48.1,
+   43.8,
+   42.5,
+   42.3,
+   42.1,
+   41.7,
+   39.9,
+   38.3,
+   36.6,
+   34.9,
+   33.0,
+   33.2,
+   35.2,
+   35.6,
+   34.7,
+   33.6,
+   32.4,
+   34.5,
+   34.3,
+   33.6,
+   29.0,
+   28.1,
+   27.2,
+   26.5,
+   24.6,
+   24.9,
+   23.8,
+   24.4,
+   23.2,
+   23.5,
+   13.9,
+   14.2,
+   16.2,
+   17.2,
+   18.1,
+   17.4,
+   18.2,
+   17.6,
+   18.5,
+   18.2,
+   17.9,
+   19.2,
+   12.6,
+   13.5,
+   14.4,
+   8.0,
+   8.8,
+   5.4,
+   5.4,
+   5.4,
+   5.5,
+   5.5,
+   5.4,
+   5.2,
+   5.2,
+   4.8,
+   4.4,
+   4.0,
+   3.8,
+   3.7,
+   3.7,
+   3.0,
+   2.6,
+   2.3,
+   1.8,
+   1.5,
+   1.4,
+   4.4,
+   1.3,
+   0.1,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "inn2": 121,
+  "turning": {
+   "innings": 1,
+   "ball": "17.3",
+   "batter": "CT Dhururu",
+   "bowler": "Karishma Ramharack",
+   "battingTeam": "Zimbabwe",
+   "runs": 0,
+   "wicket": true,
+   "how": "run out",
+   "before": 23.5,
+   "after": 13.9,
+   "swing": -9.6
+  },
+  "swingers": [
+   {
+    "name": "SR Taylor",
+    "team": "West Indies",
+    "wins": 0.16
+   },
+   {
+    "name": "E Brathwaite",
+    "team": "West Indies",
+    "wins": 0.09
+   },
+   {
+    "name": "Afy Fletcher",
+    "team": "West Indies",
+    "wins": 0.07
+   }
+  ],
+  "lookup": "women's full-member T20Is"
+ },
+ "_display": true
+}

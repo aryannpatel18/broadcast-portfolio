@@ -1,0 +1,262 @@
+{
+ "id": 1543950,
+ "date": "2026-11-01",
+ "comp": "wbbl",
+ "compLabel": "WBBL",
+ "teams": [
+  "Sydney Sixers",
+  "Hobart Hurricanes"
+ ],
+ "event": "Women's Big Bash League",
+ "matchNo": "7",
+ "result": "Sydney Sixers won by 87 runs",
+ "venue": "Drummoyne Oval, Sydney",
+ "season": "2026/27",
+ "format": "T20",
+ "city": "Sydney",
+ "toss": "Hobart Hurricanes won the toss and chose to field",
+ "pom": "Ashleigh Gardner",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1543950.html",
+ "innings": [
+  {
+   "team": "Sydney Sixers",
+   "runs": 196,
+   "wkts": 8,
+   "overs": "20.0",
+   "extras": 9,
+   "bat": [
+    {
+     "name": "Ashleigh Gardner",
+     "runs": 124,
+     "balls": 60,
+     "4s": 10,
+     "6s": 9,
+     "out": "caught"
+    },
+    {
+     "name": "Alice Capsey",
+     "runs": 54,
+     "balls": 40,
+     "4s": 5,
+     "6s": 1,
+     "out": "not out"
+    },
+    {
+     "name": "E Ragg",
+     "runs": 3,
+     "balls": 4,
+     "4s": 0,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Nicola Carey",
+     "overs": "4.0",
+     "runs": 31,
+     "wkts": 3
+    },
+    {
+     "name": "Chinelle Henry",
+     "overs": "2.0",
+     "runs": 8,
+     "wkts": 2
+    },
+    {
+     "name": "M Strano",
+     "overs": "3.0",
+     "runs": 32,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "Hobart Hurricanes",
+   "runs": 109,
+   "wkts": 10,
+   "overs": "17.4",
+   "extras": 3,
+   "bat": [
+    {
+     "name": "ML Green",
+     "runs": 42,
+     "balls": 33,
+     "4s": 4,
+     "6s": 0,
+     "out": "not out"
+    },
+    {
+     "name": "Chinelle Henry",
+     "runs": 32,
+     "balls": 20,
+     "4s": 5,
+     "6s": 0,
+     "out": "bowled"
+    },
+    {
+     "name": "AC Jayangani",
+     "runs": 10,
+     "balls": 13,
+     "4s": 1,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Ashleigh Gardner",
+     "overs": "3.0",
+     "runs": 23,
+     "wkts": 3
+    },
+    {
+     "name": "Amelia Kerr",
+     "overs": "2.4",
+     "runs": 25,
+     "wkts": 3
+    },
+    {
+     "name": "C Bray",
+     "overs": "4.0",
+     "runs": 14,
+     "wkts": 2
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Sydney Sixers",
+   "runs": [
+    4,
+    5,
+    9,
+    15,
+    24,
+    27,
+    38,
+    50,
+    58,
+    73,
+    84,
+    93,
+    110,
+    131,
+    148,
+    157,
+    177,
+    185,
+    189,
+    196
+   ],
+   "wkts": [
+    1,
+    2,
+    3,
+    18,
+    19,
+    19,
+    20,
+    20
+   ]
+  },
+  {
+   "team": "Hobart Hurricanes",
+   "runs": [
+    5,
+    6,
+    8,
+    15,
+    17,
+    21,
+    26,
+    30,
+    32,
+    39,
+    50,
+    69,
+    75,
+    80,
+    84,
+    98,
+    107,
+    109
+   ],
+   "wkts": [
+    5,
+    5,
+    6,
+    6,
+    8,
+    14,
+    14,
+    15,
+    18,
+    18
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Sydney Sixers",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 27,
+     "wkts": 3,
+     "balls": 36,
+     "rpo": 4.5
+    },
+    {
+     "phase": "middle",
+     "runs": 121,
+     "wkts": 0,
+     "balls": 54,
+     "rpo": 13.44
+    },
+    {
+     "phase": "death",
+     "runs": 48,
+     "wkts": 5,
+     "balls": 30,
+     "rpo": 9.6
+    }
+   ]
+  },
+  {
+   "team": "Hobart Hurricanes",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 21,
+     "wkts": 4,
+     "balls": 36,
+     "rpo": 3.5
+    },
+    {
+     "phase": "middle",
+     "runs": 63,
+     "wkts": 4,
+     "balls": 54,
+     "rpo": 7.0
+    },
+    {
+     "phase": "death",
+     "runs": 25,
+     "wkts": 2,
+     "balls": 16,
+     "rpo": 9.38
+    }
+   ]
+  }
+ ],
+ "facts": [
+  "Sydney Sixers's 196 is the highest total at Drummoyne Oval, Sydney in WBBL matches in the data (since 2015, 30 earlier matches; previous best 171).",
+  "Ashleigh Gardner's 124 is the highest score at Drummoyne Oval, Sydney in WBBL matches in the data (since 2015; previous best 81)."
+ ],
+ "win": null,
+ "_display": true
+}

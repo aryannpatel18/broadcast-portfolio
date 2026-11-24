@@ -1,0 +1,256 @@
+{
+ "id": 1477981,
+ "date": "2025-08-23",
+ "comp": "cpl",
+ "compLabel": "CPL",
+ "teams": [
+  "Trinbago Knight Riders",
+  "St Lucia Kings"
+ ],
+ "event": "Caribbean Premier League",
+ "matchNo": "10",
+ "result": "Trinbago Knight Riders won by 18 runs",
+ "venue": "Darren Sammy National Cricket Stadium, Gros Islet, St Lucia",
+ "season": "2025",
+ "format": "T20",
+ "city": "Gros Islet",
+ "toss": "St Lucia Kings won the toss and chose to field",
+ "pom": "KA Pollard",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1477981.html",
+ "innings": [
+  {
+   "team": "Trinbago Knight Riders",
+   "runs": 183,
+   "wkts": 7,
+   "overs": "20.0",
+   "extras": 7,
+   "bat": [
+    {
+     "name": "KA Pollard",
+     "runs": 65,
+     "balls": 29,
+     "4s": 4,
+     "6s": 6,
+     "out": "caught"
+    },
+    {
+     "name": "Colin Munro",
+     "runs": 43,
+     "balls": 30,
+     "4s": 5,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Nicholas Pooran",
+     "runs": 34,
+     "balls": 30,
+     "4s": 1,
+     "6s": 2,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "K Gaston",
+     "overs": "3.0",
+     "runs": 38,
+     "wkts": 2
+    },
+    {
+     "name": "Tabraiz Shamsi",
+     "overs": "3.0",
+     "runs": 21,
+     "wkts": 1
+    },
+    {
+     "name": "Roston Chase",
+     "overs": "4.0",
+     "runs": 23,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "St Lucia Kings",
+   "runs": 165,
+   "wkts": 6,
+   "overs": "20.0",
+   "extras": 6,
+   "bat": [
+    {
+     "name": "J Charles",
+     "runs": 47,
+     "balls": 37,
+     "4s": 4,
+     "6s": 3,
+     "out": "caught"
+    },
+    {
+     "name": "Tim Seifert",
+     "runs": 35,
+     "balls": 24,
+     "4s": 2,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "D Potgieter",
+     "runs": 24,
+     "balls": 21,
+     "4s": 1,
+     "6s": 0,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Usman Tariq",
+     "overs": "4.0",
+     "runs": 20,
+     "wkts": 2
+    },
+    {
+     "name": "Andre Russell",
+     "overs": "4.0",
+     "runs": 38,
+     "wkts": 2
+    },
+    {
+     "name": "Mohammad Amir",
+     "overs": "4.0",
+     "runs": 32,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Trinbago Knight Riders",
+   "runs": [
+    5,
+    14,
+    31,
+    47,
+    52,
+    58,
+    62,
+    67,
+    73,
+    77,
+    81,
+    89,
+    100,
+    104,
+    119,
+    129,
+    153,
+    169,
+    170,
+    183
+   ],
+   "wkts": [
+    5,
+    8,
+    11,
+    18,
+    19,
+    20,
+    20
+   ]
+  },
+  {
+   "team": "St Lucia Kings",
+   "runs": [
+    7,
+    22,
+    34,
+    39,
+    51,
+    60,
+    68,
+    72,
+    81,
+    84,
+    91,
+    94,
+    101,
+    112,
+    115,
+    119,
+    134,
+    144,
+    155,
+    165
+   ],
+   "wkts": [
+    9,
+    12,
+    13,
+    15,
+    18,
+    20
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Trinbago Knight Riders",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 58,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 9.67
+    },
+    {
+     "phase": "middle",
+     "runs": 61,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 6.78
+    },
+    {
+     "phase": "death",
+     "runs": 64,
+     "wkts": 4,
+     "balls": 30,
+     "rpo": 12.8
+    }
+   ]
+  },
+  {
+   "team": "St Lucia Kings",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 60,
+     "wkts": 0,
+     "balls": 36,
+     "rpo": 10.0
+    },
+    {
+     "phase": "middle",
+     "runs": 55,
+     "wkts": 4,
+     "balls": 54,
+     "rpo": 6.11
+    },
+    {
+     "phase": "death",
+     "runs": 50,
+     "wkts": 2,
+     "balls": 30,
+     "rpo": 10.0
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

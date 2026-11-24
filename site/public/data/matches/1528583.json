@@ -1,0 +1,260 @@
+{
+ "id": 1528583,
+ "date": "2026-07-11",
+ "comp": "mlc",
+ "compLabel": "MLC",
+ "teams": [
+  "Texas Super Kings",
+  "Washington Freedom"
+ ],
+ "event": "Major League Cricket",
+ "matchNo": "27",
+ "result": "Washington Freedom won by 3 wickets",
+ "venue": "Grand Prairie Stadium, Dallas",
+ "season": "2026",
+ "format": "T20",
+ "city": "Dallas",
+ "toss": "Washington Freedom won the toss and chose to field",
+ "pom": "Ben Dwarshuis",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1528583.html",
+ "innings": [
+  {
+   "team": "Texas Super Kings",
+   "runs": 165,
+   "wkts": 10,
+   "overs": "20.0",
+   "extras": 5,
+   "bat": [
+    {
+     "name": "Faf du Plessis",
+     "runs": 61,
+     "balls": 41,
+     "4s": 4,
+     "6s": 3,
+     "out": "bowled"
+    },
+    {
+     "name": "SR Mukkamalla",
+     "runs": 47,
+     "balls": 29,
+     "4s": 0,
+     "6s": 5,
+     "out": "caught"
+    },
+    {
+     "name": "Shubham Ranjane",
+     "runs": 20,
+     "balls": 15,
+     "4s": 0,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Mitchell Owen",
+     "overs": "3.0",
+     "runs": 19,
+     "wkts": 2
+    },
+    {
+     "name": "Rachin Ravindra",
+     "overs": "3.0",
+     "runs": 20,
+     "wkts": 2
+    },
+    {
+     "name": "Nikhil Chaudhary",
+     "overs": "4.0",
+     "runs": 30,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "Washington Freedom",
+   "runs": 166,
+   "wkts": 7,
+   "overs": "19.4",
+   "extras": 6,
+   "bat": [
+    {
+     "name": "Steven Smith",
+     "runs": 46,
+     "balls": 29,
+     "4s": 5,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Ben Dwarshuis",
+     "runs": 38,
+     "balls": 16,
+     "4s": 2,
+     "6s": 3,
+     "out": "not out"
+    },
+    {
+     "name": "Rachin Ravindra",
+     "runs": 24,
+     "balls": 12,
+     "4s": 3,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Akeal Hosein",
+     "overs": "4.0",
+     "runs": 26,
+     "wkts": 2
+    },
+    {
+     "name": "D Forrester",
+     "overs": "4.0",
+     "runs": 28,
+     "wkts": 2
+    },
+    {
+     "name": "AR Lamba",
+     "overs": "4.0",
+     "runs": 39,
+     "wkts": 2
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Texas Super Kings",
+   "runs": [
+    6,
+    13,
+    17,
+    31,
+    49,
+    66,
+    73,
+    82,
+    92,
+    97,
+    109,
+    114,
+    123,
+    130,
+    132,
+    144,
+    148,
+    155,
+    161,
+    165
+   ],
+   "wkts": [
+    10,
+    12,
+    13,
+    15,
+    17,
+    18,
+    18,
+    19,
+    20,
+    20
+   ]
+  },
+  {
+   "team": "Washington Freedom",
+   "runs": [
+    2,
+    11,
+    19,
+    30,
+    40,
+    57,
+    69,
+    79,
+    82,
+    88,
+    93,
+    99,
+    100,
+    104,
+    107,
+    114,
+    136,
+    145,
+    156,
+    166
+   ],
+   "wkts": [
+    4,
+    9,
+    10,
+    12,
+    13,
+    16,
+    19
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Texas Super Kings",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 66,
+     "wkts": 0,
+     "balls": 36,
+     "rpo": 11.0
+    },
+    {
+     "phase": "middle",
+     "runs": 66,
+     "wkts": 4,
+     "balls": 54,
+     "rpo": 7.33
+    },
+    {
+     "phase": "death",
+     "runs": 33,
+     "wkts": 6,
+     "balls": 30,
+     "rpo": 6.6
+    }
+   ]
+  },
+  {
+   "team": "Washington Freedom",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 57,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 9.5
+    },
+    {
+     "phase": "middle",
+     "runs": 50,
+     "wkts": 4,
+     "balls": 54,
+     "rpo": 5.56
+    },
+    {
+     "phase": "death",
+     "runs": 59,
+     "wkts": 2,
+     "balls": 28,
+     "rpo": 12.64
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

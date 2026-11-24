@@ -1,0 +1,293 @@
+{
+ "id": 1467703,
+ "date": "2025-02-18",
+ "comp": "odi_m",
+ "compLabel": "Men's ODI",
+ "teams": [
+  "Ireland",
+  "Zimbabwe"
+ ],
+ "event": "Ireland tour of Zimbabwe",
+ "matchNo": "3",
+ "result": "Zimbabwe won by 9 wickets",
+ "venue": "Harare Sports Club",
+ "season": "2024/25",
+ "format": "ODI",
+ "city": "Harare",
+ "toss": "Zimbabwe won the toss and chose to field",
+ "pom": "BJ Curran",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1467703.html",
+ "innings": [
+  {
+   "team": "Ireland",
+   "runs": 240,
+   "wkts": 6,
+   "overs": "50.0",
+   "extras": 9,
+   "bat": [
+    {
+     "name": "A Balbirnie",
+     "runs": 64,
+     "balls": 99,
+     "4s": 4,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "L Tucker",
+     "runs": 61,
+     "balls": 54,
+     "4s": 7,
+     "6s": 0,
+     "out": "bowled"
+    },
+    {
+     "name": "HT Tector",
+     "runs": 51,
+     "balls": 84,
+     "4s": 3,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "R Ngarava",
+     "overs": "10.0",
+     "runs": 42,
+     "wkts": 2
+    },
+    {
+     "name": "T Gwandu",
+     "overs": "10.0",
+     "runs": 44,
+     "wkts": 2
+    },
+    {
+     "name": "Blessing Muzarabani",
+     "overs": "10.0",
+     "runs": 47,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Zimbabwe",
+   "runs": 246,
+   "wkts": 1,
+   "overs": "39.3",
+   "extras": 11,
+   "bat": [
+    {
+     "name": "BJ Curran",
+     "runs": 118,
+     "balls": 130,
+     "4s": 14,
+     "6s": 0,
+     "out": "not out"
+    },
+    {
+     "name": "CR Ervine",
+     "runs": 69,
+     "balls": 59,
+     "4s": 5,
+     "6s": 3,
+     "out": "not out"
+    },
+    {
+     "name": "Brian Bennett",
+     "runs": 48,
+     "balls": 48,
+     "4s": 6,
+     "6s": 0,
+     "out": "lbw"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "GI Hume",
+     "overs": "8.0",
+     "runs": 39,
+     "wkts": 1
+    },
+    {
+     "name": "HT Tector",
+     "overs": "2.0",
+     "runs": 14,
+     "wkts": 0
+    },
+    {
+     "name": "C Campher",
+     "overs": "2.0",
+     "runs": 15,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Ireland",
+   "runs": [
+    1,
+    3,
+    8,
+    10,
+    14,
+    16,
+    17,
+    21,
+    26,
+    26,
+    30,
+    39,
+    42,
+    45,
+    51,
+    51,
+    59,
+    60,
+    65,
+    68,
+    71,
+    73,
+    77,
+    79,
+    87,
+    89,
+    93,
+    96,
+    100,
+    109,
+    117,
+    120,
+    130,
+    131,
+    138,
+    147,
+    149,
+    154,
+    160,
+    168,
+    175,
+    178,
+    187,
+    191,
+    199,
+    207,
+    214,
+    223,
+    230,
+    240
+   ],
+   "wkts": [
+    7,
+    14,
+    33,
+    39,
+    41,
+    50
+   ]
+  },
+  {
+   "team": "Zimbabwe",
+   "runs": [
+    7,
+    9,
+    10,
+    17,
+    30,
+    38,
+    44,
+    53,
+    62,
+    77,
+    84,
+    92,
+    94,
+    96,
+    102,
+    107,
+    113,
+    115,
+    123,
+    126,
+    128,
+    133,
+    143,
+    146,
+    151,
+    155,
+    157,
+    168,
+    178,
+    180,
+    185,
+    188,
+    197,
+    205,
+    209,
+    210,
+    217,
+    222,
+    235,
+    246
+   ],
+   "wkts": [
+    20
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Ireland",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 26,
+     "wkts": 1,
+     "balls": 60,
+     "rpo": 2.6
+    },
+    {
+     "phase": "middle",
+     "runs": 142,
+     "wkts": 3,
+     "balls": 180,
+     "rpo": 4.73
+    },
+    {
+     "phase": "death",
+     "runs": 72,
+     "wkts": 2,
+     "balls": 60,
+     "rpo": 7.2
+    }
+   ]
+  },
+  {
+   "team": "Zimbabwe",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 77,
+     "wkts": 0,
+     "balls": 60,
+     "rpo": 7.7
+    },
+    {
+     "phase": "middle",
+     "runs": 169,
+     "wkts": 1,
+     "balls": 177,
+     "rpo": 5.73
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

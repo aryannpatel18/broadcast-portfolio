@@ -1,0 +1,252 @@
+{
+ "id": 1494283,
+ "date": "2026-01-21",
+ "comp": "sa20",
+ "compLabel": "SA20",
+ "teams": [
+  "Sunrisers Eastern Cape",
+  "Pretoria Capitals"
+ ],
+ "event": "SA20",
+ "matchNo": null,
+ "result": "Pretoria Capitals won by 7 wickets",
+ "venue": "Kingsmead, Durban",
+ "season": "2025/26",
+ "format": "T20",
+ "city": "Durban",
+ "toss": "Sunrisers Eastern Cape won the toss and chose to bat",
+ "pom": "B Parsons",
+ "hub": "sa20",
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1494283.html",
+ "innings": [
+  {
+   "team": "Sunrisers Eastern Cape",
+   "runs": 170,
+   "wkts": 7,
+   "overs": "20.0",
+   "extras": 10,
+   "bat": [
+    {
+     "name": "Jonny Bairstow",
+     "runs": 50,
+     "balls": 36,
+     "4s": 6,
+     "6s": 1,
+     "out": "lbw"
+    },
+    {
+     "name": "J Hermann",
+     "runs": 41,
+     "balls": 30,
+     "4s": 3,
+     "6s": 1,
+     "out": "bowled"
+    },
+    {
+     "name": "Tristan Stubbs",
+     "runs": 26,
+     "balls": 22,
+     "4s": 1,
+     "6s": 0,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "B Parsons",
+     "overs": "3.0",
+     "runs": 10,
+     "wkts": 3
+    },
+    {
+     "name": "Keshav Maharaj",
+     "overs": "4.0",
+     "runs": 24,
+     "wkts": 2
+    },
+    {
+     "name": "Roston Chase",
+     "overs": "4.0",
+     "runs": 39,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Pretoria Capitals",
+   "runs": 172,
+   "wkts": 3,
+   "overs": "18.3",
+   "extras": 4,
+   "bat": [
+    {
+     "name": "Dewald Brevis",
+     "runs": 75,
+     "balls": 38,
+     "4s": 4,
+     "6s": 7,
+     "out": "not out"
+    },
+    {
+     "name": "B Parsons",
+     "runs": 60,
+     "balls": 44,
+     "4s": 4,
+     "6s": 2,
+     "out": "bowled"
+    },
+    {
+     "name": "C Esterhuizen",
+     "runs": 22,
+     "balls": 19,
+     "4s": 2,
+     "6s": 1,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "CJ Green",
+     "overs": "3.0",
+     "runs": 31,
+     "wkts": 1
+    },
+    {
+     "name": "Anrich Nortje",
+     "overs": "4.0",
+     "runs": 33,
+     "wkts": 1
+    },
+    {
+     "name": "L Gregory",
+     "overs": "3.3",
+     "runs": 42,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Sunrisers Eastern Cape",
+   "runs": [
+    3,
+    11,
+    19,
+    31,
+    41,
+    49,
+    55,
+    62,
+    73,
+    84,
+    101,
+    112,
+    116,
+    125,
+    128,
+    131,
+    136,
+    148,
+    150,
+    170
+   ],
+   "wkts": [
+    4,
+    13,
+    15,
+    16,
+    17,
+    19,
+    20
+   ]
+  },
+  {
+   "team": "Pretoria Capitals",
+   "runs": [
+    9,
+    15,
+    24,
+    29,
+    36,
+    46,
+    53,
+    61,
+    66,
+    77,
+    85,
+    97,
+    108,
+    117,
+    123,
+    136,
+    147,
+    153,
+    172
+   ],
+   "wkts": [
+    2,
+    8,
+    18
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Sunrisers Eastern Cape",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 49,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 8.17
+    },
+    {
+     "phase": "middle",
+     "runs": 79,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 8.78
+    },
+    {
+     "phase": "death",
+     "runs": 42,
+     "wkts": 4,
+     "balls": 30,
+     "rpo": 8.4
+    }
+   ]
+  },
+  {
+   "team": "Pretoria Capitals",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 46,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 7.67
+    },
+    {
+     "phase": "middle",
+     "runs": 77,
+     "wkts": 1,
+     "balls": 54,
+     "rpo": 8.56
+    },
+    {
+     "phase": "death",
+     "runs": 49,
+     "wkts": 1,
+     "balls": 21,
+     "rpo": 14.0
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

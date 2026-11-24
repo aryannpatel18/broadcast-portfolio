@@ -1,0 +1,315 @@
+{
+ "id": 1554975,
+ "date": "2026-09-24",
+ "comp": "odi_w",
+ "compLabel": "Women's ODI",
+ "teams": [
+  "West Indies",
+  "Zimbabwe"
+ ],
+ "event": "West Indies Women tour of Zimbabwe",
+ "matchNo": "1",
+ "result": "West Indies won by 99 runs",
+ "venue": "Harare Sports Club",
+ "season": "2026",
+ "format": "ODI",
+ "city": "Harare",
+ "toss": "West Indies won the toss and chose to bat",
+ "pom": "Hayley Matthews",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1554975.html",
+ "innings": [
+  {
+   "team": "West Indies",
+   "runs": 299,
+   "wkts": 6,
+   "overs": "50.0",
+   "extras": 22,
+   "bat": [
+    {
+     "name": "Hayley Matthews",
+     "runs": 182,
+     "balls": 156,
+     "4s": 26,
+     "6s": 2,
+     "out": "bowled"
+    },
+    {
+     "name": "RMAU Grimmond",
+     "runs": 53,
+     "balls": 70,
+     "4s": 7,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Chinelle Henry",
+     "runs": 19,
+     "balls": 26,
+     "4s": 1,
+     "6s": 1,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "F Chipare",
+     "overs": "10.0",
+     "runs": 57,
+     "wkts": 2
+    },
+    {
+     "name": "Nyasha Gwanzura",
+     "overs": "7.0",
+     "runs": 41,
+     "wkts": 1
+    },
+    {
+     "name": "Beloved Biza",
+     "overs": "8.0",
+     "runs": 51,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Zimbabwe",
+   "runs": 200,
+   "wkts": 10,
+   "overs": "43.3",
+   "extras": 15,
+   "bat": [
+    {
+     "name": "Modester Mupachikwa",
+     "runs": 86,
+     "balls": 106,
+     "4s": 7,
+     "6s": 1,
+     "out": "bowled"
+    },
+    {
+     "name": "CS Mugeri-Tiripano",
+     "runs": 26,
+     "balls": 37,
+     "4s": 2,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "SM Mayers",
+     "runs": 21,
+     "balls": 23,
+     "4s": 2,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "AA Alleyne",
+     "overs": "6.3",
+     "runs": 44,
+     "wkts": 3
+    },
+    {
+     "name": "A Munisar",
+     "overs": "8.0",
+     "runs": 27,
+     "wkts": 2
+    },
+    {
+     "name": "Afy Fletcher",
+     "overs": "7.0",
+     "runs": 31,
+     "wkts": 2
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "West Indies",
+   "runs": [
+    4,
+    13,
+    18,
+    22,
+    24,
+    30,
+    36,
+    41,
+    48,
+    48,
+    49,
+    61,
+    76,
+    77,
+    79,
+    92,
+    93,
+    101,
+    104,
+    113,
+    114,
+    124,
+    128,
+    128,
+    137,
+    139,
+    139,
+    146,
+    149,
+    157,
+    160,
+    165,
+    172,
+    174,
+    179,
+    184,
+    187,
+    190,
+    197,
+    201,
+    205,
+    221,
+    228,
+    245,
+    258,
+    264,
+    268,
+    283,
+    294,
+    299
+   ],
+   "wkts": [
+    24,
+    27,
+    37,
+    46,
+    50,
+    50
+   ]
+  },
+  {
+   "team": "Zimbabwe",
+   "runs": [
+    0,
+    2,
+    4,
+    12,
+    19,
+    34,
+    39,
+    40,
+    47,
+    51,
+    58,
+    59,
+    67,
+    70,
+    76,
+    79,
+    80,
+    83,
+    85,
+    93,
+    98,
+    100,
+    101,
+    105,
+    109,
+    112,
+    117,
+    118,
+    121,
+    127,
+    132,
+    139,
+    143,
+    152,
+    155,
+    158,
+    165,
+    168,
+    172,
+    175,
+    181,
+    190,
+    196,
+    200
+   ],
+   "wkts": [
+    7,
+    10,
+    22,
+    28,
+    34,
+    36,
+    38,
+    40,
+    41,
+    44
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "West Indies",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 48,
+     "wkts": 0,
+     "balls": 60,
+     "rpo": 4.8
+    },
+    {
+     "phase": "middle",
+     "runs": 153,
+     "wkts": 3,
+     "balls": 180,
+     "rpo": 5.1
+    },
+    {
+     "phase": "death",
+     "runs": 98,
+     "wkts": 3,
+     "balls": 60,
+     "rpo": 9.8
+    }
+   ]
+  },
+  {
+   "team": "Zimbabwe",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 51,
+     "wkts": 2,
+     "balls": 60,
+     "rpo": 5.1
+    },
+    {
+     "phase": "middle",
+     "runs": 124,
+     "wkts": 6,
+     "balls": 180,
+     "rpo": 4.13
+    },
+    {
+     "phase": "death",
+     "runs": 25,
+     "wkts": 2,
+     "balls": 21,
+     "rpo": 7.14
+    }
+   ]
+  }
+ ],
+ "facts": [
+  "Hayley Matthews's 182 is the highest score at Harare Sports Club in Women's ODI matches in the data (since 2021; previous best 136)."
+ ],
+ "win": null,
+ "_display": true
+}

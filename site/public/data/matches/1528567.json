@@ -1,0 +1,261 @@
+{
+ "id": 1528567,
+ "date": "2026-06-26",
+ "comp": "mlc",
+ "compLabel": "MLC",
+ "teams": [
+  "Seattle Orcas",
+  "San Francisco Unicorns"
+ ],
+ "event": "Major League Cricket",
+ "matchNo": "11",
+ "result": "San Francisco Unicorns won by 2 wickets",
+ "venue": "Oakland Coliseum, Oakland",
+ "season": "2026",
+ "format": "T20",
+ "city": "Oakland",
+ "toss": "Seattle Orcas won the toss and chose to bat",
+ "pom": "BL Couch",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1528567.html",
+ "innings": [
+  {
+   "team": "Seattle Orcas",
+   "runs": 191,
+   "wkts": 10,
+   "overs": "19.2",
+   "extras": 3,
+   "bat": [
+    {
+     "name": "Shayan Jahangir",
+     "runs": 62,
+     "balls": 25,
+     "4s": 4,
+     "6s": 6,
+     "out": "caught"
+    },
+    {
+     "name": "MP Breetzke",
+     "runs": 51,
+     "balls": 29,
+     "4s": 3,
+     "6s": 3,
+     "out": "caught"
+    },
+    {
+     "name": "Tim Seifert",
+     "runs": 32,
+     "balls": 14,
+     "4s": 1,
+     "6s": 4,
+     "out": "caught and bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "BL Couch",
+     "overs": "4.0",
+     "runs": 41,
+     "wkts": 3
+    },
+    {
+     "name": "Matt Short",
+     "overs": "2.0",
+     "runs": 12,
+     "wkts": 2
+    },
+    {
+     "name": "Ghulam Mudassar",
+     "overs": "2.0",
+     "runs": 15,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "San Francisco Unicorns",
+   "runs": 192,
+   "wkts": 8,
+   "overs": "19.4",
+   "extras": 4,
+   "bat": [
+    {
+     "name": "LG Pretorius",
+     "runs": 87,
+     "balls": 39,
+     "4s": 9,
+     "6s": 6,
+     "out": "caught"
+    },
+    {
+     "name": "AM Hardie",
+     "runs": 28,
+     "balls": 20,
+     "4s": 1,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "BL Couch",
+     "runs": 26,
+     "balls": 14,
+     "4s": 2,
+     "6s": 2,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Marcus Stoinis",
+     "overs": "4.0",
+     "runs": 29,
+     "wkts": 2
+    },
+    {
+     "name": "CJ Gannon",
+     "overs": "4.0",
+     "runs": 30,
+     "wkts": 2
+    },
+    {
+     "name": "Dasun Shanaka",
+     "overs": "2.4",
+     "runs": 36,
+     "wkts": 2
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Seattle Orcas",
+   "runs": [
+    9,
+    19,
+    36,
+    60,
+    73,
+    83,
+    99,
+    112,
+    129,
+    138,
+    141,
+    149,
+    151,
+    157,
+    159,
+    169,
+    174,
+    183,
+    190,
+    191
+   ],
+   "wkts": [
+    5,
+    10,
+    13,
+    13,
+    14,
+    17,
+    18,
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "team": "San Francisco Unicorns",
+   "runs": [
+    3,
+    15,
+    24,
+    27,
+    40,
+    51,
+    63,
+    78,
+    93,
+    108,
+    117,
+    126,
+    135,
+    137,
+    154,
+    162,
+    163,
+    169,
+    180,
+    192
+   ],
+   "wkts": [
+    1,
+    3,
+    4,
+    12,
+    12,
+    14,
+    16,
+    17
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Seattle Orcas",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 83,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 13.83
+    },
+    {
+     "phase": "middle",
+     "runs": 76,
+     "wkts": 4,
+     "balls": 54,
+     "rpo": 8.44
+    },
+    {
+     "phase": "death",
+     "runs": 32,
+     "wkts": 5,
+     "balls": 26,
+     "rpo": 7.38
+    }
+   ]
+  },
+  {
+   "team": "San Francisco Unicorns",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 51,
+     "wkts": 3,
+     "balls": 36,
+     "rpo": 8.5
+    },
+    {
+     "phase": "middle",
+     "runs": 103,
+     "wkts": 3,
+     "balls": 54,
+     "rpo": 11.44
+    },
+    {
+     "phase": "death",
+     "runs": 38,
+     "wkts": 2,
+     "balls": 28,
+     "rpo": 8.14
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

@@ -1,0 +1,255 @@
+{
+ "id": 1521204,
+ "date": "2026-07-26",
+ "comp": "hundred_w",
+ "compLabel": "The Hundred (women)",
+ "teams": [
+  "Trent Rockets",
+  "London Spirit"
+ ],
+ "event": "The Hundred Women's Competition",
+ "matchNo": "8",
+ "result": "London Spirit won by 5 wickets",
+ "venue": "Trent Bridge",
+ "season": "2026",
+ "format": "100",
+ "city": "Nottingham",
+ "toss": "London Spirit won the toss and chose to field",
+ "pom": "Nadine de Klerk",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1521204.html",
+ "innings": [
+  {
+   "team": "Trent Rockets",
+   "runs": 142,
+   "wkts": 7,
+   "overs": "20.0",
+   "extras": 8,
+   "bat": [
+    {
+     "name": "Ashleigh Gardner",
+     "runs": 34,
+     "balls": 22,
+     "4s": 5,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "BAM Heath",
+     "runs": 31,
+     "balls": 19,
+     "4s": 4,
+     "6s": 0,
+     "out": "not out"
+    },
+    {
+     "name": "SN Luff",
+     "runs": 24,
+     "balls": 19,
+     "4s": 4,
+     "6s": 0,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Marizanne Kapp",
+     "overs": "4.0",
+     "runs": 12,
+     "wkts": 3
+    },
+    {
+     "name": "Charlie Dean",
+     "overs": "4.0",
+     "runs": 18,
+     "wkts": 2
+    },
+    {
+     "name": "C Pavely",
+     "overs": "4.0",
+     "runs": 32,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "London Spirit",
+   "runs": 146,
+   "wkts": 5,
+   "overs": "19.2",
+   "extras": 4,
+   "bat": [
+    {
+     "name": "Nadine de Klerk",
+     "runs": 41,
+     "balls": 22,
+     "4s": 2,
+     "6s": 3,
+     "out": "not out"
+    },
+    {
+     "name": "M Kelly",
+     "runs": 39,
+     "balls": 26,
+     "4s": 3,
+     "6s": 1,
+     "out": "stumped"
+    },
+    {
+     "name": "Grace Harris",
+     "runs": 37,
+     "balls": 20,
+     "4s": 3,
+     "6s": 3,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Ashleigh Gardner",
+     "overs": "4.0",
+     "runs": 24,
+     "wkts": 2
+    },
+    {
+     "name": "KA Levick",
+     "overs": "2.0",
+     "runs": 22,
+     "wkts": 1
+    },
+    {
+     "name": "GA Elwiss",
+     "overs": "3.0",
+     "runs": 25,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Trent Rockets",
+   "runs": [
+    1,
+    2,
+    18,
+    29,
+    35,
+    42,
+    47,
+    63,
+    69,
+    71,
+    87,
+    93,
+    96,
+    103,
+    115,
+    119,
+    127,
+    130,
+    137,
+    142
+   ],
+   "wkts": [
+    2,
+    5,
+    9,
+    10,
+    13,
+    18,
+    19
+   ]
+  },
+  {
+   "team": "London Spirit",
+   "runs": [
+    4,
+    16,
+    20,
+    28,
+    34,
+    52,
+    56,
+    59,
+    61,
+    66,
+    71,
+    74,
+    79,
+    94,
+    102,
+    108,
+    120,
+    131,
+    138,
+    146
+   ],
+   "wkts": [
+    7,
+    9,
+    10,
+    11,
+    18
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Trent Rockets",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 35,
+     "wkts": 2,
+     "balls": 25,
+     "rpo": 8.4
+    },
+    {
+     "phase": "middle",
+     "runs": 80,
+     "wkts": 3,
+     "balls": 50,
+     "rpo": 9.6
+    },
+    {
+     "phase": "death",
+     "runs": 27,
+     "wkts": 2,
+     "balls": 25,
+     "rpo": 6.48
+    }
+   ]
+  },
+  {
+   "team": "London Spirit",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 34,
+     "wkts": 0,
+     "balls": 25,
+     "rpo": 8.16
+    },
+    {
+     "phase": "middle",
+     "runs": 68,
+     "wkts": 4,
+     "balls": 50,
+     "rpo": 8.16
+    },
+    {
+     "phase": "death",
+     "runs": 44,
+     "wkts": 1,
+     "balls": 22,
+     "rpo": 12.0
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

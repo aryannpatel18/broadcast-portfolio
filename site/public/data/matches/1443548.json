@@ -1,0 +1,294 @@
+{
+ "id": 1443548,
+ "date": "2025-01-11",
+ "comp": "odi_m",
+ "compLabel": "Men's ODI",
+ "teams": [
+  "Sri Lanka",
+  "New Zealand"
+ ],
+ "event": "Sri Lanka tour of New Zealand",
+ "matchNo": "3",
+ "result": "Sri Lanka won by 140 runs",
+ "venue": "Eden Park, Auckland",
+ "season": "2024/25",
+ "format": "ODI",
+ "city": "Auckland",
+ "toss": "Sri Lanka won the toss and chose to bat",
+ "pom": "Asitha Fernando",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1443548.html",
+ "innings": [
+  {
+   "team": "Sri Lanka",
+   "runs": 290,
+   "wkts": 8,
+   "overs": "50.0",
+   "extras": 8,
+   "bat": [
+    {
+     "name": "Pathum Nissanka",
+     "runs": 66,
+     "balls": 42,
+     "4s": 6,
+     "6s": 5,
+     "out": "caught"
+    },
+    {
+     "name": "Kusal Mendis",
+     "runs": 54,
+     "balls": 48,
+     "4s": 5,
+     "6s": 2,
+     "out": "caught"
+    },
+    {
+     "name": "Janith Liyanage",
+     "runs": 53,
+     "balls": 52,
+     "4s": 3,
+     "6s": 2,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Matt Henry",
+     "overs": "10.0",
+     "runs": 55,
+     "wkts": 4
+    },
+    {
+     "name": "Mitchell Santner",
+     "overs": "10.0",
+     "runs": 55,
+     "wkts": 2
+    },
+    {
+     "name": "Michael Bracewell",
+     "overs": "9.0",
+     "runs": 45,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "New Zealand",
+   "runs": 150,
+   "wkts": 10,
+   "overs": "29.4",
+   "extras": 21,
+   "bat": [
+    {
+     "name": "Mark Chapman",
+     "runs": 81,
+     "balls": 81,
+     "4s": 10,
+     "6s": 1,
+     "out": "bowled"
+    },
+    {
+     "name": "Nathan Smith",
+     "runs": 17,
+     "balls": 29,
+     "4s": 1,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Michael Bracewell",
+     "runs": 13,
+     "balls": 20,
+     "4s": 1,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Asitha Fernando",
+     "overs": "7.0",
+     "runs": 26,
+     "wkts": 3
+    },
+    {
+     "name": "Maheesh Theekshana",
+     "overs": "7.4",
+     "runs": 35,
+     "wkts": 3
+    },
+    {
+     "name": "Eshan Malinga",
+     "overs": "7.0",
+     "runs": 35,
+     "wkts": 3
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Sri Lanka",
+   "runs": [
+    6,
+    9,
+    10,
+    16,
+    20,
+    28,
+    36,
+    50,
+    56,
+    66,
+    69,
+    71,
+    73,
+    76,
+    86,
+    93,
+    94,
+    100,
+    103,
+    115,
+    117,
+    123,
+    130,
+    133,
+    136,
+    149,
+    155,
+    156,
+    160,
+    162,
+    164,
+    176,
+    182,
+    183,
+    186,
+    192,
+    204,
+    206,
+    207,
+    214,
+    219,
+    225,
+    232,
+    237,
+    248,
+    256,
+    265,
+    274,
+    284,
+    290
+   ],
+   "wkts": [
+    12,
+    28,
+    30,
+    34,
+    37,
+    46,
+    48,
+    50
+   ]
+  },
+  {
+   "team": "New Zealand",
+   "runs": [
+    1,
+    3,
+    5,
+    15,
+    20,
+    21,
+    22,
+    24,
+    32,
+    35,
+    38,
+    45,
+    48,
+    55,
+    65,
+    66,
+    72,
+    79,
+    92,
+    96,
+    105,
+    110,
+    115,
+    122,
+    126,
+    128,
+    140,
+    142,
+    146,
+    150
+   ],
+   "wkts": [
+    2,
+    3,
+    6,
+    7,
+    7,
+    13,
+    18,
+    27,
+    29,
+    30
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Sri Lanka",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 66,
+     "wkts": 0,
+     "balls": 60,
+     "rpo": 6.6
+    },
+    {
+     "phase": "middle",
+     "runs": 148,
+     "wkts": 5,
+     "balls": 180,
+     "rpo": 4.93
+    },
+    {
+     "phase": "death",
+     "runs": 76,
+     "wkts": 3,
+     "balls": 60,
+     "rpo": 7.6
+    }
+   ]
+  },
+  {
+   "team": "New Zealand",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 35,
+     "wkts": 5,
+     "balls": 60,
+     "rpo": 3.5
+    },
+    {
+     "phase": "middle",
+     "runs": 115,
+     "wkts": 5,
+     "balls": 118,
+     "rpo": 5.85
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

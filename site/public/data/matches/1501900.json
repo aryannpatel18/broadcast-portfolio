@@ -1,0 +1,266 @@
+{
+ "id": 1501900,
+ "date": "2025-11-08",
+ "comp": "odi_m",
+ "compLabel": "Men's ODI",
+ "teams": [
+  "South Africa",
+  "Pakistan"
+ ],
+ "event": "South Africa tour of Pakistan",
+ "matchNo": "3",
+ "result": "Pakistan won by 7 wickets",
+ "venue": "Iqbal Stadium, Faisalabad",
+ "season": "2025/26",
+ "format": "ODI",
+ "city": "Faisalabad",
+ "toss": "South Africa won the toss and chose to bat",
+ "pom": "Abrar Ahmed",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1501900.html",
+ "innings": [
+  {
+   "team": "South Africa",
+   "runs": 143,
+   "wkts": 10,
+   "overs": "37.5",
+   "extras": 3,
+   "bat": [
+    {
+     "name": "Quinton de Kock",
+     "runs": 53,
+     "balls": 70,
+     "4s": 6,
+     "6s": 1,
+     "out": "lbw"
+    },
+    {
+     "name": "LG Pretorius",
+     "runs": 39,
+     "balls": 45,
+     "4s": 4,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "N Peter",
+     "runs": 16,
+     "balls": 31,
+     "4s": 2,
+     "6s": 0,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Abrar Ahmed",
+     "overs": "10.0",
+     "runs": 27,
+     "wkts": 4
+    },
+    {
+     "name": "Shaheen Shah Afridi",
+     "overs": "4.5",
+     "runs": 18,
+     "wkts": 2
+    },
+    {
+     "name": "Agha Salman",
+     "overs": "4.0",
+     "runs": 18,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "Pakistan",
+   "runs": 144,
+   "wkts": 3,
+   "overs": "25.1",
+   "extras": 3,
+   "bat": [
+    {
+     "name": "Saim Ayub",
+     "runs": 77,
+     "balls": 70,
+     "4s": 11,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Mohammad Rizwan",
+     "runs": 32,
+     "balls": 45,
+     "4s": 3,
+     "6s": 1,
+     "out": "not out"
+    },
+    {
+     "name": "Babar Azam",
+     "runs": 27,
+     "balls": 32,
+     "4s": 5,
+     "6s": 0,
+     "out": "run out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Nandre Burger",
+     "overs": "5.0",
+     "runs": 29,
+     "wkts": 1
+    },
+    {
+     "name": "BC Fortuin",
+     "overs": "6.1",
+     "runs": 34,
+     "wkts": 1
+    },
+    {
+     "name": "Lungi Ngidi",
+     "overs": "3.0",
+     "runs": 17,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "South Africa",
+   "runs": [
+    5,
+    6,
+    7,
+    10,
+    19,
+    24,
+    36,
+    40,
+    43,
+    47,
+    49,
+    53,
+    62,
+    71,
+    72,
+    78,
+    85,
+    86,
+    87,
+    89,
+    92,
+    95,
+    98,
+    102,
+    109,
+    110,
+    113,
+    118,
+    122,
+    122,
+    123,
+    127,
+    129,
+    130,
+    135,
+    139,
+    142,
+    143
+   ],
+   "wkts": [
+    15,
+    19,
+    25,
+    26,
+    28,
+    28,
+    29,
+    34,
+    38,
+    38
+   ]
+  },
+  {
+   "team": "Pakistan",
+   "runs": [
+    0,
+    0,
+    5,
+    14,
+    21,
+    29,
+    36,
+    50,
+    55,
+    59,
+    65,
+    70,
+    73,
+    85,
+    90,
+    92,
+    95,
+    101,
+    105,
+    111,
+    113,
+    120,
+    124,
+    132,
+    140,
+    144
+   ],
+   "wkts": [
+    1,
+    11,
+    24
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "South Africa",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 47,
+     "wkts": 0,
+     "balls": 60,
+     "rpo": 4.7
+    },
+    {
+     "phase": "middle",
+     "runs": 96,
+     "wkts": 10,
+     "balls": 167,
+     "rpo": 3.45
+    }
+   ]
+  },
+  {
+   "team": "Pakistan",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 59,
+     "wkts": 1,
+     "balls": 60,
+     "rpo": 5.9
+    },
+    {
+     "phase": "middle",
+     "runs": 85,
+     "wkts": 2,
+     "balls": 91,
+     "rpo": 5.6
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

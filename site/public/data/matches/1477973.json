@@ -1,0 +1,254 @@
+{
+ "id": 1477973,
+ "date": "2025-08-15",
+ "comp": "cpl",
+ "compLabel": "CPL",
+ "teams": [
+  "St Kitts and Nevis Patriots",
+  "Guyana Amazon Warriors"
+ ],
+ "event": "Caribbean Premier League",
+ "matchNo": "2",
+ "result": "Guyana Amazon Warriors won by 5 wickets",
+ "venue": "Warner Park, St Kitts",
+ "season": "2025",
+ "format": "T20",
+ "city": "Basseterre",
+ "toss": "Guyana Amazon Warriors won the toss and chose to field",
+ "pom": "Ben McDermott",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1477973.html",
+ "innings": [
+  {
+   "team": "St Kitts and Nevis Patriots",
+   "runs": 153,
+   "wkts": 7,
+   "overs": "20.0",
+   "extras": 17,
+   "bat": [
+    {
+     "name": "ADS Fletcher",
+     "runs": 60,
+     "balls": 41,
+     "4s": 1,
+     "6s": 5,
+     "out": "caught"
+    },
+    {
+     "name": "JU Goolie",
+     "runs": 24,
+     "balls": 15,
+     "4s": 2,
+     "6s": 1,
+     "out": "not out"
+    },
+    {
+     "name": "Rilee Rossouw",
+     "runs": 12,
+     "balls": 14,
+     "4s": 0,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "D Pretorius",
+     "overs": "4.0",
+     "runs": 43,
+     "wkts": 3
+    },
+    {
+     "name": "Imran Tahir",
+     "overs": "4.0",
+     "runs": 29,
+     "wkts": 2
+    },
+    {
+     "name": "Romario Shepherd",
+     "overs": "3.0",
+     "runs": 17,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "Guyana Amazon Warriors",
+   "runs": 154,
+   "wkts": 5,
+   "overs": "17.2",
+   "extras": 3,
+   "bat": [
+    {
+     "name": "Ben McDermott",
+     "runs": 75,
+     "balls": 39,
+     "4s": 10,
+     "6s": 4,
+     "out": "caught"
+    },
+    {
+     "name": "Shai Hope",
+     "runs": 56,
+     "balls": 39,
+     "4s": 5,
+     "6s": 2,
+     "out": "not out"
+    },
+    {
+     "name": "Moeen Ali",
+     "runs": 19,
+     "balls": 17,
+     "4s": 1,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Abbas Afridi",
+     "overs": "2.0",
+     "runs": 24,
+     "wkts": 2
+    },
+    {
+     "name": "Naseem Shah",
+     "overs": "3.0",
+     "runs": 19,
+     "wkts": 1
+    },
+    {
+     "name": "Fazalhaq Farooqi",
+     "overs": "3.2",
+     "runs": 34,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "St Kitts and Nevis Patriots",
+   "runs": [
+    11,
+    18,
+    26,
+    31,
+    40,
+    55,
+    71,
+    71,
+    76,
+    80,
+    83,
+    88,
+    93,
+    96,
+    103,
+    113,
+    125,
+    135,
+    147,
+    153
+   ],
+   "wkts": [
+    3,
+    8,
+    14,
+    15,
+    17,
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "team": "Guyana Amazon Warriors",
+   "runs": [
+    2,
+    8,
+    21,
+    40,
+    48,
+    54,
+    64,
+    77,
+    85,
+    107,
+    116,
+    118,
+    123,
+    132,
+    139,
+    148,
+    150,
+    154
+   ],
+   "wkts": [
+    2,
+    11,
+    12,
+    17,
+    17
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "St Kitts and Nevis Patriots",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 55,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 9.17
+    },
+    {
+     "phase": "middle",
+     "runs": 48,
+     "wkts": 3,
+     "balls": 54,
+     "rpo": 5.33
+    },
+    {
+     "phase": "death",
+     "runs": 50,
+     "wkts": 4,
+     "balls": 30,
+     "rpo": 10.0
+    }
+   ]
+  },
+  {
+   "team": "Guyana Amazon Warriors",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 54,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 9.0
+    },
+    {
+     "phase": "middle",
+     "runs": 85,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 9.44
+    },
+    {
+     "phase": "death",
+     "runs": 15,
+     "wkts": 2,
+     "balls": 14,
+     "rpo": 6.43
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

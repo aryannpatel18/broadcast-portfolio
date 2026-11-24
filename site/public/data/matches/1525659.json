@@ -1,0 +1,239 @@
+{
+ "id": 1525659,
+ "date": "2026-10-09",
+ "comp": "test_m",
+ "compLabel": "Men's Test",
+ "teams": [
+  "Australia",
+  "South Africa"
+ ],
+ "event": "Australia tour of South Africa",
+ "matchNo": "1",
+ "result": "Australia won by 214 runs",
+ "venue": "Kingsmead, Durban",
+ "season": "2026/27",
+ "format": "Test",
+ "city": "Durban",
+ "toss": "Australia won the toss and chose to bat",
+ "pom": "Matt Renshaw",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1525659.html",
+ "innings": [
+  {
+   "team": "Australia",
+   "runs": 390,
+   "wkts": 10,
+   "overs": "137.2",
+   "extras": 30,
+   "bat": [
+    {
+     "name": "Matt Renshaw",
+     "runs": 190,
+     "balls": 397,
+     "4s": 21,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Pat Cummins",
+     "runs": 43,
+     "balls": 98,
+     "4s": 6,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Marnus Labuschagne",
+     "runs": 37,
+     "balls": 58,
+     "4s": 6,
+     "6s": 0,
+     "out": "lbw"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "PWA Mulder",
+     "overs": "27.0",
+     "runs": 68,
+     "wkts": 4
+    },
+    {
+     "name": "Marco Jansen",
+     "overs": "31.0",
+     "runs": 68,
+     "wkts": 3
+    },
+    {
+     "name": "Anrich Nortje",
+     "overs": "28.0",
+     "runs": 88,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "South Africa",
+   "runs": 284,
+   "wkts": 10,
+   "overs": "78.0",
+   "extras": 9,
+   "bat": [
+    {
+     "name": "DG Bedingham",
+     "runs": 49,
+     "balls": 73,
+     "4s": 9,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Aiden Markram",
+     "runs": 37,
+     "balls": 67,
+     "4s": 7,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "SR Harmer",
+     "runs": 35,
+     "balls": 75,
+     "4s": 4,
+     "6s": 1,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Pat Cummins",
+     "overs": "15.0",
+     "runs": 54,
+     "wkts": 3
+    },
+    {
+     "name": "Josh Hazlewood",
+     "overs": "16.0",
+     "runs": 54,
+     "wkts": 2
+    },
+    {
+     "name": "Nathan Lyon",
+     "overs": "22.0",
+     "runs": 58,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "Australia",
+   "runs": 314,
+   "wkts": 6,
+   "overs": "58.0",
+   "extras": 14,
+   "bat": [
+    {
+     "name": "Matt Renshaw",
+     "runs": 82,
+     "balls": 99,
+     "4s": 7,
+     "6s": 2,
+     "out": "caught and bowled"
+    },
+    {
+     "name": "Nic Maddinson",
+     "runs": 48,
+     "balls": 38,
+     "4s": 6,
+     "6s": 2,
+     "out": "bowled"
+    },
+    {
+     "name": "Beau Webster",
+     "runs": 39,
+     "balls": 43,
+     "4s": 5,
+     "6s": 0,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Anrich Nortje",
+     "overs": "12.0",
+     "runs": 56,
+     "wkts": 2
+    },
+    {
+     "name": "Keshav Maharaj",
+     "overs": "9.0",
+     "runs": 56,
+     "wkts": 2
+    },
+    {
+     "name": "Marco Jansen",
+     "overs": "8.0",
+     "runs": 45,
+     "wkts": 1
+    }
+   ]
+  },
+  {
+   "team": "South Africa",
+   "runs": 206,
+   "wkts": 10,
+   "overs": "86.5",
+   "extras": 11,
+   "bat": [
+    {
+     "name": "Aiden Markram",
+     "runs": 75,
+     "balls": 237,
+     "4s": 10,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "DG Bedingham",
+     "runs": 46,
+     "balls": 68,
+     "4s": 8,
+     "6s": 0,
+     "out": "lbw"
+    },
+    {
+     "name": "Marco Jansen",
+     "runs": 35,
+     "balls": 54,
+     "4s": 6,
+     "6s": 1,
+     "out": "bowled"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Josh Hazlewood",
+     "overs": "16.5",
+     "runs": 49,
+     "wkts": 6
+    },
+    {
+     "name": "Matt Renshaw",
+     "overs": "13.0",
+     "runs": 30,
+     "wkts": 2
+    },
+    {
+     "name": "Mitchell Starc",
+     "overs": "16.0",
+     "runs": 33,
+     "wkts": 1
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": null,
+ "_display": true
+}

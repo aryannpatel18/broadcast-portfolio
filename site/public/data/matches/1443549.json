@@ -1,0 +1,450 @@
+{
+ "id": 1443549,
+ "date": "2025-03-16",
+ "comp": "t20i_m",
+ "compLabel": "Men's T20I",
+ "teams": [
+  "Pakistan",
+  "New Zealand"
+ ],
+ "event": "Pakistan tour of New Zealand",
+ "matchNo": "1",
+ "result": "New Zealand won by 9 wickets",
+ "venue": "Hagley Oval, Christchurch",
+ "season": "2024/25",
+ "format": "T20",
+ "city": "Christchurch",
+ "toss": "New Zealand won the toss and chose to field",
+ "pom": "Kyle Jamieson",
+ "hub": null,
+ "sourceGap": false,
+ "cricinfo": "https://www.espncricinfo.com/ci/engine/match/1443549.html",
+ "innings": [
+  {
+   "team": "Pakistan",
+   "runs": 91,
+   "wkts": 10,
+   "overs": "18.4",
+   "extras": 9,
+   "bat": [
+    {
+     "name": "Khushdil Shah",
+     "runs": 32,
+     "balls": 30,
+     "4s": 0,
+     "6s": 3,
+     "out": "caught"
+    },
+    {
+     "name": "Agha Salman",
+     "runs": 18,
+     "balls": 20,
+     "4s": 2,
+     "6s": 0,
+     "out": "caught"
+    },
+    {
+     "name": "Jahandad Khan",
+     "runs": 17,
+     "balls": 17,
+     "4s": 0,
+     "6s": 1,
+     "out": "caught"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Jacob Duffy",
+     "overs": "3.4",
+     "runs": 14,
+     "wkts": 4
+    },
+    {
+     "name": "Kyle Jamieson",
+     "overs": "4.0",
+     "runs": 8,
+     "wkts": 3
+    },
+    {
+     "name": "IS Sodhi",
+     "overs": "4.0",
+     "runs": 27,
+     "wkts": 2
+    }
+   ]
+  },
+  {
+   "team": "New Zealand",
+   "runs": 92,
+   "wkts": 1,
+   "overs": "10.1",
+   "extras": 1,
+   "bat": [
+    {
+     "name": "Tim Seifert",
+     "runs": 44,
+     "balls": 29,
+     "4s": 7,
+     "6s": 1,
+     "out": "caught"
+    },
+    {
+     "name": "Finn Allen",
+     "runs": 29,
+     "balls": 17,
+     "4s": 2,
+     "6s": 2,
+     "out": "not out"
+    },
+    {
+     "name": "TB Robinson",
+     "runs": 18,
+     "balls": 15,
+     "4s": 0,
+     "6s": 1,
+     "out": "not out"
+    }
+   ],
+   "bowl": [
+    {
+     "name": "Abrar Ahmed",
+     "overs": "2.1",
+     "runs": 15,
+     "wkts": 1
+    },
+    {
+     "name": "Jahandad Khan",
+     "overs": "1.0",
+     "runs": 16,
+     "wkts": 0
+    },
+    {
+     "name": "Shaheen Shah Afridi",
+     "overs": "2.0",
+     "runs": 17,
+     "wkts": 0
+    }
+   ]
+  }
+ ],
+ "worm": [
+  {
+   "team": "Pakistan",
+   "runs": [
+    0,
+    1,
+    3,
+    9,
+    11,
+    14,
+    16,
+    21,
+    28,
+    42,
+    57,
+    59,
+    64,
+    72,
+    77,
+    80,
+    85,
+    89,
+    91
+   ],
+   "wkts": [
+    1,
+    2,
+    3,
+    5,
+    12,
+    13,
+    16,
+    18,
+    19,
+    19
+   ]
+  },
+  {
+   "team": "New Zealand",
+   "runs": [
+    1,
+    6,
+    22,
+    29,
+    45,
+    53,
+    61,
+    66,
+    76,
+    90,
+    92
+   ],
+   "wkts": [
+    6
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "team": "Pakistan",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 14,
+     "wkts": 4,
+     "balls": 36,
+     "rpo": 2.33
+    },
+    {
+     "phase": "middle",
+     "runs": 63,
+     "wkts": 2,
+     "balls": 54,
+     "rpo": 7.0
+    },
+    {
+     "phase": "death",
+     "runs": 14,
+     "wkts": 4,
+     "balls": 22,
+     "rpo": 3.82
+    }
+   ]
+  },
+  {
+   "team": "New Zealand",
+   "rows": [
+    {
+     "phase": "powerplay",
+     "runs": 53,
+     "wkts": 1,
+     "balls": 36,
+     "rpo": 8.83
+    },
+    {
+     "phase": "middle",
+     "runs": 39,
+     "wkts": 0,
+     "balls": 25,
+     "rpo": 9.36
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "win": {
+  "line": [
+   49.7,
+   49.6,
+   49.5,
+   49.3,
+   49.1,
+   48.8,
+   46.5,
+   45.5,
+   42.1,
+   40.9,
+   39.8,
+   38.8,
+   38.3,
+   37.3,
+   30.9,
+   30.4,
+   29.5,
+   28.7,
+   28.3,
+   28.1,
+   27.4,
+   26.8,
+   27.3,
+   25.7,
+   24.1,
+   22.0,
+   22.7,
+   21.2,
+   13.2,
+   12.2,
+   11.0,
+   12.1,
+   14.3,
+   13.4,
+   12.6,
+   12.4,
+   14.2,
+   13.4,
+   11.8,
+   9.0,
+   7.7,
+   6.1,
+   4.1,
+   3.5,
+   4.0,
+   5.8,
+   7.5,
+   5.6,
+   3.7,
+   2.0,
+   1.1,
+   1.1,
+   1.0,
+   3.9,
+   3.9,
+   3.0,
+   3.4,
+   4.5,
+   3.5,
+   3.1,
+   5.2,
+   4.8,
+   13.9,
+   14.5,
+   13.0,
+   12.7,
+   12.0,
+   19.8,
+   28.5,
+   28.5,
+   27.4,
+   26.0,
+   24.1,
+   24.1,
+   24.1,
+   24.3,
+   21.9,
+   19.6,
+   22.6,
+   26.2,
+   26.8,
+   25.8,
+   25.4,
+   24.4,
+   22.6,
+   20.7,
+   24.8,
+   25.1,
+   25.6,
+   25.2,
+   24.4,
+   24.9,
+   26.1,
+   26.8,
+   27.0,
+   27.3,
+   15.3,
+   14.3,
+   13.6,
+   13.2,
+   15.7,
+   18.7,
+   18.2,
+   16.6,
+   18.8,
+   17.1,
+   10.5,
+   9.4,
+   7.8,
+   6.7,
+   4.2,
+   3.6,
+   5.4,
+   5.7,
+   7.8,
+   6.4,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.1,
+   0.2,
+   0.4,
+   0.6,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "inn2": 116,
+  "turning": {
+   "innings": 1,
+   "ball": "15.3",
+   "batter": "Abdul Samad",
+   "bowler": "IS Sodhi",
+   "battingTeam": "Pakistan",
+   "runs": 0,
+   "wicket": true,
+   "how": "caught",
+   "before": 27.3,
+   "after": 15.3,
+   "swing": -12.1
+  },
+  "swingers": [
+   {
+    "name": "Kyle Jamieson",
+    "team": "New Zealand",
+    "wins": 0.25
+   },
+   {
+    "name": "Jacob Duffy",
+    "team": "New Zealand",
+    "wins": 0.14
+   },
+   {
+    "name": "ZGF Foulkes",
+    "team": "New Zealand",
+    "wins": 0.14
+   }
+  ],
+  "lookup": "men's full-member T20Is"
+ },
+ "_display": true
+}
