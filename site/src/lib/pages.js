@@ -32,8 +32,8 @@ export const PAGES = [
   { path: "/analysis/captains-call", title: "Captain's Call", group: "analysis", parent: "/analysis", blurb: "Before every over, the bowler the data favoured v the captain's choice." },
   { path: "/analysis/storylines", title: "Stat Storylines", group: "analysis", parent: "/analysis", blurb: "On-air stories for the BBL, the WPL and India's home season, each with a graphic." },
   { path: "/graphics", title: "Graphics package", group: "graphics", blurb: "On-air templates filled with real data, each in a 16:9 frame." },
-  { path: "/about", title: "About", group: "about", blurb: "Former Baroda U-14 cricketer turned broadcast data analyst." },
-  { path: "/contact", title: "Contact", nav: false, blurb: "Get in touch." },
+  { path: "/about", title: "About", group: "about", blurb: "Cricket analyst, former Baroda U-14 cricketer: what I do and what I can deliver this week." },
+  { path: "/contact", title: "Contact", nav: false, blurb: "Tell me the fixture and I'll send a sample notes pack within 24 hours." },
 ];
 
 // Old URLs -> new (client-side redirects keep shared links working). Query strings are kept.

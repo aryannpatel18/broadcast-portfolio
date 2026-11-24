@@ -1,3 +1,4 @@
+import ContactCta from "../components/ContactCta.jsx";
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import { useCrumb } from "../components/Crumbs.jsx";
@@ -249,6 +250,7 @@ export default function Pack() {
           ]} rows={p.players[t]} />
         </Section>
       ))}
+      <ContactCta className="mt-12" />
     </article>
   );
 }
