@@ -166,6 +166,15 @@ def main():
     old = json.loads(idx.read_text(encoding="utf-8")) if idx.exists() else []
     keep = {x["slug"]: x for x in old}
     keep.update({x["slug"]: x for x in built})
+    # Past fixtures leave Upcoming: linked to the result once the match is in the data, else "awaiting" (packs/fixture_state.py).
+    from packs.fixture_state import state
+    byslug = {r.slug: r for r in f.itertuples()}
+    for x in keep.values():
+        r = byslug.get(x["slug"])
+        end = r.end_date if r is not None and isinstance(r.end_date, str) else None
+        x["endDate"] = end
+        x.setdefault("competition", r.competition if r is not None else "")
+        x["state"], x["resultId"] = state(x["competition"], x["date"], end, *x["teams"].split(" v ", 1))
     idx.write_text(json.dumps(sorted(keep.values(), key=lambda x: x["date"], reverse=True), indent=1), encoding="utf-8")
     print(f"packs built: {len(built)}")
 

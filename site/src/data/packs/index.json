@@ -9,7 +9,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-02-13-durban-s-super-giants-v-joburg-super-kings-match-28",
@@ -21,7 +24,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-02-13-sunrisers-eastern-cape-v-paarl-royals-match-29",
@@ -33,7 +39,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-02-12-pretoria-capitals-v-mi-cape-town-match-27",
@@ -45,7 +54,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-02-11-paarl-royals-v-durban-s-super-giants-match-26",
@@ -57,7 +69,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-02-11-india-v-australia-3rd-test",
@@ -69,7 +84,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "test_m",
-  "why": []
+  "why": [],
+  "endDate": "2027-02-15",
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-02-10-joburg-super-kings-v-mi-cape-town-match-25",
@@ -81,7 +99,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-02-09-sunrisers-eastern-cape-v-durban-s-super-giants-match-24",
@@ -93,7 +114,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-02-07-joburg-super-kings-v-pretoria-capitals-match-23",
@@ -105,7 +129,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-02-06-durban-s-super-giants-v-mi-cape-town-match-21",
@@ -117,7 +144,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-02-06-paarl-royals-v-sunrisers-eastern-cape-match-22",
@@ -129,7 +159,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-02-05-pretoria-capitals-v-joburg-super-kings-match-20",
@@ -141,7 +174,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-02-05-sri-lanka-v-england-3rd-t20i",
@@ -155,7 +191,10 @@
   "competition": "t20i_w",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-02-04-mi-cape-town-v-sunrisers-eastern-cape-match-19",
@@ -167,7 +206,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-02-03-joburg-super-kings-v-paarl-royals-match-18",
@@ -179,7 +221,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-02-03-sri-lanka-v-england-2nd-t20i",
@@ -193,7 +238,10 @@
   "competition": "t20i_w",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-02-03-delhi-capitals-v-up-warriorz-match-20",
@@ -205,7 +253,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "wpl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-02-02-mi-cape-town-v-durban-s-super-giants-match-17",
@@ -217,7 +268,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-02-02-royal-challengers-bengaluru-v-gujarat-giants-match-19",
@@ -229,7 +283,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "wpl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-02-01-sri-lanka-v-england-1st-t20i",
@@ -243,7 +300,10 @@
   "competition": "t20i_w",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-02-01-mumbai-indians-v-delhi-capitals-match-18",
@@ -255,7 +315,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "wpl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-31-pretoria-capitals-v-paarl-royals-match-16",
@@ -267,7 +330,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-31-up-warriorz-v-royal-challengers-bengaluru-match-17",
@@ -279,7 +345,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "wpl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-30-sunrisers-eastern-cape-v-mi-cape-town-match-14",
@@ -291,7 +360,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-30-joburg-super-kings-v-durban-s-super-giants-match-15",
@@ -303,7 +375,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-30-mumbai-indians-v-gujarat-giants-match-16",
@@ -315,7 +390,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "wpl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-29-paarl-royals-v-pretoria-capitals-match-13",
@@ -327,7 +405,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-29-india-v-australia-2nd-test",
@@ -339,7 +420,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "test_m",
-  "why": []
+  "why": [],
+  "endDate": "2027-02-02",
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-29-royal-challengers-bengaluru-v-delhi-capitals-match-15",
@@ -351,7 +435,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "wpl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-28-sunrisers-eastern-cape-v-joburg-super-kings-match-12",
@@ -363,7 +450,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-28-mumbai-indians-v-up-warriorz-match-14",
@@ -375,7 +465,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "wpl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-27-durban-s-super-giants-v-paarl-royals-match-11",
@@ -387,7 +480,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-27-delhi-capitals-v-gujarat-giants-match-13",
@@ -399,7 +495,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "wpl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-26-pretoria-capitals-v-sunrisers-eastern-cape-match-10",
@@ -411,7 +510,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-26-mumbai-indians-v-royal-challengers-bengaluru-match-12",
@@ -423,7 +525,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "wpl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-24-paarl-royals-v-mi-cape-town-match-9",
@@ -435,7 +540,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-24-up-warriorz-v-gujarat-giants-match-11",
@@ -447,7 +555,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "wpl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-23-durban-s-super-giants-v-pretoria-capitals-match-7",
@@ -459,7 +570,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-23-joburg-super-kings-v-sunrisers-eastern-cape-match-8",
@@ -471,7 +585,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-23-delhi-capitals-v-mumbai-indians-match-10",
@@ -483,7 +600,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "wpl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-22-mi-cape-town-v-paarl-royals-match-6",
@@ -495,7 +615,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-22-gujarat-giants-v-royal-challengers-bengaluru-match-9",
@@ -507,7 +630,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "wpl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-21-durban-s-super-giants-v-sunrisers-eastern-cape-match-5",
@@ -519,7 +645,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-21-india-v-australia-1st-test",
@@ -531,7 +660,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "test_m",
-  "why": []
+  "why": [],
+  "endDate": "2027-01-25",
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-21-up-warriorz-v-delhi-capitals-match-8",
@@ -543,7 +675,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "wpl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-20-mi-cape-town-v-joburg-super-kings-match-4",
@@ -555,7 +690,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-20-gujarat-giants-v-mumbai-indians-match-7",
@@ -567,7 +705,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "wpl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-19-pretoria-capitals-v-durban-s-super-giants-match-3",
@@ -579,7 +720,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-19-royal-challengers-bengaluru-v-up-warriorz-match-6",
@@ -591,7 +735,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "wpl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-18-paarl-royals-v-joburg-super-kings-match-2",
@@ -603,7 +750,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-18-gujarat-giants-v-delhi-capitals-match-5",
@@ -615,7 +765,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "wpl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-17-hobart-hurricanes-v-sydney-sixers-match-39",
@@ -629,7 +782,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-17-brisbane-heat-v-sydney-thunder-match-40",
@@ -643,7 +799,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-17-sunrisers-eastern-cape-v-pretoria-capitals-match-1",
@@ -655,7 +814,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "sa20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-17-up-warriorz-v-mumbai-indians-match-4",
@@ -667,7 +829,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "wpl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-16-adelaide-strikers-v-perth-scorchers-match-37",
@@ -681,7 +846,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-16-melbourne-renegades-v-melbourne-stars-match-38",
@@ -695,7 +863,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-16-delhi-capitals-v-royal-challengers-bengaluru-match-3",
@@ -707,7 +878,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "wpl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-15-sydney-sixers-v-sydney-thunder-match-36",
@@ -721,7 +895,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-15-south-africa-v-england-3rd-odi",
@@ -735,7 +912,10 @@
   "competition": "odi_m",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-15-gujarat-giants-v-up-warriorz-match-2",
@@ -747,7 +927,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "wpl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-14-melbourne-stars-v-hobart-hurricanes-match-35",
@@ -761,7 +944,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-14-royal-challengers-bengaluru-v-mumbai-indians-match-1",
@@ -773,7 +959,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "wpl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-13-perth-scorchers-v-melbourne-renegades-match-34",
@@ -787,7 +976,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-13-south-africa-v-england-2nd-odi",
@@ -801,7 +993,10 @@
   "competition": "odi_m",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-12-adelaide-strikers-v-hobart-hurricanes-match-33",
@@ -815,7 +1010,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-11-sydney-thunder-v-melbourne-stars-match-32",
@@ -829,7 +1027,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-10-sydney-sixers-v-perth-scorchers-match-30",
@@ -843,7 +1044,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-10-melbourne-renegades-v-brisbane-heat-match-31",
@@ -857,7 +1061,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-10-south-africa-v-england-1st-odi",
@@ -871,7 +1078,10 @@
   "competition": "odi_m",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-09-hobart-hurricanes-v-adelaide-strikers-match-29",
@@ -885,7 +1095,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-09-india-v-zimbabwe-3rd-odi",
@@ -897,7 +1110,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "odi_m",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-08-brisbane-heat-v-perth-scorchers-match-28",
@@ -911,7 +1127,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-07-melbourne-stars-v-sydney-sixers-match-27",
@@ -925,7 +1144,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-06-adelaide-strikers-v-melbourne-renegades-match-26",
@@ -939,7 +1161,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-06-india-v-zimbabwe-2nd-odi",
@@ -951,7 +1176,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "odi_m",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-05-hobart-hurricanes-v-sydney-thunder-match-25",
@@ -965,7 +1193,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-04-melbourne-stars-v-melbourne-renegades-match-23",
@@ -979,7 +1210,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-04-perth-scorchers-v-brisbane-heat-match-24",
@@ -993,7 +1227,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-04-australia-v-new-zealand-4th-test",
@@ -1005,7 +1242,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "test_m",
-  "why": []
+  "why": [],
+  "endDate": "2027-01-08",
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-03-sydney-sixers-v-adelaide-strikers-match-22",
@@ -1019,7 +1259,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-03-india-v-zimbabwe-1st-odi",
@@ -1031,7 +1274,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "odi_m",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-03-south-africa-v-england-3rd-test",
@@ -1045,7 +1291,10 @@
   "competition": "test_m",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": "2027-01-07",
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-02-sydney-thunder-v-perth-scorchers-match-21",
@@ -1059,7 +1308,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-01-melbourne-renegades-v-sydney-sixers-match-19",
@@ -1073,7 +1325,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2027-01-01-brisbane-heat-v-hobart-hurricanes-match-20",
@@ -1087,7 +1342,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-31-adelaide-strikers-v-melbourne-stars-match-18",
@@ -1101,7 +1359,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-30-perth-scorchers-v-sydney-thunder-match-17",
@@ -1115,7 +1376,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-30-south-africa-v-india-3rd-t20i",
@@ -1129,7 +1393,10 @@
   "competition": "t20i_w",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-29-hobart-hurricanes-v-melbourne-stars-match-16",
@@ -1143,7 +1410,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-29-south-africa-v-india-2nd-t20i",
@@ -1157,7 +1427,10 @@
   "competition": "t20i_w",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-28-brisbane-heat-v-adelaide-strikers-match-15",
@@ -1171,7 +1444,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-27-sydney-thunder-v-melbourne-renegades-match-14",
@@ -1185,7 +1461,10 @@
   "competition": "bbl",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-27-india-v-sri-lanka-3rd-t20i",
@@ -1197,7 +1476,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "t20i_m",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-26-sydney-sixers-v-brisbane-heat-match-12",
@@ -1209,7 +1491,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "bbl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-26-perth-scorchers-v-melbourne-stars-match-13",
@@ -1221,7 +1506,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "bbl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-26-south-africa-v-india-1st-t20i",
@@ -1235,7 +1523,10 @@
   "competition": "t20i_w",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-26-australia-v-new-zealand-3rd-test",
@@ -1247,7 +1538,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "test_m",
-  "why": []
+  "why": [],
+  "endDate": "2026-12-30",
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-26-south-africa-v-england-2nd-test",
@@ -1261,7 +1555,10 @@
   "competition": "test_m",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": "2026-12-30",
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-24-melbourne-renegades-v-hobart-hurricanes-match-11",
@@ -1273,7 +1570,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "bbl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-24-india-v-sri-lanka-2nd-t20i",
@@ -1285,7 +1585,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "t20i_m",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-23-adelaide-strikers-v-sydney-thunder-match-10",
@@ -1297,7 +1600,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "bbl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-23-new-zealand-v-bangladesh-3rd-odi",
@@ -1311,7 +1617,10 @@
   "competition": "odi_w",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-22-sydney-sixers-v-melbourne-renegades-match-9",
@@ -1323,7 +1632,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "bbl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-22-south-africa-v-india-3rd-odi",
@@ -1337,7 +1649,10 @@
   "competition": "odi_w",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-22-india-v-sri-lanka-1st-t20i",
@@ -1349,7 +1664,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "t20i_m",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-21-melbourne-stars-v-brisbane-heat-match-8",
@@ -1361,7 +1679,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "bbl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-21-new-zealand-v-bangladesh-2nd-odi",
@@ -1375,7 +1696,10 @@
   "competition": "odi_w",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-20-perth-scorchers-v-hobart-hurricanes-match-7",
@@ -1387,7 +1711,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "bbl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-20-sri-lanka-v-australia-3rd-odi",
@@ -1401,7 +1728,10 @@
   "competition": "odi_w",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-19-sydney-thunder-v-sydney-sixers-match-6",
@@ -1413,7 +1743,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "bbl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-19-india-v-sri-lanka-3rd-odi",
@@ -1425,7 +1758,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "odi_m",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-19-south-africa-v-india-2nd-odi",
@@ -1439,7 +1775,10 @@
   "competition": "odi_w",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-18-melbourne-stars-v-adelaide-strikers-match-5",
@@ -1451,7 +1790,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "bbl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-18-sri-lanka-v-australia-2nd-odi",
@@ -1465,7 +1807,10 @@
   "competition": "odi_w",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-18-new-zealand-v-bangladesh-1st-odi",
@@ -1479,7 +1824,10 @@
   "competition": "odi_w",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-17-hobart-hurricanes-v-brisbane-heat-match-4",
@@ -1491,7 +1839,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "bbl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-17-australia-v-new-zealand-2nd-test",
@@ -1503,7 +1854,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "test_m",
-  "why": []
+  "why": [],
+  "endDate": "2026-12-21",
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-17-south-africa-v-england-1st-test",
@@ -1517,7 +1871,10 @@
   "competition": "test_m",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": "2026-12-21",
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-16-sydney-thunder-v-adelaide-strikers-match-3",
@@ -1529,7 +1886,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "bbl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-16-india-v-sri-lanka-2nd-odi",
@@ -1541,7 +1901,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "odi_m",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-16-south-africa-v-india-1st-odi",
@@ -1555,7 +1918,10 @@
   "competition": "odi_w",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-15-brisbane-heat-v-sydney-sixers-match-2",
@@ -1567,7 +1933,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "bbl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-15-sri-lanka-v-australia-1st-odi",
@@ -1581,7 +1950,10 @@
   "competition": "odi_w",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-15-new-zealand-v-bangladesh-3rd-t20i",
@@ -1595,7 +1967,10 @@
   "competition": "t20i_w",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-14-abu-dhabi-knight-riders-v-dubai-capitals-match-30",
@@ -1607,7 +1982,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-13-india-v-sri-lanka-1st-odi",
@@ -1619,7 +1997,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "odi_m",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-13-mi-emirates-v-dubai-capitals-match-28",
@@ -1631,7 +2012,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-13-gulf-giants-v-desert-vipers-match-29",
@@ -1643,7 +2027,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-13-south-africa-v-bangladesh-3rd-t20i",
@@ -1657,7 +2044,10 @@
   "competition": "t20i_m",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-12-melbourne-renegades-v-perth-scorchers-match-1",
@@ -1669,7 +2059,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "bbl",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-12-desert-vipers-v-abu-dhabi-knight-riders-match-27",
@@ -1681,7 +2074,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-12-south-africa-v-bangladesh-2nd-t20i",
@@ -1695,7 +2091,10 @@
   "competition": "t20i_m",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-12-new-zealand-v-bangladesh-2nd-t20i",
@@ -1709,7 +2108,10 @@
   "competition": "t20i_w",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-11-sharjah-warriorz-v-mi-emirates-match-26",
@@ -1721,7 +2123,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-10-dubai-capitals-v-gulf-giants-match-25",
@@ -1733,7 +2138,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-10-south-africa-v-bangladesh-1st-t20i",
@@ -1747,7 +2155,10 @@
   "competition": "t20i_m",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-10-new-zealand-v-bangladesh-1st-t20i",
@@ -1761,7 +2172,10 @@
   "competition": "t20i_w",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-09-sharjah-warriorz-v-abu-dhabi-knight-riders-match-24",
@@ -1773,7 +2187,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-09-australia-v-new-zealand-1st-test",
@@ -1785,7 +2202,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "test_m",
-  "why": []
+  "why": [],
+  "endDate": "2026-12-13",
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-09-south-africa-v-india-only-test",
@@ -1799,7 +2219,10 @@
   "competition": "test_w",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": "2026-12-12",
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-08-dubai-capitals-v-sharjah-warriorz-match-23",
@@ -1811,7 +2234,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-07-mi-emirates-v-gulf-giants-match-22",
@@ -1823,7 +2249,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-07-south-africa-v-bangladesh-3rd-odi",
@@ -1837,7 +2266,10 @@
   "competition": "odi_m",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-06-mi-emirates-v-sharjah-warriorz-match-20",
@@ -1849,7 +2281,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-06-desert-vipers-v-dubai-capitals-match-21",
@@ -1861,7 +2296,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-05-abu-dhabi-knight-riders-v-gulf-giants-match-19",
@@ -1873,7 +2311,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-04-desert-vipers-v-sharjah-warriorz-match-18",
@@ -1885,7 +2326,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-04-south-africa-v-bangladesh-2nd-odi",
@@ -1899,7 +2343,10 @@
   "competition": "odi_m",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-03-gulf-giants-v-abu-dhabi-knight-riders-match-17",
@@ -1911,7 +2358,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-02-abu-dhabi-knight-riders-v-desert-vipers-match-15",
@@ -1923,7 +2373,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-02-dubai-capitals-v-mi-emirates-match-16",
@@ -1935,7 +2388,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-02-australia-v-england-5th-t20i",
@@ -1947,7 +2403,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "t20i_m",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-01-gulf-giants-v-sharjah-warriorz-match-14",
@@ -1959,7 +2418,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-12-01-south-africa-v-bangladesh-1st-odi",
@@ -1973,7 +2435,10 @@
   "competition": "odi_m",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-11-30-mi-emirates-v-abu-dhabi-knight-riders-match-13",
@@ -1985,7 +2450,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-11-29-abu-dhabi-knight-riders-v-sharjah-warriorz-match-11",
@@ -1997,7 +2465,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-11-29-desert-vipers-v-gulf-giants-match-12",
@@ -2009,7 +2480,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-11-29-australia-v-england-4th-t20i",
@@ -2021,7 +2495,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "t20i_m",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-11-28-mi-emirates-v-desert-vipers-match-9",
@@ -2033,7 +2510,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-11-28-gulf-giants-v-dubai-capitals-match-10",
@@ -2045,7 +2525,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-11-27-sharjah-warriorz-v-dubai-capitals-match-8",
@@ -2057,7 +2540,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-11-27-australia-v-england-3rd-t20i",
@@ -2069,7 +2555,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "t20i_m",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-11-27-new-zealand-v-india-2nd-test",
@@ -2083,7 +2572,10 @@
   "competition": "test_m",
   "why": [
    "fixture not official"
-  ]
+  ],
+  "endDate": "2026-12-01",
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-11-26-abu-dhabi-knight-riders-v-mi-emirates-match-7",
@@ -2095,7 +2587,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-11-25-dubai-capitals-v-desert-vipers-match-6",
@@ -2107,7 +2602,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-11-24-gulf-giants-v-mi-emirates-match-5",
@@ -2119,7 +2617,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "ilt20",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-11-24-australia-v-england-2nd-t20i",
@@ -2131,7 +2632,10 @@
   "published": true,
   "badge": "auto-checked",
   "competition": "t20i_m",
-  "why": []
+  "why": [],
+  "endDate": null,
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-11-23-sharjah-warriorz-v-desert-vipers-match-4",
@@ -2140,7 +2644,11 @@
   "teams": "Sharjah Warriorz v Desert Vipers",
   "match": "Match 4",
   "status": "official",
-  "published": false
+  "published": false,
+  "endDate": null,
+  "competition": "ilt20",
+  "state": "awaiting",
+  "resultId": null
  },
  {
   "slug": "2026-11-23-south-africa-v-bangladesh-2nd-test",
@@ -2149,7 +2657,11 @@
   "teams": "South Africa v Bangladesh",
   "match": "2nd Test",
   "status": "provisional",
-  "published": false
+  "published": false,
+  "endDate": "2026-11-27",
+  "competition": "test_m",
+  "state": "upcoming",
+  "resultId": null
  },
  {
   "slug": "2026-11-22-sharjah-warriorz-v-gulf-giants-match-2",
@@ -2158,7 +2670,11 @@
   "teams": "Sharjah Warriorz v Gulf Giants",
   "match": "Match 2",
   "status": "official",
-  "published": false
+  "published": false,
+  "endDate": null,
+  "competition": "ilt20",
+  "state": "awaiting",
+  "resultId": null
  },
  {
   "slug": "2026-11-22-dubai-capitals-v-abu-dhabi-knight-riders-match-3",
@@ -2167,7 +2683,11 @@
   "teams": "Dubai Capitals v Abu Dhabi Knight Riders",
   "match": "Match 3",
   "status": "official",
-  "published": false
+  "published": false,
+  "endDate": null,
+  "competition": "ilt20",
+  "state": "awaiting",
+  "resultId": null
  },
  {
   "slug": "2026-11-21-desert-vipers-v-mi-emirates-match-1",
@@ -2176,7 +2696,11 @@
   "teams": "Desert Vipers v MI Emirates",
   "match": "Match 1",
   "status": "official",
-  "published": false
+  "published": false,
+  "endDate": null,
+  "competition": "ilt20",
+  "state": "awaiting",
+  "resultId": null
  },
  {
   "slug": "2026-11-21-australia-v-england-1st-t20i",
@@ -2185,6 +2709,10 @@
   "teams": "Australia v England",
   "match": "1st T20I",
   "status": "official",
-  "published": false
+  "published": false,
+  "endDate": null,
+  "competition": "t20i_m",
+  "state": "awaiting",
+  "resultId": null
  }
 ]

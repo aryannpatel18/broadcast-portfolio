@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import Stage from "./Stage.jsx";
-import { fmtDate } from "../lib/format.js";
+import { fixtureState, fmtDate } from "../lib/format.js";
 
 export const SECTIONS = [["overview", "Overview"], ["teams", "Teams"], ["players", "Players"], ["venues", "Venues"], ["fixtures", "Fixtures"], ["stats", "Stats"], ["method", "Method"]];
 export const sgn = (v, d = 2) => (v == null ? "–" : `${v > 0 ? "+" : v < 0 ? "−" : ""}${Math.abs(v).toFixed(d)}`);
@@ -229,6 +229,7 @@ export function VenueCard({ v, tag, extra }) {
 
 export function Fixtures({ rows, colours, show = 10 }) {
   const [all, setAll] = useState(false);
+  rows = rows.filter((f) => fixtureState(f) === "upcoming");
   const list = all ? rows : rows.slice(0, show);
   return (
     <>
