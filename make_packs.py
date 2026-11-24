@@ -173,6 +173,9 @@ def main():
         r = byslug.get(x["slug"])
         end = r.end_date if r is not None and isinstance(r.end_date, str) else None
         x["endDate"] = end
+        if r is not None:  # ground: short display name + full name (shown behind (i))
+            from packs.display import short_ground
+            x["venue"], x["venueFull"], x["city"] = short_ground(r.venue), r.venue, r.city
         x.setdefault("competition", r.competition if r is not None else "")
         x["state"], x["resultId"] = state(x["competition"], x["date"], end, *x["teams"].split(" v ", 1))
     idx.write_text(json.dumps(sorted(keep.values(), key=lambda x: x["date"], reverse=True), indent=1), encoding="utf-8")

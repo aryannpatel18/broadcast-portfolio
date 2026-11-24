@@ -5,7 +5,7 @@ import sample from "../data/sampleMatch.json";
 import graphics from "../data/graphics.json";
 import home from "../data/home.json";
 import { fmtDate } from "../lib/format.js";
-import { Fact, InfoButton, InfoPanel, Legend, useInfo } from "../components/Dot.jsx";
+import { Fact, InfoButton, InfoPanel, Legend, Note, useInfo } from "../components/Dot.jsx";
 import { headlineOf } from "../lib/facts.js";
 
 const pack = home.lead.pack; // only the parts Home shows (scripts/export_home.py); packs load per page
@@ -103,7 +103,7 @@ export default function Home() {
     <div className="mx-auto max-w-[1200px] px-4 grid grid-cols-12 gap-x-4 md:gap-x-8 gap-y-12 md:gap-y-16 mt-8 md:mt-12">
       {/* Lead: the next published pack with a fully checked ("clear") fact */}
       <section className="col-span-12 lg:col-span-7 anim-rise">
-        <div className="display text-sm text-live">{home.lead.is_next ? "Next up" : "Coming up"} · {t1} v {t2}, {fx.match_no} · {fmtDate(fx.date)} · {fx.city}</div>
+        <div className="display text-sm text-live">{home.lead.is_next ? "Next up" : "Coming up"} · {t1} v {t2}, {fx.match_no} · {fx.venue} · {fmtDate(fx.date)}{fx.venue_full && fx.venue_full !== fx.venue ? <Note label="Full ground name">{fx.venue_full}, {fx.city}.</Note> : null}</div>
         <h1 className="head text-[2.4rem] md:text-[4rem] mt-3">{headline}</h1>
         <Fact f={best} className="mt-4 max-w-[65ch]" textClass="text-lg leading-relaxed" />
         <Legend className="mt-3" />

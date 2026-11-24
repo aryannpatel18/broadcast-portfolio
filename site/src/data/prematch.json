@@ -10,6 +10,7 @@
     "match": "1st ODI",
     "series": "Sri Lanka tour of India",
     "venue": "ACA-VDCA Stadium, Visakhapatnam",
+    "venueFull": "ACA-VDCA Stadium, Visakhapatnam",
     "badge": "auto-checked",
     "fact": {
      "text": "Virat Kohli averages 108.67 at ACA-VDCA Stadium, Visakhapatnam (8 innings), against 58.54 in all ODIs in the data since 2008 (302 innings).",
@@ -30,6 +31,7 @@
     "match": "Match 1",
     "series": "BBL|16",
     "venue": "Chepauk, Chennai",
+    "venueFull": "Chepauk, Chennai",
     "badge": "auto-checked",
     "fact": {
      "text": "Perth Scorchers have won their last 5 matches in the BBL (data since 2011).",
@@ -50,6 +52,7 @@
     "match": "Match 1",
     "series": "TATA WPL 2027",
     "venue": "Kotambi Stadium, Vadodara",
+    "venueFull": "Kotambi Stadium, Vadodara",
     "badge": "auto-checked",
     "fact": {
      "text": "Shabnim Ismail has bowled 219 balls in a row without conceding a six in the WPL (data since 2023).",
@@ -69,7 +72,8 @@
     "teams": "Australia v England",
     "match": "2nd T20I",
     "series": "England tour of Australia",
-    "venue": "Carrara Oval, Gold Coast, Gold Coast",
+    "venue": "Carrara Oval, Gold Coast",
+    "venueFull": "Carrara Oval, Gold Coast",
     "badge": "auto-checked",
     "fact": {
      "text": "Matt Renshaw has faced 64 balls of spin in a row without being out to it, scoring 101 in T20Is (data since 2005).",

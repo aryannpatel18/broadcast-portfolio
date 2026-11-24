@@ -5,7 +5,7 @@ import { fmtDate } from "../lib/format.js";
 import { Caveat, Legend } from "../components/Dot.jsx";
 
 const { meta, overs } = live;
-const W = 640, H = 300, PAD = { l: 40, r: 12, t: 12, b: 28 };
+const W = 640, H = 330, PAD = { l: 48, r: 12, t: 30, b: 50 };
 
 function useKeys(setI, n) {
   useEffect(() => {
@@ -42,8 +42,10 @@ function Worm({ upto }) {
           </g>
         ))}
         {[0, 5, 10, 15, 20].map((v) => (
-          <text key={v} x={x(v)} y={H - 8} textAnchor="middle" fontSize="16" fill="var(--steel)">{v}</text>
+          <text key={v} x={x(v)} y={H - PAD.b + 22} textAnchor="middle" fontSize="16" fill="var(--steel)">{v}</text>
         ))}
+        <text x={W - PAD.r} y={H - 4} textAnchor="end" fontSize="15" fill="var(--steel)">Overs</text>
+        <text x={PAD.l - 6} y={PAD.t - 6} textAnchor="end" fontSize="15" fill="var(--steel)">Runs</text>
         {target && cur.innings === 2 && (
           <g>
             <line x1={PAD.l} x2={W - PAD.r} y1={y(target)} y2={y(target)} stroke="var(--live)" strokeDasharray="2 4" />
@@ -70,7 +72,7 @@ function Worm({ upto }) {
 function ChaseLine({ upto }) {
   const pts = overs.slice(0, upto + 1).filter((o) => o.innings === 2 && o.chase && o.chase.pct != null);
   if (!pts.length) return <p className="text-steel text-sm">Shown during the chase.</p>;
-  const h = 140, x = (ov) => 58 + (ov / 20) * (W - 70), y = (p) => h - 20 - (p / 100) * (h - 30);
+  const h = 170, x = (ov) => 58 + (ov / 20) * (W - 70), y = (p) => h - 44 - (p / 100) * (h - 58);
   return (
     <svg viewBox={`0 0 ${W} ${h}`} className="w-full h-auto" role="img"
       aria-label={`Chase look-up: teams in this spot have won ${pts.at(-1).chase.pct}% of similar chases`}>
@@ -80,6 +82,9 @@ function ChaseLine({ upto }) {
           <text x={52} y={y(v) + 5} textAnchor="end" fontSize="16" fill="var(--steel)">{v}%</text>
         </g>
       ))}
+      {[0, 5, 10, 15, 20].map((v) => <text key={v} x={x(v)} y={h - 22} textAnchor="middle" fontSize="16" fill="var(--steel)">{v}</text>)}
+      <text x={W - 12} y={h - 2} textAnchor="end" fontSize="15" fill="var(--steel)">Overs, 2nd innings</text>
+      <text x={52} y={y(100) - 8} textAnchor="end" fontSize="15" fill="var(--steel)">Won</text>
       <path d={pts.map((o, i) => `${i ? "L" : "M"}${x(o.over)},${y(o.chase.pct)}`).join(" ")} fill="none" stroke="var(--live)" strokeWidth="3" />
       {pts.map((o) => <circle key={o.over} cx={x(o.over)} cy={y(o.chase.pct)} r="3" fill="var(--live)" />)}
     </svg>

@@ -134,6 +134,12 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   max 3 cards a row; body text max 65ch. CAREER-PERIOD RULE (Aryan): fact text keeps a short grey "since <year>" right after
   the scope (`lib/facts.js splitFact`), innings counts etc. behind (i). Short headlines (~8 words) from the fact text by kind
   (`headlineOf`), full sentence underneath, wherever a fact is a headline. Template: label, headline, one sentence, content.
+- **Polish (24 Nov 2026):** Upcoming by tournament (tabs in `?for=`, only tabs with fixtures; "All" = next fixture per
+  tournament, then series cards) via `components/Series.jsx` (also every hub's Fixtures; provisional rows marked).
+  Packs index carries `venue` (short) + `venueFull`; pack heading = "T1 v T2, match" + "short ground · dates" (full name
+  behind (i), printed). `fmtDate` uses non-breaking spaces (dates never wrap); `fmtRange`. Match charts have labelled axes;
+  win-line over ticks come from the export (`win.ticks`, every delivery counted). Match pages link "What the notes said
+  before the match" when a published pack's fixture became that match (`pack` in the match JSON).
 - **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
   Graphics package, Storylines, WPL, About/Contact.
 

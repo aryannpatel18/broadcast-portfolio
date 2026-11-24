@@ -11,6 +11,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "Newlands, Cape Town",
+  "venueFull": "Newlands",
+  "city": "Cape Town",
   "state": "upcoming",
   "resultId": null
  },
@@ -26,6 +29,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "Kingsmead, Durban",
+  "venueFull": "Kingsmead",
+  "city": "Durban",
   "state": "upcoming",
   "resultId": null
  },
@@ -41,6 +47,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "St George's Park, Gqeberha",
+  "venueFull": "St George's Park",
+  "city": "Gqeberha",
   "state": "upcoming",
   "resultId": null
  },
@@ -56,6 +65,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "SuperSport Park, Centurion",
+  "venueFull": "SuperSport Park",
+  "city": "Centurion",
   "state": "upcoming",
   "resultId": null
  },
@@ -71,6 +83,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "Boland Park, Paarl",
+  "venueFull": "Boland Park",
+  "city": "Paarl",
   "state": "upcoming",
   "resultId": null
  },
@@ -86,6 +101,9 @@
   "competition": "test_m",
   "why": [],
   "endDate": "2027-02-15",
+  "venue": "Barsapara Stadium, Guwahati",
+  "venueFull": "Barsapara Cricket Stadium",
+  "city": "Guwahati",
   "state": "upcoming",
   "resultId": null
  },
@@ -101,6 +119,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "Wanderers, Johannesburg",
+  "venueFull": "New Wanderers Stadium",
+  "city": "Johannesburg",
   "state": "upcoming",
   "resultId": null
  },
@@ -116,6 +137,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "St George's Park, Gqeberha",
+  "venueFull": "St George's Park",
+  "city": "Gqeberha",
   "state": "upcoming",
   "resultId": null
  },
@@ -131,6 +155,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "Wanderers, Johannesburg",
+  "venueFull": "New Wanderers Stadium",
+  "city": "Johannesburg",
   "state": "upcoming",
   "resultId": null
  },
@@ -146,6 +173,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "Kingsmead, Durban",
+  "venueFull": "Kingsmead",
+  "city": "Durban",
   "state": "upcoming",
   "resultId": null
  },
@@ -161,6 +191,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "Boland Park, Paarl",
+  "venueFull": "Boland Park",
+  "city": "Paarl",
   "state": "upcoming",
   "resultId": null
  },
@@ -176,6 +209,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "SuperSport Park, Centurion",
+  "venueFull": "SuperSport Park",
+  "city": "Centurion",
   "state": "upcoming",
   "resultId": null
  },
@@ -193,6 +229,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Pallekele Stadium, Kandy",
+  "venueFull": "Pallekele International Cricket Stadium",
+  "city": "Kandy",
   "state": "upcoming",
   "resultId": null
  },
@@ -208,6 +247,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "Newlands, Cape Town",
+  "venueFull": "Newlands",
+  "city": "Cape Town",
   "state": "upcoming",
   "resultId": null
  },
@@ -223,6 +265,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "Wanderers, Johannesburg",
+  "venueFull": "New Wanderers Stadium",
+  "city": "Johannesburg",
   "state": "upcoming",
   "resultId": null
  },
@@ -240,6 +285,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Pallekele Stadium, Kandy",
+  "venueFull": "Pallekele International Cricket Stadium",
+  "city": "Kandy",
   "state": "upcoming",
   "resultId": null
  },
@@ -255,6 +303,9 @@
   "competition": "wpl",
   "why": [],
   "endDate": null,
+  "venue": "Wankhede, Mumbai",
+  "venueFull": "Wankhede Stadium",
+  "city": "Mumbai",
   "state": "upcoming",
   "resultId": null
  },
@@ -270,6 +321,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "Newlands, Cape Town",
+  "venueFull": "Newlands",
+  "city": "Cape Town",
   "state": "upcoming",
   "resultId": null
  },
@@ -285,6 +339,9 @@
   "competition": "wpl",
   "why": [],
   "endDate": null,
+  "venue": "Wankhede, Mumbai",
+  "venueFull": "Wankhede Stadium",
+  "city": "Mumbai",
   "state": "upcoming",
   "resultId": null
  },
@@ -302,6 +359,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Pallekele Stadium, Kandy",
+  "venueFull": "Pallekele International Cricket Stadium",
+  "city": "Kandy",
   "state": "upcoming",
   "resultId": null
  },
@@ -317,6 +377,9 @@
   "competition": "wpl",
   "why": [],
   "endDate": null,
+  "venue": "Wankhede, Mumbai",
+  "venueFull": "Wankhede Stadium",
+  "city": "Mumbai",
   "state": "upcoming",
   "resultId": null
  },
@@ -332,6 +395,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "SuperSport Park, Centurion",
+  "venueFull": "SuperSport Park",
+  "city": "Centurion",
   "state": "upcoming",
   "resultId": null
  },
@@ -347,6 +413,9 @@
   "competition": "wpl",
   "why": [],
   "endDate": null,
+  "venue": "Wankhede, Mumbai",
+  "venueFull": "Wankhede Stadium",
+  "city": "Mumbai",
   "state": "upcoming",
   "resultId": null
  },
@@ -362,6 +431,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "St George's Park, Gqeberha",
+  "venueFull": "St George's Park",
+  "city": "Gqeberha",
   "state": "upcoming",
   "resultId": null
  },
@@ -377,6 +449,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "Wanderers, Johannesburg",
+  "venueFull": "New Wanderers Stadium",
+  "city": "Johannesburg",
   "state": "upcoming",
   "resultId": null
  },
@@ -392,6 +467,9 @@
   "competition": "wpl",
   "why": [],
   "endDate": null,
+  "venue": "Wankhede, Mumbai",
+  "venueFull": "Wankhede Stadium",
+  "city": "Mumbai",
   "state": "upcoming",
   "resultId": null
  },
@@ -407,6 +485,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "Boland Park, Paarl",
+  "venueFull": "Boland Park",
+  "city": "Paarl",
   "state": "upcoming",
   "resultId": null
  },
@@ -422,6 +503,9 @@
   "competition": "test_m",
   "why": [],
   "endDate": "2027-02-02",
+  "venue": "Chepauk, Chennai",
+  "venueFull": "MA Chidambaram Stadium",
+  "city": "Chennai",
   "state": "upcoming",
   "resultId": null
  },
@@ -437,6 +521,9 @@
   "competition": "wpl",
   "why": [],
   "endDate": null,
+  "venue": "Wankhede, Mumbai",
+  "venueFull": "Wankhede Stadium",
+  "city": "Mumbai",
   "state": "upcoming",
   "resultId": null
  },
@@ -452,6 +539,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "St George's Park, Gqeberha",
+  "venueFull": "St George's Park",
+  "city": "Gqeberha",
   "state": "upcoming",
   "resultId": null
  },
@@ -467,6 +557,9 @@
   "competition": "wpl",
   "why": [],
   "endDate": null,
+  "venue": "Wankhede, Mumbai",
+  "venueFull": "Wankhede Stadium",
+  "city": "Mumbai",
   "state": "upcoming",
   "resultId": null
  },
@@ -482,6 +575,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "Kingsmead, Durban",
+  "venueFull": "Kingsmead",
+  "city": "Durban",
   "state": "upcoming",
   "resultId": null
  },
@@ -497,6 +593,9 @@
   "competition": "wpl",
   "why": [],
   "endDate": null,
+  "venue": "Wankhede, Mumbai",
+  "venueFull": "Wankhede Stadium",
+  "city": "Mumbai",
   "state": "upcoming",
   "resultId": null
  },
@@ -512,6 +611,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "SuperSport Park, Centurion",
+  "venueFull": "SuperSport Park",
+  "city": "Centurion",
   "state": "upcoming",
   "resultId": null
  },
@@ -527,6 +629,9 @@
   "competition": "wpl",
   "why": [],
   "endDate": null,
+  "venue": "Wankhede, Mumbai",
+  "venueFull": "Wankhede Stadium",
+  "city": "Mumbai",
   "state": "upcoming",
   "resultId": null
  },
@@ -542,6 +647,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "Boland Park, Paarl",
+  "venueFull": "Boland Park",
+  "city": "Paarl",
   "state": "upcoming",
   "resultId": null
  },
@@ -557,6 +665,9 @@
   "competition": "wpl",
   "why": [],
   "endDate": null,
+  "venue": "Kotambi Stadium, Vadodara",
+  "venueFull": "Kotambi Stadium, Vadodara",
+  "city": "Vadodara",
   "state": "upcoming",
   "resultId": null
  },
@@ -572,6 +683,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "Kingsmead, Durban",
+  "venueFull": "Kingsmead",
+  "city": "Durban",
   "state": "upcoming",
   "resultId": null
  },
@@ -587,6 +701,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "Wanderers, Johannesburg",
+  "venueFull": "New Wanderers Stadium",
+  "city": "Johannesburg",
   "state": "upcoming",
   "resultId": null
  },
@@ -602,6 +719,9 @@
   "competition": "wpl",
   "why": [],
   "endDate": null,
+  "venue": "Kotambi Stadium, Vadodara",
+  "venueFull": "Kotambi Stadium, Vadodara",
+  "city": "Vadodara",
   "state": "upcoming",
   "resultId": null
  },
@@ -617,6 +737,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "Newlands, Cape Town",
+  "venueFull": "Newlands",
+  "city": "Cape Town",
   "state": "upcoming",
   "resultId": null
  },
@@ -632,6 +755,9 @@
   "competition": "wpl",
   "why": [],
   "endDate": null,
+  "venue": "Kotambi Stadium, Vadodara",
+  "venueFull": "Kotambi Stadium, Vadodara",
+  "city": "Vadodara",
   "state": "upcoming",
   "resultId": null
  },
@@ -647,6 +773,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "Kingsmead, Durban",
+  "venueFull": "Kingsmead",
+  "city": "Durban",
   "state": "upcoming",
   "resultId": null
  },
@@ -662,6 +791,9 @@
   "competition": "test_m",
   "why": [],
   "endDate": "2027-01-25",
+  "venue": "VCA Stadium, Nagpur",
+  "venueFull": "Vidarbha Cricket Association Stadium",
+  "city": "Nagpur",
   "state": "upcoming",
   "resultId": null
  },
@@ -677,6 +809,9 @@
   "competition": "wpl",
   "why": [],
   "endDate": null,
+  "venue": "Kotambi Stadium, Vadodara",
+  "venueFull": "Kotambi Stadium, Vadodara",
+  "city": "Vadodara",
   "state": "upcoming",
   "resultId": null
  },
@@ -692,6 +827,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "Newlands, Cape Town",
+  "venueFull": "Newlands",
+  "city": "Cape Town",
   "state": "upcoming",
   "resultId": null
  },
@@ -707,6 +845,9 @@
   "competition": "wpl",
   "why": [],
   "endDate": null,
+  "venue": "Kotambi Stadium, Vadodara",
+  "venueFull": "Kotambi Stadium, Vadodara",
+  "city": "Vadodara",
   "state": "upcoming",
   "resultId": null
  },
@@ -722,6 +863,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "SuperSport Park, Centurion",
+  "venueFull": "SuperSport Park",
+  "city": "Centurion",
   "state": "upcoming",
   "resultId": null
  },
@@ -737,6 +881,9 @@
   "competition": "wpl",
   "why": [],
   "endDate": null,
+  "venue": "Kotambi Stadium, Vadodara",
+  "venueFull": "Kotambi Stadium, Vadodara",
+  "city": "Vadodara",
   "state": "upcoming",
   "resultId": null
  },
@@ -752,6 +899,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "Boland Park, Paarl",
+  "venueFull": "Boland Park",
+  "city": "Paarl",
   "state": "upcoming",
   "resultId": null
  },
@@ -767,6 +917,9 @@
   "competition": "wpl",
   "why": [],
   "endDate": null,
+  "venue": "Kotambi Stadium, Vadodara",
+  "venueFull": "Kotambi Stadium, Vadodara",
+  "city": "Vadodara",
   "state": "upcoming",
   "resultId": null
  },
@@ -784,6 +937,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Bellerive Oval, Hobart",
+  "venueFull": "Bellerive Oval",
+  "city": "Hobart",
   "state": "upcoming",
   "resultId": null
  },
@@ -801,6 +957,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "The Gabba, Brisbane",
+  "venueFull": "Brisbane Cricket Ground",
+  "city": "Brisbane",
   "state": "upcoming",
   "resultId": null
  },
@@ -816,6 +975,9 @@
   "competition": "sa20",
   "why": [],
   "endDate": null,
+  "venue": "St George's Park, Gqeberha",
+  "venueFull": "St George's Park",
+  "city": "Gqeberha",
   "state": "upcoming",
   "resultId": null
  },
@@ -831,6 +993,9 @@
   "competition": "wpl",
   "why": [],
   "endDate": null,
+  "venue": "Kotambi Stadium, Vadodara",
+  "venueFull": "Kotambi Stadium, Vadodara",
+  "city": "Vadodara",
   "state": "upcoming",
   "resultId": null
  },
@@ -848,6 +1013,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Adelaide Oval",
+  "venueFull": "Adelaide Oval",
+  "city": "Adelaide",
   "state": "upcoming",
   "resultId": null
  },
@@ -865,6 +1033,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "MCG, Melbourne",
+  "venueFull": "Melbourne Cricket Ground",
+  "city": "Melbourne",
   "state": "upcoming",
   "resultId": null
  },
@@ -880,6 +1051,9 @@
   "competition": "wpl",
   "why": [],
   "endDate": null,
+  "venue": "Kotambi Stadium, Vadodara",
+  "venueFull": "Kotambi Stadium, Vadodara",
+  "city": "Vadodara",
   "state": "upcoming",
   "resultId": null
  },
@@ -897,6 +1071,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "SCG, Sydney",
+  "venueFull": "Sydney Cricket Ground",
+  "city": "Sydney",
   "state": "upcoming",
   "resultId": null
  },
@@ -914,6 +1091,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Mangaung Oval, Bloemfontein",
+  "venueFull": "Mangaung Oval",
+  "city": "Bloemfontein",
   "state": "upcoming",
   "resultId": null
  },
@@ -929,6 +1109,9 @@
   "competition": "wpl",
   "why": [],
   "endDate": null,
+  "venue": "Kotambi Stadium, Vadodara",
+  "venueFull": "Kotambi Stadium, Vadodara",
+  "city": "Vadodara",
   "state": "upcoming",
   "resultId": null
  },
@@ -946,6 +1129,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "MCG, Melbourne",
+  "venueFull": "Melbourne Cricket Ground",
+  "city": "Melbourne",
   "state": "upcoming",
   "resultId": null
  },
@@ -961,6 +1147,9 @@
   "competition": "wpl",
   "why": [],
   "endDate": null,
+  "venue": "Kotambi Stadium, Vadodara",
+  "venueFull": "Kotambi Stadium, Vadodara",
+  "city": "Vadodara",
   "state": "upcoming",
   "resultId": null
  },
@@ -978,6 +1167,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Perth Stadium",
+  "venueFull": "Perth Stadium",
+  "city": "Perth",
   "state": "upcoming",
   "resultId": null
  },
@@ -995,6 +1187,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Mangaung Oval, Bloemfontein",
+  "venueFull": "Mangaung Oval",
+  "city": "Bloemfontein",
   "state": "upcoming",
   "resultId": null
  },
@@ -1012,6 +1207,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Adelaide Oval",
+  "venueFull": "Adelaide Oval",
+  "city": "Adelaide",
   "state": "upcoming",
   "resultId": null
  },
@@ -1029,6 +1227,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Manuka Oval, Canberra",
+  "venueFull": "Manuka Oval",
+  "city": "Canberra",
   "state": "upcoming",
   "resultId": null
  },
@@ -1046,6 +1247,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "SCG, Sydney",
+  "venueFull": "Sydney Cricket Ground",
+  "city": "Sydney",
   "state": "upcoming",
   "resultId": null
  },
@@ -1063,6 +1267,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Junction Oval, Melbourne",
+  "venueFull": "Junction Oval",
+  "city": "Melbourne",
   "state": "upcoming",
   "resultId": null
  },
@@ -1080,6 +1287,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Boland Park, Paarl",
+  "venueFull": "Boland Park",
+  "city": "Paarl",
   "state": "upcoming",
   "resultId": null
  },
@@ -1097,6 +1307,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "York Park, Launceston",
+  "venueFull": "York Park",
+  "city": "Launceston",
   "state": "upcoming",
   "resultId": null
  },
@@ -1112,6 +1325,9 @@
   "competition": "odi_m",
   "why": [],
   "endDate": null,
+  "venue": "Wankhede, Mumbai",
+  "venueFull": "Wankhede Stadium",
+  "city": "Mumbai",
   "state": "upcoming",
   "resultId": null
  },
@@ -1129,6 +1345,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "The Gabba, Brisbane",
+  "venueFull": "Brisbane Cricket Ground",
+  "city": "Brisbane",
   "state": "upcoming",
   "resultId": null
  },
@@ -1146,6 +1365,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "MCG, Melbourne",
+  "venueFull": "Melbourne Cricket Ground",
+  "city": "Melbourne",
   "state": "upcoming",
   "resultId": null
  },
@@ -1163,6 +1385,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Adelaide Oval",
+  "venueFull": "Adelaide Oval",
+  "city": "Adelaide",
   "state": "upcoming",
   "resultId": null
  },
@@ -1178,6 +1403,9 @@
   "competition": "odi_m",
   "why": [],
   "endDate": null,
+  "venue": "Rajiv Gandhi Stadium, Hyderabad",
+  "venueFull": "Rajiv Gandhi International Stadium",
+  "city": "Hyderabad",
   "state": "upcoming",
   "resultId": null
  },
@@ -1195,6 +1423,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Bellerive Oval, Hobart",
+  "venueFull": "Bellerive Oval",
+  "city": "Hobart",
   "state": "upcoming",
   "resultId": null
  },
@@ -1212,6 +1443,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "MCG, Melbourne",
+  "venueFull": "Melbourne Cricket Ground",
+  "city": "Melbourne",
   "state": "upcoming",
   "resultId": null
  },
@@ -1229,6 +1463,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Perth Stadium",
+  "venueFull": "Perth Stadium",
+  "city": "Perth",
   "state": "upcoming",
   "resultId": null
  },
@@ -1244,6 +1481,9 @@
   "competition": "test_m",
   "why": [],
   "endDate": "2027-01-08",
+  "venue": "SCG, Sydney",
+  "venueFull": "Sydney Cricket Ground",
+  "city": "Sydney",
   "state": "upcoming",
   "resultId": null
  },
@@ -1261,6 +1501,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Manuka Oval, Canberra",
+  "venueFull": "Manuka Oval",
+  "city": "Canberra",
   "state": "upcoming",
   "resultId": null
  },
@@ -1276,6 +1519,9 @@
   "competition": "odi_m",
   "why": [],
   "endDate": null,
+  "venue": "Eden Gardens, Kolkata",
+  "venueFull": "Eden Gardens",
+  "city": "Kolkata",
   "state": "upcoming",
   "resultId": null
  },
@@ -1293,6 +1539,9 @@
    "fixture not official"
   ],
   "endDate": "2027-01-07",
+  "venue": "Newlands, Cape Town",
+  "venueFull": "Newlands",
+  "city": "Cape Town",
   "state": "upcoming",
   "resultId": null
  },
@@ -1310,6 +1559,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Showground Stadium, Sydney",
+  "venueFull": "Sydney Showground Stadium",
+  "city": "Sydney",
   "state": "upcoming",
   "resultId": null
  },
@@ -1327,6 +1579,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "MCG, Melbourne",
+  "venueFull": "Melbourne Cricket Ground",
+  "city": "Melbourne",
   "state": "upcoming",
   "resultId": null
  },
@@ -1344,6 +1599,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "The Gabba, Brisbane",
+  "venueFull": "Brisbane Cricket Ground",
+  "city": "Brisbane",
   "state": "upcoming",
   "resultId": null
  },
@@ -1361,6 +1619,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Adelaide Oval",
+  "venueFull": "Adelaide Oval",
+  "city": "Adelaide",
   "state": "upcoming",
   "resultId": null
  },
@@ -1378,6 +1639,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Perth Stadium",
+  "venueFull": "Perth Stadium",
+  "city": "Perth",
   "state": "upcoming",
   "resultId": null
  },
@@ -1395,6 +1659,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "JB Marks Oval, Potchefstroom",
+  "venueFull": "JB Marks Oval",
+  "city": "Potchefstroom",
   "state": "upcoming",
   "resultId": null
  },
@@ -1412,6 +1679,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Bellerive Oval, Hobart",
+  "venueFull": "Bellerive Oval",
+  "city": "Hobart",
   "state": "upcoming",
   "resultId": null
  },
@@ -1429,6 +1699,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "JB Marks Oval, Potchefstroom",
+  "venueFull": "JB Marks Oval",
+  "city": "Potchefstroom",
   "state": "upcoming",
   "resultId": null
  },
@@ -1446,6 +1719,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "The Gabba, Brisbane",
+  "venueFull": "Brisbane Cricket Ground",
+  "city": "Brisbane",
   "state": "upcoming",
   "resultId": null
  },
@@ -1463,6 +1739,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Showground Stadium, Sydney",
+  "venueFull": "Sydney Showground Stadium",
+  "city": "Sydney",
   "state": "upcoming",
   "resultId": null
  },
@@ -1478,6 +1757,9 @@
   "competition": "t20i_m",
   "why": [],
   "endDate": null,
+  "venue": "MCA Stadium, Pune",
+  "venueFull": "Maharashtra Cricket Association Stadium",
+  "city": "Pune",
   "state": "upcoming",
   "resultId": null
  },
@@ -1493,6 +1775,9 @@
   "competition": "bbl",
   "why": [],
   "endDate": null,
+  "venue": "SCG, Sydney",
+  "venueFull": "Sydney Cricket Ground",
+  "city": "Sydney",
   "state": "upcoming",
   "resultId": null
  },
@@ -1508,6 +1793,9 @@
   "competition": "bbl",
   "why": [],
   "endDate": null,
+  "venue": "Perth Stadium",
+  "venueFull": "Perth Stadium",
+  "city": "Perth",
   "state": "upcoming",
   "resultId": null
  },
@@ -1525,6 +1813,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Willowmoore Park, Benoni",
+  "venueFull": "Willowmoore Park",
+  "city": "Benoni",
   "state": "upcoming",
   "resultId": null
  },
@@ -1540,6 +1831,9 @@
   "competition": "test_m",
   "why": [],
   "endDate": "2026-12-30",
+  "venue": "MCG, Melbourne",
+  "venueFull": "Melbourne Cricket Ground",
+  "city": "Melbourne",
   "state": "upcoming",
   "resultId": null
  },
@@ -1557,6 +1851,9 @@
    "fixture not official"
   ],
   "endDate": "2026-12-30",
+  "venue": "SuperSport Park, Centurion",
+  "venueFull": "SuperSport Park",
+  "city": "Centurion",
   "state": "upcoming",
   "resultId": null
  },
@@ -1572,6 +1869,9 @@
   "competition": "bbl",
   "why": [],
   "endDate": null,
+  "venue": "Junction Oval, Melbourne",
+  "venueFull": "Junction Oval",
+  "city": "Melbourne",
   "state": "upcoming",
   "resultId": null
  },
@@ -1587,6 +1887,9 @@
   "competition": "t20i_m",
   "why": [],
   "endDate": null,
+  "venue": "Barabati Stadium, Cuttack",
+  "venueFull": "Barabati Stadium",
+  "city": "Cuttack",
   "state": "upcoming",
   "resultId": null
  },
@@ -1602,6 +1905,9 @@
   "competition": "bbl",
   "why": [],
   "endDate": null,
+  "venue": "Adelaide Oval",
+  "venueFull": "Adelaide Oval",
+  "city": "Adelaide",
   "state": "upcoming",
   "resultId": null
  },
@@ -1619,6 +1925,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Bay Oval, Mount Maunganui",
+  "venueFull": "Bay Oval",
+  "city": "Mount Maunganui",
   "state": "upcoming",
   "resultId": null
  },
@@ -1634,6 +1943,9 @@
   "competition": "bbl",
   "why": [],
   "endDate": null,
+  "venue": "SCG, Sydney",
+  "venueFull": "Sydney Cricket Ground",
+  "city": "Sydney",
   "state": "upcoming",
   "resultId": null
  },
@@ -1651,6 +1963,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Mangaung Oval, Bloemfontein",
+  "venueFull": "Mangaung Oval",
+  "city": "Bloemfontein",
   "state": "upcoming",
   "resultId": null
  },
@@ -1666,6 +1981,9 @@
   "competition": "t20i_m",
   "why": [],
   "endDate": null,
+  "venue": "Niranjan Shah Stadium, Rajkot",
+  "venueFull": "Niranjan Shah Stadium",
+  "city": "Rajkot",
   "state": "upcoming",
   "resultId": null
  },
@@ -1681,6 +1999,9 @@
   "competition": "bbl",
   "why": [],
   "endDate": null,
+  "venue": "Junction Oval, Melbourne",
+  "venueFull": "Junction Oval",
+  "city": "Melbourne",
   "state": "upcoming",
   "resultId": null
  },
@@ -1698,6 +2019,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Bay Oval, Mount Maunganui",
+  "venueFull": "Bay Oval",
+  "city": "Mount Maunganui",
   "state": "upcoming",
   "resultId": null
  },
@@ -1713,6 +2037,9 @@
   "competition": "bbl",
   "why": [],
   "endDate": null,
+  "venue": "Perth Stadium",
+  "venueFull": "Perth Stadium",
+  "city": "Perth",
   "state": "upcoming",
   "resultId": null
  },
@@ -1730,6 +2057,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Rangiri Stadium, Dambulla",
+  "venueFull": "Rangiri Dambulla International Stadium",
+  "city": "Dambulla",
   "state": "upcoming",
   "resultId": null
  },
@@ -1745,6 +2075,9 @@
   "competition": "bbl",
   "why": [],
   "endDate": null,
+  "venue": "Showground Stadium, Sydney",
+  "venueFull": "Sydney Showground Stadium",
+  "city": "Sydney",
   "state": "upcoming",
   "resultId": null
  },
@@ -1760,6 +2093,9 @@
   "competition": "odi_m",
   "why": [],
   "endDate": null,
+  "venue": "Narendra Modi Stadium, Ahmedabad",
+  "venueFull": "Narendra Modi Stadium",
+  "city": "Ahmedabad",
   "state": "upcoming",
   "resultId": null
  },
@@ -1777,6 +2113,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Newlands, Cape Town",
+  "venueFull": "Newlands",
+  "city": "Cape Town",
   "state": "upcoming",
   "resultId": null
  },
@@ -1792,6 +2131,9 @@
   "competition": "bbl",
   "why": [],
   "endDate": null,
+  "venue": "MCG, Melbourne",
+  "venueFull": "Melbourne Cricket Ground",
+  "city": "Melbourne",
   "state": "upcoming",
   "resultId": null
  },
@@ -1809,6 +2151,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Rangiri Stadium, Dambulla",
+  "venueFull": "Rangiri Dambulla International Stadium",
+  "city": "Dambulla",
   "state": "upcoming",
   "resultId": null
  },
@@ -1826,6 +2171,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Basin Reserve, Wellington",
+  "venueFull": "Basin Reserve",
+  "city": "Wellington",
   "state": "upcoming",
   "resultId": null
  },
@@ -1841,6 +2189,9 @@
   "competition": "bbl",
   "why": [],
   "endDate": null,
+  "venue": "Bellerive Oval, Hobart",
+  "venueFull": "Bellerive Oval",
+  "city": "Hobart",
   "state": "upcoming",
   "resultId": null
  },
@@ -1856,6 +2207,9 @@
   "competition": "test_m",
   "why": [],
   "endDate": "2026-12-21",
+  "venue": "Adelaide Oval",
+  "venueFull": "Adelaide Oval",
+  "city": "Adelaide",
   "state": "upcoming",
   "resultId": null
  },
@@ -1873,6 +2227,9 @@
    "fixture not official"
   ],
   "endDate": "2026-12-21",
+  "venue": "Wanderers, Johannesburg",
+  "venueFull": "New Wanderers Stadium",
+  "city": "Johannesburg",
   "state": "upcoming",
   "resultId": null
  },
@@ -1888,6 +2245,9 @@
   "competition": "bbl",
   "why": [],
   "endDate": null,
+  "venue": "Manuka Oval, Canberra",
+  "venueFull": "Manuka Oval",
+  "city": "Canberra",
   "state": "upcoming",
   "resultId": null
  },
@@ -1903,6 +2263,9 @@
   "competition": "odi_m",
   "why": [],
   "endDate": null,
+  "venue": "Chinnaswamy Stadium, Bengaluru",
+  "venueFull": "M Chinnaswamy Stadium",
+  "city": "Bengaluru",
   "state": "upcoming",
   "resultId": null
  },
@@ -1920,6 +2283,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Boland Park, Paarl",
+  "venueFull": "Boland Park",
+  "city": "Paarl",
   "state": "upcoming",
   "resultId": null
  },
@@ -1935,6 +2301,9 @@
   "competition": "bbl",
   "why": [],
   "endDate": null,
+  "venue": "The Gabba, Brisbane",
+  "venueFull": "Brisbane Cricket Ground",
+  "city": "Brisbane",
   "state": "upcoming",
   "resultId": null
  },
@@ -1952,6 +2321,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Rangiri Stadium, Dambulla",
+  "venueFull": "Rangiri Dambulla International Stadium",
+  "city": "Dambulla",
   "state": "upcoming",
   "resultId": null
  },
@@ -1969,6 +2341,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Basin Reserve, Wellington",
+  "venueFull": "Basin Reserve",
+  "city": "Wellington",
   "state": "upcoming",
   "resultId": null
  },
@@ -1984,6 +2359,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Zayed Stadium, Abu Dhabi",
+  "venueFull": "Sheikh Zayed Stadium",
+  "city": "Abu Dhabi",
   "state": "upcoming",
   "resultId": null
  },
@@ -1999,6 +2377,9 @@
   "competition": "odi_m",
   "why": [],
   "endDate": null,
+  "venue": "ACA-VDCA Stadium, Visakhapatnam",
+  "venueFull": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium",
+  "city": "Visakhapatnam",
   "state": "upcoming",
   "resultId": null
  },
@@ -2014,6 +2395,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Zayed Stadium, Abu Dhabi",
+  "venueFull": "Sheikh Zayed Stadium",
+  "city": "Abu Dhabi",
   "state": "upcoming",
   "resultId": null
  },
@@ -2029,6 +2413,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Dubai International Stadium",
+  "venueFull": "Dubai International Cricket Stadium",
+  "city": "Dubai",
   "state": "upcoming",
   "resultId": null
  },
@@ -2046,6 +2433,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "SuperSport Park, Centurion",
+  "venueFull": "SuperSport Park",
+  "city": "Centurion",
   "state": "upcoming",
   "resultId": null
  },
@@ -2061,6 +2451,9 @@
   "competition": "bbl",
   "why": [],
   "endDate": null,
+  "venue": "Chepauk, Chennai",
+  "venueFull": "MA Chidambaram Stadium",
+  "city": "Chennai",
   "state": "upcoming",
   "resultId": null
  },
@@ -2076,6 +2469,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Dubai International Stadium",
+  "venueFull": "Dubai International Cricket Stadium",
+  "city": "Dubai",
   "state": "upcoming",
   "resultId": null
  },
@@ -2093,6 +2489,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Willowmoore Park, Benoni",
+  "venueFull": "Willowmoore Park",
+  "city": "Benoni",
   "state": "upcoming",
   "resultId": null
  },
@@ -2110,6 +2509,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Saxton Oval, Nelson",
+  "venueFull": "Saxton Oval",
+  "city": "Nelson",
   "state": "upcoming",
   "resultId": null
  },
@@ -2125,6 +2527,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Sharjah Stadium",
+  "venueFull": "Sharjah Cricket Stadium",
+  "city": "Sharjah",
   "state": "upcoming",
   "resultId": null
  },
@@ -2140,6 +2545,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Dubai International Stadium",
+  "venueFull": "Dubai International Cricket Stadium",
+  "city": "Dubai",
   "state": "upcoming",
   "resultId": null
  },
@@ -2157,6 +2565,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Diamond Oval, Kimberley",
+  "venueFull": "De Beers Diamond Oval",
+  "city": "Kimberley",
   "state": "upcoming",
   "resultId": null
  },
@@ -2174,6 +2585,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Saxton Oval, Nelson",
+  "venueFull": "Saxton Oval",
+  "city": "Nelson",
   "state": "upcoming",
   "resultId": null
  },
@@ -2189,6 +2603,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Sharjah Stadium",
+  "venueFull": "Sharjah Cricket Stadium",
+  "city": "Sharjah",
   "state": "upcoming",
   "resultId": null
  },
@@ -2204,6 +2621,9 @@
   "competition": "test_m",
   "why": [],
   "endDate": "2026-12-13",
+  "venue": "Perth Stadium",
+  "venueFull": "Perth Stadium",
+  "city": "Perth",
   "state": "upcoming",
   "resultId": null
  },
@@ -2221,6 +2641,9 @@
    "fixture not official"
   ],
   "endDate": "2026-12-12",
+  "venue": "St George's Park, Gqeberha",
+  "venueFull": "St George's Park",
+  "city": "Gqeberha",
   "state": "upcoming",
   "resultId": null
  },
@@ -2236,6 +2659,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Dubai International Stadium",
+  "venueFull": "Dubai International Cricket Stadium",
+  "city": "Dubai",
   "state": "upcoming",
   "resultId": null
  },
@@ -2251,6 +2677,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Zayed Stadium, Abu Dhabi",
+  "venueFull": "Sheikh Zayed Stadium",
+  "city": "Abu Dhabi",
   "state": "upcoming",
   "resultId": null
  },
@@ -2268,6 +2697,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Newlands, Cape Town",
+  "venueFull": "Newlands",
+  "city": "Cape Town",
   "state": "upcoming",
   "resultId": null
  },
@@ -2283,6 +2715,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Zayed Stadium, Abu Dhabi",
+  "venueFull": "Sheikh Zayed Stadium",
+  "city": "Abu Dhabi",
   "state": "upcoming",
   "resultId": null
  },
@@ -2298,6 +2733,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Dubai International Stadium",
+  "venueFull": "Dubai International Cricket Stadium",
+  "city": "Dubai",
   "state": "upcoming",
   "resultId": null
  },
@@ -2313,6 +2751,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Zayed Stadium, Abu Dhabi",
+  "venueFull": "Sheikh Zayed Stadium",
+  "city": "Abu Dhabi",
   "state": "upcoming",
   "resultId": null
  },
@@ -2328,6 +2769,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Sharjah Stadium",
+  "venueFull": "Sharjah Cricket Stadium",
+  "city": "Sharjah",
   "state": "upcoming",
   "resultId": null
  },
@@ -2345,6 +2789,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "St George's Park, Gqeberha",
+  "venueFull": "St George's Park",
+  "city": "Gqeberha",
   "state": "upcoming",
   "resultId": null
  },
@@ -2360,6 +2807,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Dubai International Stadium",
+  "venueFull": "Dubai International Cricket Stadium",
+  "city": "Dubai",
   "state": "upcoming",
   "resultId": null
  },
@@ -2375,6 +2825,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Zayed Stadium, Abu Dhabi",
+  "venueFull": "Sheikh Zayed Stadium",
+  "city": "Abu Dhabi",
   "state": "upcoming",
   "resultId": null
  },
@@ -2390,6 +2843,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Dubai International Stadium",
+  "venueFull": "Dubai International Cricket Stadium",
+  "city": "Dubai",
   "state": "upcoming",
   "resultId": null
  },
@@ -2405,6 +2861,9 @@
   "competition": "t20i_m",
   "why": [],
   "endDate": null,
+  "venue": "Manuka Oval, Canberra",
+  "venueFull": "Manuka Oval",
+  "city": "Canberra",
   "state": "upcoming",
   "resultId": null
  },
@@ -2420,6 +2879,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Sharjah Stadium",
+  "venueFull": "Sharjah Cricket Stadium",
+  "city": "Sharjah",
   "state": "upcoming",
   "resultId": null
  },
@@ -2437,6 +2899,9 @@
    "fixture not official"
   ],
   "endDate": null,
+  "venue": "Buffalo Park, East London",
+  "venueFull": "Buffalo Park",
+  "city": "East London",
   "state": "upcoming",
   "resultId": null
  },
@@ -2452,6 +2917,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Zayed Stadium, Abu Dhabi",
+  "venueFull": "Sheikh Zayed Stadium",
+  "city": "Abu Dhabi",
   "state": "upcoming",
   "resultId": null
  },
@@ -2467,6 +2935,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Zayed Stadium, Abu Dhabi",
+  "venueFull": "Sheikh Zayed Stadium",
+  "city": "Abu Dhabi",
   "state": "upcoming",
   "resultId": null
  },
@@ -2482,6 +2953,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Dubai International Stadium",
+  "venueFull": "Dubai International Cricket Stadium",
+  "city": "Dubai",
   "state": "upcoming",
   "resultId": null
  },
@@ -2497,6 +2971,9 @@
   "competition": "t20i_m",
   "why": [],
   "endDate": null,
+  "venue": "SCG, Sydney",
+  "venueFull": "Sydney Cricket Ground",
+  "city": "Sydney",
   "state": "upcoming",
   "resultId": null
  },
@@ -2512,6 +2989,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Zayed Stadium, Abu Dhabi",
+  "venueFull": "Sheikh Zayed Stadium",
+  "city": "Abu Dhabi",
   "state": "upcoming",
   "resultId": null
  },
@@ -2527,6 +3007,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Dubai International Stadium",
+  "venueFull": "Dubai International Cricket Stadium",
+  "city": "Dubai",
   "state": "upcoming",
   "resultId": null
  },
@@ -2542,6 +3025,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Sharjah Stadium",
+  "venueFull": "Sharjah Cricket Stadium",
+  "city": "Sharjah",
   "state": "upcoming",
   "resultId": null
  },
@@ -2557,6 +3043,9 @@
   "competition": "t20i_m",
   "why": [],
   "endDate": null,
+  "venue": "The Gabba, Brisbane",
+  "venueFull": "Brisbane Cricket Ground",
+  "city": "Brisbane",
   "state": "upcoming",
   "resultId": null
  },
@@ -2574,6 +3063,9 @@
    "fixture not official"
   ],
   "endDate": "2026-12-01",
+  "venue": "Hagley Oval, Christchurch",
+  "venueFull": "Hagley Oval",
+  "city": "Christchurch",
   "state": "upcoming",
   "resultId": null
  },
@@ -2589,6 +3081,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Zayed Stadium, Abu Dhabi",
+  "venueFull": "Sheikh Zayed Stadium",
+  "city": "Abu Dhabi",
   "state": "upcoming",
   "resultId": null
  },
@@ -2604,6 +3099,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Dubai International Stadium",
+  "venueFull": "Dubai International Cricket Stadium",
+  "city": "Dubai",
   "state": "upcoming",
   "resultId": null
  },
@@ -2619,6 +3117,9 @@
   "competition": "ilt20",
   "why": [],
   "endDate": null,
+  "venue": "Dubai International Stadium",
+  "venueFull": "Dubai International Cricket Stadium",
+  "city": "Dubai",
   "state": "upcoming",
   "resultId": null
  },
@@ -2634,6 +3135,9 @@
   "competition": "t20i_m",
   "why": [],
   "endDate": null,
+  "venue": "Carrara Oval, Gold Coast",
+  "venueFull": "Carrara Oval",
+  "city": "Gold Coast",
   "state": "upcoming",
   "resultId": null
  },
@@ -2648,7 +3152,10 @@
   "endDate": null,
   "competition": "ilt20",
   "state": "awaiting",
-  "resultId": null
+  "resultId": null,
+  "venue": "Sharjah Stadium",
+  "venueFull": "Sharjah Cricket Stadium",
+  "city": "Sharjah"
  },
  {
   "slug": "2026-11-23-south-africa-v-bangladesh-2nd-test",
@@ -2661,7 +3168,10 @@
   "endDate": "2026-11-27",
   "competition": "test_m",
   "state": "upcoming",
-  "resultId": null
+  "resultId": null,
+  "venue": "SuperSport Park, Centurion",
+  "venueFull": "SuperSport Park",
+  "city": "Centurion"
  },
  {
   "slug": "2026-11-22-sharjah-warriorz-v-gulf-giants-match-2",
@@ -2674,7 +3184,10 @@
   "endDate": null,
   "competition": "ilt20",
   "state": "awaiting",
-  "resultId": null
+  "resultId": null,
+  "venue": "Sharjah Stadium",
+  "venueFull": "Sharjah Cricket Stadium",
+  "city": "Sharjah"
  },
  {
   "slug": "2026-11-22-dubai-capitals-v-abu-dhabi-knight-riders-match-3",
@@ -2687,7 +3200,10 @@
   "endDate": null,
   "competition": "ilt20",
   "state": "awaiting",
-  "resultId": null
+  "resultId": null,
+  "venue": "Dubai International Stadium",
+  "venueFull": "Dubai International Cricket Stadium",
+  "city": "Dubai"
  },
  {
   "slug": "2026-11-21-desert-vipers-v-mi-emirates-match-1",
@@ -2700,7 +3216,10 @@
   "endDate": null,
   "competition": "ilt20",
   "state": "awaiting",
-  "resultId": null
+  "resultId": null,
+  "venue": "Dubai International Stadium",
+  "venueFull": "Dubai International Cricket Stadium",
+  "city": "Dubai"
  },
  {
   "slug": "2026-11-21-australia-v-england-1st-t20i",
@@ -2713,6 +3232,9 @@
   "endDate": null,
   "competition": "t20i_m",
   "state": "awaiting",
-  "resultId": null
+  "resultId": null,
+  "venue": "MCG, Melbourne",
+  "venueFull": "Melbourne Cricket Ground",
+  "city": "Melbourne"
  }
 ]

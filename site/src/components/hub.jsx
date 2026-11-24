@@ -6,6 +6,7 @@ import { Link } from "react-router-dom";
 import Stage from "./Stage.jsx";
 import { fixtureState, fmtDate } from "../lib/format.js";
 import { Dot, FactText, Note } from "./Dot.jsx";
+import { SeriesCards } from "./Series.jsx";
 
 export const SECTIONS = [["overview", "Overview"], ["teams", "Teams"], ["players", "Players"], ["venues", "Venues"], ["fixtures", "Fixtures"], ["stats", "Stats"], ["method", "Method"]];
 export const sgn = (v, d = 2) => (v == null ? "–" : `${v > 0 ? "+" : v < 0 ? "−" : ""}${Math.abs(v).toFixed(d)}`);
@@ -227,28 +228,12 @@ export function VenueCard({ v, tag, extra }) {
   );
 }
 
-export function Fixtures({ rows, colours, show = 10 }) {
-  const [all, setAll] = useState(false);
-  rows = rows.filter((f) => fixtureState(f) === "upcoming");
-  const list = all ? rows : rows.slice(0, show);
-  return (
-    <>
-      <ul className="mt-4">
-        {list.map((f) => (
-          <li key={f.slug} className="border-t border-rule py-2.5 grid grid-cols-12 gap-x-3 gap-y-1 items-baseline">
-            <span className="col-span-4 sm:col-span-2 num text-[14px]">{fmtDate(f.date)}</span>
-            <span className="col-span-8 sm:col-span-2 display text-[11px] text-steel">{f.matchNo}</span>
-            <span className="col-span-12 sm:col-span-5 flex flex-wrap gap-x-3 gap-y-1"><TeamChip team={f.team1} c={colours[f.team1]} /><span className="text-steel text-[12px]">v</span><TeamChip team={f.team2} c={colours[f.team2]} /></span>
-            <span className="col-span-8 sm:col-span-2 text-[13px] text-steel">{f.venue}</span>
-            <span className="col-span-4 sm:col-span-1 text-right">
-              {f.pack === "published" ? <Link className="underline display text-[11px]" to={`/matches/upcoming/${f.slug}`}>Pack →</Link>
-                : <span className="text-[12px] text-steel">{f.pack === "draft" ? "Pack coming" : "No pack"}</span>}
-            </span>
-          </li>))}
-      </ul>
-      {rows.length > show && <div className="mt-3"><Btn on={all} onClick={() => setAll(!all)}>{all ? "Show fewer" : `See all ${rows.length} fixtures`}</Btn></div>}
-    </>
-  );
+// Hub fixtures: the same series cards as /matches/upcoming (components/Series.jsx). Played fixtures drop out.
+export function Fixtures({ rows, colours }) {
+  const up = rows.filter((f) => fixtureState(f) === "upcoming").map((f) => ({
+    date: f.date, endDate: f.endDate, t1: f.team1, t2: f.team2, match: f.matchNo, venue: f.venue, venueFull: f.venueFull,
+    series: f.series || f.format || "Fixtures", slug: f.slug, hasPack: f.pack === "published", provisional: f.status && f.status !== "official" }));
+  return <SeriesCards rows={up} colours={colours} />;
 }
 
 export function StatStrip({ items }) {

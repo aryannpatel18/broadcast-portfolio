@@ -9,7 +9,7 @@
    "team1": "India",
    "team2": "Sri Lanka",
    "matchNo": "1st ODI",
-   "venue": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium"
+   "venue": "ACA-VDCA Stadium, Visakhapatnam"
   },
   "fixtures": 9,
   "last": {
@@ -55,7 +55,7 @@
    "team1": "Australia",
    "team2": "England",
    "matchNo": "2nd T20I",
-   "venue": "Carrara Oval"
+   "venue": "Carrara Oval, Gold Coast"
   },
   "fixtures": 11,
   "last": {
@@ -101,7 +101,7 @@
    "team1": "Sunrisers Eastern Cape",
    "team2": "Pretoria Capitals",
    "matchNo": "Match 1",
-   "venue": "St George's Park"
+   "venue": "St George's Park, Gqeberha"
   },
   "fixtures": 30,
   "last": {
@@ -127,7 +127,7 @@
    "team1": "Gulf Giants",
    "team2": "MI Emirates",
    "matchNo": "Match 5",
-   "venue": "Dubai International Cricket Stadium"
+   "venue": "Dubai International Stadium"
   },
   "fixtures": 30,
   "last": {
@@ -153,7 +153,7 @@
    "team1": "Melbourne Renegades",
    "team2": "Perth Scorchers",
    "matchNo": "Match 1",
-   "venue": "MA Chidambaram Stadium"
+   "venue": "Chepauk, Chennai"
   },
   "fixtures": 44,
   "last": {

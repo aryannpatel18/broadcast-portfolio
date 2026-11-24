@@ -49,7 +49,7 @@ export default function PreMatch() {
             <li key={n.key} className="col-span-12 md:col-span-6 border-t-[3px] border-ink pt-3">
               <div className="display text-[12px] text-live">{n.label} · <span className="num">{fmtDate(p.date)}</span></div>
               <Link to={`/matches/upcoming/${p.slug}`} className="display text-2xl leading-tight mt-1 block hover:text-live">{p.teams}</Link>
-              <div className="text-[14px] text-steel">{p.match} · {p.venue}</div>
+              <div className="text-[14px] text-steel">{p.match} · {p.venue}{p.venueFull && p.venueFull !== p.venue ? <Note label="Full ground name">{p.venueFull}</Note> : null}</div>
               {p.fact ? <Fact f={p.fact} className="mt-3 max-w-[65ch]" textClass="text-[16px]"
                 extra={p.fact.coverage !== "clear" ? "No fact in this pack is checked yet, so this is its top fact" : null} />
                 : <p className="text-[15px] text-steel mt-3">No facts passed the checks for this fixture.</p>}

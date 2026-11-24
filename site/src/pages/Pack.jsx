@@ -2,15 +2,11 @@ import ContactCta from "../components/ContactCta.jsx";
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import { useCrumb } from "../components/Crumbs.jsx";
-import { fmtDate } from "../lib/format.js";
-import { Fact, InfoButton, InfoPanel, Legend, useInfo } from "../components/Dot.jsx";
+import { fmtDate, fmtRange } from "../lib/format.js";
+import { Fact, InfoButton, InfoPanel, Legend, Note, useInfo } from "../components/Dot.jsx";
 import { noUrl } from "../lib/facts.js";
 
 const loaders = import.meta.glob(["../data/packs/*.json", "!../data/packs/index.json"]);
-
-function Strap({ children, className = "" }) {
-  return <div className={`bg-live text-white strap pr-14 py-2 pl-4 display text-xl sm:text-2xl inline-block ${className}`}>{children}</div>;
-}
 
 // Section notes (periods, sources, method) sit behind an (i) on the heading (docs/declutter-brief.md 3); they print open.
 function Section({ id, title, note, children }) {
@@ -148,15 +144,19 @@ function PackBody({ p }) {
         <button onClick={() => window.print()} className="display text-sm border border-rule px-3 py-1 hover:text-live no-print">Print notes</button>
       </div>
       {/* Status shown once, here, in plain words (docs/declutter-brief.md 2) */}
-      <p className="display text-live text-lg mt-4">{fx.series} · {fx.match_no}</p>
-      <h1 className="head text-[2.6rem] md:text-[4.5rem] mt-1">{t1} <span className="text-steel">v</span> {t2}</h1>
-      <Strap className="mt-4 anim-wipe">{fx.city} · {fmtDate(fx.date)}{fx.end_date ? ` – ${fmtDate(fx.end_date)}` : ""}</Strap>
-      <p className="text-[16px] mt-3 max-w-[65ch]">
-        {fx.venue}. {p.verified ? "Verified by hand against ESPNcricinfo." : "Checked automatically; not yet verified by hand."}
+      <p className="display text-live text-lg mt-4">{fx.series}</p>
+      <h1 className="head text-[2.4rem] md:text-[4.2rem] leading-[1.05] mt-1">{t1} <span className="text-steel">v</span> {t2}, {fx.match_no}</h1>
+      {/* Ground subheading (Aryan, 24 Nov 2026): short name + date; full name behind (i), printed open */}
+      <p className="display text-xl md:text-2xl mt-3">
+        {fx.venue} · <span className="num whitespace-nowrap">{fmtRange(fx.date, fx.end_date)}</span>
+        {fx.venue_full && fx.venue_full !== fx.venue ? <Note label="Full ground name">{fx.venue_full}, {fx.city}.</Note> : null}
+      </p>
+      <p className="text-[16px] mt-2 max-w-[65ch]">
+        {p.verified ? "Verified by hand against ESPNcricinfo." : "Checked automatically; not yet verified by hand."}
         <InfoButton open={head.open} onClick={head.toggle} controls={head.id} label="About this pack" />
       </p>
       <InfoPanel info={head}>
-        {fx.venue_full && fx.venue_full !== fx.venue ? `${fx.venue_full}. ` : ""}Notes from data through {fmtDate(p.dataThrough)}. Squads: {t1} {p.squads[t1].source}; {t2} {p.squads[t2].source}.
+        Notes from data through {fmtDate(p.dataThrough)}. Squads: {t1} {p.squads[t1].source}; {t2} {p.squads[t2].source}.
         {p.verified ? "" : " Every automated check passed (official fixture, sourced ground, coverage on every fact, milestones from official totals)."}
       </InfoPanel>
 

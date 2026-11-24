@@ -11,38 +11,58 @@ import { Caveat, Dot, Note } from "../components/Dot.jsx";
 const poss = (t) => (t.endsWith("s") ? `${t}'` : `${t}'s`);
 const PH = { powerplay: "Powerplay", middle: "Middle", death: "Death" };
 
-function Worm({ worm }) {
-  const W = 760, H = 240, P = 36;
-  const maxO = Math.max(...worm.map((w) => w.runs.length)), maxR = Math.max(...worm.map((w) => w.runs[w.runs.length - 1] || 0));
-  const x = (o) => P + (o / maxO) * (W - P - 10), y = (r) => H - 24 - (r / maxR) * (H - 40);
+// Axis ticks (Aryan, 24 Nov 2026): overs 0/5/10/15/20 for T20 (and The Hundred's 20 sets), 0/10/.../50 for ODIs.
+const overTicks = (fmt, maxO) => (fmt === "ODI" ? [0, 10, 20, 30, 40, 50] : [0, 5, 10, 15, 20]).filter((t) => t <= Math.max(maxO, fmt === "ODI" ? 50 : 20));
+const niceStep = (max) => [10, 20, 25, 50, 100].find((s) => max / s <= 5) || 100;
+
+function Worm({ worm, fmt }) {
+  const W = 760, H = 300, L = 76, R = 14, T = 14, B = 62;
+  const full = fmt === "ODI" ? 50 : 20;
+  const maxO = Math.max(full, ...worm.map((w) => w.runs.length));
+  const top = Math.max(...worm.map((w) => w.runs[w.runs.length - 1] || 0));
+  const step = niceStep(top), maxR = Math.ceil(top / step) * step || step;
+  const x = (o) => L + (o / maxO) * (W - L - R), y = (r) => H - B - (r / maxR) * (H - T - B);
   const col = ["var(--ink)", "var(--live)"];
+  const yt = Array.from({ length: maxR / step + 1 }, (_, i) => i * step);
   return (
     <figure>
       <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto" role="img" aria-label="Worm: cumulative runs by over for each innings">
-        {[0, 0.5, 1].map((f) => <g key={f}><line x1={P} x2={W - 10} y1={y(maxR * f)} y2={y(maxR * f)} stroke="var(--rule-soft)" />
-          <text x={P - 6} y={y(maxR * f) + 4} textAnchor="end" fontSize="11" fill="var(--steel)">{Math.round(maxR * f)}</text></g>)}
+        {yt.map((v) => <g key={v}><line x1={L} x2={W - R} y1={y(v)} y2={y(v)} stroke="var(--rule-soft)" />
+          <text x={L - 8} y={y(v) + 4} textAnchor="end" fontSize="19" fill="var(--steel)">{v}</text></g>)}
+        {overTicks(fmt, maxO).map((t) => <g key={t}><line x1={x(t)} x2={x(t)} y1={H - B} y2={H - B + 5} stroke="var(--steel)" />
+          <text x={x(t)} y={H - B + 26} textAnchor="middle" fontSize="19" fill="var(--steel)">{t}</text></g>)}
+        <line x1={L} x2={W - R} y1={H - B} y2={H - B} stroke="var(--steel)" />
+        <text x={(L + W - R) / 2} y={H - 6} textAnchor="middle" fontSize="19" fill="var(--steel)">{fmt === "100" ? "Sets of five balls" : "Overs"}</text>
+        <text transform={`translate(20 ${(T + H - B) / 2}) rotate(-90)`} textAnchor="middle" fontSize="19" fill="var(--steel)">Runs</text>
         {worm.map((w, i) => (
           <g key={i}>
             <polyline fill="none" stroke={col[i % 2]} strokeWidth="2.5" points={[`${x(0)},${y(0)}`, ...w.runs.map((r, o) => `${x(o + 1)},${y(r)}`)].join(" ")} />
             {w.wkts.map((o, k) => <circle key={k} cx={x(o)} cy={y(w.runs[o - 1] || 0)} r="3.5" fill={col[i % 2]} />)}
           </g>))}
-        <text x={W - 10} y={H - 6} textAnchor="end" fontSize="11" fill="var(--steel)">overs</text>
       </svg>
-      <figcaption className="text-[12px] text-steel flex gap-4">{worm.map((w, i) => <span key={i}><span style={{ color: col[i % 2] }}>■</span> {w.team}</span>)} · dots = wickets</figcaption>
+      <figcaption className="text-[12px] text-steel flex flex-wrap gap-x-4">{worm.map((w, i) => <span key={i}><span style={{ color: col[i % 2] }}>■</span> {w.team}</span>)}<span>dots = wickets</span></figcaption>
     </figure>
   );
 }
 
-function WinLine({ win, teams, first }) {
-  const W = 760, H = 200, P = 36, n = win.line.length - 1;
-  const x = (i) => P + (i / n) * (W - P - 10), y = (v) => H - 20 - (v / 100) * (H - 36);
-  const tp = win.turning;
+// Win line: one point per delivery, both innings; over ticks from win.ticks (scripts/export_matches.py).
+function WinLine({ win, teams, first, fmt }) {
+  const W = 760, H = 270, L = 76, R = 14, T = 14, B = 62, n = win.line.length - 1;
+  const x = (i) => L + (i / n) * (W - L - R), y = (v) => H - B - (v / 100) * (H - T - B);
+  // Exact over positions from the export (every delivery counted, so wides and no-balls don't shift them).
+  const ticks = (win.ticks || []).map(([i, t, inn]) => ({ i, t, inn }));
   return (
     <figure>
       <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto" role="img" aria-label={`${poss(first)} chance of winning after every ball`}>
-        {[0, 50, 100].map((v) => <g key={v}><line x1={P} x2={W - 10} y1={y(v)} y2={y(v)} stroke="var(--rule-soft)" />
-          <text x={P - 6} y={y(v) + 4} textAnchor="end" fontSize="11" fill="var(--steel)">{v}%</text></g>)}
+        {[0, 25, 50, 75, 100].map((v) => <g key={v}><line x1={L} x2={W - R} y1={y(v)} y2={y(v)} stroke="var(--rule-soft)" />
+          <text x={L - 8} y={y(v) + 4} textAnchor="end" fontSize="19" fill="var(--steel)">{v}%</text></g>)}
+        {ticks.map(({ i, t, inn }) => <g key={`${inn}-${t}`}><line x1={x(i)} x2={x(i)} y1={H - B} y2={H - B + 5} stroke="var(--steel)" />
+          <text x={x(i)} y={H - B + 26} textAnchor="middle" fontSize="19" fill="var(--steel)">{t === 0 && inn === 2 ? "" : t}</text></g>)}
+        <line x1={L} x2={W - R} y1={H - B} y2={H - B} stroke="var(--steel)" />
         <line x1={x(win.inn2)} x2={x(win.inn2)} y1={y(100)} y2={y(0)} stroke="var(--rule)" strokeDasharray="4 5" />
+        <text x={(L + x(win.inn2)) / 2} y={H - 6} textAnchor="middle" fontSize="19" fill="var(--steel)">Overs, 1st innings</text>
+        <text x={(x(win.inn2) + W - R) / 2} y={H - 6} textAnchor="middle" fontSize="19" fill="var(--steel)">Overs, 2nd innings</text>
+        <text transform={`translate(20 ${(T + H - B) / 2}) rotate(-90)`} textAnchor="middle" fontSize="19" fill="var(--steel)">Win chance</text>
         <polyline fill="none" stroke="var(--ink)" strokeWidth="2.5" points={win.line.map((v, i) => `${x(i)},${y(v)}`).join(" ")} />
       </svg>
       <figcaption className="text-[12px] text-steel">Line: {poss(first)} chance of winning after every ball (look-up: {win.lookup}); dashed line = start of the chase. {teams.find((t) => t !== first)} = the gap above it.</figcaption>
@@ -69,6 +89,7 @@ export default function Match() {
       <h1 className="head text-[2.2rem] md:text-[3.4rem] leading-[1.05] mt-2 anim-rise">{m.result}</h1>
       <p className="mt-3 text-[16px] max-w-[65ch]">{m.teams.join(" v ")}, {m.event}{m.matchNo ? `, match ${m.matchNo}` : ""}.{m.pom ? ` Player of the match: ${m.pom}.` : ""}{m.toss ? <Note label="Toss">{m.toss}</Note> : null}</p>
       <p className="mt-2 text-[13px] text-steel">
+        {m.pack ? <><Link className="underline font-semibold text-ink" to={`/matches/upcoming/${m.pack}`}>What the notes said before the match</Link> · </> : null}
         <a className="underline" href={m.cricinfo} target="_blank" rel="noreferrer">Scorecard on ESPNcricinfo</a>
         {m.hub ? <> · <Link className="underline" to={`/competitions/${m.hub}`}>{m.compLabel} hub</Link></> : null}
         {m.sourceGap ? <Dot k="warn" why="Cricsheet's ball data disagrees with its own result: scorecard only" /> : null}
@@ -93,14 +114,14 @@ export default function Match() {
           </div>))}
       </div>
 
-      {m.worm ? <><SectionHead id="worm" kicker="Worm" title="Runs, over by over" /><div className="mt-4 max-w-[820px]"><Worm worm={m.worm} /></div></> : null}
+      {m.worm ? <><SectionHead id="worm" kicker="Worm" title="Runs, over by over" /><div className="mt-4 max-w-[820px]"><Worm worm={m.worm} fmt={m.format} /></div></> : null}
 
       {m.win ? (
         <>
           <SectionHead id="win" kicker="Win chance" title={m.win.turning ? `Turning point: ball ${m.win.turning.ball}, ${m.win.turning.wicket ? `${m.win.turning.batter} out` : `${m.win.turning.runs} off ${m.win.turning.bowler}`}` : "Win chance"}>
             {m.win.turning ? `${poss(m.win.turning.battingTeam)} chance went from ${m.win.turning.before}% to ${m.win.turning.after}% (${m.win.turning.batter} v ${m.win.turning.bowler}).` : null}
           </SectionHead>
-          <div className="mt-4 max-w-[820px]"><WinLine win={m.win} teams={m.teams} first={first} /></div>
+          <div className="mt-4 max-w-[820px]"><WinLine win={m.win} teams={m.teams} first={first} fmt={m.format} /></div>
           <h3 className="display text-sm text-steel mt-6">Top 3 match swingers (wins added)</h3>
           <Table head={["Player", "Team", "Swing (wins)"]} right={[2]} min={360} rows={m.win.swingers.map((s) => [s.name, s.team, `${s.wins > 0 ? "+" : ""}${s.wins.toFixed(2)}`])} />
           <Caveat className="mt-1">Swing = change in win chance credited to each player over the match; run outs, byes and leg-byes go to the team. <Link className="underline" to="/analysis/swingers">Method</Link></Caveat>

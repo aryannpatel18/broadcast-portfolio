@@ -47,7 +47,7 @@ CR = CR[CR.comp.isin(["ipl", "wpl", "t20i_m_full", "t20i_w_full"]) & CR.match_id
 TP = pd.read_csv(MS / "turning_points.csv")
 TP = TP[TP.comp.isin(["ipl", "wpl", "t20i_m_full", "t20i_w_full"])]
 man = json.loads(MAN.read_text(encoding="utf-8")) if MAN.exists() else {}
-VERSION = "1"  # bump to force a full rewrite when the page schema changes
+VERSION = "2"  # bump to force a full rewrite when the page schema changes
 
 
 def ov(balls, bpo=6):
@@ -123,6 +123,16 @@ def win_block(mid):
         return None
     line = [round(100 * w.p_bat1_before.iloc[0], 1)] + [round(100 * v, 1) for v in w.p_bat1]
     inn2 = int((w.innings == 1).sum())
+    # Over ticks for the x-axis (0/5/10/15/20): index in `line` where each over starts, per innings. Counts every delivery,
+    # so wides and no-balls are placed correctly.
+    ov = w.ball.astype(str).str.split(".").str[0].astype(int).to_numpy()
+    inn = w.innings.to_numpy()
+    ticks = []
+    for k, start in ((1, 0), (2, inn2)):
+        o = ov[inn == k]
+        for t in (0, 5, 10, 15, 20):
+            if t == 0 or (o >= t).any():
+                ticks.append([start + int((o < t).sum()), t, k])
     t = TP[TP.match_id == mid]
     tp = None
     if len(t):
@@ -133,10 +143,14 @@ def win_block(mid):
     c = CR[CR.match_id == mid].groupby(["pid", "team"]).v.sum().sort_values(ascending=False)
     sw = [{"name": nm(p), "team": tm, "wins": round(float(v), 2)} for (p, tm), v in c.head(3).items()]
     comp = w.comp.iloc[0]
-    return {"line": line, "inn2": inn2, "turning": tp, "swingers": sw, "lookup": {"ipl": "IPL", "wpl": "WPL (+WBBL look-up; indicative)",
+    return {"line": line, "inn2": inn2, "ticks": ticks, "turning": tp, "swingers": sw, "lookup": {"ipl": "IPL", "wpl": "WPL (+WBBL look-up; indicative)",
             "t20i_m_full": "men's full-member T20Is", "t20i_w_full": "women's full-member T20Is"}[comp]}
 
 
+# "What the notes said before the match": a published pack whose fixture is now this match (packs/fixture_state.py).
+_pidx = json.loads((SITE / "src" / "data" / "packs" / "index.json").read_text(encoding="utf-8"))
+PACKS = {x["resultId"]: x["slug"] for x in _pidx
+         if x.get("resultId") and x.get("published") and (SITE / "src" / "data" / "packs" / f"{x['slug']}.json").exists()}
 index = []
 written = 0
 for comp in sorted(M.comp.unique()):
@@ -155,12 +169,12 @@ for comp in sorted(M.comp.unique()):
         idx = {"id": mid, "date": f"{r.date:%Y-%m-%d}", "comp": comp, "compLabel": LABEL[comp], "teams": [r.team1, r.team2], "event": r.event,
                "matchNo": None if pd.isna(r.match_number) else str(r.match_number), "result": result_text(r), "venue": r.venue, "season": str(r.season)}
         index.append(idx)
-        h = hashlib.md5((VERSION + str(len(x)) + str(int(x.total_runs.sum())) + idx["result"] + str(mid in WL_IDS)).encode()).hexdigest()
+        h = hashlib.md5((VERSION + str(len(x)) + str(int(x.total_runs.sum())) + idx["result"] + str(mid in WL_IDS) + str(PACKS.get(mid))).encode()).hexdigest()
         if man.get(str(mid)) == h and (OUT / f"{mid}.json").exists():
             continue
         page = {**idx, "format": fmt, "city": r.city, "toss": f"{r.toss_winner} won the toss and chose to {r.toss_decision}" if isinstance(r.toss_winner, str) else None,
                 "pom": r.player_of_match if isinstance(r.player_of_match, str) else None, "hub": HUB.get(comp),
-                "sourceGap": r.match_id in GAPS, "cricinfo": f"https://www.espncricinfo.com/ci/engine/match/{mid}.html",
+                "sourceGap": r.match_id in GAPS, "pack": PACKS.get(mid), "cricinfo": f"https://www.espncricinfo.com/ci/engine/match/{mid}.html",
                 "innings": [innings_block(x[x.innings == i], bpo) for i in sorted(x.innings.unique())] if len(x) else []}
         if not page["sourceGap"] and len(x):
             if fmt != "Test":

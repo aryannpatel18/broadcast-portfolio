@@ -12,7 +12,7 @@ import pandas as pd
 
 from packs.data import DATA
 
-SKIP_KEYS = {"names", "venue_full", "source_url", "source", "url", "slug", "id", "player_id", "matchId", "match_id",
+SKIP_KEYS = {"names", "venue_full", "venueFull", "source_url", "source", "url", "slug", "id", "player_id", "matchId", "match_id",
              "full_name", "coverage_note"}
 
 

@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 from packs.data import deliveries, matches, player_names, slugify  # noqa: E402
 from packs.fixture_state import state  # noqa: E402
+from packs.display import short_ground  # noqa: E402
 
 GAPS = set(pd.read_csv(ROOT / "data" / "processed" / "source_gaps.csv").match_id) if (ROOT / "data" / "processed" / "source_gaps.csv").exists() else set()
 _G = pd.read_csv(ROOT / "data" / "grounds.csv").fillna("")
@@ -104,7 +105,7 @@ def fixtures(comp, series):
         st, rid = state(comp, r.date, r.end_date if isinstance(r.end_date, str) else None, r.team1, r.team2)
         if st == "awaiting":
             continue  # played, not in the data yet: hidden (counted by the caller via fixtures_awaiting)
-        rows.append({"state": st, "resultId": rid, **{"date": r.date, "team1": r.team1, "team2": r.team2, "venue": r.venue, "city": r.city, "matchNo": r.match_no,
+        rows.append({"state": st, "resultId": rid, "series": series, "venueFull": r.venue, **{"date": r.date, "team1": r.team1, "team2": r.team2, "venue": short_ground(r.venue), "city": r.city, "matchNo": r.match_no,
                      "status": r.status, "slug": s, "pack": "published" if s in pub else "draft" if s in draft else "none", "source": r.source_url}})
     return rows
 
