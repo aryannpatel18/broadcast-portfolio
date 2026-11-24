@@ -6,6 +6,7 @@ import { Link, useParams } from "react-router-dom";
 import { useCrumb } from "../components/Crumbs.jsx";
 import { SectionHead, Table } from "../components/hub.jsx";
 import { fmtDate } from "../lib/format.js";
+import { Caveat, Dot, Note } from "../components/Dot.jsx";
 
 const poss = (t) => (t.endsWith("s") ? `${t}'` : `${t}'s`);
 const PH = { powerplay: "Powerplay", middle: "Middle", death: "Death" };
@@ -64,31 +65,31 @@ export default function Match() {
   const first = m.innings[0]?.team;
   return (
     <article className="mx-auto max-w-[1200px] px-4 pt-6 pb-16">
-      <div className="display text-sm text-live">{m.compLabel} · {m.event}{m.matchNo ? ` · Match ${m.matchNo}` : ""} · {fmtDate(m.date)} · {m.venue}</div>
+      <div className="display text-sm text-live">{m.compLabel} · {fmtDate(m.date)} · {m.venue}</div>
       <h1 className="head text-[2.2rem] md:text-[3.4rem] leading-[1.05] mt-2 anim-rise">{m.result}</h1>
-      <p className="mt-2 text-[16px]">{m.teams.join(" v ")}{m.toss ? ` · ${m.toss}` : ""}{m.pom ? ` · Player of the match: ${m.pom}` : ""}</p>
-      <p className="mt-1 text-[13px] text-steel">
+      <p className="mt-3 text-[16px] max-w-[65ch]">{m.teams.join(" v ")}, {m.event}{m.matchNo ? `, match ${m.matchNo}` : ""}.{m.pom ? ` Player of the match: ${m.pom}.` : ""}{m.toss ? <Note label="Toss">{m.toss}</Note> : null}</p>
+      <p className="mt-2 text-[13px] text-steel">
         <a className="underline" href={m.cricinfo} target="_blank" rel="noreferrer">Scorecard on ESPNcricinfo</a>
         {m.hub ? <> · <Link className="underline" to={`/competitions/${m.hub}`}>{m.compLabel} hub</Link></> : null}
-        {m.sourceGap ? <span className="cov cov-gap ml-2">Cricsheet's ball data disagrees with its own result: scorecard only</span> : null}
+        {m.sourceGap ? <Dot k="warn" why="Cricsheet's ball data disagrees with its own result: scorecard only" /> : null}
       </p>
 
       <SectionHead id="scorecard" kicker="Scorecard summary" title="Top batters and bowlers, each innings" />
-      <div className="grid grid-cols-12 gap-4 mt-4">
+      <div className="grid grid-cols-12 gap-x-8 gap-y-10 mt-6">
         {m.innings.map((inn, i) => (
-          <div key={i} className="col-span-12 md:col-span-6 data-panel cut p-4">
+          <div key={i} className="col-span-12 md:col-span-6 border-t-[3px] border-ink pt-3">
             <div className="flex justify-between items-baseline">
-              <span className="display text-[13px]" style={{ color: "var(--acc)" }}>{inn.team}{m.innings.length > 2 ? ` · innings ${i + 1}` : ""}</span>
+              <span className="display text-[13px] text-live">{inn.team}{m.innings.length > 2 ? ` · innings ${i + 1}` : ""}</span>
               <span className="num text-[22px]">{inn.runs}/{inn.wkts} <span className="text-[13px] opacity-75">({inn.overs} ov)</span></span>
             </div>
             <table className="w-full text-[14px] mt-3"><tbody>
-              {inn.bat.map((b) => <tr key={b.name} className="border-t border-white/15"><td className="py-1">{b.name}</td><td className="text-[12px] opacity-70">{b.out}</td>
+              {inn.bat.map((b) => <tr key={b.name} className="border-t border-rule"><td className="py-1">{b.name}</td><td className="text-[12px] opacity-70">{b.out}</td>
                 <td className="num text-right">{b.runs} ({b.balls})</td><td className="num text-right text-[12px] opacity-70">{b["4s"]}x4 {b["6s"]}x6</td></tr>)}
             </tbody></table>
             <table className="w-full text-[14px] mt-2"><tbody>
-              {inn.bowl.map((b) => <tr key={b.name} className="border-t border-white/15"><td className="py-1">{b.name}</td><td className="num text-right">{b.wkts}/{b.runs}</td><td className="num text-right text-[12px] opacity-70">{b.overs} ov</td></tr>)}
+              {inn.bowl.map((b) => <tr key={b.name} className="border-t border-rule"><td className="py-1">{b.name}</td><td className="num text-right">{b.wkts}/{b.runs}</td><td className="num text-right text-[12px] opacity-70">{b.overs} ov</td></tr>)}
             </tbody></table>
-            <div className="text-[11px] opacity-70 mt-2">Extras {inn.extras}. Balls faced exclude wides; bowler runs exclude byes and leg-byes.</div>
+            <div className="text-[12px] text-steel mt-2">Extras {inn.extras}.<Note label="How these are counted">Balls faced exclude wides; bowler runs exclude byes and leg-byes.</Note></div>
           </div>))}
       </div>
 
@@ -102,7 +103,7 @@ export default function Match() {
           <div className="mt-4 max-w-[820px]"><WinLine win={m.win} teams={m.teams} first={first} /></div>
           <h3 className="display text-sm text-steel mt-6">Top 3 match swingers (wins added)</h3>
           <Table head={["Player", "Team", "Swing (wins)"]} right={[2]} min={360} rows={m.win.swingers.map((s) => [s.name, s.team, `${s.wins > 0 ? "+" : ""}${s.wins.toFixed(2)}`])} />
-          <p className="text-[12px] text-steel mt-1">Swing = change in win chance credited to each player over the match; run outs, byes and leg-byes go to the team. <Link className="underline" to="/analysis/swingers">Method</Link></p>
+          <Caveat className="mt-1">Swing = change in win chance credited to each player over the match; run outs, byes and leg-byes go to the team. <Link className="underline" to="/analysis/swingers">Method</Link></Caveat>
         </>
       ) : m.format === "T20" || m.format === "100" ? <p className="text-[13px] text-steel mt-8">Win chance isn't shown: it needs a calibrated look-up, which exists only for the IPL, WPL and full-member T20Is.</p> : null}
 
@@ -111,14 +112,14 @@ export default function Match() {
           <SectionHead id="phases" kicker="Phases" title="Runs and wickets by phase" />
           <Table head={["Team", "Phase", "Runs", "Wkts", "Balls", "Runs/over"]} right={[2, 3, 4, 5]} min={520}
             rows={m.phases.flatMap((p) => p.rows.map((r) => [p.team, PH[r.phase], r.runs, r.wkts, r.balls, r.rpo.toFixed(2)]))} />
-          <p className="text-[12px] text-steel mt-1">{m.format === "ODI" ? "ODI phases: overs 1-10, 11-40, 41-50." : m.format === "100" ? "The Hundred: sets 1-5, 6-15, 16-20 of five balls." : "T20 phases: overs 1-6, 7-15, 16-20."}</p>
+          <Caveat className="mt-1">{m.format === "ODI" ? "ODI phases: overs 1-10, 11-40, 41-50." : m.format === "100" ? "The Hundred: sets 1-5, 6-15, 16-20 of five balls." : "T20 phases: overs 1-6, 7-15, 16-20."}</Caveat>
         </>
       ) : null}
 
       <SectionHead id="facts" kicker="Unique facts" title="Records set in this match" />
-      {m.facts?.length ? <ul className="mt-3 space-y-2 text-[15px]">{m.facts.map((f) => <li key={f}>{f} <span className="cov cov-unchecked">not checked</span></li>)}</ul>
+      {m.facts?.length ? <ul className="mt-3 space-y-2 text-[15px]">{m.facts.map((f) => <li key={f}>{f}<Dot k="no" why="not checked against the scorecard" /></li>)}</ul>
         : <p className="mt-3 text-[14px] text-steel">No ground record set in this match (needs 5+ earlier matches at the ground in this competition in the data).</p>}
-      <p className="text-[12px] text-steel mt-6">Cricsheet ball-by-ball. Records cover only matches in the data; Cricsheet withholds Afghanistan matches.</p>
+      <Caveat className="mt-6">Cricsheet ball-by-ball. Records cover only matches in the data; Cricsheet withholds Afghanistan matches.</Caveat>
     </article>
   );
 }

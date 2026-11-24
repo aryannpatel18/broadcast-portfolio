@@ -10,6 +10,7 @@ import { Btn, cardNums, f1, f2, Fixtures, GraphicToggle, Hero, KeyPlayers, Metho
   Stripe, SubNav, Table, TypeNote, VenueCard, pct } from "../components/hub.jsx";
 import { fmtDate } from "../lib/format.js";
 import { HubTemplate, useHub } from "./Hub.jsx";
+import { Caveat, Dot } from "../components/Dot.jsx";
 
 const C = data.colours;
 const L = data.lastSeason;
@@ -40,7 +41,7 @@ function Teams() {
         <div className="flex-1 pl-4 md:pl-6 min-w-0">
           <h3 className="head text-2xl md:text-3xl">{T.team}</h3>
           <p className="mt-1 text-[16px]">{L}: won <span className="num">{T.won}</span> of {T.played}{T.champion ? ", champions" : ""}. Current run: {T.current}. Titles: {T.titles.length ? T.titles.join(", ") : "none"}; finals: {T.finals}.</p>
-          {T.team === "Delhi Capitals" ? <p className="mt-1 text-[15px]"><span className="cov cov-gap mr-1">storyline</span> {dc.finals} finals, no title: lost {dc.lost.map((f) => `${f.season} to ${f.to}`).join(", ")}.</p> : null}
+          {T.team === "Delhi Capitals" ? <p className="mt-1 text-[15px]"><span className="display text-[11px] text-live mr-1">Storyline</span> {dc.finals} finals, no title: lost {dc.lost.map((f) => `${f.season} to ${f.to}`).join(", ")}.</p> : null}
           <div className="grid grid-cols-12 gap-x-6 gap-y-6 mt-5">
             <div className="col-span-12 md:col-span-5">
               <div className="display text-[12px] text-steel">Phase numbers v league · {L}</div>
@@ -98,13 +99,13 @@ function Players() {
   return (
     <>
       <SectionHead id="players" kicker="Players · Match Swingers on the WPL" title="Who swings WPL matches">
-        <span className="cov cov-gap mr-1">indicative: {data.seasons.length} seasons, smaller sample than the IPL</span> "Clearly" only beyond the 95% margin.
+        <span className="mr-1">Indicative: {data.seasons.length} seasons, smaller sample than the IPL.</span> "Clearly" only beyond the 95% margin.
       </SectionHead>
       <div className="flex flex-wrap gap-2 mt-4">
         {TABS.map(([k, l]) => <Btn key={k} on={tab === k} onClick={() => setTab(k)}>{l}</Btn>)}
         {(tab === "bat" || tab === "bowl") && <span className="ml-auto flex gap-2">{data.periods.map((p) => <Btn key={p} on={per === p} onClick={() => setPer(p)}>{p}</Btn>)}</span>}
       </div>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mt-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-10 mt-6">
         {cards.slice(0, 8).map((x) => <PlayerCard key={x.name} {...x} c={C[x.team]} />)}
       </div>
       <p className="text-[13px] text-steel mt-2">{note}</p>
@@ -113,19 +114,19 @@ function Players() {
         <Table head={["Player", "2027 squad", "Country", "Record (30+ balls faced or 60+ bowled)"]} min={720}
           rows={data.overseas.map((o) => [o.name, o.squad, o.country,
             o.records.map((r) => [r.bf ? `${r.comp}: ${bat(r.runs, r.bf, r.outs)}` : null, r.bb ? `${r.comp}: ${r.wkts} wkts, econ ${f2(r.econ)} (${r.bb} balls)` : null].filter(Boolean).join(" · ")).join(" · ")])} />
-        <p className="text-[12px] text-steel mt-1">Each competition on its own; nothing added across them.</p>
+        <Caveat className="mt-1">Each competition on its own; nothing added across them.</Caveat>
       </More>
       <More label={`Newly capped Indians: WPL v India T20Is (${data.newCaps.length})`}>
         <Table head={["Player", "2027 squad", "First India game", "WPL", "India T20Is"]} min={720}
           rows={data.newCaps.map((r) => [r.name, r.squad, fmtDate(r.first), `${r.wplM} M · ${[r.wpl.bf ? bat(r.wpl.runs, r.wpl.bf, r.wpl.outs) : null, r.wpl.bb ? bowl(r.wpl.wkts, r.wpl.bb, r.wpl.rc) : null].filter(Boolean).join(" · ") || "–"}`,
             [r.t20i.bf ? bat(r.t20i.runs, r.t20i.bf, r.t20i.outs) : null, r.t20i.bb ? bowl(r.t20i.wkts, r.t20i.bb, r.t20i.rc) : null].filter(Boolean).join(" · ") || "–"])} />
-        <p className="text-[12px] text-steel mt-1"><span className="cov cov-gap">may be incomplete</span> First India match in the data from 2025 on; Cricsheet can miss matches.</p>
+        <Caveat className="mt-1" label={<>Coverage<Dot k="warn" why="may be incomplete" /></>}>First India match in the data from 2025 on; Cricsheet can miss matches.</Caveat>
       </More>
       <More label={`Uncapped Indians in 2027 squads with WPL games (${data.uncapped.length})`}>
         <Table head={["Player", "2027 squad", "M", "Batting", "Bowling", "Swing"]} right={[2]} min={640}
           rows={data.uncapped.map((r) => [r.name, r.squad, r.matches, r.bf ? bat(r.runs, r.bf, r.outs) : "–", r.bb ? `${r.wkts} wkts in ${ov(r.bb)} ov, econ ${f2(r.econ)}` : "–",
             r.swingBat != null ? `bat ${sgn(r.swingBat)}` : r.swingBowl != null ? `bowl ${sgn(r.swingBowl)}` : "–"])} />
-        <p className="text-[12px] text-steel mt-1"><span className="cov cov-unchecked">not checked</span> No India international in the data. Domestic records are not in Cricsheet.</p>
+        <Caveat className="mt-1" label={<>Coverage<Dot k="no" why="not checked" /></>}>No India international in the data. Domestic records are not in Cricsheet.</Caveat>
       </More>
     </>
   );
@@ -137,14 +138,14 @@ function Venues() {
     <>
       <SectionHead id="venues" kicker={`Venues · WPL ${data.span}`} title="Vadodara, then the Wankhede">2027 is played at Kotambi Stadium and the Wankhede. The Wankhede has no WPL match yet, so its cards are other competitions, labelled.</SectionHead>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
-        {data.venueCards.filter((v) => v.venue.startsWith("Kotambi")).map((v) => <VenueCard key={v.venue} v={{ ...v, label: `2027 host · ${v.label}` }} tag={<span className="cov cov-clear">WPL</span>} />)}
-        {wk.map((v) => <VenueCard key={v.label} v={{ ...v, label: `2027 host · ${v.label}` }} tag={<span className="cov cov-gap">not WPL: {v.label.toLowerCase()}</span>} />)}
+        {data.venueCards.filter((v) => v.venue.startsWith("Kotambi")).map((v) => <VenueCard key={v.venue} v={{ ...v, label: `2027 host · ${v.label}` }} tag={<span className="text-[13px] text-steel">WPL</span>} />)}
+        {wk.map((v) => <VenueCard key={v.label} v={{ ...v, label: `2027 host · ${v.label}` }} tag={<span className="text-[13px] text-steel">not WPL: {v.label.toLowerCase()}</span>} />)}
       </div>
       <TypeNote />
       <More label={`More: past WPL grounds (${data.venueCards.filter((v) => !v.venue.startsWith("Kotambi")).length})`}>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">{data.venueCards.filter((v) => !v.venue.startsWith("Kotambi")).map((v) => <VenueCard key={v.venue} v={v} />)}</div>
       </More>
-      <p className="text-[12px] text-steel mt-2">Bowler types for women's cricket are not in the data yet, so spin shares are blank. Men's IPL numbers are shown only for the ground, never mixed with the WPL.</p>
+      <Caveat className="mt-2">Bowler types for women's cricket are not in the data yet, so spin shares are blank. Men's IPL numbers are shown only for the ground, never mixed with the WPL.</Caveat>
       <More label={`More: every WPL ground, highest totals (${data.venues.length})`}>
         <Table head={["Ground", "Seasons", "M", "Avg 1st inns", "Bat first won", "Highest"]} right={[2, 3, 5]} min={720}
           rows={data.venues.map((v) => [v.venue, v.seasons, v.matches, f1(v.firstInns), `${v.batFirstWon} of ${v.results}`, v.highest])} />
@@ -208,7 +209,7 @@ export default function Wpl() {
   return (
     <HubTemplate h={h}
       hero={
-      <Hero kicker={`WPL 2027 · Women's Premier League · data through ${fmtDate(data.dataThrough)}`} title="The WPL, by the numbers"
+      <Hero kicker={`WPL 2027 · Women's Premier League`} title="The WPL, by the numbers"
         sub={`Five teams; ${data.season.rows[0].value}. Vadodara first, then the Wankhede.`} match1={m1} colours={C}
         story={{ kicker: `Headline · WPL v men's IPL · ${L}`, big: `${f2(g.powerplay.gap)} → ${f2(g.death.gap)}`,
           line: "runs an over behind the IPL: powerplay gap, then death gap", sample: `WPL ${G.wplMatches} matches, IPL ${G.iplMatches} · two competitions side by side` }}
@@ -220,9 +221,9 @@ export default function Wpl() {
 <More label="Season 2027: official announcements">
         <Table head={["", "WPL 2027", "Status", "Source"]} min={620}
           rows={data.season.rows.map((r) => [<span className="display text-xs">{r.item}</span>, r.value,
-            <span className={`cov ${r.status.startsWith("official") ? "cov-clear" : "cov-unchecked"}`}>{r.status}</span>,
+            <span className={r.status.startsWith("official") ? "" : "text-steel"}>{r.status}</span>,
             r.url ? <a className="underline" href={r.url} target="_blank" rel="noreferrer">wplt20.com</a> : "–"])} />
-        <p className="text-[12px] text-steel mt-1">Notes packs publish automatically once every automated check passes ("auto-checked"); hand-checked packs say "verified".</p>
+        <Caveat className="mt-1">Notes packs publish automatically once every automated check passes ("Checked automatically"); hand-checked packs say "Verified by hand".</Caveat>
       </More>
 <Stats /></>,
         method: (

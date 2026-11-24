@@ -1,9 +1,11 @@
 // Season hub building blocks (docs/nav-hubs-plan.md), shared by /bbl and /wpl. Every number comes from the league JSON
 // passed in. Team colours (data/team_colours.csv, confirmed by Aryan) appear ONLY as stripes and chips.
+// Decluttered (docs/declutter-brief.md): one black panel per section, coverage as dots, caveats behind (i).
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import Stage from "./Stage.jsx";
 import { fixtureState, fmtDate } from "../lib/format.js";
+import { Dot, FactText, Note } from "./Dot.jsx";
 
 export const SECTIONS = [["overview", "Overview"], ["teams", "Teams"], ["players", "Players"], ["venues", "Venues"], ["fixtures", "Fixtures"], ["stats", "Stats"], ["method", "Method"]];
 export const sgn = (v, d = 2) => (v == null ? "–" : `${v > 0 ? "+" : v < 0 ? "−" : ""}${Math.abs(v).toFixed(d)}`);
@@ -64,14 +66,13 @@ export function Hero({ kicker, title, sub, match1, colours, story, links }) {
       <div className="col-span-12 lg:col-span-7">
         <div className="display text-sm text-live">{kicker}</div>
         <h1 className="head text-[2.4rem] md:text-[3.6rem] leading-[1.05] mt-2 anim-rise">{title}</h1>
-        <p className="mt-3 text-lg max-w-2xl">{sub}</p>
-        <div className="data-panel cut p-5 mt-6">
-          <div className="display text-xs" style={{ color: "var(--acc)" }}>{story.kicker}</div>
+        <p className="mt-3 text-lg max-w-[65ch]">{sub}</p>
+        <div className="border-l-[3px] border-live pl-4 mt-8 max-w-[65ch]">
+          <div className="display text-xs text-live">{story.kicker}</div>
           <div className="mt-2 flex items-baseline gap-3 flex-wrap">
             <span className="num text-[2.6rem] leading-none text-live">{story.big}</span>
-            <span className="text-[16px]">{story.line}</span>
+            <span className="text-[16px]"><FactText text={story.line} />{story.sample ? <Note label="Sample">{story.sample}</Note> : null}</span>
           </div>
-          <div className="text-xs mt-2 opacity-75">{story.sample}</div>
         </div>
       </div>
       <div className="col-span-12 lg:col-span-5">
@@ -109,7 +110,7 @@ export function SubNav({ sections = SECTIONS }) {
     return () => io.disconnect();
   }, []);
   return (
-    <div className="sticky top-[45px] z-30 bg-studio border-b border-rule mt-8 -mx-4 px-4">
+    <div className="sticky top-[49px] z-30 bg-studio border-b border-rule mt-10 -mx-4 px-4">
       <ul className="flex gap-1 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" aria-label="On this page">
         {sections.map(([id, l]) => (
           <li key={id}>
@@ -123,11 +124,11 @@ export function SubNav({ sections = SECTIONS }) {
 
 export function SectionHead({ id, kicker, title, children }) {
   return (
-    <div id={id} className="scroll-mt-28 pt-12">
+    <div id={id} className="scroll-mt-28 pt-16 md:pt-24">
       <div className="rule2 mb-4" />
       <div className="display text-sm text-live">{kicker}</div>
       <h2 className="head text-3xl md:text-4xl mt-1">{title}</h2>
-      {children ? <p className="mt-2 max-w-3xl text-[16px]">{children}</p> : null}
+      {children ? <p className="mt-2 max-w-[65ch] text-[16px]">{children}</p> : null}
     </div>
   );
 }
@@ -164,7 +165,6 @@ export function cardNums(kind, n, third) {
 }
 
 export function PlayerCard({ name, team, c, role, nums, verdict, pid }) {
-  const cls = verdict?.startsWith("clearly positive") ? "cov-clear" : verdict?.startsWith("clearly") ? "cov-gap" : "cov-unchecked";
   return (
     <div className="flex border border-rule bg-[color-mix(in_srgb,var(--studio)_92%,var(--ink))]">
       <Stripe c={c} w={5} />
@@ -174,7 +174,7 @@ export function PlayerCard({ name, team, c, role, nums, verdict, pid }) {
         <div className="grid grid-cols-3 gap-2 mt-3">
           {nums.map(([v, l]) => <div key={l}><div className="num text-[18px] leading-none">{v}</div><div className="display text-[10px] text-steel mt-1">{l}</div></div>)}
         </div>
-        {verdict ? <div className={`cov ${cls} mt-3`}>{verdict}</div> : null}
+        {verdict ? <div className={`text-[13px] mt-3 ${verdict.startsWith("clearly positive") ? "text-live" : "text-steel"}`}>{verdict[0].toUpperCase() + verdict.slice(1)}</div> : null}
       </div>
     </div>
   );
@@ -203,26 +203,26 @@ export function GraphicToggle({ id, filename, footer, children }) {
 
 export const TYPE_MIN = 80; // bowler type known for under 80% of balls -> "may be incomplete" (footnote: TypeNote)
 export function TypeNote() {
-  return <p className="text-[12px] text-steel mt-2">* Spin share counts only balls whose bowler type is known; under {TYPE_MIN}% known, it may be incomplete.</p>;
+  return null; // the bowler-type caveat now sits behind (i) on each venue card's spin share
 }
 
 export function VenueCard({ v, tag, extra }) {
   return (
-    <div className="data-panel cut p-4 flex flex-col">
-      <div className="display text-[12px]" style={{ color: "var(--acc)" }}>{v.label}</div>
+    <div className="border-t-[3px] border-ink pt-3 flex flex-col">
+      <div className="display text-[12px] text-live">{v.label}</div>
       <div className="head text-[20px] leading-tight mt-1">{v.venue}</div>
       <dl className="grid grid-cols-2 gap-x-4 gap-y-2 mt-3 text-[13px]">
-        <div><dt className="opacity-70 display text-[10px]">Matches</dt><dd className="num text-[18px]">{v.matches}</dd></div>
-        <div><dt className="opacity-70 display text-[10px]">Par (avg 1st inns)</dt><dd className="num text-[18px]">{f1(v.par)}</dd></div>
-        <div><dt className="opacity-70 display text-[10px]">Bat first won</dt><dd className="num text-[18px]">{v.batFirstWon} of {v.results}</dd></div>
-        <div><dt className="opacity-70 display text-[10px]">Chasing won</dt><dd className="num text-[18px]">{v.chaseWon} of {v.results}</dd></div>
-        <div className="col-span-2"><dt className="opacity-70 display text-[10px]">Spin share of balls</dt>
-          <dd>{v.spinPct == null ? <span className="cov cov-unchecked">bowler types not in the data yet</span>
-            : <><span className="num text-[18px]">{f1(v.spinPct)}%</span> <span className="text-[11px] opacity-75">(type known for {f1(v.typeKnownPct)}% of balls)</span>
-              {v.typeKnownPct < TYPE_MIN ? <span className="cov cov-gap ml-1">may be incomplete*</span> : null}</>}</dd></div>
+        <div><dt className="text-steel display text-[10px]">Matches</dt><dd className="num text-[18px]">{v.matches}</dd></div>
+        <div><dt className="text-steel display text-[10px]">Par (avg 1st inns)</dt><dd className="num text-[18px]">{f1(v.par)}</dd></div>
+        <div><dt className="text-steel display text-[10px]">Bat first won</dt><dd className="num text-[18px]">{v.batFirstWon} of {v.results}</dd></div>
+        <div><dt className="text-steel display text-[10px]">Chasing won</dt><dd className="num text-[18px]">{v.chaseWon} of {v.results}</dd></div>
+        <div className="col-span-2"><dt className="text-steel display text-[10px]">Spin share of balls</dt>
+          <dd>{v.spinPct == null ? <span className="text-steel">Not in the data yet<Dot k="no" why="bowler types not in the data yet" /></span>
+            : <><span className="num text-[18px]">{f1(v.spinPct)}%</span>{v.typeKnownPct < TYPE_MIN ? <Dot k="warn" why={`bowler type known for only ${f1(v.typeKnownPct)}% of balls`} /> : null}
+              <Note label="Bowler types">Counts only balls whose bowler type is known: {f1(v.typeKnownPct)}% here. Under {TYPE_MIN}% known, the share may be incomplete.</Note></>}</dd></div>
       </dl>
       {tag ? <div className="mt-3">{tag}</div> : null}
-      {extra ? <div className="text-[12px] mt-2 opacity-80">{extra}</div> : null}
+      {extra ? <div className="text-[13px] mt-2 text-steel">{extra}</div> : null}
     </div>
   );
 }
@@ -242,7 +242,7 @@ export function Fixtures({ rows, colours, show = 10 }) {
             <span className="col-span-8 sm:col-span-2 text-[13px] text-steel">{f.venue}</span>
             <span className="col-span-4 sm:col-span-1 text-right">
               {f.pack === "published" ? <Link className="underline display text-[11px]" to={`/matches/upcoming/${f.slug}`}>Pack →</Link>
-                : <span className="cov cov-unchecked">{f.pack === "draft" ? "coming" : "no pack"}</span>}
+                : <span className="text-[12px] text-steel">{f.pack === "draft" ? "Pack coming" : "No pack"}</span>}
             </span>
           </li>))}
       </ul>
@@ -255,8 +255,8 @@ export function StatStrip({ items }) {
   return (
     <div className="grid grid-cols-12 gap-3 mt-4">
       {items.map(([k, v]) => (
-        <div key={k} className="col-span-12 sm:col-span-6 lg:col-span-4 data-panel cut p-4">
-          <div className="display text-xs" style={{ color: "var(--acc)" }}>{k}</div>
+        <div key={k} className="col-span-12 sm:col-span-6 lg:col-span-4 border-t-[3px] border-ink pt-3">
+          <div className="display text-xs text-live">{k}</div>
           <div className="mt-1 text-[15px]">{v}</div>
         </div>))}
     </div>
@@ -265,7 +265,7 @@ export function StatStrip({ items }) {
 
 export function Method({ children }) {
   return (
-    <div id="method" className="scroll-mt-28 pt-12">
+    <div id="method" className="scroll-mt-28 pt-16 md:pt-24">
       <div className="rule2 mb-4" />
       <details>
         <summary className="cursor-pointer select-none"><span className="display text-sm text-live">Method</span>

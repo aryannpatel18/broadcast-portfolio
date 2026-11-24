@@ -6,6 +6,7 @@ import meta from "../data/meta.json";
 import Stage from "../components/Stage.jsx";
 import { CaptainsCall } from "../components/graphics.jsx";
 import { fmtDate } from "../lib/format.js";
+import { Caveat } from "../components/Dot.jsx";
 
 const loaders = import.meta.glob("../data/captains/*.json");
 const NOTE = "Expected values only: nothing here says what another bowler would actually have done.";
@@ -15,7 +16,7 @@ const sgn = (v) => `${v > 0 ? "+" : v < 0 ? "−" : ""}${Math.abs(v).toFixed(1)}
 const ord = (n) => n + (["th", "st", "nd", "rd"][(n % 100 > 10 && n % 100 < 14) ? 0 : n % 10] || "th");
 const label = (m) => `${m.teams[0]} v ${m.teams[1]}`;
 
-function Verdict({ v }) { return <span className={`cov ${VCLS[v]}`}>{VLAB[v]}</span>; }
+function Verdict({ v }) { return <span className={`display text-[11px] ${v === "data's call" ? "text-live" : "text-steel"}`}>{VLAB[v]}</span>; }
 
 function Card({ x, m }) {
   return (
@@ -52,13 +53,10 @@ export default function Captains() {
 
   return (
     <div className="mx-auto max-w-[1200px] px-4 pt-10">
-      <div className="display text-sm text-live">Captain's call · {Object.values(data.comps).reduce((a, c) => a + c.overs, 0).toLocaleString("en-IN")} overs since {data.since} · IPL and men's T20Is between full members</div>
+      <div className="display text-sm text-live">Captain's Call</div>
       <h1 className="head text-[2.6rem] md:text-[4rem] mt-2 anim-rise">Who should bowl the next over?</h1>
-      <p className="mt-4 text-lg max-w-3xl">
-        Before every over, each available bowler's record in that phase, against those two batters, turned into the expected
-        change in win chance. The best of them is the data's call, shown only when it is clearly ahead of the captain's
-        choice. <b>{NOTE}</b>
-      </p>
+      <p className="mt-4 text-lg max-w-[65ch]">Before every over, the bowler the data would pick, set against the captain's choice. <b>{NOTE}</b></p>
+      <Caveat className="mt-2">{Object.values(data.comps).reduce((a, c) => a + c.overs, 0).toLocaleString("en-IN")} overs since {data.since}, IPL and men's T20Is between full members. Each available bowler's record in that phase, against those two batters, is turned into the expected change in win chance; the data's call is shown only when it is clearly ahead of the captain's choice.</Caveat>
 
       {/* Lead: the biggest clear call of 2026 */}
       <section className="grid grid-cols-12 gap-x-4 md:gap-x-6 gap-y-6 mt-10">
@@ -93,7 +91,7 @@ export default function Captains() {
             <p className="text-sm opacity-80 mt-2">
               IPL: {ip.chaseOvers} spinners' death overs in chases ({ip.under10}% needing under 10 an over) v {ipp.chaseOvers} by pace regulars ({ipp.under10}%).
               The batters at the crease were of the same quality (death runs per ball {ip.batQuality.toFixed(2)} v {ipp.batQuality.toFixed(2)} of the average).
-              {" "}<span className="cov cov-unchecked">Men's T20Is: no clear pattern</span>{" "}
+              {" "}<b>Men's T20Is: no clear pattern</b>{" "}
               (median {ts.rrr.toFixed(1)} v {tp.rrr.toFixed(1)}; {ts.chaseOvers} v {tp.chaseOvers} chase overs).
             </p>
             <p className="text-xs opacity-60 mt-2">So a spinner's death record partly comes from softer moments; that's one reason a spinner can't be the data's call at the death.</p>
@@ -145,7 +143,7 @@ export default function Captains() {
                         <span>
                           <span className="font-semibold">{o.actual}</span>
                           {o.verdict === "data's call" && <span className="text-steel"> · data: {o.call}</span>} <Verdict v={o.verdict} />
-                          {o.unusual && <span className="cov cov-unchecked ml-1" title={`${o.unusual}: outside the usual role for this over, but rated ${sgn(o.unusualExp)} pts`}>unusual option: {o.unusual}</span>}
+                          {o.unusual && <span className="text-steel text-[12px] ml-1" title={`${o.unusual}: outside the usual role for this over, but rated ${sgn(o.unusualExp)} pts`}>unusual option: {o.unusual}</span>}
                           <span className="block text-xs text-steel">{o.score}{o.need != null ? `, need ${o.need} off ${o.balls}` : ""} · {o.phase} · went {o.runs} run{o.runs === 1 ? "" : "s"}, {o.wkts} wkt</span>
                         </span>
                         <span className="num text-sm md:text-right col-start-2 md:col-start-auto">exp {sgn(o.actualExp)}{o.verdict === "data's call" ? ` v ${sgn(o.callExp)}` : ""}</span>
@@ -159,7 +157,7 @@ export default function Captains() {
                           <tbody>
                             {o.options.map((p) => (
                               <tr key={p.name} className="border-t border-rule">
-                                <td className="py-1">{p.name}{p.chosen ? " (chosen)" : ""}{p.unusual ? <span className="cov cov-gap ml-2">unusual option worth considering</span> : p.outside ? <span className="cov cov-unchecked ml-2">outside usual role</span> : null}</td>
+                                <td className="py-1">{p.name}{p.chosen ? " (chosen)" : ""}{p.unusual ? <span className="text-live text-[12px] ml-2">unusual option worth considering</span> : p.outside ? <span className="text-steel text-[12px] ml-2">outside usual role</span> : null}</td>
                                 <td className="num text-right">{sgn(p.exp)}</td>
                               </tr>
                             ))}

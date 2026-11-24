@@ -12,6 +12,8 @@ import turning from "../data/turning.json";
 import Stage from "../components/Stage.jsx";
 import { CaptainsCall, DidYouKnow, Matchup, Milestones, PhaseGapCard, PowerSurgeCard, SwingerCard, TeamCard, TurningPoint } from "../components/graphics.jsx";
 import { fmtDate } from "../lib/format.js";
+import { plainFact } from "../lib/facts.js";
+import { Caveat, Dot, Legend } from "../components/Dot.jsx";
 
 const AUD = data.audiences;
 const COV = { clear: ["cov-clear", "clear"], "may be incomplete": ["cov-gap", "may be incomplete"], "not checked": ["cov-unchecked", "not checked"],
@@ -50,23 +52,22 @@ function Card({ s, lines }) {
     <article className="grid grid-cols-12 gap-x-4 md:gap-x-6 gap-y-5 pt-6 mt-12 border-t-4 border-double border-rule" id={s.key}>
       <div className="col-span-12 lg:col-span-5">
         <div className="display text-sm text-live">
-          #{s.rank} · {AUD[s.audience]}{s.new ? " · new" : ""} <span className={`cov ${cov[0]} ml-2`}>{cov[1]}</span>
+          #{s.rank} · {AUD[s.audience]}{s.new ? " · new" : ""} <Dot k={tv ? "warn" : s.verify?.verified ? "ok" : cov[0] === "cov-clear" ? "ok" : cov[0] === "cov-gap" ? "warn" : "no"} why={cov[1]} />
         </div>
         <h2 className="head text-2xl md:text-3xl mt-2">{s.headline}</h2>
         <div className="data-panel cut p-4 mt-4">
           <div className="display text-xs" style={{ color: "var(--acc)" }}>On air · under 30 seconds</div>
           <p className="mt-2 text-[16px] leading-relaxed">"{s.onair}"</p>
         </div>
-        <dl className="mt-4 text-[15px] space-y-2">
-          <div><dt className="display text-[11px] text-steel">Key numbers</dt><dd className="num text-[14px]">{s.numbers}</dd></div>
-          <div><dt className="display text-[11px] text-steel">Sample</dt><dd>{s.sample}</dd></div>
-          <div><dt className="display text-[11px] text-steel">Coverage</dt><dd>{s.cov_note}
-            {s.verify ? <> · scorecards ticked {s.verify.ticked} of {s.verify.lines}</> : null}</dd></div>
-          {s.milestone ? <div><dt className="display text-[11px] text-steel">Milestone</dt>
-            <dd>{s.milestone.now.toLocaleString("en-IN")} as of {fmtDate(s.milestone.asOf)} (official total{s.milestone.source.includes("later") ? " + later matches in the data" : ""}). Hidden automatically once passed.</dd></div> : null}
-          {s.caveat ? <div><dt className="display text-[11px] text-steel">Caveat</dt><dd>{s.caveat}</dd></div> : null}
+        <dl className="mt-5 text-[15px] space-y-3 max-w-[65ch]">
+          <div><dt className="display text-[11px] text-steel">Key numbers</dt><dd className="num text-[14px]">{plainFact(s.numbers)}</dd></div>
           <div><dt className="display text-[11px] text-steel">Why it matters</dt><dd>{s.why}</dd></div>
         </dl>
+        <Caveat className="mt-3" label="Sample and coverage">
+          Sample: {s.sample}. Coverage: {s.cov_note}{s.verify ? `; scorecards ticked ${s.verify.ticked} of ${s.verify.lines}` : ""}.
+          {s.milestone ? ` Milestone: ${s.milestone.now.toLocaleString("en-IN")} as of ${fmtDate(s.milestone.asOf)} (official total${s.milestone.source.includes("later") ? " + later matches in the data" : ""}); hidden automatically once passed.` : ""}
+          {s.caveat ? ` ${s.caveat}` : ""}
+        </Caveat>
         <Link className="underline font-semibold mt-3 inline-block" to={s.page}>Source page: {s.page} →</Link>
       </div>
       <div className="col-span-12 lg:col-span-7 lg:pt-[23px]">
@@ -92,13 +93,11 @@ export default function Storylines() {
 
   return (
     <div className="mx-auto max-w-[1200px] px-4 pt-10 pb-16">
-      <div className="display text-sm text-live">Stat Storylines · data through {fmtDate(data.dataThrough)}</div>
+      <div className="display text-sm text-live">Stat Storylines</div>
       <h1 className="head text-[2.6rem] md:text-[4rem] mt-2 anim-rise">{data.stories.length} stories ready for air</h1>
-      <p className="mt-4 text-lg max-w-3xl">
-        Each story has a headline, a line to read on air, the numbers with their samples and coverage, and a graphic you can export.
-        Ranked by surprise, relevance to the BBL, the WPL and India's home season, and strength of evidence.
-        {tv ? <> {tv} carry a <span className="cov cov-gap">to verify</span> tag until every dismissal is checked on the scorecard.</> : null}
-      </p>
+      <p className="mt-4 text-lg max-w-[65ch]">Each with a headline, a line to read on air, its numbers and an exportable graphic.</p>
+      <Legend className="mt-3" />
+      <Caveat className="mt-2">Ranked by surprise, relevance to the BBL, the WPL and India's home season, and strength of evidence. Data through {fmtDate(data.dataThrough)}.{tv ? ` ${tv} stories show an amber dot until every dismissal is checked on the scorecard.` : ""}</Caveat>
       <div className="flex flex-wrap gap-2 mt-6" role="group" aria-label="Filter by audience">
         <button onClick={() => set(null)} aria-pressed={!sel}
           className={`display text-xs px-3 py-2 border ${!sel ? "bg-panel text-panel-ink border-acc" : "border-rule"}`}>All ({data.stories.length})</button>

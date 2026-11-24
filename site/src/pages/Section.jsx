@@ -9,14 +9,14 @@ export default function Section({ group, path }) {
   return (
     <section className="mx-auto max-w-[1200px] px-4 pt-8 pb-16">
       <div className="display text-sm text-live">{g.label}</div>
-      <h1 className="head text-[2.4rem] md:text-[3.6rem] mt-1 anim-rise">{self.title}</h1>
-      <p className="mt-2 text-lg max-w-2xl">{self.blurb}</p>
-      <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-8">
+      <h1 className="head text-[2.4rem] md:text-[3.6rem] mt-2 anim-rise">{self.title}</h1>
+      <p className="mt-3 text-lg max-w-[65ch]">{self.blurb}</p>
+      <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-10 mt-10">
         {list.map((p) => (
           <li key={p.path}>
-            <Link to={p.path} className="block data-panel cut p-5 h-full hover:outline hover:outline-2 hover:outline-[var(--acc)]">
-              <span className="display text-[16px]" style={{ color: "var(--acc)" }}>{p.title}</span>
-              <span className="block text-[14px] mt-1 opacity-85">{p.blurb}</span>
+            <Link to={p.path} className="group block border-t-[3px] border-ink pt-3 h-full">
+              <span className="display text-[18px] group-hover:text-live">{p.title}</span>
+              <span className="block text-[15px] mt-1 text-steel">{p.blurb}</span>
             </Link>
           </li>))}
       </ul>

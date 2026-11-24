@@ -3,7 +3,8 @@ import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import { useCrumb } from "../components/Crumbs.jsx";
 import { fmtDate } from "../lib/format.js";
-import Cov from "../components/Cov.jsx";
+import { Fact, InfoButton, InfoPanel, Legend, useInfo } from "../components/Dot.jsx";
+import { noUrl } from "../lib/facts.js";
 
 const loaders = import.meta.glob(["../data/packs/*.json", "!../data/packs/index.json"]);
 
@@ -11,12 +12,14 @@ function Strap({ children, className = "" }) {
   return <div className={`bg-live text-white strap pr-14 py-2 pl-4 display text-xl sm:text-2xl inline-block ${className}`}>{children}</div>;
 }
 
+// Section notes (periods, sources, method) sit behind an (i) on the heading (docs/declutter-brief.md 3); they print open.
 function Section({ id, title, note, children }) {
+  const info = useInfo();
   return (
-    <section id={id} className="mt-10 break-inside-avoid scroll-mt-24">
-      <h2 className="display text-2xl sm:text-3xl border-b border-rule pb-1">{title}</h2>
-      {note && <p className="text-sm text-steel mt-1">{note}</p>}
-      <div className="mt-3">{children}</div>
+    <section id={id} className="mt-14 md:mt-20 break-inside-avoid scroll-mt-20">
+      <h2 className="display text-2xl sm:text-3xl border-b border-rule pb-1">{title}{note ? <InfoButton open={info.open} onClick={info.toggle} controls={info.id} label="About this section" /> : null}</h2>
+      {note ? <InfoPanel info={info}>{note}</InfoPanel> : null}
+      <div className="mt-4">{children}</div>
     </section>
   );
 }
@@ -45,22 +48,16 @@ function Table({ cols, rows }) {
 function DidYouKnow({ facts }) {
   if (!facts.length) return null;
   return (
-    <section id="facts" className="mt-8 dyk scroll-mt-24" aria-label="Did you know">
-      <div className="flex items-stretch">
+    <section id="facts" className="mt-12 dyk scroll-mt-20" aria-label="Did you know">
+      <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
         <span className="bg-live text-white display text-lg px-3 py-1.5">Did you know</span>
-        <span className="border border-rule display text-sm px-3 py-2">{facts.length} facts · ranked by rarity</span>
+        <Legend className="pb-1" />
       </div>
       <ol className="data-panel cut divide-y divide-white/10">
         {facts.map((f, i) => (
-          <li key={f.id} className="px-4 py-3 flex gap-4">
+          <li key={f.id} className="px-4 py-4 flex gap-4">
             <span className="num text-3xl text-live leading-none w-6 shrink-0">{i + 1}</span>
-            <div>
-              <p className="text-[17px] font-medium leading-snug">{f.text} <Cov c={f.coverage} note={f.coverage_note} /></p>
-              <p className="text-sm opacity-70 mt-1">
-                {f.sample.replace(/\s*\(https?:[^)]*\)/g, "")} · {f.scope}{f.to_verify ? " · to verify" : ""}
-              </p>
-              {f.coverage !== "clear" && f.coverage_note && <p className="text-xs opacity-60">{f.coverage_note}</p>}
-            </div>
+            <Fact f={f} className="max-w-[65ch] [&_.text-steel]:!text-[color:inherit] [&_.text-steel]:opacity-70" textClass="text-[17px] font-medium leading-snug" />
           </li>
         ))}
       </ol>
@@ -125,6 +122,23 @@ export default function Pack() {
   if (!p) return <section className="mx-auto max-w-[1200px] px-4 pt-12 text-steel">Loading…</section>;
   if (!p.published) return <section className="mx-auto max-w-[1200px] px-4 pt-12"><p>This fixture is provisional; its pack is published once the date is confirmed.</p></section>;
 
+  return <PackBody p={p} />;
+}
+
+function Milestone({ x }) {
+  const info = useInfo();
+  return (
+    <li className="border-t border-rule py-2.5">
+      <span className="font-semibold">{x.player}</span> needs <span className="num">{x.needs}</span> for {x.what}
+      <InfoButton open={info.open} onClick={info.toggle} controls={info.id} label="Where this comes from" />
+      <InfoPanel info={info}>{noUrl(x.basis)}{x.to_verify ? " · to verify before air" : ""}.</InfoPanel>
+    </li>
+  );
+}
+
+// Body split out so its (i) hooks run only once the pack has loaded.
+function PackBody({ p }) {
+  const head = useInfo();
   const fx = p.fixture;
   const [t1, t2] = [fx.team1, fx.team2];
   return (
@@ -133,18 +147,18 @@ export default function Pack() {
         <Link to="/matches/upcoming" className="display text-steel hover:text-ink no-print">← All packs</Link>
         <button onClick={() => window.print()} className="display text-sm border border-rule px-3 py-1 hover:text-live no-print">Print notes</button>
       </div>
-      <p className="display text-live text-lg mt-4">
-        {fx.series} · {fx.match_no}
-        <span title={p.verified ? "Checked by hand against ESPNcricinfo" : "All automated checks passed; coverage tags shown on every fact; not yet checked by hand"}
-          className={`ml-3 text-sm px-2 py-0.5 border ${p.verified ? "border-live" : "border-rule text-steel"}`}>
-          {p.verified ? "Verified by Aryan" : "Auto-checked"}
-        </span>
-      </p>
+      {/* Status shown once, here, in plain words (docs/declutter-brief.md 2) */}
+      <p className="display text-live text-lg mt-4">{fx.series} · {fx.match_no}</p>
       <h1 className="head text-[2.6rem] md:text-[4.5rem] mt-1">{t1} <span className="text-steel">v</span> {t2}</h1>
       <Strap className="mt-4 anim-wipe">{fx.city} · {fmtDate(fx.date)}{fx.end_date ? ` – ${fmtDate(fx.end_date)}` : ""}</Strap>
-      <p className="text-sm text-steel mt-2">
-        {fx.venue}{fx.venue_full && fx.venue_full !== fx.venue ? <span className="text-xs"> ({fx.venue_full})</span> : null}. Notes from data through {fmtDate(p.dataThrough)}. Squads: {t1} {p.squads[t1].source}; {t2} {p.squads[t2].source}.
+      <p className="text-[16px] mt-3 max-w-[65ch]">
+        {fx.venue}. {p.verified ? "Verified by hand against ESPNcricinfo." : "Checked automatically; not yet verified by hand."}
+        <InfoButton open={head.open} onClick={head.toggle} controls={head.id} label="About this pack" />
       </p>
+      <InfoPanel info={head}>
+        {fx.venue_full && fx.venue_full !== fx.venue ? `${fx.venue_full}. ` : ""}Notes from data through {fmtDate(p.dataThrough)}. Squads: {t1} {p.squads[t1].source}; {t2} {p.squads[t2].source}.
+        {p.verified ? "" : " Every automated check passed (official fixture, sourced ground, coverage on every fact, milestones from official totals)."}
+      </InfoPanel>
 
       <DidYouKnow facts={p.facts.top} />
 
@@ -155,10 +169,10 @@ export default function Pack() {
         </p>
         <Table cols={[{ k: "date", label: "Date", f: (r) => fmtDate(r.date) }, { k: "venue", label: "Venue" }, { k: "result", label: "Result", f: (r) => (r.date >= "2025-01-01" && r.match_id ? <Link className="underline" to={`/matches/${r.match_id}`}>{r.result}</Link> : r.result) }]} rows={p.h2h.last5} />
         {p.h2h.last_turning && (
-          <div className="mt-4 data-panel cut px-4 py-3 break-inside-avoid">
-            <div className="display text-[11px] opacity-70">Last meeting's turning point{p.h2h.last_turning.date ? ` · ${fmtDate(p.h2h.last_turning.date)}` : ""}</div>
+          <div className="mt-6 border-l-[3px] border-live pl-4 py-1 break-inside-avoid max-w-[65ch]">
+            <div className="display text-[11px] text-steel">Last meeting's turning point{p.h2h.last_turning.date ? ` · ${fmtDate(p.h2h.last_turning.date)}` : ""}</div>
             {p.h2h.last_turning.none ? (
-              <p className="text-sm opacity-80 mt-1">{p.h2h.last_turning.none}</p>
+              <p className="text-sm text-steel mt-1">{p.h2h.last_turning.none}</p>
             ) : (
               <p className="mt-1 text-[17px]">
                 Ball {p.h2h.last_turning.ball}, {p.h2h.last_turning.innings === 1 ? "1st" : "2nd"} innings: {p.h2h.last_turning.event ? <b>{p.h2h.last_turning.headline}</b> : <><b>{p.h2h.last_turning.batter} v {p.h2h.last_turning.bowler}</b>, {p.h2h.last_turning.what}</>}.{" "}
@@ -216,19 +230,10 @@ export default function Pack() {
         ) : <p className="text-steel">No pairs above the minimum balls.</p>}
       </Section>
 
-      <Section id="milestones" title="Milestones within reach" note="From official career totals (Wikipedia infobox, source per player) plus later matches in the data. To verify before air.">
+      <Section id="milestones" title="Milestones within reach" note={`From official career totals (Wikipedia infobox, source per player) plus later matches in the data. To verify before air.${p.officialCoverage?.missing?.length ? ` No official totals yet for: ${p.officialCoverage.missing.join(", ")}.` : ""}${p.officialCoverage?.note ? ` ${p.officialCoverage.note}.` : ""}`}>
         {p.milestones.length ? (
-          <ul>{p.milestones.map((x) => (
-            <li key={x.player + x.what} className="border-t border-rule py-2">
-              <span className="font-semibold">{x.player}</span> needs <span className="num">{x.needs}</span> for {x.what}
-              <span className="block text-sm text-steel">{x.basis.replace(/\s*\(https?:[^)]*\)/g, "")}{x.to_verify ? " · to verify" : ""}</span>
-            </li>))}
-          </ul>
+          <ul>{p.milestones.map((x) => <Milestone key={x.player + x.what} x={x} />)}</ul>
         ) : <p className="text-steel">None within reach.</p>}
-        {p.officialCoverage?.missing?.length > 0 && (
-          <p className="text-sm text-steel mt-2">No official totals yet for: {p.officialCoverage.missing.join(", ")}.</p>
-        )}
-        {p.officialCoverage?.note && <p className="text-sm text-steel mt-2">{p.officialCoverage.note}.</p>}
       </Section>
 
       <Section title="Captains">

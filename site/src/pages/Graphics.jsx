@@ -2,6 +2,7 @@ import data from "../data/graphics.json";
 import Stage from "../components/Stage.jsx";
 import { TEMPLATES } from "../components/graphics.jsx";
 import { fmtDate } from "../lib/format.js";
+import { Caveat } from "../components/Dot.jsx";
 
 // ?only=<id> renders one stage at full width (used by the command-line PNG export).
 export default function Graphics() {
@@ -21,11 +22,10 @@ export default function Graphics() {
     <section className="mx-auto max-w-[1200px] px-4 pt-10">
       {!only && (
         <>
-          <h1 className="head text-[2.6rem] md:text-[4rem] anim-rise">Graphics package</h1>
-          <p className="mt-4 text-lg max-w-2xl">
-            On-air templates filled from ball-by-ball data, each in a 16:9 frame with its data, sample and coverage in the footer.
-            Every one exports as a 1920×1080 PNG. Data through {fmtDate(data.dataThrough)}.
-          </p>
+          <div className="display text-sm text-live">Graphics</div>
+          <h1 className="head text-[2.6rem] md:text-[4rem] mt-2 anim-rise">Graphics package</h1>
+          <p className="mt-4 text-lg max-w-[65ch]">On-air templates filled from ball-by-ball data; each exports as a 1920×1080 PNG.</p>
+          <Caveat className="mt-2">Each 16:9 frame carries its data, sample and coverage in the footer. Data through {fmtDate(data.dataThrough)}.</Caveat>
         </>
       )}
       <div className="mt-8 grid gap-14">

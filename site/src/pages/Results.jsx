@@ -23,8 +23,8 @@ export default function Results() {
   return (
     <section className="mx-auto max-w-[1200px] px-4 pt-8 pb-16">
       <div className="display text-sm text-live">Matches</div>
-      <h1 className="head text-[2.4rem] md:text-[3.6rem] mt-1 anim-rise">Results</h1>
-      <p className="mt-2 text-lg max-w-2xl">A page for every match from 2025: leagues, full members, and associate teams when they play a full member.</p>
+      <h1 className="head text-[2.4rem] md:text-[3.6rem] mt-2 anim-rise">Results</h1>
+      <p className="mt-3 text-lg max-w-[65ch]">A page for every match from 2025: leagues, full members, and associate teams when they play a full member.</p>
       <div className="flex flex-wrap gap-3 mt-6 items-end">
         <label className="display text-[11px]">Competition<br />
           <select className="mt-1 border border-rule bg-studio px-2 py-1.5 text-[14px] font-sans" value={comp} onChange={(e) => set("comp", e.target.value)}>

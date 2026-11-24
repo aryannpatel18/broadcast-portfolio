@@ -86,36 +86,41 @@
    "id": "h2h",
    "title": "Head to head",
    "what": "Record in this format, last five meetings with results.",
-   "example": "Tests in the data since 2003: 48 matches, India 19, Australia 16, 13 other. Last meeting: Australia won by 6 wickets (SCG, Sydney)."
+   "example": "India 19, Australia 16 in 48 Tests since 2003. Last meeting: Australia won by 6 wickets.",
+   "note": "13 drawn or no result. Last meeting at SCG, Sydney. Matches in Cricsheet data; Cricsheet can miss matches."
   },
   {
    "id": "venue",
    "title": "Venue",
    "what": "Ground record, first-innings average, highest total, batting first v second, pace v spin wickets.",
-   "example": "VCA Stadium, Nagpur: 7 Tests in the data; India won 5 of 7, Australia 0 of 2. Average first innings 302.7 (7 innings)."
+   "example": "India have won 5 of 7 Tests here since 2008; Australia 0 of 2. Average first innings: 302.7.",
+   "note": "VCA Stadium, Nagpur: 7 Tests in the data; average from 7 first innings."
   },
   {
    "id": "form",
    "title": "Form",
    "what": "Each side's last five in this format, newest first.",
-   "example": "India DWLLW · Australia LLWWL (last 5 Tests, newest first)."
+   "example": "Last 5 Tests, newest first: India D W L L W; Australia L L W W L.",
+   "note": "W won, L lost, D drawn."
   },
   {
    "id": "matchups",
    "title": "Key matchups",
    "what": "Batter v bowler across the two squads: balls, runs, dismissals, strike rate.",
-   "example": "Steven Smith v Ravindra Jadeja: 322 runs off 806 balls, out 8 times (SR 39.95)."
+   "example": "Ravindra Jadeja has dismissed Steven Smith 8 times in 806 balls; Steven Smith has scored 322 off him.",
+   "note": "Strike rate 39.95. All Tests in the data; balls faced exclude wides; dismissals credited to the bowler."
   },
   {
    "id": "milestones",
    "title": "Milestones",
    "what": "Only from official career totals plus later matches in the data, with the as-of date.",
-   "example": "Marnus Labuschagne needs 8 runs for 5,000 Test runs (official total as of 2026-10-01 + later matches in the data; to verify before air)."
+   "example": "Marnus Labuschagne needs 8 runs for 5,000 Test runs.",
+   "note": "Official total as of 2026-10-01 plus later matches in the data. To verify before air."
   },
   {
    "id": "facts",
    "title": "Unique facts",
-   "what": "Rare stats ranked by rarity, each with its sample and a coverage tag.",
+   "what": "Rare stats ranked by rarity, each with its sample and a coverage dot.",
    "example": "Ravindra Jadeja has dismissed Pat Cummins 9 times in Tests (data since 2001), in 197 balls.",
    "fact": {
     "text": "Ravindra Jadeja has dismissed Pat Cummins 9 times in Tests (data since 2001), in 197 balls.",

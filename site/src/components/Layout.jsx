@@ -1,28 +1,10 @@
-import { useEffect, useState } from "react";
-import { Outlet, Link } from "react-router-dom";
+import { Outlet, useLocation } from "react-router-dom";
 import NavV2 from "./NavV2.jsx";
 import Crumbs, { CrumbProvider } from "./Crumbs.jsx";
 import meta from "../data/meta.json";
 import { fmtDate } from "../lib/format.js";
 
-// "Match-day Edition" (docs/design-brief-v2.md): newspaper masthead, ticker under it, data panels below.
-
-function ThemeToggle() {
-  const [theme, setTheme] = useState(() => document.documentElement.dataset.theme || "light");
-  useEffect(() => {
-    document.documentElement.dataset.theme = theme;
-    try { localStorage.setItem("theme", theme); } catch (e) { /* storage unavailable */ }
-  }, [theme]);
-  return (
-    <button
-      onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-      className="display text-[11px] border border-current px-2 py-1 hover:text-live"
-      aria-label={`Switch to ${theme === "dark" ? "paper (light)" : "studio (dark)"} theme`}
-    >
-      {theme === "dark" ? "Paper" : "Studio"}
-    </button>
-  );
-}
+// "Match-day Edition" (docs/design-brief-v2.md), decluttered (docs/declutter-brief.md): slim bar on every page; masthead + ticker on Home only.
 
 function Ticker() {
   const items = [...meta.ticker, ...meta.ticker];
@@ -43,28 +25,24 @@ function Ticker() {
 }
 
 export default function Layout() {
+  const home = useLocation().pathname === "/";
   return (
     <div className="min-h-screen flex flex-col">
       <a href="#main" className="sr-only focus:not-sr-only">Skip to content</a>
-      <header className="mx-auto w-full max-w-[1200px] px-4 pt-3 md:pt-5">
-        <div className="display text-[11px] flex flex-wrap items-center justify-between gap-2">
-          <span>The broadcast notebook</span>
-          <span className="flex items-center gap-4">
-            <span>Data through <span className="num">{fmtDate(meta.dataThrough)}</span></span>
-            <ThemeToggle />
-          </span>
-        </div>
-        <div className="rule2 mt-2" />
-        <Link to="/" className="block text-center py-1.5 md:py-3">
-          <span className="head block text-[2rem] md:text-[4.25rem] leading-tight">Aryan Patel</span>
-          <span className="display block text-[10px] md:text-[13px] md:mt-1 text-steel">Broadcast stats &amp; graphics · former Baroda U-14 cricketer</span>
-        </Link>
-        <div className="rule2" />
-        <Ticker />
-      </header>
+      {/* Declutter (docs/declutter-brief.md 1): slim bar everywhere; the masthead and ticker only on Home. */}
       <NavV2 />
+      {home && (
+        <header className="mx-auto w-full max-w-[1200px] px-4 pt-4 md:pt-6">
+          <div className="rule2" />
+          <div className="text-center py-2 md:py-4">
+            <span className="head block text-[2.2rem] md:text-[4.25rem] leading-tight">Aryan Patel</span>
+            <span className="display block text-[10px] md:text-[13px] md:mt-1 text-steel">Broadcast stats &amp; graphics · former Baroda U-14 cricketer · data through <span className="num">{fmtDate(meta.dataThrough)}</span></span>
+          </div>
+          <div className="rule2" />
+          <Ticker />
+        </header>)}
       <CrumbProvider>
-        <Crumbs />
+        {home ? null : <Crumbs />}
         <main id="main" className="flex-1">
           <Outlet />
         </main>

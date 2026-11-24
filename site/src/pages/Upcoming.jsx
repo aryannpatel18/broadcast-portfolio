@@ -2,6 +2,7 @@ import { Link, useSearchParams } from "react-router-dom";
 import index from "../data/packs/index.json";
 import meta from "../data/meta.json";
 import { fixtureState, fmtDate } from "../lib/format.js";
+import { Caveat } from "../components/Dot.jsx";
 
 // Packs are built for every fixture; only official (confirmed) fixtures are published.
 // ?for=india = India's home season: fixtures listed with India as the home side ("India v ..."), any format or gender.
@@ -25,24 +26,23 @@ export default function Upcoming() {
     .sort((a, b) => a[1][0].date.localeCompare(b[1][0].date));
 
   return (
-    <section className="mx-auto max-w-[1200px] px-4 pt-12">
-      <h1 className="head text-[2.6rem] md:text-[4rem] anim-rise">{f ? FILTERS[f].label : "Upcoming"}</h1>
-      <div className="flex flex-wrap gap-2 mt-4" role="group" aria-label="Filter fixtures">
+    <section className="mx-auto max-w-[1200px] px-4 pt-8">
+      <div className="display text-sm text-live">Upcoming</div>
+      <h1 className="head text-[2.6rem] md:text-[4rem] mt-2 anim-rise">{f ? FILTERS[f].label : "Notes packs for every fixture"}</h1>
+      <p className="mt-3 text-lg max-w-[65ch]">Head to head, form, venue, matchups and the facts worth saying on air, for every confirmed fixture.</p>
+      <div className="flex flex-wrap gap-2 mt-6" role="group" aria-label="Filter fixtures">
         {[[null, "All fixtures"], ...Object.entries(FILTERS).map(([k, v]) => [k, v.label])].map(([k, l]) => (
           <button key={l} aria-pressed={f === k} onClick={() => setQ(k ? { for: k } : {}, { replace: true })}
             className={`display text-xs px-3 py-2 border ${f === k ? "bg-panel text-panel-ink border-acc" : "border-rule"}`}>{l}</button>))}
       </div>
-      <p className="mt-4 text-lg max-w-2xl">
-        A notes pack for every confirmed fixture: head to head, form, venue, matchups and the unusual facts worth saying on air.
-        Built from data through {fmtDate(meta.dataThrough)}; rebuilt on every refresh.
-      </p>
-      {waiting > 0 && (
-        <p className="mt-2 text-steel">{waiting} more packs are built for provisional fixtures and will appear once the fixtures are confirmed.</p>
-      )}
-      <p className="mt-2 text-[14px]"><span className="cov cov-unchecked">auto-checked</span> every automated check passed, coverage tags on every fact · <span className="cov cov-clear">verified</span> checked by hand against ESPNcricinfo.</p>
+      <Caveat className="mt-4" label="How packs are checked">
+        Built from data through {fmtDate(meta.dataThrough)} and rebuilt on every refresh. A pack is published when its fixture is official
+        and every automated check passes ("Checked automatically"); "Verified by hand" means every line was ticked against ESPNcricinfo.
+        {waiting > 0 ? ` ${waiting} more packs are built for provisional fixtures and appear once the fixtures are confirmed.` : ""}
+      </Caveat>
 
       {series.map(([name, ps]) => (
-        <div key={name} className="mt-10">
+        <div key={name} className="mt-14 md:mt-16">
           <h2 className="display text-2xl sm:text-3xl border-b border-rule pb-2">{name}</h2>
           <ul>
             {ps.map((p) => (
@@ -51,7 +51,6 @@ export default function Upcoming() {
                   <span className="num text-lg w-28 shrink-0">{fmtDate(p.date)}</span>
                   <span className="display text-xl group-hover:text-live">{p.teams}</span>
                   <span className="text-steel">{p.match}</span>
-                  <span className={`cov ${p.badge === "verified" ? "cov-clear" : "cov-unchecked"}`}>{p.badge}</span>
                 </Link>
               </li>
             ))}

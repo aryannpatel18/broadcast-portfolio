@@ -126,6 +126,14 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
 - **Recently added (24 Nov 2026):** refresh.py also downloads Cricsheet's `recently_added_30_csv2.zip`; matches are sorted into
   our competitions (internationals by gender + match type; leagues by event name from each competition's own files),
   deduped by match id, others listed as skipped.
+- **Declutter (24 Nov 2026, `docs/declutter-brief.md`, rolled out site-wide):** slim sticky bar (wordmark hidden on Home;
+  masthead + ticker ONLY on Home; "data through" in the footer); coverage = ONE dot per fact (`components/Dot.jsx`:
+  green Checked = clear and not to verify; amber Check before air = gap, or clear + to verify; grey Not checked), `Cov` now
+  renders a dot; one "How to read" `Legend` per page; caveats behind (i) (`Fact`, `Note`, `Caveat`, print open); no badges in
+  lists/cards (pack status once, in its header: "Checked automatically" / "Verified by hand"); one black panel per section;
+  max 3 cards a row; body text max 65ch. CAREER-PERIOD RULE (Aryan): fact text keeps a short grey "since <year>" right after
+  the scope (`lib/facts.js splitFact`), innings counts etc. behind (i). Short headlines (~8 words) from the fact text by kind
+  (`headlineOf`), full sentence underneath, wherever a fact is a headline. Template: label, headline, one sentence, content.
 - **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
   Graphics package, Storylines, WPL, About/Contact.
 

@@ -10,6 +10,7 @@ import { Btn, cardNums, f1, f2, Fixtures, GraphicToggle, Hero, KeyPlayers, Metho
   Stripe, SubNav, Table, TypeNote, VenueCard, pct } from "../components/hub.jsx";
 import { fmtDate } from "../lib/format.js";
 import { HubTemplate, useHub } from "./Hub.jsx";
+import { Caveat } from "../components/Dot.jsx";
 
 const C = data.colours;
 const NOT = "not in a current squad";
@@ -97,7 +98,7 @@ function Players() {
         {TABS.map(([k, l]) => <Btn key={k} on={tab === k} onClick={() => setTab(k)}>{l}</Btn>)}
         {(tab === "bat" || tab === "bowl") && <span className="ml-auto flex gap-2">{[SPAN, data.lastSeason].map((p) => <Btn key={p} on={per === p} onClick={() => setPer(p)}>{p}</Btn>)}</span>}
       </div>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mt-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-10 mt-6">
         {cards.slice(0, 8).map((x) => <PlayerCard key={x.name} {...x} c={C[x.team]} />)}
       </div>
       <p className="text-[13px] text-steel mt-2">{note}</p>
@@ -119,7 +120,7 @@ function Venues() {
     <>
       <SectionHead id="venues" kicker={`Venues · BBL ${SPAN}`} title="Where the runs are">The BBL|16 grounds; Chepauk uses men's IPL and T20I matches, as no BBL game has been played there.</SectionHead>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
-        <VenueCard v={chCard} tag={<span className="cov cov-gap">not BBL: IPL + T20Is, {ch.first}-{ch.last.slice(0, 4)}</span>}
+        <VenueCard v={chCard} tag={<span className="text-[13px] text-steel">not BBL: IPL + T20Is, {ch.first}-{ch.last.slice(0, 4)}</span>}
           extra={<>Recent par about {Math.round(ch.recent_par)} ({ch.recent.matches} matches since 2023). <Link className="underline" to={`/matches/upcoming/${data.match1}`}>Match 1 pack →</Link></>} />
         {data.venueCards.filter((v) => v.host).map((v) => <VenueCard key={v.venue} v={v} />)}
       </div>
@@ -134,7 +135,7 @@ function Venues() {
             ["Chasing side won", `${ch.all.chasing_won} of ${ch.all.results}`, `${ch.recent.chasing_won} of ${ch.recent.results}`],
             ["Spin share of balls", `${ch.all.spin_share_balls}%`, `${ch.recent.spin_share_balls}%`], ["Spin share of wickets", `${ch.all.spin_share_wkts}%`, `${ch.recent.spin_share_wkts}%`],
             ["Runs an over: PP / middle / death", `${ch.all.rpo.powerplay} / ${ch.all.rpo.middle} / ${ch.all.rpo.death}`, `${ch.recent.rpo.powerplay} / ${ch.recent.rpo.middle} / ${ch.recent.rpo.death}`]]} />
-        <p className="text-[12px] text-steel mt-1">Standard T20 phases (not BBL ones). Bowler type known for {ch.all.type_known_pct}% of balls.</p>
+        <Caveat className="mt-1">Standard T20 phases (not BBL ones). Bowler type known for {ch.all.type_known_pct}% of balls.</Caveat>
         <Table head={["Renegades / Scorchers player", "BBL|16", "M", "Batting", "Bowling"]} right={[2]} min={560}
           rows={ch.players.map((r) => [r.name, r.team, r.matches, r.balls ? `${r.runs} off ${r.balls}${r.outs ? `, out ${r.outs}` : ""}` : "–",
             r.balls_bowled ? `${r.wkts} for ${r.runs_conceded} in ${Math.floor(r.balls_bowled / 6)}.${r.balls_bowled % 6} ov` : "–"])} />
@@ -168,7 +169,7 @@ function Stats() {
         <p className="text-[14px]">First-innings surges went at {S.byInnings["1"].rpo} an over ({S.byInnings["1"].n} innings, median start over {S.byInnings["1"].start}); chases at {S.byInnings["2"].rpo} ({S.byInnings["2"].n}, over {S.byInnings["2"].start}). No surge recorded in {S.unrecordedPct}% of innings.</p>
         <Table head={["Surge started", "Innings", "Surge runs an over", "Wickets in surge", "Score at 10", "Runs from over 11"]} right={[1, 2, 3, 4, 5]} min={560}
           rows={S.timing.map((r) => [r.when, r.innings, f2(r.rpo), f2(r.wkts), f1(r.at10), f1(r.from11)])} />
-        <p className="text-[12px] text-steel mt-1">Start overs: {Object.entries(S.starts).map(([o, n]) => `${o}: ${n}`).join(" · ")}. Timing is the teams' choice: this describes, it doesn't say when to take it.</p>
+        <Caveat className="mt-1">Start overs: {Object.entries(S.starts).map(([o, n]) => `${o}: ${n}`).join(" · ")}. Timing is the teams' choice: this describes, it doesn't say when to take it.</Caveat>
         <Table head={["Team", "Innings", "Runs", "Wickets", "Median start", `${data.lastSeason} runs`]} right={[1, 2, 3, 4, 5]} min={520}
           rows={surgeTeams.map((t) => [t.team, t.surge.n, f1(t.surge.runs), f2(t.surge.wkts), t.surge.start, f1(t.surge.runsLast)])} />
       </More>
@@ -177,11 +178,11 @@ function Stats() {
         {data.derbies.map((d) => {
           const [a, b] = d.pair.split(" v ");
           return (
-            <div key={d.pair} className="col-span-12 md:col-span-6 data-panel cut p-5">
-              <div className="flex flex-wrap gap-3"><span style={{ color: "var(--acc)" }}><TeamChip2 t={a} /></span><span className="opacity-60 text-[12px]">v</span><TeamChip2 t={b} /></div>
+            <div key={d.pair} className="col-span-12 md:col-span-6 border-t-[3px] border-ink pt-3">
+              <div className="flex flex-wrap gap-3"><TeamChip2 t={a} /><span className="text-steel text-[12px]">v</span><TeamChip2 t={b} /></div>
               <div className="mt-2 text-lg"><span className="num">{d[a]}</span>–<span className="num">{d[b]}</span> in {d.matches} matches since {fmtDate(d.since)}{d.no_result ? `, ${d.no_result} no result` : ""}{d.finals ? ` (incl. ${d.finals} final${d.finals > 1 ? "s" : ""})` : ""}.</div>
-              <div className="text-sm mt-1 opacity-80">Current run: {d.streak} · Highest: {d.highest}</div>
-              <More label="Last five"><ul className="text-sm opacity-80">{d.last5.map((x) => <li key={x}>{x}</li>)}</ul></More>
+              <div className="text-sm mt-1 text-steel">Current run: {d.streak} · Highest: {d.highest}</div>
+              <More label="Last five"><ul className="text-sm text-steel">{d.last5.map((x) => <li key={x}>{x}</li>)}</ul></More>
             </div>);
         })}
       </div>
@@ -208,7 +209,7 @@ export default function Bbl() {
   return (
     <HubTemplate h={h}
       hero={
-      <Hero kicker={`BBL|16 · Big Bash League 2026-27 · data through ${fmtDate(data.dataThrough)}`} title="The Big Bash, by the numbers"
+      <Hero kicker={`BBL|16 · Big Bash League 2026-27`} title="The Big Bash, by the numbers"
         sub={`Eight teams, ${data.fixtures.length} confirmed fixtures, and the first BBL match played in India.`} match1={m1} colours={C}
         story={{ kicker: `Headline · Power Surge · ${data.surge.innings} surges since 2020/21`, big: `${w[-1].runs.toFixed(1)} → ${w[0].runs.toFixed(1)}`,
           line: `runs an over into the first surge over; wickets ${f2(w[-1].wkts)} → ${f2(w[0].wkts)}`, sample: `${w[0].overs} first surge overs · BBL in the data` }}
@@ -220,7 +221,7 @@ export default function Bbl() {
         method: (
       <Method>
         <Table head={["Rule", "Status", "Source"]} min={600}
-          rows={data.rules.map((r) => [r.rule, r.status, r.url ? <a className="underline" href={r.url} target="_blank" rel="noreferrer">cricket.com.au</a> : <span className="cov cov-unchecked">not found</span>])} />
+          rows={data.rules.map((r) => [r.rule, r.status, r.url ? <a className="underline" href={r.url} target="_blank" rel="noreferrer">cricket.com.au</a> : <span className="text-steel">not found</span>])} />
         <Table head={["Season", "Matches", "Finals", "First", "Last", "No result"]} right={[1, 2, 5]} min={520}
           rows={data.coverage.map((c) => [c.season, c.matches, c.finals, fmtDate(c.first), fmtDate(c.last), c.no_result])} />
         <p className="text-sm text-steel mt-3">Cricsheet ball-by-ball, data through {fmtDate(data.dataThrough)}; Power Surge overs from Cricsheet's JSON powerplay records.

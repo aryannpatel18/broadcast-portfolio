@@ -2,6 +2,7 @@
 import Cov from "../components/Cov.jsx";
 import live from "../data/live.json";
 import { fmtDate } from "../lib/format.js";
+import { Caveat, Legend } from "../components/Dot.jsx";
 
 const { meta, overs } = live;
 const W = 640, H = 300, PAD = { l: 40, r: 12, t: 12, b: 28 };
@@ -94,14 +95,11 @@ export default function Live() {
 
   return (
     <section className="mx-auto max-w-[1200px] px-4 pt-10">
-      <p className="display text-live text-lg">{meta.event} · {meta.match_no}th T20I · {fmtDate(meta.date)}</p>
-      <h1 className="head text-[2.6rem] md:text-[4rem] mt-1">Live notes</h1>
-      <p className="mt-3 max-w-2xl text-lg">
-        The match replayed over by over, with the note a stats producer would feed commentary at that moment.
-        Every number uses only matches before this one and the balls bowled so far: nothing from later.
-      </p>
-      <p className="text-sm text-steel mt-1">{t1} v {t2}, {meta.venue}. History used: {meta.history_matches_used.toLocaleString("en-IN")} T20Is
-        to {fmtDate(meta.history_through)}. Data through {fmtDate(meta.data_through)}.</p>
+      <p className="display text-live text-sm">Live notes · {meta.event} · {meta.match_no}th T20I · {fmtDate(meta.date)}</p>
+      <h1 className="head text-[2.6rem] md:text-[4rem] mt-1">{t1} v {t2}, over by over</h1>
+      <p className="mt-3 max-w-[65ch] text-lg">The note a stats producer would feed commentary at each over.</p>
+      <Legend className="mt-3" />
+      <Caveat className="mt-2">{meta.venue}. Every number uses only matches before this one and the balls bowled so far: nothing from later. History used: {meta.history_matches_used.toLocaleString("en-IN")} T20Is to {fmtDate(meta.history_through)}. Data through {fmtDate(meta.data_through)}.</Caveat>
 
       {/* Scrubber */}
       <div className="mt-8 flex items-center gap-3">
@@ -115,8 +113,8 @@ export default function Live() {
       <p className="display text-steel mt-1 text-sm">{label} · use ← → keys</p>
 
       {meta.turning && (
-        <div className="mt-6 data-panel cut px-4 py-3">
-          <div className="display text-[11px] opacity-70">The turning point of this match</div>
+        <div className="mt-8 border-l-[3px] border-live pl-4 py-1 max-w-[65ch]">
+          <div className="display text-[11px] text-steel">The turning point of this match</div>
           <p className="mt-1 text-[17px]">
             Ball {meta.turning.ball}, {meta.turning.innings === 1 ? "1st" : "2nd"} innings: {meta.turning.event ? <b>{meta.turning.headline}</b> : <><b>{meta.turning.batter} v {meta.turning.bowler}</b>, {meta.turning.what}</>}.{" "}
             {meta.turning.battingTeam}'s win chance <span className="num">{meta.turning.before}%</span> to <span className="num text-live">{meta.turning.after}%</span>{" "}
@@ -148,8 +146,7 @@ export default function Live() {
         <div className="data-panel cut px-4 py-3">
           <p className="text-xl sm:text-2xl font-semibold leading-snug">{o.note.text}</p>
           <p className="text-sm opacity-70 mt-1">
-            Sample: {o.note.sample.replace(/\.$/, "")}.
-            {o.note.to_verify && " To verify."} <Cov c={o.note.coverage} note={o.note.coverage_note} />
+            Sample: {o.note.sample.replace(/\.$/, "")}. <Cov c={o.note.coverage} note={o.note.coverage_note} toVerify={o.note.to_verify} />
           </p>
         </div>
       </div>

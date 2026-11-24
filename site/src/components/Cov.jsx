@@ -1,7 +1,6 @@
-// One small, consistent coverage tag. coverage = clear / gap / unchecked (packs/data.py: coverage).
-const LABEL = { clear: "clear", gap: "may be incomplete", unchecked: "not checked" };
+// Coverage tag, now drawn as one dot (docs/declutter-brief.md 2). Kept as a wrapper so every <Cov c note /> becomes a dot.
+import { CovDot } from "./Dot.jsx";
 
-export default function Cov({ c, note }) {
-  if (!c || !LABEL[c]) return null;
-  return <span className={`cov cov-${c}`} title={note || undefined}>{LABEL[c]}</span>;
+export default function Cov({ c, note, toVerify = false }) {
+  return <CovDot c={c} note={note} toVerify={toVerify} />;
 }

@@ -71,19 +71,26 @@ ms = p["milestones"][0] if p["milestones"] else None
 top = p["facts"]["top"]
 clear = [f for f in top if f["coverage"] == "clear"]
 air = clear[0] if clear else (top[1] if len(top) > 1 else top[0])
+RES = {"W": "W", "L": "L", "D": "D"}
+fmt_pl = f"{fx['format']}s"
+# Plain wording, period as a short "since <year>"; method detail goes in "note" (shown behind (i)). Declutter brief, 24 Nov.
 anatomy = [
     {"id": "h2h", "title": "Head to head", "what": "Record in this format, last five meetings with results.",
-     "example": f"{fx['format']}s in the data since {h['since'][:4]}: {h['matches']} matches, {t1} {h['wins'][t1]}, {t2} {h['wins'][t2]}, {h['other']} other. Last meeting: {h['last5'][0]['result']} ({h['last5'][0]['venue']})."},
+     "example": f"{t1} {h['wins'][t1]}, {t2} {h['wins'][t2]} in {h['matches']} {fmt_pl} since {h['since'][:4]}. Last meeting: {h['last5'][0]['result']}.",
+     "note": f"{h['other']} drawn or no result. Last meeting at {h['last5'][0]['venue']}. Matches in Cricsheet data; Cricsheet can miss matches."},
     {"id": "venue", "title": "Venue", "what": "Ground record, first-innings average, highest total, batting first v second, pace v spin wickets.",
-     "example": f"{fx['venue']}: {v['matches']} {fx['format']}s in the data; {t1} won {v['teams'][t1]['won']} of {v['teams'][t1]['played']}, {t2} {v['teams'][t2]['won']} of {v['teams'][t2]['played']}. Average first innings {v['avg_first_innings']} ({v['n_first_innings']} innings)."},
+     "example": f"{t1} have won {v['teams'][t1]['won']} of {v['teams'][t1]['played']} {fmt_pl} here since {v['first'][:4]}; {t2} {v['teams'][t2]['won']} of {v['teams'][t2]['played']}. Average first innings: {v['avg_first_innings']}.",
+     "note": f"{fx['venue']}: {v['matches']} {fmt_pl} in the data; average from {v['n_first_innings']} first innings."},
     {"id": "form", "title": "Form", "what": "Each side's last five in this format, newest first.",
-     "example": f"{t1} {wl(f1)} · {t2} {wl(f2)} (last {len(f1)} {fx['format']}s, newest first)."},
+     "example": f"Last {len(f1)} {fmt_pl}, newest first: {t1} {' '.join(x['res'] for x in f1)}; {t2} {' '.join(x['res'] for x in f2)}.",
+     "note": "W won, L lost, D drawn."},
     {"id": "matchups", "title": "Key matchups", "what": "Batter v bowler across the two squads: balls, runs, dismissals, strike rate.",
-     "example": f"{mu['batter']} v {mu['bowler']}: {mu['runs']} runs off {mu['balls']} balls, out {mu['outs']} times (SR {mu['sr']})."},
+     "example": f"{mu['bowler']} has dismissed {mu['batter']} {mu['outs']} times in {mu['balls']} balls; {mu['batter']} has scored {mu['runs']} off him.",
+     "note": f"Strike rate {mu['sr']}. All {fmt_pl} in the data; balls faced exclude wides; dismissals credited to the bowler."},
     {"id": "milestones", "title": "Milestones", "what": "Only from official career totals plus later matches in the data, with the as-of date.",
-     "example": (f"{ms['player']} needs {ms['needs']} {ms['unit']} for {ms['what']} (official total as of {ms['as_of']} + later matches in the data; to verify before air)."
-                 if ms else "None within reach for this fixture.")},
-    {"id": "facts", "title": "Unique facts", "what": "Rare stats ranked by rarity, each with its sample and a coverage tag.",
+     "example": (f"{ms['player']} needs {ms['needs']} {ms['unit']} for {ms['what']}." if ms else "None within reach for this fixture."),
+     "note": (f"Official total as of {ms['as_of']} plus later matches in the data. To verify before air." if ms else None)},
+    {"id": "facts", "title": "Unique facts", "what": "Rare stats ranked by rarity, each with its sample and a coverage dot.",
      "example": top[0]["text"], "fact": fact_out(top[0])},
     {"id": "facts", "title": "On-air lines", "what": "Every fact is written as a line a commentator can read as it stands; anything not yet checked says so.",
      "example": air["text"], "fact": fact_out(air)},

@@ -14,8 +14,8 @@ export default function Search({ players = false }) {
   return (
     <section className="mx-auto max-w-[1200px] px-4 pt-8 pb-16">
       <div className="display text-sm text-live">{players ? "Players" : "Search"}</div>
-      <h1 className="head text-[2.4rem] md:text-[3.6rem] mt-1 anim-rise">{players ? "Find a player" : query ? `Results for "${query}"` : "Search"}</h1>
-      <p className="mt-2 text-lg max-w-2xl">{players ? `Profiles for ${idx ? idx.players.length.toLocaleString("en-IN") : "every"} players who have played since 2023 for a full-member team or in a league we carry.`
+      <h1 className="head text-[2.4rem] md:text-[3.6rem] mt-2 anim-rise">{players ? "Find a player" : query ? `Results for "${query}"` : "Search"}</h1>
+      <p className="mt-3 text-lg max-w-[65ch]">{players ? `Profiles for ${idx ? idx.players.length.toLocaleString("en-IN") : "every"} players who have played since 2023 for a full-member team or in a league we carry.`
         : "Players, teams, matches and competitions."}</p>
       <div className="mt-6 max-w-[560px]"><SearchBox wide autoFocus /></div>
       {query && idx && !groups.length ? <p className="mt-8 text-steel">Nothing matches "{query}".</p> : null}

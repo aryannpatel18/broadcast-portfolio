@@ -6,6 +6,7 @@ import meta from "../data/meta.json";
 import Stage from "../components/Stage.jsx";
 import { TurningPoint } from "../components/graphics.jsx";
 import { fmtDate } from "../lib/format.js";
+import { Caveat } from "../components/Dot.jsx";
 
 const byId = Object.fromEntries(data.matches.map((x) => [x.id, x]));
 const label = (x) => `${x.teams[0]} v ${x.teams[1]}`;
@@ -45,12 +46,10 @@ export default function Turning() {
 
   return (
     <div className="mx-auto max-w-[1200px] px-4 pt-10">
-      <div className="display text-sm text-live">Turning points · {data.count} matches since {data.since} · IPL, WPL, T20Is between full members</div>
+      <div className="display text-sm text-live">Turning points</div>
       <h1 className="head text-[2.6rem] md:text-[4rem] mt-2 anim-rise">The ball that turned it</h1>
-      <p className="mt-4 text-lg max-w-3xl">
-        For every match, the single ball that moved the batting side's chance of winning the most, with the win-chance line for
-        the whole game. Win chance is a look-up of how often sides in the same spot won before.
-      </p>
+      <p className="mt-4 text-lg max-w-[65ch]">For every match, the one ball that moved the batting side's chance of winning the most.</p>
+      <Caveat className="mt-2">{data.count} matches since {data.since}: IPL, WPL and T20Is between full members. Win chance is a look-up of how often sides in the same spot won before; each match shows its win-chance line.</Caveat>
 
       {/* Lead: biggest turning point of 2026 */}
       <section className="grid grid-cols-12 gap-x-4 md:gap-x-6 gap-y-6 mt-10">

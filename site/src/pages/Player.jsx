@@ -5,6 +5,7 @@ import { Link, useParams } from "react-router-dom";
 import { useCrumb } from "../components/Crumbs.jsx";
 import { Btn, SectionHead, Table } from "../components/hub.jsx";
 import { fmtDate } from "../lib/format.js";
+import { Caveat, Dot, Note } from "../components/Dot.jsx";
 
 const COMP = { ipl: "IPL", wpl: "WPL", t20i_m_full: "Men's full-member T20Is", t20i_w_full: "Women's full-member T20Is", t20i_m: "Men's T20Is (all teams)", t20i_w: "Women's T20Is (all teams)" };
 const d1 = (v) => (v == null ? "–" : v.toFixed(1));
@@ -33,25 +34,24 @@ export default function Player() {
     <article className="mx-auto max-w-[1200px] px-4 pt-6 pb-16">
       <div className="display text-sm text-live">{Object.entries(p.teams).map(([c, t]) => `${t} (${c})`).join(" · ")}</div>
       <h1 className="head text-[2.4rem] md:text-[3.6rem] leading-[1.05] mt-2 anim-rise">{p.name}</h1>
-      <p className="mt-2 text-[15px]">
-        {p.name !== p.scorecard ? <>Scorecard name {p.scorecard}. </> : null}
-        In the data from {fmtDate(p.first)} to {fmtDate(p.last)}.
-        {!p.fullNameSourced ? <span className="cov cov-unchecked ml-2">full name not yet sourced: scorecard name shown</span> : null}
+      <p className="mt-3 text-[16px] max-w-[65ch]">
+        Played {fmtDate(p.first)} to {fmtDate(p.last)} in the data{p.name !== p.scorecard ? `; scorecard name ${p.scorecard}` : ""}.
+        {!p.fullNameSourced ? <Note label="About the name">Full name not yet sourced: scorecard name shown.</Note> : null}
       </p>
 
       {bat.length ? <>
         <SectionHead id="batting" kicker="Batting" title="By competition" />
         <Table head={["Competition", "Since", "Inns", "Runs", "Balls", "SR", "Avg", "50s", "100s", "HS", "Coverage"]} right={[2, 3, 4, 5, 6, 7, 8, 9]} min={860}
           rows={bat.map((c) => [c.label, c.since, c.bat.inns, c.bat.runs.toLocaleString("en-IN"), c.bat.balls.toLocaleString("en-IN"), d1(c.bat.sr), d1(c.bat.avg), c.bat["50s"], c.bat["100s"], c.bat.hs,
-            <span className={`cov ${c.cover.startsWith("may") ? "cov-gap" : "cov-unchecked"}`} title={c.cover}>{c.cover.split(":")[0]}</span>])} />
+            <Dot k={c.cover.startsWith("may") ? "warn" : "no"} why={c.cover} />])} />
       </> : null}
       {bowl.length ? <>
         <SectionHead id="bowling" kicker="Bowling" title="By competition" />
         <Table head={["Competition", "Since", "Inns", "Wkts", "Balls", "Econ", "Avg", "Best", "5w", "Coverage"]} right={[2, 3, 4, 5, 6, 8]} min={820}
           rows={bowl.map((c) => [c.label, c.since, c.bowl.inns, c.bowl.wkts, c.bowl.balls.toLocaleString("en-IN"), c.bowl.econ?.toFixed(2) ?? "–", d1(c.bowl.avg), c.bowl.wkts ? c.bowl.best : "–", c.bowl["5w"],
-            <span className={`cov ${c.cover.startsWith("may") ? "cov-gap" : "cov-unchecked"}`} title={c.cover}>{c.cover.split(":")[0]}</span>])} />
+            <Dot k={c.cover.startsWith("may") ? "warn" : "no"} why={c.cover} />])} />
       </> : null}
-      <p className="text-[12px] text-steel mt-2">Each row is that competition in the data since the season shown, never a career total. Batting innings count innings with a ball faced; averages need a dismissal.</p>
+      <Caveat className="mt-2">Each row is that competition in the data since the season shown, never a career total. Batting innings count innings with a ball faced; averages need a dismissal.</Caveat>
       {p.official.length ? (
         <div className="data-panel cut p-4 mt-4 max-w-[760px]">
           <div className="display text-[12px]" style={{ color: "var(--acc)" }}>Official career totals (career_totals.csv)</div>
@@ -83,7 +83,7 @@ export default function Player() {
         {M.types.length ? <>
           <h3 className="display text-[12px] text-steel mt-6">Batting v pace and spin</h3>
           <Table head={["Bowler type", "Balls", "Runs", "Outs", "SR"]} right={[1, 2, 3, 4]} min={360} rows={M.types.map((t) => [t.kind, t.balls, t.runs, t.outs, d1(t.sr)])} />
-          <p className="text-[12px] text-steel mt-1">Bowler type known for {d1(M.typeKnownPct)}% of balls faced{M.typeKnownPct < 80 ? <span className="cov cov-gap ml-1">may be incomplete</span> : null}.</p>
+          <Caveat className="mt-1" label={<>Bowler types{M.typeKnownPct < 80 ? <Dot k="warn" why="bowler type known for under 80% of balls" /> : null}</>}>Bowler type known for {d1(M.typeKnownPct)}% of balls faced.</Caveat>
         </> : null}
       </> : null}
 
@@ -91,10 +91,10 @@ export default function Player() {
         <SectionHead id="swing" kicker="Match Swingers" title="Wins swung, role-adjusted" />
         <Table head={["Competition", "Period", "Role", "M", "Swing (wins)", "Verdict"]} right={[3]} min={620}
           rows={p.swing.map((s) => [COMP[s.comp] || s.comp, s.period, `${s.role === "bat" ? "batting" : "bowling"} · ${s.mainRole}`, s.matches, `${s.adj > 0 ? "+" : ""}${s.adj.toFixed(2)} ± ${s.margin.toFixed(2)}`,
-            <span className={`cov ${s.verdict.startsWith("clearly positive") ? "cov-clear" : s.verdict.startsWith("clearly") ? "cov-gap" : "cov-unchecked"}`}>{s.verdict}</span>])} />
-        <p className="text-[12px] text-steel mt-1">"Clearly" only beyond the 95% margin. WPL: indicative, 4 seasons, smaller sample than the IPL. <Link className="underline" to="/analysis/swingers">Method</Link></p>
+            <span className={s.verdict.startsWith("clearly positive") ? "text-live" : "text-steel"}>{s.verdict}</span>])} />
+        <Caveat className="mt-1">"Clearly" only beyond the 95% margin. WPL: indicative, 4 seasons, smaller sample than the IPL. <Link className="underline" to="/analysis/swingers">Method</Link></Caveat>
       </> : null}
-      <p className="text-[12px] text-steel mt-8">Cricsheet ball-by-ball. Cricsheet withholds Afghanistan matches and misses some older matches, so totals here can be lower than official records.</p>
+      <Caveat className="mt-8">Cricsheet ball-by-ball. Cricsheet withholds Afghanistan matches and misses some older matches, so totals here can be lower than official records.</Caveat>
     </article>
   );
 }

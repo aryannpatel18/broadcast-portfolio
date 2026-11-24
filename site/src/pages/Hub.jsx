@@ -7,6 +7,7 @@ import { useCrumb } from "../components/Crumbs.jsx";
 import { Btn, cardNums, f1, f2, Fixtures, Hero, KeyPlayers, Method, More, PhaseBars, PlayerCard, SectionHead, sgn, StatStrip,
   Stripe, SubNav, Table, TypeNote, VenueCard, pct } from "../components/hub.jsx";
 import { fmtDate } from "../lib/format.js";
+import { Dot } from "../components/Dot.jsx";
 
 export const HUB_SECTIONS = [["overview", "Overview"], ["teams", "Teams"], ["players", "Players"], ["venues", "Venues"], ["fixtures", "Fixtures"],
   ["results", "Results"], ["stats", "Stats"], ["method", "Method"]];
@@ -68,7 +69,7 @@ function NationalTeams({ h, fmt, setFmt }) {
         {h.formats.map((f) => <Btn key={f.comp} on={f.comp === F.comp} onClick={() => setFmt(f.comp)}>{f.label} ({f.played})</Btn>)}
       </div>
       <p className="mt-4 text-[16px]">Since {F.since}: won <span className="num">{F.won}</span>, lost {F.lost} of {F.played}.
-        {F.small ? <span className="cov cov-gap ml-2">small sample</span> : null}</p>
+        {F.small ? <Dot k="warn" why="small sample" /> : null}</p>
       <div className="grid grid-cols-12 gap-x-6 gap-y-6 mt-4">
         <div className="col-span-12 md:col-span-5">
           <Table head={["Opponent", "P", "W", "L"]} right={[1, 2, 3]} min={300} rows={F.opponents.map((o) => [o.opp, o.p, o.w, o.l])} />
@@ -94,7 +95,7 @@ function Players({ h, fmt }) {
         Runs and strike rate, or wickets and economy{src.swing ? ", with role-adjusted swing where Match Swingers covers the player" : ""}.
       </SectionHead>
       <div className="flex flex-wrap gap-2 mt-4">{[["bat", "Batters"], ["bowl", "Bowlers"]].map(([k, l]) => <Btn key={k} on={tab === k} onClick={() => setTab(k)}>{l}</Btn>)}</div>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mt-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-10 mt-6">
         {list.map((x) => <PlayerCard key={x.name} pid={x.pid} name={x.name} team={x.team} c={h.colours[x.team]} role={x.swing?.role || (tab === "bat" ? "batter" : "bowler")}
           nums={cardNums(tab, x.nums, x.swing ? [sgn(x.swing.adj), `swing ± ${f2(x.swing.margin)}`] : [x.nums?.m ?? "–", "matches"])} verdict={x.swing?.verdict} />)}
       </div>
@@ -152,7 +153,7 @@ export function HubTemplate({ h, slots = {}, hero }) {
   return (
     <div className="mx-auto max-w-[1200px] px-4 pb-16">
       {hero || (
-        <Hero kicker={`${h.title} · ${h.kicker} · data through ${fmtDate(h.dataThrough)}`} title={`${h.title}, by the numbers`}
+        <Hero kicker={`${h.title} · ${h.kicker}`} title={`${h.title}, by the numbers`}
           sub={nxt ? `${h.fixtures.length} confirmed fixture${h.fixtures.length === 1 ? "" : "s"} ahead; the next is ${nxt.team1} v ${nxt.team2}.` : "No confirmed fixture yet: results, players and records below."}
           match1={nxt || { date: h.dataThrough, matchNo: "No fixture", team1: "–", team2: "–", venue: "" }} colours={colours}
           story={h.headline ? { kicker: h.headline.kicker, big: "", line: h.headline.text, sample: `${h.headline.sample} · ${{ clear: "coverage clear", gap: "may be incomplete", unchecked: "coverage not checked" }[h.headline.coverage]}` }

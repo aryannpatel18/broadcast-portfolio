@@ -12,6 +12,9 @@
   --rule: #141414;
   --rule-soft: #d8d0c0;
   --acc: #00c2a8;         /* bars and small marks inside panels */
+  --dot-ok: #1f9d55;      /* coverage dots (docs/declutter-brief.md): checked */
+  --dot-warn: #d98e04;    /* check before air */
+  --dot-no: #8f8a84;      /* not checked */
   color-scheme: light;
 }
 :root[data-theme="dark"] {
@@ -24,6 +27,9 @@
   --steel: #8b93a7;
   --rule: #2a3247;
   --rule-soft: #1a2133;
+  --dot-ok: #3ecf7a;
+  --dot-warn: #f0b429;
+  --dot-no: #7c8597;
   color-scheme: dark;
 }
 
@@ -108,3 +114,10 @@ h1.display, h2.display, .head { font-family: var(--font-head); font-weight: 900;
   .anim-wipe, .anim-rise { animation: none !important; }
 }
 .static .anim-wipe, .static .anim-rise, .static .ticker-track, .static .bar { animation: none !important; }
+
+/* Coverage dot tooltip (components/Dot.jsx): shown on hover and keyboard focus. */
+.dot-tip { position: absolute; left: 50%; bottom: calc(100% + 6px); transform: translateX(-50%); z-index: 30; width: max-content; max-width: 260px;
+  background: var(--ink); color: var(--studio); font: 400 12px/1.35 var(--font-body); padding: 5px 8px; display: none; pointer-events: none; }
+.dot-wrap:hover .dot-tip, .dot-wrap:focus-visible .dot-tip { display: block; }
+.dot-wrap:focus-visible { outline: 2px solid var(--live); outline-offset: 2px; border-radius: 9999px; }
+@media print { .dot-tip { display: none; } }

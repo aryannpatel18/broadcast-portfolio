@@ -93,31 +93,64 @@ function MobileMenu({ onClose }) {
   );
 }
 
+const ICON = "w-9 h-9 inline-grid place-items-center hover:text-live";
+
+function SearchIcon() {
+  return <svg aria-hidden="true" viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="8.5" cy="8.5" r="6" /><path d="M13 13l5 5" /></svg>;
+}
+
+export function ThemeToggle() {
+  const [theme, setTheme] = useState(() => document.documentElement.dataset.theme || "light");
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    try { localStorage.setItem("theme", theme); } catch (e) { /* storage unavailable */ }
+  }, [theme]);
+  const label = `Switch to ${theme === "dark" ? "paper (light)" : "studio (dark)"} theme`;
+  return (
+    <button onClick={() => setTheme(theme === "dark" ? "light" : "dark")} className={ICON} aria-label={label} title={label}>
+      <svg aria-hidden="true" viewBox="0 0 20 20" width="16" height="16"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" strokeWidth="2" /><path d="M10 2.5a7.5 7.5 0 0 1 0 15z" fill="currentColor" /></svg>
+    </button>
+  );
+}
+
+// Slim bar (docs/declutter-brief.md 1): wordmark left, grouped menu centre, search icon + theme + Contact right.
 export default function NavV2() {
   const [open, setOpen] = useState(null);
   const [menu, setMenu] = useState(false);
+  const [find, setFind] = useState(false);
   const { pathname, search } = useLocation();
-  useEffect(() => { setOpen(null); setMenu(false); }, [pathname, search]);
+  useEffect(() => { setOpen(null); setMenu(false); setFind(false); }, [pathname, search]);
   useEffect(() => {
-    const out = (e) => { if (!e.target.closest?.("nav[data-nav2]")) setOpen(null); };
+    const out = (e) => { if (!e.target.closest?.("nav[data-nav2]")) { setOpen(null); setFind(false); } };
+    const key = (e) => {
+      if (e.key === "/" && !/input|textarea|select/i.test(document.activeElement?.tagName)) { e.preventDefault(); setFind(true); }
+      if (e.key === "Escape") setFind(false);
+    };
     document.addEventListener("click", out);
-    return () => document.removeEventListener("click", out);
+    document.addEventListener("keydown", key);
+    return () => { document.removeEventListener("click", out); document.removeEventListener("keydown", key); };
   }, []);
   const cur = groupOf(pathname);
   return (
     <nav data-nav2 aria-label="Main" className="sticky top-0 z-40 bg-studio border-b border-rule">
-      <div className="relative mx-auto max-w-[1200px] px-4 flex items-center justify-between">
-        <ul className="hidden md:flex items-center gap-1">
+      <div className="relative mx-auto max-w-[1200px] px-4 h-12 flex items-center gap-4">
+        {pathname === "/" ? null : <Link to="/" className="head text-[1.35rem] leading-none whitespace-nowrap shrink-0">Aryan Patel</Link>}
+        <ul className="hidden lg:flex flex-1 justify-center items-center gap-1">
           {GROUPS.filter((g) => items(g).length).map((g) => <Panel key={g.id} g={g} open={open} setOpen={setOpen} current={cur === g.id} />)}
         </ul>
-        <button className="md:hidden display text-[13px] py-2.5 inline-flex items-center gap-2" aria-haspopup="dialog" aria-expanded={menu} onClick={() => setMenu(true)}>
-          <span aria-hidden="true" className="inline-block w-4 border-t-2 border-b-2 border-current h-2.5 relative"><span className="absolute left-0 right-0 top-[2px] border-t-2 border-current" /></span>
-          Menu
-        </button>
-        <div className="flex items-center gap-3">
-          <div className="hidden lg:block"><SearchBox hotkey /></div>
-          <Link to="/contact" className="display text-[13px] bg-live text-[var(--on-live)] px-4 py-1.5 my-1">Contact</Link>
+        <div className="ml-auto lg:ml-0 flex items-center gap-1 shrink-0">
+          <button className={ICON} aria-label="Search" aria-expanded={find} aria-controls="site-search" title="Search ( / )" onClick={() => setFind(!find)}><SearchIcon /></button>
+          <ThemeToggle />
+          <Link to="/contact" className="hidden sm:inline-block display text-[13px] bg-live text-[var(--on-live)] px-4 py-1.5 ml-2">Contact</Link>
+          <button className="lg:hidden display text-[13px] py-2.5 pl-3 inline-flex items-center gap-2" aria-haspopup="dialog" aria-expanded={menu} onClick={() => setMenu(true)}>
+            <span aria-hidden="true" className="inline-block w-4 border-t-2 border-b-2 border-current h-2.5 relative"><span className="absolute left-0 right-0 top-[2px] border-t-2 border-current" /></span>
+            Menu
+          </button>
         </div>
+        {find && (
+          <div id="site-search" className="absolute right-4 top-full mt-px z-50 w-[min(calc(100vw-2rem),420px)] bg-studio border border-rule p-3">
+            <SearchBox wide autoFocus onDone={() => setFind(false)} />
+          </div>)}
       </div>
       {menu && <MobileMenu onClose={() => setMenu(false)} />}
     </nav>

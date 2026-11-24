@@ -5,13 +5,14 @@ import data from "../data/swingers.json";
 import Stage from "../components/Stage.jsx";
 import { SwingerCard } from "../components/graphics.jsx";
 import { fmtDate } from "../lib/format.js";
+import { Caveat } from "../components/Dot.jsx";
 
 const ord = (n) => n + (["th", "st", "nd", "rd"][(n % 100 > 10 && n % 100 < 14) ? 0 : n % 10] || "th");
 const sgn = (v, d = 2) => `${v >= 0 ? "+" : "−"}${Math.abs(v).toFixed(d)}`;
 const VCLASS = { "clearly positive": "cov-clear", "clearly negative": "cov-gap", "within margin": "cov-unchecked" };
 
 function Verdict({ v }) {
-  return <span className={`cov ${VCLASS[v]}`}>{v}</span>;
+  return <span className={`display text-[11px] ${v === "clearly positive" ? "text-live" : "text-steel"}`}>{v}</span>;
 }
 
 function Toggle({ options, value, onChange, label }) {
@@ -100,12 +101,10 @@ export default function Swingers() {
 
   return (
     <div className="mx-auto max-w-[1200px] px-4 pt-10">
-      <div className="display text-sm text-live">Match swingers · {data.since}–{data.dataThrough.slice(0, 4)} · data through {fmtDate(data.dataThrough)}</div>
+      <div className="display text-sm text-live">Match Swingers</div>
       <h1 className="head text-[2.6rem] md:text-[4rem] mt-2 anim-rise">Who moves the match</h1>
-      <p className="mt-4 text-lg max-w-3xl">
-        Every ball changes each side's chance of winning. Add up the change a batter or bowler caused and you get how many
-        wins they swung, compared with players doing the same job.
-      </p>
+      <p className="mt-4 text-lg max-w-[65ch]">How many wins each batter or bowler swung, compared with players doing the same job.</p>
+      <Caveat className="mt-2">Every ball changes each side's chance of winning; a player's swing adds up the change they caused. Seasons {data.since}–{data.dataThrough.slice(0, 4)}, data through {fmtDate(data.dataThrough)}.</Caveat>
 
       {/* Lead story */}
       <div className="grid grid-cols-12 gap-x-4 md:gap-x-6 gap-y-8 mt-10">
