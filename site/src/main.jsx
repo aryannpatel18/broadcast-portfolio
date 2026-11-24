@@ -27,6 +27,7 @@ const Captains = lazy(() => import("./pages/Captains.jsx"));
 const Bbl = lazy(() => import("./pages/Bbl.jsx"));
 const Wpl = lazy(() => import("./pages/Wpl.jsx"));
 const Storylines = lazy(() => import("./pages/Storylines.jsx"));
+const Hub = lazy(() => import("./pages/Hub.jsx"));
 const Section = lazy(() => import("./pages/Section.jsx"));
 const Placeholder = lazy(() => import("./pages/Placeholder.jsx"));
 
@@ -41,7 +42,7 @@ function PackRedirect() {
   return <Navigate replace to={`/matches/upcoming/${slug}`} />;
 }
 const Loading = () => <div className="mx-auto max-w-[1200px] px-4 pt-12 display text-sm text-steel" role="status">Loading…</div>;
-const BUILT = ["/", "/matches/upcoming", "/matches/live", "/competitions", "/competitions/bbl", "/competitions/wpl", "/analysis",
+const BUILT = ["/", "/matches/upcoming", "/matches/live", "/competitions", "/competitions/bbl", "/competitions/wpl", "/competitions/india-men", "/competitions/india-women", "/competitions/australia-men", "/competitions/ipl", "/competitions/sa20", "/competitions/ilt20", "/analysis",
   "/analysis/swingers", "/analysis/turning-points", "/analysis/captains-call", "/analysis/storylines", "/graphics"];
 
 createRoot(document.getElementById("root")).render(
@@ -57,6 +58,7 @@ createRoot(document.getElementById("root")).render(
             <Route path="/competitions" element={<S><Section group="competitions" path="/competitions" /></S>} />
             <Route path="/competitions/bbl" element={<S><Bbl /></S>} />
             <Route path="/competitions/wpl" element={<S><Wpl /></S>} />
+            <Route path="/competitions/:key" element={<S><Hub /></S>} />
             <Route path="/analysis" element={<S><Section group="analysis" path="/analysis" /></S>} />
             <Route path="/analysis/swingers" element={<S><Swingers /></S>} />
             <Route path="/analysis/turning-points" element={<S><Turning /></S>} />

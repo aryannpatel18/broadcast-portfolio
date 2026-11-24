@@ -1,0 +1,1939 @@
+{
+ "key": "ipl",
+ "kind": "league",
+ "title": "IPL",
+ "kicker": "Indian Premier League",
+ "comps": [
+  "ipl"
+ ],
+ "lastSeason": "2026",
+ "span": "2024-2026",
+ "colours": {},
+ "phases": [
+  [
+   "powerplay",
+   "Powerplay 1-6"
+  ],
+  [
+   "middle",
+   "Middle 7-15"
+  ],
+  [
+   "death",
+   "Death 16-20"
+  ]
+ ],
+ "leagueRpo": {
+  "powerplay": 10.1,
+  "middle": 9.31,
+  "death": 10.79
+ },
+ "teams": [
+  {
+   "team": "Royal Challengers Bengaluru",
+   "played": 16,
+   "won": 11,
+   "lost": 5,
+   "nr": 0,
+   "champion": true,
+   "titles": [
+    "2025",
+    "2026"
+   ],
+   "phases": {
+    "powerplay": {
+     "bat": 10.42,
+     "bowl": 9.31,
+     "batBalls": 576,
+     "bowlBalls": 576
+    },
+    "middle": {
+     "bat": 10.04,
+     "bowl": 9.31,
+     "batBalls": 813,
+     "bowlBalls": 864
+    },
+    "death": {
+     "bat": 11.57,
+     "bowl": 10.23,
+     "batBalls": 361,
+     "bowlBalls": 410
+    }
+   },
+   "squad": [
+    "Abhinandan Singh",
+    "Bhuvneshwar Kumar",
+    "Devdutt Padikkal",
+    "Jacob Duffy",
+    "Jacob Bethell",
+    "Jitesh Sharma",
+    "Josh Hazlewood",
+    "Krunal Pandya",
+    "Philip Salt",
+    "Romario Shepherd",
+    "Rajat Patidar",
+    "Rasikh Salam",
+    "Suyash Sharma",
+    "Tim David",
+    "Virat Kohli",
+    "Venkatesh Iyer"
+   ],
+   "squadLabel": "Players used in 2026 (from the data, not the current squad)"
+  },
+  {
+   "team": "Gujarat Titans",
+   "played": 17,
+   "won": 10,
+   "lost": 7,
+   "nr": 0,
+   "champion": false,
+   "titles": [
+    "2022"
+   ],
+   "phases": {
+    "powerplay": {
+     "bat": 9.65,
+     "bowl": 9.33,
+     "batBalls": 612,
+     "bowlBalls": 612
+    },
+    "middle": {
+     "bat": 9.24,
+     "bowl": 8.97,
+     "batBalls": 918,
+     "bowlBalls": 909
+    },
+    "death": {
+     "bat": 10.0,
+     "bowl": 11.25,
+     "batBalls": 418,
+     "bowlBalls": 401
+    }
+   },
+   "squad": [
+    "Arshad Khan",
+    "Ashok Sharma",
+    "Sai Sudharsan",
+    "Glenn Phillips",
+    "Jos Buttler",
+    "Jason Holder",
+    "K Khejroliya",
+    "Kagiso Rabada",
+    "Kumar Kushagra",
+    "Prasidh Krishna",
+    "Shahrukh Khan",
+    "Manav Suthar",
+    "Mohammed Siraj",
+    "Nishant Sindhu",
+    "Sai Kishore",
+    "Rahul Tewatia",
+    "Rashid Khan",
+    "Shubman Gill",
+    "Washington Sundar"
+   ],
+   "squadLabel": "Players used in 2026 (from the data, not the current squad)"
+  },
+  {
+   "team": "Rajasthan Royals",
+   "played": 16,
+   "won": 9,
+   "lost": 7,
+   "nr": 0,
+   "champion": false,
+   "titles": [
+    "2008"
+   ],
+   "phases": {
+    "powerplay": {
+     "bat": 11.67,
+     "bowl": 10.43,
+     "batBalls": 576,
+     "bowlBalls": 576
+    },
+    "middle": {
+     "bat": 9.59,
+     "bowl": 9.59,
+     "batBalls": 823,
+     "bowlBalls": 840
+    },
+    "death": {
+     "bat": 10.34,
+     "bowl": 10.69,
+     "batBalls": 372,
+     "bowlBalls": 404
+    }
+   },
+   "squad": [
+    "Adam Milne",
+    "Brijesh Sharma",
+    "Donovan Ferreira",
+    "Dhruv Chand Jurel",
+    "Jofra Archer",
+    "LG Pretorius",
+    "Dasun Shanaka",
+    "Nandre Burger",
+    "Riyan Parag",
+    "Ravindra Jadeja",
+    "Rm Bishnoi",
+    "Ravi Singh",
+    "Shubham Dubey",
+    "Shimron Hetmeyer",
+    "SS Mishra",
+    "Sandeep Sharma",
+    "Tushar Deshpande",
+    "Vaibhav Suryavanshi",
+    "Yashasvi Bhupendra Jaiswal",
+    "Yash Raj Punja"
+   ],
+   "squadLabel": "Players used in 2026 (from the data, not the current squad)"
+  },
+  {
+   "team": "Sunrisers Hyderabad",
+   "played": 15,
+   "won": 9,
+   "lost": 6,
+   "nr": 0,
+   "champion": false,
+   "titles": [
+    "2016"
+   ],
+   "phases": {
+    "powerplay": {
+     "bat": 11.08,
+     "bowl": 11.1,
+     "batBalls": 540,
+     "bowlBalls": 540
+    },
+    "middle": {
+     "bat": 10.12,
+     "bowl": 9.56,
+     "batBalls": 809,
+     "bowlBalls": 810
+    },
+    "death": {
+     "bat": 10.67,
+     "bowl": 10.02,
+     "batBalls": 387,
+     "bowlBalls": 376
+    }
+   },
+   "squad": [
+    "Abhishek Sharma",
+    "Aniket Verma",
+    "Dilshan Madushanka",
+    "David Payne",
+    "Eshan Malinga",
+    "Heinrich Klaasen",
+    "Harshal Patel",
+    "Harsh Dubey",
+    "Ishan Kishan",
+    "Jaydev Unadkat",
+    "Liam Livingstone",
+    "Nithish Kumar Reddy",
+    "Pat Cummins",
+    "PP Hinge",
+    "R Smaran",
+    "Sakib Hussain",
+    "Salil Arora",
+    "Shivang Kumar",
+    "Travis Head"
+   ],
+   "squadLabel": "Players used in 2026 (from the data, not the current squad)"
+  },
+  {
+   "team": "Delhi Capitals",
+   "played": 14,
+   "won": 7,
+   "lost": 7,
+   "nr": 0,
+   "champion": false,
+   "titles": [],
+   "phases": {
+    "powerplay": {
+     "bat": 8.67,
+     "bowl": 10.36,
+     "batBalls": 504,
+     "bowlBalls": 504
+    },
+    "middle": {
+     "bat": 9.17,
+     "bowl": 9.98,
+     "batBalls": 756,
+     "bowlBalls": 701
+    },
+    "death": {
+     "bat": 11.41,
+     "bowl": 10.16,
+     "batBalls": 355,
+     "bowlBalls": 322
+    }
+   },
+   "squad": [
+    "Axar Patel",
+    "Abishek Porel",
+    "Ashutosh Sharma",
+    "Auqib Nabi",
+    "David Miller",
+    "Kyle Jamieson",
+    "Karun Nair",
+    "KL Rahul",
+    "Kuldeep Singh Yadav",
+    "Lungi Ngidi",
+    "M Tiwari",
+    "Mitchell Starc",
+    "Mukesh Kumar",
+    "Nitish Rana",
+    "Pathum Nissanka",
+    "PVD Chameera",
+    "SU Parakh",
+    "Sameer Rizvi",
+    "Thangarasu Natarajan",
+    "Tristan Stubbs",
+    "T Vijay",
+    "Vipraj Nigam"
+   ],
+   "squadLabel": "Players used in 2026 (from the data, not the current squad)"
+  },
+  {
+   "team": "Punjab Kings",
+   "played": 14,
+   "won": 7,
+   "lost": 6,
+   "nr": 1,
+   "champion": false,
+   "titles": [],
+   "phases": {
+    "powerplay": {
+     "bat": 10.95,
+     "bowl": 10.68,
+     "batBalls": 468,
+     "bowlBalls": 490
+    },
+    "middle": {
+     "bat": 9.97,
+     "bowl": 9.55,
+     "batBalls": 702,
+     "bowlBalls": 702
+    },
+    "death": {
+     "bat": 12.55,
+     "bowl": 11.97,
+     "batBalls": 330,
+     "bowlBalls": 378
+    }
+   },
+   "squad": [
+    "Arshdeep Singh",
+    "Azmatullah Omarzai",
+    "Ben Dwarshuis",
+    "Cooper Connolly",
+    "Harpreet Brar",
+    "LH Ferguson",
+    "Marco Jansen",
+    "Marcus Stoinis",
+    "Nehal Wadhera",
+    "Prabhsimran Singh",
+    "Priyansh Arya",
+    "Shreyas Iyer",
+    "Shashank Singh",
+    "Suryansh Shedge",
+    "Vijaykumar Vyshak",
+    "Vishnu Vinod",
+    "Xavier Bartlett",
+    "Yuzvendra Chahal",
+    "Yash Thakur"
+   ],
+   "squadLabel": "Players used in 2026 (from the data, not the current squad)"
+  },
+  {
+   "team": "Chennai Super Kings",
+   "played": 14,
+   "won": 6,
+   "lost": 8,
+   "nr": 0,
+   "champion": false,
+   "titles": [
+    "2010",
+    "2011",
+    "2018",
+    "2021",
+    "2023"
+   ],
+   "phases": {
+    "powerplay": {
+     "bat": 10.0,
+     "bowl": 9.9,
+     "batBalls": 504,
+     "bowlBalls": 504
+    },
+    "middle": {
+     "bat": 8.58,
+     "bowl": 8.78,
+     "batBalls": 748,
+     "bowlBalls": 739
+    },
+    "death": {
+     "bat": 10.45,
+     "bowl": 10.89,
+     "batBalls": 356,
+     "bowlBalls": 330
+    }
+   },
+   "squad": [
+    "Anshul Kamboj",
+    "Ayush Mhatre",
+    "Akeal Hosein",
+    "Dewald Brevis",
+    "Gurjapneet Singh",
+    "Jamie Overton",
+    "Khaleel Ahmed",
+    "Kartik Sharma",
+    "Matt Henry",
+    "Matt Short",
+    "Mukesh Choudhary",
+    "Noor Ahmad",
+    "Prashant Veer",
+    "Rahul Chahar",
+    "Ruturaj Gaikwad",
+    "RS Ghosh",
+    "Shivam Dube",
+    "Spencer Johnson",
+    "Sarfaraz Khan",
+    "Sanju Samson",
+    "Urvil Patel"
+   ],
+   "squadLabel": "Players used in 2026 (from the data, not the current squad)"
+  },
+  {
+   "team": "Kolkata Knight Riders",
+   "played": 14,
+   "won": 6,
+   "lost": 7,
+   "nr": 1,
+   "champion": false,
+   "titles": [
+    "2012",
+    "2014",
+    "2024"
+   ],
+   "phases": {
+    "powerplay": {
+     "bat": 8.82,
+     "bowl": 10.38,
+     "batBalls": 490,
+     "bowlBalls": 468
+    },
+    "middle": {
+     "bat": 8.96,
+     "bowl": 8.06,
+     "batBalls": 698,
+     "bowlBalls": 702
+    },
+    "death": {
+     "bat": 10.62,
+     "bowl": 10.18,
+     "batBalls": 309,
+     "bowlBalls": 372
+    }
+   },
+   "squad": [
+    "Angkrish Raghuvanshi",
+    "Ajinkya Rahane",
+    "Anukul Roy",
+    "Blessing Muzarabani",
+    "Cameron Green",
+    "Varun Chakravarthy",
+    "Finn Allen",
+    "Kartik Tyagi",
+    "Matheesha Pathirana",
+    "Manish Pandey",
+    "Navdeep Saini",
+    "Rovman Powell",
+    "RK Singh",
+    "Ramandeep Singh",
+    "Sunil Narine",
+    "SR Dubey",
+    "T Dahiya",
+    "Tim Seifert",
+    "Vaibhav Arora"
+   ],
+   "squadLabel": "Players used in 2026 (from the data, not the current squad)"
+  },
+  {
+   "team": "Lucknow Super Giants",
+   "played": 14,
+   "won": 4,
+   "lost": 10,
+   "nr": 0,
+   "champion": false,
+   "titles": [],
+   "phases": {
+    "powerplay": {
+     "bat": 10.3,
+     "bowl": 8.89,
+     "batBalls": 504,
+     "bowlBalls": 504
+    },
+    "middle": {
+     "bat": 7.97,
+     "bowl": 9.86,
+     "batBalls": 756,
+     "bowlBalls": 756
+    },
+    "death": {
+     "bat": 10.33,
+     "bowl": 11.37,
+     "batBalls": 373,
+     "bowlBalls": 331
+    }
+   },
+   "squad": [
+    "Ayush Badoni",
+    "Anrich Nortje",
+    "AA Kulkarni",
+    "Aiden Markram",
+    "Abdul Samad",
+    "Akash Singh",
+    "Akshat Raghuwanshi",
+    "Arjun Tendulkar",
+    "Avesh Khan",
+    "Digvesh Rathi",
+    "GF Linde",
+    "Himmat Singh",
+    "Josh Inglis",
+    "M Siddharth",
+    "MD Choudhary",
+    "Mayank Yadav",
+    "Mitchell Marsh",
+    "Mohammed Shami",
+    "Mohsin Khan",
+    "Nicholas Pooran",
+    "Prince Yadav",
+    "Rishabh Pant",
+    "Shahbaz Ahmed"
+   ],
+   "squadLabel": "Players used in 2026 (from the data, not the current squad)"
+  },
+  {
+   "team": "Mumbai Indians",
+   "played": 14,
+   "won": 4,
+   "lost": 10,
+   "nr": 0,
+   "champion": false,
+   "titles": [
+    "2013",
+    "2015",
+    "2017",
+    "2019",
+    "2020"
+   ],
+   "phases": {
+    "powerplay": {
+     "bat": 9.27,
+     "bowl": 10.83,
+     "batBalls": 504,
+     "bowlBalls": 504
+    },
+    "middle": {
+     "bat": 9.35,
+     "bowl": 9.44,
+     "batBalls": 732,
+     "bowlBalls": 732
+    },
+    "death": {
+     "bat": 10.26,
+     "bowl": 11.22,
+     "batBalls": 370,
+     "bowlBalls": 307
+    }
+   },
+   "squad": [
+    "AM Ghazanfar",
+    "Ashwani Kumar",
+    "Corbin Bosch",
+    "Deepak Chahar",
+    "DV Malewar",
+    "Hardik Pandya",
+    "Jasprit Bumrah",
+    "Krish Bhagat",
+    "Mayank Markande",
+    "Mitchell Santner",
+    "Naman Dhir",
+    "Quinton de Kock",
+    "R Minz",
+    "RA Bawa",
+    "Ryan Rickelton",
+    "Rohit Sharma",
+    "Raghu Sharma",
+    "Suryakumar Yadav",
+    "Sherfane Rutherford",
+    "Shardul Thakur",
+    "Trent Boult",
+    "Tilak Varma",
+    "Will Jacks"
+   ],
+   "squadLabel": "Players used in 2026 (from the data, not the current squad)"
+  }
+ ],
+ "keyPlayers": {
+  "Royal Challengers Bengaluru": [
+   {
+    "name": "Tim David",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 1.72,
+    "margin": 1.74,
+    "verdict": "within margin",
+    "role": "finisher",
+    "nums": {
+     "runs": 733,
+     "bf": 415,
+     "sr": 176.6,
+     "m": 35
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Philip Salt",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 1.41,
+    "margin": 1.39,
+    "verdict": "clearly positive",
+    "role": "opener",
+    "nums": {
+     "runs": 1040,
+     "bf": 588,
+     "sr": 176.9,
+     "m": 31
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Bhuvneshwar Kumar",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 2.44,
+    "margin": 2.33,
+    "verdict": "clearly positive",
+    "role": "mostly powerplay",
+    "nums": {
+     "wkts": 56,
+     "bb": 1032,
+     "econ": 8.82,
+     "m": 46
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Krunal Pandya",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 2.22,
+    "margin": 1.8,
+    "verdict": "clearly positive",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 37,
+     "bb": 777,
+     "econ": 8.18,
+     "m": 45
+    },
+    "span": "2024-2026"
+   }
+  ],
+  "Gujarat Titans": [
+   {
+    "name": "Rahul Tewatia",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 1.24,
+    "margin": 2.0,
+    "verdict": "within margin",
+    "role": "finisher",
+    "nums": {
+     "runs": 477,
+     "bf": 320,
+     "sr": 149.1,
+     "m": 35
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Shubman Gill",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 0.68,
+    "margin": 2.1,
+    "verdict": "within margin",
+    "role": "opener",
+    "nums": {
+     "runs": 1808,
+     "bf": 1155,
+     "sr": 156.5,
+     "m": 43
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Mohammed Siraj",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 2.19,
+    "margin": 1.99,
+    "verdict": "clearly positive",
+    "role": "mostly powerplay",
+    "nums": {
+     "wkts": 50,
+     "bb": 1038,
+     "econ": 9.16,
+     "m": 46
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Prasidh Krishna",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 1.14,
+    "margin": 1.53,
+    "verdict": "within margin",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 41,
+     "bb": 588,
+     "econ": 9.13,
+     "m": 27
+    },
+    "span": "2024-2026"
+   }
+  ],
+  "Rajasthan Royals": [
+   {
+    "name": "Vaibhav Suryavanshi",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 2.39,
+    "margin": 1.56,
+    "verdict": "clearly positive",
+    "role": "opener",
+    "nums": {
+     "runs": 1028,
+     "bf": 449,
+     "sr": 229.0,
+     "m": 23
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Donovan Ferreira",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 0.32,
+    "margin": 0.87,
+    "verdict": "within margin",
+    "role": "finisher",
+    "nums": {
+     "runs": 326,
+     "bf": 191,
+     "sr": 170.7,
+     "m": 16
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Jofra Archer",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 1.37,
+    "margin": 1.8,
+    "verdict": "within margin",
+    "role": "mostly powerplay",
+    "nums": {
+     "wkts": 36,
+     "bb": 633,
+     "econ": 9.38,
+     "m": 28
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Ravindra Jadeja",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 1.31,
+    "margin": 2.21,
+    "verdict": "within margin",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 28,
+     "bb": 707,
+     "econ": 8.23,
+     "m": 41
+    },
+    "span": "2024-2026"
+   }
+  ],
+  "Sunrisers Hyderabad": [
+   {
+    "name": "Heinrich Klaasen",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 2.31,
+    "margin": 2.17,
+    "verdict": "clearly positive",
+    "role": "middle order",
+    "nums": {
+     "runs": 1590,
+     "bf": 952,
+     "sr": 167.0,
+     "m": 43
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Abhishek Sharma",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 1.02,
+    "margin": 1.99,
+    "verdict": "within margin",
+    "role": "opener",
+    "nums": {
+     "runs": 1486,
+     "bf": 739,
+     "sr": 201.1,
+     "m": 45
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Eshan Malinga",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.85,
+    "margin": 1.44,
+    "verdict": "within margin",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 33,
+     "bb": 486,
+     "econ": 9.2,
+     "m": 22
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Pat Cummins",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.65,
+    "margin": 1.74,
+    "verdict": "within margin",
+    "role": "mostly powerplay",
+    "nums": {
+     "wkts": 42,
+     "bb": 856,
+     "econ": 9.27,
+     "m": 38
+    },
+    "span": "2024-2026"
+   }
+  ],
+  "Delhi Capitals": [
+   {
+    "name": "Ashutosh Sharma",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 1.89,
+    "margin": 2.46,
+    "verdict": "within margin",
+    "role": "finisher",
+    "nums": {
+     "runs": 564,
+     "bf": 334,
+     "sr": 168.9,
+     "m": 26
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Sameer Rizvi",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 0.34,
+    "margin": 1.8,
+    "verdict": "within margin",
+    "role": "middle order",
+    "nums": {
+     "runs": 424,
+     "bf": 293,
+     "sr": 144.7,
+     "m": 18
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Kuldeep Singh Yadav",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 1.89,
+    "margin": 2.21,
+    "verdict": "within margin",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 41,
+     "bb": 798,
+     "econ": 8.59,
+     "m": 37
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Axar Patel",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.83,
+    "margin": 1.43,
+    "verdict": "within margin",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 27,
+     "bb": 744,
+     "econ": 8.15,
+     "m": 41
+    },
+    "span": "2024-2026"
+   }
+  ],
+  "Punjab Kings": [
+   {
+    "name": "Shashank Singh",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 2.03,
+    "margin": 1.97,
+    "verdict": "clearly positive",
+    "role": "finisher",
+    "nums": {
+     "runs": 836,
+     "bf": 513,
+     "sr": 163.0,
+     "m": 39
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Shreyas Iyer",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 1.95,
+    "margin": 2.39,
+    "verdict": "within margin",
+    "role": "middle order",
+    "nums": {
+     "runs": 1453,
+     "bf": 879,
+     "sr": 165.3,
+     "m": 44
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Harpreet Brar",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 1.04,
+    "margin": 1.38,
+    "verdict": "within margin",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 19,
+     "bb": 408,
+     "econ": 8.13,
+     "m": 22
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Yuzvendra Chahal",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.75,
+    "margin": 2.04,
+    "verdict": "within margin",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 46,
+     "bb": 864,
+     "econ": 9.45,
+     "m": 40
+    },
+    "span": "2024-2026"
+   }
+  ],
+  "Chennai Super Kings": [
+   {
+    "name": "Shivam Dube",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 1.37,
+    "margin": 1.88,
+    "verdict": "within margin",
+    "role": "middle order",
+    "nums": {
+     "runs": 1023,
+     "bf": 684,
+     "sr": 149.6,
+     "m": 40
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Sanju Samson",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 0.09,
+    "margin": 1.86,
+    "verdict": "within margin",
+    "role": "top order",
+    "nums": {
+     "runs": 1293,
+     "bf": 837,
+     "sr": 154.5,
+     "m": 38
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Rahul Chahar",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.43,
+    "margin": 1.77,
+    "verdict": "within margin",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 10,
+     "bb": 216,
+     "econ": 9.28,
+     "m": 11
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Anshul Kamboj",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.31,
+    "margin": 1.21,
+    "verdict": "within margin",
+    "role": "mostly powerplay",
+    "nums": {
+     "wkts": 31,
+     "bb": 491,
+     "econ": 9.97,
+     "m": 25
+    },
+    "span": "2024-2026"
+   }
+  ],
+  "Kolkata Knight Riders": [
+   {
+    "name": "RK Singh",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 0.96,
+    "margin": 2.09,
+    "verdict": "within margin",
+    "role": "finisher",
+    "nums": {
+     "runs": 669,
+     "bf": 445,
+     "sr": 150.3,
+     "m": 33
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Cameron Green",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 0.63,
+    "margin": 2.4,
+    "verdict": "within margin",
+    "role": "middle order",
+    "nums": {
+     "runs": 577,
+     "bf": 399,
+     "sr": 144.6,
+     "m": 27
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Varun Chakravarthy",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 3.04,
+    "margin": 3.29,
+    "verdict": "within margin",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 49,
+     "bb": 846,
+     "econ": 8.12,
+     "m": 38
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Sunil Narine",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 2.72,
+    "margin": 2.25,
+    "verdict": "clearly positive",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 44,
+     "bb": 906,
+     "econ": 7.01,
+     "m": 39
+    },
+    "span": "2024-2026"
+   }
+  ],
+  "Lucknow Super Giants": [
+   {
+    "name": "Nicholas Pooran",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 1.91,
+    "margin": 2.15,
+    "verdict": "within margin",
+    "role": "middle order",
+    "nums": {
+     "runs": 1257,
+     "bf": 730,
+     "sr": 172.2,
+     "m": 42
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Abdul Samad",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 0.63,
+    "margin": 1.56,
+    "verdict": "within margin",
+    "role": "finisher",
+    "nums": {
+     "runs": 462,
+     "bf": 289,
+     "sr": 159.9,
+     "m": 31
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Mohsin Khan",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.91,
+    "margin": 2.25,
+    "verdict": "within margin",
+    "role": "mostly powerplay",
+    "nums": {
+     "wkts": 21,
+     "bb": 396,
+     "econ": 9.29,
+     "m": 17
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Avesh Khan",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.69,
+    "margin": 3.08,
+    "verdict": "within margin",
+    "role": "mostly death",
+    "nums": {
+     "wkts": 38,
+     "bb": 761,
+     "econ": 10.14,
+     "m": 35
+    },
+    "span": "2024-2026"
+   }
+  ],
+  "Mumbai Indians": [
+   {
+    "name": "Suryakumar Yadav",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 1.38,
+    "margin": 1.94,
+    "verdict": "within margin",
+    "role": "middle order",
+    "nums": {
+     "runs": 1332,
+     "bf": 816,
+     "sr": 163.2,
+     "m": 40
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Tilak Varma",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 1.15,
+    "margin": 2.38,
+    "verdict": "within margin",
+    "role": "middle order",
+    "nums": {
+     "runs": 1118,
+     "bf": 772,
+     "sr": 144.8,
+     "m": 40
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Jasprit Bumrah",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 2.19,
+    "margin": 1.82,
+    "verdict": "clearly positive",
+    "role": "mostly powerplay",
+    "nums": {
+     "wkts": 42,
+     "bb": 889,
+     "econ": 7.17,
+     "m": 38
+    },
+    "span": "2024-2026"
+   },
+   {
+    "name": "Trent Boult",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 1.04,
+    "margin": 1.39,
+    "verdict": "within margin",
+    "role": "mostly powerplay",
+    "nums": {
+     "wkts": 40,
+     "bb": 763,
+     "econ": 9.03,
+     "m": 36
+    },
+    "span": "2024-2026"
+   }
+  ]
+ },
+ "players": {
+  "bat": [
+   {
+    "name": "Virat Kohli",
+    "team": "Royal Challengers Bengaluru",
+    "kind": "bat",
+    "nums": {
+     "runs": 2073,
+     "bf": 1340,
+     "sr": 154.7,
+     "m": 46
+    },
+    "swing": {
+     "adj": 0.47,
+     "margin": 1.89,
+     "verdict": "within margin",
+     "role": "opener"
+    }
+   },
+   {
+    "name": "Sai Sudharsan",
+    "team": "Gujarat Titans",
+    "kind": "bat",
+    "nums": {
+     "runs": 2008,
+     "bf": 1316,
+     "sr": 152.6,
+     "m": 44
+    },
+    "swing": {
+     "adj": 0.34,
+     "margin": 1.45,
+     "verdict": "within margin",
+     "role": "opener"
+    }
+   },
+   {
+    "name": "Shubman Gill",
+    "team": "Gujarat Titans",
+    "kind": "bat",
+    "nums": {
+     "runs": 1808,
+     "bf": 1155,
+     "sr": 156.5,
+     "m": 43
+    },
+    "swing": {
+     "adj": 0.68,
+     "margin": 2.1,
+     "verdict": "within margin",
+     "role": "opener"
+    }
+   },
+   {
+    "name": "KL Rahul",
+    "team": "Delhi Capitals",
+    "kind": "bat",
+    "nums": {
+     "runs": 1652,
+     "bf": 1082,
+     "sr": 152.7,
+     "m": 41
+    },
+    "swing": {
+     "adj": -0.2,
+     "margin": 2.06,
+     "verdict": "within margin",
+     "role": "opener"
+    }
+   },
+   {
+    "name": "Heinrich Klaasen",
+    "team": "Sunrisers Hyderabad",
+    "kind": "bat",
+    "nums": {
+     "runs": 1590,
+     "bf": 952,
+     "sr": 167.0,
+     "m": 43
+    },
+    "swing": {
+     "adj": 2.31,
+     "margin": 2.17,
+     "verdict": "clearly positive",
+     "role": "middle order"
+    }
+   },
+   {
+    "name": "Abhishek Sharma",
+    "team": "Sunrisers Hyderabad",
+    "kind": "bat",
+    "nums": {
+     "runs": 1486,
+     "bf": 739,
+     "sr": 201.1,
+     "m": 45
+    },
+    "swing": {
+     "adj": 1.02,
+     "margin": 1.99,
+     "verdict": "within margin",
+     "role": "opener"
+    }
+   },
+   {
+    "name": "Shreyas Iyer",
+    "team": "Punjab Kings",
+    "kind": "bat",
+    "nums": {
+     "runs": 1453,
+     "bf": 879,
+     "sr": 165.3,
+     "m": 44
+    },
+    "swing": {
+     "adj": 1.95,
+     "margin": 2.39,
+     "verdict": "within margin",
+     "role": "middle order"
+    }
+   },
+   {
+    "name": "Prabhsimran Singh",
+    "team": "Punjab Kings",
+    "kind": "bat",
+    "nums": {
+     "runs": 1443,
+     "bf": 885,
+     "sr": 163.1,
+     "m": 45
+    },
+    "swing": {
+     "adj": -0.36,
+     "margin": 1.54,
+     "verdict": "within margin",
+     "role": "opener"
+    }
+   }
+  ],
+  "bowl": [
+   {
+    "name": "Bhuvneshwar Kumar",
+    "team": "Royal Challengers Bengaluru",
+    "kind": "bowl",
+    "nums": {
+     "wkts": 56,
+     "bb": 1032,
+     "econ": 8.82,
+     "m": 46
+    },
+    "swing": {
+     "adj": 2.44,
+     "margin": 2.33,
+     "verdict": "clearly positive",
+     "role": "mostly powerplay"
+    }
+   },
+   {
+    "name": "Arshdeep Singh",
+    "team": "Punjab Kings",
+    "kind": "bowl",
+    "nums": {
+     "wkts": 54,
+     "bb": 970,
+     "econ": 9.67,
+     "m": 44
+    },
+    "swing": {
+     "adj": -0.03,
+     "margin": 2.8,
+     "verdict": "within margin",
+     "role": "mostly powerplay"
+    }
+   },
+   {
+    "name": "Mohammed Siraj",
+    "team": "Gujarat Titans",
+    "kind": "bowl",
+    "nums": {
+     "wkts": 50,
+     "bb": 1038,
+     "econ": 9.16,
+     "m": 46
+    },
+    "swing": {
+     "adj": 2.19,
+     "margin": 1.99,
+     "verdict": "clearly positive",
+     "role": "mostly powerplay"
+    }
+   },
+   {
+    "name": "Varun Chakravarthy",
+    "team": "Kolkata Knight Riders",
+    "kind": "bowl",
+    "nums": {
+     "wkts": 49,
+     "bb": 846,
+     "econ": 8.12,
+     "m": 38
+    },
+    "swing": {
+     "adj": 3.04,
+     "margin": 3.29,
+     "verdict": "within margin",
+     "role": "mostly middle"
+    }
+   },
+   {
+    "name": "Yuzvendra Chahal",
+    "team": "Punjab Kings",
+    "kind": "bowl",
+    "nums": {
+     "wkts": 46,
+     "bb": 864,
+     "econ": 9.45,
+     "m": 40
+    },
+    "swing": {
+     "adj": 0.75,
+     "margin": 2.04,
+     "verdict": "within margin",
+     "role": "mostly middle"
+    }
+   },
+   {
+    "name": "Noor Ahmad",
+    "team": "Chennai Super Kings",
+    "kind": "bowl",
+    "nums": {
+     "wkts": 45,
+     "bb": 815,
+     "econ": 8.29,
+     "m": 38
+    },
+    "swing": {
+     "adj": -0.03,
+     "margin": 1.77,
+     "verdict": "within margin",
+     "role": "mostly middle"
+    }
+   },
+   {
+    "name": "Sunil Narine",
+    "team": "Kolkata Knight Riders",
+    "kind": "bowl",
+    "nums": {
+     "wkts": 44,
+     "bb": 906,
+     "econ": 7.01,
+     "m": 39
+    },
+    "swing": {
+     "adj": 2.72,
+     "margin": 2.25,
+     "verdict": "clearly positive",
+     "role": "mostly middle"
+    }
+   },
+   {
+    "name": "Jasprit Bumrah",
+    "team": "Mumbai Indians",
+    "kind": "bowl",
+    "nums": {
+     "wkts": 42,
+     "bb": 889,
+     "econ": 7.17,
+     "m": 38
+    },
+    "swing": {
+     "adj": 2.19,
+     "margin": 1.82,
+     "verdict": "clearly positive",
+     "role": "mostly powerplay"
+    }
+   }
+  ],
+  "swing": true
+ },
+ "venues": [
+  {
+   "venue": "Narendra Modi Stadium, Ahmedabad",
+   "label": "IPL 2024-2026",
+   "matches": 25,
+   "par": 191.2,
+   "batFirstWon": 13,
+   "chaseWon": 12,
+   "results": 25,
+   "spinPct": 23.7,
+   "typeKnownPct": 92.4,
+   "first": "2024-03-24",
+   "last": "2026-05-31",
+   "host": false
+  },
+  {
+   "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+   "label": "IPL 2024-2026",
+   "matches": 22,
+   "par": 183.3,
+   "batFirstWon": 7,
+   "chaseWon": 14,
+   "results": 21,
+   "spinPct": 35.9,
+   "typeKnownPct": 94.3,
+   "first": "2024-03-30",
+   "last": "2026-05-23",
+   "host": false
+  },
+  {
+   "venue": "Chepauk, Chennai",
+   "label": "IPL 2024-2026",
+   "matches": 22,
+   "par": 173.8,
+   "batFirstWon": 7,
+   "chaseWon": 15,
+   "results": 22,
+   "spinPct": 36.5,
+   "typeKnownPct": 98.9,
+   "first": "2024-03-22",
+   "last": "2026-05-18",
+   "host": false
+  },
+  {
+   "venue": "Eden Gardens, Kolkata",
+   "label": "IPL 2024-2026",
+   "matches": 21,
+   "par": 188.8,
+   "batFirstWon": 10,
+   "chaseWon": 9,
+   "results": 19,
+   "spinPct": 42.9,
+   "typeKnownPct": 98.4,
+   "first": "2024-03-23",
+   "last": "2026-05-24",
+   "host": false
+  },
+  {
+   "venue": "Wankhede, Mumbai",
+   "label": "IPL 2024-2026",
+   "matches": 21,
+   "par": 194.3,
+   "batFirstWon": 10,
+   "chaseWon": 11,
+   "results": 21,
+   "spinPct": 30.5,
+   "typeKnownPct": 98.5,
+   "first": "2024-04-01",
+   "last": "2026-05-24",
+   "host": false
+  },
+  {
+   "venue": "Arun Jaitley Stadium",
+   "label": "IPL 2024-2026",
+   "matches": 19,
+   "par": 200.0,
+   "batFirstWon": 9,
+   "chaseWon": 9,
+   "results": 18,
+   "spinPct": 39.3,
+   "typeKnownPct": 97.8,
+   "first": "2024-04-20",
+   "last": "2026-05-17",
+   "host": false
+  },
+  {
+   "venue": "Rajiv Gandhi Stadium, Hyderabad",
+   "label": "IPL 2024-2026",
+   "matches": 19,
+   "par": 202.1,
+   "batFirstWon": 9,
+   "chaseWon": 9,
+   "results": 18,
+   "spinPct": 30.9,
+   "typeKnownPct": 99.4,
+   "first": "2024-03-27",
+   "last": "2026-05-22",
+   "host": false
+  },
+  {
+   "venue": "Chinnaswamy Stadium, Bengaluru",
+   "label": "IPL 2024-2026",
+   "matches": 17,
+   "par": 188.2,
+   "batFirstWon": 7,
+   "chaseWon": 10,
+   "results": 17,
+   "spinPct": 32.6,
+   "typeKnownPct": 98.5,
+   "first": "2024-03-25",
+   "last": "2026-04-24",
+   "host": false
+  },
+  {
+   "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
+   "label": "IPL 2024-2026",
+   "matches": 17,
+   "par": 186.6,
+   "batFirstWon": 8,
+   "chaseWon": 9,
+   "results": 17,
+   "spinPct": 30.9,
+   "typeKnownPct": 97.2,
+   "first": "2024-03-23",
+   "last": "2026-05-29",
+   "host": false
+  },
+  {
+   "venue": "Sawai Mansingh Stadium, Jaipur",
+   "label": "IPL 2024-2026",
+   "matches": 16,
+   "par": 201.6,
+   "batFirstWon": 6,
+   "chaseWon": 10,
+   "results": 16,
+   "spinPct": 35.0,
+   "typeKnownPct": 96.8,
+   "first": "2024-03-24",
+   "last": "2026-05-19",
+   "host": false
+  },
+  {
+   "venue": "Himachal Pradesh Cricket Association Stadium, Dharamsala",
+   "label": "IPL 2024-2026",
+   "matches": 8,
+   "par": 206.5,
+   "batFirstWon": 5,
+   "chaseWon": 2,
+   "results": 7,
+   "spinPct": 22.5,
+   "typeKnownPct": 98.9,
+   "first": "2024-05-05",
+   "last": "2026-05-26",
+   "host": false
+  },
+  {
+   "venue": "Barsapara Stadium, Guwahati",
+   "label": "IPL 2024-2026",
+   "matches": 6,
+   "par": 159.2,
+   "batFirstWon": 2,
+   "chaseWon": 4,
+   "results": 6,
+   "spinPct": 36.1,
+   "typeKnownPct": 100.0,
+   "first": "2024-05-15",
+   "last": "2026-04-10",
+   "host": false
+  },
+  {
+   "venue": "ACA-VDCA Stadium, Visakhapatnam",
+   "label": "IPL 2024-2026",
+   "matches": 4,
+   "par": 208.8,
+   "batFirstWon": 2,
+   "chaseWon": 2,
+   "results": 4,
+   "spinPct": 37.3,
+   "typeKnownPct": 100.0,
+   "first": "2024-03-31",
+   "last": "2025-03-30",
+   "host": false
+  },
+  {
+   "venue": "Shaheed Veer Narayan Singh International Stadium, Raipur",
+   "label": "IPL 2024-2026",
+   "matches": 2,
+   "par": 179.0,
+   "batFirstWon": 0,
+   "chaseWon": 2,
+   "results": 2,
+   "spinPct": 29.3,
+   "typeKnownPct": 100.0,
+   "first": "2026-05-10",
+   "last": "2026-05-13",
+   "host": false
+  }
+ ],
+ "fixtures": [],
+ "results": [
+  {
+   "id": 1535465,
+   "date": "2026-05-31",
+   "comp": "IPL",
+   "teams": [
+    "Gujarat Titans",
+    "Royal Challengers Bengaluru"
+   ],
+   "venue": "Narendra Modi Stadium, Ahmedabad",
+   "result": "Royal Challengers Bengaluru won by 5 wickets",
+   "event": "Indian Premier League"
+  },
+  {
+   "id": 1535464,
+   "date": "2026-05-29",
+   "comp": "IPL",
+   "teams": [
+    "Rajasthan Royals",
+    "Gujarat Titans"
+   ],
+   "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
+   "result": "Gujarat Titans won by 7 wickets",
+   "event": "Indian Premier League"
+  },
+  {
+   "id": 1535463,
+   "date": "2026-05-27",
+   "comp": "IPL",
+   "teams": [
+    "Rajasthan Royals",
+    "Sunrisers Hyderabad"
+   ],
+   "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
+   "result": "Rajasthan Royals won by 47 runs",
+   "event": "Indian Premier League"
+  },
+  {
+   "id": 1535462,
+   "date": "2026-05-26",
+   "comp": "IPL",
+   "teams": [
+    "Royal Challengers Bengaluru",
+    "Gujarat Titans"
+   ],
+   "venue": "Himachal Pradesh Cricket Association Stadium, Dharamsala",
+   "result": "Royal Challengers Bengaluru won by 92 runs",
+   "event": "Indian Premier League"
+  },
+  {
+   "id": 1529313,
+   "date": "2026-05-24",
+   "comp": "IPL",
+   "teams": [
+    "Delhi Capitals",
+    "Kolkata Knight Riders"
+   ],
+   "venue": "Eden Gardens, Kolkata",
+   "result": "Delhi Capitals won by 40 runs",
+   "event": "Indian Premier League"
+  },
+  {
+   "id": 1529312,
+   "date": "2026-05-24",
+   "comp": "IPL",
+   "teams": [
+    "Rajasthan Royals",
+    "Mumbai Indians"
+   ],
+   "venue": "Wankhede, Mumbai",
+   "result": "Rajasthan Royals won by 30 runs",
+   "event": "Indian Premier League"
+  },
+  {
+   "id": 1529311,
+   "date": "2026-05-23",
+   "comp": "IPL",
+   "teams": [
+    "Lucknow Super Giants",
+    "Punjab Kings"
+   ],
+   "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+   "result": "Punjab Kings won by 7 wickets",
+   "event": "Indian Premier League"
+  },
+  {
+   "id": 1529310,
+   "date": "2026-05-22",
+   "comp": "IPL",
+   "teams": [
+    "Sunrisers Hyderabad",
+    "Royal Challengers Bengaluru"
+   ],
+   "venue": "Rajiv Gandhi Stadium, Hyderabad",
+   "result": "Sunrisers Hyderabad won by 55 runs",
+   "event": "Indian Premier League"
+  },
+  {
+   "id": 1529309,
+   "date": "2026-05-21",
+   "comp": "IPL",
+   "teams": [
+    "Gujarat Titans",
+    "Chennai Super Kings"
+   ],
+   "venue": "Narendra Modi Stadium, Ahmedabad",
+   "result": "Gujarat Titans won by 89 runs",
+   "event": "Indian Premier League"
+  },
+  {
+   "id": 1529308,
+   "date": "2026-05-20",
+   "comp": "IPL",
+   "teams": [
+    "Mumbai Indians",
+    "Kolkata Knight Riders"
+   ],
+   "venue": "Eden Gardens, Kolkata",
+   "result": "Kolkata Knight Riders won by 4 wickets",
+   "event": "Indian Premier League"
+  },
+  {
+   "id": 1529307,
+   "date": "2026-05-19",
+   "comp": "IPL",
+   "teams": [
+    "Lucknow Super Giants",
+    "Rajasthan Royals"
+   ],
+   "venue": "Sawai Mansingh Stadium, Jaipur",
+   "result": "Rajasthan Royals won by 7 wickets",
+   "event": "Indian Premier League"
+  },
+  {
+   "id": 1529306,
+   "date": "2026-05-18",
+   "comp": "IPL",
+   "teams": [
+    "Chennai Super Kings",
+    "Sunrisers Hyderabad"
+   ],
+   "venue": "Chepauk, Chennai",
+   "result": "Sunrisers Hyderabad won by 5 wickets",
+   "event": "Indian Premier League"
+  }
+ ],
+ "headline": null,
+ "strip": [
+  [
+   "Champions 2026",
+   "Royal Challengers Bengaluru"
+  ],
+  [
+   "Most titles in the data",
+   "Chennai Super Kings: 5"
+  ],
+  [
+   "Highest total in the data (since 2008)",
+   "287 by Sunrisers Hyderabad"
+  ],
+  [
+   "Most runs 2024-2026",
+   "Virat Kohli: 2073"
+  ],
+  [
+   "Most wickets 2024-2026",
+   "Bhuvneshwar Kumar: 56"
+  ]
+ ],
+ "rivalries": [
+  {
+   "pair": "Chennai Super Kings v Mumbai Indians",
+   "matches": 41,
+   "Chennai Super Kings": 20,
+   "Mumbai Indians": 21,
+   "since": "2008-04-23"
+  },
+  {
+   "pair": "Delhi Capitals v Mumbai Indians",
+   "matches": 38,
+   "Delhi Capitals": 17,
+   "Mumbai Indians": 21,
+   "since": "2008-05-04"
+  },
+  {
+   "pair": "Punjab Kings v Royal Challengers Bengaluru",
+   "matches": 38,
+   "Punjab Kings": 18,
+   "Royal Challengers Bengaluru": 20,
+   "since": "2008-05-05"
+  }
+ ],
+ "coverage": [
+  {
+   "season": "2022",
+   "matches": 74
+  },
+  {
+   "season": "2023",
+   "matches": 74
+  },
+  {
+   "season": "2024",
+   "matches": 71
+  },
+  {
+   "season": "2025",
+   "matches": 74
+  },
+  {
+   "season": "2026",
+   "matches": 74
+  }
+ ],
+ "notes": [
+  "IPL matches in the data from 2008; standard T20 phases.",
+  "Squads are the players each team used last season in the data (current squads not loaded)."
+ ],
+ "dataThrough": "2026-11-02",
+ "_display": true
+}

@@ -105,6 +105,11 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   breadcrumbs (`Crumbs.jsx`, `useCrumb()` for dynamic pages), every route a lazy chunk, Home no longer bundles packs
   (`home.json` carries the lead pack's parts). Decisions (Aryan): players since 2023, full members + major leagues; results =
   full members + leagues + associates only v a full member; national hubs = "players used since 2025" (official squads override).
+- **Stage 2 (hubs):** `scripts/export_hubs.py` (config HUBS) -> `public/data/hubs/<key>.json` (fetched, not bundled) +
+  `src/data/hubs.json` index. One template: `pages/Hub.jsx` (`HubTemplate`, `useHub`); sections Overview, Teams, Players,
+  Venues, Fixtures, Results, Stats, Method. National hubs (India men/women, Australia men) by format since 2025; leagues
+  (IPL, SA20, ILT20) computed; BBL and WPL are instances that pass their own hero + sections as slots (bbl.json/wpl.json).
+  Venue cards on national hubs = that format's home fixtures only.
 - **PACKS AUTO-PUBLISH (Aryan, 24 Nov 2026):** `make_packs.py auto_checks()`: official + source URL + teams known + ground in
   grounds.csv + no CHECK note + coverage tag on every fact + no exact count on a gap + milestones from career_totals.csv.
   Pass -> published, badge "auto-checked"; `verified` = yes -> "verified"; `hold` = yes in published_packs.csv keeps it back.

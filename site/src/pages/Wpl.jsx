@@ -9,6 +9,7 @@ import { PhaseGapCard, TeamCard } from "../components/graphics.jsx";
 import { Btn, cardNums, f1, f2, Fixtures, GraphicToggle, Hero, KeyPlayers, Method, More, PhaseBars, PlayerCard, SectionHead, sgn, StatStrip,
   Stripe, SubNav, Table, TypeNote, VenueCard, pct } from "../components/hub.jsx";
 import { fmtDate } from "../lib/format.js";
+import { HubTemplate, useHub } from "./Hub.jsx";
 
 const C = data.colours;
 const L = data.lastSeason;
@@ -198,30 +199,33 @@ function Stats() {
 }
 
 export default function Wpl() {
+  const [h] = useHub("wpl");
   const G = data.gap;
   const g = Object.fromEntries(G.rows.map((r) => [r.phase, r]));
   const m1 = data.fixtures[0];
+  if (!h) return <div className="mx-auto max-w-[1200px] px-4 pt-12 display text-sm text-steel" role="status">Loading…</div>;
+  // An instance of the shared hub template (pages/Hub.jsx): hero and sections below are this league's own; Fixtures and Results come from the template.
   return (
-    <div className="mx-auto max-w-[1200px] px-4 pb-16">
+    <HubTemplate h={h}
+      hero={
       <Hero kicker={`WPL 2027 · Women's Premier League · data through ${fmtDate(data.dataThrough)}`} title="The WPL, by the numbers"
         sub={`Five teams; ${data.season.rows[0].value}. Vadodara first, then the Wankhede.`} match1={m1} colours={C}
         story={{ kicker: `Headline · WPL v men's IPL · ${L}`, big: `${f2(g.powerplay.gap)} → ${f2(g.death.gap)}`,
           line: "runs an over behind the IPL: powerplay gap, then death gap", sample: `WPL ${G.wplMatches} matches, IPL ${G.iplMatches} · two competitions side by side` }}
         links={[{ label: "Teams", to: "#teams" }, { label: "Players", to: "#players" }, { label: "Venues", to: "#venues" }, { label: "Fixtures", to: "#fixtures" }]} />
-      <SubNav />
-      <Teams />
-      <Players />
-      <Venues />
-      <SectionHead id="fixtures" kicker="Fixtures · TATA WPL 2027" title={`${data.fixtures.length} fixtures`}>From the official schedule (all 7:30 PM IST); each links to its notes pack once published.</SectionHead>
-      <Fixtures rows={data.fixtures} colours={C} />
-      <More label="Season 2027: official announcements">
+      }
+      slots={{
+        teams: <Teams />, players: <Players />, venues: <Venues />,
+        stats: <>
+<More label="Season 2027: official announcements">
         <Table head={["", "WPL 2027", "Status", "Source"]} min={620}
           rows={data.season.rows.map((r) => [<span className="display text-xs">{r.item}</span>, r.value,
             <span className={`cov ${r.status.startsWith("official") ? "cov-clear" : "cov-unchecked"}`}>{r.status}</span>,
             r.url ? <a className="underline" href={r.url} target="_blank" rel="noreferrer">wplt20.com</a> : "–"])} />
-        <p className="text-[12px] text-steel mt-1">Match 1 notes pack: <span className="cov cov-gap">draft</span> until squads, captains, coverage audit and its top facts are checked.</p>
+        <p className="text-[12px] text-steel mt-1">Notes packs publish automatically once every automated check passes ("auto-checked"); hand-checked packs say "verified".</p>
       </More>
-      <Stats />
+<Stats /></>,
+        method: (
       <Method>
         <Table head={["Season", "Matches", "Playoffs", "First", "Last", "No result"]} right={[1, 2, 5]} min={520}
           rows={data.coverage.map((c) => [c.season, c.matches, c.playoffs, fmtDate(c.first), fmtDate(c.last), c.nr])} />
@@ -230,6 +234,7 @@ export default function Wpl() {
           ({data.squads.linked_wpl_players} of {data.squads.players} linked; {data.squads.no_wpl_match_in_data.length} have no WPL match yet). Full names from the
           official list and ESPNcricinfo. Team colours only as stripes and chips. <Link className="underline" to="/analysis/storylines?for=wpl">WPL storylines →</Link></p>
       </Method>
-    </div>
+        ),
+      }} />
   );
 }

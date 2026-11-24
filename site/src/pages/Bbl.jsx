@@ -9,6 +9,7 @@ import { PowerSurgeCard, TeamCard } from "../components/graphics.jsx";
 import { Btn, cardNums, f1, f2, Fixtures, GraphicToggle, Hero, KeyPlayers, Method, More, PhaseBars, PlayerCard, SectionHead, sgn, StatStrip,
   Stripe, SubNav, Table, TypeNote, VenueCard, pct } from "../components/hub.jsx";
 import { fmtDate } from "../lib/format.js";
+import { HubTemplate, useHub } from "./Hub.jsx";
 
 const C = data.colours;
 const NOT = "not in a current squad";
@@ -199,22 +200,24 @@ function TeamChip2({ t }) {
 }
 
 export default function Bbl() {
+  const [h] = useHub("bbl");
   const w = Object.fromEntries(data.surge.window.map((r) => [r.rel, r]));
   const m1 = data.fixtures[0];
+  if (!h) return <div className="mx-auto max-w-[1200px] px-4 pt-12 display text-sm text-steel" role="status">Loading…</div>;
+  // An instance of the shared hub template (pages/Hub.jsx): hero and sections below are this league's own; Fixtures and Results come from the template.
   return (
-    <div className="mx-auto max-w-[1200px] px-4 pb-16">
+    <HubTemplate h={h}
+      hero={
       <Hero kicker={`BBL|16 · Big Bash League 2026-27 · data through ${fmtDate(data.dataThrough)}`} title="The Big Bash, by the numbers"
         sub={`Eight teams, ${data.fixtures.length} confirmed fixtures, and the first BBL match played in India.`} match1={m1} colours={C}
         story={{ kicker: `Headline · Power Surge · ${data.surge.innings} surges since 2020/21`, big: `${w[-1].runs.toFixed(1)} → ${w[0].runs.toFixed(1)}`,
           line: `runs an over into the first surge over; wickets ${f2(w[-1].wkts)} → ${f2(w[0].wkts)}`, sample: `${w[0].overs} first surge overs · BBL in the data` }}
         links={[{ label: "Teams", to: "#teams" }, { label: "Players", to: "#players" }, { label: "Match 1 pack", to: `/matches/upcoming/${data.match1}` }, { label: "Fixtures", to: "#fixtures" }]} />
-      <SubNav />
-      <Teams />
-      <Players />
-      <Venues />
-      <SectionHead id="fixtures" kicker="Fixtures · BBL|16" title={`${data.fixtures.length} confirmed fixtures`}>From the official schedule; each links to its notes pack once published.</SectionHead>
-      <Fixtures rows={data.fixtures} colours={C} />
-      <Stats />
+      }
+      slots={{
+        teams: <Teams />, players: <Players />, venues: <Venues />,
+        stats: <><Stats /></>,
+        method: (
       <Method>
         <Table head={["Rule", "Status", "Source"]} min={600}
           rows={data.rules.map((r) => [r.rule, r.status, r.url ? <a className="underline" href={r.url} target="_blank" rel="noreferrer">cricket.com.au</a> : <span className="cov cov-unchecked">not found</span>])} />
@@ -224,6 +227,7 @@ export default function Bbl() {
           Squads: cricket.com.au. Full names from ESPNcricinfo and Wikipedia, sourced per player. Men's BBL only; nothing mixed with the WBBL.
           Team colours are used only as stripes and chips.</p>
       </Method>
-    </div>
+        ),
+      }} />
   );
 }
