@@ -11,9 +11,9 @@ function Strap({ children, className = "" }) {
   return <div className={`bg-live text-white strap pr-14 py-2 pl-4 display text-xl sm:text-2xl inline-block ${className}`}>{children}</div>;
 }
 
-function Section({ title, note, children }) {
+function Section({ id, title, note, children }) {
   return (
-    <section className="mt-10 break-inside-avoid">
+    <section id={id} className="mt-10 break-inside-avoid scroll-mt-24">
       <h2 className="display text-2xl sm:text-3xl border-b border-rule pb-1">{title}</h2>
       {note && <p className="text-sm text-steel mt-1">{note}</p>}
       <div className="mt-3">{children}</div>
@@ -45,7 +45,7 @@ function Table({ cols, rows }) {
 function DidYouKnow({ facts }) {
   if (!facts.length) return null;
   return (
-    <section className="mt-8 dyk" aria-label="Did you know">
+    <section id="facts" className="mt-8 dyk scroll-mt-24" aria-label="Did you know">
       <div className="flex items-stretch">
         <span className="bg-live text-white display text-lg px-3 py-1.5">Did you know</span>
         <span className="border border-rule display text-sm px-3 py-2">{facts.length} facts · ranked by rarity</span>
@@ -112,6 +112,8 @@ export default function Pack() {
   const { slug } = useParams();
   const [p, setP] = useState(null);
   const [missing, setMissing] = useState(false);
+  // Anchor links from /matches/pre-match (#h2h, #venue, ...): scroll once the pack has loaded.
+  useEffect(() => { if (p && location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView(); }, [p]);
   useCrumb(p ? `${p.fixture.team1} v ${p.fixture.team2}, ${p.fixture.match_no}` : null);
   useEffect(() => {
     const key = `../data/packs/${slug}.json`;
@@ -146,7 +148,7 @@ export default function Pack() {
 
       <DidYouKnow facts={p.facts.top} />
 
-      <Section title="Head to head" note={`${fx.format}s in the data since ${p.h2h.since?.slice(0, 4) ?? "–"}`}>
+      <Section id="h2h" title="Head to head" note={`${fx.format}s in the data since ${p.h2h.since?.slice(0, 4) ?? "–"}`}>
         <p className="display text-2xl">
           {t1} <span className="num">{p.h2h.wins[t1]}</span> <span className="text-steel">–</span> <span className="num">{p.h2h.wins[t2]}</span> {t2}
           <span className="text-steel text-lg ml-3">{p.h2h.matches} matches{p.h2h.other ? `, ${p.h2h.other} other` : ""}</span>
@@ -168,7 +170,7 @@ export default function Pack() {
         )}
       </Section>
 
-      <Section title="Form" note="Last 5 in this format, newest first">
+      <Section id="form" title="Form" note="Last 5 in this format, newest first">
         {[t1, t2].map((t) => (
           <div key={t} className="flex items-center gap-4 py-1.5"><span className="display text-xl w-40">{t}</span><FormStrip items={p.form[t]} /></div>
         ))}
@@ -182,7 +184,7 @@ export default function Pack() {
         </Section>
       )}
 
-      <Section title={`Venue: ${fx.venue}`} note={p.venue.names ? `Matched on: ${p.venue.names.join("; ")}. Matches with source gaps left out.` : null}>
+      <Section id="venue" title={`Venue: ${fx.venue}`} note={p.venue.names ? `Matched on: ${p.venue.names.join("; ")}. Matches with source gaps left out.` : null}>
         <Venue v={p.venue} fx={fx} />
       </Section>
 
@@ -207,14 +209,14 @@ export default function Pack() {
           rows={[t1, t2].flatMap((t) => ["pace", "spin", "unknown"].filter((k) => p.paceSpin[t][k]).map((k) => ({ team: t, ty: k, ...p.paceSpin[t][k] })))} />
       </Section>
 
-      <Section title="Key matchups" note="Opposing squads, all matches in this format in the data. Balls faced exclude wides; outs credited to the bowler.">
+      <Section id="matchups" title="Key matchups" note="Opposing squads, all matches in this format in the data. Balls faced exclude wides; outs credited to the bowler.">
         {p.matchups.length ? (
           <Table cols={[{ k: "batter", label: "Batter" }, { k: "bowler", label: "v Bowler" }, { k: "balls", label: "Balls", num: true },
             { k: "runs", label: "Runs", num: true }, { k: "outs", label: "Outs", num: true }, { k: "sr", label: "SR", num: true }]} rows={p.matchups} />
         ) : <p className="text-steel">No pairs above the minimum balls.</p>}
       </Section>
 
-      <Section title="Milestones within reach" note="From official career totals (Wikipedia infobox, source per player) plus later matches in the data. To verify before air.">
+      <Section id="milestones" title="Milestones within reach" note="From official career totals (Wikipedia infobox, source per player) plus later matches in the data. To verify before air.">
         {p.milestones.length ? (
           <ul>{p.milestones.map((x) => (
             <li key={x.player + x.what} className="border-t border-rule py-2">

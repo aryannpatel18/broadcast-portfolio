@@ -1,0 +1,166 @@
+{
+ "next": [
+  {
+   "key": "india-men",
+   "label": "India men",
+   "pack": {
+    "slug": "2026-12-13-india-v-sri-lanka-1st-odi",
+    "date": "2026-12-13",
+    "teams": "India v Sri Lanka",
+    "match": "1st ODI",
+    "series": "Sri Lanka tour of India",
+    "venue": "ACA-VDCA Stadium, Visakhapatnam",
+    "badge": "auto-checked",
+    "fact": {
+     "text": "Virat Kohli averages 108.67 at ACA-VDCA Stadium, Visakhapatnam (8 innings), against 58.54 in all ODIs in the data since 2008 (302 innings).",
+     "coverage": "gap",
+     "note": "India v Afghanistan 13 Jun 2026 (Afghanistan match: withheld by Cricsheet); India v Afghanistan 17 Jun 2026 (Afghanistan match: withheld by Cricsheet); India v Afghanistan 20 Jun 2026 (Afghanistan match: withheld by Cricsheet)",
+     "sample": "8 innings here",
+     "toVerify": false
+    }
+   }
+  },
+  {
+   "key": "bbl",
+   "label": "BBL|16",
+   "pack": {
+    "slug": "2026-12-12-melbourne-renegades-v-perth-scorchers-match-1",
+    "date": "2026-12-12",
+    "teams": "Melbourne Renegades v Perth Scorchers",
+    "match": "Match 1",
+    "series": "BBL|16",
+    "venue": "Chepauk, Chennai",
+    "badge": "auto-checked",
+    "fact": {
+     "text": "Perth Scorchers have won their last 5 matches in the BBL (data since 2011).",
+     "coverage": "unchecked",
+     "note": "coverage not audited for this competition",
+     "sample": "175 matches",
+     "toVerify": true
+    }
+   }
+  },
+  {
+   "key": "wpl",
+   "label": "WPL 2027",
+   "pack": {
+    "slug": "2027-01-14-royal-challengers-bengaluru-v-mumbai-indians-match-1",
+    "date": "2027-01-14",
+    "teams": "Royal Challengers Bengaluru v Mumbai Indians",
+    "match": "Match 1",
+    "series": "TATA WPL 2027",
+    "venue": "Kotambi Stadium, Vadodara",
+    "badge": "auto-checked",
+    "fact": {
+     "text": "Shabnim Ismail has bowled 219 balls in a row without conceding a six in the WPL (data since 2023).",
+     "coverage": "unchecked",
+     "note": "coverage not audited for this competition",
+     "sample": "646 balls bowled",
+     "toVerify": true
+    }
+   }
+  },
+  {
+   "key": "australia-men",
+   "label": "Australia men",
+   "pack": {
+    "slug": "2026-11-24-australia-v-england-2nd-t20i",
+    "date": "2026-11-24",
+    "teams": "Australia v England",
+    "match": "2nd T20I",
+    "series": "England tour of Australia",
+    "venue": "Carrara Oval, Gold Coast, Gold Coast",
+    "badge": "auto-checked",
+    "fact": {
+     "text": "Matt Renshaw has faced 64 balls of spin in a row without being out to it, scoring 101 in T20Is (data since 2005).",
+     "coverage": "clear",
+     "note": "no missing matches in this period",
+     "sample": "103 balls v spin (known types only)",
+     "toVerify": true
+    }
+   }
+  }
+ ],
+ "anatomy": [
+  {
+   "id": "h2h",
+   "title": "Head to head",
+   "what": "Record in this format, last five meetings with results.",
+   "example": "Tests in the data since 2003: 48 matches, India 19, Australia 16, 13 other. Last meeting: Australia won by 6 wickets (SCG, Sydney)."
+  },
+  {
+   "id": "venue",
+   "title": "Venue",
+   "what": "Ground record, first-innings average, highest total, batting first v second, pace v spin wickets.",
+   "example": "VCA Stadium, Nagpur: 7 Tests in the data; India won 5 of 7, Australia 0 of 2. Average first innings 302.7 (7 innings)."
+  },
+  {
+   "id": "form",
+   "title": "Form",
+   "what": "Each side's last five in this format, newest first.",
+   "example": "India DWLLW · Australia LLWWL (last 5 Tests, newest first)."
+  },
+  {
+   "id": "matchups",
+   "title": "Key matchups",
+   "what": "Batter v bowler across the two squads: balls, runs, dismissals, strike rate.",
+   "example": "Steven Smith v Ravindra Jadeja: 322 runs off 806 balls, out 8 times (SR 39.95)."
+  },
+  {
+   "id": "milestones",
+   "title": "Milestones",
+   "what": "Only from official career totals plus later matches in the data, with the as-of date.",
+   "example": "Marnus Labuschagne needs 8 runs for 5,000 Test runs (official total as of 2026-10-01 + later matches in the data; to verify before air)."
+  },
+  {
+   "id": "facts",
+   "title": "Unique facts",
+   "what": "Rare stats ranked by rarity, each with its sample and a coverage tag.",
+   "example": "Ravindra Jadeja has dismissed Pat Cummins 9 times in Tests (data since 2001), in 197 balls.",
+   "fact": {
+    "text": "Ravindra Jadeja has dismissed Pat Cummins 9 times in Tests (data since 2001), in 197 balls.",
+    "coverage": "unchecked",
+    "note": "official match list checked only Oct 2025 to Aug 2026",
+    "sample": "197 balls",
+    "toVerify": true
+   }
+  },
+  {
+   "id": "facts",
+   "title": "On-air lines",
+   "what": "Every fact is written as a line a commentator can read as it stands; anything not yet checked says so.",
+   "example": "Mitchell Starc has bowled 1041 balls in a row without conceding a six in Tests (data since 2001).",
+   "fact": {
+    "text": "Mitchell Starc has bowled 1041 balls in a row without conceding a six in Tests (data since 2001).",
+    "coverage": "unchecked",
+    "note": "no official match list checked for this team",
+    "sample": "20980 balls bowled",
+    "toVerify": true
+   }
+  }
+ ],
+ "sample": {
+  "slug": "2027-01-21-india-v-australia-1st-test",
+  "teams": "India v Australia",
+  "series": "Border-Gavaskar Trophy",
+  "match": "1st Test",
+  "date": "2027-01-21",
+  "venue": "VCA Stadium, Nagpur",
+  "badge": "auto-checked",
+  "pdf": "/downloads/2027-01-21-india-v-australia-1st-test.pdf",
+  "dataThrough": "2026-11-02"
+ },
+ "archive": {
+  "id": 1539436,
+  "date": "2026-11-01",
+  "title": "New Zealand v India, 5th T20I",
+  "venue": "Seddon Park, Hamilton",
+  "lines": [
+   "Series so far: India lead 3-1 after 4 games.",
+   "Head to head (T20Is in the data since 2007): 35 matches, India 22, New Zealand 12.",
+   "Seddon Park, Hamilton: 14 T20Is, batting first won 8 of 13 results; average first innings 179.6."
+  ],
+  "note": "Built before the match with no hindsight (only the two XIs taken from the match). The original milestone lines were withdrawn on 20 Nov 2026: they used Cricsheet career counts."
+ },
+ "_display": true
+}

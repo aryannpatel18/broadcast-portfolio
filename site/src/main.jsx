@@ -14,7 +14,7 @@ import "@fontsource/anton/400.css";
 import "./index.css";
 import Layout from "./components/Layout.jsx";
 import Home from "./pages/Home.jsx";
-import { PAGES, REDIRECTS } from "./lib/pages.js";
+import { REDIRECTS } from "./lib/pages.js";
 
 // Every page except Home is its own lazy chunk (docs/site-ia-plan.md, performance).
 const Upcoming = lazy(() => import("./pages/Upcoming.jsx"));
@@ -35,7 +35,8 @@ const Hub = lazy(() => import("./pages/Hub.jsx"));
 const Section = lazy(() => import("./pages/Section.jsx"));
 const About = lazy(() => import("./pages/About.jsx"));
 const Contact = lazy(() => import("./pages/Contact.jsx"));
-const Placeholder = lazy(() => import("./pages/Placeholder.jsx"));
+const NotFound = lazy(() => import("./pages/NotFound.jsx"));
+const PreMatch = lazy(() => import("./pages/PreMatch.jsx"));
 
 if (new URLSearchParams(location.search).has("static")) document.documentElement.classList.add("static");
 
@@ -48,8 +49,6 @@ function PackRedirect() {
   return <Navigate replace to={`/matches/upcoming/${slug}`} />;
 }
 const Loading = () => <div className="mx-auto max-w-[1200px] px-4 pt-12 display text-sm text-steel" role="status">Loading…</div>;
-const BUILT = ["/", "/about", "/contact", "/matches/upcoming", "/matches/live", "/matches/results", "/competitions", "/competitions/bbl", "/competitions/wpl", "/competitions/india-men", "/competitions/india-women", "/competitions/australia-men", "/competitions/ipl", "/competitions/sa20", "/competitions/ilt20", "/analysis",
-  "/analysis/swingers", "/analysis/turning-points", "/analysis/captains-call", "/analysis/storylines", "/graphics", "/players", "/search"];
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
@@ -76,14 +75,12 @@ createRoot(document.getElementById("root")).render(
             <Route path="/players" element={<S><Search players /></S>} />
             <Route path="/players/:id" element={<S><Player /></S>} />
             <Route path="/search" element={<S><Search /></S>} />
+            <Route path="/matches/pre-match" element={<S><PreMatch /></S>} />
             <Route path="/about" element={<S><About /></S>} />
             <Route path="/contact" element={<S><Contact /></S>} />
             {Object.entries(REDIRECTS).map(([from, to]) => <Route key={from} path={from} element={<Redirect to={to} />} />)}
             <Route path="/packs/:slug" element={<PackRedirect />} />
-            {PAGES.filter((p) => !BUILT.includes(p.path) && !p.soon).map((p) => (
-              <Route key={p.path} path={p.path} element={<S><Placeholder page={p} /></S>} />
-            ))}
-            <Route path="*" element={<S><Placeholder page={{ title: "Off air", blurb: "This page doesn't exist." }} /></S>} />
+            <Route path="*" element={<S><NotFound /></S>} />
           </Route>
         </Routes>
       </Suspense>

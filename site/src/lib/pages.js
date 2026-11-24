@@ -14,7 +14,7 @@ export const PAGES = [
   { path: "/matches/upcoming", title: "Upcoming", group: "matches", blurb: "A notes pack for every confirmed fixture: head to head, form, venue, matchups, facts." },
   { path: "/matches/results", title: "Results", group: "matches", blurb: "A page for every match in the data from 2025: scorecard, worm, win chance, turning point." },
   { path: "/matches/live", title: "Live notes", group: "matches", blurb: "The sample match replayed ball by ball, with the notes as they would be written." },
-  { path: "/matches/pre-match", title: "Pre-match notes", group: "matches", blurb: "A commentator's notes pack for the sample match." },
+  { path: "/matches/pre-match", title: "Pre-match notes", group: "matches", blurb: "A commentator's pack for every fixture: what is inside, the next ones up, a printable sample." },
   { path: "/competitions", title: "All competitions", group: "competitions", blurb: "Season hubs: teams, players, venues, fixtures, results and stats." },
   { path: "/competitions/india-men", title: "India men", group: "competitions", parent: "/competitions", blurb: "Tests, ODIs and T20Is: record since 2025 by opponent, players, home grounds, fixtures." },
   { path: "/competitions/india-women", title: "India women", group: "competitions", parent: "/competitions", blurb: "ODIs, T20Is and Tests: record since 2025, players, fixtures and results." },

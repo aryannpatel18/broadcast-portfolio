@@ -95,7 +95,7 @@ h1.display, h2.display, .head { font-family: var(--font-head); font-weight: 900;
 @media print {
   @page { size: A4; margin: 12mm; }
   :root, :root[data-theme] { --studio: #fff; --panel: #fff; --ink: #000; --panel-ink: #000; --steel: #444; --rule: #bbb; --live: #c8102e; --on-live: #fff; }
-  header, footer, .no-print { display: none !important; }
+  header, footer, nav, .no-print { display: none !important; }
   html, body { background: #fff !important; color: #000; }
   body { font-size: 11pt; }
   .pack .dyk { break-inside: auto; }
