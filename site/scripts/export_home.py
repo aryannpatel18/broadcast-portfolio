@@ -63,8 +63,11 @@ for i, p in enumerate(upcoming):
     pk = json.loads((DATA / "packs" / f"{p['slug']}.json").read_text(encoding="utf-8"))
     clear = [f for f in pk["facts"]["top"] if f.get("coverage") == "clear"]
     if clear:
+        nxt = json.loads((DATA / "packs" / f"{upcoming[0]['slug']}.json").read_text(encoding="utf-8"))["fixture"]
+        # Home carries only the parts of the lead pack it shows (packs are no longer bundled into Home).
         lead = {"slug": p["slug"], "fact_id": clear[0]["id"], "is_next": i == 0,
-                "next_slug": upcoming[0]["slug"] if upcoming else None}
+                "next_slug": upcoming[0]["slug"] if upcoming else None, "nextFixture": nxt,
+                "pack": {k: pk[k] for k in ("fixture", "venue", "h2h", "facts", "form", "milestones", "badge") if k in pk}}
         break
 assert lead, "no upcoming published pack has a fact with coverage 'clear'"
 

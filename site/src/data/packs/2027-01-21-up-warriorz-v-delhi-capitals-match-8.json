@@ -1,0 +1,902 @@
+{
+ "slug": "2027-01-21-up-warriorz-v-delhi-capitals-match-8",
+ "published": true,
+ "status": "official",
+ "verified": false,
+ "fixture": {
+  "date": "2027-01-21",
+  "end_date": null,
+  "format": "T20",
+  "gender": "female",
+  "competition": "wpl",
+  "team1": "UP Warriorz",
+  "team2": "Delhi Capitals",
+  "venue": "Kotambi Stadium, Vadodara",
+  "city": "Vadodara",
+  "series": "TATA WPL 2027",
+  "match_no": "Match 8",
+  "status": "official",
+  "source_url": "https://www.wplt20.com/cms/files/vnnp2s7xqnss/hirRCGHhg7hoLrEfALEkB/58dbe35f7511d66b68d036b70e10a472/TATA_WPL_2027_Schedule_02.pdf",
+  "notes": "7:30 PM IST; official schedule PDF (Schedule_02, read with pdftotext)",
+  "slug": "2027-01-21-up-warriorz-v-delhi-capitals-match-8",
+  "venue_full": "Kotambi Stadium, Vadodara"
+ },
+ "dataThrough": "2026-11-02",
+ "scope": "in the WPL",
+ "squads": {
+  "UP Warriorz": {
+   "source": "players from the last 2 matches: 29 Jan 2026, 01 Feb 2026",
+   "n": 14
+  },
+  "Delhi Capitals": {
+   "source": "players from the last 2 matches: 03 Feb 2026, 05 Feb 2026",
+   "n": 11
+  }
+ },
+ "h2h": {
+  "matches": 8,
+  "wins": {
+   "UP Warriorz": 2,
+   "Delhi Capitals": 6
+  },
+  "other": 0,
+  "since": "2023-03-07",
+  "last5": [
+   {
+    "date": "2026-02-01",
+    "match_id": 1513701,
+    "venue": "Kotambi Stadium, Vadodara",
+    "result": "Delhi Capitals won by 5 wickets"
+   },
+   {
+    "date": "2026-01-14",
+    "match_id": 1513688,
+    "venue": "Dr DY Patil Sports Academy, Navi Mumbai",
+    "result": "Delhi Capitals won by 7 wickets"
+   },
+   {
+    "date": "2025-02-22",
+    "match_id": 1469305,
+    "venue": "Chinnaswamy Stadium, Bengaluru",
+    "result": "UP Warriorz won by 33 runs"
+   },
+   {
+    "date": "2025-02-19",
+    "match_id": 1469303,
+    "venue": "Kotambi Stadium, Vadodara",
+    "result": "Delhi Capitals won by 7 wickets"
+   },
+   {
+    "date": "2024-03-08",
+    "match_id": 1417730,
+    "venue": "Arun Jaitley Stadium",
+    "result": "UP Warriorz won by 1 run"
+   }
+  ],
+  "last_turning": {
+   "id": 1513701,
+   "comp": "WPL",
+   "compKey": "wpl",
+   "date": "2026-02-01",
+   "teams": [
+    "UP Warriorz",
+    "Delhi Capitals"
+   ],
+   "series": "Women's Premier League",
+   "matchNo": 20,
+   "venue": "Kotambi Stadium, Vadodara",
+   "result": "Delhi Capitals won by 5 wickets",
+   "headline": "Deepti Sharma v Marizanne Kapp",
+   "event": false,
+   "innings": 1,
+   "ball": "5.6",
+   "batter": "Deepti Sharma",
+   "bowler": "Marizanne Kapp",
+   "battingTeam": "UP Warriorz",
+   "bowlingTeam": "Delhi Capitals",
+   "what": "Deepti Sharma out, caught",
+   "situation": "UP Warriorz 36/2 with 85 balls left",
+   "before": 47,
+   "after": 40,
+   "swing": -7.0,
+   "indicative": true
+  }
+ },
+ "form": {
+  "UP Warriorz": [
+   {
+    "date": "2026-02-01",
+    "opp": "Delhi Capitals",
+    "res": "L",
+    "result": "Delhi Capitals won by 5 wickets"
+   },
+   {
+    "date": "2026-01-29",
+    "opp": "Royal Challengers Bengaluru",
+    "res": "L",
+    "result": "Royal Challengers Bengaluru won by 8 wickets"
+   },
+   {
+    "date": "2026-01-22",
+    "opp": "Gujarat Giants",
+    "res": "L",
+    "result": "Gujarat Giants won by 45 runs"
+   },
+   {
+    "date": "2026-01-17",
+    "opp": "Mumbai Indians",
+    "res": "W",
+    "result": "UP Warriorz won by 22 runs"
+   },
+   {
+    "date": "2026-01-15",
+    "opp": "Mumbai Indians",
+    "res": "W",
+    "result": "UP Warriorz won by 7 wickets"
+   }
+  ],
+  "Delhi Capitals": [
+   {
+    "date": "2026-02-05",
+    "opp": "Royal Challengers Bengaluru",
+    "res": "L",
+    "result": "Royal Challengers Bengaluru won by 6 wickets"
+   },
+   {
+    "date": "2026-02-03",
+    "opp": "Gujarat Giants",
+    "res": "W",
+    "result": "Delhi Capitals won by 7 wickets"
+   },
+   {
+    "date": "2026-02-01",
+    "opp": "UP Warriorz",
+    "res": "W",
+    "result": "Delhi Capitals won by 5 wickets"
+   },
+   {
+    "date": "2026-01-27",
+    "opp": "Gujarat Giants",
+    "res": "L",
+    "result": "Gujarat Giants won by 3 runs"
+   },
+   {
+    "date": "2026-01-24",
+    "opp": "Royal Challengers Bengaluru",
+    "res": "W",
+    "result": "Delhi Capitals won by 7 wickets"
+   }
+  ]
+ },
+ "series": {
+  "played": 0
+ },
+ "captains": [
+  {
+   "team": "UP Warriorz",
+   "captain": null,
+   "note": "not in captains.csv"
+  },
+  {
+   "team": "Delhi Capitals",
+   "captain": null,
+   "note": "not in captains.csv"
+  }
+ ],
+ "venue": {
+  "matched": true,
+  "names": [
+   "Kotambi Stadium, Vadodara"
+  ],
+  "matches": 17,
+  "first": "2025-02-14",
+  "teams": {
+   "UP Warriorz": {
+    "played": 5,
+    "won": 0
+   },
+   "Delhi Capitals": {
+    "played": 9,
+    "won": 6
+   }
+  },
+  "highest": {
+   "runs": 204,
+   "wkts": 4,
+   "team": "Royal Challengers Bengaluru",
+   "date": "2026-02-05"
+  },
+  "avg_first_innings": 159.1,
+  "n_first_innings": 17,
+  "par_recent": {
+   "avg": 159.1,
+   "n": 17,
+   "years": 5
+  },
+  "results": {
+   "bat_first_won": 5,
+   "chase_won": 12,
+   "n": 17
+  },
+  "toss": {
+   "chose_bat": 1,
+   "chose_field": 16,
+   "toss_winner_won": 13,
+   "n": 17
+  },
+  "highest_chase": {
+   "runs": 204,
+   "team": "Royal Challengers Bengaluru"
+  }
+ },
+ "phases": {
+  "labels": {
+   "powerplay": "Overs 1-6",
+   "middle": "7-15",
+   "death": "16-20"
+  },
+  "teams": {
+   "UP Warriorz": {
+    "batting": {
+     "death": {
+      "rr": 8.41,
+      "wkts": 29,
+      "balls": 274
+     },
+     "middle": {
+      "rr": 8.12,
+      "wkts": 34,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 7.93,
+      "wkts": 9,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 10.01,
+      "wkts": 18,
+      "balls": 220
+     },
+     "middle": {
+      "rr": 8.65,
+      "wkts": 20,
+      "balls": 512
+     },
+     "powerplay": {
+      "rr": 8.72,
+      "wkts": 10,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   },
+   "Delhi Capitals": {
+    "batting": {
+     "death": {
+      "rr": 10.95,
+      "wkts": 17,
+      "balls": 228
+     },
+     "middle": {
+      "rr": 7.7,
+      "wkts": 22,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 8.33,
+      "wkts": 15,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 8.98,
+      "wkts": 33,
+      "balls": 288
+     },
+     "middle": {
+      "rr": 8.47,
+      "wkts": 20,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 7.75,
+      "wkts": 14,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   }
+  }
+ },
+ "paceSpin": {
+  "UP Warriorz": {
+   "matches": 10,
+   "pace": {
+    "runs": 264,
+    "balls": 218,
+    "outs": 15,
+    "sr": 121.1,
+    "avg": 17.6
+   },
+   "spin": {
+    "runs": 232,
+    "balls": 180,
+    "outs": 16,
+    "sr": 128.89,
+    "avg": 14.5
+   },
+   "unknown": {
+    "runs": 1015,
+    "balls": 780,
+    "outs": 37,
+    "sr": 130.13,
+    "avg": 27.43
+   }
+  },
+  "Delhi Capitals": {
+   "matches": 10,
+   "pace": {
+    "runs": 273,
+    "balls": 184,
+    "outs": 7,
+    "sr": 148.37,
+    "avg": 39.0
+   },
+   "spin": {
+    "runs": 191,
+    "balls": 124,
+    "outs": 8,
+    "sr": 154.03,
+    "avg": 23.88
+   },
+   "unknown": {
+    "runs": 1061,
+    "balls": 825,
+    "outs": 36,
+    "sr": 128.61,
+    "avg": 29.47
+   }
+  }
+ },
+ "matchups": [
+  {
+   "batter": "Shafali Verma",
+   "bowler": "Sophie Ecclestone",
+   "team": "Delhi Capitals",
+   "balls": 41,
+   "runs": 42,
+   "outs": 0,
+   "sr": 102.44
+  },
+  {
+   "batter": "Jemimah Rodrigues",
+   "bowler": "Deepti Sharma",
+   "team": "Delhi Capitals",
+   "balls": 31,
+   "runs": 57,
+   "outs": 1,
+   "sr": 183.87
+  },
+  {
+   "batter": "Laura Wolvaardt",
+   "bowler": "Sophie Ecclestone",
+   "team": "Gujarat Giants",
+   "balls": 30,
+   "runs": 30,
+   "outs": 3,
+   "sr": 100.0
+  }
+ ],
+ "players": {
+  "UP Warriorz": [
+   {
+    "player": "Deepti Sharma",
+    "official": null,
+    "data_since": "2023",
+    "matches": 33,
+    "runs": 638,
+    "balls": 541,
+    "outs": 24,
+    "sr": 117.93,
+    "wkts": 34,
+    "balls_bowled": 722,
+    "econ": 8.4,
+    "last10": {
+     "inns": 10,
+     "runs": 165,
+     "balls": 145
+    }
+   },
+   {
+    "player": "Sophie Ecclestone",
+    "official": null,
+    "data_since": "2023",
+    "matches": 33,
+    "runs": 213,
+    "balls": 196,
+    "outs": 21,
+    "sr": 108.67,
+    "wkts": 43,
+    "balls_bowled": 762,
+    "econ": 6.87,
+    "last10": {
+     "inns": 10,
+     "runs": 75,
+     "balls": 81
+    }
+   },
+   {
+    "player": "Meg Lanning",
+    "official": null,
+    "data_since": "2023",
+    "matches": 35,
+    "runs": 1200,
+    "balls": 947,
+    "outs": 32,
+    "sr": 126.72,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 353,
+     "balls": 264
+    }
+   },
+   {
+    "player": "Shikha Pandey",
+    "official": null,
+    "data_since": "2023",
+    "matches": 35,
+    "runs": 120,
+    "balls": 100,
+    "outs": 5,
+    "sr": 120.0,
+    "wkts": 37,
+    "balls_bowled": 780,
+    "econ": 7.2,
+    "last10": {
+     "inns": 10,
+     "runs": 63,
+     "balls": 56
+    }
+   },
+   {
+    "player": "Harleen Deol",
+    "official": null,
+    "data_since": "2023",
+    "matches": 28,
+    "runs": 649,
+    "balls": 561,
+    "outs": 23,
+    "sr": 115.69,
+    "wkts": 1,
+    "balls_bowled": 30,
+    "econ": 10.8,
+    "last10": {
+     "inns": 10,
+     "runs": 199,
+     "balls": 170
+    }
+   },
+   {
+    "player": "Asha Sobhana",
+    "official": null,
+    "data_since": "2023",
+    "matches": 23,
+    "runs": 55,
+    "balls": 44,
+    "outs": 4,
+    "sr": 125.0,
+    "wkts": 20,
+    "balls_bowled": 366,
+    "econ": 8.1,
+    "last10": {
+     "inns": 9,
+     "runs": 55,
+     "balls": 44
+    }
+   },
+   {
+    "player": "Deandra Dottin",
+    "official": null,
+    "data_since": "2025",
+    "matches": 11,
+    "runs": 199,
+    "balls": 147,
+    "outs": 8,
+    "sr": 135.37,
+    "wkts": 11,
+    "balls_bowled": 232,
+    "econ": 9.28,
+    "last10": {
+     "inns": 10,
+     "runs": 174,
+     "balls": 134
+    }
+   },
+   {
+    "player": "Shweta Sehrawat",
+    "official": null,
+    "data_since": "2023",
+    "matches": 26,
+    "runs": 307,
+    "balls": 298,
+    "outs": 25,
+    "sr": 103.02,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 101,
+     "balls": 95
+    }
+   },
+   {
+    "player": "Kranti Goud",
+    "official": null,
+    "data_since": "2025",
+    "matches": 16,
+    "runs": 9,
+    "balls": 9,
+    "outs": 1,
+    "sr": 100.0,
+    "wkts": 9,
+    "balls_bowled": 270,
+    "econ": 8.78,
+    "last10": {
+     "inns": 5,
+     "runs": 9,
+     "balls": 9
+    }
+   },
+   {
+    "player": "Chloe Tryon",
+    "official": null,
+    "data_since": "2026",
+    "matches": 5,
+    "runs": 85,
+    "balls": 56,
+    "outs": 3,
+    "sr": 151.79,
+    "wkts": 2,
+    "balls_bowled": 66,
+    "econ": 10.55,
+    "last10": {
+     "inns": 5,
+     "runs": 85,
+     "balls": 56
+    }
+   },
+   {
+    "player": "Simran Shaikh",
+    "official": null,
+    "data_since": "2023",
+    "matches": 14,
+    "runs": 115,
+    "balls": 117,
+    "outs": 12,
+    "sr": 98.29,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 98,
+     "balls": 95
+    }
+   },
+   {
+    "player": "CR Knott",
+    "official": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 12,
+    "balls": 12,
+    "outs": 1,
+    "sr": 100.0,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 1,
+     "runs": 12,
+     "balls": 12
+    }
+   },
+   {
+    "player": "Shipra Giri",
+    "official": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 9,
+    "balls": 8,
+    "outs": 1,
+    "sr": 112.5,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 1,
+     "runs": 9,
+     "balls": 8
+    }
+   },
+   {
+    "player": "AE Jones",
+    "official": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 1,
+    "balls": 2,
+    "outs": 1,
+    "sr": 50.0,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 1,
+     "runs": 1,
+     "balls": 2
+    }
+   }
+  ],
+  "Delhi Capitals": [
+   {
+    "player": "Marizanne Kapp",
+    "official": null,
+    "data_since": "2023",
+    "matches": 34,
+    "runs": 411,
+    "balls": 332,
+    "outs": 15,
+    "sr": 123.8,
+    "wkts": 38,
+    "balls_bowled": 798,
+    "econ": 6.05,
+    "last10": {
+     "inns": 10,
+     "runs": 89,
+     "balls": 71
+    }
+   },
+   {
+    "player": "Shafali Verma",
+    "official": null,
+    "data_since": "2023",
+    "matches": 37,
+    "runs": 1124,
+    "balls": 739,
+    "outs": 34,
+    "sr": 152.1,
+    "wkts": 3,
+    "balls_bowled": 54,
+    "econ": 8.22,
+    "last10": {
+     "inns": 10,
+     "runs": 259,
+     "balls": 207
+    }
+   },
+   {
+    "player": "Jemimah Rodrigues",
+    "official": null,
+    "data_since": "2023",
+    "matches": 34,
+    "runs": 771,
+    "balls": 549,
+    "outs": 26,
+    "sr": 140.44,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 264,
+     "balls": 186
+    }
+   },
+   {
+    "player": "Chinelle Henry",
+    "official": null,
+    "data_since": "2025",
+    "matches": 15,
+    "runs": 271,
+    "balls": 152,
+    "outs": 10,
+    "sr": 178.29,
+    "wkts": 20,
+    "balls_bowled": 336,
+    "econ": 8.45,
+    "last10": {
+     "inns": 10,
+     "runs": 176,
+     "balls": 114
+    }
+   },
+   {
+    "player": "Laura Wolvaardt",
+    "official": null,
+    "data_since": "2023",
+    "matches": 23,
+    "runs": 659,
+    "balls": 506,
+    "outs": 20,
+    "sr": 130.24,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 317,
+     "balls": 234
+    }
+   },
+   {
+    "player": "N Sree Charani",
+    "official": null,
+    "data_since": "2025",
+    "matches": 12,
+    "runs": 24,
+    "balls": 21,
+    "outs": 0,
+    "sr": 114.29,
+    "wkts": 18,
+    "balls_bowled": 274,
+    "econ": 8.41,
+    "last10": {
+     "inns": 3,
+     "runs": 24,
+     "balls": 21
+    }
+   },
+   {
+    "player": "S Rana",
+    "official": null,
+    "data_since": "2023",
+    "matches": 27,
+    "runs": 136,
+    "balls": 104,
+    "outs": 11,
+    "sr": 130.77,
+    "wkts": 13,
+    "balls_bowled": 385,
+    "econ": 9.32,
+    "last10": {
+     "inns": 10,
+     "runs": 122,
+     "balls": 89
+    }
+   },
+   {
+    "player": "Nandani Sharma",
+    "official": null,
+    "data_since": "2026",
+    "matches": 10,
+    "runs": 1,
+    "balls": 4,
+    "outs": 2,
+    "sr": 25.0,
+    "wkts": 17,
+    "balls_bowled": 228,
+    "econ": 8.32,
+    "last10": {
+     "inns": 2,
+     "runs": 1,
+     "balls": 4
+    }
+   },
+   {
+    "player": "Minnu Mani",
+    "official": null,
+    "data_since": "2023",
+    "matches": 25,
+    "runs": 28,
+    "balls": 33,
+    "outs": 7,
+    "sr": 84.85,
+    "wkts": 15,
+    "balls_bowled": 300,
+    "econ": 7.62,
+    "last10": {
+     "inns": 9,
+     "runs": 28,
+     "balls": 33
+    }
+   },
+   {
+    "player": "Lizelle Lee",
+    "official": null,
+    "data_since": "2026",
+    "matches": 10,
+    "runs": 320,
+    "balls": 230,
+    "outs": 10,
+    "sr": 139.13,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 320,
+     "balls": 230
+    }
+   },
+   {
+    "player": "Niki Prasad",
+    "official": null,
+    "data_since": "2025",
+    "matches": 7,
+    "runs": 153,
+    "balls": 128,
+    "outs": 5,
+    "sr": 119.53,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 7,
+     "runs": 153,
+     "balls": 128
+    }
+   }
+  ]
+ },
+ "milestones": [],
+ "officialCoverage": {
+  "format": null,
+  "note": "no official career totals for league matches; no milestones"
+ },
+ "milestonesDropped": [],
+ "facts": {
+  "top": [
+   {
+    "id": "1fe3ab68cb56",
+    "kind": "venue record",
+    "text": "UP Warriorz have not won any of their 5 matches at Kotambi Stadium, Vadodara in the WPL (data since 2023).",
+    "sample": "5 matches",
+    "score": 1.51,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-02-16"
+   },
+   {
+    "id": "6393f5e7cb08",
+    "kind": "fixture record",
+    "text": "The highest total in UP Warriorz v Delhi Capitals matches in the WPL (data since 2023) is 211/4 by Delhi Capitals (2023).",
+    "sample": "8 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-03-07"
+   },
+   {
+    "id": "1bdd38d791c8",
+    "kind": "fixture record",
+    "text": "The highest individual score in UP Warriorz v Delhi Capitals matches in the WPL (data since 2023) is 90 off 50 by TM McGrath (2023).",
+    "sample": "8 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-03-07"
+   }
+  ],
+  "all_count": 4,
+  "dropped": []
+ },
+ "checks": [],
+ "held": false,
+ "badge": "auto-checked",
+ "_display": true
+}

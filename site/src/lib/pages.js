@@ -1,16 +1,40 @@
-// One list of pages: feeds the nav, the routes and the Home index.
+// One registry of pages (docs/site-ia-plan.md): feeds the routes, the mega-menu, breadcrumbs and redirects.
+// group = menu group; parent = breadcrumb parent path. Blurbs are the one-line descriptions shown in the menu.
+export const GROUPS = [
+  { id: "matches", label: "Matches", path: "/matches/upcoming" },
+  { id: "competitions", label: "Competitions", path: "/competitions", index: true },
+  { id: "players", label: "Players", path: "/players" },
+  { id: "analysis", label: "Analysis", path: "/analysis", index: true },
+  { id: "graphics", label: "Graphics", path: "/graphics" },
+  { id: "about", label: "About", path: "/about" },
+];
+
 export const PAGES = [
   { path: "/", title: "Home", nav: false },
-  { path: "/upcoming", title: "Upcoming", blurb: "Notes packs for every confirmed fixture, with the unusual facts worth saying on air." },
-  { path: "/graphics", title: "Graphics package", blurb: "On-air templates filled with real data, each in a 16:9 frame." },
-  { path: "/swingers", title: "Match swingers", blurb: "How many wins each batter and bowler swung, compared with players in the same role." },
-  { path: "/turning-points", title: "Turning points", blurb: "The single ball that swung each match most, with the win-chance line." },
-  { path: "/captains-call", title: "Captain's call", blurb: "Before every over, the bowler the data favoured v the captain's choice." },
-  { path: "/bbl", title: "BBL|16", blurb: "Big Bash preview: the Power Surge, eight teams, players to watch and Match 1 in Chennai." },
-  { path: "/storylines", title: "Stat storylines", blurb: "On-air stories for the BBL, the WPL and India's home season, each with a graphic." },
-  { path: "/pre-match", title: "Pre-match notes", blurb: "A commentator's notes pack for the sample match." },
-  { path: "/live", title: "Live notes", blurb: "The sample match replayed ball by ball, with the notes as they would be written." },
-  { path: "/wpl", title: "WPL 2027", blurb: "WPL season preview: the gap to the IPL at the death, five teams, players to watch and Match 1 in Vadodara." },
-  { path: "/about", title: "About", blurb: "Former Baroda U-14 cricketer turned data analyst." },
-  { path: "/contact", title: "Contact", blurb: "Get in touch." },
+  { path: "/matches/upcoming", title: "Upcoming", group: "matches", blurb: "A notes pack for every confirmed fixture: head to head, form, venue, matchups, facts." },
+  { path: "/matches/results", title: "Results", group: "matches", blurb: "A page for every match in the data from 2025: scorecard, worm, win chance, turning point.", soon: true },
+  { path: "/matches/live", title: "Live notes", group: "matches", blurb: "The sample match replayed ball by ball, with the notes as they would be written." },
+  { path: "/matches/pre-match", title: "Pre-match notes", group: "matches", blurb: "A commentator's notes pack for the sample match." },
+  { path: "/competitions", title: "All competitions", group: "competitions", blurb: "Season hubs: teams, players, venues, fixtures, results and stats." },
+  { path: "/competitions/bbl", title: "BBL|16", group: "competitions", parent: "/competitions", blurb: "Big Bash 2026-27: the Power Surge, eight teams, Match 1 in Chennai." },
+  { path: "/competitions/wpl", title: "WPL 2027", group: "competitions", parent: "/competitions", blurb: "Women's Premier League: the gap to the IPL at the death, five teams, every 2027 fixture." },
+  { path: "/players", title: "Players", group: "players", blurb: "Search any player: numbers by format, recent form, matchups, swing.", soon: true },
+  { path: "/analysis", title: "All analysis", group: "analysis", nav: false, blurb: "Models and stories built from ball-by-ball data." },
+  { path: "/analysis/swingers", title: "Match Swingers", group: "analysis", parent: "/analysis", blurb: "How many wins each batter and bowler swung, against players in the same role." },
+  { path: "/analysis/turning-points", title: "Turning Points", group: "analysis", parent: "/analysis", blurb: "The single ball that swung each match most, with the win-chance line." },
+  { path: "/analysis/captains-call", title: "Captain's Call", group: "analysis", parent: "/analysis", blurb: "Before every over, the bowler the data favoured v the captain's choice." },
+  { path: "/analysis/storylines", title: "Stat Storylines", group: "analysis", parent: "/analysis", blurb: "On-air stories for the BBL, the WPL and India's home season, each with a graphic." },
+  { path: "/graphics", title: "Graphics package", group: "graphics", blurb: "On-air templates filled with real data, each in a 16:9 frame." },
+  { path: "/about", title: "About", group: "about", blurb: "Former Baroda U-14 cricketer turned broadcast data analyst." },
+  { path: "/contact", title: "Contact", nav: false, blurb: "Get in touch." },
 ];
+
+// Old URLs -> new (client-side redirects keep shared links working). Query strings are kept.
+export const REDIRECTS = {
+  "/upcoming": "/matches/upcoming", "/live": "/matches/live", "/pre-match": "/matches/pre-match",
+  "/swingers": "/analysis/swingers", "/turning-points": "/analysis/turning-points", "/captains-call": "/analysis/captains-call",
+  "/storylines": "/analysis/storylines", "/bbl": "/competitions/bbl", "/wpl": "/competitions/wpl",
+};
+
+export const byPath = Object.fromEntries(PAGES.map((p) => [p.path, p]));
+export const inGroup = (id) => PAGES.filter((p) => p.group === id && p.nav !== false);

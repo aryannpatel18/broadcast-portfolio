@@ -1,0 +1,880 @@
+{
+ "slug": "2027-01-20-mi-cape-town-v-joburg-super-kings-match-4",
+ "published": true,
+ "status": "official",
+ "verified": false,
+ "fixture": {
+  "date": "2027-01-20",
+  "end_date": null,
+  "format": "T20",
+  "gender": "male",
+  "competition": "sa20",
+  "team1": "MI Cape Town",
+  "team2": "Joburg Super Kings",
+  "venue": "Newlands, Cape Town",
+  "city": "Cape Town",
+  "series": "SA20 Season 5",
+  "match_no": "Match 4",
+  "status": "official",
+  "source_url": "https://www.sa20.co.za/fixtures",
+  "notes": "Time 17:30 SAST",
+  "slug": "2027-01-20-mi-cape-town-v-joburg-super-kings-match-4",
+  "venue_full": "Newlands"
+ },
+ "dataThrough": "2026-11-02",
+ "scope": "in the SA20",
+ "squads": {
+  "MI Cape Town": {
+   "source": "players from the last 2 matches: 16 Jan 2026, 18 Jan 2026",
+   "n": 11
+  },
+  "Joburg Super Kings": {
+   "source": "players from the last 2 matches: 19 Jan 2026, 22 Jan 2026",
+   "n": 14
+  }
+ },
+ "h2h": {
+  "matches": 8,
+  "wins": {
+   "MI Cape Town": 5,
+   "Joburg Super Kings": 3
+  },
+  "other": 0,
+  "since": "2023-01-14",
+  "last5": [
+   {
+    "date": "2026-01-10",
+    "match_id": 1494272,
+    "venue": "Wanderers, Johannesburg",
+    "result": "MI Cape Town won by 36 runs"
+   },
+   {
+    "date": "2026-01-06",
+    "match_id": 1494267,
+    "venue": "Newlands, Cape Town",
+    "result": "MI Cape Town won by 4 wickets"
+   },
+   {
+    "date": "2025-01-18",
+    "match_id": 1449646,
+    "venue": "Newlands, Cape Town",
+    "result": "MI Cape Town won by 7 wickets"
+   },
+   {
+    "date": "2025-01-11",
+    "match_id": 1449637,
+    "venue": "Wanderers, Johannesburg",
+    "result": "Joburg Super Kings won by 6 runs"
+   },
+   {
+    "date": "2024-01-29",
+    "match_id": 1392674,
+    "venue": "Newlands, Cape Town",
+    "result": "Joburg Super Kings won by 10 wickets"
+   }
+  ],
+  "last_turning": {
+   "none": "The last meeting is outside the scored matches (2023-26, full-length, full-member)."
+  }
+ },
+ "form": {
+  "MI Cape Town": [
+   {
+    "date": "2026-01-18",
+    "opp": "Sunrisers Eastern Cape",
+    "res": "L",
+    "result": "Sunrisers Eastern Cape won by 7 wickets"
+   },
+   {
+    "date": "2026-01-16",
+    "opp": "Sunrisers Eastern Cape",
+    "res": "W",
+    "result": "MI Cape Town won by 3 wickets"
+   },
+   {
+    "date": "2026-01-12",
+    "opp": "Pretoria Capitals",
+    "res": "L",
+    "result": "Pretoria Capitals won by 53 runs"
+   },
+   {
+    "date": "2026-01-10",
+    "opp": "Joburg Super Kings",
+    "res": "W",
+    "result": "MI Cape Town won by 36 runs"
+   },
+   {
+    "date": "2026-01-06",
+    "opp": "Joburg Super Kings",
+    "res": "W",
+    "result": "MI Cape Town won by 4 wickets"
+   }
+  ],
+  "Joburg Super Kings": [
+   {
+    "date": "2026-01-22",
+    "opp": "Paarl Royals",
+    "res": "L",
+    "result": "Paarl Royals won by 36 runs"
+   },
+   {
+    "date": "2026-01-19",
+    "opp": "Paarl Royals",
+    "res": "W",
+    "result": "Joburg Super Kings won by 44 runs"
+   },
+   {
+    "date": "2026-01-17",
+    "opp": "Pretoria Capitals",
+    "res": "L",
+    "result": "Pretoria Capitals won by 21 runs"
+   },
+   {
+    "date": "2026-01-14",
+    "opp": "Sunrisers Eastern Cape",
+    "res": "L",
+    "result": "Sunrisers Eastern Cape won by 61 runs"
+   },
+   {
+    "date": "2026-01-10",
+    "opp": "MI Cape Town",
+    "res": "L",
+    "result": "MI Cape Town won by 36 runs"
+   }
+  ]
+ },
+ "series": {
+  "played": 0
+ },
+ "captains": [
+  {
+   "team": "MI Cape Town",
+   "captain": null,
+   "note": "not in captains.csv"
+  },
+  {
+   "team": "Joburg Super Kings",
+   "captain": null,
+   "note": "not in captains.csv"
+  }
+ ],
+ "venue": {
+  "matched": true,
+  "names": [
+   "Newlands, Cape Town"
+  ],
+  "matches": 23,
+  "first": "2023-01-10",
+  "teams": {
+   "MI Cape Town": {
+    "played": 20,
+    "won": 10
+   },
+   "Joburg Super Kings": {
+    "played": 4,
+    "won": 1
+   }
+  },
+  "highest": {
+   "runs": 232,
+   "wkts": 5,
+   "team": "Durban's Super Giants",
+   "date": "2025-12-26"
+  },
+  "avg_first_innings": 158.6,
+  "n_first_innings": 23,
+  "par_recent": {
+   "avg": 158.6,
+   "n": 23,
+   "years": 5
+  },
+  "results": {
+   "bat_first_won": 9,
+   "chase_won": 14,
+   "n": 23
+  },
+  "toss": {
+   "chose_bat": 11,
+   "chose_field": 12,
+   "toss_winner_won": 17,
+   "n": 23
+  },
+  "highest_chase": {
+   "runs": 175,
+   "team": "MI Cape Town"
+  }
+ },
+ "phases": {
+  "labels": {
+   "powerplay": "Overs 1-6",
+   "middle": "7-15",
+   "death": "16-20"
+  },
+  "teams": {
+   "MI Cape Town": {
+    "batting": {
+     "death": {
+      "rr": 9.7,
+      "wkts": 20,
+      "balls": 198
+     },
+     "middle": {
+      "rr": 8.13,
+      "wkts": 33,
+      "balls": 460
+     },
+     "powerplay": {
+      "rr": 8.5,
+      "wkts": 11,
+      "balls": 324
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 12.29,
+      "wkts": 13,
+      "balls": 209
+     },
+     "middle": {
+      "rr": 8.41,
+      "wkts": 18,
+      "balls": 456
+     },
+     "powerplay": {
+      "rr": 8.4,
+      "wkts": 15,
+      "balls": 348
+     }
+    },
+    "matches": 10
+   },
+   "Joburg Super Kings": {
+    "batting": {
+     "death": {
+      "rr": 10.32,
+      "wkts": 18,
+      "balls": 229
+     },
+     "middle": {
+      "rr": 8.1,
+      "wkts": 28,
+      "balls": 506
+     },
+     "powerplay": {
+      "rr": 7.85,
+      "wkts": 17,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 10.42,
+      "wkts": 20,
+      "balls": 212
+     },
+     "middle": {
+      "rr": 8.52,
+      "wkts": 25,
+      "balls": 464
+     },
+     "powerplay": {
+      "rr": 7.87,
+      "wkts": 16,
+      "balls": 324
+     }
+    },
+    "matches": 10
+   }
+  }
+ },
+ "paceSpin": {
+  "MI Cape Town": {
+   "matches": 10,
+   "pace": {
+    "runs": 663,
+    "balls": 473,
+    "outs": 29,
+    "sr": 140.17,
+    "avg": 22.86
+   },
+   "spin": {
+    "runs": 483,
+    "balls": 377,
+    "outs": 19,
+    "sr": 128.12,
+    "avg": 25.42
+   },
+   "unknown": {
+    "runs": 183,
+    "balls": 138,
+    "outs": 14,
+    "sr": 132.61,
+    "avg": 13.07
+   }
+  },
+  "Joburg Super Kings": {
+   "matches": 10,
+   "pace": {
+    "runs": 722,
+    "balls": 452,
+    "outs": 21,
+    "sr": 159.73,
+    "avg": 34.38
+   },
+   "spin": {
+    "runs": 509,
+    "balls": 456,
+    "outs": 25,
+    "sr": 111.62,
+    "avg": 20.36
+   },
+   "unknown": {
+    "runs": 249,
+    "balls": 192,
+    "outs": 15,
+    "sr": 129.69,
+    "avg": 16.6
+   }
+  }
+ },
+ "matchups": [
+  {
+   "batter": "HE van der Dussen",
+   "bowler": "Nandre Burger",
+   "team": "MI Cape Town",
+   "balls": 31,
+   "runs": 51,
+   "outs": 1,
+   "sr": 164.52
+  },
+  {
+   "batter": "Ryan Rickelton",
+   "bowler": "Nandre Burger",
+   "team": "MI Cape Town",
+   "balls": 31,
+   "runs": 70,
+   "outs": 1,
+   "sr": 225.81
+  }
+ ],
+ "players": {
+  "MI Cape Town": [
+   {
+    "player": "Ryan Rickelton",
+    "official": null,
+    "data_since": "2023",
+    "matches": 34,
+    "runs": 1349,
+    "balls": 838,
+    "outs": 31,
+    "sr": 160.98,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 370,
+     "balls": 231
+    }
+   },
+   {
+    "player": "GF Linde",
+    "official": null,
+    "data_since": "2023",
+    "matches": 38,
+    "runs": 432,
+    "balls": 308,
+    "outs": 21,
+    "sr": 140.26,
+    "wkts": 32,
+    "balls_bowled": 672,
+    "econ": 7.4,
+    "last10": {
+     "inns": 10,
+     "runs": 139,
+     "balls": 98
+    }
+   },
+   {
+    "player": "HE van der Dussen",
+    "official": null,
+    "data_since": "2023",
+    "matches": 40,
+    "runs": 1211,
+    "balls": 908,
+    "outs": 35,
+    "sr": 133.37,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 270,
+     "balls": 209
+    }
+   },
+   {
+    "player": "Kagiso Rabada",
+    "official": null,
+    "data_since": "2023",
+    "matches": 34,
+    "runs": 40,
+    "balls": 48,
+    "outs": 7,
+    "sr": 83.33,
+    "wkts": 41,
+    "balls_bowled": 721,
+    "econ": 8.05,
+    "last10": {
+     "inns": 10,
+     "runs": 33,
+     "balls": 41
+    }
+   },
+   {
+    "player": "RR Hendricks",
+    "official": null,
+    "data_since": "2023",
+    "matches": 34,
+    "runs": 872,
+    "balls": 742,
+    "outs": 28,
+    "sr": 117.52,
+    "wkts": 2,
+    "balls_bowled": 48,
+    "econ": 4.75,
+    "last10": {
+     "inns": 10,
+     "runs": 334,
+     "balls": 259
+    }
+   },
+   {
+    "player": "Corbin Bosch",
+    "official": null,
+    "data_since": "2023",
+    "matches": 21,
+    "runs": 71,
+    "balls": 85,
+    "outs": 8,
+    "sr": 83.53,
+    "wkts": 26,
+    "balls_bowled": 335,
+    "econ": 9.47,
+    "last10": {
+     "inns": 10,
+     "runs": 36,
+     "balls": 40
+    }
+   },
+   {
+    "player": "Trent Boult",
+    "official": null,
+    "data_since": "2025",
+    "matches": 20,
+    "runs": 1,
+    "balls": 4,
+    "outs": 1,
+    "sr": 25.0,
+    "wkts": 19,
+    "balls_bowled": 438,
+    "econ": 8.33,
+    "last10": {
+     "inns": 2,
+     "runs": 1,
+     "balls": 4
+    }
+   },
+   {
+    "player": "KA Pollard",
+    "official": null,
+    "data_since": "2024",
+    "matches": 12,
+    "runs": 207,
+    "balls": 121,
+    "outs": 7,
+    "sr": 171.07,
+    "wkts": 4,
+    "balls_bowled": 82,
+    "econ": 8.49,
+    "last10": {
+     "inns": 10,
+     "runs": 176,
+     "balls": 107
+    }
+   },
+   {
+    "player": "Nicholas Pooran",
+    "official": null,
+    "data_since": "2024",
+    "matches": 12,
+    "runs": 238,
+    "balls": 161,
+    "outs": 11,
+    "sr": 147.83,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 167,
+     "balls": 122
+    }
+   },
+   {
+    "player": "JF Smith",
+    "official": null,
+    "data_since": "2025",
+    "matches": 11,
+    "runs": 103,
+    "balls": 74,
+    "outs": 11,
+    "sr": 139.19,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 103,
+     "balls": 71
+    }
+   },
+   {
+    "player": "DL Piedt",
+    "official": null,
+    "data_since": "2025",
+    "matches": 4,
+    "runs": 0,
+    "balls": 0,
+    "outs": 0,
+    "sr": null,
+    "wkts": 3,
+    "balls_bowled": 90,
+    "econ": 6.33,
+    "last10": {
+     "inns": 0,
+     "runs": 0,
+     "balls": 0
+    }
+   }
+  ],
+  "Joburg Super Kings": [
+   {
+    "player": "PWA Mulder",
+    "official": null,
+    "data_since": "2023",
+    "matches": 39,
+    "runs": 740,
+    "balls": 560,
+    "outs": 33,
+    "sr": 132.14,
+    "wkts": 18,
+    "balls_bowled": 376,
+    "econ": 9.64,
+    "last10": {
+     "inns": 10,
+     "runs": 137,
+     "balls": 117
+    }
+   },
+   {
+    "player": "JL du Plooy",
+    "official": null,
+    "data_since": "2023",
+    "matches": 29,
+    "runs": 829,
+    "balls": 573,
+    "outs": 21,
+    "sr": 144.68,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 203,
+     "balls": 155
+    }
+   },
+   {
+    "player": "Nandre Burger",
+    "official": null,
+    "data_since": "2023",
+    "matches": 21,
+    "runs": 43,
+    "balls": 65,
+    "outs": 6,
+    "sr": 66.15,
+    "wkts": 20,
+    "balls_bowled": 450,
+    "econ": 8.67,
+    "last10": {
+     "inns": 9,
+     "runs": 43,
+     "balls": 65
+    }
+   },
+   {
+    "player": "DJ Worrall",
+    "official": null,
+    "data_since": "2024",
+    "matches": 14,
+    "runs": 3,
+    "balls": 7,
+    "outs": 1,
+    "sr": 42.86,
+    "wkts": 21,
+    "balls_bowled": 324,
+    "econ": 6.91,
+    "last10": {
+     "inns": 3,
+     "runs": 3,
+     "balls": 7
+    }
+   },
+   {
+    "player": "Imran Tahir",
+    "official": null,
+    "data_since": "2024",
+    "matches": 21,
+    "runs": 9,
+    "balls": 23,
+    "outs": 2,
+    "sr": 39.13,
+    "wkts": 18,
+    "balls_bowled": 414,
+    "econ": 6.91,
+    "last10": {
+     "inns": 7,
+     "runs": 9,
+     "balls": 23
+    }
+   },
+   {
+    "player": "P Subrayen",
+    "official": null,
+    "data_since": "2023",
+    "matches": 15,
+    "runs": 14,
+    "balls": 22,
+    "outs": 3,
+    "sr": 63.64,
+    "wkts": 15,
+    "balls_bowled": 275,
+    "econ": 7.46,
+    "last10": {
+     "inns": 6,
+     "runs": 14,
+     "balls": 22
+    }
+   },
+   {
+    "player": "D Jansen",
+    "official": null,
+    "data_since": "2023",
+    "matches": 9,
+    "runs": 48,
+    "balls": 38,
+    "outs": 2,
+    "sr": 126.32,
+    "wkts": 11,
+    "balls_bowled": 173,
+    "econ": 8.91,
+    "last10": {
+     "inns": 4,
+     "runs": 48,
+     "balls": 38
+    }
+   },
+   {
+    "player": "JM Vince",
+    "official": null,
+    "data_since": "2026",
+    "matches": 7,
+    "runs": 263,
+    "balls": 172,
+    "outs": 7,
+    "sr": 152.91,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 7,
+     "runs": 263,
+     "balls": 172
+    }
+   },
+   {
+    "player": "Akeal Hosein",
+    "official": null,
+    "data_since": "2025",
+    "matches": 10,
+    "runs": 65,
+    "balls": 45,
+    "outs": 3,
+    "sr": 144.44,
+    "wkts": 7,
+    "balls_bowled": 174,
+    "econ": 7.69,
+    "last10": {
+     "inns": 7,
+     "runs": 65,
+     "balls": 45
+    }
+   },
+   {
+    "player": "D Forrester",
+    "official": null,
+    "data_since": "2025",
+    "matches": 8,
+    "runs": 175,
+    "balls": 106,
+    "outs": 3,
+    "sr": 165.09,
+    "wkts": 0,
+    "balls_bowled": 6,
+    "econ": 9.0,
+    "last10": {
+     "inns": 8,
+     "runs": 175,
+     "balls": 106
+    }
+   },
+   {
+    "player": "M De Villiers",
+    "official": null,
+    "data_since": "2025",
+    "matches": 10,
+    "runs": 151,
+    "balls": 130,
+    "outs": 10,
+    "sr": 116.15,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 151,
+     "balls": 130
+    }
+   },
+   {
+    "player": "MS Pepper",
+    "official": null,
+    "data_since": "2026",
+    "matches": 3,
+    "runs": 50,
+    "balls": 52,
+    "outs": 3,
+    "sr": 96.15,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 3,
+     "runs": 50,
+     "balls": 52
+    }
+   },
+   {
+    "player": "N Timmers",
+    "official": null,
+    "data_since": "2026",
+    "matches": 2,
+    "runs": 47,
+    "balls": 46,
+    "outs": 2,
+    "sr": 102.17,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 2,
+     "runs": 47,
+     "balls": 46
+    }
+   },
+   {
+    "player": "R Moonsamy",
+    "official": null,
+    "data_since": "2026",
+    "matches": 3,
+    "runs": 14,
+    "balls": 27,
+    "outs": 3,
+    "sr": 51.85,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 3,
+     "runs": 14,
+     "balls": 27
+    }
+   }
+  ]
+ },
+ "milestones": [],
+ "officialCoverage": {
+  "format": null,
+  "note": "no official career totals for league matches; no milestones"
+ },
+ "milestonesDropped": [],
+ "facts": {
+  "top": [
+   {
+    "id": "88b182161c96",
+    "kind": "six drought",
+    "text": "DJ Worrall has bowled 67 balls in a row without conceding a six in the SA20 (data since 2023).",
+    "sample": "324 balls bowled",
+    "score": 1.72,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-10"
+   },
+   {
+    "id": "b676eb90c56d",
+    "kind": "six drought",
+    "text": "Trent Boult has bowled 54 balls in a row without conceding a six in the SA20 (data since 2023).",
+    "sample": "438 balls bowled",
+    "score": 1.39,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-12"
+   },
+   {
+    "id": "f332991ad1ce",
+    "kind": "fixture record",
+    "text": "The highest total in MI Cape Town v Joburg Super Kings matches in the SA20 (data since 2023) is 243/5 by MI Cape Town (2024).",
+    "sample": "8 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-14"
+   },
+   {
+    "id": "1f1c436f5001",
+    "kind": "fixture record",
+    "text": "The highest individual score in MI Cape Town v Joburg Super Kings matches in the SA20 (data since 2023) is 113 off 60 by Ryan Rickelton (2026).",
+    "sample": "8 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-14"
+   }
+  ],
+  "all_count": 5,
+  "dropped": []
+ },
+ "checks": [],
+ "held": false,
+ "badge": "auto-checked",
+ "_display": true
+}

@@ -121,7 +121,7 @@ export default function Live() {
             Ball {meta.turning.ball}, {meta.turning.innings === 1 ? "1st" : "2nd"} innings: {meta.turning.event ? <b>{meta.turning.headline}</b> : <><b>{meta.turning.batter} v {meta.turning.bowler}</b>, {meta.turning.what}</>}.{" "}
             {meta.turning.battingTeam}'s win chance <span className="num">{meta.turning.before}%</span> to <span className="num text-live">{meta.turning.after}%</span>{" "}
             ({meta.turning.situation}). <button className="underline" onClick={() => setI(overs.findIndex((o) => o.innings === meta.turning.innings && o.over === Math.floor(parseFloat(meta.turning.ball)) + 1))}>Go to that over</button>
-            {" · "}<a className="underline" href="/turning-points">All turning points</a>
+            {" · "}<a className="underline" href="/analysis/turning-points">All turning points</a>
           </p>
         </div>
       )}

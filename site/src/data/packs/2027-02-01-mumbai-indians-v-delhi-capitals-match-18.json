@@ -1,0 +1,842 @@
+{
+ "slug": "2027-02-01-mumbai-indians-v-delhi-capitals-match-18",
+ "published": true,
+ "status": "official",
+ "verified": false,
+ "fixture": {
+  "date": "2027-02-01",
+  "end_date": null,
+  "format": "T20",
+  "gender": "female",
+  "competition": "wpl",
+  "team1": "Mumbai Indians",
+  "team2": "Delhi Capitals",
+  "venue": "Wankhede, Mumbai",
+  "city": "Mumbai",
+  "series": "TATA WPL 2027",
+  "match_no": "Match 18",
+  "status": "official",
+  "source_url": "https://www.wplt20.com/cms/files/vnnp2s7xqnss/hirRCGHhg7hoLrEfALEkB/58dbe35f7511d66b68d036b70e10a472/TATA_WPL_2027_Schedule_02.pdf",
+  "notes": "7:30 PM IST; official schedule PDF (Schedule_02, read with pdftotext)",
+  "slug": "2027-02-01-mumbai-indians-v-delhi-capitals-match-18",
+  "venue_full": "Wankhede Stadium"
+ },
+ "dataThrough": "2026-11-02",
+ "scope": "in the WPL",
+ "squads": {
+  "Mumbai Indians": {
+   "source": "players from the last 2 matches: 26 Jan 2026, 30 Jan 2026",
+   "n": 11
+  },
+  "Delhi Capitals": {
+   "source": "players from the last 2 matches: 03 Feb 2026, 05 Feb 2026",
+   "n": 11
+  }
+ },
+ "h2h": {
+  "matches": 10,
+  "wins": {
+   "Mumbai Indians": 5,
+   "Delhi Capitals": 5
+  },
+  "other": 0,
+  "since": "2023-03-09",
+  "last5": [
+   {
+    "date": "2026-01-20",
+    "match_id": 1513694,
+    "venue": "Kotambi Stadium, Vadodara",
+    "result": "Delhi Capitals won by 7 wickets"
+   },
+   {
+    "date": "2026-01-10",
+    "match_id": 1513684,
+    "venue": "Dr DY Patil Sports Academy, Navi Mumbai",
+    "result": "Mumbai Indians won by 50 runs"
+   },
+   {
+    "date": "2025-03-15",
+    "match_id": 1469319,
+    "venue": "Brabourne Stadium, Mumbai",
+    "result": "Mumbai Indians won by 8 runs"
+   },
+   {
+    "date": "2025-02-28",
+    "match_id": 1469310,
+    "venue": "Chinnaswamy Stadium, Bengaluru",
+    "result": "Delhi Capitals won by 9 wickets"
+   },
+   {
+    "date": "2025-02-15",
+    "match_id": 1469299,
+    "venue": "Kotambi Stadium, Vadodara",
+    "result": "Delhi Capitals won by 2 wickets"
+   }
+  ],
+  "last_turning": {
+   "id": 1513694,
+   "comp": "WPL",
+   "compKey": "wpl",
+   "date": "2026-01-20",
+   "teams": [
+    "Mumbai Indians",
+    "Delhi Capitals"
+   ],
+   "series": "Women's Premier League",
+   "matchNo": 13,
+   "venue": "Kotambi Stadium, Vadodara",
+   "result": "Delhi Capitals won by 7 wickets",
+   "headline": "Shafali Verma v Vaishnavi Sharma",
+   "event": false,
+   "innings": 2,
+   "ball": "7.3",
+   "batter": "Shafali Verma",
+   "bowler": "Vaishnavi Sharma",
+   "battingTeam": "Delhi Capitals",
+   "bowlingTeam": "Mumbai Indians",
+   "what": "Shafali Verma out, bowled",
+   "situation": "Delhi Capitals 63/0, needing 92 off 76 balls",
+   "before": 73,
+   "after": 61,
+   "swing": -11.1,
+   "indicative": true
+  }
+ },
+ "form": {
+  "Mumbai Indians": [
+   {
+    "date": "2026-01-30",
+    "opp": "Gujarat Giants",
+    "res": "L",
+    "result": "Gujarat Giants won by 11 runs"
+   },
+   {
+    "date": "2026-01-26",
+    "opp": "Royal Challengers Bengaluru",
+    "res": "W",
+    "result": "Mumbai Indians won by 15 runs"
+   },
+   {
+    "date": "2026-01-20",
+    "opp": "Delhi Capitals",
+    "res": "L",
+    "result": "Delhi Capitals won by 7 wickets"
+   },
+   {
+    "date": "2026-01-17",
+    "opp": "UP Warriorz",
+    "res": "L",
+    "result": "UP Warriorz won by 22 runs"
+   },
+   {
+    "date": "2026-01-15",
+    "opp": "UP Warriorz",
+    "res": "L",
+    "result": "UP Warriorz won by 7 wickets"
+   }
+  ],
+  "Delhi Capitals": [
+   {
+    "date": "2026-02-05",
+    "opp": "Royal Challengers Bengaluru",
+    "res": "L",
+    "result": "Royal Challengers Bengaluru won by 6 wickets"
+   },
+   {
+    "date": "2026-02-03",
+    "opp": "Gujarat Giants",
+    "res": "W",
+    "result": "Delhi Capitals won by 7 wickets"
+   },
+   {
+    "date": "2026-02-01",
+    "opp": "UP Warriorz",
+    "res": "W",
+    "result": "Delhi Capitals won by 5 wickets"
+   },
+   {
+    "date": "2026-01-27",
+    "opp": "Gujarat Giants",
+    "res": "L",
+    "result": "Gujarat Giants won by 3 runs"
+   },
+   {
+    "date": "2026-01-24",
+    "opp": "Royal Challengers Bengaluru",
+    "res": "W",
+    "result": "Delhi Capitals won by 7 wickets"
+   }
+  ]
+ },
+ "series": {
+  "played": 0
+ },
+ "captains": [
+  {
+   "team": "Mumbai Indians",
+   "captain": null,
+   "note": "not in captains.csv"
+  },
+  {
+   "team": "Delhi Capitals",
+   "captain": null,
+   "note": "not in captains.csv"
+  }
+ ],
+ "venue": {
+  "matched": true,
+  "matches": 0
+ },
+ "phases": {
+  "labels": {
+   "powerplay": "Overs 1-6",
+   "middle": "7-15",
+   "death": "16-20"
+  },
+  "teams": {
+   "Mumbai Indians": {
+    "batting": {
+     "death": {
+      "rr": 11.25,
+      "wkts": 20,
+      "balls": 296
+     },
+     "middle": {
+      "rr": 9.31,
+      "wkts": 17,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 5.77,
+      "wkts": 14,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 10.73,
+      "wkts": 23,
+      "balls": 273
+     },
+     "middle": {
+      "rr": 7.64,
+      "wkts": 26,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 8.0,
+      "wkts": 19,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   },
+   "Delhi Capitals": {
+    "batting": {
+     "death": {
+      "rr": 10.95,
+      "wkts": 17,
+      "balls": 228
+     },
+     "middle": {
+      "rr": 7.7,
+      "wkts": 22,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 8.33,
+      "wkts": 15,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 8.98,
+      "wkts": 33,
+      "balls": 288
+     },
+     "middle": {
+      "rr": 8.47,
+      "wkts": 20,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 7.75,
+      "wkts": 14,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   }
+  }
+ },
+ "paceSpin": {
+  "Mumbai Indians": {
+   "matches": 10,
+   "pace": {
+    "runs": 338,
+    "balls": 295,
+    "outs": 14,
+    "sr": 114.58,
+    "avg": 24.14
+   },
+   "spin": {
+    "runs": 278,
+    "balls": 180,
+    "outs": 10,
+    "sr": 154.44,
+    "avg": 27.8
+   },
+   "unknown": {
+    "runs": 1056,
+    "balls": 725,
+    "outs": 25,
+    "sr": 145.66,
+    "avg": 42.24
+   }
+  },
+  "Delhi Capitals": {
+   "matches": 10,
+   "pace": {
+    "runs": 273,
+    "balls": 184,
+    "outs": 7,
+    "sr": 148.37,
+    "avg": 39.0
+   },
+   "spin": {
+    "runs": 191,
+    "balls": 124,
+    "outs": 8,
+    "sr": 154.03,
+    "avg": 23.88
+   },
+   "unknown": {
+    "runs": 1061,
+    "balls": 825,
+    "outs": 36,
+    "sr": 128.61,
+    "avg": 29.47
+   }
+  }
+ },
+ "matchups": [
+  {
+   "batter": "Harmanpreet Kaur",
+   "bowler": "S Rana",
+   "team": "Mumbai Indians",
+   "balls": 60,
+   "runs": 92,
+   "outs": 1,
+   "sr": 153.33
+  },
+  {
+   "batter": "Hayley Matthews",
+   "bowler": "Marizanne Kapp",
+   "team": "Mumbai Indians",
+   "balls": 54,
+   "runs": 44,
+   "outs": 3,
+   "sr": 81.48
+  },
+  {
+   "batter": "Shafali Verma",
+   "bowler": "Shabnim Ismail",
+   "team": "Delhi Capitals",
+   "balls": 52,
+   "runs": 52,
+   "outs": 3,
+   "sr": 100.0
+  },
+  {
+   "batter": "Nat Sciver-Brunt",
+   "bowler": "Marizanne Kapp",
+   "team": "Mumbai Indians",
+   "balls": 40,
+   "runs": 32,
+   "outs": 1,
+   "sr": 80.0
+  },
+  {
+   "batter": "Harmanpreet Kaur",
+   "bowler": "Marizanne Kapp",
+   "team": "Mumbai Indians",
+   "balls": 36,
+   "runs": 34,
+   "outs": 1,
+   "sr": 94.44
+  },
+  {
+   "batter": "Jemimah Rodrigues",
+   "bowler": "Nat Sciver-Brunt",
+   "team": "Delhi Capitals",
+   "balls": 31,
+   "runs": 67,
+   "outs": 1,
+   "sr": 216.13
+  },
+  {
+   "batter": "Nat Sciver-Brunt",
+   "bowler": "S Rana",
+   "team": "Mumbai Indians",
+   "balls": 30,
+   "runs": 51,
+   "outs": 0,
+   "sr": 170.0
+  }
+ ],
+ "players": {
+  "Mumbai Indians": [
+   {
+    "player": "Nat Sciver-Brunt",
+    "official": null,
+    "data_since": "2023",
+    "matches": 36,
+    "runs": 1348,
+    "balls": 936,
+    "outs": 27,
+    "sr": 144.02,
+    "wkts": 40,
+    "balls_bowled": 714,
+    "econ": 8.07,
+    "last10": {
+     "inns": 10,
+     "runs": 497,
+     "balls": 316
+    }
+   },
+   {
+    "player": "Hayley Matthews",
+    "official": null,
+    "data_since": "2023",
+    "matches": 34,
+    "runs": 867,
+    "balls": 711,
+    "outs": 33,
+    "sr": 121.94,
+    "wkts": 46,
+    "balls_bowled": 680,
+    "econ": 7.61,
+    "last10": {
+     "inns": 10,
+     "runs": 303,
+     "balls": 231
+    }
+   },
+   {
+    "player": "Amelia Kerr",
+    "official": null,
+    "data_since": "2023",
+    "matches": 36,
+    "runs": 511,
+    "balls": 427,
+    "outs": 21,
+    "sr": 119.67,
+    "wkts": 54,
+    "balls_bowled": 730,
+    "econ": 7.61,
+    "last10": {
+     "inns": 10,
+     "runs": 117,
+     "balls": 114
+    }
+   },
+   {
+    "player": "Harmanpreet Kaur",
+    "official": null,
+    "data_since": "2023",
+    "matches": 34,
+    "runs": 1193,
+    "balls": 820,
+    "outs": 26,
+    "sr": 145.49,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 444,
+     "balls": 283
+    }
+   },
+   {
+    "player": "Shabnim Ismail",
+    "official": null,
+    "data_since": "2023",
+    "matches": 27,
+    "runs": 12,
+    "balls": 9,
+    "outs": 2,
+    "sr": 133.33,
+    "wkts": 26,
+    "balls_bowled": 639,
+    "econ": 6.66,
+    "last10": {
+     "inns": 2,
+     "runs": 12,
+     "balls": 9
+    }
+   },
+   {
+    "player": "Amanjot Kaur",
+    "official": null,
+    "data_since": "2023",
+    "matches": 31,
+    "runs": 348,
+    "balls": 268,
+    "outs": 15,
+    "sr": 129.85,
+    "wkts": 9,
+    "balls_bowled": 258,
+    "econ": 8.7,
+    "last10": {
+     "inns": 10,
+     "runs": 197,
+     "balls": 141
+    }
+   },
+   {
+    "player": "S Sajana",
+    "official": null,
+    "data_since": "2024",
+    "matches": 22,
+    "runs": 241,
+    "balls": 171,
+    "outs": 14,
+    "sr": 140.94,
+    "wkts": 3,
+    "balls_bowled": 19,
+    "econ": 12.63,
+    "last10": {
+     "inns": 10,
+     "runs": 127,
+     "balls": 93
+    }
+   },
+   {
+    "player": "Sanskriti Gupta",
+    "official": null,
+    "data_since": "2025",
+    "matches": 14,
+    "runs": 33,
+    "balls": 24,
+    "outs": 4,
+    "sr": 137.5,
+    "wkts": 5,
+    "balls_bowled": 99,
+    "econ": 7.33,
+    "last10": {
+     "inns": 6,
+     "runs": 33,
+     "balls": 24
+    }
+   },
+   {
+    "player": "PN Khemnar",
+    "official": null,
+    "data_since": "2023",
+    "matches": 9,
+    "runs": 103,
+    "balls": 98,
+    "outs": 7,
+    "sr": 105.1,
+    "wkts": 0,
+    "balls_bowled": 6,
+    "econ": 7.0,
+    "last10": {
+     "inns": 9,
+     "runs": 103,
+     "balls": 98
+    }
+   },
+   {
+    "player": "Vaishnavi Sharma",
+    "official": null,
+    "data_since": "2026",
+    "matches": 3,
+    "runs": 0,
+    "balls": 0,
+    "outs": 0,
+    "sr": null,
+    "wkts": 1,
+    "balls_bowled": 48,
+    "econ": 7.0,
+    "last10": {
+     "inns": 0,
+     "runs": 0,
+     "balls": 0
+    }
+   },
+   {
+    "player": "Rahila Firdous",
+    "official": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 1,
+    "balls": 1,
+    "outs": 0,
+    "sr": 100.0,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 1,
+     "runs": 1,
+     "balls": 1
+    }
+   }
+  ],
+  "Delhi Capitals": [
+   {
+    "player": "Marizanne Kapp",
+    "official": null,
+    "data_since": "2023",
+    "matches": 34,
+    "runs": 411,
+    "balls": 332,
+    "outs": 15,
+    "sr": 123.8,
+    "wkts": 38,
+    "balls_bowled": 798,
+    "econ": 6.05,
+    "last10": {
+     "inns": 10,
+     "runs": 89,
+     "balls": 71
+    }
+   },
+   {
+    "player": "Shafali Verma",
+    "official": null,
+    "data_since": "2023",
+    "matches": 37,
+    "runs": 1124,
+    "balls": 739,
+    "outs": 34,
+    "sr": 152.1,
+    "wkts": 3,
+    "balls_bowled": 54,
+    "econ": 8.22,
+    "last10": {
+     "inns": 10,
+     "runs": 259,
+     "balls": 207
+    }
+   },
+   {
+    "player": "Jemimah Rodrigues",
+    "official": null,
+    "data_since": "2023",
+    "matches": 34,
+    "runs": 771,
+    "balls": 549,
+    "outs": 26,
+    "sr": 140.44,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 264,
+     "balls": 186
+    }
+   },
+   {
+    "player": "Chinelle Henry",
+    "official": null,
+    "data_since": "2025",
+    "matches": 15,
+    "runs": 271,
+    "balls": 152,
+    "outs": 10,
+    "sr": 178.29,
+    "wkts": 20,
+    "balls_bowled": 336,
+    "econ": 8.45,
+    "last10": {
+     "inns": 10,
+     "runs": 176,
+     "balls": 114
+    }
+   },
+   {
+    "player": "Laura Wolvaardt",
+    "official": null,
+    "data_since": "2023",
+    "matches": 23,
+    "runs": 659,
+    "balls": 506,
+    "outs": 20,
+    "sr": 130.24,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 317,
+     "balls": 234
+    }
+   },
+   {
+    "player": "N Sree Charani",
+    "official": null,
+    "data_since": "2025",
+    "matches": 12,
+    "runs": 24,
+    "balls": 21,
+    "outs": 0,
+    "sr": 114.29,
+    "wkts": 18,
+    "balls_bowled": 274,
+    "econ": 8.41,
+    "last10": {
+     "inns": 3,
+     "runs": 24,
+     "balls": 21
+    }
+   },
+   {
+    "player": "S Rana",
+    "official": null,
+    "data_since": "2023",
+    "matches": 27,
+    "runs": 136,
+    "balls": 104,
+    "outs": 11,
+    "sr": 130.77,
+    "wkts": 13,
+    "balls_bowled": 385,
+    "econ": 9.32,
+    "last10": {
+     "inns": 10,
+     "runs": 122,
+     "balls": 89
+    }
+   },
+   {
+    "player": "Nandani Sharma",
+    "official": null,
+    "data_since": "2026",
+    "matches": 10,
+    "runs": 1,
+    "balls": 4,
+    "outs": 2,
+    "sr": 25.0,
+    "wkts": 17,
+    "balls_bowled": 228,
+    "econ": 8.32,
+    "last10": {
+     "inns": 2,
+     "runs": 1,
+     "balls": 4
+    }
+   },
+   {
+    "player": "Minnu Mani",
+    "official": null,
+    "data_since": "2023",
+    "matches": 25,
+    "runs": 28,
+    "balls": 33,
+    "outs": 7,
+    "sr": 84.85,
+    "wkts": 15,
+    "balls_bowled": 300,
+    "econ": 7.62,
+    "last10": {
+     "inns": 9,
+     "runs": 28,
+     "balls": 33
+    }
+   },
+   {
+    "player": "Lizelle Lee",
+    "official": null,
+    "data_since": "2026",
+    "matches": 10,
+    "runs": 320,
+    "balls": 230,
+    "outs": 10,
+    "sr": 139.13,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 320,
+     "balls": 230
+    }
+   },
+   {
+    "player": "Niki Prasad",
+    "official": null,
+    "data_since": "2025",
+    "matches": 7,
+    "runs": 153,
+    "balls": 128,
+    "outs": 5,
+    "sr": 119.53,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 7,
+     "runs": 153,
+     "balls": 128
+    }
+   }
+  ]
+ },
+ "milestones": [],
+ "officialCoverage": {
+  "format": null,
+  "note": "no official career totals for league matches; no milestones"
+ },
+ "milestonesDropped": [],
+ "facts": {
+  "top": [
+   {
+    "id": "174ea998e837",
+    "kind": "six drought",
+    "text": "Shabnim Ismail has bowled 219 balls in a row without conceding a six in the WPL (data since 2023).",
+    "sample": "646 balls bowled",
+    "score": 3.4,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-03-11"
+   },
+   {
+    "id": "d3784708a184",
+    "kind": "fixture record",
+    "text": "The highest total in Mumbai Indians v Delhi Capitals matches in the WPL (data since 2023) is 195/4 by Mumbai Indians (2026).",
+    "sample": "10 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-03-09"
+   },
+   {
+    "id": "74b8334531d6",
+    "kind": "fixture record",
+    "text": "The highest individual score in Mumbai Indians v Delhi Capitals matches in the WPL (data since 2023) is 80 off 59 by Nat Sciver-Brunt (2025).",
+    "sample": "10 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-03-09"
+   }
+  ],
+  "all_count": 4,
+  "dropped": []
+ },
+ "checks": [],
+ "held": false,
+ "badge": "auto-checked",
+ "_display": true
+}

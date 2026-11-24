@@ -1,0 +1,851 @@
+{
+ "slug": "2026-12-17-hobart-hurricanes-v-brisbane-heat-match-4",
+ "published": true,
+ "status": "official",
+ "verified": false,
+ "fixture": {
+  "date": "2026-12-17",
+  "end_date": null,
+  "format": "T20",
+  "gender": "male",
+  "competition": "bbl",
+  "team1": "Hobart Hurricanes",
+  "team2": "Brisbane Heat",
+  "venue": "Bellerive Oval, Hobart",
+  "city": "Hobart",
+  "series": "BBL|16",
+  "match_no": "Match 4",
+  "status": "official",
+  "source_url": "https://www.cricket.com.au/matches/series/CA:4691/kfc-bbl-16",
+  "notes": "Official name Ninja Stadium",
+  "slug": "2026-12-17-hobart-hurricanes-v-brisbane-heat-match-4",
+  "venue_full": "Bellerive Oval"
+ },
+ "dataThrough": "2026-11-02",
+ "scope": "in the BBL",
+ "squads": {
+  "Hobart Hurricanes": {
+   "source": "players from the last 2 matches: 21 Jan 2026, 23 Jan 2026",
+   "n": 11
+  },
+  "Brisbane Heat": {
+   "source": "players from the last 2 matches: 14 Jan 2026, 18 Jan 2026",
+   "n": 11
+  }
+ },
+ "h2h": {
+  "matches": 23,
+  "wins": {
+   "Hobart Hurricanes": 14,
+   "Brisbane Heat": 9
+  },
+  "other": 0,
+  "since": "2012-12-09",
+  "last5": [
+   {
+    "date": "2026-01-14",
+    "match_id": 1493272,
+    "venue": "Bellerive Oval, Hobart",
+    "result": "Brisbane Heat won by 3 runs"
+   },
+   {
+    "date": "2025-01-16",
+    "match_id": 1443092,
+    "venue": "The Gabba, Brisbane",
+    "result": "Hobart Hurricanes won by 5 wickets"
+   },
+   {
+    "date": "2024-01-07",
+    "match_id": 1386122,
+    "venue": "The Gabba, Brisbane",
+    "result": "Brisbane Heat won by 1 run"
+   },
+   {
+    "date": "2023-01-25",
+    "match_id": 1324678,
+    "venue": "York Park, Launceston",
+    "result": "Hobart Hurricanes won by 2 runs"
+   },
+   {
+    "date": "2023-01-20",
+    "match_id": 1324672,
+    "venue": "The Gabba, Brisbane",
+    "result": "Brisbane Heat won by 12 runs"
+   }
+  ],
+  "last_turning": {
+   "none": "The last meeting is outside the scored matches (2023-26, full-length, full-member)."
+  }
+ },
+ "form": {
+  "Hobart Hurricanes": [
+   {
+    "date": "2026-01-23",
+    "opp": "Sydney Sixers",
+    "res": "L",
+    "result": "Sydney Sixers won by 57 runs"
+   },
+   {
+    "date": "2026-01-21",
+    "opp": "Melbourne Stars",
+    "res": "W",
+    "result": "Hobart Hurricanes won by 3 runs"
+   },
+   {
+    "date": "2026-01-14",
+    "opp": "Brisbane Heat",
+    "res": "L",
+    "result": "Brisbane Heat won by 3 runs"
+   },
+   {
+    "date": "2026-01-11",
+    "opp": "Sydney Sixers",
+    "res": "NR",
+    "result": "No result"
+   },
+   {
+    "date": "2026-01-09",
+    "opp": "Adelaide Strikers",
+    "res": "W",
+    "result": "Hobart Hurricanes won by 37 runs"
+   }
+  ],
+  "Brisbane Heat": [
+   {
+    "date": "2026-01-18",
+    "opp": "Sydney Sixers",
+    "res": "L",
+    "result": "Sydney Sixers won by 5 wickets"
+   },
+   {
+    "date": "2026-01-14",
+    "opp": "Hobart Hurricanes",
+    "res": "W",
+    "result": "Brisbane Heat won by 3 runs"
+   },
+   {
+    "date": "2026-01-10",
+    "opp": "Sydney Thunder",
+    "res": "W",
+    "result": "Brisbane Heat won by 7 wickets"
+   },
+   {
+    "date": "2026-01-05",
+    "opp": "Sydney Sixers",
+    "res": "L",
+    "result": "Sydney Sixers won by 3 wickets"
+   },
+   {
+    "date": "2026-01-02",
+    "opp": "Melbourne Stars",
+    "res": "W",
+    "result": "Brisbane Heat won by 4 wickets"
+   }
+  ]
+ },
+ "series": {
+  "played": 0
+ },
+ "captains": [
+  {
+   "team": "Hobart Hurricanes",
+   "captain": null,
+   "note": "not in captains.csv"
+  },
+  {
+   "team": "Brisbane Heat",
+   "captain": null,
+   "note": "not in captains.csv"
+  }
+ ],
+ "venue": {
+  "matched": true,
+  "names": [
+   "Bellerive Oval, Hobart"
+  ],
+  "matches": 70,
+  "first": "2011-12-21",
+  "teams": {
+   "Hobart Hurricanes": {
+    "played": 67,
+    "won": 41
+   },
+   "Brisbane Heat": {
+    "played": 8,
+    "won": 3
+   }
+  },
+  "highest": {
+   "runs": 229,
+   "wkts": 3,
+   "team": "Perth Scorchers",
+   "date": "2026-01-01"
+  },
+  "avg_first_innings": 166.3,
+  "n_first_innings": 70,
+  "par_recent": {
+   "avg": 164.3,
+   "n": 26,
+   "years": 5
+  },
+  "results": {
+   "bat_first_won": 35,
+   "chase_won": 34,
+   "n": 69
+  },
+  "toss": {
+   "chose_bat": 27,
+   "chose_field": 43,
+   "toss_winner_won": 39,
+   "n": 69
+  },
+  "highest_chase": {
+   "runs": 209,
+   "team": "Hobart Hurricanes"
+  }
+ },
+ "phases": {
+  "labels": {
+   "powerplay": "Powerplay (1-4)",
+   "middle": "Middle (5-16)",
+   "surge": "Power Surge (2 overs)",
+   "death": "Death (17-20)"
+  },
+  "teams": {
+   "Hobart Hurricanes": {
+    "batting": {
+     "death": {
+      "rr": 9.42,
+      "wkts": 13,
+      "balls": 130
+     },
+     "middle": {
+      "rr": 8.11,
+      "wkts": 24,
+      "balls": 497
+     },
+     "powerplay": {
+      "rr": 9.78,
+      "wkts": 12,
+      "balls": 216
+     },
+     "surge": {
+      "rr": 13.12,
+      "wkts": 8,
+      "balls": 102
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 8.71,
+      "wkts": 16,
+      "balls": 168
+     },
+     "middle": {
+      "rr": 8.38,
+      "wkts": 26,
+      "balls": 528
+     },
+     "powerplay": {
+      "rr": 8.45,
+      "wkts": 13,
+      "balls": 240
+     },
+     "surge": {
+      "rr": 11.5,
+      "wkts": 7,
+      "balls": 96
+     }
+    },
+    "matches": 10
+   },
+   "Brisbane Heat": {
+    "batting": {
+     "death": {
+      "rr": 9.45,
+      "wkts": 18,
+      "balls": 193
+     },
+     "middle": {
+      "rr": 8.49,
+      "wkts": 29,
+      "balls": 630
+     },
+     "powerplay": {
+      "rr": 8.75,
+      "wkts": 15,
+      "balls": 240
+     },
+     "surge": {
+      "rr": 10.75,
+      "wkts": 8,
+      "balls": 110
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 10.17,
+      "wkts": 20,
+      "balls": 177
+     },
+     "middle": {
+      "rr": 8.65,
+      "wkts": 27,
+      "balls": 619
+     },
+     "powerplay": {
+      "rr": 8.78,
+      "wkts": 8,
+      "balls": 240
+     },
+     "surge": {
+      "rr": 13.02,
+      "wkts": 5,
+      "balls": 112
+     }
+    },
+    "matches": 10
+   }
+  },
+  "note": "BBL phases: powerplay overs 1-4; Power Surge = the two overs the batting side took (from Cricsheet's powerplay records); middle 5-16 and death 17-20 outside the surge."
+ },
+ "paceSpin": {
+  "Hobart Hurricanes": {
+   "matches": 10,
+   "pace": {
+    "runs": 320,
+    "balls": 203,
+    "outs": 20,
+    "sr": 157.64,
+    "avg": 16.0
+   },
+   "spin": {
+    "runs": 156,
+    "balls": 126,
+    "outs": 8,
+    "sr": 123.81,
+    "avg": 19.5
+   },
+   "unknown": {
+    "runs": 903,
+    "balls": 621,
+    "outs": 29,
+    "sr": 145.41,
+    "avg": 31.14
+   }
+  },
+  "Brisbane Heat": {
+   "matches": 10,
+   "pace": {
+    "runs": 581,
+    "balls": 428,
+    "outs": 24,
+    "sr": 135.75,
+    "avg": 24.21
+   },
+   "spin": {
+    "runs": 116,
+    "balls": 112,
+    "outs": 9,
+    "sr": 103.57,
+    "avg": 12.89
+   },
+   "unknown": {
+    "runs": 931,
+    "balls": 642,
+    "outs": 31,
+    "sr": 145.02,
+    "avg": 30.03
+   }
+  }
+ },
+ "matchups": [
+  {
+   "batter": "Matthew Wade",
+   "bowler": "MG Neser",
+   "team": "Melbourne Stars",
+   "balls": 52,
+   "runs": 94,
+   "outs": 2,
+   "sr": 180.77
+  },
+  {
+   "batter": "UT Khawaja",
+   "bowler": "B Stanlake",
+   "team": "Sydney Thunder",
+   "balls": 33,
+   "runs": 40,
+   "outs": 2,
+   "sr": 121.21
+  },
+  {
+   "batter": "UT Khawaja",
+   "bowler": "Riley Meredith",
+   "team": "Sydney Thunder",
+   "balls": 32,
+   "runs": 42,
+   "outs": 1,
+   "sr": 131.25
+  },
+  {
+   "batter": "Beau Webster",
+   "bowler": "Matthew Kuhnemann",
+   "team": "Melbourne Renegades",
+   "balls": 31,
+   "runs": 22,
+   "outs": 0,
+   "sr": 70.97
+  },
+  {
+   "batter": "Ben McDermott",
+   "bowler": "JD Wildermuth",
+   "team": "Hobart Hurricanes",
+   "balls": 30,
+   "runs": 32,
+   "outs": 2,
+   "sr": 106.67
+  }
+ ],
+ "players": {
+  "Hobart Hurricanes": [
+   {
+    "player": "Ben McDermott",
+    "official": null,
+    "data_since": "2014",
+    "matches": 110,
+    "runs": 3104,
+    "balls": 2248,
+    "outs": 91,
+    "sr": 138.08,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 284,
+     "balls": 214
+    }
+   },
+   {
+    "player": "Riley Meredith",
+    "official": null,
+    "data_since": "2018",
+    "matches": 90,
+    "runs": 34,
+    "balls": 35,
+    "outs": 10,
+    "sr": 97.14,
+    "wkts": 117,
+    "balls_bowled": 1946,
+    "econ": 8.33,
+    "last10": {
+     "inns": 10,
+     "runs": 29,
+     "balls": 24
+    }
+   },
+   {
+    "player": "Matthew Wade",
+    "official": null,
+    "data_since": "2011",
+    "matches": 112,
+    "runs": 2946,
+    "balls": 2077,
+    "outs": 98,
+    "sr": 141.84,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 193,
+     "balls": 108
+    }
+   },
+   {
+    "player": "Beau Webster",
+    "official": null,
+    "data_since": "2017",
+    "matches": 82,
+    "runs": 1726,
+    "balls": 1426,
+    "outs": 59,
+    "sr": 121.04,
+    "wkts": 20,
+    "balls_bowled": 588,
+    "econ": 7.42,
+    "last10": {
+     "inns": 10,
+     "runs": 314,
+     "balls": 246
+    }
+   },
+   {
+    "player": "Chris Jordan",
+    "official": null,
+    "data_since": "2016",
+    "matches": 64,
+    "runs": 340,
+    "balls": 282,
+    "outs": 28,
+    "sr": 120.57,
+    "wkts": 59,
+    "balls_bowled": 1274,
+    "econ": 8.76,
+    "last10": {
+     "inns": 10,
+     "runs": 56,
+     "balls": 60
+    }
+   },
+   {
+    "player": "B Stanlake",
+    "official": null,
+    "data_since": "2015",
+    "matches": 64,
+    "runs": 28,
+    "balls": 47,
+    "outs": 3,
+    "sr": 59.57,
+    "wkts": 58,
+    "balls_bowled": 1279,
+    "econ": 8.18,
+    "last10": {
+     "inns": 10,
+     "runs": 20,
+     "balls": 36
+    }
+   },
+   {
+    "player": "Mitchell Owen",
+    "official": null,
+    "data_since": "2021",
+    "matches": 34,
+    "runs": 697,
+    "balls": 373,
+    "outs": 27,
+    "sr": 186.86,
+    "wkts": 10,
+    "balls_bowled": 241,
+    "econ": 9.91,
+    "last10": {
+     "inns": 10,
+     "runs": 134,
+     "balls": 71
+    }
+   },
+   {
+    "player": "Nikhil Chaudhary",
+    "official": null,
+    "data_since": "2023",
+    "matches": 30,
+    "runs": 693,
+    "balls": 488,
+    "outs": 26,
+    "sr": 142.01,
+    "wkts": 9,
+    "balls_bowled": 294,
+    "econ": 7.12,
+    "last10": {
+     "inns": 10,
+     "runs": 266,
+     "balls": 169
+    }
+   },
+   {
+    "player": "Rishad Hossain",
+    "official": null,
+    "data_since": "2025",
+    "matches": 11,
+    "runs": 27,
+    "balls": 20,
+    "outs": 2,
+    "sr": 135.0,
+    "wkts": 15,
+    "balls_bowled": 240,
+    "econ": 7.83,
+    "last10": {
+     "inns": 4,
+     "runs": 27,
+     "balls": 20
+    }
+   },
+   {
+    "player": "W Prestwidge",
+    "official": null,
+    "data_since": "2022",
+    "matches": 8,
+    "runs": 46,
+    "balls": 44,
+    "outs": 5,
+    "sr": 104.55,
+    "wkts": 8,
+    "balls_bowled": 117,
+    "econ": 10.0,
+    "last10": {
+     "inns": 6,
+     "runs": 46,
+     "balls": 44
+    }
+   },
+   {
+    "player": "TP Ward",
+    "official": null,
+    "data_since": "2025",
+    "matches": 9,
+    "runs": 200,
+    "balls": 147,
+    "outs": 9,
+    "sr": 136.05,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 9,
+     "runs": 200,
+     "balls": 147
+    }
+   }
+  ],
+  "Brisbane Heat": [
+   {
+    "player": "MG Neser",
+    "official": null,
+    "data_since": "2011",
+    "matches": 100,
+    "runs": 701,
+    "balls": 533,
+    "outs": 46,
+    "sr": 131.52,
+    "wkts": 112,
+    "balls_bowled": 1971,
+    "econ": 8.47,
+    "last10": {
+     "inns": 10,
+     "runs": 142,
+     "balls": 77
+    }
+   },
+   {
+    "player": "Matt Renshaw",
+    "official": null,
+    "data_since": "2018",
+    "matches": 90,
+    "runs": 2124,
+    "balls": 1566,
+    "outs": 78,
+    "sr": 135.63,
+    "wkts": 14,
+    "balls_bowled": 337,
+    "econ": 7.57,
+    "last10": {
+     "inns": 10,
+     "runs": 324,
+     "balls": 211
+    }
+   },
+   {
+    "player": "Xavier Bartlett",
+    "official": null,
+    "data_since": "2020",
+    "matches": 58,
+    "runs": 288,
+    "balls": 235,
+    "outs": 20,
+    "sr": 122.55,
+    "wkts": 75,
+    "balls_bowled": 1197,
+    "econ": 8.69,
+    "last10": {
+     "inns": 10,
+     "runs": 73,
+     "balls": 59
+    }
+   },
+   {
+    "player": "UT Khawaja",
+    "official": null,
+    "data_since": "2011",
+    "matches": 71,
+    "runs": 2123,
+    "balls": 1612,
+    "outs": 66,
+    "sr": 131.7,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 360,
+     "balls": 238
+    }
+   },
+   {
+    "player": "JJ Peirson",
+    "official": null,
+    "data_since": "2014",
+    "matches": 112,
+    "runs": 1914,
+    "balls": 1559,
+    "outs": 88,
+    "sr": 122.77,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 145,
+     "balls": 111
+    }
+   },
+   {
+    "player": "JD Wildermuth",
+    "official": null,
+    "data_since": "2016",
+    "matches": 62,
+    "runs": 512,
+    "balls": 382,
+    "outs": 37,
+    "sr": 134.03,
+    "wkts": 51,
+    "balls_bowled": 1159,
+    "econ": 8.43,
+    "last10": {
+     "inns": 10,
+     "runs": 222,
+     "balls": 140
+    }
+   },
+   {
+    "player": "Max Bryant",
+    "official": null,
+    "data_since": "2018",
+    "matches": 81,
+    "runs": 1739,
+    "balls": 1233,
+    "outs": 73,
+    "sr": 141.04,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 222,
+     "balls": 146
+    }
+   },
+   {
+    "player": "Matthew Kuhnemann",
+    "official": null,
+    "data_since": "2019",
+    "matches": 62,
+    "runs": 79,
+    "balls": 90,
+    "outs": 9,
+    "sr": 87.78,
+    "wkts": 53,
+    "balls_bowled": 1223,
+    "econ": 7.64,
+    "last10": {
+     "inns": 10,
+     "runs": 54,
+     "balls": 56
+    }
+   },
+   {
+    "player": "Marnus Labuschagne",
+    "official": null,
+    "data_since": "2017",
+    "matches": 31,
+    "runs": 643,
+    "balls": 531,
+    "outs": 28,
+    "sr": 121.09,
+    "wkts": 13,
+    "balls_bowled": 199,
+    "econ": 9.44,
+    "last10": {
+     "inns": 10,
+     "runs": 305,
+     "balls": 232
+    }
+   },
+   {
+    "player": "NA McSweeney",
+    "official": null,
+    "data_since": "2020",
+    "matches": 32,
+    "runs": 830,
+    "balls": 694,
+    "outs": 28,
+    "sr": 119.6,
+    "wkts": 5,
+    "balls_bowled": 67,
+    "econ": 7.88,
+    "last10": {
+     "inns": 10,
+     "runs": 273,
+     "balls": 212
+    }
+   },
+   {
+    "player": "Zaman Khan",
+    "official": null,
+    "data_since": "2023",
+    "matches": 7,
+    "runs": 7,
+    "balls": 4,
+    "outs": 0,
+    "sr": 175.0,
+    "wkts": 10,
+    "balls_bowled": 152,
+    "econ": 8.41,
+    "last10": {
+     "inns": 2,
+     "runs": 7,
+     "balls": 4
+    }
+   }
+  ]
+ },
+ "milestones": [],
+ "officialCoverage": {
+  "format": null,
+  "note": "no official career totals for league matches; no milestones"
+ },
+ "milestonesDropped": [],
+ "facts": {
+  "top": [
+   {
+    "id": "a469f8ed9fd3",
+    "kind": "fixture record",
+    "text": "The highest total in Hobart Hurricanes v Brisbane Heat matches in the BBL (data since 2011) is 212/3 by Brisbane Heat (2020).",
+    "sample": "23 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2012-12-09"
+   },
+   {
+    "id": "d589f661504c",
+    "kind": "fixture record",
+    "text": "The highest individual score in Hobart Hurricanes v Brisbane Heat matches in the BBL (data since 2011) is 122 off 69 by DJM Short (2018).",
+    "sample": "23 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2012-12-09"
+   }
+  ],
+  "all_count": 3,
+  "dropped": []
+ },
+ "checks": [],
+ "held": false,
+ "badge": "auto-checked",
+ "_display": true
+}

@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
+import { useCrumb } from "../components/Crumbs.jsx";
 import { fmtDate } from "../lib/format.js";
 import Cov from "../components/Cov.jsx";
 
@@ -110,13 +111,14 @@ export default function Pack() {
   const { slug } = useParams();
   const [p, setP] = useState(null);
   const [missing, setMissing] = useState(false);
+  useCrumb(p ? `${p.fixture.team1} v ${p.fixture.team2}, ${p.fixture.match_no}` : null);
   useEffect(() => {
     const key = `../data/packs/${slug}.json`;
     if (!loaders[key]) { setMissing(true); return; }
     loaders[key]().then((m) => setP(m.default));
   }, [slug]);
 
-  if (missing) return <section className="mx-auto max-w-[1200px] px-4 pt-12"><p>No pack for this fixture. <Link className="underline" to="/upcoming">All packs</Link></p></section>;
+  if (missing) return <section className="mx-auto max-w-[1200px] px-4 pt-12"><p>No pack for this fixture. <Link className="underline" to="/matches/upcoming">All packs</Link></p></section>;
   if (!p) return <section className="mx-auto max-w-[1200px] px-4 pt-12 text-steel">Loading…</section>;
   if (!p.published) return <section className="mx-auto max-w-[1200px] px-4 pt-12"><p>This fixture is provisional; its pack is published once the date is confirmed.</p></section>;
 
@@ -125,13 +127,14 @@ export default function Pack() {
   return (
     <article className="mx-auto max-w-[1200px] px-4 pt-10 pack">
       <div className="flex flex-wrap items-center gap-3 justify-between">
-        <Link to="/upcoming" className="display text-steel hover:text-ink no-print">← All packs</Link>
+        <Link to="/matches/upcoming" className="display text-steel hover:text-ink no-print">← All packs</Link>
         <button onClick={() => window.print()} className="display text-sm border border-rule px-3 py-1 hover:text-live no-print">Print notes</button>
       </div>
       <p className="display text-live text-lg mt-4">
         {fx.series} · {fx.match_no}
-        <span className={`ml-3 text-sm px-2 py-0.5 border ${p.verified ? "border-live" : "border-rule text-steel"}`}>
-          {p.verified ? "Verified by Aryan" : "Not yet verified"}
+        <span title={p.verified ? "Checked by hand against ESPNcricinfo" : "All automated checks passed; coverage tags shown on every fact; not yet checked by hand"}
+          className={`ml-3 text-sm px-2 py-0.5 border ${p.verified ? "border-live" : "border-rule text-steel"}`}>
+          {p.verified ? "Verified by Aryan" : "Auto-checked"}
         </span>
       </p>
       <h1 className="head text-[2.6rem] md:text-[4.5rem] mt-1">{t1} <span className="text-steel">v</span> {t2}</h1>
@@ -157,7 +160,7 @@ export default function Pack() {
               <p className="mt-1 text-[17px]">
                 Ball {p.h2h.last_turning.ball}, {p.h2h.last_turning.innings === 1 ? "1st" : "2nd"} innings: {p.h2h.last_turning.event ? <b>{p.h2h.last_turning.headline}</b> : <><b>{p.h2h.last_turning.batter} v {p.h2h.last_turning.bowler}</b>, {p.h2h.last_turning.what}</>}.{" "}
                 {p.h2h.last_turning.battingTeam}'s win chance <span className="num">{p.h2h.last_turning.before}%</span> to <span className="num text-live">{p.h2h.last_turning.after}%</span>{" "}
-                ({p.h2h.last_turning.situation}). {p.h2h.last_turning.result}. <Link className="underline no-print" to="/turning-points">All turning points</Link>
+                ({p.h2h.last_turning.situation}). {p.h2h.last_turning.result}. <Link className="underline no-print" to="/analysis/turning-points">All turning points</Link>
               </p>
             )}
           </div>

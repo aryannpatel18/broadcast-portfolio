@@ -7,8 +7,7 @@ import home from "../data/home.json";
 import { fmtDate } from "../lib/format.js";
 import Cov from "../components/Cov.jsx";
 
-const packs = import.meta.glob(["../data/packs/*.json", "!../data/packs/index.json"], { eager: true, import: "default" });
-const pack = packs[`../data/packs/${home.lead.slug}.json`];
+const pack = home.lead.pack; // only the parts Home shows (scripts/export_home.py); packs load per page
 const matchup = graphics.graphics.find((g) => g.id === "matchup-men");
 const TEAM = { India: "#1d4ed8", "New Zealand": "#e5e7eb" };
 const ord = (n) => n + (["th", "st", "nd", "rd"][(n % 100 > 10 && n % 100 < 14) ? 0 : n % 10] || "th");
@@ -98,7 +97,7 @@ export default function Home() {
   const more = pack.facts.top.filter((f) => f.id !== best.id).slice(0, 3);
   const headline = best.text.split(" (")[0].replace(/\.$/, "");
   const [t1, t2] = [fx.team1, fx.team2];
-  const nextPack = home.lead.is_next ? null : packs[`../data/packs/${home.lead.next_slug}.json`];
+  const nextPack = home.lead.is_next ? null : { fixture: home.lead.nextFixture };
   return (
     <div className="mx-auto max-w-[1200px] px-4 grid grid-cols-12 gap-x-4 md:gap-x-6 gap-y-8 md:gap-y-12 mt-8 md:mt-12">
       {/* Lead: the next published pack with a fully checked ("clear") fact */}
@@ -119,7 +118,7 @@ export default function Home() {
           </ul>
           {nextPack ? (
             <p className="text-sm text-steel mt-3">
-              Before that: <Link className="underline" to={`/packs/${nextPack.fixture.slug}`}>{nextPack.fixture.team1} v {nextPack.fixture.team2}, {nextPack.fixture.match_no}, {fmtDate(nextPack.fixture.date)}</Link>. Its notes have no fully checked fact yet.
+              Before that: <Link className="underline" to={`/matches/upcoming/${nextPack.fixture.slug}`}>{nextPack.fixture.team1} v {nextPack.fixture.team2}, {nextPack.fixture.match_no}, {fmtDate(nextPack.fixture.date)}</Link>. Its notes have no fully checked fact yet.
             </p>
           ) : null}
         </div>
@@ -148,7 +147,7 @@ export default function Home() {
             </div>
           ) : null}
           <div className="mt-4 text-xs opacity-60">Last meeting: {fmtDate(h.last5[0].date)}, {h.last5[0].result}. {fx.format}s in the data; Cricsheet withholds Afghanistan matches.</div>
-          <Link to={`/packs/${fx.slug}`} className="display text-xs inline-block mt-4 px-3 py-2" style={{ background: "var(--acc)", color: "#0a0a0a" }}>Open the notes pack</Link>
+          <Link to={`/matches/upcoming/${fx.slug}`} className="display text-xs inline-block mt-4 px-3 py-2" style={{ background: "var(--acc)", color: "#0a0a0a" }}>Open the notes pack</Link>
         </div>
       </aside>
 
@@ -184,7 +183,7 @@ export default function Home() {
             <div className="display text-[11px] text-steel">best bowling</div>
           </div>
         </div>
-        <Link to="/live" className="display text-xs inline-block mt-5 border-b-2 border-current">Open the live notes</Link>
+        <Link to="/matches/live" className="display text-xs inline-block mt-5 border-b-2 border-current">Open the live notes</Link>
       </section>
       <aside className="col-span-12 lg:col-span-5 lg:pt-[23px]">
         <div className="data-panel cut p-5">

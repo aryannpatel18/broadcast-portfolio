@@ -36,7 +36,7 @@ S = []
 # 1 Washington Sundar
 L = sw["lead"]
 S.append(dict(
-    key="sundar", page="/swingers", graphic="SwingerCard (Match Swingers)",
+    key="sundar", page="/analysis/swingers", graphic="SwingerCard (Match Swingers)",
     headline=f"{L['name']}: {L['statRank']}th for {L['statName']}, {L['rank']}th for winning matches",
     onair=(f"{L['name']} doesn't top the {L['statName']} charts: he's {L['statRank']}th of {L['n']} bowlers in {L['compLabel']} since 2023. "
            f"But measure what his overs did to India's chances of winning and he jumps to {L['rank']}th. He bowls the overs that hold a game."),
@@ -50,7 +50,7 @@ S.append(dict(
 b = {(x["comp"], x["group"]): x for x in cap["bias"]}
 sp, pa = b[("IPL", "spinner")], b[("IPL", "pace regular")]
 S.append(dict(
-    key="spin_death", page="/captains-call", graphic="DidYouKnow card (graphics package)",
+    key="spin_death", page="/analysis/captains-call", graphic="DidYouKnow card (graphics package)",
     headline=f"IPL spinners get the easier death overs: required rate {sp['rrr']} v {pa['rrr']}",
     onair=(f"When IPL captains hand a spinner a death over in a chase, the batting side needs about {sp['rrr']:.0f} an over. "
            f"Give it to a fast bowler and it's {pa['rrr']}. So a spinner's good death figures partly come from the easier moments."),
@@ -64,7 +64,7 @@ S.append(dict(
 # 3 BBL Power Surge
 w = {x["rel"]: x for x in bbl["surge"]["window"]}
 S.append(dict(
-    key="surge", page="/bbl", graphic="PowerSurgeCard",
+    key="surge", page="/competitions/bbl", graphic="PowerSurgeCard",
     headline=f"The Power Surge: {w[-1]['runs']:.1f} to {w[0]['runs']:.1f} runs an over, and wickets more than double",
     onair=(f"In the over before the Power Surge, BBL sides score about {w[-1]['runs']:.1f}. The first surge over goes for {w[0]['runs']:.1f}. "
            f"But wickets jump too, from {w[-1]['wkts']:.2f} to {w[0]['wkts']:.2f} an over. Two overs of fireworks, and they cost."),
@@ -78,7 +78,7 @@ S.append(dict(
 g = {r["phase"]: r for r in wpl["gap"]["rows"]}
 G = wpl["gap"]
 S.append(dict(
-    key="wpl_gap", page="/wpl", graphic="PhaseGapCard",
+    key="wpl_gap", page="/competitions/wpl", graphic="PhaseGapCard",
     headline=f"WPL v IPL: the gap is {g['powerplay']['gap']:.2f} an over in the powerplay, {g['death']['gap']:.2f} at the death",
     onair=(f"In the powerplay, the WPL scored {g['powerplay']['gap']:.2f} runs an over fewer than the men's IPL last season. "
            f"By the death overs that gap is down to {g['death']['gap']:.2f}. The women's game finishes almost as hard as the men's."),
@@ -91,7 +91,7 @@ S.append(dict(
 # 5 Captain's call
 c = cap["lead"]
 S.append(dict(
-    key="captains_call", page="/captains-call", graphic="CaptainsCall",
+    key="captains_call", page="/analysis/captains-call", graphic="CaptainsCall",
     headline=f"Over {c['over']}, {c['need']} needed off {c['balls']}: the data's call was {c['call']}, not {c['actual']}",
     onair=(f"{c['bowl']} v {c['bat']}, {c['need']} needed off {c['balls']} balls. {c['actual']} got the over; it went for {c['runs']}. "
            f"On his death record the data would have gone to {c['call']}: about {c['gap']:.0f} points of win chance better, on expected values."),
@@ -105,7 +105,7 @@ f = fact(test, "Pat Cummins")
 import re
 jw, jb = (int(x) for x in re.search(r"(\d+) times .* in (\d+) balls", f["text"]).groups())
 S.append(dict(
-    key="jadeja_cummins", page=f"/packs/{test['slug']}", graphic="Matchup",
+    key="jadeja_cummins", page=f"/matches/upcoming/{test['slug']}", graphic="Matchup",
     headline=f"Jadeja has Cummins' number: {jw} Test dismissals",
     onair=(f"{f['text'].replace(' (data since 2001)', '')} That's a wicket roughly every {jb // jw} balls. "
            f"When Cummins walks out in Nagpur, expect Jadeja to be on."),
@@ -118,7 +118,7 @@ S.append(dict(
 t26 = [x for x in tu["matches"] if x["date"].startswith("2026")]
 tp = max(t26, key=lambda x: abs(x["swing"]))
 S.append(dict(
-    key="turning", page="/turning-points", graphic="TurningPoint",
+    key="turning", page="/analysis/turning-points", graphic="TurningPoint",
     headline=f"The ball of 2026: {tp['headline']}",
     onair=(f"{tp['situation']} in match {tp['matchNo']} of the IPL. Win chance before the ball: {tp['before']}%. "
            f"After it: {tp['after']}%. The biggest single swing of the year in our data."),
@@ -130,7 +130,7 @@ S.append(dict(
 # 8 Delhi Capitals finals
 dc = wpl["dc"]
 S.append(dict(
-    key="dc_finals", page="/wpl", graphic="TeamCard (WPL)",
+    key="dc_finals", page="/competitions/wpl", graphic="TeamCard (WPL)",
     headline=f"Delhi Capitals: {dc['finals']} finals, no title",
     onair=(f"Delhi Capitals have reached {dc['finals']} WPL finals in {dc['seasons']} seasons, and lost every one of them: "
            f"" + ", ".join(f"{n} to {t}" for t, n in __import__("collections").Counter(x["to"] for x in dc["lost"]).items()) + f". Nobody's been closer without winning."),
@@ -142,7 +142,7 @@ S.append(dict(
 # 9 NEW: Tilak Varma 2,000
 f = fact(t20, "Tilak Varma")
 S.append(dict(
-    key="tilak", page=f"/packs/{t20['slug']}", graphic="Milestones",
+    key="tilak", page=f"/matches/upcoming/{t20['slug']}", graphic="Milestones",
     headline="Tilak Varma is 60 away from 2,000 T20I runs", new=True,
     onair=f"{f['text']} He could get there in the Sri Lanka series.",
     numbers=f"{f['sample']}", sample="official total, no later India T20Is in the data", coverage="clear", cov_note=f['coverage_note'],
@@ -152,7 +152,7 @@ S.append(dict(
 # 10 NEW: Siraj v Kusal Mendis
 m = next(x for x in odi["matchups"] if x["batter"] == "Kusal Mendis")
 S.append(dict(
-    key="siraj_mendis", page=f"/packs/{odi['slug']}", graphic="Matchup", new=True,
+    key="siraj_mendis", page=f"/matches/upcoming/{odi['slug']}", graphic="Matchup", new=True,
     headline=f"Siraj v Kusal Mendis: {m['outs']} dismissals, {m['runs']} runs",
     onair=(f"Kusal Mendis has faced Mohammed Siraj for {m['balls']} balls in ODIs. He's scored {m['runs']} runs off them, "
            f"and been out {m['outs']} times. If Siraj has the new ball, this is the one to watch."),
@@ -165,7 +165,7 @@ S.append(dict(
 # order of the first 10 is the approved ranking; Smith v Jadeja added as #11 (Aryan, 22 Nov)
 sm = next(x for x in test["matchups"] if x["batter"] == "Steven Smith" and x["bowler"] == "Ravindra Jadeja")
 SMITH = dict(
-    key="smith_jadeja", page=f"/packs/{test['slug']}", graphic="Matchup", new=True,
+    key="smith_jadeja", page=f"/matches/upcoming/{test['slug']}", graphic="Matchup", new=True,
     headline=f"Jadeja v Steve Smith: {sm['outs']} dismissals in {sm['balls']} Test balls",
     onair=(f"Steve Smith has faced {sm['balls']} balls from Ravindra Jadeja in Tests. He's scored {sm['runs']} off them, at a strike rate of {sm['sr']:.0f}, "
            f"and Jadeja has had him out {sm['outs']} times. Smith survives, but he doesn't score."),

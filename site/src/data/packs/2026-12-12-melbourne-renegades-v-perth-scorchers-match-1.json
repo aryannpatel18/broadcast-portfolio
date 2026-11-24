@@ -17,7 +17,7 @@
   "match_no": "Match 1",
   "status": "official",
   "source_url": "https://www.cricket.com.au/matches/series/CA:4691/kfc-bbl-16",
-  "notes": "CHECK: official page lists Chennai as the venue; confirm before publishing",
+  "notes": "Official page lists Chennai; venue (Chepauk) confirmed by Aryan 24 Nov 2026",
   "slug": "2026-12-12-melbourne-renegades-v-perth-scorchers-match-1",
   "venue_full": "MA Chidambaram Stadium"
  },
@@ -862,5 +862,8 @@
   "all_count": 5,
   "dropped": []
  },
+ "checks": [],
+ "held": false,
+ "badge": "auto-checked",
  "_display": true
 }

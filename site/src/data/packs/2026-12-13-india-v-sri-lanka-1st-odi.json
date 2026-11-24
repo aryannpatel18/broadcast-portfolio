@@ -1224,5 +1224,8 @@
    }
   ]
  },
+ "checks": [],
+ "held": false,
+ "badge": "auto-checked",
  "_display": true
 }

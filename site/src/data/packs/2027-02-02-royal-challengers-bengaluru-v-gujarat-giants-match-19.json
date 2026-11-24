@@ -1,0 +1,800 @@
+{
+ "slug": "2027-02-02-royal-challengers-bengaluru-v-gujarat-giants-match-19",
+ "published": true,
+ "status": "official",
+ "verified": false,
+ "fixture": {
+  "date": "2027-02-02",
+  "end_date": null,
+  "format": "T20",
+  "gender": "female",
+  "competition": "wpl",
+  "team1": "Royal Challengers Bengaluru",
+  "team2": "Gujarat Giants",
+  "venue": "Wankhede, Mumbai",
+  "city": "Mumbai",
+  "series": "TATA WPL 2027",
+  "match_no": "Match 19",
+  "status": "official",
+  "source_url": "https://www.wplt20.com/cms/files/vnnp2s7xqnss/hirRCGHhg7hoLrEfALEkB/58dbe35f7511d66b68d036b70e10a472/TATA_WPL_2027_Schedule_02.pdf",
+  "notes": "7:30 PM IST; official schedule PDF (Schedule_02, read with pdftotext)",
+  "slug": "2027-02-02-royal-challengers-bengaluru-v-gujarat-giants-match-19",
+  "venue_full": "Wankhede Stadium"
+ },
+ "dataThrough": "2026-11-02",
+ "scope": "in the WPL",
+ "squads": {
+  "Royal Challengers Bengaluru": {
+   "source": "players from the last 2 matches: 29 Jan 2026, 05 Feb 2026",
+   "n": 11
+  },
+  "Gujarat Giants": {
+   "source": "players from the last 2 matches: 30 Jan 2026, 03 Feb 2026",
+   "n": 11
+  }
+ },
+ "h2h": {
+  "matches": 8,
+  "wins": {
+   "Royal Challengers Bengaluru": 5,
+   "Gujarat Giants": 3
+  },
+  "other": 0,
+  "since": "2023-03-08",
+  "last5": [
+   {
+    "date": "2026-01-19",
+    "match_id": 1513693,
+    "venue": "Kotambi Stadium, Vadodara",
+    "result": "Royal Challengers Bengaluru won by 61 runs"
+   },
+   {
+    "date": "2026-01-16",
+    "match_id": 1513690,
+    "venue": "Dr DY Patil Sports Academy, Navi Mumbai",
+    "result": "Royal Challengers Bengaluru won by 32 runs"
+   },
+   {
+    "date": "2025-02-27",
+    "match_id": 1469309,
+    "venue": "Chinnaswamy Stadium, Bengaluru",
+    "result": "Gujarat Giants won by 6 wickets"
+   },
+   {
+    "date": "2025-02-14",
+    "match_id": 1469298,
+    "venue": "Kotambi Stadium, Vadodara",
+    "result": "Royal Challengers Bengaluru won by 6 wickets"
+   },
+   {
+    "date": "2024-03-06",
+    "match_id": 1417728,
+    "venue": "Arun Jaitley Stadium",
+    "result": "Gujarat Giants won by 19 runs"
+   }
+  ],
+  "last_turning": {
+   "id": 1513693,
+   "comp": "WPL",
+   "compKey": "wpl",
+   "date": "2026-01-19",
+   "teams": [
+    "Royal Challengers Bengaluru",
+    "Gujarat Giants"
+   ],
+   "series": "Women's Premier League",
+   "matchNo": 12,
+   "venue": "Kotambi Stadium, Vadodara",
+   "result": "Royal Challengers Bengaluru won by 61 runs",
+   "headline": "Smriti Mandhana v Ashleigh Gardner",
+   "event": false,
+   "innings": 1,
+   "ball": "9.3",
+   "batter": "Smriti Mandhana",
+   "bowler": "Ashleigh Gardner",
+   "battingTeam": "Royal Challengers Bengaluru",
+   "bowlingTeam": "Gujarat Giants",
+   "what": "Smriti Mandhana out, lbw",
+   "situation": "Royal Challengers Bengaluru 69/2 with 64 balls left",
+   "before": 61,
+   "after": 48,
+   "swing": -12.4,
+   "indicative": true
+  }
+ },
+ "form": {
+  "Royal Challengers Bengaluru": [
+   {
+    "date": "2026-02-05",
+    "opp": "Delhi Capitals",
+    "res": "W",
+    "result": "Royal Challengers Bengaluru won by 6 wickets"
+   },
+   {
+    "date": "2026-01-29",
+    "opp": "UP Warriorz",
+    "res": "W",
+    "result": "Royal Challengers Bengaluru won by 8 wickets"
+   },
+   {
+    "date": "2026-01-26",
+    "opp": "Mumbai Indians",
+    "res": "L",
+    "result": "Mumbai Indians won by 15 runs"
+   },
+   {
+    "date": "2026-01-24",
+    "opp": "Delhi Capitals",
+    "res": "L",
+    "result": "Delhi Capitals won by 7 wickets"
+   },
+   {
+    "date": "2026-01-19",
+    "opp": "Gujarat Giants",
+    "res": "W",
+    "result": "Royal Challengers Bengaluru won by 61 runs"
+   }
+  ],
+  "Gujarat Giants": [
+   {
+    "date": "2026-02-03",
+    "opp": "Delhi Capitals",
+    "res": "L",
+    "result": "Delhi Capitals won by 7 wickets"
+   },
+   {
+    "date": "2026-01-30",
+    "opp": "Mumbai Indians",
+    "res": "W",
+    "result": "Gujarat Giants won by 11 runs"
+   },
+   {
+    "date": "2026-01-27",
+    "opp": "Delhi Capitals",
+    "res": "W",
+    "result": "Gujarat Giants won by 3 runs"
+   },
+   {
+    "date": "2026-01-22",
+    "opp": "UP Warriorz",
+    "res": "W",
+    "result": "Gujarat Giants won by 45 runs"
+   },
+   {
+    "date": "2026-01-19",
+    "opp": "Royal Challengers Bengaluru",
+    "res": "L",
+    "result": "Royal Challengers Bengaluru won by 61 runs"
+   }
+  ]
+ },
+ "series": {
+  "played": 0
+ },
+ "captains": [
+  {
+   "team": "Royal Challengers Bengaluru",
+   "captain": null,
+   "note": "not in captains.csv"
+  },
+  {
+   "team": "Gujarat Giants",
+   "captain": null,
+   "note": "not in captains.csv"
+  }
+ ],
+ "venue": {
+  "matched": true,
+  "matches": 0
+ },
+ "phases": {
+  "labels": {
+   "powerplay": "Overs 1-6",
+   "middle": "7-15",
+   "death": "16-20"
+  },
+  "teams": {
+   "Royal Challengers Bengaluru": {
+    "batting": {
+     "death": {
+      "rr": 10.95,
+      "wkts": 21,
+      "balls": 228
+     },
+     "middle": {
+      "rr": 8.79,
+      "wkts": 13,
+      "balls": 512
+     },
+     "powerplay": {
+      "rr": 8.47,
+      "wkts": 17,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 9.51,
+      "wkts": 25,
+      "balls": 267
+     },
+     "middle": {
+      "rr": 8.04,
+      "wkts": 25,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 7.12,
+      "wkts": 17,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   },
+   "Gujarat Giants": {
+    "batting": {
+     "death": {
+      "rr": 9.72,
+      "wkts": 33,
+      "balls": 289
+     },
+     "middle": {
+      "rr": 7.97,
+      "wkts": 24,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 8.63,
+      "wkts": 18,
+      "balls": 360
+     }
+    },
+    "bowling": {
+     "death": {
+      "rr": 12.12,
+      "wkts": 23,
+      "balls": 255
+     },
+     "middle": {
+      "rr": 8.8,
+      "wkts": 21,
+      "balls": 540
+     },
+     "powerplay": {
+      "rr": 7.75,
+      "wkts": 17,
+      "balls": 360
+     }
+    },
+    "matches": 10
+   }
+  }
+ },
+ "paceSpin": {
+  "Royal Challengers Bengaluru": {
+   "matches": 10,
+   "pace": {
+    "runs": 349,
+    "balls": 244,
+    "outs": 13,
+    "sr": 143.03,
+    "avg": 26.85
+   },
+   "spin": {
+    "runs": 334,
+    "balls": 228,
+    "outs": 8,
+    "sr": 146.49,
+    "avg": 41.75
+   },
+   "unknown": {
+    "runs": 907,
+    "balls": 631,
+    "outs": 29,
+    "sr": 143.74,
+    "avg": 31.28
+   }
+  },
+  "Gujarat Giants": {
+   "matches": 10,
+   "pace": {
+    "runs": 366,
+    "balls": 277,
+    "outs": 15,
+    "sr": 132.13,
+    "avg": 24.4
+   },
+   "spin": {
+    "runs": 286,
+    "balls": 204,
+    "outs": 14,
+    "sr": 140.2,
+    "avg": 20.43
+   },
+   "unknown": {
+    "runs": 955,
+    "balls": 711,
+    "outs": 39,
+    "sr": 134.32,
+    "avg": 24.49
+   }
+  }
+ },
+ "matchups": [
+  {
+   "batter": "Smriti Mandhana",
+   "bowler": "Ashleigh Gardner",
+   "team": "Royal Challengers Bengaluru",
+   "balls": 33,
+   "runs": 24,
+   "outs": 4,
+   "sr": 72.73
+  }
+ ],
+ "players": {
+  "Royal Challengers Bengaluru": [
+   {
+    "player": "Grace Harris",
+    "official": null,
+    "data_since": "2023",
+    "matches": 31,
+    "runs": 818,
+    "balls": 547,
+    "outs": 27,
+    "sr": 149.54,
+    "wkts": 15,
+    "balls_bowled": 296,
+    "econ": 7.89,
+    "last10": {
+     "inns": 10,
+     "runs": 276,
+     "balls": 155
+    }
+   },
+   {
+    "player": "Smriti Mandhana",
+    "official": null,
+    "data_since": "2023",
+    "matches": 35,
+    "runs": 1023,
+    "balls": 748,
+    "outs": 33,
+    "sr": 136.76,
+    "wkts": 0,
+    "balls_bowled": 3,
+    "econ": 18.0,
+    "last10": {
+     "inns": 10,
+     "runs": 430,
+     "balls": 283
+    }
+   },
+   {
+    "player": "Shreyanka Patil",
+    "official": null,
+    "data_since": "2023",
+    "matches": 24,
+    "runs": 109,
+    "balls": 72,
+    "outs": 5,
+    "sr": 151.39,
+    "wkts": 30,
+    "balls_bowled": 429,
+    "econ": 8.73,
+    "last10": {
+     "inns": 10,
+     "runs": 51,
+     "balls": 34
+    }
+   },
+   {
+    "player": "Richa Ghosh",
+    "official": null,
+    "data_since": "2023",
+    "matches": 33,
+    "runs": 814,
+    "balls": 539,
+    "outs": 24,
+    "sr": 151.02,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 294,
+     "balls": 180
+    }
+   },
+   {
+    "player": "Radha Yadav",
+    "official": null,
+    "data_since": "2023",
+    "matches": 28,
+    "runs": 188,
+    "balls": 132,
+    "outs": 11,
+    "sr": 142.42,
+    "wkts": 16,
+    "balls_bowled": 420,
+    "econ": 7.63,
+    "last10": {
+     "inns": 10,
+     "runs": 136,
+     "balls": 97
+    }
+   },
+   {
+    "player": "Nadine de Klerk",
+    "official": null,
+    "data_since": "2024",
+    "matches": 10,
+    "runs": 134,
+    "balls": 98,
+    "outs": 4,
+    "sr": 136.73,
+    "wkts": 18,
+    "balls_bowled": 216,
+    "econ": 7.94,
+    "last10": {
+     "inns": 7,
+     "runs": 134,
+     "balls": 98
+    }
+   },
+   {
+    "player": "Arundhati Reddy",
+    "official": null,
+    "data_since": "2023",
+    "matches": 25,
+    "runs": 94,
+    "balls": 106,
+    "outs": 10,
+    "sr": 88.68,
+    "wkts": 16,
+    "balls_bowled": 449,
+    "econ": 8.41,
+    "last10": {
+     "inns": 10,
+     "runs": 59,
+     "balls": 80
+    }
+   },
+   {
+    "player": "Georgia Voll",
+    "official": null,
+    "data_since": "2025",
+    "matches": 9,
+    "runs": 324,
+    "balls": 226,
+    "outs": 7,
+    "sr": 143.36,
+    "wkts": 0,
+    "balls_bowled": 15,
+    "econ": 8.0,
+    "last10": {
+     "inns": 9,
+     "runs": 324,
+     "balls": 226
+    }
+   },
+   {
+    "player": "Pooja Vastrakar",
+    "official": null,
+    "data_since": "2023",
+    "matches": 15,
+    "runs": 126,
+    "balls": 108,
+    "outs": 9,
+    "sr": 116.67,
+    "wkts": 7,
+    "balls_bowled": 171,
+    "econ": 7.09,
+    "last10": {
+     "inns": 10,
+     "runs": 111,
+     "balls": 100
+    }
+   },
+   {
+    "player": "Lauren Bell",
+    "official": null,
+    "data_since": "2026",
+    "matches": 9,
+    "runs": 1,
+    "balls": 1,
+    "outs": 0,
+    "sr": 100.0,
+    "wkts": 12,
+    "balls_bowled": 216,
+    "econ": 5.53,
+    "last10": {
+     "inns": 1,
+     "runs": 1,
+     "balls": 1
+    }
+   },
+   {
+    "player": "Sayali Satghare",
+    "official": null,
+    "data_since": "2024",
+    "matches": 10,
+    "runs": 23,
+    "balls": 24,
+    "outs": 2,
+    "sr": 95.83,
+    "wkts": 10,
+    "balls_bowled": 156,
+    "econ": 9.19,
+    "last10": {
+     "inns": 4,
+     "runs": 23,
+     "balls": 24
+    }
+   }
+  ],
+  "Gujarat Giants": [
+   {
+    "player": "Ashleigh Gardner",
+    "official": null,
+    "data_since": "2023",
+    "matches": 34,
+    "runs": 811,
+    "balls": 572,
+    "outs": 32,
+    "sr": 141.78,
+    "wkts": 31,
+    "balls_bowled": 639,
+    "econ": 8.74,
+    "last10": {
+     "inns": 10,
+     "runs": 252,
+     "balls": 176
+    }
+   },
+   {
+    "player": "Sophie Devine",
+    "official": null,
+    "data_since": "2023",
+    "matches": 27,
+    "runs": 645,
+    "balls": 426,
+    "outs": 25,
+    "sr": 151.41,
+    "wkts": 26,
+    "balls_bowled": 389,
+    "econ": 8.33,
+    "last10": {
+     "inns": 10,
+     "runs": 275,
+     "balls": 191
+    }
+   },
+   {
+    "player": "Georgia Wareham",
+    "official": null,
+    "data_since": "2023",
+    "matches": 28,
+    "runs": 412,
+    "balls": 295,
+    "outs": 15,
+    "sr": 139.66,
+    "wkts": 27,
+    "balls_bowled": 492,
+    "econ": 8.76,
+    "last10": {
+     "inns": 10,
+     "runs": 226,
+     "balls": 148
+    }
+   },
+   {
+    "player": "Beth Mooney",
+    "official": null,
+    "data_since": "2023",
+    "matches": 27,
+    "runs": 780,
+    "balls": 601,
+    "outs": 23,
+    "sr": 129.78,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 264,
+     "balls": 216
+    }
+   },
+   {
+    "player": "Tanuja Kanwer",
+    "official": null,
+    "data_since": "2023",
+    "matches": 32,
+    "runs": 168,
+    "balls": 160,
+    "outs": 13,
+    "sr": 105.0,
+    "wkts": 23,
+    "balls_bowled": 595,
+    "econ": 8.02,
+    "last10": {
+     "inns": 10,
+     "runs": 110,
+     "balls": 94
+    }
+   },
+   {
+    "player": "Rajeshwari Gayakwad",
+    "official": null,
+    "data_since": "2023",
+    "matches": 25,
+    "runs": 8,
+    "balls": 15,
+    "outs": 2,
+    "sr": 53.33,
+    "wkts": 24,
+    "balls_bowled": 486,
+    "econ": 8.46,
+    "last10": {
+     "inns": 5,
+     "runs": 8,
+     "balls": 15
+    }
+   },
+   {
+    "player": "Kashvee Gautam",
+    "official": null,
+    "data_since": "2025",
+    "matches": 18,
+    "runs": 110,
+    "balls": 90,
+    "outs": 10,
+    "sr": 122.22,
+    "wkts": 19,
+    "balls_bowled": 360,
+    "econ": 7.95,
+    "last10": {
+     "inns": 10,
+     "runs": 90,
+     "balls": 75
+    }
+   },
+   {
+    "player": "Renuka Singh",
+    "official": null,
+    "data_since": "2023",
+    "matches": 32,
+    "runs": 19,
+    "balls": 30,
+    "outs": 6,
+    "sr": 63.33,
+    "wkts": 20,
+    "balls_bowled": 592,
+    "econ": 8.28,
+    "last10": {
+     "inns": 9,
+     "runs": 19,
+     "balls": 30
+    }
+   },
+   {
+    "player": "Kanika Ahuja",
+    "official": null,
+    "data_since": "2023",
+    "matches": 20,
+    "runs": 250,
+    "balls": 200,
+    "outs": 18,
+    "sr": 125.0,
+    "wkts": 3,
+    "balls_bowled": 54,
+    "econ": 8.0,
+    "last10": {
+     "inns": 10,
+     "runs": 114,
+     "balls": 101
+    }
+   },
+   {
+    "player": "Bharti Fulmali",
+    "official": null,
+    "data_since": "2024",
+    "matches": 16,
+    "runs": 316,
+    "balls": 211,
+    "outs": 10,
+    "sr": 149.76,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 149,
+     "balls": 101
+    }
+   },
+   {
+    "player": "Anushka Sharma",
+    "official": null,
+    "data_since": "2026",
+    "matches": 7,
+    "runs": 177,
+    "balls": 137,
+    "outs": 7,
+    "sr": 129.2,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 7,
+     "runs": 177,
+     "balls": 137
+    }
+   }
+  ]
+ },
+ "milestones": [],
+ "officialCoverage": {
+  "format": null,
+  "note": "no official career totals for league matches; no milestones"
+ },
+ "milestonesDropped": [],
+ "facts": {
+  "top": [
+   {
+    "id": "1d2c80990cef",
+    "kind": "type drought",
+    "text": "Beth Mooney has faced 111 balls of pace in a row without being out to it, scoring 147 in the WPL (data since 2023).",
+    "sample": "116 balls v pace (known types only)",
+    "score": 2.32,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-02-25"
+   },
+   {
+    "id": "bf9e7c688fcc",
+    "kind": "six drought",
+    "text": "Radha Yadav has bowled 104 balls in a row without conceding a six in the WPL (data since 2023).",
+    "sample": "423 balls bowled",
+    "score": 1.62,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-09"
+   },
+   {
+    "id": "1a96c00527d9",
+    "kind": "fixture record",
+    "text": "The highest total in Royal Challengers Bengaluru v Gujarat Giants matches in the WPL (data since 2023) is 202/4 by Royal Challengers Bengaluru (2025).",
+    "sample": "8 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-03-08"
+   },
+   {
+    "id": "9445e21e0a99",
+    "kind": "fixture record",
+    "text": "The highest individual score in Royal Challengers Bengaluru v Gujarat Giants matches in the WPL (data since 2023) is 99 off 36 by Sophie Devine (2023).",
+    "sample": "8 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-03-08"
+   }
+  ],
+  "all_count": 5,
+  "dropped": []
+ },
+ "checks": [],
+ "held": false,
+ "badge": "auto-checked",
+ "_display": true
+}

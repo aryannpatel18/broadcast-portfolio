@@ -21,7 +21,7 @@ export default function Upcoming() {
   for (const p of upcoming) (bySeries[p.series] ||= []).push(p);
   const series = Object.entries(bySeries)
     .map(([name, ps]) => [name, ps.sort((a, b) => a.date.localeCompare(b.date))])
-    .sort((a, b) => b[1][0].date.localeCompare(a[1][0].date));
+    .sort((a, b) => a[1][0].date.localeCompare(b[1][0].date));
 
   return (
     <section className="mx-auto max-w-[1200px] px-4 pt-12">
@@ -36,8 +36,9 @@ export default function Upcoming() {
         Built from data through {fmtDate(meta.dataThrough)}; rebuilt on every refresh.
       </p>
       {waiting > 0 && (
-        <p className="mt-2 text-steel">{waiting} more packs are built and will appear once their fixtures are confirmed and the packs reviewed.</p>
+        <p className="mt-2 text-steel">{waiting} more packs are built for provisional fixtures and will appear once the fixtures are confirmed.</p>
       )}
+      <p className="mt-2 text-[14px]"><span className="cov cov-unchecked">auto-checked</span> every automated check passed, coverage tags on every fact · <span className="cov cov-clear">verified</span> checked by hand against ESPNcricinfo.</p>
 
       {series.map(([name, ps]) => (
         <div key={name} className="mt-10">
@@ -45,10 +46,11 @@ export default function Upcoming() {
           <ul>
             {ps.map((p) => (
               <li key={p.slug} className="border-b border-rule">
-                <Link to={`/packs/${p.slug}`} className="group flex flex-wrap items-baseline gap-x-5 gap-y-1 py-3">
+                <Link to={`/matches/upcoming/${p.slug}`} className="group flex flex-wrap items-baseline gap-x-5 gap-y-1 py-3">
                   <span className="num text-lg w-28 shrink-0">{fmtDate(p.date)}</span>
                   <span className="display text-xl group-hover:text-live">{p.teams}</span>
                   <span className="text-steel">{p.match}</span>
+                  <span className={`cov ${p.badge === "verified" ? "cov-clear" : "cov-unchecked"}`}>{p.badge}</span>
                 </Link>
               </li>
             ))}
@@ -62,7 +64,7 @@ export default function Upcoming() {
           <h2 className="display text-2xl text-steel">Past packs (samples)</h2>
           <ul className="mt-2">
             {past.map((p) => (
-              <li key={p.slug}><Link className="underline" to={`/packs/${p.slug}`}>{fmtDate(p.date)} · {p.teams}, {p.match}</Link></li>
+              <li key={p.slug}><Link className="underline" to={`/matches/upcoming/${p.slug}`}>{fmtDate(p.date)} · {p.teams}, {p.match}</Link></li>
             ))}
           </ul>
         </div>

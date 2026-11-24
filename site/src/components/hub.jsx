@@ -240,7 +240,7 @@ export function Fixtures({ rows, colours, show = 10 }) {
             <span className="col-span-12 sm:col-span-5 flex flex-wrap gap-x-3 gap-y-1"><TeamChip team={f.team1} c={colours[f.team1]} /><span className="text-steel text-[12px]">v</span><TeamChip team={f.team2} c={colours[f.team2]} /></span>
             <span className="col-span-8 sm:col-span-2 text-[13px] text-steel">{f.venue}</span>
             <span className="col-span-4 sm:col-span-1 text-right">
-              {f.pack === "published" ? <Link className="underline display text-[11px]" to={`/packs/${f.slug}`}>Pack →</Link>
+              {f.pack === "published" ? <Link className="underline display text-[11px]" to={`/matches/upcoming/${f.slug}`}>Pack →</Link>
                 : <span className="cov cov-unchecked">{f.pack === "draft" ? "coming" : "no pack"}</span>}
             </span>
           </li>))}

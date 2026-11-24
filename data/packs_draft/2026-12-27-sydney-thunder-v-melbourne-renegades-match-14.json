@@ -984,5 +984,10 @@
   ],
   "all_count": 7,
   "dropped": []
- }
+ },
+ "checks": [
+  "fixture not official"
+ ],
+ "held": false,
+ "badge": null
 }

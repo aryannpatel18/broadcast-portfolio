@@ -760,5 +760,10 @@
   "top": [],
   "all_count": 0,
   "dropped": []
- }
+ },
+ "checks": [
+  "fixture not official"
+ ],
+ "held": false,
+ "badge": null
 }

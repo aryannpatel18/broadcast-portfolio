@@ -1170,5 +1170,8 @@
   "all_count": 7,
   "dropped": []
  },
+ "checks": [],
+ "held": false,
+ "badge": "auto-checked",
  "_display": true
 }

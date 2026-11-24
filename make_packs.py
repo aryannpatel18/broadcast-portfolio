@@ -25,9 +25,42 @@ SCOPE = {"t20i_m": "in T20Is", "t20i_w": "in T20Is", "odi_m": "in ODIs", "odi_w"
          "wpl": "in the WPL"}
 
 
-def approved():
+def held():
+    """Packs Aryan holds back (published_packs.csv, column hold = yes)."""
     f = DATA / "published_packs.csv"
-    return set(pd.read_csv(f)["slug"]) if f.exists() else set()
+    if not f.exists():
+        return set()
+    p = pd.read_csv(f).fillna("")
+    return set(p.loc[p.get("hold", "").astype(str).str.lower().eq("yes"), "slug"]) if "hold" in p else set()
+
+
+# Exact-count fact kinds that must never survive on a coverage gap (COVERAGE RULE).
+EXACT = ("streak", "drought", "not beaten", "in a row", "milestone")
+
+
+def auto_checks(fx, p):
+    """Automated checks for auto-publishing (24 Nov 2026). Returns the list of failures (empty = auto-checked).
+    pipeline.py and validate.py have already passed (refresh.py stops otherwise)."""
+    fail = []
+    if fx.status != "official":
+        fail.append("fixture not official")
+    if not isinstance(fx.source_url, str) or not fx.source_url.startswith("http"):
+        fail.append("no source URL for the fixture")
+    if "TBD" in (fx.team1, fx.team2):
+        fail.append("teams not known")
+    if fx.venue not in grounds():
+        fail.append(f"ground not in grounds.csv: {fx.venue}")
+    if isinstance(fx.notes, str) and "CHECK" in fx.notes:
+        fail.append("fixture row marked CHECK")
+    for x in p["facts"]["top"]:
+        if x.get("coverage") not in ("clear", "gap", "unchecked"):
+            fail.append(f"fact without a coverage tag: {x['text'][:40]}")
+        if x.get("coverage") == "gap" and any(k in x.get("kind", "") for k in EXACT):
+            fail.append(f"exact count on a coverage gap: {x['text'][:40]}")
+    for x in p["milestones"]:
+        if "official total" not in x.get("basis", ""):
+            fail.append(f"milestone not from career_totals.csv: {x['player']}")
+    return fail
 
 
 def verified():
@@ -87,8 +120,8 @@ def build(fx):
     S.DROPPED_MILESTONES.clear()
     ms = S.milestones(fx, d, sq)
     pack = {
-        # Published = confirmed fixture AND listed in data/published_packs.csv (Aryan reviews before more go live).
-        "slug": fx.slug, "published": fx.status == "official" and fx.slug in approved(), "status": fx.status,
+        # Published = official fixture that passes auto_checks() and is not held (published_packs.csv hold = yes).
+        "slug": fx.slug, "published": None, "status": fx.status,
         "verified": fx.slug in verified(),
         "fixture": {k: (None if pd.isna(v) else v) for k, v in fx._asdict().items() if k not in ("Index",)},
         "dataThrough": f"{m_all.date.max():%Y-%m-%d}", "scope": SCOPE.get(fx.competition, ""),
@@ -100,6 +133,10 @@ def build(fx):
         "officialCoverage": S.official_coverage(fx, sq), "milestonesDropped": list(S.DROPPED_MILESTONES),
     }
     pack["facts"] = Facts(fx, m, d, sq, venues, SCOPE.get(fx.competition, "")).run(ms)
+    pack["checks"] = auto_checks(fx, pack)
+    pack["held"] = fx.slug in held()
+    pack["published"] = not pack["checks"] and not pack["held"]
+    pack["badge"] = "verified" if pack["verified"] else "auto-checked" if pack["published"] else None
     return pack
 
 
@@ -122,7 +159,8 @@ def main():
         if p["published"]:
             write_verify(p)
         built.append({"slug": fx.slug, "date": fx.date, "series": fx.series, "teams": f"{fx.team1} v {fx.team2}",
-                      "match": fx.match_no, "status": fx.status, "published": p["published"]})
+                      "match": fx.match_no, "status": fx.status, "published": p["published"], "badge": p["badge"],
+                      "competition": fx.competition, "why": p["checks"] or (["held"] if p["held"] else [])})
         print(f"  {fx.slug}: {len(p['facts']['top'])} facts ({p['facts']['all_count']} passed, {len(p['facts']['dropped'])} dropped)")
     idx = OUT / "index.json"
     old = json.loads(idx.read_text(encoding="utf-8")) if idx.exists() else []

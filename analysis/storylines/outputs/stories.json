@@ -3,7 +3,7 @@
  "stories": [
   {
    "key": "dc_finals",
-   "page": "/wpl",
+   "page": "/competitions/wpl",
    "graphic": "TeamCard (WPL)",
    "headline": "Delhi Capitals: 4 finals, no title",
    "onair": "Delhi Capitals have reached 4 WPL finals in 4 seasons, and lost every one of them: 2 to Mumbai Indians, 2 to Royal Challengers Bengaluru. Nobody's been closer without winning.",
@@ -23,7 +23,7 @@
   },
   {
    "key": "wpl_gap",
-   "page": "/wpl",
+   "page": "/competitions/wpl",
    "graphic": "PhaseGapCard",
    "headline": "WPL v IPL: the gap is 2.24 an over in the powerplay, 0.58 at the death",
    "onair": "In the powerplay, the WPL scored 2.24 runs an over fewer than the men's IPL last season. By the death overs that gap is down to 0.58. The women's game finishes almost as hard as the men's.",
@@ -43,7 +43,7 @@
   },
   {
    "key": "tilak",
-   "page": "/packs/2026-12-22-india-v-sri-lanka-1st-t20i",
+   "page": "/matches/upcoming/2026-12-22-india-v-sri-lanka-1st-t20i",
    "graphic": "Milestones",
    "headline": "Tilak Varma is 60 away from 2,000 T20I runs",
    "new": true,
@@ -73,7 +73,7 @@
   },
   {
    "key": "surge",
-   "page": "/bbl",
+   "page": "/competitions/bbl",
    "graphic": "PowerSurgeCard",
    "headline": "The Power Surge: 7.8 to 11.2 runs an over, and wickets more than double",
    "onair": "In the over before the Power Surge, BBL sides score about 7.8. The first surge over goes for 11.2. But wickets jump too, from 0.19 to 0.44 an over. Two overs of fireworks, and they cost.",
@@ -93,7 +93,7 @@
   },
   {
    "key": "sundar",
-   "page": "/swingers",
+   "page": "/analysis/swingers",
    "graphic": "SwingerCard (Match Swingers)",
    "headline": "Washington Sundar: 54th for wickets, 11th for winning matches",
    "onair": "Washington Sundar doesn't top the wickets charts: he's 54th of 89 bowlers in Men's T20Is since 2023. But measure what his overs did to India's chances of winning and he jumps to 11th. He bowls the overs that hold a game.",
@@ -113,7 +113,7 @@
   },
   {
    "key": "jadeja_cummins",
-   "page": "/packs/2027-01-21-india-v-australia-1st-test",
+   "page": "/matches/upcoming/2027-01-21-india-v-australia-1st-test",
    "graphic": "Matchup",
    "headline": "Jadeja has Cummins' number: 9 Test dismissals",
    "onair": "Ravindra Jadeja has dismissed Pat Cummins 9 times in Tests, in 197 balls. That's a wicket roughly every 21 balls. When Cummins walks out in Nagpur, expect Jadeja to be on.",
@@ -214,7 +214,7 @@
   },
   {
    "key": "siraj_mendis",
-   "page": "/packs/2026-12-13-india-v-sri-lanka-1st-odi",
+   "page": "/matches/upcoming/2026-12-13-india-v-sri-lanka-1st-odi",
    "graphic": "Matchup",
    "new": true,
    "headline": "Siraj v Kusal Mendis: 4 dismissals, 23 runs",
@@ -276,7 +276,7 @@
   },
   {
    "key": "spin_death",
-   "page": "/captains-call",
+   "page": "/analysis/captains-call",
    "graphic": "DidYouKnow card (graphics package)",
    "headline": "IPL spinners get the easier death overs: required rate 10.0 v 13.5",
    "onair": "When IPL captains hand a spinner a death over in a chase, the batting side needs about 10 an over. Give it to a fast bowler and it's 13.5. So a spinner's good death figures partly come from the easier moments.",
@@ -297,7 +297,7 @@
   },
   {
    "key": "captains_call",
-   "page": "/captains-call",
+   "page": "/analysis/captains-call",
    "graphic": "CaptainsCall",
    "headline": "Over 16, 51 needed off 30: the data's call was Jasprit Bumrah, not AM Ghazanfar",
    "onair": "Mumbai Indians v Sunrisers Hyderabad, 51 needed off 30 balls. AM Ghazanfar got the over; it went for 19. On his death record the data would have gone to Jasprit Bumrah: about 14 points of win chance better, on expected values.",
@@ -317,7 +317,7 @@
   },
   {
    "key": "turning",
-   "page": "/turning-points",
+   "page": "/analysis/turning-points",
    "graphic": "TurningPoint",
    "headline": "The ball of 2026: Last-ball run out: Kuldeep Singh Yadav short; Gujarat Titans win by 1 run",
    "onair": "Delhi Capitals 209/7, needing 2 off 1 ball in match 14 of the IPL. Win chance before the ball: 61%. After it: 0%. The biggest single swing of the year in our data.",
@@ -337,7 +337,7 @@
   },
   {
    "key": "smith_jadeja",
-   "page": "/packs/2027-01-21-india-v-australia-1st-test",
+   "page": "/matches/upcoming/2027-01-21-india-v-australia-1st-test",
    "graphic": "Matchup",
    "new": true,
    "headline": "Jadeja v Steve Smith: 8 dismissals in 806 Test balls",

@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Outlet, Link } from "react-router-dom";
 import NavV2 from "./NavV2.jsx";
+import Crumbs, { CrumbProvider } from "./Crumbs.jsx";
 import meta from "../data/meta.json";
 import { fmtDate } from "../lib/format.js";
 
@@ -44,6 +45,7 @@ function Ticker() {
 export default function Layout() {
   return (
     <div className="min-h-screen flex flex-col">
+      <a href="#main" className="sr-only focus:not-sr-only">Skip to content</a>
       <header className="mx-auto w-full max-w-[1200px] px-4 pt-3 md:pt-5">
         <div className="display text-[11px] flex flex-wrap items-center justify-between gap-2">
           <span>The broadcast notebook</span>
@@ -61,9 +63,12 @@ export default function Layout() {
         <Ticker />
       </header>
       <NavV2 />
-      <main className="flex-1">
-        <Outlet />
-      </main>
+      <CrumbProvider>
+        <Crumbs />
+        <main id="main" className="flex-1">
+          <Outlet />
+        </main>
+      </CrumbProvider>
       <footer className="mx-auto w-full max-w-[1200px] px-4 mt-16 pb-8">
         <div className="rule2" />
         <div className="py-4 text-sm text-steel flex flex-wrap gap-x-6 gap-y-1">

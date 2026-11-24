@@ -99,6 +99,19 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   australia/india/wpl, filter `/storylines?for=...`. Milestones read from the CURRENT pack each refresh, show "as of", hidden once
   passed or gone. "To verify" stories keep the tag until every line is ticked in `analysis/verify/storylines.md` (rewritten
   each refresh, ticks kept; scorecard = espncricinfo.com/ci/engine/match/<id>.html).
+- **Site reorganisation (24 Nov 2026, plan approved: `docs/site-ia-plan.md`).** Stage 1 done: URLs moved (`/matches/upcoming[/:slug]`,
+  `/matches/live`, `/competitions/{bbl,wpl}`, `/analysis/{swingers,turning-points,captains-call,storylines}`; old URLs redirect via
+  `REDIRECTS` in `lib/pages.js`), mega-menu (`NavV2.jsx`, groups + blurbs from pages.js; groups/pages marked `soon` hidden),
+  breadcrumbs (`Crumbs.jsx`, `useCrumb()` for dynamic pages), every route a lazy chunk, Home no longer bundles packs
+  (`home.json` carries the lead pack's parts). Decisions (Aryan): players since 2023, full members + major leagues; results =
+  full members + leagues + associates only v a full member; national hubs = "players used since 2025" (official squads override).
+- **PACKS AUTO-PUBLISH (Aryan, 24 Nov 2026):** `make_packs.py auto_checks()`: official + source URL + teams known + ground in
+  grounds.csv + no CHECK note + coverage tag on every fact + no exact count on a gap + milestones from career_totals.csv.
+  Pass -> published, badge "auto-checked"; `verified` = yes -> "verified"; `hold` = yes in published_packs.csv keeps it back.
+  Provisional fixtures never publish. make_packs runs WITHOUT `-I` (imports the local packs/ module).
+- **Recently added (24 Nov 2026):** refresh.py also downloads Cricsheet's `recently_added_30_csv2.zip`; matches are sorted into
+  our competitions (internationals by gender + match type; leagues by event name from each competition's own files),
+  deduped by match id, others listed as skipped.
 - **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
   Graphics package, Storylines, WPL, About/Contact.
 

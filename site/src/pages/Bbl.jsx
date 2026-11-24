@@ -119,7 +119,7 @@ function Venues() {
       <SectionHead id="venues" kicker={`Venues · BBL ${SPAN}`} title="Where the runs are">The BBL|16 grounds; Chepauk uses men's IPL and T20I matches, as no BBL game has been played there.</SectionHead>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
         <VenueCard v={chCard} tag={<span className="cov cov-gap">not BBL: IPL + T20Is, {ch.first}-{ch.last.slice(0, 4)}</span>}
-          extra={<>Recent par about {Math.round(ch.recent_par)} ({ch.recent.matches} matches since 2023). <Link className="underline" to={`/packs/${data.match1}`}>Match 1 pack →</Link></>} />
+          extra={<>Recent par about {Math.round(ch.recent_par)} ({ch.recent.matches} matches since 2023). <Link className="underline" to={`/matches/upcoming/${data.match1}`}>Match 1 pack →</Link></>} />
         {data.venueCards.filter((v) => v.host).map((v) => <VenueCard key={v.venue} v={v} />)}
       </div>
       {data.noCard?.length ? <p className="text-[13px] mt-3">Also hosting BBL|16: {data.noCard.join(", ")}, with no BBL match in {SPAN} in the data, so no card.</p> : null}
@@ -207,7 +207,7 @@ export default function Bbl() {
         sub={`Eight teams, ${data.fixtures.length} confirmed fixtures, and the first BBL match played in India.`} match1={m1} colours={C}
         story={{ kicker: `Headline · Power Surge · ${data.surge.innings} surges since 2020/21`, big: `${w[-1].runs.toFixed(1)} → ${w[0].runs.toFixed(1)}`,
           line: `runs an over into the first surge over; wickets ${f2(w[-1].wkts)} → ${f2(w[0].wkts)}`, sample: `${w[0].overs} first surge overs · BBL in the data` }}
-        links={[{ label: "Teams", to: "#teams" }, { label: "Players", to: "#players" }, { label: "Match 1 pack", to: `/packs/${data.match1}` }, { label: "Fixtures", to: "#fixtures" }]} />
+        links={[{ label: "Teams", to: "#teams" }, { label: "Players", to: "#players" }, { label: "Match 1 pack", to: `/matches/upcoming/${data.match1}` }, { label: "Fixtures", to: "#fixtures" }]} />
       <SubNav />
       <Teams />
       <Players />

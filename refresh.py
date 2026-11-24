@@ -5,7 +5,8 @@ One command to bring everything up to date with Cricsheet.
     data\\.venv\\Scripts\\python refresh.py --offline  skip the download; rebuild from data/raw/
 
 Steps
-  1. Download each competition's csv2 zip (only if Cricsheet's copy changed: ETag / Last-Modified).
+  1. Download each competition's csv2 zip (only if Cricsheet's copy changed: ETag / Last-Modified), then the
+     "recently added" (30 days) zip: new matches are sorted into our competitions, deduped by match id.
   2. Extract each changed zip into a fresh staging folder, then swap it in as data/raw/<key>/.
   3. data/pipeline.py   raw -> processed (stops on any failed accuracy check)
   4. data/validate.py   sanity checks + the check scorecards (stops on failure)
@@ -162,6 +163,71 @@ def report(prev: dict, now: dict):
     print(f"  DATA THROUGH: {now['data_through']}")
 
 
+# Cricsheet's "recently added" zip (last 30 days, all formats; it contains the 2- and 7-day ones). Matches there can appear
+# before the competition zips are rebuilt. Each one is sorted into one of OUR competitions (internationals by gender and
+# match type; leagues by event name, learned from the competition's own files) and added to data/raw/<key>/ unless that
+# match id is already in the data (dedupe: the competition zip's copy wins). Anything else is listed and skipped.
+RECENT = {"key": "recent", "zip": "recently_added_30_csv2"}
+INTL = {("male", "T20"): "t20i_m", ("female", "T20"): "t20i_w", ("male", "ODI"): "odi_m", ("female", "ODI"): "odi_w",
+        ("male", "Test"): "test_m", ("female", "Test"): "test_w"}
+
+
+def _info(path: Path) -> dict:
+    out = {}
+    for line in path.read_text(encoding="utf-8", errors="replace").splitlines()[:40]:
+        p = line.split(",", 2)
+        if len(p) == 3 and p[0] == "info" and p[1] in ("event", "gender", "match_type", "team_type", "date") and p[1] not in out:
+            out[p[1]] = p[2].strip().strip('"')
+    return out
+
+
+def add_recent(cache: dict) -> list:
+    cache.pop(RECENT["zip"], None)  # always fetch: small, and its contents roll daily
+    url = BASE_URL + RECENT["zip"] + ".zip"
+    r = requests.get(url, headers=HEADERS, timeout=120)
+    r.raise_for_status()
+    src = ZIPS / (RECENT["zip"] + ".zip")
+    src.write_bytes(r.content)
+    stage = STAGING / "recent"
+    shutil.rmtree(stage, ignore_errors=True)
+    stage.mkdir(parents=True)
+    with zipfile.ZipFile(src) as z:
+        for info in z.infolist():
+            name = info.filename
+            stem = name[:-4] if name.endswith(".csv") else None
+            if not stem or "/" in name or "\\" in name:
+                continue
+            if not (stem.isdigit() or (stem.endswith("_info") and stem[:-5].isdigit())):
+                continue
+            (stage / name).write_bytes(z.read(info))
+    have = {f.name[:-9] for d in RAW.iterdir() if d.is_dir() for f in d.glob("*_info.csv")}
+    leagues = {}
+    for comp in COMPETITIONS:
+        if comp["key"] in {v for v in INTL.values()}:
+            continue
+        for f in list((RAW / comp["key"]).glob("*_info.csv"))[-60:]:
+            ev = _info(f).get("event")
+            if ev:
+                leagues[(comp["gender"], ev)] = comp["key"]
+    added, skipped = [], []
+    for f in sorted(stage.glob("*_info.csv")):
+        mid = f.name[:-9]
+        i = _info(f)
+        if mid in have:
+            continue
+        key = INTL.get((i.get("gender"), i.get("match_type"))) if i.get("team_type") == "international" else leagues.get((i.get("gender"), i.get("event")))
+        if not key or not (stage / f"{mid}.csv").exists():
+            skipped.append(f"{i.get('date')} {i.get('event')} ({i.get('match_type')}, {mid})")
+            continue
+        for n in (f"{mid}.csv", f"{mid}_info.csv"):
+            shutil.copyfile(stage / n, RAW / key / n)
+        added.append(f"{key}: {i.get('date')} {i.get('event')} ({mid})")
+    print(f"  recent     {len(added)} new matches added to our competitions; {len(skipped)} in competitions we don't carry")
+    for a_ in added:
+        print(f"        + {a_}")
+    return added
+
+
 def main():
     sys.stdout.reconfigure(line_buffering=True)   # keep our lines in order with the child scripts' output
     offline = "--offline" in sys.argv
@@ -175,6 +241,7 @@ def main():
                 n = extract(comp)
                 print(f"  {'':<10} extracted {n} files")
             CACHE.write_text(json.dumps(cache, indent=1), encoding="utf-8")
+        add_recent(cache)
         for comp in JSON_ZIPS:
             if download_json(comp, cache):
                 n = extract_json(comp)

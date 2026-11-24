@@ -228,7 +228,7 @@ export default function Wpl() {
         <p className="text-sm text-steel mt-3">Cricsheet ball-by-ball, data through {fmtDate(data.dataThrough)}. Standard T20 phases (1-6, 7-15, 16-20). Women's numbers only,
           except the WPL v IPL comparison and the Wankhede men's card, which sit beside WPL numbers and are never added to them. Squads: official 2027 list
           ({data.squads.linked_wpl_players} of {data.squads.players} linked; {data.squads.no_wpl_match_in_data.length} have no WPL match yet). Full names from the
-          official list and ESPNcricinfo. Team colours only as stripes and chips. <Link className="underline" to="/storylines?for=wpl">WPL storylines →</Link></p>
+          official list and ESPNcricinfo. Team colours only as stripes and chips. <Link className="underline" to="/analysis/storylines?for=wpl">WPL storylines →</Link></p>
       </Method>
     </div>
   );
