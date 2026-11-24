@@ -29,6 +29,8 @@ const Wpl = lazy(() => import("./pages/Wpl.jsx"));
 const Storylines = lazy(() => import("./pages/Storylines.jsx"));
 const Match = lazy(() => import("./pages/Match.jsx"));
 const Results = lazy(() => import("./pages/Results.jsx"));
+const Player = lazy(() => import("./pages/Player.jsx"));
+const Search = lazy(() => import("./pages/Search.jsx"));
 const Hub = lazy(() => import("./pages/Hub.jsx"));
 const Section = lazy(() => import("./pages/Section.jsx"));
 const Placeholder = lazy(() => import("./pages/Placeholder.jsx"));
@@ -45,7 +47,7 @@ function PackRedirect() {
 }
 const Loading = () => <div className="mx-auto max-w-[1200px] px-4 pt-12 display text-sm text-steel" role="status">Loading…</div>;
 const BUILT = ["/", "/matches/upcoming", "/matches/live", "/matches/results", "/competitions", "/competitions/bbl", "/competitions/wpl", "/competitions/india-men", "/competitions/india-women", "/competitions/australia-men", "/competitions/ipl", "/competitions/sa20", "/competitions/ilt20", "/analysis",
-  "/analysis/swingers", "/analysis/turning-points", "/analysis/captains-call", "/analysis/storylines", "/graphics"];
+  "/analysis/swingers", "/analysis/turning-points", "/analysis/captains-call", "/analysis/storylines", "/graphics", "/players", "/search"];
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
@@ -69,6 +71,9 @@ createRoot(document.getElementById("root")).render(
             <Route path="/analysis/captains-call" element={<S><Captains /></S>} />
             <Route path="/analysis/storylines" element={<S><Storylines /></S>} />
             <Route path="/graphics" element={<S><Graphics /></S>} />
+            <Route path="/players" element={<S><Search players /></S>} />
+            <Route path="/players/:id" element={<S><Player /></S>} />
+            <Route path="/search" element={<S><Search /></S>} />
             {Object.entries(REDIRECTS).map(([from, to]) => <Route key={from} path={from} element={<Redirect to={to} />} />)}
             <Route path="/packs/:slug" element={<PackRedirect />} />
             {PAGES.filter((p) => !BUILT.includes(p.path) && !p.soon).map((p) => (

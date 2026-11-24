@@ -4,6 +4,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { GROUPS, PAGES, inGroup } from "../lib/pages.js";
+import SearchBox from "./SearchBox.jsx";
 
 const items = (g) => inGroup(g.id).filter((p) => !p.soon);
 const groupOf = (path) => {
@@ -73,6 +74,7 @@ function MobileMenu({ onClose }) {
         <span className="head text-2xl">Aryan Patel</span>
         <button onClick={onClose} className="display text-[13px] border border-current px-3 py-1.5">Close</button>
       </div>
+      <div className="mt-4"><SearchBox wide onDone={onClose} /></div>
       {GROUPS.filter((g) => items(g).length).map((g) => (
         <section key={g.id} className="mt-6">
           <h2 className="display text-[12px] text-live">{g.label}</h2>
@@ -112,7 +114,10 @@ export default function NavV2() {
           <span aria-hidden="true" className="inline-block w-4 border-t-2 border-b-2 border-current h-2.5 relative"><span className="absolute left-0 right-0 top-[2px] border-t-2 border-current" /></span>
           Menu
         </button>
-        <Link to="/contact" className="display text-[13px] bg-live text-[var(--on-live)] px-4 py-1.5 my-1">Contact</Link>
+        <div className="flex items-center gap-3">
+          <div className="hidden lg:block"><SearchBox hotkey /></div>
+          <Link to="/contact" className="display text-[13px] bg-live text-[var(--on-live)] px-4 py-1.5 my-1">Contact</Link>
+        </div>
       </div>
       {menu && <MobileMenu onClose={() => setMenu(false)} />}
     </nav>

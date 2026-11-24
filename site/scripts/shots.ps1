@@ -7,14 +7,14 @@ $prof = Join-Path $env:TEMP "shots-edge"
 $wrap = Join-Path $PSScriptRoot "..\public\_frame.html"
 # Edge's headless window can't go below ~500px, so narrow widths render inside an iframe of that exact width.
 Set-Content -Encoding utf8 $wrap "<html><body style='margin:0'><iframe id=f style='border:0;display:block'></iframe><script>const q=new URLSearchParams(location.search);f.style.width=q.get('w')+'px';f.style.height=q.get('h')+'px';f.src=q.get('u')</script></body></html>"
-$pages = @{ match = "/matches/1535465"; matchtest = "/matches/1525661"; results = "/matches/results"; ipl = "/competitions/ipl"; indiamen = "/competitions/india-men"; storylines = "/analysis/storylines"; wpl = "/competitions/wpl"; bbl = "/competitions/bbl"; competitions = "/competitions"; captains = "/analysis/captains-call"; turning = "/analysis/turning-points"; swingers = "/analysis/swingers"; home = "/"; upcoming = "/matches/upcoming"; pack = "/matches/upcoming/2026-12-22-india-v-sri-lanka-1st-t20i"; live = "/matches/live"; graphics = "/graphics"; prematch = "/matches/pre-match" }
-$heights = @{ match = 3600; matchtest = 2200; results = 2600; ipl = 6000; indiamen = 6000; competitions = 1400; storylines = 12000; wpl = 6500; bbl = 6500; captains = 4200; turning = 3600; swingers = 4200; home = 3000; upcoming = 1600; pack = 6500; live = 2200; graphics = 7000; prematch = 900 }
+$pages = @{ player = "/players/ba607b88"; players = "/players"; search = "/search?q=india"; match = "/matches/1535465"; matchtest = "/matches/1525661"; results = "/matches/results"; ipl = "/competitions/ipl"; indiamen = "/competitions/india-men"; storylines = "/analysis/storylines"; wpl = "/competitions/wpl"; bbl = "/competitions/bbl"; competitions = "/competitions"; captains = "/analysis/captains-call"; turning = "/analysis/turning-points"; swingers = "/analysis/swingers"; home = "/"; upcoming = "/matches/upcoming"; pack = "/matches/upcoming/2026-12-22-india-v-sri-lanka-1st-t20i"; live = "/matches/live"; graphics = "/graphics"; prematch = "/matches/pre-match" }
+$heights = @{ player = 4200; players = 1800; search = 2600; match = 3600; matchtest = 2200; results = 2600; ipl = 6000; indiamen = 6000; competitions = 1400; storylines = 12000; wpl = 6500; bbl = 6500; captains = 4200; turning = 3600; swingers = 4200; home = 3000; upcoming = 1600; pack = 6500; live = 2200; graphics = 7000; prematch = 900 }
 foreach ($name in $pages.Keys) {
   if ($Only.Count -and -not ($Only -contains $name)) { continue }
   foreach ($th in "light", "dark") {
     foreach ($w in 375, 768, 1440) {
       $h = $heights[$name]; if ($w -lt 1000) { $h = [int]($h * 1.6) }
-      $u = "$($pages[$name])?static&theme=$th"
+      $sep = if ($pages[$name].Contains("?")) { "&" } else { "?" }; $u = "$($pages[$name])$($sep)static&theme=$th"
       if ($w -lt 600) { $url = "$Base/_frame.html?w=$w&h=$h&u=" + [uri]::EscapeDataString($u); $win = "600,$h" } else { $url = "$Base$u"; $win = "$w,$h" }
       & $E --headless=new --disable-gpu --hide-scrollbars "--user-data-dir=$prof" --virtual-time-budget=6000 "--window-size=$win" "--screenshot=$out\$name-$w-$th.png" $url 2>$null | Out-Null
     }

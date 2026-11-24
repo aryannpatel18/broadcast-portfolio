@@ -163,13 +163,13 @@ export function cardNums(kind, n, third) {
     : [[n.wkts, `wickets (${n.m} M)`], [f2(n.econ), "economy"], third];
 }
 
-export function PlayerCard({ name, team, c, role, nums, verdict }) {
+export function PlayerCard({ name, team, c, role, nums, verdict, pid }) {
   const cls = verdict?.startsWith("clearly positive") ? "cov-clear" : verdict?.startsWith("clearly") ? "cov-gap" : "cov-unchecked";
   return (
     <div className="flex border border-rule bg-[color-mix(in_srgb,var(--studio)_92%,var(--ink))]">
       <Stripe c={c} w={5} />
       <div className="p-3 flex-1 min-w-0">
-        <div className="head text-[19px] leading-tight">{name}</div>
+        <div className="head text-[19px] leading-tight">{pid ? <Link className="hover:text-live" to={`/players/${pid}`}>{name}</Link> : name}</div>
         <div className="display text-[11px] text-steel mt-0.5 truncate">{team} · {role}</div>
         <div className="grid grid-cols-3 gap-2 mt-3">
           {nums.map(([v, l]) => <div key={l}><div className="num text-[18px] leading-none">{v}</div><div className="display text-[10px] text-steel mt-1">{l}</div></div>)}
@@ -184,7 +184,7 @@ export function KeyPlayers({ list, c }) {
   return (
     <div className="grid sm:grid-cols-2 gap-2">
       {list.map((p) => (
-        <PlayerCard key={p.name + p.kind} name={p.name} team={p.kind === "bat" ? "batter" : "bowler"} c={c} role={p.role}
+        <PlayerCard key={p.name + p.kind} pid={p.pid} name={p.name} team={p.kind === "bat" ? "batter" : "bowler"} c={c} role={p.role}
           nums={cardNums(p.kind, p.nums, p.basis === "swing" ? [sgn(p.adj), `swing ± ${f2(p.margin)}`] : ["–", `not ranked: by ${p.basis}`])}
           verdict={p.verdict} />))}
     </div>

@@ -3807,6 +3807,7 @@
  "keyPlayers": {
   "Delhi Capitals": [
    {
+    "pid": "d8f59089",
     "name": "Shafali Verma",
     "kind": "bat",
     "basis": "swing",
@@ -3823,6 +3824,7 @@
     "span": "2023-26"
    },
    {
+    "pid": "e60f81c9",
     "name": "Laura Wolvaardt",
     "kind": "bat",
     "basis": "swing",
@@ -3839,6 +3841,7 @@
     "span": "2023-26"
    },
    {
+    "pid": "63e3b6b3",
     "name": "Marizanne Kapp",
     "kind": "bowl",
     "basis": "swing",
@@ -3855,6 +3858,7 @@
     "span": "2023-26"
    },
    {
+    "pid": "8d1ade08",
     "name": "Minnu Mani",
     "kind": "bowl",
     "basis": "swing",
@@ -3873,6 +3877,7 @@
   ],
   "Gujarat Giants": [
    {
+    "pid": "52d1dbc8",
     "name": "Beth Mooney",
     "kind": "bat",
     "basis": "swing",
@@ -3889,6 +3894,7 @@
     "span": "2023-26"
    },
    {
+    "pid": "de69af96",
     "name": "Sophie Devine",
     "kind": "bat",
     "basis": "swing",
@@ -3905,6 +3911,7 @@
     "span": "2023-26"
    },
    {
+    "pid": "f0b4e47d",
     "name": "Georgia Wareham",
     "kind": "bowl",
     "basis": "swing",
@@ -3921,6 +3928,7 @@
     "span": "2023-26"
    },
    {
+    "pid": "0b69a844",
     "name": "Kim Garth",
     "kind": "bowl",
     "basis": "swing",
@@ -3939,6 +3947,7 @@
   ],
   "Mumbai Indians": [
    {
+    "pid": "f3a18a0c",
     "name": "Nat Sciver-Brunt",
     "kind": "bat",
     "basis": "swing",
@@ -3955,6 +3964,7 @@
     "span": "2023-26"
    },
    {
+    "pid": "53cd8da6",
     "name": "Harmanpreet Kaur",
     "kind": "bat",
     "basis": "swing",
@@ -3971,6 +3981,7 @@
     "span": "2023-26"
    },
    {
+    "pid": "108c4c09",
     "name": "Shabnim Ismail",
     "kind": "bowl",
     "basis": "swing",
@@ -3987,6 +3998,7 @@
     "span": "2023-26"
    },
    {
+    "pid": "7673c908",
     "name": "Amelia Kerr",
     "kind": "bowl",
     "basis": "swing",
@@ -4005,6 +4017,7 @@
   ],
   "Royal Challengers Bengaluru": [
    {
+    "pid": "721e0199",
     "name": "Richa Ghosh",
     "kind": "bat",
     "basis": "swing",
@@ -4021,6 +4034,7 @@
     "span": "2023-26"
    },
    {
+    "pid": "5d2eda89",
     "name": "Smriti Mandhana",
     "kind": "bat",
     "basis": "swing",
@@ -4037,6 +4051,7 @@
     "span": "2023-26"
    },
    {
+    "pid": "33946d69",
     "name": "Shreyanka Patil",
     "kind": "bowl",
     "basis": "swing",
@@ -4053,6 +4068,7 @@
     "span": "2023-26"
    },
    {
+    "pid": "0475a86b",
     "name": "Jess Jonassen",
     "kind": "bowl",
     "basis": "swing",
@@ -4071,6 +4087,7 @@
   ],
   "UP Warriorz": [
    {
+    "pid": "72166006",
     "name": "Grace Harris",
     "kind": "bat",
     "basis": "swing",
@@ -4087,6 +4104,7 @@
     "span": "2023-26"
    },
    {
+    "pid": "27e003ce",
     "name": "Meg Lanning",
     "kind": "bat",
     "basis": "swing",
@@ -4103,6 +4121,7 @@
     "span": "2023-26"
    },
    {
+    "pid": "cdb82f1c",
     "name": "Sophie Ecclestone",
     "kind": "bowl",
     "basis": "swing",
@@ -4119,6 +4138,7 @@
     "span": "2023-26"
    },
    {
+    "pid": "5463cb7a",
     "name": "Shikha Pandey",
     "kind": "bowl",
     "basis": "swing",

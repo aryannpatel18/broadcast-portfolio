@@ -95,7 +95,7 @@ function Players({ h, fmt }) {
       </SectionHead>
       <div className="flex flex-wrap gap-2 mt-4">{[["bat", "Batters"], ["bowl", "Bowlers"]].map(([k, l]) => <Btn key={k} on={tab === k} onClick={() => setTab(k)}>{l}</Btn>)}</div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mt-4">
-        {list.map((x) => <PlayerCard key={x.name} name={x.name} team={x.team} c={h.colours[x.team]} role={x.swing?.role || (tab === "bat" ? "batter" : "bowler")}
+        {list.map((x) => <PlayerCard key={x.name} pid={x.pid} name={x.name} team={x.team} c={h.colours[x.team]} role={x.swing?.role || (tab === "bat" ? "batter" : "bowler")}
           nums={cardNums(tab, x.nums, x.swing ? [sgn(x.swing.adj), `swing ± ${f2(x.swing.margin)}`] : [x.nums?.m ?? "–", "matches"])} verdict={x.swing?.verdict} />)}
       </div>
     </>

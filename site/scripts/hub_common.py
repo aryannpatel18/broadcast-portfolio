@@ -58,7 +58,7 @@ def key_players(squads, squad_of, roles, st, names, span):
                            for p in rest.index[: 2 - len(chosen)]]
             used |= {c["pid"] for c in chosen}
             for c in chosen:
-                picks.append({"name": names.get(c["pid"], c["pid"]), "kind": role, **{k: v for k, v in c.items() if k != "pid"},
+                picks.append({"pid": c["pid"], "name": names.get(c["pid"], c["pid"]), "kind": role, **{k: v for k, v in c.items() if k != "pid"},
                               "nums": nums(st, c["pid"], role), "span": span})
         out[team] = picks
     return out

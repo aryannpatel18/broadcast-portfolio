@@ -3757,6 +3757,7 @@
  "keyPlayers": {
   "Adelaide Strikers": [
    {
+    "pid": "a90e53ec",
     "name": "Matt Short",
     "kind": "bat",
     "basis": "swing",
@@ -3773,6 +3774,7 @@
     "span": "2023/24-2025/26"
    },
    {
+    "pid": "0ebb3444",
     "name": "L Scott",
     "kind": "bat",
     "basis": "swing",
@@ -3789,6 +3791,7 @@
     "span": "2023/24-2025/26"
    },
    {
+    "pid": "616a8149",
     "name": "Lloyd Pope",
     "kind": "bowl",
     "basis": "swing",
@@ -3805,6 +3808,7 @@
     "span": "2023/24-2025/26"
    },
    {
+    "pid": "38c276e1",
     "name": "N McAndrew",
     "kind": "bowl",
     "basis": "swing",
@@ -3823,6 +3827,7 @@
   ],
   "Brisbane Heat": [
    {
+    "pid": "f32012f4",
     "name": "Max Bryant",
     "kind": "bat",
     "basis": "swing",
@@ -3839,6 +3844,7 @@
     "span": "2023/24-2025/26"
    },
    {
+    "pid": "218d4d78",
     "name": "Matt Renshaw",
     "kind": "bat",
     "basis": "swing",
@@ -3855,6 +3861,7 @@
     "span": "2023/24-2025/26"
    },
    {
+    "pid": "83c3e8e3",
     "name": "Spencer Johnson",
     "kind": "bowl",
     "basis": "swing",
@@ -3871,6 +3878,7 @@
     "span": "2023/24-2025/26"
    },
    {
+    "pid": "7b953689",
     "name": "Matthew Kuhnemann",
     "kind": "bowl",
     "basis": "swing",
@@ -3889,6 +3897,7 @@
   ],
   "Hobart Hurricanes": [
    {
+    "pid": "f2c936d7",
     "name": "Mitchell Owen",
     "kind": "bat",
     "basis": "swing",
@@ -3905,6 +3914,7 @@
     "span": "2023/24-2025/26"
    },
    {
+    "pid": "f1f99156",
     "name": "Tim David",
     "kind": "bat",
     "basis": "swing",
@@ -3921,6 +3931,7 @@
     "span": "2023/24-2025/26"
    },
    {
+    "pid": "9eb1455b",
     "name": "Nathan Ellis",
     "kind": "bowl",
     "basis": "swing",
@@ -3937,6 +3948,7 @@
     "span": "2023/24-2025/26"
    },
    {
+    "pid": "14f96089",
     "name": "Adam Zampa",
     "kind": "bowl",
     "basis": "swing",
@@ -3955,6 +3967,7 @@
   ],
   "Melbourne Renegades": [
    {
+    "pid": "647e7d44",
     "name": "Josh Brown",
     "kind": "bat",
     "basis": "swing",
@@ -3971,6 +3984,7 @@
     "span": "2023/24-2025/26"
    },
    {
+    "pid": "9b6e1b3f",
     "name": "Jake Fraser-McGurk",
     "kind": "bat",
     "basis": "swing",
@@ -3987,6 +4001,7 @@
     "span": "2023/24-2025/26"
    },
    {
+    "pid": "4933f499",
     "name": "Jason Behrendorff",
     "kind": "bowl",
     "basis": "swing",
@@ -4003,6 +4018,7 @@
     "span": "2023/24-2025/26"
    },
    {
+    "pid": "1b04e02b",
     "name": "Tom Rogers",
     "kind": "bowl",
     "basis": "swing",
@@ -4021,6 +4037,7 @@
   ],
   "Melbourne Stars": [
    {
+    "pid": "bf74b130",
     "name": "Finn Allen",
     "kind": "bat",
     "basis": "swing",
@@ -4037,6 +4054,7 @@
     "span": "2023/24-2025/26"
    },
    {
+    "pid": "b681e71e",
     "name": "Glenn Maxwell",
     "kind": "bat",
     "basis": "swing",
@@ -4053,6 +4071,7 @@
     "span": "2023/24-2025/26"
    },
    {
+    "pid": "bd93fea4",
     "name": "Peter Siddle",
     "kind": "bowl",
     "basis": "swing",
@@ -4069,6 +4088,7 @@
     "span": "2023/24-2025/26"
    },
    {
+    "pid": "ac2e7ec0",
     "name": "Todd Murphy",
     "kind": "bowl",
     "basis": "swing",
@@ -4087,6 +4107,7 @@
   ],
   "Perth Scorchers": [
    {
+    "pid": "d405c0d5",
     "name": "AM Hardie",
     "kind": "bat",
     "basis": "swing",
@@ -4103,6 +4124,7 @@
     "span": "2023/24-2025/26"
    },
    {
+    "pid": "ff1e12a0",
     "name": "AJ Turner",
     "kind": "bat",
     "basis": "swing",
@@ -4119,6 +4141,7 @@
     "span": "2023/24-2025/26"
    },
    {
+    "pid": "1ee08e9a",
     "name": "Jhye Richardson",
     "kind": "bowl",
     "basis": "swing",
@@ -4135,6 +4158,7 @@
     "span": "2023/24-2025/26"
    },
    {
+    "pid": "b08e58e2",
     "name": "LR Morris",
     "kind": "bowl",
     "basis": "swing",
@@ -4153,6 +4177,7 @@
   ],
   "Sydney Sixers": [
    {
+    "pid": "4663bd23",
     "name": "Tim Seifert",
     "kind": "bat",
     "basis": "swing",
@@ -4169,6 +4194,7 @@
     "span": "2023/24-2025/26"
    },
    {
+    "pid": "39086549",
     "name": "JR Philippe",
     "kind": "bat",
     "basis": "swing",
@@ -4185,6 +4211,7 @@
     "span": "2023/24-2025/26"
    },
    {
+    "pid": "f787e0eb",
     "name": "Jack Edwards",
     "kind": "bowl",
     "basis": "swing",
@@ -4201,6 +4228,7 @@
     "span": "2023/24-2025/26"
    },
    {
+    "pid": "e1b9f3a9",
     "name": "Ben Dwarshuis",
     "kind": "bowl",
     "basis": "swing",
@@ -4219,6 +4247,7 @@
   ],
   "Sydney Thunder": [
    {
+    "pid": "dcce6f09",
     "name": "David Warner",
     "kind": "bat",
     "basis": "swing",
@@ -4235,6 +4264,7 @@
     "span": "2023/24-2025/26"
    },
    {
+    "pid": "c16d4035",
     "name": "Sam Billings",
     "kind": "bat",
     "basis": "swing",
@@ -4251,6 +4281,7 @@
     "span": "2023/24-2025/26"
    },
    {
+    "pid": "52c952d9",
     "name": "Tanveer Sangha",
     "kind": "bowl",
     "basis": "swing",
@@ -4267,6 +4298,7 @@
     "span": "2023/24-2025/26"
    },
    {
+    "pid": "19b9f399",
     "name": "CJ Green",
     "kind": "bowl",
     "basis": "swing",

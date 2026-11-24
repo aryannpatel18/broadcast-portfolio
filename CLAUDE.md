@@ -114,6 +114,11 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   hashes; bump VERSION to rewrite all). Scope: 2025 on, all our leagues, internationals with a full member (12 ICC full
   members in FULL). Win chance / turning point / swingers only for IPL, WPL, full-member T20Is. Ground-record facts need 5+
   earlier matches at the ground. Pages: `/matches/results` (filters comp/season/team, 40 a page), `/matches/:id` (Match.jsx).
+- **Stage 4 (players + search):** `scripts/export_players.py` -> `public/data/players/<id>.json` (1,863: batted/bowled since 2023
+  for a full-member team or in our leagues) + `public/data/search.json` (players, teams, matches, competitions). Rows per
+  competition, "since <season>", coverage tag; official totals from career_totals.csv beside them; matchups per format family
+  (T20 = T20Is + leagues labelled, Hundred out; ODI; Test), 30+ balls. UI: `/players` + `/search` (Search.jsx), `/players/:id`
+  (Player.jsx), `SearchBox` in the nav ("/" focuses) and mobile menu (`lib/search.js`, index loaded on first use).
 - **PACKS AUTO-PUBLISH (Aryan, 24 Nov 2026):** `make_packs.py auto_checks()`: official + source URL + teams known + ground in
   grounds.csv + no CHECK note + coverage tag on every fact + no exact count on a gap + milestones from career_totals.csv.
   Pass -> published, badge "auto-checked"; `verified` = yes -> "verified"; `hold` = yes in published_packs.csv keeps it back.

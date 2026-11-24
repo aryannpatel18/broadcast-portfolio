@@ -106,7 +106,7 @@ def player_cards(st, pids_team, kind, n=8, roles=None):
             if len(x):
                 x = x.iloc[0]
                 sw = {"adj": r2(x.adj), "margin": r2(x.adj_margin), "verdict": x.adj_verdict, "role": x.main_role}
-        out.append({"name": NAMES.get(pid, pid), "team": pids_team[pid], "kind": kind, "nums": nm, "swing": sw})
+        out.append({"pid": pid, "name": NAMES.get(pid, pid), "team": pids_team[pid], "kind": kind, "nums": nm, "swing": sw})
     return out
 
 

@@ -84,6 +84,6 @@ def apply_file(path):
         d["fixture"]["venue_full"] = d["fixture"].get("venue")
     d = apply(d)
     d["_display"] = True
-    compact = path.parent.name in ("captains", "matches", "hubs")  # per-page files loaded on demand: keep them small
+    compact = path.parent.name in ("captains", "matches", "hubs", "players")  # per-page files loaded on demand: keep them small
     path.write_text(json.dumps(d, ensure_ascii=False, **({"separators": (",", ":")} if compact else {"indent": 1})), encoding="utf-8")
     return True
