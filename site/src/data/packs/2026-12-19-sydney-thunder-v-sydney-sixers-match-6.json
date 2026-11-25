@@ -397,7 +397,7 @@
  "matchups": [
   {
    "batter": "MC Henriques",
-   "bowler": "CJ Green",
+   "bowler": "Chris Green",
    "team": "Sydney Sixers",
    "balls": 64,
    "runs": 92,
@@ -405,7 +405,7 @@
    "sr": 143.75
   },
   {
-   "batter": "JR Philippe",
+   "batter": "Josh Philippe",
    "bowler": "Daniel Sams",
    "team": "Perth Scorchers",
    "balls": 62,
@@ -415,7 +415,7 @@
   },
   {
    "batter": "DP Hughes",
-   "bowler": "CJ Green",
+   "bowler": "Chris Green",
    "team": "Sydney Sixers",
    "balls": 53,
    "runs": 57,
@@ -432,8 +432,8 @@
    "sr": 107.69
   },
   {
-   "batter": "JR Philippe",
-   "bowler": "N McAndrew",
+   "batter": "Josh Philippe",
+   "bowler": "Nathan McAndrew",
    "team": "Sydney Sixers",
    "balls": 43,
    "runs": 58,
@@ -450,7 +450,7 @@
    "sr": 150.0
   },
   {
-   "batter": "JR Philippe",
+   "batter": "Josh Philippe",
    "bowler": "Tanveer Sangha",
    "team": "Sydney Sixers",
    "balls": 40,
@@ -468,8 +468,8 @@
    "sr": 84.21
   },
   {
-   "batter": "JR Philippe",
-   "bowler": "CJ Green",
+   "batter": "Josh Philippe",
+   "bowler": "Chris Green",
    "team": "Sydney Sixers",
    "balls": 37,
    "runs": 56,
@@ -507,7 +507,7 @@
     }
    },
    {
-    "player": "CJ Green",
+    "player": "Chris Green",
     "official": null,
     "data_since": "2015",
     "matches": 118,
@@ -579,7 +579,7 @@
     }
    },
    {
-    "player": "N McAndrew",
+    "player": "Nathan McAndrew",
     "official": null,
     "data_since": "2016",
     "matches": 74,
@@ -815,7 +815,7 @@
     }
    },
    {
-    "player": "JR Philippe",
+    "player": "Josh Philippe",
     "official": null,
     "data_since": "2017",
     "matches": 110,
@@ -869,7 +869,7 @@
     }
    },
    {
-    "player": "Steven Smith",
+    "player": "Steve Smith",
     "official": null,
     "data_since": "2011",
     "matches": 38,
@@ -1007,7 +1007,7 @@
    {
     "id": "5482708fdb09",
     "kind": "six drought",
-    "text": "CJ Green has bowled 69 balls in a row without conceding a six in the BBL (data since 2011).",
+    "text": "Chris Green has bowled 69 balls in a row without conceding a six in the BBL (data since 2011).",
     "sample": "2235 balls bowled",
     "score": 1.4,
     "scope": "in Cricsheet data",
@@ -1031,7 +1031,7 @@
    {
     "id": "9c12ff1b068e",
     "kind": "fixture record",
-    "text": "The highest individual score in Sydney Thunder v Sydney Sixers matches in the BBL (data since 2011) is 125 off 66 by Steven Smith (2023).",
+    "text": "The highest individual score in Sydney Thunder v Sydney Sixers matches in the BBL (data since 2011) is 125 off 66 by Steve Smith (2023).",
     "sample": "29 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
@@ -1047,5 +1047,6 @@
  "checks": [],
  "held": false,
  "badge": "auto-checked",
- "_display": true
+ "_display": true,
+ "_known": "e27ad537de"
 }

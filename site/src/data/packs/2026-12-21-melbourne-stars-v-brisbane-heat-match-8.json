@@ -419,7 +419,7 @@
    "sr": 95.12
   },
   {
-   "batter": "JJ Peirson",
+   "batter": "Jimmy Peirson",
    "bowler": "Peter Siddle",
    "team": "Brisbane Heat",
    "balls": 30,
@@ -539,7 +539,7 @@
     }
    },
    {
-    "player": "MJ Swepson",
+    "player": "Mitch Swepson",
     "official": null,
     "data_since": "2016",
     "matches": 95,
@@ -721,7 +721,7 @@
     }
    },
    {
-    "player": "JJ Peirson",
+    "player": "Jimmy Peirson",
     "official": null,
     "data_since": "2014",
     "matches": 112,
@@ -887,5 +887,6 @@
  "checks": [],
  "held": false,
  "badge": "auto-checked",
- "_display": true
+ "_display": true,
+ "_known": "e27ad537de"
 }

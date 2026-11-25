@@ -709,7 +709,7 @@
     }
    },
    {
-    "player": "Nadine de Klerk",
+    "player": "Nadine De Klerk",
     "official": null,
     "data_since": "2024",
     "matches": 10,
@@ -881,5 +881,6 @@
  "checks": [],
  "held": false,
  "badge": "auto-checked",
- "_display": true
+ "_display": true,
+ "_known": "e27ad537de"
 }

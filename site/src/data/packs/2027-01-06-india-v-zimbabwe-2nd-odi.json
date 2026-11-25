@@ -490,7 +490,7 @@
     }
    },
    {
-    "player": "Kuldeep Singh Yadav",
+    "player": "Kuldeep Yadav",
     "official": {
      "format": "ODI",
      "as_of": "2026-11-13",
@@ -1135,5 +1135,6 @@
  "checks": [],
  "held": false,
  "badge": "auto-checked",
- "_display": true
+ "_display": true,
+ "_known": "e27ad537de"
 }

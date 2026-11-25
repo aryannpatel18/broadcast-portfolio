@@ -325,7 +325,7 @@
  },
  "matchups": [
   {
-   "batter": "Steven Smith",
+   "batter": "Steve Smith",
    "bowler": "Ravindra Jadeja",
    "team": "Australia",
    "balls": 806,
@@ -397,7 +397,7 @@
    "sr": 48.53
   },
   {
-   "batter": "Steven Smith",
+   "batter": "Steve Smith",
    "bowler": "Mohammed Siraj",
    "team": "Australia",
    "balls": 310,
@@ -451,7 +451,7 @@
    "sr": 74.25
   },
   {
-   "batter": "Yashasvi Bhupendra Jaiswal",
+   "batter": "Yashasvi Jaiswal",
    "bowler": "Mitchell Starc",
    "team": "India",
    "balls": 203,
@@ -608,7 +608,7 @@
     }
    },
    {
-    "player": "Yashasvi Bhupendra Jaiswal",
+    "player": "Yashasvi Jaiswal",
     "official": {
      "format": "Test",
      "as_of": "2026-03-30",
@@ -637,7 +637,7 @@
     }
    },
    {
-    "player": "Kuldeep Singh Yadav",
+    "player": "Kuldeep Yadav",
     "official": {
      "format": "Test",
      "as_of": "2026-11-13",
@@ -695,7 +695,7 @@
     }
    },
    {
-    "player": "Dhruv Chand Jurel",
+    "player": "Dhruv Jurel",
     "official": {
      "format": "Test",
      "as_of": "2025-12-24",
@@ -860,7 +860,7 @@
     }
    },
    {
-    "player": "Steven Smith",
+    "player": "Steve Smith",
     "official": {
      "format": "Test",
      "as_of": "2026-10-22",
@@ -1352,5 +1352,6 @@
  "checks": [],
  "held": false,
  "badge": "auto-checked",
- "_display": true
+ "_display": true,
+ "_known": "e27ad537de"
 }

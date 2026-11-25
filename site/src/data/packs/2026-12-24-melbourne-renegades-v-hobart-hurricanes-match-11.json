@@ -802,7 +802,7 @@
     }
    },
    {
-    "player": "Mitchell Owen",
+    "player": "Mitch Owen",
     "official": null,
     "data_since": "2021",
     "matches": 34,
@@ -944,5 +944,6 @@
  "checks": [],
  "held": false,
  "badge": "auto-checked",
- "_display": true
+ "_display": true,
+ "_known": "e27ad537de"
 }

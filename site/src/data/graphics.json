@@ -442,7 +442,10 @@
       "result": "India won by 10 wickets",
       "supplement": false
      }
-    ]
+    ],
+    "last_turning": {
+     "none": "Turning points are worked out for T20 matches only."
+    }
    },
    "teams": [
     "India",
@@ -1063,5 +1066,6 @@
    "caption": "Graphic from tagged video: coming."
   }
  ],
- "_display": true
+ "_display": true,
+ "_known": "e27ad537de"
 }

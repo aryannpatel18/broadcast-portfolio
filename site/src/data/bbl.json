@@ -716,7 +716,7 @@
    "n": 49,
    "squad": [
     {
-     "name": "Mitchell Owen",
+     "name": "Mitch Owen",
      "teamThen": "Hobart Hurricanes",
      "bbl16": "Hobart Hurricanes",
      "role": "opener",
@@ -1178,7 +1178,7 @@
      }
     },
     {
-     "name": "AJ Turner",
+     "name": "Ashton Turner",
      "teamThen": "Perth Scorchers",
      "bbl16": "Perth Scorchers",
      "role": "middle order",
@@ -1194,7 +1194,7 @@
      }
     },
     {
-     "name": "AM Hardie",
+     "name": "Aaron Hardie",
      "teamThen": "Perth Scorchers",
      "bbl16": "Perth Scorchers",
      "role": "middle order",
@@ -2931,7 +2931,7 @@
    },
    {
     "pid": "3d8feaf8",
-    "name": "Mitchell Marsh",
+    "name": "Mitch Marsh",
     "team": "Perth Scorchers",
     "how": "name",
     "matches": 3,
@@ -3985,7 +3985,7 @@
    },
    {
     "pid": "38c276e1",
-    "name": "N McAndrew",
+    "name": "Nathan McAndrew",
     "kind": "bowl",
     "basis": "swing",
     "adj": -0.8,
@@ -4074,7 +4074,7 @@
   "Hobart Hurricanes": [
    {
     "pid": "f2c936d7",
-    "name": "Mitchell Owen",
+    "name": "Mitch Owen",
     "kind": "bat",
     "basis": "swing",
     "adj": 1.51,
@@ -4284,7 +4284,7 @@
   "Perth Scorchers": [
    {
     "pid": "d405c0d5",
-    "name": "AM Hardie",
+    "name": "Aaron Hardie",
     "kind": "bat",
     "basis": "swing",
     "adj": 0.67,
@@ -4301,7 +4301,7 @@
    },
    {
     "pid": "ff1e12a0",
-    "name": "AJ Turner",
+    "name": "Ashton Turner",
     "kind": "bat",
     "basis": "swing",
     "adj": 0.15,
@@ -4371,7 +4371,7 @@
    },
    {
     "pid": "39086549",
-    "name": "JR Philippe",
+    "name": "Josh Philippe",
     "kind": "bat",
     "basis": "swing",
     "adj": -0.3,
@@ -4475,7 +4475,7 @@
    },
    {
     "pid": "19b9f399",
-    "name": "CJ Green",
+    "name": "Chris Green",
     "kind": "bowl",
     "basis": "swing",
     "adj": -0.1,
@@ -4701,5 +4701,6 @@
   "The Gabba, Brisbane",
   "York Park, Launceston, Launceston"
  ],
- "_display": true
+ "_display": true,
+ "_known": "e27ad537de"
 }

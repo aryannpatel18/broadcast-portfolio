@@ -6,7 +6,7 @@ export function loadIndex() {
     const norm = (s) => (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
     const add = (x, text) => ({ ...x, _w: norm(text).split(/[^a-z0-9|]+/).filter(Boolean) });
     return {
-      players: d.players.map((x) => add(x, `${x.n} ${x.s} ${x.tm.join(" ")}`)),
+      players: d.players.map((x) => add(x, `${x.n} ${x.s} ${x.f || ""} ${x.tm.join(" ")}`)),
       teams: d.teams.map((x) => add(x, x.n)),
       matches: d.matches.map((x) => add(x, `${x.n} ${x.c} ${x.d.slice(0, 4)}`)),
       comps: d.comps.map((x) => add(x, `${x.n} ${x.k2} ${x.k}`)),

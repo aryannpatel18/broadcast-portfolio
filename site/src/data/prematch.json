@@ -109,7 +109,7 @@
    "id": "matchups",
    "title": "Key matchups",
    "what": "Batter v bowler across the two squads: balls, runs, dismissals, strike rate.",
-   "example": "Ravindra Jadeja has dismissed Steven Smith 8 times in 806 balls; Steven Smith has scored 322 off him.",
+   "example": "Ravindra Jadeja has dismissed Steve Smith 8 times in 806 balls; Steve Smith has scored 322 off him.",
    "note": "Strike rate 39.95. All Tests in the data; balls faced exclude wides; dismissals credited to the bowler."
   },
   {
@@ -169,5 +169,6 @@
   ],
   "note": "Built before the match with no hindsight (only the two XIs taken from the match). The original milestone lines were withdrawn on 20 Nov 2026: they used Cricsheet career counts."
  },
- "_display": true
+ "_display": true,
+ "_known": "e27ad537de"
 }

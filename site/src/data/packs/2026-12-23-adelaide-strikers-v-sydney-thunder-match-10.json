@@ -405,7 +405,7 @@
   },
   {
    "batter": "CA Lynn",
-   "bowler": "CJ Green",
+   "bowler": "Chris Green",
    "team": "Brisbane Heat",
    "balls": 39,
    "runs": 64,
@@ -423,7 +423,7 @@
   },
   {
    "batter": "Matt Short",
-   "bowler": "CJ Green",
+   "bowler": "Chris Green",
    "team": "Melbourne Renegades",
    "balls": 38,
    "runs": 41,
@@ -441,7 +441,7 @@
   },
   {
    "batter": "Alex Carey",
-   "bowler": "CJ Green",
+   "bowler": "Chris Green",
    "team": "Adelaide Strikers",
    "balls": 31,
    "runs": 36,
@@ -706,7 +706,7 @@
     }
    },
    {
-    "player": "CJ Green",
+    "player": "Chris Green",
     "official": null,
     "data_since": "2015",
     "matches": 118,
@@ -778,7 +778,7 @@
     }
    },
    {
-    "player": "N McAndrew",
+    "player": "Nathan McAndrew",
     "official": null,
     "data_since": "2016",
     "matches": 74,
@@ -982,7 +982,7 @@
    {
     "id": "57d7e9278c40",
     "kind": "player at venue",
-    "text": "N McAndrew averages 50.00 at Adelaide Oval (5 innings), against 13.50 in all matches in the data since 2018 (43 innings).",
+    "text": "Nathan McAndrew averages 50.00 at Adelaide Oval (5 innings), against 13.50 in all matches in the data since 2018 (43 innings).",
     "sample": "5 innings here",
     "score": 2.5,
     "scope": "in Cricsheet data",
@@ -1006,7 +1006,7 @@
    {
     "id": "f15829ecd55a",
     "kind": "six drought",
-    "text": "CJ Green has bowled 69 balls in a row without conceding a six in the BBL (data since 2011).",
+    "text": "Chris Green has bowled 69 balls in a row without conceding a six in the BBL (data since 2011).",
     "sample": "2235 balls bowled",
     "score": 1.4,
     "scope": "in Cricsheet data",
@@ -1046,5 +1046,6 @@
  "checks": [],
  "held": false,
  "badge": "auto-checked",
- "_display": true
+ "_display": true,
+ "_known": "e27ad537de"
 }

@@ -253,7 +253,7 @@ def build(f):
                "footer": {"sample": "official career totals + later matches in the data", "coverage": "official totals · to verify"}} if ms else None
         facts = []
         if p:
-            keys = {name(r) for r in st.itertuples()} | {r.scorecard for r in st.itertuples()}
+            keys = {name(r) for r in st.itertuples()} | {r.scorecard for r in st.itertuples()}      # packs may still hold scorecard names here
             facts = [x for x in p["facts"]["top"] if any(q in x["text"] for q in keys)]
         mf = [g["fact"] for g in mus if not g["flag"]]
         legs.append({"comp": comp, "label": f.title if league else f"{fmt}s", "format": fmt, "nextDate": nf.date, "team1": nf.team1, "team2": nf.team2,
@@ -275,7 +275,7 @@ def build(f):
         leg.pop("facts")
         for g in leg["matchups"]:
             g.pop("_n"), g.pop("_p")
-    return {"key": key, "title": f.title, "kind": f.kind, "priority": int(f.priority), "gender": nf.gender, "comp": nf.competition, "start": whole.date.min(),
+    return {"key": key, "fixtureSeries": f.fixture_series, "title": f.title, "kind": f.kind, "priority": int(f.priority), "gender": nf.gender, "comp": nf.competition, "start": whole.date.min(),
             "end": max((e or d) for d, e in zip(whole.date, whole.end_date)), "matches": int(len(left)), "confirmed": int(len(ahead)), "played": int(len(whole) - len(left)),
             "next": {"date": nf.date, "team1": nf.team1, "team2": nf.team2, "match": nf.match_no, "venue": short_ground(nf.venue), "slug": nf.slug,
                      "hasPack": bool((pack(nf.slug) or {}).get("published")), "competition": nf.competition},

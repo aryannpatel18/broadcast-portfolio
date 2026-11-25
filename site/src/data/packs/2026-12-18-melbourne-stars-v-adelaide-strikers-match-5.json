@@ -423,7 +423,7 @@
   },
   {
    "batter": "Matt Short",
-   "bowler": "MJ Swepson",
+   "bowler": "Mitch Swepson",
    "team": "Melbourne Renegades",
    "balls": 40,
    "runs": 54,
@@ -533,7 +533,7 @@
     }
    },
    {
-    "player": "MJ Swepson",
+    "player": "Mitch Swepson",
     "official": null,
     "data_since": "2016",
     "matches": 95,
@@ -917,5 +917,6 @@
  "checks": [],
  "held": false,
  "badge": "auto-checked",
- "_display": true
+ "_display": true,
+ "_known": "e27ad537de"
 }

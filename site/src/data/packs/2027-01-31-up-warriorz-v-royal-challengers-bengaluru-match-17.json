@@ -110,12 +110,12 @@
    "matchNo": 18,
    "venue": "Kotambi Stadium, Vadodara",
    "result": "Royal Challengers Bengaluru won by 8 wickets",
-   "headline": "Simran Shaikh v Nadine de Klerk",
+   "headline": "Simran Shaikh v Nadine De Klerk",
    "event": false,
    "innings": 1,
    "ball": "19.5",
    "batter": "Simran Shaikh",
-   "bowler": "Nadine de Klerk",
+   "bowler": "Nadine De Klerk",
    "battingTeam": "UP Warriorz",
    "bowlingTeam": "Royal Challengers Bengaluru",
    "what": "Simran Shaikh out, caught",
@@ -712,7 +712,7 @@
     }
    },
    {
-    "player": "Nadine de Klerk",
+    "player": "Nadine De Klerk",
     "official": null,
     "data_since": "2024",
     "matches": 10,
@@ -872,5 +872,6 @@
  "checks": [],
  "held": false,
  "badge": "auto-checked",
- "_display": true
+ "_display": true,
+ "_known": "e27ad537de"
 }

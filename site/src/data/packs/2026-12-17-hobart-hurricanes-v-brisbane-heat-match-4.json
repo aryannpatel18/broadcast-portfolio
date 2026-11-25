@@ -551,7 +551,7 @@
     }
    },
    {
-    "player": "Mitchell Owen",
+    "player": "Mitch Owen",
     "official": null,
     "data_since": "2021",
     "matches": 34,
@@ -715,7 +715,7 @@
     }
    },
    {
-    "player": "JJ Peirson",
+    "player": "Jimmy Peirson",
     "official": null,
     "data_since": "2014",
     "matches": 112,
@@ -881,5 +881,6 @@
  "checks": [],
  "held": false,
  "badge": "auto-checked",
- "_display": true
+ "_display": true,
+ "_known": "e27ad537de"
 }

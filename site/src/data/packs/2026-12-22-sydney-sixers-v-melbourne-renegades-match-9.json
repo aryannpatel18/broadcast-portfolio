@@ -404,7 +404,7 @@
    "sr": 129.63
   },
   {
-   "batter": "JR Philippe",
+   "batter": "Josh Philippe",
    "bowler": "Adam Zampa",
    "team": "Sydney Sixers",
    "balls": 42,
@@ -431,7 +431,7 @@
    "sr": 111.11
   },
   {
-   "batter": "JR Philippe",
+   "batter": "Josh Philippe",
    "bowler": "Will Sutherland",
    "team": "Sydney Sixers",
    "balls": 33,
@@ -440,7 +440,7 @@
    "sr": 154.55
   },
   {
-   "batter": "Steven Smith",
+   "batter": "Steve Smith",
    "bowler": "GS Sandhu",
    "team": "Sydney Sixers",
    "balls": 31,
@@ -524,7 +524,7 @@
     }
    },
    {
-    "player": "JR Philippe",
+    "player": "Josh Philippe",
     "official": null,
     "data_since": "2017",
     "matches": 110,
@@ -578,7 +578,7 @@
     }
    },
    {
-    "player": "Steven Smith",
+    "player": "Steve Smith",
     "official": null,
     "data_since": "2011",
     "matches": 38,
@@ -998,5 +998,6 @@
  "checks": [],
  "held": false,
  "badge": "auto-checked",
- "_display": true
+ "_display": true,
+ "_known": "e27ad537de"
 }

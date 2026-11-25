@@ -65,7 +65,7 @@ for s in S:
         s["onair"] = f"{m['player']} needs {cur['needs']} {unit} for {m['what']}. He could get there in the Sri Lanka series."
         s["numbers"] = f"{cur['now']:,} now (as of {cur['as_of']}, official total{' + later matches in the data' if 'later' in cur['basis'] else ''})"
     if s["key"] in ("jadeja_cummins", "smith_jadeja", "siraj_mendis"):
-        bowl, bat = {"jadeja_cummins": ("Ravindra Jadeja", "Pat Cummins"), "smith_jadeja": ("Ravindra Jadeja", "Steven Smith"),
+        bowl, bat = {"jadeja_cummins": ("Ravindra Jadeja", "Pat Cummins"), "smith_jadeja": ("Ravindra Jadeja", "Steve Smith"),
                      "siraj_mendis": ("Mohammed Siraj", "Kusal Mendis")}[s["key"]]
         x = s["duel"]
         s["g"] = {"bowler": bowl, "batter": bat, "lines": {x["format"]: {"balls": x["balls"], "runs": x["runs"], "outs": x["outs"],

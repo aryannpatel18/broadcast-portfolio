@@ -1,6 +1,7 @@
 """
 Display layer: run on generated JSON just before it reaches the site.
-- Player scorecard names -> full display names (data/player_names.csv; scorecard name stays when no row exists).
+- Player scorecard names -> known-as names (data/player_names.csv known_as, else full_name; scorecard name stays when no row exists).
+- Files displayed before a known_as was added are upgraded by name only (known()); the key "formal" keeps the formal name.
 - Ground names (full or any Cricsheet spelling) -> short display name (data/grounds.csv: short_name).
 Keys that hold the full ground name or a source are left alone, so the full name can be shown in small print.
 Every file gets "_display": true and is never processed twice.
@@ -13,16 +14,17 @@ import pandas as pd
 from packs.data import DATA
 
 SKIP_KEYS = {"names", "venue_full", "venueFull", "source_url", "source", "url", "slug", "id", "player_id", "matchId", "match_id",
-             "full_name", "coverage_note"}
+             "full_name", "formal", "scorecard", "coverage_note"}
 
 
 @lru_cache(None)
 def _maps():
     n = pd.read_csv(DATA / "player_names.csv").dropna(subset=["player", "full_name"])
+    n["show"] = n.known_as.fillna(n.full_name)
     # A scorecard name used by two or more registry players is left as it is: text can't tell them apart.
     reg = pd.read_parquet(DATA / "processed" / "players.parquet")
     shared = set(reg.name[reg.name.duplicated(keep=False)])
-    names = {p: f for p, f in zip(n.player, n.full_name) if p != f and p not in shared}
+    names = {p: f for p, f in zip(n.player, n.show) if p != f and p not in shared}
     g = pd.read_csv(DATA / "grounds.csv").fillna("")
     grounds = {}
     for r in g.itertuples():
@@ -41,6 +43,38 @@ def _pattern(keys):
 def _patterns():
     names, grounds = _maps()
     return (_pattern(grounds), grounds), (_pattern(names), names)
+
+
+@lru_cache(None)
+def _known():
+    """Formal or scorecard name -> known-as, safe to run again on displayed text (a key inside its own value is left out)."""
+    n = pd.read_csv(DATA / "player_names.csv").dropna(subset=["player", "full_name"])
+    reg = set(pd.read_parquet(DATA / "processed" / "players.parquet").name)
+    m = dict(_maps()[0])
+    for f, k in zip(n.full_name, n.known_as):
+        if isinstance(k, str) and k != f and f not in reg:      # a formal name that is also someone's scorecard name is left alone
+            m[f] = k
+    return {a: b for a, b in m.items() if not re.search(r"(?<!\w)" + re.escape(a) + r"(?!\w)", b)}
+
+
+@lru_cache(None)
+def stamp():
+    import hashlib
+    return hashlib.md5(repr(sorted(_known().items())).encode()).hexdigest()[:10]
+
+
+@lru_cache(None)
+def _known_pattern():
+    return _pattern(_known())
+
+
+def known(obj):
+    """Names only (never grounds), for files that were already displayed."""
+    if isinstance(obj, dict):
+        return {k: v if k in SKIP_KEYS or (isinstance(k, str) and "url" in k.lower()) else known(v) for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [known(v) for v in obj]
+    return _known_pattern().sub(lambda m: _known()[m.group(1)], obj) if isinstance(obj, str) else obj
 
 
 def text(s):
@@ -63,7 +97,7 @@ def short_ground(ground):
 def apply(obj, key=None):
     if isinstance(obj, dict):
         if obj.get("_display"):
-            return obj
+            return obj if obj.get("_known") == stamp() else {**known(obj), "_known": stamp()}
         out = {}
         for k, v in obj.items():
             out[k] = v if k in SKIP_KEYS or (isinstance(k, str) and "url" in k.lower()) else apply(v, k)
@@ -78,12 +112,12 @@ def apply(obj, key=None):
 def apply_file(path):
     import json
     d = json.loads(path.read_text(encoding="utf-8"))
-    if not isinstance(d, dict) or d.get("_display"):
+    if not isinstance(d, dict) or (d.get("_display") and d.get("_known") == stamp()):
         return False
-    if isinstance(d, dict) and isinstance(d.get("fixture"), dict):
+    if not d.get("_display") and isinstance(d.get("fixture"), dict):
         d["fixture"]["venue_full"] = d["fixture"].get("venue")
     d = apply(d)
-    d["_display"] = True
+    d["_display"], d["_known"] = True, stamp()
     compact = path.parent.name in ("captains", "matches", "hubs", "players")  # per-page files loaded on demand: keep them small
     path.write_text(json.dumps(d, ensure_ascii=False, **({"separators": (",", ":")} if compact else {"indent": 1})), encoding="utf-8")
     return True

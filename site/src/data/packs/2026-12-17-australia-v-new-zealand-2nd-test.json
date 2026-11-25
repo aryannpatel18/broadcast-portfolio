@@ -361,7 +361,7 @@
    "sr": 18.12
   },
   {
-   "batter": "Steven Smith",
+   "batter": "Steve Smith",
    "bowler": "Matt Henry",
    "team": "Australia",
    "balls": 142,
@@ -388,7 +388,7 @@
    "sr": 47.24
   },
   {
-   "batter": "Steven Smith",
+   "batter": "Steve Smith",
    "bowler": "Mitchell Santner",
    "team": "Australia",
    "balls": 117,
@@ -521,7 +521,7 @@
     }
    },
    {
-    "player": "Steven Smith",
+    "player": "Steve Smith",
     "official": {
      "format": "Test",
      "as_of": "2026-10-22",
@@ -1327,5 +1327,6 @@
  "checks": [],
  "held": false,
  "badge": "auto-checked",
- "_display": true
+ "_display": true,
+ "_known": "e27ad537de"
 }

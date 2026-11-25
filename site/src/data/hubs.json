@@ -128,13 +128,13 @@
   "kicker": "International League T20 (UAE)",
   "kind": "league",
   "next": {
-   "date": "2026-11-25",
-   "team1": "Dubai Capitals",
-   "team2": "Desert Vipers",
-   "matchNo": "Match 6",
-   "venue": "Dubai International Stadium"
+   "date": "2026-11-26",
+   "team1": "Abu Dhabi Knight Riders",
+   "team2": "MI Emirates",
+   "matchNo": "Match 7",
+   "venue": "Zayed Stadium, Abu Dhabi"
   },
-  "fixtures": 29,
+  "fixtures": 28,
   "last": {
    "id": 1557446,
    "date": "2026-11-23",

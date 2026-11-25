@@ -395,7 +395,7 @@
  },
  "matchups": [
   {
-   "batter": "JR Philippe",
+   "batter": "Josh Philippe",
    "bowler": "MG Neser",
    "team": "Sydney Sixers",
    "balls": 56,
@@ -413,7 +413,7 @@
    "sr": 105.45
   },
   {
-   "batter": "JJ Peirson",
+   "batter": "Jimmy Peirson",
    "bowler": "Ben Dwarshuis",
    "team": "Brisbane Heat",
    "balls": 48,
@@ -440,7 +440,7 @@
    "sr": 140.91
   },
   {
-   "batter": "JJ Peirson",
+   "batter": "Jimmy Peirson",
    "bowler": "Sean Abbott",
    "team": "Brisbane Heat",
    "balls": 43,
@@ -467,7 +467,7 @@
    "sr": 144.44
   },
   {
-   "batter": "JR Philippe",
+   "batter": "Josh Philippe",
    "bowler": "Matthew Kuhnemann",
    "team": "Sydney Sixers",
    "balls": 30,
@@ -551,7 +551,7 @@
     }
    },
    {
-    "player": "JJ Peirson",
+    "player": "Jimmy Peirson",
     "official": null,
     "data_since": "2014",
     "matches": 112,
@@ -733,7 +733,7 @@
     }
    },
    {
-    "player": "JR Philippe",
+    "player": "Josh Philippe",
     "official": null,
     "data_since": "2017",
     "matches": 110,
@@ -787,7 +787,7 @@
     }
    },
    {
-    "player": "Steven Smith",
+    "player": "Steve Smith",
     "official": null,
     "data_since": "2011",
     "matches": 38,
@@ -901,7 +901,7 @@
    {
     "id": "a9c1e1e3bb9d",
     "kind": "player at venue",
-    "text": "JR Philippe averages 54.75 at The Gabba, Brisbane (6 innings), against 27.45 in all matches in the data since 2017 (110 innings).",
+    "text": "Josh Philippe averages 54.75 at The Gabba, Brisbane (6 innings), against 27.45 in all matches in the data since 2017 (110 innings).",
     "sample": "6 innings here",
     "score": 1.49,
     "scope": "in Cricsheet data",
@@ -913,7 +913,7 @@
    {
     "id": "6723adf20754",
     "kind": "bowler v batter",
-    "text": "Sean Abbott has dismissed JJ Peirson 5 times in the BBL (data since 2011), in 43 balls.",
+    "text": "Sean Abbott has dismissed Jimmy Peirson 5 times in the BBL (data since 2011), in 43 balls.",
     "sample": "43 balls",
     "score": 1.14,
     "scope": "in Cricsheet data",
@@ -953,5 +953,6 @@
  "checks": [],
  "held": false,
  "badge": "auto-checked",
- "_display": true
+ "_display": true,
+ "_known": "e27ad537de"
 }

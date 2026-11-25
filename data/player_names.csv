@@ -1,411 +1,423 @@
-player,full_name,full_name_source,aliases
-V Kohli,Virat Kohli,Cricsheet register,King Kohli | Kohli | V Kohli | Virat Kohli
-Shubman Gill,Shubman Gill,Cricsheet scorecard name,Gill | S Gill | Shubman Gill
-B Sai Sudharsan,Sai Sudharsan,manual,B Sai Sudharsan | Sai Sudharsan | Sudharsan
-KL Rahul,KL Rahul,manual,K L Rahul | KL Rahul | Rahul
-YBK Jaiswal,Yashasvi Bhupendra Jaiswal,Cricsheet register,Jaiswal | Y Jaiswal | YB Jaiswal | YBK Jaiswal | Yashasvi | Yashasvi Bhupendra Jaiswal
-JC Buttler,Jos Buttler,Cricsheet register,Buttler | J Buttler | JC Buttler | Jos Buttler
-H Klaasen,Heinrich Klaasen,Cricsheet register,H Klaasen | Heinrich Klaasen | Klaasen
-RD Gaikwad,Ruturaj Gaikwad,manual,Gaikwad | R D Gaikwad | R Gaikwad | RD Gaikwad | Ruturaj Gaikwad
-SA Yadav,Suryakumar Yadav,manual,S Yadav | SA Yadav | SKY | Surya | Suryakumar | Suryakumar Yadav | Yadav
-P Simran Singh,Prabhsimran Singh,Wikipedia,P Simran Singh | P Singh | Prabhsimran Singh | Singh
-Ishan Kishan,Ishan Kishan,Wikipedia,I Kishan | IP Kishan | Ishan | Ishan Kishan | Kishan
-SV Samson,Sanju Samson,Cricsheet register,S Samson | SV Samson | Samson | Sanju Samson
-RG Sharma,Rohit Sharma,Cricsheet register,Hitman | R Sharma | RG Sharma | Rohit Sharma | Sharma
-Tilak Varma,Tilak Varma,Cricsheet scorecard name,NTT Varma | Tilak | Tilak Varma | Varma
-S Dube,Shivam Dube,Cricsheet register,Dube | Dubey | S Dube | Shivam Dube
-N Pooran,Nicholas Pooran,Cricsheet register,N Pooran | Nicholas Pooran | Pooran
-F du Plessis,Faf du Plessis,Cricsheet register,F du Plessis | Faf du Plessis | Plessis
-AM Rahane,Ajinkya Rahane,Cricsheet register,A Rahane | AM Rahane | Ajinkya Rahane | Rahane
-Abhishek Sharma,Abhishek Sharma,Cricsheet scorecard name,A Sharma | Abhishek Sharma | Sharma
-R Parag,Riyan Parag,Wikipedia,Parag | R Parag | RP Das | Riyan Parag
-SS Iyer,Shreyas Iyer,Cricsheet register,Iyer | S Iyer | SS Iyer | Shreyas | Shreyas Iyer
-MR Marsh,Mitchell Marsh,Cricsheet register,M Marsh | MR Marsh | Marsh | Mitchell Marsh
-AK Markram,Aiden Markram,Cricsheet register,A Markram | AK Markram | Aiden Markram | Markram
-Dhruv Jurel,Dhruv Chand Jurel,Cricsheet register,Dhruv Chand Jurel | Dhruv Jurel | Jurel
-TM Head,Travis Head,Cricsheet register,Head | T Head | TM Head | Travis Head
-RK Singh,Rinku Singh,Cricsheet register,R Singh | RK Singh | Rinku | Rinku Singh | Singh
-MP Stoinis,Marcus Stoinis,Cricsheet register,M Stoinis | MP Stoinis | Marcus Stoinis | Stoinis
-RA Jadeja,Ravindra Jadeja,Cricsheet register,Jaddu | Jadeja | R Jadeja | RA Jadeja | Ravindra Jadeja
-VR Iyer,Venkatesh Iyer,Cricsheet register,Iyer | VR Iyer | Venkatesh | Venkatesh Iyer
-PD Salt,Philip Salt,Cricsheet register,P Salt | PD Salt | Philip Salt | Salt
-RR Pant,Rishabh Pant,Cricsheet register,Pant | R Pant | RR Pant | Rishabh | Rishabh Pant
-A Badoni,Ayush Badoni,Wikipedia,A Badoni | Ayush Badoni | Badoni
-RM Patidar,Rajat Patidar,Cricsheet register,Patidar | R Patidar | RM Patidar | Rajat Patidar
-D Padikkal,Devdutt Padikkal,Cricsheet register,D Padikkal | DB Padikkal | Devdutt Padikkal | Padikkal
-HH Pandya,Hardik Pandya,Cricsheet register,H H Pandya | H Pandya | HH Pandya | Hardik | Hardik Pandya | Pandya
-AR Patel,Axar Patel,Cricsheet register,A Patel | AR Patel | Axar Patel | Patel
-C Green,Cameron Green,Cricsheet register,C Green | CD Green | Cameron Green | Green
-T Stubbs,Tristan Stubbs,Wikipedia,Stubbs | T Stubbs | Tristan Stubbs
-N Rana,Nitish Rana,Cricsheet register,N Rana | Nitish Rana | Rana
-A Raghuvanshi,Angkrish Raghuvanshi,Wikipedia,A Raghuvanshi | Angkrish Raghuvanshi | Raghuvanshi
-DP Conway,Devon Conway,Cricsheet register,Conway | D Conway | DP Conway | Devon Conway
-JM Sharma,Jitesh Sharma,manual,J M Sharma | JM Sharma | Jitesh Sharma | Sharma
-DA Miller,David Miller,Cricsheet register,D Miller | DA Miller | David Miller | Miller
-TH David,Tim David,Wikipedia,David | TH David | Tim David
-N Wadhera,Nehal Wadhera,Wikipedia,N Wadhera | Nehal Wadhera | Wadhera
-Nithish Kumar Reddy,Nithish Kumar Reddy,Cricsheet scorecard name,K Nithish Kumar Reddy | Nithish Kumar Reddy | Reddy
-Abishek Porel,Abishek Porel,Wikipedia,Abishek Porel | Porel
-DA Warner,David Warner,Cricsheet register,D Warner | DA Warner | David Warner | Warner
-Shashank Singh,Shashank Singh,Wikipedia,Shashank Singh | Singh
-KH Pandya,Krunal Pandya,manual,K H Pandya | K Pandya | KH Pandya | Krunal | Krunal Pandya | Pandya
-SM Curran,Sam Curran,Cricsheet register,Curran | S Curran | SM Curran | Sam Curran
-SO Hetmyer,Shimron Hetmeyer,Cricsheet register,Hetmeyer | S Hetmyer | SO Hetmyer | Shimron Hetmeyer
-RD Rickelton,Ryan Rickelton,Cricsheet register,RD Rickelton | Rickelton | Ryan Rickelton
-Q de Kock,Quinton de Kock,Cricsheet register,Kock | Q de Kock | Quinton de Kock
-Priyansh Arya,Priyansh Arya,Wikipedia,Arya | Priyansh Arya
-SP Narine,Sunil Narine,Cricsheet register,Narine | S Narine | SP Narine | Sunil Narine
-V Suryavanshi,Vaibhav Suryavanshi,manual,Suryavanshi | V Suryavanshi | Vaibhav | Vaibhav Suryavanshi
-Naman Dhir,Naman Dhir,Wikipedia,Dhir | Naman Dhir
-Abdul Samad,Abdul Samad,Wikipedia,A Samad | Abdul Samad | Samad
-WP Saha,Wriddhiman Saha,Cricsheet register,Saha | W Saha | WP Saha | Wriddhiman Saha
-Washington Sundar,Washington Sundar,Cricsheet scorecard name,MS Washington Sundar | MW Sundar | Sundar | W Sundar | Washington Sundar
-RA Tripathi,Rahul Tripathi,manual,R A Tripathi | R Tripathi | RA Tripathi | Rahul Tripathi | Tripathi
-S Dhawan,Shikhar Dhawan,Cricsheet register,Dhawan | S Dhawan | Shikhar Dhawan
-WG Jacks,Will Jacks,Cricsheet register,Jacks | W Jacks | WG Jacks | Will Jacks
-AD Russell,Andre Russell,Cricsheet register,A Russell | AD Russell | Andre Russell | Russell
-R Tewatia,Rahul Tewatia,Wikipedia,R K Tewatia | R Tewatia | Rahul Tewatia | Tewatia
-LS Livingstone,Liam Livingstone,Wikipedia,L Livingstone | LS Livingstone | Liam Livingstone | Livingstone
-V Shankar,Vijay Shankar,Cricsheet register,Shankar | V Shankar | Vijay Shankar
-Ashutosh Sharma,Ashutosh Sharma,Wikipedia,AR Sharma | Ashutosh Sharma | Sharma
-MA Agarwal,Mayank Agarwal,Cricsheet register,Agarwal | M Agarwal | MA Agarwal | Mayank Agarwal
-JP Inglis,Josh Inglis,Cricsheet register,Inglis | JP Inglis | Josh Inglis
-GJ Maxwell,Glenn Maxwell,Cricsheet register,G Maxwell | GJ Maxwell | Glenn Maxwell | Maxwell
-D Brevis,Dewald Brevis,Cricsheet register,Brevis | D Brevis | DT Brevis | Dewald Brevis
-M Shahrukh Khan,Shahrukh Khan,Wikipedia,Khan | M Shahrukh Khan | S Khan | Shahrukh Khan
-C Connolly,Cooper Connolly,manual,C Connolly | Connolly | Cooper Connolly
-Sameer Rizvi,Sameer Rizvi,Wikipedia,Rizvi | Sameer Rizvi
-MK Pandey,Manish Pandey,Cricsheet register,M Pandey | MK Pandey | Manish Pandey | Pandey
-R Ravindra,Rachin Ravindra,Cricsheet register,R Ravindra | Rachin Ravindra | Ravindra
-KD Karthik,Dinesh Karthik,Cricsheet register,D Karthik | Dinesh Karthik | KD Karthik | Karthik
-MS Dhoni,MS Dhoni,manual,Dhoni | M S Dhoni | MS Dhoni | Mahi | Thala
-Rahmanullah Gurbaz,Rahmanullah Gurbaz,Wikipedia,Gurbaz | Rahmanullah | Rahmanullah Gurbaz
-KR Mayers,Kyle Mayers,Cricsheet register,K Mayers | KR Mayers | Kyle Mayers | Mayers
-SE Rutherford,Sherfane Rutherford,Cricsheet register,Rutherford | S Rutherford | SE Rutherford | Sherfane Rutherford
-RR Rossouw,Rilee Rossouw,Cricsheet register,R Rossouw | RR Rossouw | Rilee Rossouw | Rossouw
-Shahbaz Ahmed,Shahbaz Ahmed,Cricsheet scorecard name,Ahmed | S Ahmed | Shahbaz | Shahbaz Ahmed
-JM Bairstow,Jonny Bairstow,Cricsheet register,Bairstow | J Bairstow | JM Bairstow | Jonny Bairstow
-A Mhatre,Ayush Mhatre,Wikipedia,A Mhatre | Ayush Mhatre | Mhatre
-DJ Hooda,Deepak Jagbir Hooda,Cricsheet register,D Hooda | DJ Hooda | Deepak Jagbir Hooda | Hooda
-DJ Mitchell,Daryl Mitchell,Cricsheet register,D Mitchell | DJ Mitchell | Daryl Mitchell | Mitchell
-R Powell,Rovman Powell,manual,Powell | R Powell | Rovman Powell
-Kartik Sharma,Kartik Sharma,Wikipedia,Kartik Sharma | Sharma
-PP Shaw,Prithvi Shaw,Cricsheet register,P Shaw | PP Shaw | Prithvi Shaw | Shaw
-MM Ali,Moeen Ali,Cricsheet register,Ali | M Ali | MM Ali | Moeen Ali
-Rashid Khan,Rashid Khan,Cricsheet scorecard name,Khan | R Khan | Rashid Khan
-Aniket Verma,Aniket Verma,Wikipedia,Aniket Verma | Verma
-J Fraser-McGurk,Jake Fraser-McGurk,Cricsheet register,Fraser-McGurk | J Fraser-McGurk | Jake Fraser-McGurk
-D Ferreira,Donovan Ferreira,Wikipedia,D Ferreira | Donovan Ferreira | Ferreira
-JJ Roy,Jason Roy,Cricsheet register,J Roy | JJ Roy | Jason Roy | Roy
-Atharva Taide,Atharva Taide,Wikipedia,Atharva Taide | Taide
-P Nissanka,Pathum Nissanka,Cricsheet register,Nissanka | P Nissanka | P. Nissanka | PN Silva | Pathum Nissanka
-PJ Cummins,Pat Cummins,Cricsheet register,Anderson Cummins | Cummins | P Cummins | PJ Cummins | Pat Cummins
-MK Lomror,Mahipal Lomror,Wikipedia,Lomror | M K Lomror | M Lomror | MK Lomror | Mahipal Lomror
-Ramandeep Singh,Ramandeep Singh,Cricsheet scorecard name,Ramandeep Singh | Singh
-M Jansen,Marco Jansen,Cricsheet register,Jansen | M Jansen | Marco Jansen
-FH Allen,Finn Allen,manual,Allen | F Allen | FH Allen | Finn Allen
-A Manohar,Abhinav Manohar,Wikipedia,A Manohar | Abhinav Manohar | Manohar
-SN Khan,Sarfaraz Khan,manual,Khan | S Khan | S N Khan | SN Khan | Sarfaraz Khan
-R Ashwin,Ravi Ashwin,Cricsheet register,Ashwin | R Ashwin | Ravi Ashwin
-HC Brook,Harry Brook,manual,Brook | H Brook | HC Brook | Harry Brook
-Anuj Rawat,Anuj Rawat,Wikipedia,Anuj Rawat | Rawat
-MW Short,Matt Short,Cricsheet register,M Short | MW Short | Matt Short | Short
-SB Dubey,Shubham Dubey,Wikipedia,Dubey | S B Dubey | SB Dubey | Shubham Dubey
-Sikandar Raza,Sikandar Raza,Cricsheet scorecard name,Raza | S Raza | SR Butt | Sikandar Raza
-KK Nair,Karun Nair,Cricsheet register,K Nair | KK Nair | Karun Nair | Nair
-SN Thakur,Shardul Thakur,Cricsheet register,S Thakur | SN Thakur | Shardul | Shardul Thakur | Thakur
-B Kumar,Bhuvneshwar Kumar,Cricsheet register,B Kumar | Bhuvneshwar Kumar | Kumar
-Kuldeep Yadav,Kuldeep Singh Yadav,Cricsheet register,K Yadav | Kuldeep Singh Yadav | Kuldeep Yadav | Yadav
-SD Hope,Shai Hope,Cricsheet register,Hope | S Hope | SD Hope | Shai Hope
-MD Choudhary,,,MD Choudhary
-JG Bethell,Jacob Bethell,manual,Bethell | JG Bethell | Jacob Bethell
-AT Rayudu,Ambati Rayudu,manual,A Rayudu | A T Rayudu | AT Rayudu | Ambati Rayudu | Rayudu
-R Shepherd,Romario Shepherd,manual,R Shepherd | Romario Shepherd | Shepherd
-Harpreet Brar,Harpreet Brar,Wikipedia,Brar | H Brar | Harpreet Brar
-Aman Hakim Khan,Aman Hakim Khan,Wikipedia,Aman Hakim Khan | Aman Khan | Khan
-Azmatullah Omarzai,Azmatullah Omarzai,Wikipedia,A Omarzai | Azmatullah Omarzai | Omarzai
-JC Archer,Jofra Archer,Cricsheet register,Archer | J Archer | JC Archer | Jofra Archer
-Suryansh Shedge,Suryansh Shedge,Wikipedia,Shedge | Suryansh Shedge
-Arshad Khan,Arshad Khan,Wikipedia,Arshad Khan | Khan
-Salil Arora,Salil Arora,Cricsheet scorecard name,Arora | Salil Arora
-Urvil Patel,Urvil Patel,Wikipedia,Patel | Urvil Patel
-Harpreet Singh,Harpreet Singh Bhatia,Cricsheet register,Bhatia | H Singh | Harpreet Singh | Harpreet Singh Bhatia
-J Overton,Jamie Overton,manual,Craig Overton | J Overton | Jamie Overton | Overton
-V Nigam,Vipraj Nigam,Wikipedia,Nigam | V Nigam | Vipraj Nigam
-Anmolpreet Singh,Anmolpreet Singh,Wikipedia,A Singh | Anmolpreet Singh | Singh
-N Jagadeesan,Narayan Jagadeesan,Wikipedia,Jagadeesan | N Jagadeesan | Narayan Jagadeesan
-GD Phillips,Glenn Phillips,Cricsheet register,G Phillips | GD Phillips | Glenn Phillips | Phillips
-MJ Santner,Mitchell Santner,Cricsheet register,M Santner | MJ Santner | Mitchell Santner | Santner
-MD Shanaka,Dasun Shanaka,Cricsheet register,D Shanaka | Dasun Shanaka | MD Shanaka | Shanaka
-PN Mankad,Prerak Mankad,Wikipedia,Mankad | PN Mankad | Prerak Mankad
-Lalit Yadav,Lalit Yadav,Wikipedia,L Yadav | Lalit Yadav | Yadav
-Himmat Singh,Himmat Singh,Wikipedia,Himmat Singh | Singh
-PHKD Mendis,Kamindu Mendis,Wikipedia,Kamindu Mendis | Mendis | PHKD Mendis
-PR Veer,Prashant Veer,Wikipedia,PR Veer | Prashant Veer | Veer
-C Bosch,Corbin Bosch,Cricsheet register,Bosch | C Bosch | Corbin Bosch
-JO Holder,Jason Holder,Cricsheet register,Holder | J Holder | JO Holder | Jason Holder
-SK Rasheed,Shaik Rasheed,Wikipedia,Rasheed | SK Rasheed | Shaik Rasheed
-AS Roy,Anukul Roy,Wikipedia,A Roy | AS Roy | Anukul Roy | Roy
-K Rabada,Kagiso Rabada,Cricsheet register,K Rabada | Kagiso Rabada | Rabada
-PBB Rajapaksa,Bhanuka Rajapaksa,manual,B Rajapaksa | Bhanuka Rajapaksa | PBB Rajapaksa | Rajapaksa
-HV Patel,Harshal Patel,manual,H Patel | H V Patel | HV Patel | Harshal Patel | Patel
-Noor Ahmad,Noor Ahmad,Wikipedia,Ahmad | Noor Ahmad
-Harshit Rana,Harshit Rana,Cricsheet scorecard name,Harshit Rana | Rana
-T Kohler-Cadmore,Tom Kohler-Cadmore,Wikipedia,Kohler-Cadmore | T Kohler-Cadmore | Tom Kohler-Cadmore
-A Kamboj,Anshul Kamboj,manual,A Kamboj | Anshul Kamboj | Kamboj
-Ravi Bishnoi,Rm Bishnoi,Cricsheet register,Bishnoi | R Bishnoi | Ravi Bishnoi | Rm Bishnoi
-N Sindhu,Nishant Sindhu,Wikipedia,N Sindhu | Nishant Sindhu | Sindhu
-MG Bracewell,Michael Bracewell,manual,Bracewell | MG Bracewell | Michael Bracewell
-SS Prabhudessai,Suyash Prabhudessai,Wikipedia,Prabhudessai | SS Prabhudessai | Suyash Prabhudessai | Suyash S Prabhudessai
-Vivrant Sharma,Vivrant Sharma,Wikipedia,Sharma | Vivrant Sharma
-DL Chahar,Deepak Chahar,ESPNcricinfo,Chahar | D Chahar | D L Chahar | DL Chahar | Deepak Chahar
-Shivang Kumar,Shivang Kumar,Cricsheet scorecard name,Kumar | Shivang Kumar
-PWH de Silva,Wanindu Hasaranga,Cricsheet register,Hasaranga | PWH de Silva | W Hasaranga | Wanindu Hasaranga
-RV Patel,Ripal Patel,Wikipedia,Patel | RV Patel | Ripal Patel
-Vishnu Vinod,Vishnu Vinod,Wikipedia,V Vinod | Vinod | Vishnu Vinod
-A Nortje,Anrich Nortje,Cricsheet register,A Nortje | Anrich Nortje | Nortje
-Mohammed Shami,Mohammed Shami,Cricsheet scorecard name,M Shami | Mohammed Shami | Shami
-K Gowtham,Krishnappa Gowtham,ESPNcricinfo,Gowtham | Gowtham K | K Gowtham | Krishnappa Gowtham
-PP Chawla,Piyush Chawla,Cricsheet register,Chawla | P Chawla | PP Chawla | Piyush Chawla
-TA Boult,Trent Boult,Cricsheet register,Boult | T Boult | TA Boult | Trent Boult
-JD Unadkat,Jaydev Unadkat,Cricsheet register,J Unadkat | JD Unadkat | Jaydev Unadkat | Unadkat
-AA Kulkarni,,,AA Kulkarni
-G Coetzee,Gerald Coetzee,Cricsheet register,Coetzee | G Coetzee | GW Coetzee | Gerald Coetzee
-SU Parakh,,,SU Parakh
-UT Yadav,Umesh Yadav,Cricsheet register,U Yadav | UT Yadav | Umesh Yadav | Yadav
-DJ Willey,David Willey,manual,D Willey | DJ Willey | David Willey | Willey
-Rasikh Salam,Rasikh Salam,Wikipedia,R Salam | Rasikh Salam | Salam
-Mohammad Nabi,Mohammad Nabi,Wikipedia,M Nabi | Mohammad Nabi | Nabi
-Tanush Kotian,Tanush Kotian,Wikipedia,Kotian | Tanush Kotian
-A Mishra,Amit Mishra,Cricsheet register,A Mishra | A R Mishra | Amit Mishra | Mishra
-Mohammed Siraj,Mohammed Siraj,Cricsheet register,M Siraj | Md Siraj | Mohammed Siraj | Siraj
-JR Hazlewood,Josh Hazlewood,Cricsheet register,Hazlewood | J Hazlewood | JR Hazlewood | Josh Hazlewood
-KV Sharma,Karn Sharma,Cricsheet register,K Sharma | KV Sharma | Karan Sharma | Karn Sharma | Sharma
-DS Rathi,Digvesh Rathi,ESPNcricinfo,DS Rathi | Digvesh Rathi | Rathi
-Arshdeep Singh,Arshdeep Singh,Cricsheet scorecard name,A Singh | Arshdeep Singh | Singh
-Mukesh Kumar,Mukesh Kumar,Cricsheet scorecard name,Kumar | M Kumar | Mukesh Kumar
-RD Chahar,Rahul Chahar,ESPNcricinfo,Chahar | R Chahar | R D Chahar | RD Chahar | Rahul Chahar
-MA Starc,Mitchell Starc,Cricsheet register,M Starc | MA Starc | Mitchell Starc | Starc
-JJ Bumrah,Jasprit Bumrah,Cricsheet register,Bumrah | J B | J Bumrah | JJ Bumrah | Jasprit Bumrah
-N Burger,Nandre Burger,manual,Burger | N Burger | Nandre Burger
-TU Deshpande,Tushar Deshpande,ESPNcricinfo,Deshpande | T Deshpande | TU Deshpande | Tushar Deshpande | Tushar U Deshpande
-Yash Thakur,Yash Thakur,Cricsheet scorecard name,Thakur | Y R Thakur | YR Thakur | Yash Thakur
-Akash Madhwal,Akash Madhwal,Cricsheet scorecard name,Akash Madhwal | Madhwal | Madhwal A
-Vijaykumar Vyshak,Vijaykumar Vyshak,Cricsheet scorecard name,V Vyshak | Vijaykumar Vyshak | Vyshak
-E Malinga,Eshan Malinga,Wikipedia,E Malinga | Eshan Malinga | Malinga
-YS Chahal,Yuzvendra Chahal,Cricsheet register,Chahal | Y Chahal | YS Chahal | Yuzvendra Chahal
-CV Varun,Varun Chakravarthy,ESPNcricinfo,CV Varun | Chakravarthy | V Chakravarthy | Varun Chakravarthy
-I Sharma,Ishant Sharma,Cricsheet register,I Sharma | Ishant Sharma | Sharma
-Kartik Tyagi,Kartik Tyagi,Cricsheet scorecard name,K Tyagi | Kartik Tyagi | Tyagi
-M Pathirana,Matheesha Pathirana,manual,M Pathirana | Matheesha Pathirana | Pathirana
-Yash Dayal,Yash Dayal,Cricsheet scorecard name,Dayal | Yash Dayal
-MM Sharma,Mohit Sharma,Cricsheet register,M Sharma | MM Sharma | Mohit Sharma | Sharma
-VG Arora,Vaibhav Arora,manual,Arora | VG Arora | Vaibhav Arora | Vaibhav G Arora
-Prince Yadav,Prince Yadav,Wikipedia,Prince Yadav | Yadav
-M Prasidh Krishna,Prasidh Krishna,manual,Krishna | M Prasidh | M Prasidh Krishna | P Krishna | Prasidh Krishna
-Suyash Sharma,Suyash Sharma,Cricsheet scorecard name,Sharma | Suyash Sharma
-KK Ahmed,Khaleel Ahmed,ESPNcricinfo,Ahmed | K Ahmed | KK Ahmed | Khaleel Ahmed | S K K Ahmed
-M Markande,Mayank Markande,Cricsheet register,M Markande | Markande | Mayank Markande
-Naveen-ul-Haq,Naveen-ul-Haq,Cricsheet scorecard name,Naveen-ul-Haq
-Mohsin Khan,Mohsin Khan,Cricsheet scorecard name,Khan | Mohsin Khan
-R Sai Kishore,Sai Kishore,manual,Kishore | R Sai Kishore | RS Kishore | Ravisrinivasan Sai Kishore | Sai Kishore
-T Natarajan,Thangarasu Natarajan,Cricsheet register,Natarajan | T Natarajan | Thangarasu Natarajan
-Sandeep Sharma,Sandeep Sharma,Cricsheet scorecard name,S Sharma | Sandeep Sharma | Sharma
-Avesh Khan,Avesh Khan,manual,A Khan | Aavesh Khan | Avesh Khan | Khan
-M Theekshana,Maheesh Theekshana,manual,M Theekshana | Maheesh Theekshana | Theekshana
-TL Seifert,Tim Seifert,manual (general knowledge); to verify,Seifert | T Seifert | TL Seifert | Tim Seifert
-AF Milne,Adam Milne,manual (general knowledge); to verify,A Milne | AF Milne | Adam Milne | Milne
-WIA Fernando,Avishka Fernando,https://www.espncricinfo.com/cricketers/avishka-fernando-784369,Avishka Fernando | WIA Fernando
-BKG Mendis,Kusal Mendis,https://www.espncricinfo.com/cricketers/kusal-mendis-629074,BKG Mendis | Kusal Mendis
-DN Wellalage,Dunith Wellalage,https://www.espncricinfo.com/cricketers/dunith-wellalage-1152427,DN Wellalage | Dunith Wellalage
-AM Fernando,Asitha Fernando,https://www.espncricinfo.com/cricketers/asitha-fernando-786925,AM Fernando | Asitha Fernando
-B Fernando,Binura Fernando,https://www.espncricinfo.com/cricketers/binura-fernando-629080,B Fernando | Binura Fernando
-C Wickramasinghe,Chamindu Wickramasinghe,https://www.espncricinfo.com/cricketers/chamindu-wickramasinghe-1186658/matches,C Wickramasinghe | Chamindu Wickramasinghe
-D Madushanka,Dilshan Madushanka,https://www.espncricinfo.com/cricketers/dilshan-madushanka-793007,D Madushanka | Dilshan Madushanka
-J Liyanage,Janith Liyanage,https://www.espncricinfo.com/cricketers/janith-liyanage-681681,J Liyanage | Janith Liyanage
-N Thushara,Nuwan Thushara,https://www.espncricinfo.com/cricketers/nuwan-thushara-955235,N Thushara | Nuwan Thushara
-P Rathnayake,Pavan Rathnayake,https://www.espncricinfo.com/cricketers/pavan-rathnayake-1171180,P Rathnayake | Pavan Rathnayake
-SSD Arachchige,Sahan Arachchige,https://www.espncricinfo.com/cricketers/sahan-arachchige-693975,SSD Arachchige | Sahan Arachchige
-LU Igalagamage,Lahiru Udara,https://www.espncricinfo.com/cricketers/lahiru-udara-704693,LU Igalagamage | Lahiru Udara
-AT Carey,Alex Carey,https://www.espncricinfo.com/cricketers/alex-carey-326434,AT Carey | Alex Carey
-Auqib Nabi,Auqib Nabi,https://www.espncricinfo.com/cricketers/auqib-nabi-1159732/matches,Auqib Nabi
-BJ Jacobs,Bevon Jacobs,https://www.espncricinfo.com/cricketers/bevon-jacobs-1410577,BJ Jacobs | Bevon Jacobs
-BJ Webster,Beau Webster,https://www.espncricinfo.com/cricketers/beau-webster-381329,BJ Webster | Beau Webster
-Gurnoor Brar,Gurnoor Brar,https://www.espncricinfo.com/cricketers/gurnoor-brar-1287033,Gurnoor Brar
-JA Duffy,Jacob Duffy,https://www.espncricinfo.com/cricketers/jacob-duffy-547766/news,JA Duffy | Jacob Duffy
-M Labuschagne,Marnus Labuschagne,https://www.espncricinfo.com/cricketers/marnus-labuschagne-787987,M Labuschagne | Marnus Labuschagne
-MJ Suthar,Manav Suthar,https://www.espncricinfo.com/cricketers/manav-suthar-1175426,MJ Suthar | Manav Suthar
-MP Yadav,Mayank Yadav,https://www.espncricinfo.com/cricketers/mayank-yadav-1292563,MP Yadav | Mayank Yadav
-MT Renshaw,Matt Renshaw,https://www.espncricinfo.com/cricketers/matt-renshaw-722303,MT Renshaw | Matt Renshaw
-NM Lyon,Nathan Lyon,https://www.espncricinfo.com/cricketers/nathan-lyon-272279,NM Lyon | Nathan Lyon
-M Kapp,Marizanne Kapp,https://www.espncricinfo.com/cricketers/marizanne-kapp-351836,M Kapp | Marizanne Kapp
-S Mandhana,Smriti Mandhana,https://www.espncricinfo.com/cricketers/smriti-mandhana-597806,S Mandhana | Smriti Mandhana
-SPD Smith,Steven Smith,https://www.espncricinfo.com/cricketers/steven-smith-267192,SPD Smith | Steven Smith | Steve Smith
-SM Boland,Scott Boland,https://www.espncricinfo.com/cricketers/scott-boland-446548/bowling-batting-stats,SM Boland | Scott Boland
-MJ Clarke,Michael Clarke,https://www.espncricinfo.com/cricketers/michael-clarke-4578,MJ Clarke | Michael Clarke
-NJ Maddinson,Nic Maddinson,https://www.espncricinfo.com/cricketers/nic-maddinson-333780,NJ Maddinson | Nic Maddinson
-Saransh Jain,Saransh Jain,https://www.espncricinfo.com/cricketers/saransh-jain-731381,Saransh Jain
-Sineth Jayawardena,Sineth Jayawardena,https://www.espncricinfo.com/cricketers/sineth-jayawardena-1302642,Sineth Jayawardena
-V Viyaskanth,Vijayakanth Viyaskanth,https://www.espncricinfo.com/cricketers/vijayakanth-viyaskanth-1153149,V Viyaskanth | Vijayakanth Viyaskanth
-MJ Fisher,Matthew Fisher,https://www.espncricinfo.com/cricketers/team/new-zealand-5/caps/test-1,MJ Fisher | Matthew Fisher
-NG Smith,Nathan Smith,https://www.espncricinfo.com/cricketers/nathan-smith-959771,NG Smith | Nathan Smith
-Z Khan,Zaheer Khan,https://www.espncricinfo.com/cricketers/zaheer-khan-30102,Z Khan | Zaheer Khan
-BJ Bennett,Brian Bennett,https://www.espncricinfo.com/cricketers/brian-bennett-1071484,BJ Bennett | Brian Bennett
-B Muzarabani,Blessing Muzarabani,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Zimbabwe_Twenty20_International_cricketers",B Muzarabani | Blessing Muzarabani
-D Myers,Dion Myers,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Zimbabwe_Twenty20_International_cricketers",D Myers | Dion Myers
-RP Burl,Ryan Burl,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Zimbabwe_Twenty20_International_cricketers",RP Burl | Ryan Burl
-T Marumani,Tadiwanashe Marumani,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Zimbabwe_Twenty20_International_cricketers",T Marumani | Tadiwanashe Marumani
-TT Maposa,Tinotenda Maposa,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Zimbabwe_Twenty20_International_cricketers",TT Maposa | Tinotenda Maposa
-W Madhevere,Wessly Madhevere,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Zimbabwe_Twenty20_International_cricketers",W Madhevere | Wessly Madhevere
-AJ Hosein,Akeal Hosein,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_West_Indies_Twenty20_International_cricketers",AJ Hosein | Akeal Hosein
-BA King,Brandon King,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_West_Indies_Twenty20_International_cricketers",BA King | Brandon King
-G Motie,Gudakesh Motie,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_West_Indies_Twenty20_International_cricketers",G Motie | Gudakesh Motie
-RL Chase,Roston Chase,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_West_Indies_Twenty20_International_cricketers",RL Chase | Roston Chase
-S Joseph,Shamar Joseph,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_West_Indies_Twenty20_International_cricketers",S Joseph | Shamar Joseph
-SA Abbott,Sean Abbott,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Australia_Twenty20_International_cricketers",SA Abbott | Sean Abbott
-XC Bartlett,Xavier Bartlett,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Australia_Twenty20_International_cricketers",XC Bartlett | Xavier Bartlett
-AU Rashid,Adil Rashid,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_England_Twenty20_International_cricketers",AU Rashid | Adil Rashid
-LA Dawson,Liam Dawson,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_England_Twenty20_International_cricketers",LA Dawson | Liam Dawson
-KA Jamieson,Kyle Jamieson,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_New_Zealand_Twenty20_International_cricketers",KA Jamieson | Kyle Jamieson
-MJ Henry,Matt Henry,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_New_Zealand_Twenty20_International_cricketers",MJ Henry | Matt Henry
-MS Chapman,Mark Chapman,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_New_Zealand_Twenty20_International_cricketers",MS Chapman | Mark Chapman
-KA Maharaj,Keshav Maharaj,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_South_Africa_Twenty20_International_cricketers",KA Maharaj | Keshav Maharaj
-L Ngidi,Lungi Ngidi,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_South_Africa_Twenty20_International_cricketers",L Ngidi | Lungi Ngidi
-K Mishara,Kamil Mishara,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Sri_Lanka_Twenty20_International_cricketers",K Mishara | Kamil Mishara
-Rm Bishnoi,Ravi Bishnoi,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_Twenty20_International_cricketers",Rm Bishnoi | Ravi Bishnoi
-A Gardner,Ashleigh Gardner,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Australia_women_Twenty20_International_cricketers",A Gardner | Ashleigh Gardner
-A Sutherland,Annabel Sutherland,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Australia_women_Twenty20_International_cricketers",A Sutherland | Annabel Sutherland
-AJ Healy,Alyssa Healy,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Australia_women_Twenty20_International_cricketers",AJ Healy | Alyssa Healy
-BL Mooney,Beth Mooney,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Australia_women_Twenty20_International_cricketers",BL Mooney | Beth Mooney
-EA Perry,Ellyse Perry,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Australia_women_Twenty20_International_cricketers",EA Perry | Ellyse Perry
-KJ Garth,Kim Garth,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Australia_women_Twenty20_International_cricketers",KJ Garth | Kim Garth
-P Litchfield,Phoebe Litchfield,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Australia_women_Twenty20_International_cricketers",P Litchfield | Phoebe Litchfield
-G Wareham,Georgia Wareham,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Australia_women_Twenty20_International_cricketers",G Wareham | Georgia Wareham
-GM Harris,Grace Harris,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Australia_women_Twenty20_International_cricketers",GM Harris | Grace Harris
-MM Lanning,Meg Lanning,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Australia_women_Twenty20_International_cricketers",MM Lanning | Meg Lanning
-CE Dean,Charlie Dean,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_England_women_Twenty20_International_cricketers",CE Dean | Charlie Dean
-LCN Smith,Linsey Smith,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_England_women_Twenty20_International_cricketers",LCN Smith | Linsey Smith
-NR Sciver-Brunt,Nat Sciver-Brunt,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_England_women_Twenty20_International_cricketers",NR Sciver-Brunt | Nat Sciver-Brunt
-S Ecclestone,Sophie Ecclestone,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_England_women_Twenty20_International_cricketers",S Ecclestone | Sophie Ecclestone
-S Glenn,Sarah Glenn,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_England_women_Twenty20_International_cricketers",S Glenn | Sarah Glenn
-AC Kerr,Amelia Kerr,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_New_Zealand_women_Twenty20_International_cricketers",AC Kerr | Amelia Kerr
-BM Halliday,Brooke Halliday,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_New_Zealand_women_Twenty20_International_cricketers",BM Halliday | Brooke Halliday
-JM Kerr,Jess Kerr,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_New_Zealand_women_Twenty20_International_cricketers",JM Kerr | Jess Kerr
-NH Patel,Nensi Patel,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_New_Zealand_women_Twenty20_International_cricketers",NH Patel | Nensi Patel
-RA Mair,Rosemary Mair,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_New_Zealand_women_Twenty20_International_cricketers",RA Mair | Rosemary Mair
-SFM Devine,Sophie Devine,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_New_Zealand_women_Twenty20_International_cricketers",SFM Devine | Sophie Devine
-SW Bates,Suzie Bates,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_New_Zealand_women_Twenty20_International_cricketers",SW Bates | Suzie Bates
-A Khaka,Ayabonga Khaka,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_South_Africa_women_Twenty20_International_cricketers",A Khaka | Ayabonga Khaka
-CL Tryon,Chloe Tryon,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_South_Africa_women_Twenty20_International_cricketers",CL Tryon | Chloe Tryon
-K Reyneke,Kayla Reyneke,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_South_Africa_women_Twenty20_International_cricketers",K Reyneke | Kayla Reyneke
-L Wolvaardt,Laura Wolvaardt,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_South_Africa_women_Twenty20_International_cricketers",L Wolvaardt | Laura Wolvaardt
-M Klaas,Masabata Klaas,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_South_Africa_women_Twenty20_International_cricketers",M Klaas | Masabata Klaas
-N Mlaba,Nonkululeko Mlaba,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_South_Africa_women_Twenty20_International_cricketers",N Mlaba | Nonkululeko Mlaba
-N de Klerk,Nadine de Klerk,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_South_Africa_women_Twenty20_International_cricketers",N de Klerk | Nadine de Klerk
-S Jafta,Sinalo Jafta,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_South_Africa_women_Twenty20_International_cricketers",S Jafta | Sinalo Jafta
-T Brits,Tazmin Brits,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_South_Africa_women_Twenty20_International_cricketers",T Brits | Tazmin Brits
-S Ismail,Shabnim Ismail,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_South_Africa_women_Twenty20_International_cricketers",S Ismail | Shabnim Ismail
-I Dulani,Imesha Dulani,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Sri_Lanka_women_Twenty20_International_cricketers",I Dulani | Imesha Dulani
-NND de Silva,Nilakshi de Silva,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Sri_Lanka_women_Twenty20_International_cricketers",NND de Silva | Nilakshi de Silva
-ASS Fletcher,Afy Fletcher,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_West_Indies_women_Twenty20_International_cricketers",ASS Fletcher | Afy Fletcher
-CA Henry,Chinelle Henry,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_West_Indies_women_Twenty20_International_cricketers",CA Henry | Chinelle Henry
-DJS Dottin,Deandra Dottin,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_West_Indies_women_Twenty20_International_cricketers",DJS Dottin | Deandra Dottin
-HK Matthews,Hayley Matthews,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_West_Indies_women_Twenty20_International_cricketers",HK Matthews | Hayley Matthews
-K Ramharack,Karishma Ramharack,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_West_Indies_women_Twenty20_International_cricketers",K Ramharack | Karishma Ramharack
-B Biza,Beloved Biza,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Zimbabwe_women_Twenty20_International_cricketers",B Biza | Beloved Biza
-K Chigora,Kudzai Chigora,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Zimbabwe_women_Twenty20_International_cricketers",K Chigora | Kudzai Chigora
-M Mupachikwa,Modester Mupachikwa,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Zimbabwe_women_Twenty20_International_cricketers",M Mupachikwa | Modester Mupachikwa
-N Gwanzura,Nyasha Gwanzura,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Zimbabwe_women_Twenty20_International_cricketers",N Gwanzura | Nyasha Gwanzura
-N Sibanda,Nomvelo Sibanda,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Zimbabwe_women_Twenty20_International_cricketers",N Sibanda | Nomvelo Sibanda
-T Makusha,Tendai Makusha,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Zimbabwe_women_Twenty20_International_cricketers",T Makusha | Tendai Makusha
-C Murray,Cara Murray,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Ireland_women_Twenty20_International_cricketers",C Murray | Cara Murray
-GH Lewis,Gaby Lewis,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Ireland_women_Twenty20_International_cricketers",GH Lewis | Gaby Lewis
-O Prendergast,Orla Prendergast,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Ireland_women_Twenty20_International_cricketers",O Prendergast | Orla Prendergast
-S Mostary,Sobhana Mostary,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Bangladesh_women_Twenty20_International_cricketers",S Mostary | Sobhana Mostary
-A Reddy,Arundhati Reddy,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",A Reddy | Arundhati Reddy
-DB Sharma,Deepti Sharma,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",DB Sharma | Deepti Sharma
-JI Rodrigues,Jemimah Rodrigues,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",JI Rodrigues | Jemimah Rodrigues
-RM Ghosh,Richa Ghosh,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",RM Ghosh | Richa Ghosh
-H Kaur,Harmanpreet Kaur,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",H Kaur | Harmanpreet Kaur
-S Rana,Sneh Rana,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",S Rana | Sneh Rana
-RS Gayakwad,Rajeshwari Gayakwad,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",RS Gayakwad | Rajeshwari Gayakwad
-H Deol,Harleen Deol,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",H Deol | Harleen Deol
-S Pandey,Shikha Pandey,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",S Pandey | Shikha Pandey
-AB Kaur,Amanjot Kaur,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",AB Kaur | Amanjot Kaur
-KP Navgire,Kiran Navgire,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",KP Navgire | Kiran Navgire
-YH Bhatia,Yastika Bhatia,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",YH Bhatia | Yastika Bhatia
-NSS Sharma,Nandani Sharma,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",NSS Sharma | Nandani Sharma
-D Hemalatha,Dayalan Hemalatha,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",D Hemalatha | Dayalan Hemalatha
-KS Gautam,Kashvee Gautam,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",KS Gautam | Kashvee Gautam
-G Kamalini,Gunalan Kamalini,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",G Kamalini | Gunalan Kamalini
-M Mani,Minnu Mani,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",M Mani | Minnu Mani
-KS Ahuja,Kanika Ahuja,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",KS Ahuja | Kanika Ahuja
-CJ Boyce,Cameron Boyce,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Adelaide_Strikers_players",CJ Boyce | Cameron Boyce
-C Munro,Colin Munro,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/colin-munro-232359,C Munro | Colin Munro
-M Bryant,Max Bryant,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Brisbane_Heat_cricketers",M Bryant | Max Bryant
-MP Kuhnemann,Matthew Kuhnemann,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Brisbane_Heat_cricketers",MP Kuhnemann | Matthew Kuhnemann
-BR McDermott,Ben McDermott,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Hobart_Hurricanes_cricketers",BR McDermott | Ben McDermott
-MJ Owen,Mitchell Owen,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/mitchell-owen-1213979,MJ Owen | Mitchell Owen
-MS Wade,Matthew Wade,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Hobart_Hurricanes_cricketers",MS Wade | Matthew Wade
-NT Ellis,Nathan Ellis,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Hobart_Hurricanes_cricketers",NT Ellis | Nathan Ellis
-RP Meredith,Riley Meredith,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Hobart_Hurricanes_cricketers",RP Meredith | Riley Meredith
-DA Payne,David Payne,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/david-payne-362710,DA Payne | David Payne
-JP Behrendorff,Jason Behrendorff,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Perth_Scorchers_cricketers",JP Behrendorff | Jason Behrendorff
-M Beardman,Mahli Beardman,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/mahli-beardman-1393948,M Beardman | Mahli Beardman
-M Klinger,Michael Klinger,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Perth_Scorchers_cricketers",M Klinger | Michael Klinger
-BAD Manenti,Ben Manenti,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Sydney_Sixers_cricketers",BAD Manenti | Ben Manenti
-BJ Dwarshuis,Ben Dwarshuis,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Sydney_Sixers_cricketers",BJ Dwarshuis | Ben Dwarshuis
-J Edwards,Jack Edwards,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Sydney_Sixers_cricketers",J Edwards | Jack Edwards
-JA Davies,Joel Davies,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Sydney_Sixers_cricketers",JA Davies | Joel Davies
-T Murphy,Todd Murphy,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Sydney_Sixers_cricketers",T Murphy | Todd Murphy
-A Zampa,Adam Zampa,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/adam-zampa-379504,A Zampa | Adam Zampa
-PM Siddle,Peter Siddle,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/peter-siddle-7898 (australia/content/player/7898.html),PM Siddle | Peter Siddle
-SH Johnson,Spencer Johnson,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/spencer-johnson-1123718,SH Johnson | Spencer Johnson
-T Shamsi,Tabraiz Shamsi,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/tabraiz-shamsi-379145,T Shamsi | Tabraiz Shamsi
-CJ Jordan,Chris Jordan,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/chris-jordan-288992,CJ Jordan | Chris Jordan
-TK Curran,Tom Curran,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/tom-curran-550235,TK Curran | Tom Curran
-RJW Topley,Reece Topley,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/reece-topley-461632,RJW Topley | Reece Topley
-SW Billings,Sam Billings,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/sam-billings-297628,SW Billings | Sam Billings
-T Sangha,Tanveer Sangha,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/tanveer-sangha-1170471,T Sangha | Tanveer Sangha
-L Wood,Luke Wood,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/luke-wood-573170,L Wood | Luke Wood
-HJ Manenti,Harry Manenti,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/harry-manenti-1323417,HJ Manenti | Harry Manenti
-OJ Peake,Ollie Peake,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/oliver-peake-1418371,OJ Peake | Ollie Peake
-J Brown,Josh Brown,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/josh-brown-1223047,J Brown | Josh Brown
-AJ Tye,Andrew Tye,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/andrew-tye-459508,AJ Tye | Andrew Tye
-DR Sams,Daniel Sams,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/daniel-sams-826901,DR Sams | Daniel Sams
-JA Richardson,Jhye Richardson,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/jhye-richardson-774223 (australia/content/player/774223.html),JA Richardson | Jhye Richardson
-L Pope,Lloyd Pope,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/lloyd-pope-1076721,L Pope | Lloyd Pope
-PI Walter,Paul Walter,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/paul-walter-909225,PI Walter | Paul Walter
-TS Rogers,Tom Rogers,"ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/tom-rogers-627627 (Thomas Stewart Rogers, Melbourne Renegades)",TS Rogers | Tom Rogers
-W Sutherland,Will Sutherland,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/will-sutherland-1076722,W Sutherland | Will Sutherland
-TP Kanwar,Tanuja Kanwer,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,TP Kanwar | Tanuja Kanwer
-TG Norris,Tara Norris,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,TG Norris | Tara Norris
-LK Bell,Lauren Bell,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,LK Bell | Lauren Bell
-LK Hamilton,Lucy Hamilton,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,LK Hamilton | Lucy Hamilton
-G Voll,Georgia Voll,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,G Voll | Georgia Voll
-N Shree Charani,N Sree Charani,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,N Shree Charani | N Sree Charani
-S Gupta,Sanskriti Gupta,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,S Gupta | Sanskriti Gupta
-D Vrinda,Vrinda Dinesh,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,D Vrinda | Vrinda Dinesh
-BS Fulmali,Bharti Fulmali,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,BS Fulmali | Bharti Fulmali
-SS Pawar,Sahana Pawar,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,SS Pawar | Sahana Pawar
-SR Giri,Shipra Giri,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,SR Giri | Shipra Giri
-P Rawat,Prema Rawat,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,P Rawat | Prema Rawat
-S Sehrawat,Shweta Sehrawat,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,S Sehrawat | Shweta Sehrawat
-DD Kasat,Disha Kasat,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,DD Kasat | Disha Kasat
-SR Patil,Shreyanka Patil,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,SR Patil | Shreyanka Patil
-S Asha,Asha Sobhana,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,S Asha | Asha Sobhana
-S Molineux,Sophie Molineux,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,S Molineux | Sophie Molineux
-AB Sharma,Anushka Sharma,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,AB Sharma | Anushka Sharma
-RP Yadav,Radha Yadav,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,RP Yadav | Radha Yadav
-NS Prasad,Niki Prasad,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,NS Prasad | Niki Prasad
-KE Bryce,Kathryn Bryce,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,KE Bryce | Kathryn Bryce
-K Goud,Kranti Goud,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,K Goud | Kranti Goud
-P Vastrakar,Pooja Vastrakar,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,P Vastrakar | Pooja Vastrakar
-JL Jonassen,Jess Jonassen,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,JL Jonassen | Jess Jonassen
-JN Kalita,Jintimani Kalita,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,JN Kalita | Jintimani Kalita
-SG Satghare,Sayali Satghare,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,SG Satghare | Sayali Satghare
-NJ Carey,Nicola Carey,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,NJ Carey | Nicola Carey
-A Capsey,Alice Capsey,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/alice-capsey-1187120,A Capsey | Alice Capsey
-S Ishaque,Saika Ishaque,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/saika-ishaque-597815,S Ishaque | Saika Ishaque
-L Lee,Lizelle Lee,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/lizelle-lee-483484,L Lee | Lizelle Lee
-IECM Wong,Issy Wong,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/issy-wong-1146066,IECM Wong | Issy Wong
+player,full_name,full_name_source,aliases,known_as,known_as_source
+V Kohli,Virat Kohli,Cricsheet register,King Kohli | Kohli | V Kohli | Virat Kohli,Virat Kohli,https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_2026%E2%80%9327
+Shubman Gill,Shubman Gill,Cricsheet scorecard name,Gill | S Gill | Shubman Gill,Shubman Gill,https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_2026%E2%80%9327
+B Sai Sudharsan,Sai Sudharsan,manual,B Sai Sudharsan | Sai Sudharsan | Sudharsan,,
+KL Rahul,KL Rahul,manual,K L Rahul | KL Rahul | Rahul,KL Rahul,https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_2026%E2%80%9327
+YBK Jaiswal,Yashasvi Bhupendra Jaiswal,Cricsheet register,Jaiswal | Y Jaiswal | YB Jaiswal | YBK Jaiswal | Yashasvi | Yashasvi Bhupendra Jaiswal,Yashasvi Jaiswal,https://www.espncricinfo.com/cricketers/yashasvi-jaiswal-1151278
+JC Buttler,Jos Buttler,Cricsheet register,Buttler | J Buttler | JC Buttler | Jos Buttler,,
+H Klaasen,Heinrich Klaasen,Cricsheet register,H Klaasen | Heinrich Klaasen | Klaasen,,
+RD Gaikwad,Ruturaj Gaikwad,manual,Gaikwad | R D Gaikwad | R Gaikwad | RD Gaikwad | Ruturaj Gaikwad,,
+SA Yadav,Suryakumar Yadav,manual,S Yadav | SA Yadav | SKY | Surya | Suryakumar | Suryakumar Yadav | Yadav,,
+P Simran Singh,Prabhsimran Singh,Wikipedia,P Simran Singh | P Singh | Prabhsimran Singh | Singh,,
+Ishan Kishan,Ishan Kishan,Wikipedia,I Kishan | IP Kishan | Ishan | Ishan Kishan | Kishan,Ishan Kishan,https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_2026%E2%80%9327
+SV Samson,Sanju Samson,Cricsheet register,S Samson | SV Samson | Samson | Sanju Samson,Sanju Samson,https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_2026%E2%80%9327
+RG Sharma,Rohit Sharma,Cricsheet register,Hitman | R Sharma | RG Sharma | Rohit Sharma | Sharma,Rohit Sharma,https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_2026%E2%80%9327
+Tilak Varma,Tilak Varma,Cricsheet scorecard name,NTT Varma | Tilak | Tilak Varma | Varma,Tilak Varma,https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_2026%E2%80%9327
+S Dube,Shivam Dube,Cricsheet register,Dube | Dubey | S Dube | Shivam Dube,,
+N Pooran,Nicholas Pooran,Cricsheet register,N Pooran | Nicholas Pooran | Pooran,,
+F du Plessis,Faf du Plessis,Cricsheet register,F du Plessis | Faf du Plessis | Plessis,,
+AM Rahane,Ajinkya Rahane,Cricsheet register,A Rahane | AM Rahane | Ajinkya Rahane | Rahane,,
+Abhishek Sharma,Abhishek Sharma,Cricsheet scorecard name,A Sharma | Abhishek Sharma | Sharma,Abhishek Sharma,https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_2026%E2%80%9327
+R Parag,Riyan Parag,Wikipedia,Parag | R Parag | RP Das | Riyan Parag,,
+SS Iyer,Shreyas Iyer,Cricsheet register,Iyer | S Iyer | SS Iyer | Shreyas | Shreyas Iyer,Shreyas Iyer,https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_2026%E2%80%9327
+MR Marsh,Mitchell Marsh,Cricsheet register,M Marsh | MR Marsh | Marsh | Mitchell Marsh,Mitch Marsh,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+AK Markram,Aiden Markram,Cricsheet register,A Markram | AK Markram | Aiden Markram | Markram,,
+Dhruv Jurel,Dhruv Chand Jurel,Cricsheet register,Dhruv Chand Jurel | Dhruv Jurel | Jurel,Dhruv Jurel,https://www.espncricinfo.com/cricketers/dhruv-jurel-1175488
+TM Head,Travis Head,Cricsheet register,Head | T Head | TM Head | Travis Head,Travis Head,https://en.wikipedia.org/wiki/Australian_cricket_team_in_South_Africa_in_2026%E2%80%9327
+RK Singh,Rinku Singh,Cricsheet register,R Singh | RK Singh | Rinku | Rinku Singh | Singh,,
+MP Stoinis,Marcus Stoinis,Cricsheet register,M Stoinis | MP Stoinis | Marcus Stoinis | Stoinis,Marcus Stoinis,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+RA Jadeja,Ravindra Jadeja,Cricsheet register,Jaddu | Jadeja | R Jadeja | RA Jadeja | Ravindra Jadeja,Ravindra Jadeja,https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_2026%E2%80%9327
+VR Iyer,Venkatesh Iyer,Cricsheet register,Iyer | VR Iyer | Venkatesh | Venkatesh Iyer,,
+PD Salt,Philip Salt,Cricsheet register,P Salt | PD Salt | Philip Salt | Salt,,
+RR Pant,Rishabh Pant,Cricsheet register,Pant | R Pant | RR Pant | Rishabh | Rishabh Pant,Rishabh Pant,https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_2026%E2%80%9327
+A Badoni,Ayush Badoni,Wikipedia,A Badoni | Ayush Badoni | Badoni,,
+RM Patidar,Rajat Patidar,Cricsheet register,Patidar | R Patidar | RM Patidar | Rajat Patidar,,
+D Padikkal,Devdutt Padikkal,Cricsheet register,D Padikkal | DB Padikkal | Devdutt Padikkal | Padikkal,,
+HH Pandya,Hardik Pandya,Cricsheet register,H H Pandya | H Pandya | HH Pandya | Hardik | Hardik Pandya | Pandya,,
+AR Patel,Axar Patel,Cricsheet register,A Patel | AR Patel | Axar Patel | Patel,Axar Patel,https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_2026%E2%80%9327
+C Green,Cameron Green,Cricsheet register,C Green | CD Green | Cameron Green | Green,,
+T Stubbs,Tristan Stubbs,Wikipedia,Stubbs | T Stubbs | Tristan Stubbs,,
+N Rana,Nitish Rana,Cricsheet register,N Rana | Nitish Rana | Rana,,
+A Raghuvanshi,Angkrish Raghuvanshi,Wikipedia,A Raghuvanshi | Angkrish Raghuvanshi | Raghuvanshi,,
+DP Conway,Devon Conway,Cricsheet register,Conway | D Conway | DP Conway | Devon Conway,,
+JM Sharma,Jitesh Sharma,manual,J M Sharma | JM Sharma | Jitesh Sharma | Sharma,,
+DA Miller,David Miller,Cricsheet register,D Miller | DA Miller | David Miller | Miller,,
+TH David,Tim David,Wikipedia,David | TH David | Tim David,Tim David,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+N Wadhera,Nehal Wadhera,Wikipedia,N Wadhera | Nehal Wadhera | Wadhera,,
+Nithish Kumar Reddy,Nithish Kumar Reddy,Cricsheet scorecard name,K Nithish Kumar Reddy | Nithish Kumar Reddy | Reddy,,
+Abishek Porel,Abishek Porel,Wikipedia,Abishek Porel | Porel,,
+DA Warner,David Warner,Cricsheet register,D Warner | DA Warner | David Warner | Warner,David Warner,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+Shashank Singh,Shashank Singh,Wikipedia,Shashank Singh | Singh,,
+KH Pandya,Krunal Pandya,manual,K H Pandya | K Pandya | KH Pandya | Krunal | Krunal Pandya | Pandya,,
+SM Curran,Sam Curran,Cricsheet register,Curran | S Curran | SM Curran | Sam Curran,,
+SO Hetmyer,Shimron Hetmeyer,Cricsheet register,Hetmeyer | S Hetmyer | SO Hetmyer | Shimron Hetmeyer,,
+RD Rickelton,Ryan Rickelton,Cricsheet register,RD Rickelton | Rickelton | Ryan Rickelton,,
+Q de Kock,Quinton de Kock,Cricsheet register,Kock | Q de Kock | Quinton de Kock,,
+Priyansh Arya,Priyansh Arya,Wikipedia,Arya | Priyansh Arya,,
+SP Narine,Sunil Narine,Cricsheet register,Narine | S Narine | SP Narine | Sunil Narine,,
+V Suryavanshi,Vaibhav Suryavanshi,manual,Suryavanshi | V Suryavanshi | Vaibhav | Vaibhav Suryavanshi,,
+Naman Dhir,Naman Dhir,Wikipedia,Dhir | Naman Dhir,,
+Abdul Samad,Abdul Samad,Wikipedia,A Samad | Abdul Samad | Samad,,
+WP Saha,Wriddhiman Saha,Cricsheet register,Saha | W Saha | WP Saha | Wriddhiman Saha,,
+Washington Sundar,Washington Sundar,Cricsheet scorecard name,MS Washington Sundar | MW Sundar | Sundar | W Sundar | Washington Sundar,,
+RA Tripathi,Rahul Tripathi,manual,R A Tripathi | R Tripathi | RA Tripathi | Rahul Tripathi | Tripathi,,
+S Dhawan,Shikhar Dhawan,Cricsheet register,Dhawan | S Dhawan | Shikhar Dhawan,,
+WG Jacks,Will Jacks,Cricsheet register,Jacks | W Jacks | WG Jacks | Will Jacks,,
+AD Russell,Andre Russell,Cricsheet register,A Russell | AD Russell | Andre Russell | Russell,,
+R Tewatia,Rahul Tewatia,Wikipedia,R K Tewatia | R Tewatia | Rahul Tewatia | Tewatia,,
+LS Livingstone,Liam Livingstone,Wikipedia,L Livingstone | LS Livingstone | Liam Livingstone | Livingstone,,
+V Shankar,Vijay Shankar,Cricsheet register,Shankar | V Shankar | Vijay Shankar,,
+Ashutosh Sharma,Ashutosh Sharma,Wikipedia,AR Sharma | Ashutosh Sharma | Sharma,,
+MA Agarwal,Mayank Agarwal,Cricsheet register,Agarwal | M Agarwal | MA Agarwal | Mayank Agarwal,,
+JP Inglis,Josh Inglis,Cricsheet register,Inglis | JP Inglis | Josh Inglis,,
+GJ Maxwell,Glenn Maxwell,Cricsheet register,G Maxwell | GJ Maxwell | Glenn Maxwell | Maxwell,Glenn Maxwell,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+D Brevis,Dewald Brevis,Cricsheet register,Brevis | D Brevis | DT Brevis | Dewald Brevis,,
+M Shahrukh Khan,Shahrukh Khan,Wikipedia,Khan | M Shahrukh Khan | S Khan | Shahrukh Khan,,
+C Connolly,Cooper Connolly,manual,C Connolly | Connolly | Cooper Connolly,Cooper Connolly,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+Sameer Rizvi,Sameer Rizvi,Wikipedia,Rizvi | Sameer Rizvi,,
+MK Pandey,Manish Pandey,Cricsheet register,M Pandey | MK Pandey | Manish Pandey | Pandey,,
+R Ravindra,Rachin Ravindra,Cricsheet register,R Ravindra | Rachin Ravindra | Ravindra,,
+KD Karthik,Dinesh Karthik,Cricsheet register,D Karthik | Dinesh Karthik | KD Karthik | Karthik,,
+MS Dhoni,MS Dhoni,manual,Dhoni | M S Dhoni | MS Dhoni | Mahi | Thala,,
+Rahmanullah Gurbaz,Rahmanullah Gurbaz,Wikipedia,Gurbaz | Rahmanullah | Rahmanullah Gurbaz,,
+KR Mayers,Kyle Mayers,Cricsheet register,K Mayers | KR Mayers | Kyle Mayers | Mayers,,
+SE Rutherford,Sherfane Rutherford,Cricsheet register,Rutherford | S Rutherford | SE Rutherford | Sherfane Rutherford,,
+RR Rossouw,Rilee Rossouw,Cricsheet register,R Rossouw | RR Rossouw | Rilee Rossouw | Rossouw,,
+Shahbaz Ahmed,Shahbaz Ahmed,Cricsheet scorecard name,Ahmed | S Ahmed | Shahbaz | Shahbaz Ahmed,,
+JM Bairstow,Jonny Bairstow,Cricsheet register,Bairstow | J Bairstow | JM Bairstow | Jonny Bairstow,Jonny Bairstow,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+A Mhatre,Ayush Mhatre,Wikipedia,A Mhatre | Ayush Mhatre | Mhatre,,
+DJ Hooda,Deepak Jagbir Hooda,Cricsheet register,D Hooda | DJ Hooda | Deepak Jagbir Hooda | Hooda,,
+DJ Mitchell,Daryl Mitchell,Cricsheet register,D Mitchell | DJ Mitchell | Daryl Mitchell | Mitchell,,
+R Powell,Rovman Powell,manual,Powell | R Powell | Rovman Powell,,
+Kartik Sharma,Kartik Sharma,Wikipedia,Kartik Sharma | Sharma,,
+PP Shaw,Prithvi Shaw,Cricsheet register,P Shaw | PP Shaw | Prithvi Shaw | Shaw,,
+MM Ali,Moeen Ali,Cricsheet register,Ali | M Ali | MM Ali | Moeen Ali,,
+Rashid Khan,Rashid Khan,Cricsheet scorecard name,Khan | R Khan | Rashid Khan,,
+Aniket Verma,Aniket Verma,Wikipedia,Aniket Verma | Verma,,
+J Fraser-McGurk,Jake Fraser-McGurk,Cricsheet register,Fraser-McGurk | J Fraser-McGurk | Jake Fraser-McGurk,Jake Fraser-McGurk,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+D Ferreira,Donovan Ferreira,Wikipedia,D Ferreira | Donovan Ferreira | Ferreira,,
+JJ Roy,Jason Roy,Cricsheet register,J Roy | JJ Roy | Jason Roy | Roy,,
+Atharva Taide,Atharva Taide,Wikipedia,Atharva Taide | Taide,,
+P Nissanka,Pathum Nissanka,Cricsheet register,Nissanka | P Nissanka | P. Nissanka | PN Silva | Pathum Nissanka,,
+PJ Cummins,Pat Cummins,Cricsheet register,Anderson Cummins | Cummins | P Cummins | PJ Cummins | Pat Cummins,Pat Cummins,https://en.wikipedia.org/wiki/Australian_cricket_team_in_South_Africa_in_2026%E2%80%9327
+MK Lomror,Mahipal Lomror,Wikipedia,Lomror | M K Lomror | M Lomror | MK Lomror | Mahipal Lomror,,
+Ramandeep Singh,Ramandeep Singh,Cricsheet scorecard name,Ramandeep Singh | Singh,,
+M Jansen,Marco Jansen,Cricsheet register,Jansen | M Jansen | Marco Jansen,,
+FH Allen,Finn Allen,manual,Allen | F Allen | FH Allen | Finn Allen,Finn Allen,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+A Manohar,Abhinav Manohar,Wikipedia,A Manohar | Abhinav Manohar | Manohar,,
+SN Khan,Sarfaraz Khan,manual,Khan | S Khan | S N Khan | SN Khan | Sarfaraz Khan,,
+R Ashwin,Ravi Ashwin,Cricsheet register,Ashwin | R Ashwin | Ravi Ashwin,,
+HC Brook,Harry Brook,manual,Brook | H Brook | HC Brook | Harry Brook,,
+Anuj Rawat,Anuj Rawat,Wikipedia,Anuj Rawat | Rawat,,
+MW Short,Matt Short,Cricsheet register,M Short | MW Short | Matt Short | Short,Matt Short,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+SB Dubey,Shubham Dubey,Wikipedia,Dubey | S B Dubey | SB Dubey | Shubham Dubey,,
+Sikandar Raza,Sikandar Raza,Cricsheet scorecard name,Raza | S Raza | SR Butt | Sikandar Raza,,
+KK Nair,Karun Nair,Cricsheet register,K Nair | KK Nair | Karun Nair | Nair,,
+SN Thakur,Shardul Thakur,Cricsheet register,S Thakur | SN Thakur | Shardul | Shardul Thakur | Thakur,,
+B Kumar,Bhuvneshwar Kumar,Cricsheet register,B Kumar | Bhuvneshwar Kumar | Kumar,,
+Kuldeep Yadav,Kuldeep Singh Yadav,Cricsheet register,K Yadav | Kuldeep Singh Yadav | Kuldeep Yadav | Yadav,Kuldeep Yadav,https://espncricinfo.com/player/kuldeep-yadav-559235
+SD Hope,Shai Hope,Cricsheet register,Hope | S Hope | SD Hope | Shai Hope,Shai Hope,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+MD Choudhary,,,MD Choudhary,,
+JG Bethell,Jacob Bethell,manual,Bethell | JG Bethell | Jacob Bethell,,
+AT Rayudu,Ambati Rayudu,manual,A Rayudu | A T Rayudu | AT Rayudu | Ambati Rayudu | Rayudu,,
+R Shepherd,Romario Shepherd,manual,R Shepherd | Romario Shepherd | Shepherd,,
+Harpreet Brar,Harpreet Brar,Wikipedia,Brar | H Brar | Harpreet Brar,,
+Aman Hakim Khan,Aman Hakim Khan,Wikipedia,Aman Hakim Khan | Aman Khan | Khan,,
+Azmatullah Omarzai,Azmatullah Omarzai,Wikipedia,A Omarzai | Azmatullah Omarzai | Omarzai,,
+JC Archer,Jofra Archer,Cricsheet register,Archer | J Archer | JC Archer | Jofra Archer,,
+Suryansh Shedge,Suryansh Shedge,Wikipedia,Shedge | Suryansh Shedge,,
+Arshad Khan,Arshad Khan,Wikipedia,Arshad Khan | Khan,,
+Salil Arora,Salil Arora,Cricsheet scorecard name,Arora | Salil Arora,,
+Urvil Patel,Urvil Patel,Wikipedia,Patel | Urvil Patel,,
+Harpreet Singh,Harpreet Singh Bhatia,Cricsheet register,Bhatia | H Singh | Harpreet Singh | Harpreet Singh Bhatia,,
+J Overton,Jamie Overton,manual,Craig Overton | J Overton | Jamie Overton | Overton,Jamie Overton,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+V Nigam,Vipraj Nigam,Wikipedia,Nigam | V Nigam | Vipraj Nigam,,
+Anmolpreet Singh,Anmolpreet Singh,Wikipedia,A Singh | Anmolpreet Singh | Singh,,
+N Jagadeesan,Narayan Jagadeesan,Wikipedia,Jagadeesan | N Jagadeesan | Narayan Jagadeesan,,
+GD Phillips,Glenn Phillips,Cricsheet register,G Phillips | GD Phillips | Glenn Phillips | Phillips,,
+MJ Santner,Mitchell Santner,Cricsheet register,M Santner | MJ Santner | Mitchell Santner | Santner,,
+MD Shanaka,Dasun Shanaka,Cricsheet register,D Shanaka | Dasun Shanaka | MD Shanaka | Shanaka,Dasun Shanaka,https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_Pakistan_in_2026%E2%80%9327
+PN Mankad,Prerak Mankad,Wikipedia,Mankad | PN Mankad | Prerak Mankad,,
+Lalit Yadav,Lalit Yadav,Wikipedia,L Yadav | Lalit Yadav | Yadav,,
+Himmat Singh,Himmat Singh,Wikipedia,Himmat Singh | Singh,,
+PHKD Mendis,Kamindu Mendis,Wikipedia,Kamindu Mendis | Mendis | PHKD Mendis,Kamindu Mendis,https://en.wikipedia.org/wiki/2026%E2%80%9327_Pakistan_ODI_Tri-Series
+PR Veer,Prashant Veer,Wikipedia,PR Veer | Prashant Veer | Veer,,
+C Bosch,Corbin Bosch,Cricsheet register,Bosch | C Bosch | Corbin Bosch,,
+JO Holder,Jason Holder,Cricsheet register,Holder | J Holder | JO Holder | Jason Holder,,
+SK Rasheed,Shaik Rasheed,Wikipedia,Rasheed | SK Rasheed | Shaik Rasheed,,
+AS Roy,Anukul Roy,Wikipedia,A Roy | AS Roy | Anukul Roy | Roy,,
+K Rabada,Kagiso Rabada,Cricsheet register,K Rabada | Kagiso Rabada | Rabada,,
+PBB Rajapaksa,Bhanuka Rajapaksa,manual,B Rajapaksa | Bhanuka Rajapaksa | PBB Rajapaksa | Rajapaksa,,
+HV Patel,Harshal Patel,manual,H Patel | H V Patel | HV Patel | Harshal Patel | Patel,,
+Noor Ahmad,Noor Ahmad,Wikipedia,Ahmad | Noor Ahmad,,
+Harshit Rana,Harshit Rana,Cricsheet scorecard name,Harshit Rana | Rana,,
+T Kohler-Cadmore,Tom Kohler-Cadmore,Wikipedia,Kohler-Cadmore | T Kohler-Cadmore | Tom Kohler-Cadmore,,
+A Kamboj,Anshul Kamboj,manual,A Kamboj | Anshul Kamboj | Kamboj,,
+Ravi Bishnoi,Rm Bishnoi,Cricsheet register,Bishnoi | R Bishnoi | Ravi Bishnoi | Rm Bishnoi,,
+N Sindhu,Nishant Sindhu,Wikipedia,N Sindhu | Nishant Sindhu | Sindhu,,
+MG Bracewell,Michael Bracewell,manual,Bracewell | MG Bracewell | Michael Bracewell,Michael Bracewell,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+SS Prabhudessai,Suyash Prabhudessai,Wikipedia,Prabhudessai | SS Prabhudessai | Suyash Prabhudessai | Suyash S Prabhudessai,,
+Vivrant Sharma,Vivrant Sharma,Wikipedia,Sharma | Vivrant Sharma,,
+DL Chahar,Deepak Chahar,ESPNcricinfo,Chahar | D Chahar | D L Chahar | DL Chahar | Deepak Chahar,Deepak Chahar,ESPNcricinfo
+Shivang Kumar,Shivang Kumar,Cricsheet scorecard name,Kumar | Shivang Kumar,,
+PWH de Silva,Wanindu Hasaranga,Cricsheet register,Hasaranga | PWH de Silva | W Hasaranga | Wanindu Hasaranga,,
+RV Patel,Ripal Patel,Wikipedia,Patel | RV Patel | Ripal Patel,,
+Vishnu Vinod,Vishnu Vinod,Wikipedia,V Vinod | Vinod | Vishnu Vinod,,
+A Nortje,Anrich Nortje,Cricsheet register,A Nortje | Anrich Nortje | Nortje,,
+Mohammed Shami,Mohammed Shami,Cricsheet scorecard name,M Shami | Mohammed Shami | Shami,,
+K Gowtham,Krishnappa Gowtham,ESPNcricinfo,Gowtham | Gowtham K | K Gowtham | Krishnappa Gowtham,Krishnappa Gowtham,ESPNcricinfo
+PP Chawla,Piyush Chawla,Cricsheet register,Chawla | P Chawla | PP Chawla | Piyush Chawla,,
+TA Boult,Trent Boult,Cricsheet register,Boult | T Boult | TA Boult | Trent Boult,Trent Boult,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+JD Unadkat,Jaydev Unadkat,Cricsheet register,J Unadkat | JD Unadkat | Jaydev Unadkat | Unadkat,,
+AA Kulkarni,,,AA Kulkarni,,
+G Coetzee,Gerald Coetzee,Cricsheet register,Coetzee | G Coetzee | GW Coetzee | Gerald Coetzee,,
+SU Parakh,,,SU Parakh,,
+UT Yadav,Umesh Yadav,Cricsheet register,U Yadav | UT Yadav | Umesh Yadav | Yadav,,
+DJ Willey,David Willey,manual,D Willey | DJ Willey | David Willey | Willey,,
+Rasikh Salam,Rasikh Salam,Wikipedia,R Salam | Rasikh Salam | Salam,,
+Mohammad Nabi,Mohammad Nabi,Wikipedia,M Nabi | Mohammad Nabi | Nabi,,
+Tanush Kotian,Tanush Kotian,Wikipedia,Kotian | Tanush Kotian,,
+A Mishra,Amit Mishra,Cricsheet register,A Mishra | A R Mishra | Amit Mishra | Mishra,,
+Mohammed Siraj,Mohammed Siraj,Cricsheet register,M Siraj | Md Siraj | Mohammed Siraj | Siraj,Mohammed Siraj,https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_2026%E2%80%9327
+JR Hazlewood,Josh Hazlewood,Cricsheet register,Hazlewood | J Hazlewood | JR Hazlewood | Josh Hazlewood,Josh Hazlewood,https://en.wikipedia.org/wiki/Australian_cricket_team_in_South_Africa_in_2026%E2%80%9327
+KV Sharma,Karn Sharma,Cricsheet register,K Sharma | KV Sharma | Karan Sharma | Karn Sharma | Sharma,,
+DS Rathi,Digvesh Rathi,ESPNcricinfo,DS Rathi | Digvesh Rathi | Rathi,Digvesh Rathi,ESPNcricinfo
+Arshdeep Singh,Arshdeep Singh,Cricsheet scorecard name,A Singh | Arshdeep Singh | Singh,Arshdeep Singh,https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_2026%E2%80%9327
+Mukesh Kumar,Mukesh Kumar,Cricsheet scorecard name,Kumar | M Kumar | Mukesh Kumar,,
+RD Chahar,Rahul Chahar,ESPNcricinfo,Chahar | R Chahar | R D Chahar | RD Chahar | Rahul Chahar,Rahul Chahar,ESPNcricinfo
+MA Starc,Mitchell Starc,Cricsheet register,M Starc | MA Starc | Mitchell Starc | Starc,Mitchell Starc,https://en.wikipedia.org/wiki/Australian_cricket_team_in_South_Africa_in_2026%E2%80%9327
+JJ Bumrah,Jasprit Bumrah,Cricsheet register,Bumrah | J B | J Bumrah | JJ Bumrah | Jasprit Bumrah,Jasprit Bumrah,https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_2026%E2%80%9327
+N Burger,Nandre Burger,manual,Burger | N Burger | Nandre Burger,,
+TU Deshpande,Tushar Deshpande,ESPNcricinfo,Deshpande | T Deshpande | TU Deshpande | Tushar Deshpande | Tushar U Deshpande,Tushar Deshpande,ESPNcricinfo
+Yash Thakur,Yash Thakur,Cricsheet scorecard name,Thakur | Y R Thakur | YR Thakur | Yash Thakur,,
+Akash Madhwal,Akash Madhwal,Cricsheet scorecard name,Akash Madhwal | Madhwal | Madhwal A,,
+Vijaykumar Vyshak,Vijaykumar Vyshak,Cricsheet scorecard name,V Vyshak | Vijaykumar Vyshak | Vyshak,,
+E Malinga,Eshan Malinga,Wikipedia,E Malinga | Eshan Malinga | Malinga,,
+YS Chahal,Yuzvendra Chahal,Cricsheet register,Chahal | Y Chahal | YS Chahal | Yuzvendra Chahal,,
+CV Varun,Varun Chakravarthy,ESPNcricinfo,CV Varun | Chakravarthy | V Chakravarthy | Varun Chakravarthy,Varun Chakravarthy,https://www.espncricinfo.com/cricketers/varun-chakravarthy-1108375
+I Sharma,Ishant Sharma,Cricsheet register,I Sharma | Ishant Sharma | Sharma,,
+Kartik Tyagi,Kartik Tyagi,Cricsheet scorecard name,K Tyagi | Kartik Tyagi | Tyagi,,
+M Pathirana,Matheesha Pathirana,manual,M Pathirana | Matheesha Pathirana | Pathirana,,
+Yash Dayal,Yash Dayal,Cricsheet scorecard name,Dayal | Yash Dayal,,
+MM Sharma,Mohit Sharma,Cricsheet register,M Sharma | MM Sharma | Mohit Sharma | Sharma,,
+VG Arora,Vaibhav Arora,manual,Arora | VG Arora | Vaibhav Arora | Vaibhav G Arora,,
+Prince Yadav,Prince Yadav,Wikipedia,Prince Yadav | Yadav,,
+M Prasidh Krishna,Prasidh Krishna,manual,Krishna | M Prasidh | M Prasidh Krishna | P Krishna | Prasidh Krishna,Prasidh Krishna,https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_2026%E2%80%9327
+Suyash Sharma,Suyash Sharma,Cricsheet scorecard name,Sharma | Suyash Sharma,,
+KK Ahmed,Khaleel Ahmed,ESPNcricinfo,Ahmed | K Ahmed | KK Ahmed | Khaleel Ahmed | S K K Ahmed,Khaleel Ahmed,ESPNcricinfo
+M Markande,Mayank Markande,Cricsheet register,M Markande | Markande | Mayank Markande,,
+Naveen-ul-Haq,Naveen-ul-Haq,Cricsheet scorecard name,Naveen-ul-Haq,,
+Mohsin Khan,Mohsin Khan,Cricsheet scorecard name,Khan | Mohsin Khan,,
+R Sai Kishore,Sai Kishore,manual,Kishore | R Sai Kishore | RS Kishore | Ravisrinivasan Sai Kishore | Sai Kishore,,
+T Natarajan,Thangarasu Natarajan,Cricsheet register,Natarajan | T Natarajan | Thangarasu Natarajan,,
+Sandeep Sharma,Sandeep Sharma,Cricsheet scorecard name,S Sharma | Sandeep Sharma | Sharma,,
+Avesh Khan,Avesh Khan,manual,A Khan | Aavesh Khan | Avesh Khan | Khan,,
+M Theekshana,Maheesh Theekshana,manual,M Theekshana | Maheesh Theekshana | Theekshana,Maheesh Theekshana,https://en.wikipedia.org/wiki/2026%E2%80%9327_Pakistan_ODI_Tri-Series
+TL Seifert,Tim Seifert,manual (general knowledge); to verify,Seifert | T Seifert | TL Seifert | Tim Seifert,Tim Seifert,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+AF Milne,Adam Milne,manual (general knowledge); to verify,A Milne | AF Milne | Adam Milne | Milne,,
+WIA Fernando,Avishka Fernando,https://www.espncricinfo.com/cricketers/avishka-fernando-784369,Avishka Fernando | WIA Fernando,Avishka Fernando,https://www.espncricinfo.com/cricketers/avishka-fernando-784369
+BKG Mendis,Kusal Mendis,https://www.espncricinfo.com/cricketers/kusal-mendis-629074,BKG Mendis | Kusal Mendis,Kusal Mendis,https://www.espncricinfo.com/cricketers/kusal-mendis-629074
+DN Wellalage,Dunith Wellalage,https://www.espncricinfo.com/cricketers/dunith-wellalage-1152427,DN Wellalage | Dunith Wellalage,Dunith Wellalage,https://www.espncricinfo.com/cricketers/dunith-wellalage-1152427
+AM Fernando,Asitha Fernando,https://www.espncricinfo.com/cricketers/asitha-fernando-786925,AM Fernando | Asitha Fernando,Asitha Fernando,https://www.espncricinfo.com/cricketers/asitha-fernando-786925
+B Fernando,Binura Fernando,https://www.espncricinfo.com/cricketers/binura-fernando-629080,B Fernando | Binura Fernando,Binura Fernando,https://www.espncricinfo.com/cricketers/binura-fernando-629080
+C Wickramasinghe,Chamindu Wickramasinghe,https://www.espncricinfo.com/cricketers/chamindu-wickramasinghe-1186658/matches,C Wickramasinghe | Chamindu Wickramasinghe,Chamindu Wickramasinghe,https://www.espncricinfo.com/cricketers/chamindu-wickramasinghe-1186658/matches
+D Madushanka,Dilshan Madushanka,https://www.espncricinfo.com/cricketers/dilshan-madushanka-793007,D Madushanka | Dilshan Madushanka,Dilshan Madushanka,https://www.espncricinfo.com/cricketers/dilshan-madushanka-793007
+J Liyanage,Janith Liyanage,https://www.espncricinfo.com/cricketers/janith-liyanage-681681,J Liyanage | Janith Liyanage,Janith Liyanage,https://www.espncricinfo.com/cricketers/janith-liyanage-681681
+N Thushara,Nuwan Thushara,https://www.espncricinfo.com/cricketers/nuwan-thushara-955235,N Thushara | Nuwan Thushara,Nuwan Thushara,https://www.espncricinfo.com/cricketers/nuwan-thushara-955235
+P Rathnayake,Pavan Rathnayake,https://www.espncricinfo.com/cricketers/pavan-rathnayake-1171180,P Rathnayake | Pavan Rathnayake,Pavan Rathnayake,https://www.espncricinfo.com/cricketers/pavan-rathnayake-1171180
+SSD Arachchige,Sahan Arachchige,https://www.espncricinfo.com/cricketers/sahan-arachchige-693975,SSD Arachchige | Sahan Arachchige,Sahan Arachchige,https://www.espncricinfo.com/cricketers/sahan-arachchige-693975
+LU Igalagamage,Lahiru Udara,https://www.espncricinfo.com/cricketers/lahiru-udara-704693,LU Igalagamage | Lahiru Udara,Lahiru Udara,https://www.espncricinfo.com/cricketers/lahiru-udara-704693
+AT Carey,Alex Carey,https://www.espncricinfo.com/cricketers/alex-carey-326434,AT Carey | Alex Carey,Alex Carey,https://www.espncricinfo.com/cricketers/alex-carey-326434
+Auqib Nabi,Auqib Nabi,https://www.espncricinfo.com/cricketers/auqib-nabi-1159732/matches,Auqib Nabi,Auqib Nabi,https://www.espncricinfo.com/cricketers/auqib-nabi-1159732/matches
+BJ Jacobs,Bevon Jacobs,https://www.espncricinfo.com/cricketers/bevon-jacobs-1410577,BJ Jacobs | Bevon Jacobs,Bevon Jacobs,https://www.espncricinfo.com/cricketers/bevon-jacobs-1410577
+BJ Webster,Beau Webster,https://www.espncricinfo.com/cricketers/beau-webster-381329,BJ Webster | Beau Webster,Beau Webster,https://www.espncricinfo.com/cricketers/beau-webster-381329
+Gurnoor Brar,Gurnoor Brar,https://www.espncricinfo.com/cricketers/gurnoor-brar-1287033,Gurnoor Brar,Gurnoor Brar,https://www.espncricinfo.com/cricketers/gurnoor-brar-1287033
+JA Duffy,Jacob Duffy,https://www.espncricinfo.com/cricketers/jacob-duffy-547766/news,JA Duffy | Jacob Duffy,Jacob Duffy,https://www.espncricinfo.com/cricketers/jacob-duffy-547766/news
+M Labuschagne,Marnus Labuschagne,https://www.espncricinfo.com/cricketers/marnus-labuschagne-787987,M Labuschagne | Marnus Labuschagne,Marnus Labuschagne,https://www.espncricinfo.com/cricketers/marnus-labuschagne-787987
+MJ Suthar,Manav Suthar,https://www.espncricinfo.com/cricketers/manav-suthar-1175426,MJ Suthar | Manav Suthar,Manav Suthar,https://www.espncricinfo.com/cricketers/manav-suthar-1175426
+MP Yadav,Mayank Yadav,https://www.espncricinfo.com/cricketers/mayank-yadav-1292563,MP Yadav | Mayank Yadav,Mayank Yadav,https://www.espncricinfo.com/cricketers/mayank-yadav-1292563
+MT Renshaw,Matt Renshaw,https://www.espncricinfo.com/cricketers/matt-renshaw-722303,MT Renshaw | Matt Renshaw,Matt Renshaw,https://www.espncricinfo.com/cricketers/matt-renshaw-722303
+NM Lyon,Nathan Lyon,https://www.espncricinfo.com/cricketers/nathan-lyon-272279,NM Lyon | Nathan Lyon,Nathan Lyon,https://www.espncricinfo.com/cricketers/nathan-lyon-272279
+M Kapp,Marizanne Kapp,https://www.espncricinfo.com/cricketers/marizanne-kapp-351836,M Kapp | Marizanne Kapp,Marizanne Kapp,https://www.espncricinfo.com/cricketers/marizanne-kapp-351836
+S Mandhana,Smriti Mandhana,https://www.espncricinfo.com/cricketers/smriti-mandhana-597806,S Mandhana | Smriti Mandhana,Smriti Mandhana,https://www.espncricinfo.com/cricketers/smriti-mandhana-597806
+SPD Smith,Steven Smith,https://www.espncricinfo.com/cricketers/steven-smith-267192,SPD Smith | Steven Smith | Steve Smith,Steve Smith,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+SM Boland,Scott Boland,https://www.espncricinfo.com/cricketers/scott-boland-446548/bowling-batting-stats,SM Boland | Scott Boland,Scott Boland,https://www.espncricinfo.com/cricketers/scott-boland-446548/bowling-batting-stats
+MJ Clarke,Michael Clarke,https://www.espncricinfo.com/cricketers/michael-clarke-4578,MJ Clarke | Michael Clarke,Michael Clarke,https://www.espncricinfo.com/cricketers/michael-clarke-4578
+NJ Maddinson,Nic Maddinson,https://www.espncricinfo.com/cricketers/nic-maddinson-333780,NJ Maddinson | Nic Maddinson,Nic Maddinson,https://www.espncricinfo.com/cricketers/nic-maddinson-333780
+Saransh Jain,Saransh Jain,https://www.espncricinfo.com/cricketers/saransh-jain-731381,Saransh Jain,Saransh Jain,https://www.espncricinfo.com/cricketers/saransh-jain-731381
+Sineth Jayawardena,Sineth Jayawardena,https://www.espncricinfo.com/cricketers/sineth-jayawardena-1302642,Sineth Jayawardena,Sineth Jayawardena,https://www.espncricinfo.com/cricketers/sineth-jayawardena-1302642
+V Viyaskanth,Vijayakanth Viyaskanth,https://www.espncricinfo.com/cricketers/vijayakanth-viyaskanth-1153149,V Viyaskanth | Vijayakanth Viyaskanth,Vijayakanth Viyaskanth,https://www.espncricinfo.com/cricketers/vijayakanth-viyaskanth-1153149
+MJ Fisher,Matthew Fisher,https://www.espncricinfo.com/cricketers/team/new-zealand-5/caps/test-1,MJ Fisher | Matthew Fisher,Matthew Fisher,https://www.espncricinfo.com/cricketers/team/new-zealand-5/caps/test-1
+NG Smith,Nathan Smith,https://www.espncricinfo.com/cricketers/nathan-smith-959771,NG Smith | Nathan Smith,Nathan Smith,https://www.espncricinfo.com/cricketers/nathan-smith-959771
+Z Khan,Zaheer Khan,https://www.espncricinfo.com/cricketers/zaheer-khan-30102,Z Khan | Zaheer Khan,Zaheer Khan,https://www.espncricinfo.com/cricketers/zaheer-khan-30102
+BJ Bennett,Brian Bennett,https://www.espncricinfo.com/cricketers/brian-bennett-1071484,BJ Bennett | Brian Bennett,Brian Bennett,https://www.espncricinfo.com/cricketers/brian-bennett-1071484
+B Muzarabani,Blessing Muzarabani,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Zimbabwe_Twenty20_International_cricketers",B Muzarabani | Blessing Muzarabani,,
+D Myers,Dion Myers,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Zimbabwe_Twenty20_International_cricketers",D Myers | Dion Myers,,
+RP Burl,Ryan Burl,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Zimbabwe_Twenty20_International_cricketers",RP Burl | Ryan Burl,,
+T Marumani,Tadiwanashe Marumani,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Zimbabwe_Twenty20_International_cricketers",T Marumani | Tadiwanashe Marumani,,
+TT Maposa,Tinotenda Maposa,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Zimbabwe_Twenty20_International_cricketers",TT Maposa | Tinotenda Maposa,,
+W Madhevere,Wessly Madhevere,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Zimbabwe_Twenty20_International_cricketers",W Madhevere | Wessly Madhevere,,
+AJ Hosein,Akeal Hosein,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_West_Indies_Twenty20_International_cricketers",AJ Hosein | Akeal Hosein,,
+BA King,Brandon King,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_West_Indies_Twenty20_International_cricketers",BA King | Brandon King,,
+G Motie,Gudakesh Motie,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_West_Indies_Twenty20_International_cricketers",G Motie | Gudakesh Motie,,
+RL Chase,Roston Chase,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_West_Indies_Twenty20_International_cricketers",RL Chase | Roston Chase,,
+S Joseph,Shamar Joseph,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_West_Indies_Twenty20_International_cricketers",S Joseph | Shamar Joseph,,
+SA Abbott,Sean Abbott,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Australia_Twenty20_International_cricketers",SA Abbott | Sean Abbott,Sean Abbott,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+XC Bartlett,Xavier Bartlett,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Australia_Twenty20_International_cricketers",XC Bartlett | Xavier Bartlett,Xavier Bartlett,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+AU Rashid,Adil Rashid,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_England_Twenty20_International_cricketers",AU Rashid | Adil Rashid,,
+LA Dawson,Liam Dawson,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_England_Twenty20_International_cricketers",LA Dawson | Liam Dawson,,
+KA Jamieson,Kyle Jamieson,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_New_Zealand_Twenty20_International_cricketers",KA Jamieson | Kyle Jamieson,,
+MJ Henry,Matt Henry,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_New_Zealand_Twenty20_International_cricketers",MJ Henry | Matt Henry,,
+MS Chapman,Mark Chapman,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_New_Zealand_Twenty20_International_cricketers",MS Chapman | Mark Chapman,Mark Chapman,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+KA Maharaj,Keshav Maharaj,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_South_Africa_Twenty20_International_cricketers",KA Maharaj | Keshav Maharaj,,
+L Ngidi,Lungi Ngidi,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_South_Africa_Twenty20_International_cricketers",L Ngidi | Lungi Ngidi,,
+K Mishara,Kamil Mishara,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Sri_Lanka_Twenty20_International_cricketers",K Mishara | Kamil Mishara,Kamil Mishara,https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_Pakistan_in_2026%E2%80%9327
+Rm Bishnoi,Ravi Bishnoi,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_Twenty20_International_cricketers",Rm Bishnoi | Ravi Bishnoi,,
+A Gardner,Ashleigh Gardner,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Australia_women_Twenty20_International_cricketers",A Gardner | Ashleigh Gardner,Ashleigh Gardner,https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+A Sutherland,Annabel Sutherland,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Australia_women_Twenty20_International_cricketers",A Sutherland | Annabel Sutherland,Annabel Sutherland,https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+AJ Healy,Alyssa Healy,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Australia_women_Twenty20_International_cricketers",AJ Healy | Alyssa Healy,,
+BL Mooney,Beth Mooney,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Australia_women_Twenty20_International_cricketers",BL Mooney | Beth Mooney,Beth Mooney,https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+EA Perry,Ellyse Perry,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Australia_women_Twenty20_International_cricketers",EA Perry | Ellyse Perry,Ellyse Perry,https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+KJ Garth,Kim Garth,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Australia_women_Twenty20_International_cricketers",KJ Garth | Kim Garth,,
+P Litchfield,Phoebe Litchfield,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Australia_women_Twenty20_International_cricketers",P Litchfield | Phoebe Litchfield,Phoebe Litchfield,https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+G Wareham,Georgia Wareham,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Australia_women_Twenty20_International_cricketers",G Wareham | Georgia Wareham,Georgia Wareham,https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+GM Harris,Grace Harris,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Australia_women_Twenty20_International_cricketers",GM Harris | Grace Harris,Grace Harris,https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+MM Lanning,Meg Lanning,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Australia_women_Twenty20_International_cricketers",MM Lanning | Meg Lanning,Meg Lanning,https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+CE Dean,Charlie Dean,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_England_women_Twenty20_International_cricketers",CE Dean | Charlie Dean,,
+LCN Smith,Linsey Smith,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_England_women_Twenty20_International_cricketers",LCN Smith | Linsey Smith,,
+NR Sciver-Brunt,Nat Sciver-Brunt,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_England_women_Twenty20_International_cricketers",NR Sciver-Brunt | Nat Sciver-Brunt,Nat Sciver-Brunt,https://www.espncricinfo.com/cricketers/nat-sciver-brunt-515905
+S Ecclestone,Sophie Ecclestone,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_England_women_Twenty20_International_cricketers",S Ecclestone | Sophie Ecclestone,Sophie Ecclestone,https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+S Glenn,Sarah Glenn,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_England_women_Twenty20_International_cricketers",S Glenn | Sarah Glenn,,
+AC Kerr,Amelia Kerr,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_New_Zealand_women_Twenty20_International_cricketers",AC Kerr | Amelia Kerr,Amelia Kerr,https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+BM Halliday,Brooke Halliday,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_New_Zealand_women_Twenty20_International_cricketers",BM Halliday | Brooke Halliday,,
+JM Kerr,Jess Kerr,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_New_Zealand_women_Twenty20_International_cricketers",JM Kerr | Jess Kerr,,
+NH Patel,Nensi Patel,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_New_Zealand_women_Twenty20_International_cricketers",NH Patel | Nensi Patel,,
+RA Mair,Rosemary Mair,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_New_Zealand_women_Twenty20_International_cricketers",RA Mair | Rosemary Mair,,
+SFM Devine,Sophie Devine,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_New_Zealand_women_Twenty20_International_cricketers",SFM Devine | Sophie Devine,Sophie Devine,https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+SW Bates,Suzie Bates,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_New_Zealand_women_Twenty20_International_cricketers",SW Bates | Suzie Bates,,
+A Khaka,Ayabonga Khaka,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_South_Africa_women_Twenty20_International_cricketers",A Khaka | Ayabonga Khaka,,
+CL Tryon,Chloe Tryon,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_South_Africa_women_Twenty20_International_cricketers",CL Tryon | Chloe Tryon,,
+K Reyneke,Kayla Reyneke,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_South_Africa_women_Twenty20_International_cricketers",K Reyneke | Kayla Reyneke,,
+L Wolvaardt,Laura Wolvaardt,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_South_Africa_women_Twenty20_International_cricketers",L Wolvaardt | Laura Wolvaardt,Laura Wolvaardt,https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+M Klaas,Masabata Klaas,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_South_Africa_women_Twenty20_International_cricketers",M Klaas | Masabata Klaas,,
+N Mlaba,Nonkululeko Mlaba,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_South_Africa_women_Twenty20_International_cricketers",N Mlaba | Nonkululeko Mlaba,,
+N de Klerk,Nadine de Klerk,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_South_Africa_women_Twenty20_International_cricketers",N de Klerk | Nadine de Klerk,Nadine de Klerk,https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+S Jafta,Sinalo Jafta,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_South_Africa_women_Twenty20_International_cricketers",S Jafta | Sinalo Jafta,,
+T Brits,Tazmin Brits,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_South_Africa_women_Twenty20_International_cricketers",T Brits | Tazmin Brits,,
+S Ismail,Shabnim Ismail,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_South_Africa_women_Twenty20_International_cricketers",S Ismail | Shabnim Ismail,Shabnim Ismail,https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+I Dulani,Imesha Dulani,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Sri_Lanka_women_Twenty20_International_cricketers",I Dulani | Imesha Dulani,,
+NND de Silva,Nilakshi de Silva,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Sri_Lanka_women_Twenty20_International_cricketers",NND de Silva | Nilakshi de Silva,,
+ASS Fletcher,Afy Fletcher,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_West_Indies_women_Twenty20_International_cricketers",ASS Fletcher | Afy Fletcher,,
+CA Henry,Chinelle Henry,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_West_Indies_women_Twenty20_International_cricketers",CA Henry | Chinelle Henry,Chinelle Henry,https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+DJS Dottin,Deandra Dottin,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_West_Indies_women_Twenty20_International_cricketers",DJS Dottin | Deandra Dottin,,
+HK Matthews,Hayley Matthews,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_West_Indies_women_Twenty20_International_cricketers",HK Matthews | Hayley Matthews,Hayley Matthews,https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+K Ramharack,Karishma Ramharack,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_West_Indies_women_Twenty20_International_cricketers",K Ramharack | Karishma Ramharack,,
+B Biza,Beloved Biza,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Zimbabwe_women_Twenty20_International_cricketers",B Biza | Beloved Biza,,
+K Chigora,Kudzai Chigora,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Zimbabwe_women_Twenty20_International_cricketers",K Chigora | Kudzai Chigora,,
+M Mupachikwa,Modester Mupachikwa,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Zimbabwe_women_Twenty20_International_cricketers",M Mupachikwa | Modester Mupachikwa,,
+N Gwanzura,Nyasha Gwanzura,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Zimbabwe_women_Twenty20_International_cricketers",N Gwanzura | Nyasha Gwanzura,,
+N Sibanda,Nomvelo Sibanda,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Zimbabwe_women_Twenty20_International_cricketers",N Sibanda | Nomvelo Sibanda,,
+T Makusha,Tendai Makusha,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Zimbabwe_women_Twenty20_International_cricketers",T Makusha | Tendai Makusha,,
+C Murray,Cara Murray,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Ireland_women_Twenty20_International_cricketers",C Murray | Cara Murray,,
+GH Lewis,Gaby Lewis,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Ireland_women_Twenty20_International_cricketers",GH Lewis | Gaby Lewis,,
+O Prendergast,Orla Prendergast,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Ireland_women_Twenty20_International_cricketers",O Prendergast | Orla Prendergast,Orla Prendergast,https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+S Mostary,Sobhana Mostary,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Bangladesh_women_Twenty20_International_cricketers",S Mostary | Sobhana Mostary,,
+A Reddy,Arundhati Reddy,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",A Reddy | Arundhati Reddy,,
+DB Sharma,Deepti Sharma,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",DB Sharma | Deepti Sharma,Deepti Sharma,https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+JI Rodrigues,Jemimah Rodrigues,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",JI Rodrigues | Jemimah Rodrigues,Jemimah Rodrigues,https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+RM Ghosh,Richa Ghosh,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",RM Ghosh | Richa Ghosh,Richa Ghosh,https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+H Kaur,Harmanpreet Kaur,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",H Kaur | Harmanpreet Kaur,Harmanpreet Kaur,https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+S Rana,Sneh Rana,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",S Rana | Sneh Rana,,
+RS Gayakwad,Rajeshwari Gayakwad,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",RS Gayakwad | Rajeshwari Gayakwad,,
+H Deol,Harleen Deol,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",H Deol | Harleen Deol,,
+S Pandey,Shikha Pandey,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",S Pandey | Shikha Pandey,,
+AB Kaur,Amanjot Kaur,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",AB Kaur | Amanjot Kaur,,
+KP Navgire,Kiran Navgire,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",KP Navgire | Kiran Navgire,,
+YH Bhatia,Yastika Bhatia,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",YH Bhatia | Yastika Bhatia,Yastika Bhatia,https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+NSS Sharma,Nandani Sharma,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",NSS Sharma | Nandani Sharma,,
+D Hemalatha,Dayalan Hemalatha,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",D Hemalatha | Dayalan Hemalatha,,
+KS Gautam,Kashvee Gautam,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",KS Gautam | Kashvee Gautam,,
+G Kamalini,Gunalan Kamalini,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",G Kamalini | Gunalan Kamalini,,
+M Mani,Minnu Mani,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",M Mani | Minnu Mani,,
+KS Ahuja,Kanika Ahuja,"Wikipedia team T20I list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_India_women_Twenty20_International_cricketers",KS Ahuja | Kanika Ahuja,,
+CJ Boyce,Cameron Boyce,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Adelaide_Strikers_players",CJ Boyce | Cameron Boyce,,
+C Munro,Colin Munro,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/colin-munro-232359,C Munro | Colin Munro,Colin Munro,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/colin-munro-232359
+M Bryant,Max Bryant,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Brisbane_Heat_cricketers",M Bryant | Max Bryant,Max Bryant,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+MP Kuhnemann,Matthew Kuhnemann,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Brisbane_Heat_cricketers",MP Kuhnemann | Matthew Kuhnemann,Matthew Kuhnemann,https://www.cricket.com.au/news/4573063/australia-test-squad-south-africa-tour-2026-selection-labuschagne-renshaw-cummins-starc-cooper-kuhnemann-neser
+BR McDermott,Ben McDermott,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Hobart_Hurricanes_cricketers",BR McDermott | Ben McDermott,Ben McDermott,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+MJ Owen,Mitchell Owen,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/mitchell-owen-1213979,MJ Owen | Mitchell Owen,Mitch Owen,https://www.espncricinfo.com/story/mitch-owen-earns-sa20-deal-on-the-back-of-bbl-heroics-1471213
+MS Wade,Matthew Wade,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Hobart_Hurricanes_cricketers",MS Wade | Matthew Wade,,
+NT Ellis,Nathan Ellis,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Hobart_Hurricanes_cricketers",NT Ellis | Nathan Ellis,Nathan Ellis,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+RP Meredith,Riley Meredith,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Hobart_Hurricanes_cricketers",RP Meredith | Riley Meredith,,
+DA Payne,David Payne,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/david-payne-362710,DA Payne | David Payne,David Payne,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/david-payne-362710
+JP Behrendorff,Jason Behrendorff,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Perth_Scorchers_cricketers",JP Behrendorff | Jason Behrendorff,Jason Behrendorff,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+M Beardman,Mahli Beardman,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/mahli-beardman-1393948,M Beardman | Mahli Beardman,Mahli Beardman,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/mahli-beardman-1393948
+M Klinger,Michael Klinger,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Perth_Scorchers_cricketers",M Klinger | Michael Klinger,,
+BAD Manenti,Ben Manenti,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Sydney_Sixers_cricketers",BAD Manenti | Ben Manenti,,
+BJ Dwarshuis,Ben Dwarshuis,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Sydney_Sixers_cricketers",BJ Dwarshuis | Ben Dwarshuis,Ben Dwarshuis,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+J Edwards,Jack Edwards,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Sydney_Sixers_cricketers",J Edwards | Jack Edwards,,
+JA Davies,Joel Davies,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Sydney_Sixers_cricketers",JA Davies | Joel Davies,,
+T Murphy,Todd Murphy,"Wikipedia BBL team list, unique initial+surname match: https://en.wikipedia.org/wiki/List_of_Sydney_Sixers_cricketers",T Murphy | Todd Murphy,,
+A Zampa,Adam Zampa,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/adam-zampa-379504,A Zampa | Adam Zampa,Adam Zampa,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/adam-zampa-379504
+PM Siddle,Peter Siddle,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/peter-siddle-7898 (australia/content/player/7898.html),PM Siddle | Peter Siddle,Peter Siddle,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/peter-siddle-7898 (australia/content/player/7898.html)
+SH Johnson,Spencer Johnson,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/spencer-johnson-1123718,SH Johnson | Spencer Johnson,Spencer Johnson,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/spencer-johnson-1123718
+T Shamsi,Tabraiz Shamsi,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/tabraiz-shamsi-379145,T Shamsi | Tabraiz Shamsi,Tabraiz Shamsi,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/tabraiz-shamsi-379145
+CJ Jordan,Chris Jordan,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/chris-jordan-288992,CJ Jordan | Chris Jordan,Chris Jordan,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/chris-jordan-288992
+TK Curran,Tom Curran,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/tom-curran-550235,TK Curran | Tom Curran,Tom Curran,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/tom-curran-550235
+RJW Topley,Reece Topley,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/reece-topley-461632,RJW Topley | Reece Topley,Reece Topley,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/reece-topley-461632
+SW Billings,Sam Billings,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/sam-billings-297628,SW Billings | Sam Billings,Sam Billings,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/sam-billings-297628
+T Sangha,Tanveer Sangha,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/tanveer-sangha-1170471,T Sangha | Tanveer Sangha,Tanveer Sangha,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/tanveer-sangha-1170471
+L Wood,Luke Wood,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/luke-wood-573170,L Wood | Luke Wood,Luke Wood,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/luke-wood-573170
+HJ Manenti,Harry Manenti,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/harry-manenti-1323417,HJ Manenti | Harry Manenti,Harry Manenti,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/harry-manenti-1323417
+OJ Peake,Ollie Peake,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/oliver-peake-1418371,OJ Peake | Ollie Peake,Ollie Peake,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/oliver-peake-1418371
+J Brown,Josh Brown,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/josh-brown-1223047,J Brown | Josh Brown,Josh Brown,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/josh-brown-1223047
+AJ Tye,Andrew Tye,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/andrew-tye-459508,AJ Tye | Andrew Tye,Andrew Tye,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/andrew-tye-459508
+DR Sams,Daniel Sams,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/daniel-sams-826901,DR Sams | Daniel Sams,Daniel Sams,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/daniel-sams-826901
+JA Richardson,Jhye Richardson,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/jhye-richardson-774223 (australia/content/player/774223.html),JA Richardson | Jhye Richardson,Jhye Richardson,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/jhye-richardson-774223 (australia/content/player/774223.html)
+L Pope,Lloyd Pope,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/lloyd-pope-1076721,L Pope | Lloyd Pope,Lloyd Pope,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/lloyd-pope-1076721
+PI Walter,Paul Walter,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/paul-walter-909225,PI Walter | Paul Walter,Paul Walter,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/paul-walter-909225
+TS Rogers,Tom Rogers,"ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/tom-rogers-627627 (Thomas Stewart Rogers, Melbourne Renegades)",TS Rogers | Tom Rogers,Tom Rogers,"ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/tom-rogers-627627 (Thomas Stewart Rogers, Melbourne Renegades)"
+W Sutherland,Will Sutherland,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/will-sutherland-1076722,W Sutherland | Will Sutherland,Will Sutherland,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/will-sutherland-1076722
+TP Kanwar,Tanuja Kanwer,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,TP Kanwar | Tanuja Kanwer,Tanuja Kanwer,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+TG Norris,Tara Norris,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,TG Norris | Tara Norris,Tara Norris,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+LK Bell,Lauren Bell,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,LK Bell | Lauren Bell,Lauren Bell,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+LK Hamilton,Lucy Hamilton,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,LK Hamilton | Lucy Hamilton,Lucy Hamilton,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+G Voll,Georgia Voll,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,G Voll | Georgia Voll,Georgia Voll,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+N Shree Charani,N Sree Charani,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,N Shree Charani | N Sree Charani,N Sree Charani,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+S Gupta,Sanskriti Gupta,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,S Gupta | Sanskriti Gupta,Sanskriti Gupta,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+D Vrinda,Vrinda Dinesh,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,D Vrinda | Vrinda Dinesh,Vrinda Dinesh,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+BS Fulmali,Bharti Fulmali,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,BS Fulmali | Bharti Fulmali,Bharti Fulmali,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+SS Pawar,Sahana Pawar,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,SS Pawar | Sahana Pawar,Sahana Pawar,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+SR Giri,Shipra Giri,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,SR Giri | Shipra Giri,Shipra Giri,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+P Rawat,Prema Rawat,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,P Rawat | Prema Rawat,Prema Rawat,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+S Sehrawat,Shweta Sehrawat,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,S Sehrawat | Shweta Sehrawat,Shweta Sehrawat,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+DD Kasat,Disha Kasat,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,DD Kasat | Disha Kasat,Disha Kasat,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+SR Patil,Shreyanka Patil,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,SR Patil | Shreyanka Patil,Shreyanka Patil,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+S Asha,Asha Sobhana,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,S Asha | Asha Sobhana,Asha Sobhana,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+S Molineux,Sophie Molineux,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,S Molineux | Sophie Molineux,Sophie Molineux,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+AB Sharma,Anushka Sharma,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,AB Sharma | Anushka Sharma,Anushka Sharma,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+RP Yadav,Radha Yadav,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,RP Yadav | Radha Yadav,Radha Yadav,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+NS Prasad,Niki Prasad,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,NS Prasad | Niki Prasad,Niki Prasad,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+KE Bryce,Kathryn Bryce,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,KE Bryce | Kathryn Bryce,Kathryn Bryce,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+K Goud,Kranti Goud,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,K Goud | Kranti Goud,Kranti Goud,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+P Vastrakar,Pooja Vastrakar,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,P Vastrakar | Pooja Vastrakar,Pooja Vastrakar,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+JL Jonassen,Jess Jonassen,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,JL Jonassen | Jess Jonassen,Jess Jonassen,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+JN Kalita,Jintimani Kalita,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,JN Kalita | Jintimani Kalita,Jintimani Kalita,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+SG Satghare,Sayali Satghare,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,SG Satghare | Sayali Satghare,Sayali Satghare,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+NJ Carey,Nicola Carey,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,NJ Carey | Nicola Carey,Nicola Carey,Official TATA WPL 2027 Playing Squads PDF (28 Oct 2026): https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf
+A Capsey,Alice Capsey,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/alice-capsey-1187120,A Capsey | Alice Capsey,Alice Capsey,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/alice-capsey-1187120
+S Ishaque,Saika Ishaque,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/saika-ishaque-597815,S Ishaque | Saika Ishaque,Saika Ishaque,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/saika-ishaque-597815
+L Lee,Lizelle Lee,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/lizelle-lee-483484,L Lee | Lizelle Lee,Lizelle Lee,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/lizelle-lee-483484
+IECM Wong,Issy Wong,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/issy-wong-1146066,IECM Wong | Issy Wong,Issy Wong,ESPNcricinfo profile: https://www.espncricinfo.com/cricketers/issy-wong-1146066
+PVD Chameera,Dushmantha Chameera,https://www.espncricinfo.com/cricketers/dushmantha-chameera-552152,PVD Chameera | Dushmantha Chameera,Dushmantha Chameera,https://www.espncricinfo.com/cricketers/dushmantha-chameera-552152
+Haris Rauf,Haris Rauf,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder,Haris Rauf | Haris Rauf,Haris Rauf,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+N McAndrew,Nathan McAndrew,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder,N McAndrew | Nathan McAndrew,Nathan McAndrew,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+JJ Peirson,Jimmy Peirson,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder,JJ Peirson | Jimmy Peirson,Jimmy Peirson,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+Mustafizur Rahman,Mustafizur Rahman,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder,Mustafizur Rahman | Mustafizur Rahman,Mustafizur Rahman,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+MJ Swepson,Mitch Swepson,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder,MJ Swepson | Mitch Swepson,Mitch Swepson,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+AJ Turner,Ashton Turner,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder,AJ Turner | Ashton Turner,Ashton Turner,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+AM Hardie,Aaron Hardie,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder,AM Hardie | Aaron Hardie,Aaron Hardie,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+AC Agar,Ashton Agar,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder,AC Agar | Ashton Agar,Ashton Agar,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+JR Philippe,Josh Philippe,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder,JR Philippe | Josh Philippe,Josh Philippe,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+CJ Green,Chris Green,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder,CJ Green | Chris Green,Chris Green,https://www.cricket.com.au/news/4440305/every-squad-updated-lists-big-bash-2026-27-bbl16-ins-and-outs-player-movement-strikers-heat-hurricanes-renegades-stars-scorchers-sixers-thunder
+Shafali Verma,Shafali Verma,https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf,Shafali Verma | Shafali Verma,Shafali Verma,https://www.wplt20.com/cms/files/vnnp2s7xqnss/11URzu4iuoeht1sY581WOV/1313ebbc0893401f90101682f5e32a9b/TATA_WPL_2027_-_Playing_Squad_-_28.10.2026.pdf

@@ -206,7 +206,7 @@
  "captains": [
   {
    "team": "Australia",
-   "captain": "Mitchell Marsh",
+   "captain": "Mitch Marsh",
    "source": "https://en.wikipedia.org/wiki/Australia_national_cricket_team",
    "record": null,
    "note": "appointment date not in captains.csv, so no record as captain"
@@ -430,7 +430,7 @@
     }
    },
    {
-    "player": "Mitchell Marsh",
+    "player": "Mitch Marsh",
     "official": null,
     "data_since": "2011",
     "matches": 82,
@@ -502,7 +502,7 @@
     }
    },
    {
-    "player": "AM Hardie",
+    "player": "Aaron Hardie",
     "official": null,
     "data_since": "2023",
     "matches": 16,
@@ -817,13 +817,13 @@
   "with_official": 0,
   "missing": [
    "Josh Inglis",
-   "Mitchell Marsh",
+   "Mitch Marsh",
    "Cooper Connolly",
    "Matt Renshaw",
    "Tim David",
    "Nikhil Chaudhary",
    "Joel Davies",
-   "AM Hardie",
+   "Aaron Hardie",
    "Nathan Ellis",
    "Adam Zampa",
    "Spencer Johnson",
@@ -875,5 +875,6 @@
  "checks": [],
  "held": false,
  "badge": "auto-checked",
- "_display": true
+ "_display": true,
+ "_known": "e27ad537de"
 }

@@ -17,7 +17,7 @@ def J(p):
     sys.path.insert(0, str(R))
     from packs.display import apply
     o = json.loads((D / p).read_text(encoding="utf-8"))
-    return o if isinstance(o, dict) and o.get("_display") else apply(o)
+    return apply(o)
 
 
 meta, sw, cap, tu, bbl, wpl = J("meta.json"), J("swingers.json"), J("captains.json"), J("turning.json"), J("bbl.json"), J("wpl.json")
@@ -163,7 +163,7 @@ S.append(dict(
     surprise=2, relevance=3, rel_note="India v Sri Lanka ODIs (Dec)", sur_note=f"average {m['runs'] / m['outs']:.1f} against one bowler"))
 
 # order of the first 10 is the approved ranking; Smith v Jadeja added as #11 (Aryan, 22 Nov)
-sm = next(x for x in test["matchups"] if x["batter"] == "Steven Smith" and x["bowler"] == "Ravindra Jadeja")
+sm = next(x for x in test["matchups"] if x["batter"] == "Steve Smith" and x["bowler"] == "Ravindra Jadeja")
 SMITH = dict(
     key="smith_jadeja", page=f"/matches/upcoming/{test['slug']}", graphic="Matchup", new=True,
     headline=f"Jadeja v Steve Smith: {sm['outs']} dismissals in {sm['balls']} Test balls",
@@ -220,7 +220,7 @@ for k in ("jadeja_cummins", "siraj_mendis", "smith_jadeja"):
     print(k, "dismissals listed:", n)
 (O / "stories.json").write_text(json.dumps({"dataThrough": meta["dataThrough"], "stories": S}, indent=1, ensure_ascii=False), encoding="utf-8")
 
-sm = next(x for x in test["matchups"] if x["batter"] == "Steven Smith" and x["bowler"] == "Ravindra Jadeja")
+sm = next(x for x in test["matchups"] if x["batter"] == "Steve Smith" and x["bowler"] == "Ravindra Jadeja")
 tz = wpl["toss"]
 lab = fact(test, "Labuschagne")
 # ------------------------------------------------------------------ findings.md

@@ -15,7 +15,7 @@ Surprise and relevance are my editorial calls (reason given); evidence follows t
 | 7 | Siraj v Kusal Mendis: 4 dismissals, 23 runs **(new)** | 2 | 3 | 1 | **6** | unchecked, to verify |
 | 8 | IPL spinners get the easier death overs: required rate 10.0 v 13.5 | 2 | 1 | 2 | **5** | not checked |
 | 9 | Over 16, 51 needed off 30: the data's call was Jasprit Bumrah, not AM Ghazanfar | 2 | 1 | 2 | **5** | labelled model |
-| 10 | The ball of 2026: Last-ball run out: Kuldeep Singh Yadav short; Gujarat Titans win by 1 run | 2 | 1 | 2 | **5** | labelled model |
+| 10 | The ball of 2026: Last-ball run out: Kuldeep Yadav short; Gujarat Titans win by 1 run | 2 | 1 | 2 | **5** | labelled model |
 | 11 | Jadeja v Steve Smith: 8 dismissals in 806 Test balls **(new)** | 2 | 3 | 1 | **6** | unchecked, to verify |
 
 ## 1. Delhi Capitals: 4 finals, no title
@@ -118,7 +118,7 @@ Surprise and relevance are my editorial calls (reason given); evidence follows t
 - **Source page:** `/analysis/captains-call` · **Graphic:** CaptainsCall (Export PNG)
 - **Scores:** surprise 2 (captain picked a bowler outside his usual role), relevance 1 (IPL 2026, not upcoming), evidence 2
 
-## 10. The ball of 2026: Last-ball run out: Kuldeep Singh Yadav short; Gujarat Titans win by 1 run
+## 10. The ball of 2026: Last-ball run out: Kuldeep Yadav short; Gujarat Titans win by 1 run
 
 **On air (under 30 s):** "Delhi Capitals 209/7, needing 2 off 1 ball in match 14 of the IPL. Win chance before the ball: 61%. After it: 0%. The biggest single swing of the year in our data."
 

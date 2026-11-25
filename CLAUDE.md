@@ -286,6 +286,10 @@ Replaces the first "on air" brief (`docs/design-brief.md`, kept for history).
 - Screenshots: `site/scripts/shots.ps1` (6 pages x 375/768/1440 x both themes -> site/exports/shots/).
 
 ## Display names (20 Nov 2026)
+- **known_as (26 Nov 2026):** `player_names.csv` known_as + known_as_source (blank = full_name). Everything shown uses it; the formal
+  name is behind (i) on profiles (`formal`) and searchable. New known_as values reach already displayed files on the next
+  export_display (`display.stamp()`). `node scripts/test_png_download.mjs` = real Export PNG download test (needs preview on 4173).
+- Home "Next notes packs" = next published pack of each featured series.
 - `packs/display.py` runs last (`scripts/export_display.py` in `npm run data`): every generated string gets full player
   names from `data/player_names.csv` (sourced: Cricinfo profile URL per row; scorecard name is the fallback) and short
   ground names from `data/grounds.csv` `short_name` (full name kept in `fixture.venue_full` and "Matched on" notes).

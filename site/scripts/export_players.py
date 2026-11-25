@@ -32,7 +32,9 @@ COVER = {c: ("may be incomplete: Cricsheet withholds Afghanistan matches and mis
 NAMES = player_names()
 KIND = dict(pd.read_csv(ROOT / "data" / "bowler_kind.csv").dropna(subset=["kind"])[["player_id", "kind"]].values)
 CT = pd.read_csv(ROOT / "data" / "career_totals.csv")
-FULLNAME = pd.read_csv(ROOT / "data" / "player_names.csv").dropna(subset=["full_name"]).set_index("player").full_name.to_dict()
+_PN = pd.read_csv(ROOT / "data" / "player_names.csv").dropna(subset=["full_name"]).set_index("player")
+FULLNAME = _PN.full_name.to_dict()
+KNOWN = _PN.known_as.dropna().to_dict()
 ROLES = pd.read_csv(ROOT / "analysis" / "match_swingers" / "outputs" / "roles.csv")
 MIDX = SITE / "public" / "data" / "matches" / "index.json"
 PAGED = {m["id"] for m in json.loads(MIDX.read_text(encoding="utf-8"))} if MIDX.exists() else set()
@@ -148,7 +150,8 @@ for p, P in prof.items():
     allrec = sorted(P["bat_recent"], key=lambda r: r["date"])
     last = max([r["date"] for r in P["bat_recent"] + P["bowl_recent"]])
     first = min([r["date"] for r in P["bat_recent"] + P["bowl_recent"]])
-    out = {"id": p, "name": full or sc, "scorecard": sc, "fullNameSourced": bool(full), "teams": P["teams"], "teamComps": P.get("teamComps", {}), "first": first, "last": last,
+    kn = KNOWN.get(sc) if full else None
+    out = {"id": p, "name": kn or full or sc, "formal": full if kn and kn != full else None, "scorecard": sc, "fullNameSourced": bool(full), "teams": P["teams"], "teamComps": P.get("teamComps", {}), "first": first, "last": last,
            "comps": sorted(P["comps"], key=lambda r: (["test_m", "test_w", "odi_m", "odi_w", "t20i_m", "t20i_w"] + LEAGUES).index(r["comp"])),
            "recentBat": allrec[-10:][::-1], "recentBowl": sorted(P["bowl_recent"], key=lambda r: r["date"])[-10:][::-1],
            "matchups": mus,
@@ -158,7 +161,7 @@ for p, P in prof.items():
                       "margin": round(float(r.adj_margin), 2), "verdict": r.adj_verdict} for r in sw.itertuples()]}
     (OUT / f"{p}.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     main = max(out["comps"], key=lambda r: (r.get("bat", {}).get("inns", 0) + r.get("bowl", {}).get("inns", 0)))
-    search_players.append({"t": "p", "id": p, "n": full or sc, "s": sc, "tm": sorted(set(P["teams"].values()))[:4], "c": main["label"], "last": last[:4]})
+    search_players.append({"t": "p", "id": p, "n": kn or full or sc, "s": sc, **({"f": full} if kn and kn != full else {}), "tm": sorted(set(P["teams"].values()))[:4], "c": main["label"], "last": last[:4]})
 
 # ---------------------------------------------------------------- 5. search index (players, teams, matches, competitions)
 hubs = json.loads((SITE / "src" / "data" / "hubs.json").read_text(encoding="utf-8"))

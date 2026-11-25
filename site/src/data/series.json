@@ -3,6 +3,7 @@
  "series": [
   {
    "key": "bgt",
+   "fixtureSeries": "Border-Gavaskar Trophy",
    "title": "Border-Gavaskar Trophy",
    "kind": "national",
    "priority": 1,
@@ -39,13 +40,13 @@
      "format": "Test"
     }
    ],
-   "star": "bgt-test-mu-ravindra-jadeja-steven-smith",
+   "star": "bgt-test-mu-ravindra-jadeja-steve-smith",
    "starGraphic": {
-    "id": "bgt-test-mu-ravindra-jadeja-steven-smith",
+    "id": "bgt-test-mu-ravindra-jadeja-steve-smith",
     "template": "star",
-    "title": "Ravindra Jadeja v Steven Smith",
+    "title": "Ravindra Jadeja v Steve Smith",
     "bowler": "Ravindra Jadeja",
-    "batter": "Steven Smith",
+    "batter": "Steve Smith",
     "teams": [
      "India",
      "Australia"
@@ -66,7 +67,7 @@
      }
     },
     "fact": {
-     "text": "Ravindra Jadeja has dismissed Steven Smith 8 times in Tests (data since 2001), in 806 balls.",
+     "text": "Ravindra Jadeja has dismissed Steve Smith 8 times in Tests (data since 2001), in 806 balls.",
      "sample": "806 balls, 14 matches",
      "coverage": "unchecked",
      "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
@@ -112,11 +113,11 @@
      "team2": "Australia",
      "matchups": [
       {
-       "id": "bgt-test-mu-ravindra-jadeja-steven-smith",
+       "id": "bgt-test-mu-ravindra-jadeja-steve-smith",
        "template": "star",
-       "title": "Ravindra Jadeja v Steven Smith",
+       "title": "Ravindra Jadeja v Steve Smith",
        "bowler": "Ravindra Jadeja",
-       "batter": "Steven Smith",
+       "batter": "Steve Smith",
        "teams": [
         "India",
         "Australia"
@@ -137,7 +138,7 @@
         }
        },
        "fact": {
-        "text": "Ravindra Jadeja has dismissed Steven Smith 8 times in Tests (data since 2001), in 806 balls.",
+        "text": "Ravindra Jadeja has dismissed Steve Smith 8 times in Tests (data since 2001), in 806 balls.",
         "sample": "806 balls, 14 matches",
         "coverage": "unchecked",
         "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
@@ -670,7 +671,7 @@
     "Mohammed Siraj form: 1 Test match for India since the data ends",
     "Rishabh Pant form: 1 Test match for India since the data ends",
     "Shubman Gill form: 1 Test match for India since the data ends",
-    "Yashasvi Bhupendra Jaiswal form: 1 Test match for India since the data ends",
+    "Yashasvi Jaiswal form: 1 Test match for India since the data ends",
     "Prasidh Krishna form: 1 Test match for India since the data ends"
    ],
    "heldMatchups": 0,
@@ -678,6 +679,7 @@
   },
   {
    "key": "slind",
+   "fixtureSeries": "Sri Lanka tour of India",
    "title": "India v Sri Lanka",
    "kind": "national",
    "priority": 2,
@@ -953,10 +955,10 @@
        }
       },
       {
-       "id": "slind-odi-mu-kuldeep-singh-yadav-dunith-wellalage",
+       "id": "slind-odi-mu-kuldeep-yadav-dunith-wellalage",
        "template": "star",
-       "title": "Kuldeep Singh Yadav v Dunith Wellalage",
-       "bowler": "Kuldeep Singh Yadav",
+       "title": "Kuldeep Yadav v Dunith Wellalage",
+       "bowler": "Kuldeep Yadav",
        "batter": "Dunith Wellalage",
        "teams": [
         "India",
@@ -978,7 +980,7 @@
         }
        },
        "fact": {
-        "text": "Kuldeep Singh Yadav has dismissed Dunith Wellalage 1 time in ODIs (data since 2002), in 49 balls.",
+        "text": "Kuldeep Yadav has dismissed Dunith Wellalage 1 time in ODIs (data since 2002), in 49 balls.",
         "sample": "49 balls, 5 matches",
         "coverage": "unchecked",
         "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
@@ -1833,7 +1835,7 @@
    "held": [
     "Virat Kohli form: 5 ODI matches for India since the data ends",
     "Rohit Sharma form: 5 ODI matches for India since the data ends",
-    "Kuldeep Singh Yadav form: 5 ODI matches for India since the data ends",
+    "Kuldeep Yadav form: 5 ODI matches for India since the data ends",
     "Shubman Gill form: 5 ODI matches for India since the data ends",
     "Axar Patel form: 5 ODI matches for India since the data ends",
     "KL Rahul form: 5 ODI matches for India since the data ends",
@@ -1845,6 +1847,7 @@
   },
   {
    "key": "bbl",
+   "fixtureSeries": "BBL|16",
    "title": "BBL|16",
    "kind": "league",
    "priority": 3,
@@ -2706,7 +2709,7 @@
     "Jake Fraser-McGurk form: 2 T20I matches for Australia since the data ends",
     "Marcus Stoinis form: 2 T20I matches for Australia since the data ends",
     "Glenn Maxwell form: 2 T20I matches for Australia since the data ends",
-    "Mitchell Marsh form: 2 T20I matches for Australia since the data ends",
+    "Mitch Marsh form: 2 T20I matches for Australia since the data ends",
     "Tim Seifert form: ILT20 matches since the data ends",
     "Ben Dwarshuis form: 2 T20I matches for Australia since the data ends",
     "Chris Jordan form: ILT20 matches since the data ends",
@@ -2719,12 +2722,13 @@
     "Matt Renshaw (Brisbane Heat)",
     "Matthew Kuhnemann (Brisbane Heat)",
     "Cooper Connolly (Perth Scorchers)",
-    "Steven Smith (Sydney Sixers)",
+    "Steve Smith (Sydney Sixers)",
     "Nic Maddinson (Sydney Thunder)"
    ]
   },
   {
    "key": "wpl",
+   "fixtureSeries": "TATA WPL 2027",
    "title": "WPL 2027",
    "kind": "league",
    "priority": 4,
@@ -3372,7 +3376,7 @@
     "Ellyse Perry form: 6 WBBL matches for Sydney Sixers since the data ends",
     "Smriti Mandhana form: 7 WBBL matches for Adelaide Strikers since the data ends",
     "Jess Jonassen form: 6 WBBL matches for Brisbane Heat since the data ends",
-    "Nadine de Klerk form: 6 WBBL matches for Sydney Thunder since the data ends",
+    "Nadine De Klerk form: 6 WBBL matches for Sydney Thunder since the data ends",
     "Lauren Bell form: 6 WBBL matches for Sydney Thunder since the data ends",
     "Deepti Sharma form: 5 WBBL matches for Melbourne Stars since the data ends",
     "Meg Lanning form: 5 WBBL matches for Melbourne Stars since the data ends",
@@ -3385,5 +3389,6 @@
    "flagged": []
   }
  ],
- "_display": true
+ "_display": true,
+ "_known": "e27ad537de"
 }

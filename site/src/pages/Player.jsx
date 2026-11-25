@@ -38,7 +38,7 @@ export default function Player() {
       <div className="display text-sm text-live">{Object.entries(p.teams).map(([c, t]) => `${t} (${c})`).join(" · ")}</div>
       <h1 className="head text-[2.4rem] md:text-[3.6rem] leading-[1.05] mt-2 anim-rise">{p.name}</h1>
       <p className="mt-3 text-[16px] max-w-[65ch]">
-        Played {fmtDate(p.first)} to {fmtDate(p.last)} in the data{p.name !== p.scorecard ? `; scorecard name ${p.scorecard}` : ""}.
+        Played {fmtDate(p.first)} to {fmtDate(p.last)} in the data{p.name !== p.scorecard ? `; scorecard name ${p.scorecard}` : ""}.{p.formal ? <Note label="Formal name">Formal name: {p.formal}.</Note> : null}
         {!p.fullNameSourced ? <Note label="About the name">Full name not yet sourced: scorecard name shown.</Note> : null}
       </p>
 

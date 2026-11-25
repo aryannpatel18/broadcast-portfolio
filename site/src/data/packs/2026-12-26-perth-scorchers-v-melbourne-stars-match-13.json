@@ -434,7 +434,7 @@
     }
    },
    {
-    "player": "AJ Turner",
+    "player": "Ashton Turner",
     "official": null,
     "data_since": "2013",
     "matches": 130,
@@ -452,7 +452,7 @@
     }
    },
    {
-    "player": "Mitchell Marsh",
+    "player": "Mitch Marsh",
     "official": null,
     "data_since": "2011",
     "matches": 81,
@@ -470,7 +470,7 @@
     }
    },
    {
-    "player": "AM Hardie",
+    "player": "Aaron Hardie",
     "official": null,
     "data_since": "2019",
     "matches": 72,
@@ -706,7 +706,7 @@
     }
    },
    {
-    "player": "MJ Swepson",
+    "player": "Mitch Swepson",
     "official": null,
     "data_since": "2016",
     "matches": 95,
@@ -878,5 +878,6 @@
  "checks": [],
  "held": false,
  "badge": "auto-checked",
- "_display": true
+ "_display": true,
+ "_known": "e27ad537de"
 }

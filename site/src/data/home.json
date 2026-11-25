@@ -23,14 +23,14 @@
    "India",
    "Australia"
   ],
-  "star": "Ravindra Jadeja v Steven Smith",
+  "star": "Ravindra Jadeja v Steve Smith",
   "cards": 11,
   "graphic": {
-   "id": "bgt-test-mu-ravindra-jadeja-steven-smith",
+   "id": "bgt-test-mu-ravindra-jadeja-steve-smith",
    "template": "star",
-   "title": "Ravindra Jadeja v Steven Smith",
+   "title": "Ravindra Jadeja v Steve Smith",
    "bowler": "Ravindra Jadeja",
-   "batter": "Steven Smith",
+   "batter": "Steve Smith",
    "teams": [
     "India",
     "Australia"
@@ -51,7 +51,7 @@
     }
    },
    "fact": {
-    "text": "Ravindra Jadeja has dismissed Steven Smith 8 times in Tests (data since 2001), in 806 balls.",
+    "text": "Ravindra Jadeja has dismissed Steve Smith 8 times in Tests (data since 2001), in 806 balls.",
     "sample": "806 balls, 14 matches",
     "coverage": "unchecked",
     "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
@@ -192,34 +192,44 @@
  ],
  "next": [
   {
-   "slug": "2026-11-25-dubai-capitals-v-desert-vipers-match-6",
-   "date": "2026-11-25",
-   "teams": "Dubai Capitals v Desert Vipers",
-   "match": "Match 6",
-   "series": "ILT20 Season 5",
-   "venue": "Dubai International Stadium",
-   "venueFull": "Dubai International Cricket Stadium",
+   "slug": "2026-12-12-melbourne-renegades-v-perth-scorchers-match-1",
+   "date": "2026-12-12",
+   "teams": "Melbourne Renegades v Perth Scorchers",
+   "match": "Match 1",
+   "series": "BBL|16",
+   "venue": "Chepauk, Chennai",
+   "venueFull": "MA Chidambaram Stadium",
    "endDate": null
   },
   {
-   "slug": "2026-11-26-abu-dhabi-knight-riders-v-mi-emirates-match-7",
-   "date": "2026-11-26",
-   "teams": "Abu Dhabi Knight Riders v MI Emirates",
-   "match": "Match 7",
-   "series": "ILT20 Season 5",
-   "venue": "Zayed Stadium, Abu Dhabi",
-   "venueFull": "Sheikh Zayed Stadium",
+   "slug": "2026-12-13-india-v-sri-lanka-1st-odi",
+   "date": "2026-12-13",
+   "teams": "India v Sri Lanka",
+   "match": "1st ODI",
+   "series": "Sri Lanka tour of India",
+   "venue": "ACA-VDCA Stadium, Visakhapatnam",
+   "venueFull": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium",
    "endDate": null
   },
   {
-   "slug": "2026-11-27-sharjah-warriorz-v-dubai-capitals-match-8",
-   "date": "2026-11-27",
-   "teams": "Sharjah Warriorz v Dubai Capitals",
-   "match": "Match 8",
-   "series": "ILT20 Season 5",
-   "venue": "Sharjah Stadium",
-   "venueFull": "Sharjah Cricket Stadium",
+   "slug": "2027-01-14-royal-challengers-bengaluru-v-mumbai-indians-match-1",
+   "date": "2027-01-14",
+   "teams": "Royal Challengers Bengaluru v Mumbai Indians",
+   "match": "Match 1",
+   "series": "TATA WPL 2027",
+   "venue": "Kotambi Stadium, Vadodara",
+   "venueFull": "Kotambi Stadium, Vadodara",
    "endDate": null
+  },
+  {
+   "slug": "2027-01-21-india-v-australia-1st-test",
+   "date": "2027-01-21",
+   "teams": "India v Australia",
+   "match": "1st Test",
+   "series": "Border-Gavaskar Trophy",
+   "venue": "VCA Stadium, Nagpur",
+   "venueFull": "Vidarbha Cricket Association Stadium",
+   "endDate": "2027-01-25"
   }
  ],
  "samplePar": [
@@ -244,5 +254,6 @@
    "par_rr": 8.11
   }
  ],
- "_display": true
+ "_display": true,
+ "_known": "e27ad537de"
 }
