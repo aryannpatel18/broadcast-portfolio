@@ -32,12 +32,36 @@
    "n": 12
   }
  },
+ "dataGap": {
+  "South Africa": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 1,
+   "by": {
+    "test_m": 1
+   }
+  },
+  "England": {
+   "n": 3,
+   "covered": 3,
+   "pending": 0,
+   "last": "2026-11-18",
+   "total": 5,
+   "by": {
+    "odi_m": 3,
+    "t20i_m": 2
+   }
+  }
+ },
  "h2h": {
   "matches": 50,
   "wins": {
    "South Africa": 21,
    "England": 23
   },
+  "supplement": 0,
   "other": 6,
   "since": "2003-06-28",
   "last5": [
@@ -45,31 +69,36 @@
     "date": "2025-09-07",
     "match_id": 1448356,
     "venue": "The Rose Bowl, Southampton",
-    "result": "England won by 342 runs"
+    "result": "England won by 342 runs",
+    "supplement": false
    },
    {
     "date": "2025-09-04",
     "match_id": 1448355,
     "venue": "Lord's",
-    "result": "South Africa won by 5 runs"
+    "result": "South Africa won by 5 runs",
+    "supplement": false
    },
    {
     "date": "2025-09-02",
     "match_id": 1448354,
     "venue": "Headingley",
-    "result": "South Africa won by 7 wickets"
+    "result": "South Africa won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2025-03-01",
     "match_id": 1466424,
     "venue": "National Bank Cricket Arena, Karachi",
-    "result": "South Africa won by 7 wickets"
+    "result": "South Africa won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2023-10-21",
     "match_id": 1384411,
     "venue": "Wankhede Stadium, Mumbai",
-    "result": "South Africa won by 229 runs"
+    "result": "South Africa won by 229 runs",
+    "supplement": false
    }
   ]
  },
@@ -79,63 +108,73 @@
     "date": "2026-09-30",
     "opp": "Australia",
     "res": "L",
-    "result": "Australia won by 45 runs"
+    "result": "Australia won by 45 runs",
+    "supplement": false
    },
    {
     "date": "2026-09-27",
     "opp": "Australia",
     "res": "W",
-    "result": "South Africa won by 32 runs"
+    "result": "South Africa won by 32 runs",
+    "supplement": false
    },
    {
     "date": "2026-09-24",
     "opp": "Australia",
     "res": "W",
-    "result": "South Africa won by 67 runs"
+    "result": "South Africa won by 67 runs",
+    "supplement": false
    },
    {
     "date": "2026-09-13",
     "opp": "Namibia",
     "res": "W",
-    "result": "South Africa won by 9 wickets"
+    "result": "South Africa won by 9 wickets",
+    "supplement": false
    },
    {
     "date": "2026-09-11",
     "opp": "Namibia",
     "res": "W",
-    "result": "South Africa won by 157 runs"
+    "result": "South Africa won by 157 runs",
+    "supplement": false
    }
   ],
   "England": [
    {
+    "date": "2026-11-18",
+    "opp": "Australia",
+    "res": "W",
+    "result": "England won by 97 runs",
+    "supplement": true
+   },
+   {
+    "date": "2026-11-15",
+    "opp": "Australia",
+    "res": "W",
+    "result": "England won by 135 runs",
+    "supplement": true
+   },
+   {
+    "date": "2026-11-13",
+    "opp": "Australia",
+    "res": "L",
+    "result": "Australia won by 7 wickets",
+    "supplement": true
+   },
+   {
     "date": "2026-10-29",
     "opp": "Sri Lanka",
     "res": "W",
-    "result": "England won by 55 runs"
+    "result": "England won by 55 runs",
+    "supplement": false
    },
    {
     "date": "2026-10-25",
     "opp": "Pakistan",
     "res": "L",
-    "result": "Pakistan won by 1 wicket"
-   },
-   {
-    "date": "2026-10-22",
-    "opp": "Sri Lanka",
-    "res": "L",
-    "result": "Sri Lanka won by 2 wickets"
-   },
-   {
-    "date": "2026-10-20",
-    "opp": "Pakistan",
-    "res": "L",
-    "result": "Pakistan won by 87 runs"
-   },
-   {
-    "date": "2026-09-27",
-    "opp": "Sri Lanka",
-    "res": "W",
-    "result": "England won by 223 runs"
+    "result": "Pakistan won by 1 wicket",
+    "supplement": false
    }
   ]
  },

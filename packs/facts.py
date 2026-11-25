@@ -14,6 +14,7 @@ from math import log10
 
 import pandas as pd
 
+from .recent import gap, with_recent
 from .data import DATA, bowler_types, coverage, gaps, player_names, poisson_tail, rnd, team_matches
 
 MIN_MATCHUP_BALLS = 40
@@ -25,11 +26,16 @@ DROP_ON_GAP = {"team streak", "toss streak", "chasing streak", "head to head", "
                "form streak", "six drought", "type drought", "never out", "milestone"}
 
 
+# Streaks of results can use the scorecard supplement; everything else needs balls (or tosses) and is hidden on a data gap.
+RESULT_KINDS = {"team streak", "head to head"}
+
+
 class Facts:
     def __init__(self, fx, m, d, sq, venues, scope):
         self.fx, self.m, self.d, self.sq, self.venues = fx, m, d, sq, venues
         # Cricsheet coverage starts part-way through history, so every claim names the period it covers.
         self.scope = f"{scope} (data since {m.date.min().year})"
+        self.mp = with_recent(m, fx.competition)      # results incl. data/recent_results.csv (never balls)
         self.nm = player_names()
         self.pro = "her" if fx.gender == "female" else "his"
         self.fmt_plural = {"in ODIs": "ODIs", "in T20Is": "T20Is", "in Tests": "Tests"}.get(scope, "matches")
@@ -51,6 +57,12 @@ class Facts:
             self.dropped.append({"kind": kind, "text": text, "why": "re-check failed"})
             return
         teams, pair, start = cov if cov else ((self.fx.team1, self.fx.team2), False, self.m.date.min())
+        # DATA GAP GUARD: matches played since the data ends could change this fact. Milestones are guarded in sections.py.
+        if kind != "milestone":
+            g = gap(self.fx.competition, teams, pair)
+            if g["n"] and not (kind in RESULT_KINDS and not g["pending"]):
+                self.dropped.append({"kind": kind, "text": text, "why": f"data gap: {g['n']} match{'es' if g['n'] != 1 else ''} since the data ends"})
+                return
         # The period ends at these teams' last match in the data (not the data-through date).
         last = self.m[self.m.team1.isin(teams) | self.m.team2.isin(teams)].date.max()
         c = coverage(self.fx.competition, teams, pair, start, last)
@@ -101,14 +113,15 @@ class Facts:
     def streak_facts(self):
         fx, m = self.fx, self.m
         for t in (fx.team1, fx.team2):
-            tm = team_matches(m, t)
+            tm = team_matches(self.mp, t)
             res = ["W" if w == t else ("L" if isinstance(w, str) else "X") for w in tm.match_winner]
             for v, word in (("W", "won"), ("L", "lost")):
                 n = _run(res, v)
                 if n >= MIN_STREAK:
                     self.add("team streak", f"{t} have {word} their last {n} matches {self.scope}.", f"{len(tm)} matches",
-                             n * log10(2), lambda t=t, v=v, n=n: _recheck_results(self.m, t, v) == n,
+                             n * log10(2), lambda t=t, v=v, n=n: _recheck_results(self.mp, t, v) == n,
                              cov=((t,), False, tm.date.iloc[-n]))
+            tm = team_matches(m, t)                    # tosses: Cricsheet only
             toss = ["W" if x == t else "L" for x in tm.toss_winner]
             for v, word in (("W", "won"), ("L", "lost")):
                 n = _run(toss, v)
@@ -121,7 +134,7 @@ class Facts:
             if n >= MIN_STREAK:
                 self.add("chasing streak", f"{t} have won their last {n} completed chases {self.scope}.", f"{len(ch)} chases",
                          n * log10(2), lambda t=t, n=n: _run(self.chases(t), True) == n, cov=((t,), False, ch_dates[-n]))
-        h = m[m[["team1", "team2"]].apply(frozenset, axis=1) == frozenset((fx.team1, fx.team2))]
+        h = self.mp[self.mp[["team1", "team2"]].apply(frozenset, axis=1) == frozenset((fx.team1, fx.team2))]
         for t, o in ((fx.team1, fx.team2), (fx.team2, fx.team1)):
             res = ["W" if w == t else "N" for w in h.match_winner]
             n = _run(res, "N")

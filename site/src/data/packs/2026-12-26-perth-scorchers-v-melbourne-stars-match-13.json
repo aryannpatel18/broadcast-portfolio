@@ -33,12 +33,31 @@
    "n": 11
   }
  },
+ "dataGap": {
+  "Perth Scorchers": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 0,
+   "by": {}
+  },
+  "Melbourne Stars": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 0,
+   "by": {}
+  }
+ },
  "h2h": {
   "matches": 24,
   "wins": {
    "Perth Scorchers": 16,
    "Melbourne Stars": 7
   },
+  "supplement": 0,
   "other": 1,
   "since": "2012-01-04",
   "last5": [
@@ -46,31 +65,36 @@
     "date": "2026-01-17",
     "match_id": 1493276,
     "venue": "Perth Stadium",
-    "result": "Perth Scorchers won by 6 wickets"
+    "result": "Perth Scorchers won by 6 wickets",
+    "supplement": false
    },
    {
     "date": "2024-12-15",
     "match_id": 1443057,
     "venue": "Perth Stadium",
-    "result": "Perth Scorchers won by 6 wickets"
+    "result": "Perth Scorchers won by 6 wickets",
+    "supplement": false
    },
    {
     "date": "2023-12-13",
     "match_id": 1386100,
     "venue": "MCG, Melbourne",
-    "result": "Perth Scorchers won by 7 wickets"
+    "result": "Perth Scorchers won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2022-12-29",
     "match_id": 1324643,
     "venue": "Perth Stadium",
-    "result": "Perth Scorchers won by 6 wickets"
+    "result": "Perth Scorchers won by 6 wickets",
+    "supplement": false
    },
    {
     "date": "2022-12-23",
     "match_id": 1324635,
     "venue": "Junction Oval, Melbourne",
-    "result": "Perth Scorchers won by 61 runs"
+    "result": "Perth Scorchers won by 61 runs",
+    "supplement": false
    }
   ],
   "last_turning": {
@@ -83,31 +107,36 @@
     "date": "2026-01-25",
     "opp": "Sydney Sixers",
     "res": "W",
-    "result": "Perth Scorchers won by 6 wickets"
+    "result": "Perth Scorchers won by 6 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-20",
     "opp": "Sydney Sixers",
     "res": "W",
-    "result": "Perth Scorchers won by 48 runs"
+    "result": "Perth Scorchers won by 48 runs",
+    "supplement": false
    },
    {
     "date": "2026-01-17",
     "opp": "Melbourne Stars",
     "res": "W",
-    "result": "Perth Scorchers won by 6 wickets"
+    "result": "Perth Scorchers won by 6 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-15",
     "opp": "Melbourne Renegades",
     "res": "W",
-    "result": "Perth Scorchers won by 50 runs"
+    "result": "Perth Scorchers won by 50 runs",
+    "supplement": false
    },
    {
     "date": "2026-01-11",
     "opp": "Adelaide Strikers",
     "res": "W",
-    "result": "Perth Scorchers won by 32 runs"
+    "result": "Perth Scorchers won by 32 runs",
+    "supplement": false
    }
   ],
   "Melbourne Stars": [
@@ -115,31 +144,36 @@
     "date": "2026-01-21",
     "opp": "Hobart Hurricanes",
     "res": "L",
-    "result": "Hobart Hurricanes won by 3 runs"
+    "result": "Hobart Hurricanes won by 3 runs",
+    "supplement": false
    },
    {
     "date": "2026-01-17",
     "opp": "Perth Scorchers",
     "res": "L",
-    "result": "Perth Scorchers won by 6 wickets"
+    "result": "Perth Scorchers won by 6 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-13",
     "opp": "Adelaide Strikers",
     "res": "W",
-    "result": "Melbourne Stars won by 6 wickets"
+    "result": "Melbourne Stars won by 6 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-10",
     "opp": "Melbourne Renegades",
     "res": "W",
-    "result": "Melbourne Stars won by 8 wickets"
+    "result": "Melbourne Stars won by 8 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-08",
     "opp": "Sydney Sixers",
     "res": "L",
-    "result": "Sydney Sixers won by 6 wickets"
+    "result": "Sydney Sixers won by 6 wickets",
+    "supplement": false
    }
   ]
  },

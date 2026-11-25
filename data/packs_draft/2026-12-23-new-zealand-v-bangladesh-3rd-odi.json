@@ -32,12 +32,33 @@
    "n": 14
   }
  },
+ "dataGap": {
+  "New Zealand": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 0,
+   "by": {}
+  },
+  "Bangladesh": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 4,
+   "by": {
+    "t20i_w": 4
+   }
+  }
+ },
  "h2h": {
   "matches": 5,
   "wins": {
    "New Zealand": 3,
    "Bangladesh": 0
   },
+  "supplement": 0,
   "other": 2,
   "since": "2022-03-07",
   "last5": [
@@ -45,31 +66,36 @@
     "date": "2025-10-10",
     "match_id": 1490423,
     "venue": "Barsapara Cricket Stadium, Guwahati",
-    "result": "New Zealand won by 100 runs"
+    "result": "New Zealand won by 100 runs",
+    "supplement": false
    },
    {
     "date": "2022-12-17",
     "match_id": 1322343,
     "venue": "Seddon Park, Hamilton",
-    "result": "No result"
+    "result": "No result",
+    "supplement": false
    },
    {
     "date": "2022-12-14",
     "match_id": 1322342,
     "venue": "McLean Park, Napier",
-    "result": "No result"
+    "result": "No result",
+    "supplement": false
    },
    {
     "date": "2022-12-11",
     "match_id": 1322341,
     "venue": "Basin Reserve, Wellington",
-    "result": "New Zealand won by 8 wickets"
+    "result": "New Zealand won by 8 wickets",
+    "supplement": false
    },
    {
     "date": "2022-03-07",
     "match_id": 1243912,
     "venue": "University Oval, Dunedin",
-    "result": "New Zealand won by 9 wickets"
+    "result": "New Zealand won by 9 wickets",
+    "supplement": false
    }
   ]
  },
@@ -79,31 +105,36 @@
     "date": "2026-05-16",
     "opp": "England",
     "res": "W",
-    "result": "New Zealand won by 17 runs"
+    "result": "New Zealand won by 17 runs",
+    "supplement": false
    },
    {
     "date": "2026-05-10",
     "opp": "England",
     "res": "L",
-    "result": "England won by 1 wicket"
+    "result": "England won by 1 wicket",
+    "supplement": false
    },
    {
     "date": "2026-04-04",
     "opp": "South Africa",
     "res": "W",
-    "result": "New Zealand won by 66 runs"
+    "result": "New Zealand won by 66 runs",
+    "supplement": false
    },
    {
     "date": "2026-04-01",
     "opp": "South Africa",
     "res": "W",
-    "result": "New Zealand won by 2 wickets"
+    "result": "New Zealand won by 2 wickets",
+    "supplement": false
    },
    {
     "date": "2026-03-29",
     "opp": "South Africa",
     "res": "L",
-    "result": "South Africa won by 2 wickets"
+    "result": "South Africa won by 2 wickets",
+    "supplement": false
    }
   ],
   "Bangladesh": [
@@ -111,31 +142,36 @@
     "date": "2026-10-14",
     "opp": "Australia",
     "res": "L",
-    "result": "Australia won by 8 wickets"
+    "result": "Australia won by 8 wickets",
+    "supplement": false
    },
    {
     "date": "2026-10-11",
     "opp": "Australia",
     "res": "L",
-    "result": "Australia won by 9 wickets"
+    "result": "Australia won by 9 wickets",
+    "supplement": false
    },
    {
     "date": "2026-10-09",
     "opp": "Australia",
     "res": "L",
-    "result": "Australia won by 7 wickets"
+    "result": "Australia won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2026-04-25",
     "opp": "Sri Lanka",
     "res": "L",
-    "result": "Sri Lanka won by 7 wickets"
+    "result": "Sri Lanka won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2026-04-22",
     "opp": "Sri Lanka",
     "res": "L",
-    "result": "Sri Lanka won by 4 wickets"
+    "result": "Sri Lanka won by 4 wickets",
+    "supplement": false
    }
   ]
  },

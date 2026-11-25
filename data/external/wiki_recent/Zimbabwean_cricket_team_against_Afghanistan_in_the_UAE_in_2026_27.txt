@@ -1,0 +1,270 @@
+{{Short description|International cricket tour}}
+{{Use dmy dates|date=September 2026}}
+{{Infobox cricket tour
+| series_name              = Zimbabwean cricket team against Afghanistan<br/>in the UAE in 2026–27
+| team1_image              = Flag of Afghanistan (2013–2021).svg
+| team1_name               = Afghanistan
+| team2_image              = Flag of Zimbabwe.svg
+| team2_name               = Zimbabwe
+| from_date                = 27 October
+| to_date                  = 17 November 2026
+| team1_captain            = [[Rahmat Shah]] <small>(Tests)</small><br />[[Ibrahim Zadran]] <small>(T20Is)</small>
+| team2_captain            = [[Brian Bennett (cricketer)|Brian Bennett]] <small>(Tests)</small><br />[[Sikandar Raza]] <small>(T20Is)</small>
+| no_of_tests              = 2
+| team1_tests_won          = 0
+| team2_tests_won          = 1
+| team1_tests_most_runs    = [[Rahmat Shah]] (233)
+| team2_tests_most_runs    = [[Brendan Taylor]] (382)
+| team1_tests_most_wickets = [[Naseer Khan Maroofkhil]] (9)
+| team2_tests_most_wickets = [[Blessing Muzarabani]] (7)<br />[[Graeme Cremer]] (7)
+| player_of_test_series    = [[Brendan Taylor]] (Zim)
+| no_of_twenty20s          = 3
+| team1_twenty20s_won      = 3
+| team2_twenty20s_won      = 0
+| team1_twenty20s_most_runs = [[Azmatullah Omarzai]] (141)
+| team2_twenty20s_most_runs = [[Sikandar Raza]] (125)
+| team1_twenty20s_most_wickets = [[Noor Ahmad]] (5)
+| team2_twenty20s_most_wickets = [[Ernest Masuku]] (5)
+| player_of_twenty20_series = [[Azmatullah Omarzai]] (Afg)
+}}
+
+The [[Zimbabwe national cricket team|Zimbabwe cricket team]] toured the United Arab Emirates in October and November 2026 to play against [[Afghanistan national cricket team|Afghanistan cricket team]].<ref>{{cite web |url=https://www.cricbuzz.com/cricket-news/140105/afghanistan-to-host-zimbabwe-bangladesh-in-odi-tri-series |title=Afghanistan to host Zimbabwe, Bangladesh in ODI tri-series |work=[[Cricbuzz]] |date=8 September 2026 |access-date=17 September 2026}}</ref><ref>{{cite web |url=https://www.icc-cricket.com/news/afghanistan-announce-multi-format-series-against-bangladesh-and-zimbabwe |title=Afghanistan announce multi-format series against Bangladesh and Zimbabwe |work=[[International Cricket Council]] |date=8 September 2026 |access-date=16 September 2026}}</ref> The tour consisted of two [[Test cricket|Test]] and three [[Twenty20 International]] (T20I) matches.<ref>{{cite web |url=https://www.cricinfo.com/story/afghanistan-to-host-bangladesh-and-zimbabwe-in-the-uae-in-three-format-home-season-1553233 |title=Afghanistan to host Bangladesh and Zimbabwe in the UAE in three-format home season |work=[[Cricinfo]] |date=8 September 2026 |access-date=19 September 2026}}</ref> In September 2026, the [[Afghanistan Cricket Board]] (ACB) confirmed the fixtures for the tour.<ref>{{cite web|url=https://acb.af/en-US/post/afghanistan-to-host-bangladesh-and-zimbabwe-for-multi-format-series-in-uae |title=Afghanistan to Host Bangladesh and Zimbabwe for Multi-Format Series in UAE |work=[[Afghanistan Cricket Board]] |date=8 September 2026 |access-date=14 September 2026}}</ref>
+
+==Squads==
+{| class="wikitable" style="text-align:center;margin:auto" style=white-space:nowrap
+|- 
+!colspan="2" |{{cr|AFG}}
+!colspan="2" |{{cr|ZIM}}
+|-
+!Tests<ref>{{cite web |url=https://acb.af/en-US/post/acb-names-squads-for-bangladesh-and-zimbabwe-series |title=ACB Names Squads for Bangladesh and Zimbabwe Series |work=[[Afghanistan Cricket Board]] |date=1 October 2026 |access-date=5 October 2026}}</ref>
+!T20Is<ref>{{cite web |url=https://www.icc-cricket.com/news/update-on-key-names-as-afghanistan-name-multi-format-squads |title=Update on key names as Afghanistan name multi-format squads |work=[[International Cricket Council]] |date=1 October 2026 |access-date=5 October 2026}}</ref>
+!Tests<ref>{{cite web|url=https://www.zimcricket.org/news/5257/Zimbabwe-name-squad-for-Afghanistan-Test-series |title=Zimbabwe name squad for Afghanistan Test series |work=[[Zimbabwe Cricket]] |date=4 November 2026 |access-date=4 November 2026}}</ref>
+!T20Is<ref>{{cite web|url=https://www.zimcricket.org/news/5202/Zimbabwe-reveal-limited-overs-squads-for-UAE-tour |title=Zimbabwe reveal limited-overs squads for UAE tour |work=[[Zimbabwe Cricket]] |date=9 October 2026 |access-date=12 October 2026}}</ref>
+|- style="vertical-align:top"
+|
+* [[Rahmat Shah]] ([[Captain (cricket)|c]])
+* [[Ikram Alikhail]] ([[Captain (cricket)#Vice-captain|vc]], [[Wicket-keeper|wk]])
+* [[Qais Ahmad]]
+* [[Yamin Ahmadzai]]
+* [[Ismat Alam]]
+* [[Sediqullah Atal]]
+* [[Khalil Gurbaz]]
+* [[Abdul Malik (cricketer)|Abdul Malik]]
+* [[Rahmanullah]]
+* [[Ziaur Rahman (Afghan cricketer)|Ziaur Rahman]]
+* [[Zia-ur-Rehman]]
+* [[Mohammad Saleem (cricketer)|Mohammad Saleem]]
+* [[Hashmatullah Shahidi]]
+* [[Shahidullah (cricketer)|Shahidullah]]
+* [[Afsar Zazai]] ([[Wicket-keeper|wk]])
+|
+* [[Ibrahim Zadran]] ([[Captain (cricket)|c]])
+* [[Fareed Ahmad (cricketer)|Fareed Ahmad]]
+* [[Noor Ahmad]]
+* [[Abdullah Ahmadzai]]
+* [[Ijaz Ahmad Ahmadzai]]
+* Mohammad Akram
+* [[Sediqullah Atal]]
+* [[Fazalhaq Farooqi]]
+* [[Rahmanullah Gurbaz]]
+* [[Rashid Khan]]
+* [[Azmatullah Omarzai]]
+* [[Mujeeb Ur Rahman]]
+* Noor ul Rahman
+* [[Shahidullah (cricketer)|Shahidullah]]
+* [[Abdullah Tarakhail]]
+|
+* [[Brian Bennett (cricketer)|Brian Bennett]] ([[Captain (cricket)|c]])
+* [[Antum Naqvi]]
+* [[Graeme Cremer]]
+* [[Ben Curran]]
+* [[Blessing Muzarabani]]
+* [[Craig Ervine]]
+* [[Brad Evans (cricketer)|Brad Evans]]
+* [[Innocent Kaia]]
+* [[Wessly Madhevere]]
+* [[Tadiwanashe Marumani]]
+* [[Wellington Masakadza]]
+* [[Vincent Masekesa]]
+* [[Ernest Masuku]]
+* [[Kundai Matigimu]]
+* [[Newman Nyamhuri]]
+* [[Brendan Taylor]] ([[Wicket-keeper|wk]])
+* [[Tafadzwa Tsiga]] ([[Wicket-keeper|wk]])
+|
+* [[Sikandar Raza]] ([[Captain (cricket)|c]])
+* [[Brian Bennett (cricketer)|Brian Bennett]]
+* [[Ryan Burl]]
+* [[Ben Curran]]
+* [[Brad Evans (cricketer)|Brad Evans]]
+* [[Innocent Kaia]]
+* [[Wessly Madhevere]] 
+* [[Tadiwanashe Marumani]]
+* [[Wellington Masakadza]]
+* [[Vincent Masekesa]]
+* [[Kundai Matigimu]]
+* [[Blessing Muzarabani]]
+* [[Newman Nyamhuri]]
+* [[Tafadzwa Tsiga]]
+|}
+
+==T20I series==
+===1st T20I===
+{{Single-innings cricket match
+| date = 27 October 2026
+| time = 18:30
+| daynight = Y
+| team1 = {{cr-rt|AFG}}
+| team2 = {{cr|ZIM}}
+| score1 = 177 (19.5 overs)
+| runs1 = [[Ijaz Ahmad Ahmadzai]] 52 (22)
+| wickets1 = [[Newman Nyamhuri]] 4/31 (3.5 overs)
+| score2 = 140 (19.1 overs)
+| runs2 = [[Ryan Burl]] 32 (24)
+| wickets2 = [[Fazalhaq Farooqi]] 3/13 (3.1 overs)
+| result = Afghanistan won by 37 runs
+| report = [https://www.cricinfo.com/ci/engine/match/1555120.html Scorecard]
+| venue = [[Sharjah Cricket Stadium]], [[Sharjah]]
+| umpires = Farooq Khan (Afg) and [[Ahmed Shah Pakteen]] (Afg)
+| motm = [[Rashid Khan]] (Afg)
+| toss = Zimbabwe won the toss and elected to field.
+| rain = 
+| notes = [[Ernest Masuku]] (Zim) made his T20I debut.
+}}
+
+===2nd T20I===
+{{Single-innings cricket match
+| date = 29 October 2026
+| time = 18:30
+| daynight = Y
+| team1 = {{cr-rt|AFG}}
+| team2 = {{cr|ZIM}}
+| score1 = 221/7 (20 overs)
+| runs1 = [[Azmatullah Omarzai]] 116 (50)
+| wickets1 = [[Brad Evans (cricketer)|Brad Evans]] 2/40 (4 overs)
+| score2 = 202/5 (20 overs)
+| runs2 = [[Sikandar Raza]] 106[[not out|*]] (56)
+| wickets2 = [[Abdullah Ahmadzai]] 2/34 (4 overs)
+| result = Afghanistan won by 19 runs
+| report = [https://www.cricinfo.com/ci/engine/match/1555121.html Scorecard]
+| venue = [[Sharjah Cricket Stadium]], [[Sharjah]]
+| umpires = [[Ahmed Shah Durrani (umpire)|Ahmed Shah Durrani]] (Afg) and [[Izatullah Safi]] (Afg)
+| motm = [[Azmatullah Omarzai]] (Afg)
+| toss = Zimbabwe won the toss and elected to field.
+| rain = 
+| notes = [[Vincent Masekesa]] and [[Tafadzwa Tsiga]] (Zim) both made their T20I debuts.
+* [[Azmatullah Omarzai]] (Afg) scored his maiden [[Century (cricket)|century]] in T20Is.<ref>{{cite web |date=30 October 2026 |title=High on Omarzai - Afghanistan allrounder has a night to remember |url=https://www.cricinfo.com/story/afg-vs-zim-2nd-t20i-afghanistan-allrounder-azmatullah-omarzai-has-a-night-to-remember-1560658 |work=[[Cricinfo]]}}</ref>
+* [[Rashid Khan]] (Afg) took his 200th wicket in T20Is, thus becoming the first bowler to achieve this record.<ref>{{cite web |date=30 October 2026 |title=Rashid Khan creates history in Sharjah, becomes first bowler to take 200 T20I wickets |url=https://gulfnews.com/amp/story/sport%2Fcricket%2Frashid-khan-creates-history-in-sharjah-becomes-first-bowler-to-take-200-t20i-wickets-1.500729057 |work=[[Gulf News]]}}</ref>
+}}
+
+===3rd T20I===
+{{Single-innings cricket match
+| date = 1 November 2026
+| time = 18:30
+| daynight = Y
+| team1 = {{cr-rt|ZIM}}
+| team2 = {{cr|AFG}}
+| score1 = 79 (14.3 overs)
+| runs1 = [[Ryan Burl]] 30 (29)
+| wickets1 = [[Noor Ahmad]] 5/13 (3.3 overs)
+| score2 = 81/3 (8.1 overs)
+| runs2 = [[Ibrahim Zadran]] 25[[not out|*]] (17)
+| wickets2 = [[Ernest Masuku]] 2/21 (2 overs)
+| result = Afghanistan won by 7 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1555122.html Scorecard]
+| venue = [[Sharjah Cricket Stadium]], [[Sharjah]]
+| umpires = Farooq Khan (Afg) and [[Ahmed Shah Pakteen]] (Afg)
+| motm = [[Noor Ahmad]] (Afg)
+| toss = Afghanistan won the toss and elected to field.
+| rain = 
+| notes = [[Abdullah Tarakhail]] (Afg) made his T20I debut.
+* [[Noor Ahmad]] (Afg) took his maiden [[five-wicket haul]] in T20Is.<ref>{{cite web |last=Iftikhar Nagi |first=Ahsan |date=2 November 2026 |title=Noor five-for seals 3-0 series sweep for Afghanistan in Sharjah |url=https://www.cricinfo.com/series/afghanistan-v-zimbabwe-2026-27-1555105/afghanistan-vs-zimbabwe-3rd-t20i-1555122/match-report |work=[[Cricinfo]] |access-date=7 November 2026}}</ref>
+}}
+
+==Test series==
+===1st Test===
+{{Two-innings cricket match
+| date = 5–9 November 2026
+| team1 = {{cr-rt|ZIM}}
+| team2 = {{cr|AFG}}
+
+| score-team1-inns1 = 504 (134.3 overs)
+| runs-team1-inns1 = [[Brendan Taylor]] 131 (168)
+| wickets-team1-inns1 = [[Mohammad Saleem (cricketer)|Mohammad Saleem]] 3/82 (27.3 overs)
+
+| score-team2-inns1 = 514 (169.4 overs)
+| runs-team2-inns1 = [[Rahmat Shah]] 173 (347)
+| wickets-team2-inns1 = [[Newman Nyamhuri]] 5/82 (30.4 overs)
+
+| score-team1-inns2 = 523/5 (122.1 overs)
+| runs-team1-inns2 = [[Craig Ervine]] 206[[not out|*]] (279)
+| wickets-team1-inns2 = [[Zia-ur-Rehman]] 2/173 (50 overs)
+
+| score-team2-inns2 = 
+| runs-team2-inns2 = 
+| wickets-team2-inns2 =
+
+| result = Match drawn
+| report = [https://www.cricinfo.com/ci/engine/match/1555123.html Scorecard]
+| venue = [[Sharjah Cricket Stadium]], [[Sharjah]]
+| umpires = [[Jayaraman Madanagopal]] (Ind) and [[Rashid Riaz]] (Pak)
+| motm = [[Brendan Taylor]] (Zim)
+| toss = Zimbabwe won the toss and elected to bat.
+| rain = 
+| notes = [[Antum Naqvi]] (Zim) and [[Rahmanullah]] (Afg) made their Test debuts.
+* [[Rahmanullah]] (Afg) scored his maiden [[Century (cricket)|century]] in Tests, becoming the 2nd Afghan batter to score a century on Test debut.<ref>{{cite web |access-date=7 November 2026 |date=7 November 2026 |title=Rahmanullah, Atal and Rahmat blunt Zimbabwe on third day |url=https://www.cricinfo.com/series/afghanistan-v-zimbabwe-2026-27-1555105/afghanistan-vs-zimbabwe-1st-test-1555123/match-report-3 |work=[[Cricinfo]]}}</ref>
+* [[Newman Nyamhuri]] (Zim) took his maiden [[five-wicket haul]] in Tests.<ref>{{cite web |date=9 November 2026 |title=Nyamhuri takes five before Taylor, Bennett put Zimbabwe ahead |url=https://www.zimcricket.org/news/5281/Nyamhuri-takes-five-before-Taylor,-Bennett-put-Zimbabwe-ahead |work=[[Zimbabwe Cricket]]}}</ref>
+* [[Craig Ervine]] (Zim) scored his 2,000th run and maiden [[double century]] in Tests.<ref>{{cite web |date=9 November 2026 |title=Craig Ervine Becomes Third-Oldest Player To Score Test Double Century With Unbeaten 206 vs Afghanistan |url=https://sports.ndtv.com/cricket/craig-ervine-becomes-third-oldest-player-to-score-test-double-century-with-unbeaten-206-vs-afghanistan-12304876 |work=[[NDTV Sports]]}}</ref>
+* Zimbabwe became the first team to score 500 runs in both innings of a Test match.<ref>{{cite web |date=10 November 2026 |title=Zimbabwe create Test history with twin 500-plus totals against Afghanistan |url=https://m.rediff.com/amp/cricket/report/zimbabwe-create-test-history-with-twin-500-plus-totals-against-afghanistan/20261110.htm |work=[[Rediff]]}}</ref>
+* [[Wessly Madhevere]] (Zim) scored his maiden century in Tests.<ref>{{cite web |date=9 November 2026 |title=Ervine 206*, Madhevere 100* as Zimbabwe and Afganistan play out draw |url=https://www.cricinfo.com/series/afghanistan-v-zimbabwe-2026-27-1555105/afghanistan-vs-zimbabwe-1st-test-1555123/match-report-5 |work=[[Cricinfo]] |access-date=11 November 2026}}</ref>
+}}
+
+===2nd Test===
+{{Two-innings cricket match
+| date = 13–17 November 2026
+| team1 = {{cr-rt|ZIM}}
+| team2 = {{cr|AFG}}
+
+| score-team1-inns1 = 339 (114.5 overs)
+| runs-team1-inns1 = [[Brendan Taylor]] 119 (217)
+| wickets-team1-inns1 = [[Naseer Khan Maroofkhil]] 7/151 (44 overs)
+
+| score-team2-inns1 = 217 (69.4 overs)
+| runs-team2-inns1 = [[Afsar Zazai]] 63 (119)
+| wickets-team2-inns1 = [[Vincent Masekesa]] 4/54 (13.4 overs)
+
+| score-team1-inns2 = 295/9[[Declaration and forfeiture#Declaration|d]] (98 overs)
+| runs-team1-inns2 = [[Brendan Taylor]] 50 (90)
+| wickets-team1-inns2 = [[Mohammad Saleem (cricketer)|Mohammad Saleem]] 3/78 (21 overs)
+
+| score-team2-inns2 = 360 (130.3 overs)
+| runs-team2-inns2 = [[Naseer Khan Maroofkhil]] 101[[not out|*]] (242)
+| wickets-team2-inns2 = [[Brad Evans (cricketer)|Brad Evans]] 3/55 (27 overs)
+
+| result = Zimbabwe won by 57 runs
+| report = [https://www.cricinfo.com/ci/engine/match/1555124.html Scorecard]
+| venue = [[Sharjah Cricket Stadium]], [[Sharjah]]
+| umpires = [[Jayaraman Madanagopal]] (Ind) and [[Rashid Riaz]] (Pak)
+| motm = [[Blessing Muzarabani]] (Zim)
+| toss = Zimbabwe won the toss and elected to bat.
+| rain = 
+| notes = [[Naseer Khan Maroofkhil]] took his maiden [[five-wicket haul]] in Tests, becoming the [[List of cricketers who have taken five-wicket hauls on Test debut#Afghanistan|4th Afghan bowler to take a five-wicket haul on debut]].<ref>{{cite web |date=14 November 2026 |title=Naseer Khan Maroofkhil Shatters Multiple Records With 7-Wicket Haul For Afghanistan vs Zimbabwe |url=https://crex.com/cricket-records/naseer-khan-maroofkhil-shatters-multiple-records-with-7-wicket-haul-for-afghanistan-vs-zimbabwe-6af83468525603a2aa21c9ac |work=CREX}}</ref> He also scored his maiden century in Tests.<ref>{{cite web |access-date=17 November 2026 |title=A hundred and nine wickets - Naseer Maroofkhil's sensational Test debut |url=https://www.cricinfo.com/story/naseer-maroofkhil-makes-sensational-test-debut-with-a-century-and-nine-wickets-1562995 |work=[[Cricinfo]]}}</ref>
+}}
+
+== See also ==
+* [[2026 Afghanistan Tri-Nation Series]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://www.cricinfo.com/series/afghanistan-v-zimbabwe-2026-27-1555105/match-schedule-fixtures-and-results Afghanistan vs Zimbabwe 2026/27 Schedule & Match Results] at [[Cricinfo]]
+
+{{International cricket tours of Afghanistan}}
+{{International cricket in 2026–27}}
+
+{{DEFAULTSORT:Zimbabwean cricket team against Afghanistan in the UAE in 2026–27}}
+[[Category:2026 in Afghan cricket]]
+[[Category:2026 in Zimbabwean cricket]]
+[[Category:International cricket competitions in 2026–27]]
+[[Category:Afghan cricket tours of the United Arab Emirates]]

@@ -33,12 +33,31 @@
    "n": 11
   }
  },
+ "dataGap": {
+  "Melbourne Renegades": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 0,
+   "by": {}
+  },
+  "Hobart Hurricanes": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 0,
+   "by": {}
+  }
+ },
  "h2h": {
   "matches": 23,
   "wins": {
    "Melbourne Renegades": 9,
    "Hobart Hurricanes": 14
   },
+  "supplement": 0,
   "other": 0,
   "since": "2012-01-18",
   "last5": [
@@ -46,31 +65,36 @@
     "date": "2025-12-29",
     "match_id": 1493252,
     "venue": "Bellerive Oval, Hobart",
-    "result": "Hobart Hurricanes won by 4 wickets"
+    "result": "Hobart Hurricanes won by 4 wickets",
+    "supplement": false
    },
    {
     "date": "2025-12-21",
     "match_id": 1493245,
     "venue": "GMHBA Stadium, South Geelong, Victoria",
-    "result": "Hobart Hurricanes won by 7 wickets"
+    "result": "Hobart Hurricanes won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2025-01-14",
     "match_id": 1443090,
     "venue": "Bellerive Oval, Hobart",
-    "result": "Hobart Hurricanes won by 4 wickets"
+    "result": "Hobart Hurricanes won by 4 wickets",
+    "supplement": false
    },
    {
     "date": "2024-12-19",
     "match_id": 1443061,
     "venue": "GMHBA Stadium, South Geelong, Victoria",
-    "result": "Melbourne Renegades won by 6 wickets"
+    "result": "Melbourne Renegades won by 6 wickets",
+    "supplement": false
    },
    {
     "date": "2024-01-04",
     "match_id": 1386119,
     "venue": "Marvel Stadium, Melbourne",
-    "result": "Hobart Hurricanes won by 6 wickets"
+    "result": "Hobart Hurricanes won by 6 wickets",
+    "supplement": false
    }
   ],
   "last_turning": {
@@ -83,31 +107,36 @@
     "date": "2026-01-17",
     "opp": "Adelaide Strikers",
     "res": "L",
-    "result": "Adelaide Strikers won by 8 wickets"
+    "result": "Adelaide Strikers won by 8 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-15",
     "opp": "Perth Scorchers",
     "res": "L",
-    "result": "Perth Scorchers won by 50 runs"
+    "result": "Perth Scorchers won by 50 runs",
+    "supplement": false
    },
    {
     "date": "2026-01-12",
     "opp": "Sydney Thunder",
     "res": "L",
-    "result": "Sydney Thunder won by 4 wickets"
+    "result": "Sydney Thunder won by 4 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-10",
     "opp": "Melbourne Stars",
     "res": "L",
-    "result": "Melbourne Stars won by 8 wickets"
+    "result": "Melbourne Stars won by 8 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-07",
     "opp": "Perth Scorchers",
     "res": "W",
-    "result": "Melbourne Renegades won by 4 wickets"
+    "result": "Melbourne Renegades won by 4 wickets",
+    "supplement": false
    }
   ],
   "Hobart Hurricanes": [
@@ -115,31 +144,36 @@
     "date": "2026-01-23",
     "opp": "Sydney Sixers",
     "res": "L",
-    "result": "Sydney Sixers won by 57 runs"
+    "result": "Sydney Sixers won by 57 runs",
+    "supplement": false
    },
    {
     "date": "2026-01-21",
     "opp": "Melbourne Stars",
     "res": "W",
-    "result": "Hobart Hurricanes won by 3 runs"
+    "result": "Hobart Hurricanes won by 3 runs",
+    "supplement": false
    },
    {
     "date": "2026-01-14",
     "opp": "Brisbane Heat",
     "res": "L",
-    "result": "Brisbane Heat won by 3 runs"
+    "result": "Brisbane Heat won by 3 runs",
+    "supplement": false
    },
    {
     "date": "2026-01-11",
     "opp": "Sydney Sixers",
     "res": "NR",
-    "result": "No result"
+    "result": "No result",
+    "supplement": false
    },
    {
     "date": "2026-01-09",
     "opp": "Adelaide Strikers",
     "res": "W",
-    "result": "Hobart Hurricanes won by 37 runs"
+    "result": "Hobart Hurricanes won by 37 runs",
+    "supplement": false
    }
   ]
  },

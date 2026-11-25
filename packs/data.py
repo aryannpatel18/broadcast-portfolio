@@ -83,7 +83,7 @@ def official_now(comp, pid, d):
     played = set(after.loc[(after.batter_id == pid) | (after.bowler_id == pid) | (after.non_striker_id == pid), "match_id"])
     add_r = int(after.loc[after.batter_id == pid, "batter_runs"].sum())
     add_w = int(after.loc[after.bowler_id == pid, "is_bowler_wicket"].sum())
-    return {"format": fmt, "as_of": row.as_of, "source": row.source_url,
+    return {"format": fmt, "as_of": row.as_of, "gap_checked_to": row.gap_checked_to if isinstance(getattr(row, "gap_checked_to", None), str) else "", "source": row.source_url,
             "matches": int(row.matches) + len(played),
             "runs": int(row.runs) + add_r if pd.notna(row.runs) else None,
             "wickets": int(row.wickets) + add_w if pd.notna(row.wickets) else None,

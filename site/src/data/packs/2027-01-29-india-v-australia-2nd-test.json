@@ -33,12 +33,37 @@
    "n": 15
   }
  },
+ "dataGap": {
+  "India": {
+   "n": 1,
+   "covered": 1,
+   "pending": 0,
+   "last": "2026-11-23",
+   "total": 6,
+   "by": {
+    "test_m": 1,
+    "odi_m": 5
+   }
+  },
+  "Australia": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 5,
+   "by": {
+    "odi_m": 3,
+    "t20i_m": 2
+   }
+  }
+ },
  "h2h": {
   "matches": 48,
   "wins": {
    "India": 19,
    "Australia": 16
   },
+  "supplement": 0,
   "other": 13,
   "since": "2003-12-04",
   "last5": [
@@ -46,31 +71,36 @@
     "date": "2025-01-03",
     "match_id": 1426559,
     "venue": "SCG, Sydney",
-    "result": "Australia won by 6 wickets"
+    "result": "Australia won by 6 wickets",
+    "supplement": false
    },
    {
     "date": "2024-12-26",
     "match_id": 1426558,
     "venue": "MCG, Melbourne",
-    "result": "Australia won by 184 runs"
+    "result": "Australia won by 184 runs",
+    "supplement": false
    },
    {
     "date": "2024-12-14",
     "match_id": 1426557,
     "venue": "The Gabba, Brisbane",
-    "result": "Match drawn"
+    "result": "Match drawn",
+    "supplement": false
    },
    {
     "date": "2024-12-06",
     "match_id": 1426556,
     "venue": "Adelaide Oval",
-    "result": "Australia won by 10 wickets"
+    "result": "Australia won by 10 wickets",
+    "supplement": false
    },
    {
     "date": "2024-11-22",
     "match_id": 1426555,
     "venue": "Perth Stadium",
-    "result": "India won by 295 runs"
+    "result": "India won by 295 runs",
+    "supplement": false
    }
   ],
   "last_turning": {
@@ -80,34 +110,39 @@
  "form": {
   "India": [
    {
+    "date": "2026-11-19",
+    "opp": "New Zealand",
+    "res": "D",
+    "result": "Match drawn",
+    "supplement": true
+   },
+   {
     "date": "2026-08-23",
     "opp": "Sri Lanka",
     "res": "D",
-    "result": "Match drawn"
+    "result": "Match drawn",
+    "supplement": false
    },
    {
     "date": "2026-08-15",
     "opp": "Sri Lanka",
     "res": "W",
-    "result": "India won by 165 runs"
+    "result": "India won by 165 runs",
+    "supplement": false
    },
    {
     "date": "2025-11-22",
     "opp": "South Africa",
     "res": "L",
-    "result": "South Africa won by 408 runs"
+    "result": "South Africa won by 408 runs",
+    "supplement": false
    },
    {
     "date": "2025-11-14",
     "opp": "South Africa",
     "res": "L",
-    "result": "South Africa won by 30 runs"
-   },
-   {
-    "date": "2025-10-10",
-    "opp": "West Indies",
-    "res": "W",
-    "result": "India won by 7 wickets"
+    "result": "South Africa won by 30 runs",
+    "supplement": false
    }
   ],
   "Australia": [
@@ -115,31 +150,36 @@
     "date": "2026-10-27",
     "opp": "South Africa",
     "res": "L",
-    "result": "South Africa won by 176 runs"
+    "result": "South Africa won by 176 runs",
+    "supplement": false
    },
    {
     "date": "2026-10-18",
     "opp": "South Africa",
     "res": "L",
-    "result": "South Africa won by an innings and 31 runs"
+    "result": "South Africa won by an innings and 31 runs",
+    "supplement": false
    },
    {
     "date": "2026-10-09",
     "opp": "South Africa",
     "res": "W",
-    "result": "Australia won by 214 runs"
+    "result": "Australia won by 214 runs",
+    "supplement": false
    },
    {
     "date": "2026-08-22",
     "opp": "Bangladesh",
     "res": "W",
-    "result": "Australia won by an innings and 51 runs"
+    "result": "Australia won by an innings and 51 runs",
+    "supplement": false
    },
    {
     "date": "2026-08-13",
     "opp": "Bangladesh",
     "res": "L",
-    "result": "Bangladesh won by 9 wickets"
+    "result": "Bangladesh won by 9 wickets",
+    "supplement": false
    }
   ]
  },
@@ -427,6 +467,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-01-18",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Ravindra_Jadeja",
      "matches": 91,
      "runs": 4160,
@@ -455,6 +496,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-01-18",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/KL_Rahul",
      "matches": 72,
      "runs": 4423,
@@ -483,6 +525,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-06-08",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Mohammed_Siraj",
      "matches": 48,
      "runs": 192,
@@ -511,6 +554,7 @@
     "official": {
      "format": "Test",
      "as_of": "2025-11-08",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Rishabh_Pant",
      "matches": 52,
      "runs": 3879,
@@ -539,6 +583,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-06-23",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Shubman_Gill",
      "matches": 45,
      "runs": 3117,
@@ -567,6 +612,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-03-30",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Yashasvi_Jaiswal",
      "matches": 30,
      "runs": 2588,
@@ -595,6 +641,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-11-13",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Kuldeep_Yadav",
      "matches": 19,
      "runs": 252,
@@ -623,6 +670,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-07-28",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Prasidh_Krishna",
      "matches": 9,
      "runs": 18,
@@ -651,6 +699,7 @@
     "official": {
      "format": "Test",
      "as_of": "2025-12-24",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Dhruv_Jurel",
      "matches": 8,
      "runs": 553,
@@ -679,6 +728,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-09-26",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Manav_Suthar",
      "matches": 3,
      "runs": 79,
@@ -707,6 +757,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-08-19",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Devdutt_Padikkal",
      "matches": 5,
      "runs": 535,
@@ -755,6 +806,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-11-01",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Nathan_Lyon",
      "matches": 145,
      "runs": 1766,
@@ -783,6 +835,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-11-01",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Mitchell_Starc",
      "matches": 110,
      "runs": 2527,
@@ -811,6 +864,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-10-22",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Steve_Smith_(cricketer)",
      "matches": 127,
      "runs": 11003,
@@ -839,6 +893,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-11-01",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Pat_Cummins",
      "matches": 77,
      "runs": 1681,
@@ -867,6 +922,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-11-01",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Josh_Hazlewood",
      "matches": 81,
      "runs": 586,
@@ -895,6 +951,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-11-01",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Travis_Head",
      "matches": 70,
      "runs": 4863,
@@ -923,6 +980,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-10-01",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Marnus_Labuschagne",
      "matches": 71,
      "runs": 4992,
@@ -951,6 +1009,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-11-01",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Cameron_Green",
      "matches": 40,
      "runs": 2012,
@@ -979,6 +1038,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-11-01",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Alex_Carey",
      "matches": 53,
      "runs": 2544,
@@ -1007,6 +1067,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-10-22",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Scott_Boland",
      "matches": 20,
      "runs": 167,
@@ -1035,6 +1096,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-11-18",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Matt_Renshaw",
      "matches": 18,
      "runs": 1022,
@@ -1063,6 +1125,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-10-18",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Beau_Webster",
      "matches": 12,
      "runs": 533,
@@ -1091,6 +1154,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-11-01",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Josh_Inglis",
      "matches": 6,
      "runs": 290,
@@ -1119,6 +1183,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-10-18",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Nic_Maddinson",
      "matches": 5,
      "runs": 83,
@@ -1147,6 +1212,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-11-01",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Cooper_Connolly",
      "matches": 2,
      "runs": 33,

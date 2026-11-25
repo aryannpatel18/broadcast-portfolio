@@ -4,6 +4,7 @@ import pandas as pd
 
 DROPPED_MILESTONES = []   # reset per pack by make_packs.py
 
+from .recent import gap, with_recent
 from .data import (bowler_types, captains, coverage, gaps, info_players, official_now, overs, player_names, result_text, rnd,
                    run_length, team_matches)
 
@@ -33,26 +34,30 @@ def squads(fx, m, override):
 
 
 def head_to_head(fx, m):
+    m = with_recent(m, fx.competition)
     h = m[m[["team1", "team2"]].apply(frozenset, axis=1) == frozenset((fx.team1, fx.team2))]
     w = h["match_winner"].value_counts()
     return {"matches": len(h), "wins": {t: int(w.get(t, 0)) for t in (fx.team1, fx.team2)},
+            "supplement": int(h["supplement"].sum()),
             "other": int(len(h) - w.get(fx.team1, 0) - w.get(fx.team2, 0)),
             "since": h["date"].min().strftime("%Y-%m-%d") if len(h) else None,
-            "last5": [{"date": f"{r.date:%Y-%m-%d}", "match_id": int(r.match_id), "venue": r.venue, "result": result_text(r)} for r in h.tail(5).iloc[::-1].itertuples()]}
+            "last5": [{"date": f"{r.date:%Y-%m-%d}", "match_id": int(r.match_id), "venue": r.venue, "result": result_text(r), "supplement": bool(r.supplement)} for r in h.tail(5).iloc[::-1].itertuples()]}
 
 
 def form(fx, m, n=5):
+    m = with_recent(m, fx.competition)
     out = {}
     for t in (fx.team1, fx.team2):
         tm = team_matches(m, t).tail(n).iloc[::-1]
         out[t] = [{"date": f"{r.date:%Y-%m-%d}", "opp": r.team2 if r.team1 == t else r.team1,
                    "res": "W" if r.match_winner == t else ("L" if isinstance(r.match_winner, str) else ("D" if r.outcome == "draw" else "NR")),
-                   "result": result_text(r)} for r in tm.itertuples()]
+                   "result": result_text(r), "supplement": bool(r.supplement)} for r in tm.itertuples()]
     return out
 
 
 def series(fx, m, d):
     """Matches between the two teams in the 45 days before the fixture (the current series, if under way)."""
+    m = with_recent(m, fx.competition)
     s = m[(m[["team1", "team2"]].apply(frozenset, axis=1) == frozenset((fx.team1, fx.team2)))
           & (m["date"] >= pd.Timestamp(fx.date) - pd.Timedelta(days=45))]
     if s.empty:
@@ -62,7 +67,10 @@ def series(fx, m, d):
     bowl = sd.groupby("bowler_id").agg(w=("is_bowler_wicket", "sum"), r=("bowler_runs", "sum"), team=("bowling_team", "first")).sort_values(["w", "r"], ascending=[False, True]).head(3)
     nm = player_names()
     w = s["match_winner"].value_counts()
-    return {"played": len(s), "wins": {t: int(w.get(t, 0)) for t in (fx.team1, fx.team2)},
+    # Leading run-scorers/wicket-takers need every ball: left out while any match of the series is scorecard-only.
+    if s["supplement"].any():
+        bat, bowl = bat.iloc[0:0], bowl.iloc[0:0]
+    return {"played": len(s), "supplement": int(s["supplement"].sum()), "wins": {t: int(w.get(t, 0)) for t in (fx.team1, fx.team2)},
             "games": [{"date": f"{r.date:%Y-%m-%d}", "result": result_text(r)} for r in s.itertuples()],
             "top_bat": [{"player": nm[i], "team": r.team, "runs": int(r.runs), "balls": int(r.balls)} for i, r in bat.iterrows()],
             "top_bowl": [{"player": nm[i], "team": r.team, "wkts": int(r.w), "runs": int(r.r)} for i, r in bowl.iterrows()]}
@@ -235,6 +243,12 @@ def milestones(fx, d, sq):
                 if val is None:
                     continue
                 nxt = (val // step + 1) * step
+                # DATA GAP GUARD: hidden unless the official total is shown to count every match since the data ends.
+                g = gap(fx.competition, (t,))
+                if g["n"] and not (o["gap_checked_to"] and o["gap_checked_to"] >= g["last"]):
+                    if val >= step // 2 and nxt - val <= within:
+                        DROPPED_MILESTONES.append({"player": nm[pid], "what": f"{nxt:,} {o['format']} {unit}", "why": f"data gap: {t} have played {g['n']} since the data ends"})
+                    continue
                 if val >= step // 2 and nxt - val <= within:
                     # Matches after the official date come from the data: a known missing match makes the count wrong.
                     c = coverage(fx.competition, (t,), False, o["as_of"], d.date.max())

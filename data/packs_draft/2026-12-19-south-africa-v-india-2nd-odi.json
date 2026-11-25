@@ -32,12 +32,31 @@
    "n": 14
   }
  },
+ "dataGap": {
+  "South Africa": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 0,
+   "by": {}
+  },
+  "India": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 0,
+   "by": {}
+  }
+ },
  "h2h": {
   "matches": 24,
   "wins": {
    "South Africa": 9,
    "India": 15
   },
+  "supplement": 0,
   "other": 0,
   "since": "2017-02-15",
   "last5": [
@@ -45,31 +64,36 @@
     "date": "2025-11-02",
     "match_id": 1490443,
     "venue": "Dr DY Patil Sports Academy, Navi Mumbai",
-    "result": "India won by 52 runs"
+    "result": "India won by 52 runs",
+    "supplement": false
    },
    {
     "date": "2025-10-09",
     "match_id": 1490422,
     "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
-    "result": "South Africa won by 3 wickets"
+    "result": "South Africa won by 3 wickets",
+    "supplement": false
    },
    {
     "date": "2025-05-07",
     "match_id": 1476984,
     "venue": "R Premadasa Stadium, Colombo",
-    "result": "India won by 23 runs"
+    "result": "India won by 23 runs",
+    "supplement": false
    },
    {
     "date": "2025-04-29",
     "match_id": 1476981,
     "venue": "R Premadasa Stadium, Colombo",
-    "result": "India won by 15 runs"
+    "result": "India won by 15 runs",
+    "supplement": false
    },
    {
     "date": "2024-06-23",
     "match_id": 1434289,
     "venue": "M Chinnaswamy Stadium, Bengaluru",
-    "result": "India won by 6 wickets"
+    "result": "India won by 6 wickets",
+    "supplement": false
    }
   ]
  },
@@ -79,31 +103,36 @@
     "date": "2026-04-04",
     "opp": "New Zealand",
     "res": "L",
-    "result": "New Zealand won by 66 runs"
+    "result": "New Zealand won by 66 runs",
+    "supplement": false
    },
    {
     "date": "2026-04-01",
     "opp": "New Zealand",
     "res": "L",
-    "result": "New Zealand won by 2 wickets"
+    "result": "New Zealand won by 2 wickets",
+    "supplement": false
    },
    {
     "date": "2026-03-29",
     "opp": "New Zealand",
     "res": "W",
-    "result": "South Africa won by 2 wickets"
+    "result": "South Africa won by 2 wickets",
+    "supplement": false
    },
    {
     "date": "2026-03-01",
     "opp": "Pakistan",
     "res": "L",
-    "result": "Pakistan won by 119 runs"
+    "result": "Pakistan won by 119 runs",
+    "supplement": false
    },
    {
     "date": "2026-02-25",
     "opp": "Pakistan",
     "res": "W",
-    "result": "South Africa won by 16 runs"
+    "result": "South Africa won by 16 runs",
+    "supplement": false
    }
   ],
   "India": [
@@ -111,31 +140,36 @@
     "date": "2026-10-28",
     "opp": "Zimbabwe",
     "res": "W",
-    "result": "India won by 8 wickets"
+    "result": "India won by 8 wickets",
+    "supplement": false
    },
    {
     "date": "2026-10-25",
     "opp": "Zimbabwe",
     "res": "W",
-    "result": "India won by 121 runs"
+    "result": "India won by 121 runs",
+    "supplement": false
    },
    {
     "date": "2026-10-23",
     "opp": "Zimbabwe",
     "res": "W",
-    "result": "India won by 9 wickets"
+    "result": "India won by 9 wickets",
+    "supplement": false
    },
    {
     "date": "2026-03-01",
     "opp": "Australia",
     "res": "L",
-    "result": "Australia won by 185 runs"
+    "result": "Australia won by 185 runs",
+    "supplement": false
    },
    {
     "date": "2026-02-27",
     "opp": "Australia",
     "res": "L",
-    "result": "Australia won by 5 wickets"
+    "result": "Australia won by 5 wickets",
+    "supplement": false
    }
   ]
  },

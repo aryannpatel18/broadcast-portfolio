@@ -33,12 +33,31 @@
    "n": 11
   }
  },
+ "dataGap": {
+  "MI Cape Town": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 0,
+   "by": {}
+  },
+  "Sunrisers Eastern Cape": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 0,
+   "by": {}
+  }
+ },
  "h2h": {
   "matches": 9,
   "wins": {
    "MI Cape Town": 4,
    "Sunrisers Eastern Cape": 5
   },
+  "supplement": 0,
   "other": 0,
   "since": "2023-01-16",
   "last5": [
@@ -46,31 +65,36 @@
     "date": "2026-01-18",
     "match_id": 1494281,
     "venue": "St George's Park, Gqeberha",
-    "result": "Sunrisers Eastern Cape won by 7 wickets"
+    "result": "Sunrisers Eastern Cape won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-16",
     "match_id": 1494278,
     "venue": "Newlands, Cape Town",
-    "result": "MI Cape Town won by 3 wickets"
+    "result": "MI Cape Town won by 3 wickets",
+    "supplement": false
    },
    {
     "date": "2025-02-08",
     "match_id": 1449667,
     "venue": "Wanderers, Johannesburg",
-    "result": "MI Cape Town won by 76 runs"
+    "result": "MI Cape Town won by 76 runs",
+    "supplement": false
    },
    {
     "date": "2025-01-29",
     "match_id": 1449658,
     "venue": "Newlands, Cape Town",
-    "result": "MI Cape Town won by 10 wickets"
+    "result": "MI Cape Town won by 10 wickets",
+    "supplement": false
    },
    {
     "date": "2025-01-09",
     "match_id": 1449634,
     "venue": "St George's Park, Gqeberha",
-    "result": "MI Cape Town won by 97 runs"
+    "result": "MI Cape Town won by 97 runs",
+    "supplement": false
    }
   ],
   "last_turning": {
@@ -83,31 +107,36 @@
     "date": "2026-01-18",
     "opp": "Sunrisers Eastern Cape",
     "res": "L",
-    "result": "Sunrisers Eastern Cape won by 7 wickets"
+    "result": "Sunrisers Eastern Cape won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-16",
     "opp": "Sunrisers Eastern Cape",
     "res": "W",
-    "result": "MI Cape Town won by 3 wickets"
+    "result": "MI Cape Town won by 3 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-12",
     "opp": "Pretoria Capitals",
     "res": "L",
-    "result": "Pretoria Capitals won by 53 runs"
+    "result": "Pretoria Capitals won by 53 runs",
+    "supplement": false
    },
    {
     "date": "2026-01-10",
     "opp": "Joburg Super Kings",
     "res": "W",
-    "result": "MI Cape Town won by 36 runs"
+    "result": "MI Cape Town won by 36 runs",
+    "supplement": false
    },
    {
     "date": "2026-01-06",
     "opp": "Joburg Super Kings",
     "res": "W",
-    "result": "MI Cape Town won by 4 wickets"
+    "result": "MI Cape Town won by 4 wickets",
+    "supplement": false
    }
   ],
   "Sunrisers Eastern Cape": [
@@ -115,31 +144,36 @@
     "date": "2026-01-25",
     "opp": "Pretoria Capitals",
     "res": "W",
-    "result": "Sunrisers Eastern Cape won by 6 wickets"
+    "result": "Sunrisers Eastern Cape won by 6 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-23",
     "opp": "Paarl Royals",
     "res": "W",
-    "result": "Sunrisers Eastern Cape won by 7 wickets"
+    "result": "Sunrisers Eastern Cape won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-21",
     "opp": "Pretoria Capitals",
     "res": "L",
-    "result": "Pretoria Capitals won by 7 wickets"
+    "result": "Pretoria Capitals won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-18",
     "opp": "MI Cape Town",
     "res": "W",
-    "result": "Sunrisers Eastern Cape won by 7 wickets"
+    "result": "Sunrisers Eastern Cape won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-16",
     "opp": "MI Cape Town",
     "res": "L",
-    "result": "MI Cape Town won by 3 wickets"
+    "result": "MI Cape Town won by 3 wickets",
+    "supplement": false
    }
   ]
  },

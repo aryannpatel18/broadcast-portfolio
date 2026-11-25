@@ -32,12 +32,31 @@
    "n": 13
   }
  },
+ "dataGap": {
+  "South Africa": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 0,
+   "by": {}
+  },
+  "India": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 0,
+   "by": {}
+  }
+ },
  "h2h": {
   "matches": 1,
   "wins": {
    "South Africa": 0,
    "India": 1
   },
+  "supplement": 0,
   "other": 0,
   "since": "2024-06-28",
   "last5": [
@@ -45,7 +64,8 @@
     "date": "2024-06-28",
     "match_id": 1434290,
     "venue": "MA Chidambaram Stadium",
-    "result": "India won by 10 wickets"
+    "result": "India won by 10 wickets",
+    "supplement": false
    }
   ]
  },
@@ -55,25 +75,29 @@
     "date": "2024-12-15",
     "opp": "England",
     "res": "L",
-    "result": "England won by 286 runs"
+    "result": "England won by 286 runs",
+    "supplement": false
    },
    {
     "date": "2024-06-28",
     "opp": "India",
     "res": "L",
-    "result": "India won by 10 wickets"
+    "result": "India won by 10 wickets",
+    "supplement": false
    },
    {
     "date": "2024-02-15",
     "opp": "Australia",
     "res": "L",
-    "result": "Australia won by an innings and 284 runs"
+    "result": "Australia won by an innings and 284 runs",
+    "supplement": false
    },
    {
     "date": "2022-06-27",
     "opp": "England",
     "res": "D",
-    "result": "Match drawn"
+    "result": "Match drawn",
+    "supplement": false
    }
   ],
   "India": [
@@ -81,31 +105,36 @@
     "date": "2026-07-10",
     "opp": "England",
     "res": "W",
-    "result": "India won by 270 runs"
+    "result": "India won by 270 runs",
+    "supplement": false
    },
    {
     "date": "2026-03-06",
     "opp": "Australia",
     "res": "L",
-    "result": "Australia won by 10 wickets"
+    "result": "Australia won by 10 wickets",
+    "supplement": false
    },
    {
     "date": "2024-06-28",
     "opp": "South Africa",
     "res": "W",
-    "result": "India won by 10 wickets"
+    "result": "India won by 10 wickets",
+    "supplement": false
    },
    {
     "date": "2023-12-21",
     "opp": "Australia",
     "res": "W",
-    "result": "India won by 8 wickets"
+    "result": "India won by 8 wickets",
+    "supplement": false
    },
    {
     "date": "2023-12-14",
     "opp": "England",
     "res": "W",
-    "result": "India won by 347 runs"
+    "result": "India won by 347 runs",
+    "supplement": false
    }
   ]
  },

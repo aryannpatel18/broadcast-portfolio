@@ -32,12 +32,36 @@
    "n": 11
   }
  },
+ "dataGap": {
+  "South Africa": {
+   "n": 1,
+   "covered": 1,
+   "pending": 0,
+   "last": "2026-11-19",
+   "total": 1,
+   "by": {
+    "test_m": 1
+   }
+  },
+  "England": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 5,
+   "by": {
+    "odi_m": 3,
+    "t20i_m": 2
+   }
+  }
+ },
  "h2h": {
   "matches": 31,
   "wins": {
    "South Africa": 11,
    "England": 14
   },
+  "supplement": 0,
   "other": 6,
   "since": "2003-07-24",
   "last5": [
@@ -45,65 +69,75 @@
     "date": "2022-09-08",
     "match_id": 1276918,
     "venue": "The Oval",
-    "result": "England won by 9 wickets"
+    "result": "England won by 9 wickets",
+    "supplement": false
    },
    {
     "date": "2022-08-25",
     "match_id": 1276917,
     "venue": "Old Trafford",
-    "result": "England won by an innings and 85 runs"
+    "result": "England won by an innings and 85 runs",
+    "supplement": false
    },
    {
     "date": "2022-08-17",
     "match_id": 1276916,
     "venue": "Lord's",
-    "result": "South Africa won by an innings and 12 runs"
+    "result": "South Africa won by an innings and 12 runs",
+    "supplement": false
    },
    {
     "date": "2020-01-24",
     "match_id": 1185307,
     "venue": "Wanderers Stadium, Johannesburg",
-    "result": "England won by 191 runs"
+    "result": "England won by 191 runs",
+    "supplement": false
    },
    {
     "date": "2020-01-16",
     "match_id": 1185306,
     "venue": "St George's Park, Port Elizabeth",
-    "result": "England won by an innings and 53 runs"
+    "result": "England won by an innings and 53 runs",
+    "supplement": false
    }
   ]
  },
  "form": {
   "South Africa": [
    {
+    "date": "2026-11-15",
+    "opp": "Bangladesh",
+    "res": "W",
+    "result": "South Africa won by 9 wickets",
+    "supplement": true
+   },
+   {
     "date": "2026-10-27",
     "opp": "Australia",
     "res": "W",
-    "result": "South Africa won by 176 runs"
+    "result": "South Africa won by 176 runs",
+    "supplement": false
    },
    {
     "date": "2026-10-18",
     "opp": "Australia",
     "res": "W",
-    "result": "South Africa won by an innings and 31 runs"
+    "result": "South Africa won by an innings and 31 runs",
+    "supplement": false
    },
    {
     "date": "2026-10-09",
     "opp": "Australia",
     "res": "L",
-    "result": "Australia won by 214 runs"
+    "result": "Australia won by 214 runs",
+    "supplement": false
    },
    {
     "date": "2025-11-22",
     "opp": "India",
     "res": "W",
-    "result": "South Africa won by 408 runs"
-   },
-   {
-    "date": "2025-11-14",
-    "opp": "India",
-    "res": "W",
-    "result": "South Africa won by 30 runs"
+    "result": "South Africa won by 408 runs",
+    "supplement": false
    }
   ],
   "England": [
@@ -111,31 +145,36 @@
     "date": "2026-09-09",
     "opp": "Pakistan",
     "res": "W",
-    "result": "England won by 8 wickets"
+    "result": "England won by 8 wickets",
+    "supplement": false
    },
    {
     "date": "2026-08-27",
     "opp": "Pakistan",
     "res": "W",
-    "result": "England won by 194 runs"
+    "result": "England won by 194 runs",
+    "supplement": false
    },
    {
     "date": "2026-08-19",
     "opp": "Pakistan",
     "res": "W",
-    "result": "England won by an innings and 103 runs"
+    "result": "England won by an innings and 103 runs",
+    "supplement": false
    },
    {
     "date": "2026-06-25",
     "opp": "New Zealand",
     "res": "L",
-    "result": "New Zealand won by 160 runs"
+    "result": "New Zealand won by 160 runs",
+    "supplement": false
    },
    {
     "date": "2026-06-17",
     "opp": "New Zealand",
     "res": "L",
-    "result": "New Zealand won by 253 runs"
+    "result": "New Zealand won by 253 runs",
+    "supplement": false
    }
   ]
  },

@@ -1,3 +1,4 @@
+import DataGap, { GapLine } from "../components/DataGap.jsx";
 import ContactCta from "../components/ContactCta.jsx";
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
@@ -160,10 +161,12 @@ function PackBody({ p }) {
         {p.verified ? "" : " Every automated check passed (official fixture, sourced ground, coverage on every fact, milestones from official totals)."}
       </InfoPanel>
 
+      <DataGap teams={[t1, t2]} comp={fx.competition} className="mt-5" />
       <DidYouKnow facts={p.facts.top} />
 
       <Section id="h2h" title="Head to head" note={`${fx.format}s in the data since ${p.h2h.since?.slice(0, 4) ?? "–"}`}>
-        <p className="display text-2xl">
+        <GapLine comp={fx.competition} teams={[t1, t2]} kind="results" />
+        <p className="display text-2xl mt-2">
           {t1} <span className="num">{p.h2h.wins[t1]}</span> <span className="text-steel">–</span> <span className="num">{p.h2h.wins[t2]}</span> {t2}
           <span className="text-steel text-lg ml-3">{p.h2h.matches} matches{p.h2h.other ? `, ${p.h2h.other} other` : ""}</span>
         </p>
@@ -185,6 +188,7 @@ function PackBody({ p }) {
       </Section>
 
       <Section id="form" title="Form" note="Last 5 in this format, newest first">
+        <GapLine comp={fx.competition} teams={[t1, t2]} kind="results" />
         {[t1, t2].map((t) => (
           <div key={t} className="flex items-center gap-4 py-1.5"><span className="display text-xl w-40">{t}</span><FormStrip items={p.form[t]} /></div>
         ))}
@@ -193,17 +197,19 @@ function PackBody({ p }) {
       {p.series.played > 0 && (
         <Section title="Series so far">
           <p className="display text-xl">{t1} {p.series.wins[t1]} – {p.series.wins[t2]} {t2}</p>
+          {p.series.supplement ? <p className="text-[13px] text-steel mt-1">Leading run-scorers and wicket-takers wait for ball-by-ball data ({p.series.supplement} of {p.series.played} matches are scorecard-only).</p> : <>
           <Table cols={[{ k: "player", label: "Leading run-scorers" }, { k: "team", label: "Team" }, { k: "runs", label: "Runs", num: true }, { k: "balls", label: "Balls", num: true }]} rows={p.series.top_bat} />
-          <Table cols={[{ k: "player", label: "Leading wicket-takers" }, { k: "team", label: "Team" }, { k: "wkts", label: "Wkts", num: true }, { k: "runs", label: "Runs", num: true }]} rows={p.series.top_bowl} />
+          <Table cols={[{ k: "player", label: "Leading wicket-takers" }, { k: "team", label: "Team" }, { k: "wkts", label: "Wkts", num: true }, { k: "runs", label: "Runs", num: true }]} rows={p.series.top_bowl} /></>}
         </Section>
       )}
 
       <Section id="venue" title={`Venue: ${fx.venue}`} note={p.venue.names ? `Matched on: ${p.venue.names.join("; ")}. Matches with source gaps left out.` : null}>
+        <GapLine comp={fx.competition} teams={[t1, t2]} kind="balls" />
         <Venue v={p.venue} fx={fx} />
       </Section>
 
       {p.phases && (
-        <Section title="Phases" note={`Run rate and wickets, each team's last ${p.phases.teams[t1].matches} matches`}>
+        <Section title="Phases"  note={`Run rate and wickets, each team's last ${p.phases.teams[t1].matches} matches`}>
           <Table cols={[{ k: "team", label: "Team" }, { k: "side", label: "" },
             ...Object.entries(p.phases.labels).map(([ph, lab]) => ({ k: ph, label: lab, num: true, f: (r) => r[ph] ? `${r[ph].rr} (${r[ph].wkts}w)` : "–" }))]}
             rows={[t1, t2].flatMap((t) => ["batting", "bowling"].map((s) => ({ team: t, side: s, ...p.phases.teams[t][s] })))} />
@@ -224,6 +230,7 @@ function PackBody({ p }) {
       </Section>
 
       <Section id="matchups" title="Key matchups" note="Opposing squads, all matches in this format in the data. Balls faced exclude wides; outs credited to the bowler.">
+        <GapLine comp={fx.competition} teams={[t1, t2]} kind="balls" />
         {p.matchups.length ? (
           <Table cols={[{ k: "batter", label: "Batter" }, { k: "bowler", label: "v Bowler" }, { k: "balls", label: "Balls", num: true },
             { k: "runs", label: "Runs", num: true }, { k: "outs", label: "Outs", num: true }, { k: "sr", label: "SR", num: true }]} rows={p.matchups} />
@@ -233,7 +240,7 @@ function PackBody({ p }) {
       <Section id="milestones" title="Milestones within reach" note={`From official career totals (Wikipedia infobox, source per player) plus later matches in the data. To verify before air.${p.officialCoverage?.missing?.length ? ` No official totals yet for: ${p.officialCoverage.missing.join(", ")}.` : ""}${p.officialCoverage?.note ? ` ${p.officialCoverage.note}.` : ""}`}>
         {p.milestones.length ? (
           <ul>{p.milestones.map((x) => <Milestone key={x.player + x.what} x={x} />)}</ul>
-        ) : <p className="text-steel">None within reach.</p>}
+        ) : <p className="text-steel">{p.milestonesDropped?.some((x) => x.why.startsWith("data gap")) ? "Hidden: matches played since our data ends could change them." : "None within reach."}</p>}
       </Section>
 
       <Section title="Captains">

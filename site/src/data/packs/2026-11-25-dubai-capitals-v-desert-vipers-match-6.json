@@ -33,12 +33,35 @@
    "n": 14
   }
  },
+ "dataGap": {
+  "Dubai Capitals": {
+   "n": 1,
+   "covered": 1,
+   "pending": 0,
+   "last": "2026-11-22",
+   "total": 1,
+   "by": {
+    "ilt20": 1
+   }
+  },
+  "Desert Vipers": {
+   "n": 2,
+   "covered": 2,
+   "pending": 0,
+   "last": "2026-11-23",
+   "total": 2,
+   "by": {
+    "ilt20": 2
+   }
+  }
+ },
  "h2h": {
   "matches": 10,
   "wins": {
    "Dubai Capitals": 6,
    "Desert Vipers": 4
   },
+  "supplement": 0,
   "other": 0,
   "since": "2023-01-28",
   "last5": [
@@ -46,31 +69,36 @@
     "date": "2025-12-14",
     "match_id": 1501332,
     "venue": "Dubai International Stadium",
-    "result": "Desert Vipers won by 5 wickets"
+    "result": "Desert Vipers won by 5 wickets",
+    "supplement": false
    },
    {
     "date": "2025-12-02",
     "match_id": 1501318,
     "venue": "Dubai International Stadium",
-    "result": "Desert Vipers won by 4 wickets"
+    "result": "Desert Vipers won by 4 wickets",
+    "supplement": false
    },
    {
     "date": "2025-02-09",
     "match_id": 1462206,
     "venue": "Dubai International Stadium",
-    "result": "Dubai Capitals won by 4 wickets"
+    "result": "Dubai Capitals won by 4 wickets",
+    "supplement": false
    },
    {
     "date": "2025-02-05",
     "match_id": 1462203,
     "venue": "Dubai International Stadium",
-    "result": "Dubai Capitals won by 5 wickets"
+    "result": "Dubai Capitals won by 5 wickets",
+    "supplement": false
    },
    {
     "date": "2025-02-03",
     "match_id": 1462202,
     "venue": "Sharjah Stadium",
-    "result": "Dubai Capitals won by 9 wickets"
+    "result": "Dubai Capitals won by 9 wickets",
+    "supplement": false
    }
   ],
   "last_turning": {
@@ -80,66 +108,76 @@
  "form": {
   "Dubai Capitals": [
    {
+    "date": "2026-11-22",
+    "opp": "Abu Dhabi Knight Riders",
+    "res": "L",
+    "result": "Abu Dhabi Knight Riders won by 55 runs",
+    "supplement": true
+   },
+   {
     "date": "2026-01-01",
     "opp": "Abu Dhabi Knight Riders",
     "res": "L",
-    "result": "Abu Dhabi Knight Riders won by 50 runs"
+    "result": "Abu Dhabi Knight Riders won by 50 runs",
+    "supplement": false
    },
    {
     "date": "2025-12-27",
     "opp": "MI Emirates",
     "res": "L",
-    "result": "MI Emirates won by 8 wickets"
+    "result": "MI Emirates won by 8 wickets",
+    "supplement": false
    },
    {
     "date": "2025-12-24",
     "opp": "Sharjah Warriorz",
     "res": "W",
-    "result": "Dubai Capitals won by 6 wickets"
+    "result": "Dubai Capitals won by 6 wickets",
+    "supplement": false
    },
    {
     "date": "2025-12-21",
     "opp": "Gulf Giants",
     "res": "W",
-    "result": "Dubai Capitals won by 6 wickets"
-   },
-   {
-    "date": "2025-12-19",
-    "opp": "Sharjah Warriorz",
-    "res": "W",
-    "result": "Dubai Capitals won by 63 runs"
+    "result": "Dubai Capitals won by 6 wickets",
+    "supplement": false
    }
   ],
   "Desert Vipers": [
    {
+    "date": "2026-11-23",
+    "opp": "Sharjah Warriorz",
+    "res": "W",
+    "result": "Desert Vipers won by 6 wickets",
+    "supplement": true
+   },
+   {
+    "date": "2026-11-21",
+    "opp": "MI Emirates",
+    "res": "L",
+    "result": "MI Emirates won by 52 runs",
+    "supplement": true
+   },
+   {
     "date": "2026-01-04",
     "opp": "MI Emirates",
     "res": "W",
-    "result": "Desert Vipers won by 46 runs"
+    "result": "Desert Vipers won by 46 runs",
+    "supplement": false
    },
    {
     "date": "2025-12-30",
     "opp": "MI Emirates",
     "res": "W",
-    "result": "Desert Vipers won by 45 runs"
+    "result": "Desert Vipers won by 45 runs",
+    "supplement": false
    },
    {
     "date": "2025-12-26",
     "opp": "Sharjah Warriorz",
     "res": "W",
-    "result": "Desert Vipers won by 5 wickets"
-   },
-   {
-    "date": "2025-12-21",
-    "opp": "MI Emirates",
-    "res": "L",
-    "result": "MI Emirates won by 4 wickets"
-   },
-   {
-    "date": "2025-12-20",
-    "opp": "Sharjah Warriorz",
-    "res": "W",
-    "result": "Desert Vipers won by 4 wickets"
+    "result": "Desert Vipers won by 5 wickets",
+    "supplement": false
    }
   ]
  },
@@ -885,42 +923,6 @@
  "facts": {
   "top": [
    {
-    "id": "0a25d68e7d7c",
-    "kind": "type drought",
-    "text": "JM Cox has faced 107 balls of spin in a row without being out to it, scoring 115 in the ILT20 (data since 2023).",
-    "sample": "215 balls v spin (known types only)",
-    "score": 2.14,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "coverage not audited for this competition",
-    "period_from": "2025-01-31"
-   },
-   {
-    "id": "90f26e723df2",
-    "kind": "type drought",
-    "text": "AGS Gous has faced 56 balls of pace in a row without being out to it, scoring 105 in the ILT20 (data since 2023).",
-    "sample": "143 balls v pace (known types only)",
-    "score": 1.37,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "coverage not audited for this competition",
-    "period_from": "2025-12-02"
-   },
-   {
-    "id": "6711faa56c12",
-    "kind": "player at venue",
-    "text": "AGS Gous averages 52.60 at Dubai International Stadium (6 innings), against 34.93 in all matches in the data since 2024 (17 innings).",
-    "sample": "6 innings here",
-    "score": 1.01,
-    "scope": "in Cricsheet data",
-    "to_verify": false,
-    "coverage": "unchecked",
-    "coverage_note": "coverage not audited for this competition",
-    "period_from": "2024-01-21"
-   },
-   {
     "id": "d465351a7fe9",
     "kind": "fixture record",
     "text": "The highest total in Dubai Capitals v Desert Vipers matches in the ILT20 (data since 2023) is 193/5 by Dubai Capitals (2025).",
@@ -945,8 +947,24 @@
     "period_from": "2023-01-28"
    }
   ],
-  "all_count": 6,
-  "dropped": []
+  "all_count": 3,
+  "dropped": [
+   {
+    "kind": "player at venue",
+    "text": "AGS Gous averages 52.60 at Dubai International Stadium (6 innings), against 34.93 in all matches in the data since 2024 (17 innings).",
+    "why": "data gap: 2 matches since the data ends"
+   },
+   {
+    "kind": "type drought",
+    "text": "AGS Gous has faced 56 balls of pace in a row without being out to it, scoring 105 in the ILT20 (data since 2023).",
+    "why": "data gap: 2 matches since the data ends"
+   },
+   {
+    "kind": "type drought",
+    "text": "JM Cox has faced 107 balls of spin in a row without being out to it, scoring 115 in the ILT20 (data since 2023).",
+    "why": "data gap: 1 match since the data ends"
+   }
+  ]
  },
  "checks": [],
  "held": false,

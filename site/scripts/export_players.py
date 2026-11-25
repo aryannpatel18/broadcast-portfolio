@@ -85,6 +85,7 @@ for c, d in D.items():
         P["bat_recent"] += [{"date": f"{r.date:%Y-%m-%d}", "comp": LABEL[c], "team": r.team, "opp": r.opp, "runs": int(r.runs), "balls": int(r.balls),
                              "out": bool(r.out), "id": int(r.match_id), "page": int(r.match_id) in PAGED} for r in g.itertuples()]
         P["teams"][LABEL[c]] = g.sort_values("date").team.iloc[-1]
+        P.setdefault("teamComps", {})[c] = P["teams"][LABEL[c]]
     for p, g in sp[sp.bowler_id.isin(scope)].groupby("bowler_id"):
         P = prof[p]
         row = next((r for r in P["comps"] if r["comp"] == c), None)
@@ -100,6 +101,7 @@ for c, d in D.items():
         P["bowl_recent"] += [{"date": f"{r.date:%Y-%m-%d}", "comp": LABEL[c], "team": r.team, "opp": r.opp, "wkts": int(r.wkts), "runs": int(r.runs),
                               "overs": f"{int(r.balls) // bpo}.{int(r.balls) % bpo}", "id": int(r.match_id), "page": int(r.match_id) in PAGED} for r in g.itertuples()]
         P["teams"].setdefault(LABEL[c], g.sort_values("date").team.iloc[-1])
+        P.setdefault("teamComps", {}).setdefault(c, P["teams"][LABEL[c]])
     if FAMILY[c]:
         mu_rows.append(d[["batter_id", "bowler_id", "batter_runs", "ball_faced", "is_bowler_wicket", "player_dismissed_id"]].assign(family=FAMILY[c], comp=c))
 
@@ -146,7 +148,7 @@ for p, P in prof.items():
     allrec = sorted(P["bat_recent"], key=lambda r: r["date"])
     last = max([r["date"] for r in P["bat_recent"] + P["bowl_recent"]])
     first = min([r["date"] for r in P["bat_recent"] + P["bowl_recent"]])
-    out = {"id": p, "name": full or sc, "scorecard": sc, "fullNameSourced": bool(full), "teams": P["teams"], "first": first, "last": last,
+    out = {"id": p, "name": full or sc, "scorecard": sc, "fullNameSourced": bool(full), "teams": P["teams"], "teamComps": P.get("teamComps", {}), "first": first, "last": last,
            "comps": sorted(P["comps"], key=lambda r: (["test_m", "test_w", "odi_m", "odi_w", "t20i_m", "t20i_w"] + LEAGUES).index(r["comp"])),
            "recentBat": allrec[-10:][::-1], "recentBowl": sorted(P["bowl_recent"], key=lambda r: r["date"])[-10:][::-1],
            "matchups": mus,

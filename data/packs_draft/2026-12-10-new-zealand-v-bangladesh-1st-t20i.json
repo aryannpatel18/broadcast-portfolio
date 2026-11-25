@@ -32,12 +32,33 @@
    "n": 12
   }
  },
+ "dataGap": {
+  "New Zealand": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 0,
+   "by": {}
+  },
+  "Bangladesh": {
+   "n": 4,
+   "covered": 4,
+   "pending": 0,
+   "last": "2026-11-18",
+   "total": 4,
+   "by": {
+    "t20i_w": 4
+   }
+  }
+ },
  "h2h": {
   "matches": 5,
   "wins": {
    "New Zealand": 5,
    "Bangladesh": 0
   },
+  "supplement": 0,
   "other": 0,
   "since": "2020-02-29",
   "last5": [
@@ -45,31 +66,36 @@
     "date": "2023-02-17",
     "match_id": 1338051,
     "venue": "Newlands, Cape Town",
-    "result": "New Zealand won by 71 runs"
+    "result": "New Zealand won by 71 runs",
+    "supplement": false
    },
    {
     "date": "2022-12-07",
     "match_id": 1344621,
     "venue": "Queenstown Events Centre",
-    "result": "New Zealand won by 63 runs"
+    "result": "New Zealand won by 63 runs",
+    "supplement": false
    },
    {
     "date": "2022-12-04",
     "match_id": 1344620,
     "venue": "University Oval, Dunedin",
-    "result": "New Zealand won by 37 runs"
+    "result": "New Zealand won by 37 runs",
+    "supplement": false
    },
    {
     "date": "2022-12-02",
     "match_id": 1344619,
     "venue": "Hagley Oval, Christchurch",
-    "result": "New Zealand won by 132 runs"
+    "result": "New Zealand won by 132 runs",
+    "supplement": false
    },
    {
     "date": "2020-02-29",
     "match_id": 1173060,
     "venue": "Junction Oval, Melbourne",
-    "result": "New Zealand won by 17 runs"
+    "result": "New Zealand won by 17 runs",
+    "supplement": false
    }
   ]
  },
@@ -79,63 +105,73 @@
     "date": "2026-10-22",
     "opp": "Australia",
     "res": "NR",
-    "result": "No result"
+    "result": "No result",
+    "supplement": false
    },
    {
     "date": "2026-10-20",
     "opp": "Australia",
     "res": "L",
-    "result": "Australia won by 40 runs"
+    "result": "Australia won by 40 runs",
+    "supplement": false
    },
    {
     "date": "2026-10-18",
     "opp": "Australia",
     "res": "L",
-    "result": "Australia won by 2 wickets"
+    "result": "Australia won by 2 wickets",
+    "supplement": false
    },
    {
     "date": "2026-06-27",
     "opp": "England",
     "res": "L",
-    "result": "England won by 9 wickets"
+    "result": "England won by 9 wickets",
+    "supplement": false
    },
    {
     "date": "2026-06-23",
     "opp": "Scotland",
     "res": "W",
-    "result": "New Zealand won by 6 wickets"
+    "result": "New Zealand won by 6 wickets",
+    "supplement": false
    }
   ],
   "Bangladesh": [
    {
+    "date": "2026-11-18",
+    "opp": "Thailand",
+    "res": "W",
+    "result": "Bangladesh won by 3 runs",
+    "supplement": true
+   },
+   {
+    "date": "2026-11-16",
+    "opp": "Netherlands",
+    "res": "L",
+    "result": "Netherlands won by 5 wickets",
+    "supplement": true
+   },
+   {
+    "date": "2026-11-13",
+    "opp": "Zimbabwe",
+    "res": "W",
+    "result": "Bangladesh won by 9 wickets",
+    "supplement": true
+   },
+   {
+    "date": "2026-11-12",
+    "opp": "Pakistan",
+    "res": "L",
+    "result": "Pakistan won by 8 wickets",
+    "supplement": true
+   },
+   {
     "date": "2026-09-22",
     "opp": "Pakistan",
     "res": "L",
-    "result": "Pakistan won by 31 runs"
-   },
-   {
-    "date": "2026-09-20",
-    "opp": "India",
-    "res": "L",
-    "result": "India won by 114 runs"
-   },
-   {
-    "date": "2026-09-10",
-    "opp": "India",
-    "res": "L",
-    "result": "India won by 40 runs"
-   },
-   {
-    "date": "2026-09-08",
-    "opp": "United Arab Emirates",
-    "res": "W",
-    "result": "Bangladesh won by 34 runs"
-   },
-   {
-    "date": "2026-09-06",
-    "opp": "Sri Lanka",
-    "res": "L",
-    "result": "Sri Lanka won by 4 wickets"
+    "result": "Pakistan won by 31 runs",
+    "supplement": false
    }
   ]
  },

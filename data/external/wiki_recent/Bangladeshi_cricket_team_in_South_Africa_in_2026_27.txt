@@ -1,0 +1,374 @@
+{{Short description|International cricket tour}}
+{{Use dmy dates|date=March 2026}}
+{{Infobox cricket tour
+| series_name                  = Bangladeshi cricket team in South Africa  in 2026–27
+| team1_image                  = Flag of South Africa.svg
+| team1_name                   = South Africa
+| team2_image                  = Flag of Bangladesh.svg
+| team2_name                   = Bangladesh
+| from_date                    = 15 November
+| to_date                      = 13 December 2026
+| team1_captain                = [[Temba Bavuma]]{{efn|[[Aiden Markram]] captained South Africa in the 2nd Test.}} <small>(Tests)</small> <br />[[Keshav Maharaj]] <small>(ODIs)</small> <br />[[Bjorn Fortuin]] <small>(T20Is)</small>
+| team2_captain                = [[Najmul Hossain Shanto]] <small>(Tests)</small>[[Litton Das]] <small>(ODIs)</small> <br />
+
+| no_of_tests                  = 2
+| team1_tests_won              = 
+| team2_tests_won              =
+<!--
+| team1_tests_most_runs        = [[Marques Ackerman]] (307)
+| team2_tests_most_runs        = 
+| team1_tests_most_wickets     = [[Kagiso Rabada]]
+| team2_tests_most_wickets     = [[Hasan Mahmud (cricketer)|Hasan Mahmud]] (4)-->
+| player_of_test_series        =
+
+| no_of_ODIs                   = 3
+| team1_ODI_won                = 
+| team2_ODI_won                = 
+| team1_ODI_most_runs          = 
+| team2_ODI_most_runs          = 
+| team1_ODI_most_wickets       = 
+| team2_ODI_most_wickets       = 
+| player_of_ODI_series         =
+
+| no_of_twenty20s              = 3
+| team1_twenty20s_won          = 
+| team2_twenty20s_won          = 
+| team1_twenty20s_most_runs    = 
+| team2_twenty20s_most_runs    = 
+| team1_twenty20s_most_wickets = 
+| team2_twenty20s_most_wickets = 
+| player_of_twenty20s_series   = 
+}}
+
+The [[Bangladesh national cricket team|Bangladesh cricket team]] is touring [[South Africa]] in November and December 2026 to play two [[Test cricket|Test matches]], three [[One Day International|One Day Internationals]] (ODI) and three [[Twenty20 International]] (T20I).<ref>{{cite web|url=https://www.icc-cricket.com/news/south-africa-unveil-schedule-for-key-wtc-series |title=South Africa unveil schedule for key WTC series home season |work=[[International Cricket Council]] |access-date=29 March 2026}}</ref><ref>{{cite web|url=https://www.espncricinfo.com/story/early-season-cape-town-test-headlines-south-africa-s-2026-27-home-season-1525568 |title=Early-season Cape Town Test headlines SA's 2026-27 home season |work=[[Cricinfo]] |access-date=29 March 2026}}</ref><ref>{{cite web|url=https://cricket.co.za/csa-announces-unmissable-2026-27-home-season-for-the-proteas-men/ |title=CSA announces unmissable 2026/27 home season for the Proteas Men |work=[[Cricket South Africa]] |access-date=29 March 2026}}</ref> The Test series forms part of the [[2025–2027 World Test Championship|2025–27 WTC cycle]].<ref>{{cite web |title=Men's Future Tours Program |url=https://resources.pulse.icc-cricket.com/ICC/document/2022/08/17/9ecd5af8-4657-475f-ae1e-733b04f69750/Men-s-FTP-upto-2027.pdf |access-date=2 April 2025 |work=[[International Cricket Council]]}}</ref> In February 2026, the [[Cricket South Africa]] (CSA) confirmed the fixtures for the tour, as a part of the 2026 home international season.<ref>{{cite web|url=https://www.cricbuzz.com/cricket-news/137848/south-africa-announce-schedule-for-bumper-mens-home-summer-australia-bangladesh-england-sa-home-summer-sa-vs-aus-sa-vs-eng-sa-vs-ban-2026-cricbuzzcom |title=South Africa announce schedule for bumper men's home summer |work=[[Cricbuzz]] |access-date=29 March 2026}}</ref>
+
+==Squads==
+{| class="wikitable" style="text-align:center;margin:auto" style=white-space:nowrap
+
+|- 
+!colspan=3|{{cr|SA}}
+!colspan=3|{{cr|BAN}}
+|-
+!Tests<ref>{{cite web|url=https://cricket.co.za/proteas-mens-squad-announced-for-dafabet-test-series-against-bangladesh/ |title=Proteas Men's Squad Announced for DafaBet test Series Against Bangladesh |work=[[Cricket South Africa]] |access-date=2 November 2026}}</ref>
+!ODIs<ref>{{cite web|access-date= |title=Pacer returns in South Africa's squad for Bangladesh series |url=https://www.icc-cricket.com/news/pacer-returns-in-south-africa-s-squads-for-bangladesh-series |work=[[International Cricket Council]]}}</ref>
+!T20Is<ref>{{cite web|access-date=20 November 2026 |title=Ngidi back from injury for Bangladesh ODIs; Maharaj to lead SA |url=https://www.cricinfo.com/story/sa-vs-ban-lungi-ngidi-back-from-injury-for-bangladesh-odis-maharaj-to-lead-south-africa-1563324 |work=[[Cricinfo]]}}</ref>
+!Tests<ref>{{cite web|url=https://www.cricinfo.com/story/wtc-series-bangladesh-call-up-uncapped-batter-mahfijul-islam-for-tests-in-south-africa-1561950 |title=Bangladesh call up uncapped batter Mahfijul Islam for Tests in South Africa |work=[[Cricinfo]] |access-date=9 November 2026}}</ref>
+!ODIs<ref>{{cite web|access-date=23 November 2026 |title=Bangladesh bring back Yasir Ali and Khaled Ahmed for SA ODIs |url=https://www.cricinfo.com/story/bangladesh-bring-back-yasir-ali-and-khaled-ahmed-for-sa-odis-1563702 |work=[[Cricinfo]]}}</ref>
+!T20Is
+|- style="vertical-align:top"
+|
+* [[Temba Bavuma]] ([[Captain (cricket)|c]])
+* [[Aiden Markram]] ([[Captain (cricket)#Vice-captain|vc]]) 
+* [[Matthew Breetzke]]
+* [[Corbin Bosch]]
+* [[Tony de Zorzi]]
+* [[Simon Harmer]]
+* [[Zubayr Hamza]]
+* [[Marco Jansen]]
+* [[Keshav Maharaj]]
+* [[Wiaan Mulder]]
+* [[Anrich Nortje]]
+* [[Dane Paterson]]
+* [[Kagiso Rabada]]
+* [[Ryan Rickelton]] ([[wicket-keeper|wk]])
+* [[Senuran Muthusamy]]
+|
+* [[Keshav Maharaj]] ([[Captain (cricket)|c]])
+* [[Dewald Brevis]]
+* [[Corbin Bosch]]
+* [[Gerald Coetzee]]
+* [[Quinton de Kock]]
+* [[Tony de Zorzi]]
+* [[Bjorn Fortuin]]
+* [[Jordan Hermann]]
+* [[Duan Jansen]]
+* [[Nqobani Mokoena]]
+* [[Anrich Nortje]]
+* [[Lungi Ngidi]]
+* [[Lhuan-dre Pretorius]]
+* [[Sinethemba Qeshile]]
+* [[Tristan Stubbs]]
+|
+* [[Bjorn Fortuin]] ([[Captain (cricket)|c]])
+* [[Dewald Brevis]]
+* [[Gerald Coetzee]]
+* [[Connor Esterhuizen]]
+* [[Donovan Ferreira]]
+* [[Jordan Hermann]]
+* [[Duan Jansen]]
+* [[Kwena Maphaka]]
+* [[Nqobani Mokoena]]
+* [[Nqaba Peter]]
+* [[Lhuan-dre Pretorius]]
+* [[Sinethemba Qeshile]]
+* [[Tristan Stubbs]]
+* [[Prenelan Subrayen]]
+|
+* [[Najmul Hossain Shanto]] ([[Captain (cricket)|c]])
+* [[Mehidy Hasan Miraz]] ([[Captain (cricket)#Vice-captain|vc]])
+* [[Khaled Ahmed]]
+* [[Taskin Ahmed]]
+* [[Jaker Ali]] ([[Wicket-keeper|wk]])
+* [[Litton Das]] ([[Wicket-keeper|wk]])
+* [[Mominul Haque]]
+* [[Tanzid Hasan]]
+* [[Ebadot Hossain]]
+* [[Tawhid Hridoy]]
+* [[Mahfijul Islam]]
+* [[Shoriful Islam]]
+* [[Taijul Islam]]
+* [[Hasan Mahmud (cricketer)|Hasan Mahmud]]
+* [[Mohammad Naim]]
+* [[Mushfiqur Rahim]]
+|
+* [[Litton Das]] ([[Captain (cricket)|c]], [[Wicket-keeper|wk]])
+* [[Tawhid Hridoy]] ([[Captain (cricket)#Vice-captain|vc]])
+* [[Khaled Ahmed]]
+* [[Taskin Ahmed]]
+* [[Jaker Ali]] ([[Wicket-keeper|wk]])
+* [[Yasir Ali (Bangladeshi cricketer)|Yasir Ali]]
+* [[Parvez Hossain Emon]]
+* [[Tanzid Hasan]]
+* [[Rishad Hossain]]
+* [[Shoriful Islam]]
+* [[Tanvir Islam]]
+* [[Mehidy Hasan Miraz]]
+* [[Mohammad Naim]]
+* [[Mustafizur Rahman]]
+* [[Najmul Hossain Shanto]] 
+|
+
+|}
+
+On 20 November, [[Temba Bavuma]] was ruled out of the 2nd Test due to calf injury and was replaced by [[Senuran Muthusamy]].<ref>{{cite web |access-date=20 November 2026 |title=Markram named captain for 2nd Test vs Bangladesh; South Africa announces ODI, T20I squads |url=https://sportstar.thehindu.com/cricket/aiden-markram-captain-2nd-test-bangladesh-vs-south-africa-odi-t20-squads-announced/article71724254.ece/amp/ |work=Sportstar}}</ref>
+
+==Test series==
+===1st Test===
+{{Two-innings cricket match
+| date = 15–19 November 2026
+| team1 = {{cr-rt|BAN}}
+| team2 = {{cr|SA}}
+
+| score-team1-inns1 = 400 (101.2 overs)
+| runs-team1-inns1 = [[Tawhid Hridoy]] 137 (227)
+| wickets-team1-inns1 = [[Kagiso Rabada]] 5/70 (22 overs)
+
+| score-team2-inns1 = 557 (124.1 overs)
+| runs-team2-inns1 = [[Marques Ackerman]] 157 (164)
+| wickets-team2-inns1 = [[Hasan Mahmud (cricketer)|Hasan Mahmud]] 4/118 (30.4 overs)
+
+| score-team1-inns2 = 168 (55.3 overs)
+| runs-team1-inns2 = [[Litton Das]] 39 (38)
+| wickets-team1-inns2 = [[Simon Harmer]] 6/51 (12.3 overs)
+
+| score-team2-inns2 = 12/1 (1.3 overs)
+| runs-team2-inns2 = [[Aiden Markram]] 8[[not out|*]] (9)
+| wickets-team2-inns2 = [[Mehidy Hasan Miraz]] 1/1 (1 over)
+
+| result = South Africa won by 9 wickets
+| report = [http://www.espncricinfo.com/ci/engine/match/1525662.html Scorecard]
+| venue = [[Wanderers Stadium]], [[Johannesburg]]
+| umpires = [[Ahsan Raza]] (Pak) and [[Alex Wharf]] (Eng)
+| motm = [[Kagiso Rabada]] (SA)
+| toss = Bangladesh won the toss and elected to bat.
+| rain = 
+| notes = [[Mahfijul Islam]] (Ban) made his Test debut.
+* Only 28 overs were played on Day 3 due to inclement weather.
+* Play stopped early on Day 4 due to bad light.
+* [[Marques Ackerman]] (SA) scored his maiden [[century (cricket)|century]] in Tests.<ref>{{cite web |date=16 November 2026 |title=Ackerman's maiden century leads South Africa reply to Bangladesh's 400 in 1st test |url=https://sports.yahoo.com/articles/bangladesh-strikes-putting-400-day-105024561.html |work=[[Yahoo Sports]]}}</ref>
+* [[Litton Das]] (Ban) took eight dismissals in the second innings of the match, breaking the record for the [[List of Test cricket records#Most dismissals in an innings|most dismissals by a wicket-keeper in a Test innings]].<ref>{{cite web|url=https://www.cricinfo.com/story/sa-vs-ban-1st-test-litton-das-sets-new-world-record-with-eight-dismissals-in-a-test-innings-1563090 |title=Litton sets new world record with eight dismissals in a Test innings |work=[[Cricinfo]] |date=18 November 2026 |access-date=18 November 2026}}</ref>
+| WTC Points = South Africa 12, Bangladesh 0
+}}
+
+===2nd Test===
+{{Two-innings cricket match
+| date = 23–27 November 2026
+| team1 = {{cr-rt|BAN}}
+| team2 = {{cr|SA}}
+
+| score-team1-inns1 = 91 (33.3 overs)
+| runs-team1-inns1 = [[Mahfijul Islam]] 23 (40)
+| wickets-team1-inns1 = [[Marco Jansen]] 3/17 (10.3 overs)
+
+| score-team2-inns1 = 494/7[[Declaration and forfeiture|d]] (115 overs)
+| runs-team2-inns1 = [[Marques Ackerman]] 150 (138)
+| wickets-team2-inns1 = [[Khaled Ahmed]] 2/88 (21 overs)
+
+| score-team1-inns2 = ''109/3 (31 overs)''
+| runs-team1-inns2 = ''[[Mahfijul Islam]] 38 (62)''
+| wickets-team1-inns2 = ''[[Wiaan Mulder]] 2/16 (7 overs)''
+
+| score-team2-inns2 = 
+| runs-team2-inns2 = 
+| wickets-team2-inns2 =
+
+| result = ''Lunch, Day 3''
+| report = [http://www.espncricinfo.com/ci/engine/match/1525663.html Scorecard]
+| venue = [[Centurion Park]], [[Centurion, South Africa|Centurion]]
+| umpires = [[Ahsan Raza]] (Pak) and [[Asif Yaqoob]] (Pak)
+| motm = 
+| toss = South Africa won the toss and elected to field.
+| rain =
+| notes =
+| WTC Points =
+}}
+
+==ODI series==
+===1st ODI===
+{{Single-innings cricket match
+| date = 1 December 2026
+| time = 13:30
+| daynight = Y
+| team1 = {{cr-rt|SA}}
+| team2 = {{cr|BAN}}
+| score1 = 
+| runs1 = 
+| wickets1 = 
+| score2 = 
+| runs2 = 
+| wickets2 = 
+| result = 
+| report = [https://www.espncricinfo.com/ci/engine/match/1525664.html Scorecard]
+| venue = [[Buffalo Park]], [[East London, South Africa|East London]]
+| umpires = 
+| motm = 
+| toss = 
+| rain = 
+| notes = 
+}}
+
+===2nd ODI===
+{{Single-innings cricket match
+| date = 4 December 2026
+| time = 13:30
+| daynight = Y
+| team1 = {{cr-rt|SA}}
+| team2 = {{cr|BAN}}
+| score1 = 
+| runs1 = 
+| wickets1 = 
+| score2 = 
+| runs2 = 
+| wickets2 = 
+| result = 
+| report = [https://www.espncricinfo.com/ci/engine/match/1525665.html Scorecard]
+| venue = [[St George's Park Cricket Ground]], [[Gqeberha]]
+| umpires = 
+| motm = 
+| toss = 
+| rain = 
+| notes = 
+}}
+
+===3rd ODI===
+{{Single-innings cricket match
+| date = 7 December 2026
+| time = 13:30
+| daynight = y
+| team1 = {{cr-rt|SA}}
+| team2 = {{cr|BAN}}
+| score1 = 
+| runs1 = 
+| wickets1 = 
+| score2 = 
+| runs2 = 
+| wickets2 = 
+| result = 
+| report = [https://www.espncricinfo.com/ci/engine/match/1525666.html Scorecard]
+| venue = [[Newlands Cricket Ground]], [[Cape Town]]
+| umpires = 
+| motm = 
+| toss = 
+| rain = 
+| notes = 
+}}
+
+==T20I series==
+===1st T20I===
+{{Single-innings cricket match
+| date = 10 December 2026
+| time = 18:00
+| night = Y
+| team1 = {{cr-rt|SA}}
+| team2 = {{cr|BAN}}
+| score1 = 
+| runs1 = 
+| wickets1 = 
+| score2 = 
+| runs2 = 
+| wickets2 = 
+| result = 
+| report = [https://www.espncricinfo.com/ci/engine/match/1525667.html Scorecard]
+| venue = [[De Beers Diamond Oval]], [[Kimberley, South Africa|Kimberley]]
+| umpires = 
+| motm = 
+| toss = 
+| rain = 
+| notes = 
+}}
+
+===2nd T20I===
+{{Single-innings cricket match
+| date = 12 December 2026
+| time = 14:30
+| daynight = 
+| team1 = {{cr-rt|SA}}
+| team2 = {{cr|BAN}}
+| score1 = 
+| runs1 = 
+| wickets1 = 
+| score2 = 
+| runs2 = 
+| wickets2 = 
+| result = 
+| report = [https://www.espncricinfo.com/ci/engine/match/1525668.html Scorecard]
+| venue = [[Willowmoore Park]], [[Benoni, South Africa|Benoni]]
+| umpires = 
+| motm = 
+| toss = 
+| rain = 
+| notes = 
+}}
+
+===3rd T20I===
+{{Single-innings cricket match
+| date = 13 December 2026
+| time = 14:30
+| daynight = 
+| team1 = {{cr-rt|SA}}
+| team2 = {{cr|BAN}}
+| score1 = 
+| runs1 = 
+| wickets1 = 
+| score2 = 
+| runs2 = 
+| wickets2 = 
+| result = 
+| report = [https://www.espncricinfo.com/ci/engine/match/1525669.html Scorecard]
+| venue = [[Centurion Park]], [[Centurion, South Africa|Centurion]]
+| umpires = 
+| motm = 
+| toss = 
+| rain = 
+| notes = 
+}}
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{Reflist}}
+
+==External links==
+* [https://www.espncricinfo.com/series/_/id/24197/24197 Series home at ESPNcricinfo]
+
+{{International cricket tours of South Africa}}
+{{International cricket in 2026–27}}
+
+[[Category:2026 in South African cricket]]
+[[Category:2026 in Bangladeshi cricket]]
+[[Category:International cricket competitions in 2026–27]]
+[[Category:Bangladeshi cricket tours of South Africa]]
+[[Category:November 2026 sports events in South Africa|Bangladeshi]]
+[[Category:December 2026 sports events in South Africa|Bangladeshi]]
+[[Category:Current cricket tours]]

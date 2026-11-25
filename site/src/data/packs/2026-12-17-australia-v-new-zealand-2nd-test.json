@@ -33,12 +33,37 @@
    "n": 15
   }
  },
+ "dataGap": {
+  "Australia": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 5,
+   "by": {
+    "odi_m": 3,
+    "t20i_m": 2
+   }
+  },
+  "New Zealand": {
+   "n": 1,
+   "covered": 1,
+   "pending": 0,
+   "last": "2026-11-23",
+   "total": 6,
+   "by": {
+    "test_m": 1,
+    "odi_m": 5
+   }
+  }
+ },
  "h2h": {
   "matches": 20,
   "wins": {
    "Australia": 17,
    "New Zealand": 1
   },
+  "supplement": 0,
   "other": 2,
   "since": "2004-11-18",
   "last5": [
@@ -46,31 +71,36 @@
     "date": "2024-03-08",
     "match_id": 1388227,
     "venue": "Hagley Oval, Christchurch",
-    "result": "Australia won by 3 wickets"
+    "result": "Australia won by 3 wickets",
+    "supplement": false
    },
    {
     "date": "2024-02-29",
     "match_id": 1388226,
     "venue": "Basin Reserve, Wellington",
-    "result": "Australia won by 172 runs"
+    "result": "Australia won by 172 runs",
+    "supplement": false
    },
    {
     "date": "2020-01-03",
     "match_id": 1183534,
     "venue": "SCG, Sydney",
-    "result": "Australia won by 279 runs"
+    "result": "Australia won by 279 runs",
+    "supplement": false
    },
    {
     "date": "2019-12-26",
     "match_id": 1183533,
     "venue": "MCG, Melbourne",
-    "result": "Australia won by 247 runs"
+    "result": "Australia won by 247 runs",
+    "supplement": false
    },
    {
     "date": "2019-12-12",
     "match_id": 1183532,
     "venue": "Perth Stadium",
-    "result": "Australia won by 296 runs"
+    "result": "Australia won by 296 runs",
+    "supplement": false
    }
   ],
   "last_turning": {
@@ -83,63 +113,73 @@
     "date": "2026-10-27",
     "opp": "South Africa",
     "res": "L",
-    "result": "South Africa won by 176 runs"
+    "result": "South Africa won by 176 runs",
+    "supplement": false
    },
    {
     "date": "2026-10-18",
     "opp": "South Africa",
     "res": "L",
-    "result": "South Africa won by an innings and 31 runs"
+    "result": "South Africa won by an innings and 31 runs",
+    "supplement": false
    },
    {
     "date": "2026-10-09",
     "opp": "South Africa",
     "res": "W",
-    "result": "Australia won by 214 runs"
+    "result": "Australia won by 214 runs",
+    "supplement": false
    },
    {
     "date": "2026-08-22",
     "opp": "Bangladesh",
     "res": "W",
-    "result": "Australia won by an innings and 51 runs"
+    "result": "Australia won by an innings and 51 runs",
+    "supplement": false
    },
    {
     "date": "2026-08-13",
     "opp": "Bangladesh",
     "res": "L",
-    "result": "Bangladesh won by 9 wickets"
+    "result": "Bangladesh won by 9 wickets",
+    "supplement": false
    }
   ],
   "New Zealand": [
    {
+    "date": "2026-11-19",
+    "opp": "India",
+    "res": "D",
+    "result": "Match drawn",
+    "supplement": true
+   },
+   {
     "date": "2026-06-25",
     "opp": "England",
     "res": "W",
-    "result": "New Zealand won by 160 runs"
+    "result": "New Zealand won by 160 runs",
+    "supplement": false
    },
    {
     "date": "2026-06-17",
     "opp": "England",
     "res": "W",
-    "result": "New Zealand won by 253 runs"
+    "result": "New Zealand won by 253 runs",
+    "supplement": false
    },
    {
     "date": "2026-06-04",
     "opp": "England",
     "res": "L",
-    "result": "England won by 115 runs"
+    "result": "England won by 115 runs",
+    "supplement": false
    },
    {
     "date": "2026-05-27",
     "opp": "Ireland",
     "res": "W",
-    "result": "New Zealand won by an innings and 79 runs"
-   },
-   {
-    "date": "2025-12-18",
-    "opp": "West Indies",
-    "res": "W",
-    "result": "New Zealand won by 323 runs"
+    "result": "New Zealand won by an innings and 79 runs",
+    "supplement": false
    }
   ]
  },
@@ -427,6 +467,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-11-01",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Nathan_Lyon",
      "matches": 145,
      "runs": 1766,
@@ -455,6 +496,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-11-01",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Mitchell_Starc",
      "matches": 110,
      "runs": 2527,
@@ -483,6 +525,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-10-22",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Steve_Smith_(cricketer)",
      "matches": 127,
      "runs": 11003,
@@ -511,6 +554,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-11-01",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Pat_Cummins",
      "matches": 77,
      "runs": 1681,
@@ -539,6 +583,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-11-01",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Josh_Hazlewood",
      "matches": 81,
      "runs": 586,
@@ -567,6 +612,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-11-01",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Travis_Head",
      "matches": 70,
      "runs": 4863,
@@ -595,6 +641,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-10-01",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Marnus_Labuschagne",
      "matches": 71,
      "runs": 4992,
@@ -623,6 +670,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-11-01",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Cameron_Green",
      "matches": 40,
      "runs": 2012,
@@ -651,6 +699,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-11-01",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Alex_Carey",
      "matches": 53,
      "runs": 2544,
@@ -679,6 +728,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-10-22",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Scott_Boland",
      "matches": 20,
      "runs": 167,
@@ -707,6 +757,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-11-18",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Matt_Renshaw",
      "matches": 18,
      "runs": 1022,
@@ -735,6 +786,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-10-18",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Beau_Webster",
      "matches": 12,
      "runs": 533,
@@ -763,6 +815,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-11-01",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Josh_Inglis",
      "matches": 6,
      "runs": 290,
@@ -791,6 +844,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-10-18",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Nic_Maddinson",
      "matches": 5,
      "runs": 83,
@@ -819,6 +873,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-11-01",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Cooper_Connolly",
      "matches": 2,
      "runs": 33,
@@ -1190,30 +1245,6 @@
     "period_from": "2015-11-13"
    },
    {
-    "id": "7bd220b3e89e",
-    "kind": "six drought",
-    "text": "Matt Henry has bowled 925 balls in a row without conceding a six in Tests (data since 2001).",
-    "sample": "7651 balls bowled",
-    "score": 1.71,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "no official match list checked for this team",
-    "period_from": "2024-12-14"
-   },
-   {
-    "id": "7d7b15ee1c18",
-    "kind": "type drought",
-    "text": "Daryl Mitchell has faced 201 balls of pace in a row without being out to it, scoring 84 in Tests (data since 2001).",
-    "sample": "1625 balls v pace (known types only)",
-    "score": 1.7,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "no official match list checked for this team",
-    "period_from": "2026-06-25"
-   },
-   {
     "id": "d207484d49ad",
     "kind": "bowler v batter",
     "text": "Matt Henry has dismissed Nathan Lyon 3 times in Tests (data since 2001), in 40 balls.",
@@ -1248,10 +1279,50 @@
     "coverage": "unchecked",
     "coverage_note": "no official match list checked for this team",
     "period_from": "2018-10-07"
+   },
+   {
+    "id": "d0f33fa3bc0c",
+    "kind": "milestone",
+    "text": "Marnus Labuschagne needs 8 runs for 5,000 Test runs.",
+    "sample": "4,992 now: official total to 2026-10-01 (https://en.wikipedia.org/wiki/Marnus_Labuschagne) + 3 later matches in the data",
+    "score": 1.3,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2026-10-01"
+   },
+   {
+    "id": "60a33d2bff6e",
+    "kind": "fixture record",
+    "text": "The highest total in Australia v New Zealand matches in Tests (data since 2001) is 624/10 by New Zealand (2015).",
+    "sample": "20 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2004-11-18"
    }
   ],
-  "all_count": 13,
-  "dropped": []
+  "all_count": 10,
+  "dropped": [
+   {
+    "kind": "six drought",
+    "text": "Matt Henry has bowled 925 balls in a row without conceding a six in Tests (data since 2001).",
+    "why": "data gap: 1 match since the data ends"
+   },
+   {
+    "kind": "type drought",
+    "text": "Daryl Mitchell has faced 201 balls of pace in a row without being out to it, scoring 84 in Tests (data since 2001).",
+    "why": "data gap: 1 match since the data ends"
+   },
+   {
+    "kind": "type drought",
+    "text": "TWM Latham has faced 196 balls of spin in a row without being out to it, scoring 133 in Tests (data since 2001).",
+    "why": "data gap: 1 match since the data ends"
+   }
+  ]
  },
  "checks": [],
  "held": false,

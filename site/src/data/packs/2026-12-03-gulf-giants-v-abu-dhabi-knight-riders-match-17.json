@@ -33,12 +33,35 @@
    "n": 13
   }
  },
+ "dataGap": {
+  "Gulf Giants": {
+   "n": 2,
+   "covered": 1,
+   "pending": 1,
+   "last": "2026-11-24",
+   "total": 2,
+   "by": {
+    "ilt20": 2
+   }
+  },
+  "Abu Dhabi Knight Riders": {
+   "n": 1,
+   "covered": 1,
+   "pending": 0,
+   "last": "2026-11-22",
+   "total": 1,
+   "by": {
+    "ilt20": 1
+   }
+  }
+ },
  "h2h": {
   "matches": 7,
   "wins": {
    "Gulf Giants": 3,
    "Abu Dhabi Knight Riders": 4
   },
+  "supplement": 0,
   "other": 0,
   "since": "2023-01-15",
   "last5": [
@@ -46,31 +69,36 @@
     "date": "2025-12-28",
     "match_id": 1501347,
     "venue": "Dubai International Stadium",
-    "result": "Abu Dhabi Knight Riders won by 32 runs"
+    "result": "Abu Dhabi Knight Riders won by 32 runs",
+    "supplement": false
    },
    {
     "date": "2025-12-18",
     "match_id": 1501336,
     "venue": "Zayed Stadium, Abu Dhabi",
-    "result": "Abu Dhabi Knight Riders won by 4 wickets"
+    "result": "Abu Dhabi Knight Riders won by 4 wickets",
+    "supplement": false
    },
    {
     "date": "2025-02-01",
     "match_id": 1462199,
     "venue": "Zayed Stadium, Abu Dhabi",
-    "result": "Gulf Giants won by 7 wickets"
+    "result": "Gulf Giants won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2025-01-19",
     "match_id": 1462184,
     "venue": "Dubai International Stadium",
-    "result": "Abu Dhabi Knight Riders won by 37 runs"
+    "result": "Abu Dhabi Knight Riders won by 37 runs",
+    "supplement": false
    },
    {
     "date": "2024-02-10",
     "match_id": 1406916,
     "venue": "Dubai International Stadium",
-    "result": "Gulf Giants won by 3 runs"
+    "result": "Gulf Giants won by 3 runs",
+    "supplement": false
    }
   ],
   "last_turning": {
@@ -80,66 +108,76 @@
  "form": {
   "Gulf Giants": [
    {
+    "date": "2026-11-22",
+    "opp": "Sharjah Warriorz",
+    "res": "W",
+    "result": "Gulf Giants won by 7 runs",
+    "supplement": true
+   },
+   {
     "date": "2025-12-28",
     "opp": "Abu Dhabi Knight Riders",
     "res": "L",
-    "result": "Abu Dhabi Knight Riders won by 32 runs"
+    "result": "Abu Dhabi Knight Riders won by 32 runs",
+    "supplement": false
    },
    {
     "date": "2025-12-23",
     "opp": "MI Emirates",
     "res": "L",
-    "result": "MI Emirates won by 8 wickets"
+    "result": "MI Emirates won by 8 wickets",
+    "supplement": false
    },
    {
     "date": "2025-12-21",
     "opp": "Dubai Capitals",
     "res": "L",
-    "result": "Dubai Capitals won by 6 wickets"
+    "result": "Dubai Capitals won by 6 wickets",
+    "supplement": false
    },
    {
     "date": "2025-12-18",
     "opp": "Abu Dhabi Knight Riders",
     "res": "L",
-    "result": "Abu Dhabi Knight Riders won by 4 wickets"
-   },
-   {
-    "date": "2025-12-15",
-    "opp": "Sharjah Warriorz",
-    "res": "L",
-    "result": "Sharjah Warriorz won by 11 runs"
+    "result": "Abu Dhabi Knight Riders won by 4 wickets",
+    "supplement": false
    }
   ],
   "Abu Dhabi Knight Riders": [
    {
+    "date": "2026-11-22",
+    "opp": "Dubai Capitals",
+    "res": "W",
+    "result": "Abu Dhabi Knight Riders won by 55 runs",
+    "supplement": true
+   },
+   {
     "date": "2026-01-02",
     "opp": "MI Emirates",
     "res": "L",
-    "result": "MI Emirates won by 7 wickets"
+    "result": "MI Emirates won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-01",
     "opp": "Dubai Capitals",
     "res": "W",
-    "result": "Abu Dhabi Knight Riders won by 50 runs"
+    "result": "Abu Dhabi Knight Riders won by 50 runs",
+    "supplement": false
    },
    {
     "date": "2025-12-28",
     "opp": "Gulf Giants",
     "res": "W",
-    "result": "Abu Dhabi Knight Riders won by 32 runs"
+    "result": "Abu Dhabi Knight Riders won by 32 runs",
+    "supplement": false
    },
    {
     "date": "2025-12-22",
     "opp": "Sharjah Warriorz",
     "res": "L",
-    "result": "Sharjah Warriorz won by 4 wickets"
-   },
-   {
-    "date": "2025-12-20",
-    "opp": "MI Emirates",
-    "res": "L",
-    "result": "MI Emirates won by 35 runs"
+    "result": "Sharjah Warriorz won by 4 wickets",
+    "supplement": false
    }
   ]
  },
@@ -893,54 +931,6 @@
  "facts": {
   "top": [
    {
-    "id": "3b0a1d0c7e34",
-    "kind": "six drought",
-    "text": "Jason Holder has bowled 125 balls in a row without conceding a six in the ILT20 (data since 2023).",
-    "sample": "623 balls bowled",
-    "score": 2.98,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "coverage not audited for this competition",
-    "period_from": "2025-12-18"
-   },
-   {
-    "id": "ffebe5866f42",
-    "kind": "six drought",
-    "text": "Andre Russell has bowled 90 balls in a row without conceding a six in the ILT20 (data since 2023).",
-    "sample": "459 balls bowled",
-    "score": 2.15,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "coverage not audited for this competition",
-    "period_from": "2025-12-07"
-   },
-   {
-    "id": "2611129ea4e6",
-    "kind": "team streak",
-    "text": "Gulf Giants have lost their last 6 matches in the ILT20 (data since 2023).",
-    "sample": "43 matches",
-    "score": 1.81,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "coverage not audited for this competition",
-    "period_from": "2025-12-12"
-   },
-   {
-    "id": "8b106e0958b0",
-    "kind": "player at venue",
-    "text": "MS Pepper averages 42.00 at Dubai International Stadium (6 innings), against 23.52 in all matches in the data since 2024 (21 innings).",
-    "sample": "6 innings here",
-    "score": 1.29,
-    "scope": "in Cricsheet data",
-    "to_verify": false,
-    "coverage": "unchecked",
-    "coverage_note": "coverage not audited for this competition",
-    "period_from": "2024-01-21"
-   },
-   {
     "id": "09f58a4f794f",
     "kind": "fixture record",
     "text": "The highest total in Gulf Giants v Abu Dhabi Knight Riders matches in the ILT20 (data since 2023) is 179/1 by Abu Dhabi Knight Riders (2025).",
@@ -965,8 +955,24 @@
     "period_from": "2023-01-15"
    }
   ],
-  "all_count": 7,
-  "dropped": []
+  "all_count": 3,
+  "dropped": [
+   {
+    "kind": "player at venue",
+    "text": "MS Pepper averages 42.00 at Dubai International Stadium (6 innings), against 23.52 in all matches in the data since 2024 (21 innings).",
+    "why": "data gap: 1 match since the data ends"
+   },
+   {
+    "kind": "six drought",
+    "text": "Andre Russell has bowled 90 balls in a row without conceding a six in the ILT20 (data since 2023).",
+    "why": "data gap: 1 match since the data ends"
+   },
+   {
+    "kind": "six drought",
+    "text": "Jason Holder has bowled 125 balls in a row without conceding a six in the ILT20 (data since 2023).",
+    "why": "data gap: 1 match since the data ends"
+   }
+  ]
  },
  "checks": [],
  "held": false,

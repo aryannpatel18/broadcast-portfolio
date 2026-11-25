@@ -33,12 +33,31 @@
    "n": 13
   }
  },
+ "dataGap": {
+  "Sydney Thunder": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 0,
+   "by": {}
+  },
+  "Adelaide Strikers": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 0,
+   "by": {}
+  }
+ },
  "h2h": {
   "matches": 25,
   "wins": {
    "Sydney Thunder": 10,
    "Adelaide Strikers": 13
   },
+  "supplement": 0,
   "other": 2,
   "since": "2011-12-23",
   "last5": [
@@ -46,31 +65,36 @@
     "date": "2026-01-06",
     "match_id": 1493262,
     "venue": "Adelaide Oval",
-    "result": "Adelaide Strikers won by 6 runs"
+    "result": "Adelaide Strikers won by 6 runs",
+    "supplement": false
    },
    {
     "date": "2024-12-17",
     "match_id": 1443059,
     "venue": "Manuka Oval, Canberra",
-    "result": "Sydney Thunder won by 2 wickets"
+    "result": "Sydney Thunder won by 2 wickets",
+    "supplement": false
    },
    {
     "date": "2024-01-14",
     "match_id": 1386130,
     "venue": "Manuka Oval, Canberra",
-    "result": "Adelaide Strikers won by 9 wickets"
+    "result": "Adelaide Strikers won by 9 wickets",
+    "supplement": false
    },
    {
     "date": "2023-12-19",
     "match_id": 1386101,
     "venue": "Adelaide Oval",
-    "result": "Adelaide Strikers won by 6 wickets"
+    "result": "Adelaide Strikers won by 6 wickets",
+    "supplement": false
    },
    {
     "date": "2022-12-20",
     "match_id": 1324632,
     "venue": "Adelaide Oval",
-    "result": "Adelaide Strikers won by 6 wickets"
+    "result": "Adelaide Strikers won by 6 wickets",
+    "supplement": false
    }
   ],
   "last_turning": {
@@ -83,31 +107,36 @@
     "date": "2026-01-16",
     "opp": "Sydney Sixers",
     "res": "L",
-    "result": "Sydney Sixers won by 5 wickets"
+    "result": "Sydney Sixers won by 5 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-12",
     "opp": "Melbourne Renegades",
     "res": "W",
-    "result": "Sydney Thunder won by 4 wickets"
+    "result": "Sydney Thunder won by 4 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-10",
     "opp": "Brisbane Heat",
     "res": "L",
-    "result": "Brisbane Heat won by 7 wickets"
+    "result": "Brisbane Heat won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-06",
     "opp": "Adelaide Strikers",
     "res": "L",
-    "result": "Adelaide Strikers won by 6 runs"
+    "result": "Adelaide Strikers won by 6 runs",
+    "supplement": false
    },
    {
     "date": "2026-01-03",
     "opp": "Hobart Hurricanes",
     "res": "L",
-    "result": "Hobart Hurricanes won by 6 wickets"
+    "result": "Hobart Hurricanes won by 6 wickets",
+    "supplement": false
    }
   ],
   "Adelaide Strikers": [
@@ -115,31 +144,36 @@
     "date": "2026-01-17",
     "opp": "Melbourne Renegades",
     "res": "W",
-    "result": "Adelaide Strikers won by 8 wickets"
+    "result": "Adelaide Strikers won by 8 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-13",
     "opp": "Melbourne Stars",
     "res": "L",
-    "result": "Melbourne Stars won by 6 wickets"
+    "result": "Melbourne Stars won by 6 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-11",
     "opp": "Perth Scorchers",
     "res": "L",
-    "result": "Perth Scorchers won by 32 runs"
+    "result": "Perth Scorchers won by 32 runs",
+    "supplement": false
    },
    {
     "date": "2026-01-09",
     "opp": "Hobart Hurricanes",
     "res": "L",
-    "result": "Hobart Hurricanes won by 37 runs"
+    "result": "Hobart Hurricanes won by 37 runs",
+    "supplement": false
    },
    {
     "date": "2026-01-06",
     "opp": "Sydney Thunder",
     "res": "W",
-    "result": "Adelaide Strikers won by 6 runs"
+    "result": "Adelaide Strikers won by 6 runs",
+    "supplement": false
    }
   ]
  },

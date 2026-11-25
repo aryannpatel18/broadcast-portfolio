@@ -32,115 +32,168 @@
    "n": 12
   }
  },
+ "dataGap": {
+  "New Zealand": {
+   "n": 1,
+   "covered": 1,
+   "pending": 0,
+   "last": "2026-11-23",
+   "total": 6,
+   "by": {
+    "test_m": 1,
+    "odi_m": 5
+   }
+  },
+  "India": {
+   "n": 1,
+   "covered": 1,
+   "pending": 0,
+   "last": "2026-11-23",
+   "total": 6,
+   "by": {
+    "test_m": 1,
+    "odi_m": 5
+   }
+  }
+ },
  "h2h": {
-  "matches": 22,
+  "matches": 23,
   "wins": {
    "New Zealand": 7,
    "India": 8
   },
-  "other": 7,
+  "supplement": 1,
+  "other": 8,
   "since": "2003-10-16",
   "last5": [
+   {
+    "date": "2026-11-19",
+    "match_id": 1539442,
+    "venue": "Basin Reserve",
+    "result": "Match drawn",
+    "supplement": true
+   },
    {
     "date": "2024-11-01",
     "match_id": 1439898,
     "venue": "Wankhede Stadium, Mumbai",
-    "result": "New Zealand won by 25 runs"
+    "result": "New Zealand won by 25 runs",
+    "supplement": false
    },
    {
     "date": "2024-10-24",
     "match_id": 1439897,
     "venue": "Maharashtra Cricket Association Stadium, Pune",
-    "result": "New Zealand won by 113 runs"
+    "result": "New Zealand won by 113 runs",
+    "supplement": false
    },
    {
     "date": "2024-10-16",
     "match_id": 1439896,
     "venue": "M Chinnaswamy Stadium, Bengaluru",
-    "result": "New Zealand won by 8 wickets"
+    "result": "New Zealand won by 8 wickets",
+    "supplement": false
    },
    {
     "date": "2021-12-03",
     "match_id": 1278675,
     "venue": "Wankhede Stadium, Mumbai",
-    "result": "India won by 372 runs"
-   },
-   {
-    "date": "2021-11-25",
-    "match_id": 1278674,
-    "venue": "Green Park, Kanpur",
-    "result": "Match drawn"
+    "result": "India won by 372 runs",
+    "supplement": false
    }
   ]
  },
  "form": {
   "New Zealand": [
    {
+    "date": "2026-11-19",
+    "opp": "India",
+    "res": "D",
+    "result": "Match drawn",
+    "supplement": true
+   },
+   {
     "date": "2026-06-25",
     "opp": "England",
     "res": "W",
-    "result": "New Zealand won by 160 runs"
+    "result": "New Zealand won by 160 runs",
+    "supplement": false
    },
    {
     "date": "2026-06-17",
     "opp": "England",
     "res": "W",
-    "result": "New Zealand won by 253 runs"
+    "result": "New Zealand won by 253 runs",
+    "supplement": false
    },
    {
     "date": "2026-06-04",
     "opp": "England",
     "res": "L",
-    "result": "England won by 115 runs"
+    "result": "England won by 115 runs",
+    "supplement": false
    },
    {
     "date": "2026-05-27",
     "opp": "Ireland",
     "res": "W",
-    "result": "New Zealand won by an innings and 79 runs"
-   },
-   {
-    "date": "2025-12-18",
-    "opp": "West Indies",
-    "res": "W",
-    "result": "New Zealand won by 323 runs"
+    "result": "New Zealand won by an innings and 79 runs",
+    "supplement": false
    }
   ],
   "India": [
    {
+    "date": "2026-11-19",
+    "opp": "New Zealand",
+    "res": "D",
+    "result": "Match drawn",
+    "supplement": true
+   },
+   {
     "date": "2026-08-23",
     "opp": "Sri Lanka",
     "res": "D",
-    "result": "Match drawn"
+    "result": "Match drawn",
+    "supplement": false
    },
    {
     "date": "2026-08-15",
     "opp": "Sri Lanka",
     "res": "W",
-    "result": "India won by 165 runs"
+    "result": "India won by 165 runs",
+    "supplement": false
    },
    {
     "date": "2025-11-22",
     "opp": "South Africa",
     "res": "L",
-    "result": "South Africa won by 408 runs"
+    "result": "South Africa won by 408 runs",
+    "supplement": false
    },
    {
     "date": "2025-11-14",
     "opp": "South Africa",
     "res": "L",
-    "result": "South Africa won by 30 runs"
-   },
-   {
-    "date": "2025-10-10",
-    "opp": "West Indies",
-    "res": "W",
-    "result": "India won by 7 wickets"
+    "result": "South Africa won by 30 runs",
+    "supplement": false
    }
   ]
  },
  "series": {
-  "played": 0
+  "played": 1,
+  "supplement": 1,
+  "wins": {
+   "New Zealand": 0,
+   "India": 0
+  },
+  "games": [
+   {
+    "date": "2026-11-19",
+    "result": "Match drawn"
+   }
+  ],
+  "top_bat": [],
+  "top_bowl": []
  },
  "captains": [
   {
@@ -654,6 +707,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-01-18",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Ravindra_Jadeja",
      "matches": 91,
      "runs": 4160,
@@ -682,6 +736,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-01-18",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/KL_Rahul",
      "matches": 72,
      "runs": 4423,
@@ -710,6 +765,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-06-08",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Mohammed_Siraj",
      "matches": 48,
      "runs": 192,
@@ -738,6 +794,7 @@
     "official": {
      "format": "Test",
      "as_of": "2025-11-08",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Rishabh_Pant",
      "matches": 52,
      "runs": 3879,
@@ -766,6 +823,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-06-23",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Shubman_Gill",
      "matches": 45,
      "runs": 3117,
@@ -794,6 +852,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-03-30",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Yashasvi_Jaiswal",
      "matches": 30,
      "runs": 2588,
@@ -822,6 +881,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-11-13",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Kuldeep_Yadav",
      "matches": 19,
      "runs": 252,
@@ -850,6 +910,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-07-28",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Prasidh_Krishna",
      "matches": 9,
      "runs": 18,
@@ -878,6 +939,7 @@
     "official": {
      "format": "Test",
      "as_of": "2025-12-24",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Dhruv_Jurel",
      "matches": 8,
      "runs": 553,
@@ -906,6 +968,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-09-26",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Manav_Suthar",
      "matches": 3,
      "runs": 79,
@@ -934,6 +997,7 @@
     "official": {
      "format": "Test",
      "as_of": "2026-08-19",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Devdutt_Padikkal",
      "matches": 5,
      "runs": 535,
@@ -1002,94 +1066,45 @@
  },
  "milestonesDropped": [],
  "facts": {
-  "top": [
+  "top": [],
+  "all_count": 0,
+  "dropped": [
    {
-    "id": "1d0991ea00bd",
-    "kind": "bowler v batter",
-    "text": "RA Jadeja has dismissed MJ Henry 4 times in Tests (data since 2001), in 54 balls.",
-    "sample": "54 balls",
-    "score": 1.9,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
-    "period_from": "2016-09-30"
-   },
-   {
-    "id": "f9d7a7c9fef2",
-    "kind": "six drought",
-    "text": "MJ Henry has bowled 925 balls in a row without conceding a six in Tests (data since 2001).",
-    "sample": "7651 balls bowled",
-    "score": 1.71,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "no official match list checked for this team",
-    "period_from": "2024-12-14"
-   },
-   {
-    "id": "ddf23887f330",
-    "kind": "type drought",
-    "text": "DJ Mitchell has faced 201 balls of pace in a row without being out to it, scoring 84 in Tests (data since 2001).",
-    "sample": "1625 balls v pace (known types only)",
-    "score": 1.7,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "no official match list checked for this team",
-    "period_from": "2026-06-25"
-   },
-   {
-    "id": "eaa6cfc7885b",
     "kind": "never out",
     "text": "RA Jadeja has never dismissed TWM Latham in Tests (data since 2001): 121 runs off 210 balls.",
-    "sample": "210 balls",
-    "score": 1.5,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
-    "period_from": "2014-02-14"
+    "why": "data gap: 1 match since the data ends"
    },
    {
-    "id": "98038d0593ba",
+    "kind": "bowler v batter",
+    "text": "RA Jadeja has dismissed MJ Henry 4 times in Tests (data since 2001), in 54 balls.",
+    "why": "data gap: 1 match since the data ends"
+   },
+   {
+    "kind": "six drought",
+    "text": "MJ Henry has bowled 925 balls in a row without conceding a six in Tests (data since 2001).",
+    "why": "data gap: 1 match since the data ends"
+   },
+   {
+    "kind": "type drought",
+    "text": "DJ Mitchell has faced 201 balls of pace in a row without being out to it, scoring 84 in Tests (data since 2001).",
+    "why": "data gap: 1 match since the data ends"
+   },
+   {
     "kind": "type drought",
     "text": "TWM Latham has faced 196 balls of spin in a row without being out to it, scoring 133 in Tests (data since 2001).",
-    "sample": "1804 balls v spin (known types only)",
-    "score": 1.41,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "no official match list checked for this team",
-    "period_from": "2025-12-02"
+    "why": "data gap: 1 match since the data ends"
    },
    {
-    "id": "90097a1fd2b3",
     "kind": "fixture record",
     "text": "The highest total in New Zealand v India matches in Tests (data since 2001) is 680/8 by New Zealand (2014).",
-    "sample": "22 meetings",
-    "score": 1.0,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
-    "period_from": "2003-10-16"
+    "why": "data gap: 1 match since the data ends"
    },
    {
-    "id": "f7c1497a5105",
     "kind": "fixture record",
     "text": "The highest individual score in New Zealand v India matches in Tests (data since 2001) is 310 off 578 by BB McCullum (2014).",
-    "sample": "22 meetings",
-    "score": 1.0,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
-    "period_from": "2003-10-16"
+    "why": "data gap: 1 match since the data ends"
    }
-  ],
-  "all_count": 7,
-  "dropped": []
+  ]
  },
  "checks": [
   "fixture not official"

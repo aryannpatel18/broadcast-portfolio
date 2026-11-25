@@ -33,12 +33,35 @@
    "n": 15
   }
  },
+ "dataGap": {
+  "MI Emirates": {
+   "n": 2,
+   "covered": 1,
+   "pending": 1,
+   "last": "2026-11-24",
+   "total": 2,
+   "by": {
+    "ilt20": 2
+   }
+  },
+  "Dubai Capitals": {
+   "n": 1,
+   "covered": 1,
+   "pending": 0,
+   "last": "2026-11-22",
+   "total": 1,
+   "by": {
+    "ilt20": 1
+   }
+  }
+ },
  "h2h": {
   "matches": 10,
   "wins": {
    "MI Emirates": 5,
    "Dubai Capitals": 5
   },
+  "supplement": 0,
   "other": 0,
   "since": "2023-01-22",
   "last5": [
@@ -46,31 +69,36 @@
     "date": "2025-12-27",
     "match_id": 1501346,
     "venue": "Zayed Stadium, Abu Dhabi",
-    "result": "MI Emirates won by 8 wickets"
+    "result": "MI Emirates won by 8 wickets",
+    "supplement": false
    },
    {
     "date": "2025-12-17",
     "match_id": 1501335,
     "venue": "Dubai International Stadium",
-    "result": "MI Emirates won by 7 runs"
+    "result": "MI Emirates won by 7 runs",
+    "supplement": false
    },
    {
     "date": "2025-01-13",
     "match_id": 1462176,
     "venue": "Zayed Stadium, Abu Dhabi",
-    "result": "MI Emirates won by 26 runs"
+    "result": "MI Emirates won by 26 runs",
+    "supplement": false
    },
    {
     "date": "2025-01-11",
     "match_id": 1462173,
     "venue": "Dubai International Stadium",
-    "result": "Dubai Capitals won by 1 run"
+    "result": "Dubai Capitals won by 1 run",
+    "supplement": false
    },
    {
     "date": "2024-02-17",
     "match_id": 1406922,
     "venue": "Dubai International Stadium",
-    "result": "MI Emirates won by 45 runs"
+    "result": "MI Emirates won by 45 runs",
+    "supplement": false
    }
   ],
   "last_turning": {
@@ -80,66 +108,76 @@
  "form": {
   "MI Emirates": [
    {
+    "date": "2026-11-21",
+    "opp": "Desert Vipers",
+    "res": "W",
+    "result": "MI Emirates won by 52 runs",
+    "supplement": true
+   },
+   {
     "date": "2026-01-04",
     "opp": "Desert Vipers",
     "res": "L",
-    "result": "Desert Vipers won by 46 runs"
+    "result": "Desert Vipers won by 46 runs",
+    "supplement": false
    },
    {
     "date": "2026-01-02",
     "opp": "Abu Dhabi Knight Riders",
     "res": "W",
-    "result": "MI Emirates won by 7 wickets"
+    "result": "MI Emirates won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2025-12-30",
     "opp": "Desert Vipers",
     "res": "L",
-    "result": "Desert Vipers won by 45 runs"
+    "result": "Desert Vipers won by 45 runs",
+    "supplement": false
    },
    {
     "date": "2025-12-27",
     "opp": "Dubai Capitals",
     "res": "W",
-    "result": "MI Emirates won by 8 wickets"
-   },
-   {
-    "date": "2025-12-23",
-    "opp": "Gulf Giants",
-    "res": "W",
-    "result": "MI Emirates won by 8 wickets"
+    "result": "MI Emirates won by 8 wickets",
+    "supplement": false
    }
   ],
   "Dubai Capitals": [
    {
+    "date": "2026-11-22",
+    "opp": "Abu Dhabi Knight Riders",
+    "res": "L",
+    "result": "Abu Dhabi Knight Riders won by 55 runs",
+    "supplement": true
+   },
+   {
     "date": "2026-01-01",
     "opp": "Abu Dhabi Knight Riders",
     "res": "L",
-    "result": "Abu Dhabi Knight Riders won by 50 runs"
+    "result": "Abu Dhabi Knight Riders won by 50 runs",
+    "supplement": false
    },
    {
     "date": "2025-12-27",
     "opp": "MI Emirates",
     "res": "L",
-    "result": "MI Emirates won by 8 wickets"
+    "result": "MI Emirates won by 8 wickets",
+    "supplement": false
    },
    {
     "date": "2025-12-24",
     "opp": "Sharjah Warriorz",
     "res": "W",
-    "result": "Dubai Capitals won by 6 wickets"
+    "result": "Dubai Capitals won by 6 wickets",
+    "supplement": false
    },
    {
     "date": "2025-12-21",
     "opp": "Gulf Giants",
     "res": "W",
-    "result": "Dubai Capitals won by 6 wickets"
-   },
-   {
-    "date": "2025-12-19",
-    "opp": "Sharjah Warriorz",
-    "res": "W",
-    "result": "Dubai Capitals won by 63 runs"
+    "result": "Dubai Capitals won by 6 wickets",
+    "supplement": false
    }
   ]
  },
@@ -849,42 +887,6 @@
  "facts": {
   "top": [
    {
-    "id": "38a674b47000",
-    "kind": "type drought",
-    "text": "JM Cox has faced 107 balls of spin in a row without being out to it, scoring 115 in the ILT20 (data since 2023).",
-    "sample": "215 balls v spin (known types only)",
-    "score": 2.14,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "coverage not audited for this competition",
-    "period_from": "2025-01-31"
-   },
-   {
-    "id": "86d6fb05a12a",
-    "kind": "toss streak",
-    "text": "MI Emirates have won the toss in their last 6 matches in the ILT20 (data since 2023).",
-    "sample": "6 tosses",
-    "score": 1.81,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "coverage not audited for this competition",
-    "period_from": "2025-12-21"
-   },
-   {
-    "id": "b6581480f399",
-    "kind": "player at venue",
-    "text": "Rovman Powell averages 73.33 at Zayed Stadium, Abu Dhabi (7 innings), against 34.62 in all matches in the data since 2023 (38 innings).",
-    "sample": "7 innings here",
-    "score": 1.62,
-    "scope": "in Cricsheet data",
-    "to_verify": false,
-    "coverage": "unchecked",
-    "coverage_note": "coverage not audited for this competition",
-    "period_from": "2023-01-13"
-   },
-   {
     "id": "ff16622f2bfe",
     "kind": "fixture record",
     "text": "The highest total in MI Emirates v Dubai Capitals matches in the ILT20 (data since 2023) is 222/3 by Dubai Capitals (2023).",
@@ -909,8 +911,24 @@
     "period_from": "2023-01-22"
    }
   ],
-  "all_count": 6,
-  "dropped": []
+  "all_count": 3,
+  "dropped": [
+   {
+    "kind": "toss streak",
+    "text": "MI Emirates have won the toss in their last 6 matches in the ILT20 (data since 2023).",
+    "why": "data gap: 2 matches since the data ends"
+   },
+   {
+    "kind": "player at venue",
+    "text": "Rovman Powell averages 73.33 at Zayed Stadium, Abu Dhabi (7 innings), against 34.62 in all matches in the data since 2023 (38 innings).",
+    "why": "data gap: 1 match since the data ends"
+   },
+   {
+    "kind": "type drought",
+    "text": "JM Cox has faced 107 balls of spin in a row without being out to it, scoring 115 in the ILT20 (data since 2023).",
+    "why": "data gap: 1 match since the data ends"
+   }
+  ]
  },
  "checks": [],
  "held": false,

@@ -32,12 +32,33 @@
    "n": 12
   }
  },
+ "dataGap": {
+  "Sri Lanka": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 8,
+   "by": {
+    "t20i_w": 8
+   }
+  },
+  "Australia": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 0,
+   "by": {}
+  }
+ },
  "h2h": {
   "matches": 7,
   "wins": {
    "Sri Lanka": 0,
    "Australia": 7
   },
+  "supplement": 0,
   "other": 0,
   "since": "2013-02-10",
   "last5": [
@@ -45,31 +66,36 @@
     "date": "2019-10-09",
     "match_id": 1183515,
     "venue": "Allan Border Field, Brisbane",
-    "result": "Australia won by 9 wickets"
+    "result": "Australia won by 9 wickets",
+    "supplement": false
    },
    {
     "date": "2019-10-07",
     "match_id": 1183514,
     "venue": "Allan Border Field, Brisbane",
-    "result": "Australia won by 110 runs"
+    "result": "Australia won by 110 runs",
+    "supplement": false
    },
    {
     "date": "2019-10-05",
     "match_id": 1183513,
     "venue": "Allan Border Field, Brisbane",
-    "result": "Australia won by 157 runs"
+    "result": "Australia won by 157 runs",
+    "supplement": false
    },
    {
     "date": "2017-06-29",
     "match_id": 1085952,
     "venue": "County Ground, Bristol",
-    "result": "Australia won by 8 wickets"
+    "result": "Australia won by 8 wickets",
+    "supplement": false
    },
    {
     "date": "2016-09-25",
     "match_id": 1044209,
     "venue": "R Premadasa Stadium, Colombo",
-    "result": "Australia won by 137 runs"
+    "result": "Australia won by 137 runs",
+    "supplement": false
    }
   ]
  },
@@ -79,31 +105,36 @@
     "date": "2026-07-28",
     "opp": "Pakistan",
     "res": "W",
-    "result": "Sri Lanka won by 8 wickets"
+    "result": "Sri Lanka won by 8 wickets",
+    "supplement": false
    },
    {
     "date": "2026-07-25",
     "opp": "Pakistan",
     "res": "W",
-    "result": "Sri Lanka won by 8 wickets"
+    "result": "Sri Lanka won by 8 wickets",
+    "supplement": false
    },
    {
     "date": "2026-07-23",
     "opp": "Pakistan",
     "res": "L",
-    "result": "Pakistan won by 5 wickets"
+    "result": "Pakistan won by 5 wickets",
+    "supplement": false
    },
    {
     "date": "2026-04-25",
     "opp": "Bangladesh",
     "res": "W",
-    "result": "Sri Lanka won by 7 wickets"
+    "result": "Sri Lanka won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2026-04-22",
     "opp": "Bangladesh",
     "res": "W",
-    "result": "Sri Lanka won by 4 wickets"
+    "result": "Sri Lanka won by 4 wickets",
+    "supplement": false
    }
   ],
   "Australia": [
@@ -111,31 +142,36 @@
     "date": "2026-10-14",
     "opp": "Bangladesh",
     "res": "W",
-    "result": "Australia won by 8 wickets"
+    "result": "Australia won by 8 wickets",
+    "supplement": false
    },
    {
     "date": "2026-10-11",
     "opp": "Bangladesh",
     "res": "W",
-    "result": "Australia won by 9 wickets"
+    "result": "Australia won by 9 wickets",
+    "supplement": false
    },
    {
     "date": "2026-10-09",
     "opp": "Bangladesh",
     "res": "W",
-    "result": "Australia won by 7 wickets"
+    "result": "Australia won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2026-04-02",
     "opp": "West Indies",
     "res": "W",
-    "result": "Australia won by 9 wickets"
+    "result": "Australia won by 9 wickets",
+    "supplement": false
    },
    {
     "date": "2026-03-29",
     "opp": "West Indies",
     "res": "W",
-    "result": "Australia won by 90 runs"
+    "result": "Australia won by 90 runs",
+    "supplement": false
    }
   ]
  },

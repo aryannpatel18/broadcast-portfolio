@@ -13,16 +13,17 @@
   },
   "fixtures": 9,
   "last": {
-   "id": 1539436,
-   "date": "2026-11-01",
-   "comp": "T20Is",
+   "id": 1539442,
+   "date": "2026-11-19",
+   "comp": "Tests",
    "teams": [
-    "India",
-    "New Zealand"
+    "New Zealand",
+    "India"
    ],
-   "venue": "Seddon Park, Hamilton",
-   "result": "New Zealand won by 7 wickets",
-   "event": "India tour of New Zealand"
+   "venue": "Basin Reserve",
+   "result": "Match drawn",
+   "event": "",
+   "basic": true
   }
  },
  {
@@ -42,7 +43,8 @@
    ],
    "venue": "Kotambi Stadium, Vadodara",
    "result": "India won by 8 wickets",
-   "event": "Zimbabwe Women tour of India"
+   "event": "Zimbabwe Women tour of India",
+   "basic": false
   }
  },
  {
@@ -51,24 +53,25 @@
   "kicker": "Tests, ODIs and T20Is",
   "kind": "national",
   "next": {
-   "date": "2026-11-24",
+   "date": "2026-11-27",
    "team1": "Australia",
    "team2": "England",
-   "matchNo": "2nd T20I",
-   "venue": "Carrara Oval, Gold Coast"
+   "matchNo": "3rd T20I",
+   "venue": "The Gabba, Brisbane"
   },
-  "fixtures": 11,
+  "fixtures": 10,
   "last": {
-   "id": 1525661,
-   "date": "2026-10-27",
-   "comp": "Tests",
+   "id": 1528707,
+   "date": "2026-11-24",
+   "comp": "T20Is",
    "teams": [
-    "South Africa",
-    "Australia"
+    "Australia",
+    "England"
    ],
-   "venue": "Newlands, Cape Town",
-   "result": "South Africa won by 176 runs",
-   "event": "Australia tour of South Africa"
+   "venue": "Carrara Stadium",
+   "result": "England won by 8 wickets",
+   "event": "",
+   "basic": true
   }
  },
  {
@@ -88,7 +91,8 @@
    ],
    "venue": "Narendra Modi Stadium, Ahmedabad",
    "result": "Royal Challengers Bengaluru won by 5 wickets",
-   "event": "Indian Premier League"
+   "event": "Indian Premier League",
+   "basic": false
   }
  },
  {
@@ -114,7 +118,8 @@
    ],
    "venue": "Newlands, Cape Town",
    "result": "Sunrisers Eastern Cape won by 6 wickets",
-   "event": "SA20"
+   "event": "SA20",
+   "basic": false
   }
  },
  {
@@ -123,24 +128,25 @@
   "kicker": "International League T20 (UAE)",
   "kind": "league",
   "next": {
-   "date": "2026-11-24",
-   "team1": "Gulf Giants",
-   "team2": "MI Emirates",
-   "matchNo": "Match 5",
+   "date": "2026-11-25",
+   "team1": "Dubai Capitals",
+   "team2": "Desert Vipers",
+   "matchNo": "Match 6",
    "venue": "Dubai International Stadium"
   },
-  "fixtures": 30,
+  "fixtures": 29,
   "last": {
-   "id": 1501351,
-   "date": "2026-01-04",
+   "id": 1557446,
+   "date": "2026-11-23",
    "comp": "ILT20",
    "teams": [
-    "Desert Vipers",
-    "MI Emirates"
+    "Sharjah Warriorz",
+    "Desert Vipers"
    ],
-   "venue": "Dubai International Cricket Stadium",
-   "result": "Desert Vipers won by 46 runs",
-   "event": "International League T20"
+   "venue": "Sharjah Cricket Stadium",
+   "result": "Desert Vipers won by 6 wickets",
+   "event": "",
+   "basic": true
   }
  },
  {
@@ -166,7 +172,8 @@
    ],
    "venue": "Perth Stadium",
    "result": "Perth Scorchers won by 6 wickets",
-   "event": "Big Bash League"
+   "event": "Big Bash League",
+   "basic": false
   }
  },
  {
@@ -192,7 +199,8 @@
    ],
    "venue": "Kotambi Stadium, Vadodara",
    "result": "Royal Challengers Bengaluru won by 6 wickets",
-   "event": "Women's Premier League"
+   "event": "Women's Premier League",
+   "basic": false
   }
  }
 ]

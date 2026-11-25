@@ -185,6 +185,29 @@ for comp in sorted(M.comp.unique()):
         (OUT / f"{mid}.json").write_text(json.dumps(page, ensure_ascii=False, default=str), encoding="utf-8")
         man[str(mid)] = h
         written += 1
+# Scorecard-only pages from data/recent_results.csv (25 Nov 2026). Same match ids as Cricsheet, so when the ball-by-ball
+# data arrives the page above overwrites this one (its hash differs) and the supplement row is ignored.
+from packs.recent import rows as recent_rows  # noqa: E402
+import re  # noqa: E402
+for x in recent_rows()[0].itertuples():
+    if not (x.competition in LEAGUES or x.team1 in FULL or x.team2 in FULL):
+        continue
+    mid = int(x.cricinfo_id)
+    y = int(x.date[:4])
+    idx = {"id": mid, "date": x.date, "comp": x.competition, "compLabel": LABEL[x.competition], "teams": [x.team1, x.team2], "event": x.match_no,
+           "matchNo": None, "result": x.result, "venue": x.venue, "season": f"{y}/{(y + 1) % 100:02d}", "basic": True}
+    index.append(idx)
+    inns = [dict(zip(("team", "score"), re.match(r"(.+?) (\d.*)$", s).groups())) for s in x.innings.split("; ") if s]
+    page = {**idx, "format": {"T20I": "T20"}.get(x.format, x.format), "city": x.city, "toss": x.toss or None, "pom": None, "hub": HUB.get(x.competition),
+            "sourceGap": False, "pack": PACKS.get(mid), "cricinfo": f"https://www.espncricinfo.com/ci/engine/match/{mid}.html", "innings": [],
+            "basicInnings": inns, "batters": [b for b in x.batters.split("; ") if b], "bowlers": [b for b in x.bowlers.split("; ") if b],
+            "source": x.source_url, "retrieved": x.retrieved, "endDate": x.end_date or None}
+    h = hashlib.md5((VERSION + "basic" + json.dumps(page, sort_keys=True)).encode()).hexdigest()
+    if man.get(str(mid)) == h and (OUT / f"{mid}.json").exists():
+        continue
+    (OUT / f"{mid}.json").write_text(json.dumps(page, ensure_ascii=False), encoding="utf-8")
+    man[str(mid)] = h
+    written += 1
 index.sort(key=lambda i: (i["date"], i["id"]), reverse=True)
 (OUT / "index.json").write_text(json.dumps(index, ensure_ascii=False), encoding="utf-8")
 MAN.write_text(json.dumps(man), encoding="utf-8")

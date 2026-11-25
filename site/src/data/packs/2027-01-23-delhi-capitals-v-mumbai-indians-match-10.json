@@ -33,12 +33,31 @@
    "n": 11
   }
  },
+ "dataGap": {
+  "Delhi Capitals": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 0,
+   "by": {}
+  },
+  "Mumbai Indians": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 0,
+   "by": {}
+  }
+ },
  "h2h": {
   "matches": 10,
   "wins": {
    "Delhi Capitals": 5,
    "Mumbai Indians": 5
   },
+  "supplement": 0,
   "other": 0,
   "since": "2023-03-09",
   "last5": [
@@ -46,31 +65,36 @@
     "date": "2026-01-20",
     "match_id": 1513694,
     "venue": "Kotambi Stadium, Vadodara",
-    "result": "Delhi Capitals won by 7 wickets"
+    "result": "Delhi Capitals won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-10",
     "match_id": 1513684,
     "venue": "Dr DY Patil Sports Academy, Navi Mumbai",
-    "result": "Mumbai Indians won by 50 runs"
+    "result": "Mumbai Indians won by 50 runs",
+    "supplement": false
    },
    {
     "date": "2025-03-15",
     "match_id": 1469319,
     "venue": "Brabourne Stadium, Mumbai",
-    "result": "Mumbai Indians won by 8 runs"
+    "result": "Mumbai Indians won by 8 runs",
+    "supplement": false
    },
    {
     "date": "2025-02-28",
     "match_id": 1469310,
     "venue": "Chinnaswamy Stadium, Bengaluru",
-    "result": "Delhi Capitals won by 9 wickets"
+    "result": "Delhi Capitals won by 9 wickets",
+    "supplement": false
    },
    {
     "date": "2025-02-15",
     "match_id": 1469299,
     "venue": "Kotambi Stadium, Vadodara",
-    "result": "Delhi Capitals won by 2 wickets"
+    "result": "Delhi Capitals won by 2 wickets",
+    "supplement": false
    }
   ],
   "last_turning": {
@@ -108,31 +132,36 @@
     "date": "2026-02-05",
     "opp": "Royal Challengers Bengaluru",
     "res": "L",
-    "result": "Royal Challengers Bengaluru won by 6 wickets"
+    "result": "Royal Challengers Bengaluru won by 6 wickets",
+    "supplement": false
    },
    {
     "date": "2026-02-03",
     "opp": "Gujarat Giants",
     "res": "W",
-    "result": "Delhi Capitals won by 7 wickets"
+    "result": "Delhi Capitals won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2026-02-01",
     "opp": "UP Warriorz",
     "res": "W",
-    "result": "Delhi Capitals won by 5 wickets"
+    "result": "Delhi Capitals won by 5 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-27",
     "opp": "Gujarat Giants",
     "res": "L",
-    "result": "Gujarat Giants won by 3 runs"
+    "result": "Gujarat Giants won by 3 runs",
+    "supplement": false
    },
    {
     "date": "2026-01-24",
     "opp": "Royal Challengers Bengaluru",
     "res": "W",
-    "result": "Delhi Capitals won by 7 wickets"
+    "result": "Delhi Capitals won by 7 wickets",
+    "supplement": false
    }
   ],
   "Mumbai Indians": [
@@ -140,31 +169,36 @@
     "date": "2026-01-30",
     "opp": "Gujarat Giants",
     "res": "L",
-    "result": "Gujarat Giants won by 11 runs"
+    "result": "Gujarat Giants won by 11 runs",
+    "supplement": false
    },
    {
     "date": "2026-01-26",
     "opp": "Royal Challengers Bengaluru",
     "res": "W",
-    "result": "Mumbai Indians won by 15 runs"
+    "result": "Mumbai Indians won by 15 runs",
+    "supplement": false
    },
    {
     "date": "2026-01-20",
     "opp": "Delhi Capitals",
     "res": "L",
-    "result": "Delhi Capitals won by 7 wickets"
+    "result": "Delhi Capitals won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-17",
     "opp": "UP Warriorz",
     "res": "L",
-    "result": "UP Warriorz won by 22 runs"
+    "result": "UP Warriorz won by 22 runs",
+    "supplement": false
    },
    {
     "date": "2026-01-15",
     "opp": "UP Warriorz",
     "res": "L",
-    "result": "UP Warriorz won by 7 wickets"
+    "result": "UP Warriorz won by 7 wickets",
+    "supplement": false
    }
   ]
  },

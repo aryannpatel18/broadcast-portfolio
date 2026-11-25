@@ -258,6 +258,11 @@ def main():
         raise SystemExit("STOPPED: BBL powerplays failed.")
 
     # Notes packs for every fixture from today (data/fixtures.csv). Provisional fixtures are built, not published.
+    # Results Cricsheet doesn't have yet, then official totals. Not fatal: the gap guard hides what can't be trusted.
+    for f in ("update_recent.py", "update_career.py"):
+        print("> " + f)
+        if subprocess.run([PY, "-I", str(DATA / f)] + (["--offline"] if "--offline" in sys.argv else []), cwd=ROOT).returncode:
+            print(f"  WARNING: {f} failed; keeping its last output")
     print("\n> make_packs.py")
     if subprocess.run([PY, str(ROOT / "make_packs.py")], cwd=ROOT).returncode:
         raise SystemExit("STOPPED: make_packs.py failed.")

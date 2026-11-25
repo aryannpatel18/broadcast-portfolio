@@ -3,6 +3,7 @@
 // section with its own (BBL and WPL pass their league-specific sections as slots, so all their content is kept).
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
+import DataGap, { LeagueGap } from "../components/DataGap.jsx";
 import { useCrumb } from "../components/Crumbs.jsx";
 import { Btn, cardNums, f1, f2, Fixtures, Hero, KeyPlayers, Method, More, PhaseBars, PlayerCard, SectionHead, sgn, StatStrip,
   Stripe, SubNav, Table, TypeNote, VenueCard, pct } from "../components/hub.jsx";
@@ -160,6 +161,7 @@ export function HubTemplate({ h, slots = {}, hero }) {
             : { kicker: "Latest result", big: "", line: h.results[0] ? `${h.results[0].teams.join(" v ")}: ${h.results[0].result}` : "–", sample: h.results[0] ? fmtDate(h.results[0].date) : "" }}
           links={[{ label: "Teams", to: "#teams" }, { label: "Players", to: "#players" }, { label: "Fixtures", to: "#fixtures" }, { label: "Results", to: "#results" }]} />
       )}
+      {h.kind === "national" ? <DataGap teams={[h.team]} comp={h.comps[0]} className="mt-6" /> : <LeagueGap comp={h.comps[0]} className="mt-6" />}
       <SubNav sections={HUB_SECTIONS} />
       {slots.teams || (h.kind === "national" ? <NationalTeams h={h} fmt={fmt} setFmt={setFmt} /> : <LeagueTeams h={h} />)}
       {slots.players || <Players h={h} fmt={fmt} />}

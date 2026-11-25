@@ -403,6 +403,7 @@
      "India": 59,
      "Sri Lanka": 25
     },
+    "supplement": 0,
     "other": 6,
     "since": "2003-03-10",
     "last5": [
@@ -410,31 +411,36 @@
       "date": "2024-08-07",
       "match_id": 1442992,
       "venue": "R Premadasa Stadium, Colombo",
-      "result": "Sri Lanka won by 110 runs"
+      "result": "Sri Lanka won by 110 runs",
+      "supplement": false
      },
      {
       "date": "2024-08-04",
       "match_id": 1442991,
       "venue": "R Premadasa Stadium, Colombo",
-      "result": "Sri Lanka won by 32 runs"
+      "result": "Sri Lanka won by 32 runs",
+      "supplement": false
      },
      {
       "date": "2024-08-02",
       "match_id": 1442990,
       "venue": "R Premadasa Stadium, Colombo",
-      "result": "Match tied"
+      "result": "Match tied",
+      "supplement": false
      },
      {
       "date": "2023-11-02",
       "match_id": 1384424,
       "venue": "Wankhede, Mumbai",
-      "result": "India won by 302 runs"
+      "result": "India won by 302 runs",
+      "supplement": false
      },
      {
       "date": "2023-09-17",
       "match_id": 1388414,
       "venue": "R Premadasa Stadium, Colombo",
-      "result": "India won by 10 wickets"
+      "result": "India won by 10 wickets",
+      "supplement": false
      }
     ]
    },

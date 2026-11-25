@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { useCrumb } from "../components/Crumbs.jsx";
 import { SectionHead, Table } from "../components/hub.jsx";
-import { fmtDate } from "../lib/format.js";
+import { fmtDate, fmtRange } from "../lib/format.js";
 import { Caveat, Dot, Note } from "../components/Dot.jsx";
 
 const poss = (t) => (t.endsWith("s") ? `${t}'` : `${t}'s`);
@@ -70,6 +70,31 @@ function WinLine({ win, teams, first, fmt }) {
   );
 }
 
+// Scorecard-only page (data/recent_results.csv) until Cricsheet's ball-by-ball data replaces it.
+function BasicMatch({ m }) {
+  return (
+    <article className="mx-auto max-w-[1200px] px-4 pt-6 pb-16">
+      <div className="display text-sm text-live">{m.compLabel} · {m.endDate ? fmtRange(m.date, m.endDate) : fmtDate(m.date)} · {m.venue}</div>
+      <h1 className="head text-[2.2rem] md:text-[3.4rem] leading-[1.05] mt-2 anim-rise">{m.result}</h1>
+      <p className="mt-3 text-[16px] max-w-[65ch]">{m.teams.join(" v ")}{m.event ? `, ${m.event}` : ""}.{m.toss ? <Note label="Toss">{m.toss}</Note> : null}</p>
+      <p role="note" className="mt-4 border-l-[4px] pl-3 py-1 text-[14px]" style={{ borderColor: "var(--dot-warn)" }}>Scorecard summary; ball-by-ball data pending.<Dot k="warn" why="from a published scorecard, not Cricsheet" /></p>
+      <p className="mt-3 text-[13px] text-steel">
+        {m.pack ? <><Link className="underline font-semibold text-ink" to={`/matches/upcoming/${m.pack}`}>What the notes said before the match</Link> · </> : null}
+        <a className="underline" href={m.source} target="_blank" rel="noreferrer">Source</a> · <a className="underline" href={m.cricinfo} target="_blank" rel="noreferrer">Scorecard on ESPNcricinfo</a>
+      </p>
+      <SectionHead id="scorecard" kicker="Scorecard summary" title="Innings" />
+      {m.basicInnings.length ? <ul className="mt-4 max-w-[760px]">{m.basicInnings.map((x, i) => (
+        <li key={i} className="border-t border-rule py-2.5 flex justify-between gap-4"><span className="display text-[14px]">{x.team}</span><span className="num text-[18px] whitespace-nowrap">{x.score}</span></li>))}</ul>
+        : <p className="mt-4 text-steel">No innings total published.</p>}
+      {m.batters.length ? <div className="grid sm:grid-cols-2 gap-8 mt-8 max-w-[760px]">
+        {[["Leading batter, each innings", m.batters], ["Leading bowler, each innings", m.bowlers]].map(([t, l]) => (
+          <div key={t}><h3 className="display text-[12px] text-steel">{t}</h3><ul className="mt-2">{l.map((x, i) => <li key={i} className="border-t border-rule py-1.5 text-[15px]">{x}</li>)}</ul></div>))}
+      </div> : null}
+      <Caveat className="mt-6">The source prints the leading batter and bowler of each innings only. Read on {fmtDate(m.retrieved)}; the result was checked against the innings totals{/_[mw]$/.test(m.comp) && m.comp !== "hundred_m" ? " and, for internationals, a second page" : ""}.</Caveat>
+    </article>
+  );
+}
+
 export default function Match() {
   const { id } = useParams();
   const [m, setM] = useState(null);
@@ -82,6 +107,7 @@ export default function Match() {
   useCrumb(m ? `${m.teams.join(" v ")}, ${fmtDate(m.date)}` : null);
   if (err) return <section className="mx-auto max-w-[1200px] px-4 pt-12"><p>No result page for this match (pages cover 2025 on: leagues, full members, and associates v a full member). <Link className="underline" to="/matches/results">All results</Link></p></section>;
   if (!m) return <div className="mx-auto max-w-[1200px] px-4 pt-12 display text-sm text-steel" role="status">Loading…</div>;
+  if (m.basic) return <BasicMatch m={m} />;
   const first = m.innings[0]?.team;
   return (
     <article className="mx-auto max-w-[1200px] px-4 pt-6 pb-16">

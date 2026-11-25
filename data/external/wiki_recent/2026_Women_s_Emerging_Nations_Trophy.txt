@@ -1,0 +1,1108 @@
+{{Short description|International cricket tournament}}
+{{Use dmy dates|date=November 2026}}
+{{Infobox cricket tournament
+| name = 2026 Women's Emerging Nations Trophy
+| image = 
+| imagesize = 200px
+| caption = 
+| fromdate = 12
+| todate = 25 November 2026
+| administrator = [[International Cricket Council]] (ICC)
+| cricket format = [[Women's Twenty20 International|Twenty20 International]]
+| tournament format = [[Tournament#Group stage|Group stage]] and [[Final (competition)|Final]]
+| host = United Arab Emirates
+| champions = {{crw|SL}}
+| runner up = {{crw|IRE}}
+| participants = 10
+| matches = 30
+| player of the series = {{crwicon|SL}} [[Vishmi Gunaratne]]
+| most runs = {{crwicon|SL}} [[Vishmi Gunaratne]] (324)
+| most wickets = {{crwicon|SL}} [[Sathya Sandeepani]] (17)<br>{{crwicon|IRE}} [[Cara Murray]] (17)
+| previous_year = 2025
+| previous_tournament = 2025 Women's Emerging Nations Trophy
+| next_year = 2027
+| next_tournament = 2027 Women's Emerging Nations Trophy
+}}
+
+The '''2026 ICC Women's Emerging Nations Trophy''' was the second edition of the [[ICC Women's Emerging Nations Trophy]], an annual [[Women's Twenty20 International|Twenty20 International]] (T20I) [[cricket]] tournament that is took place from 12 to 25 November 2026 in [[United Arab Emirates]].<ref>{{cite web |url=https://czarsportzauto.com/icc-womens-emerging-nations-trophy-2026/ |title=Emirates Cricket to host 2nd edition of ICC Women’s Emerging Nations Trophy in November 2026 |work=Czarsports |access-date=6 November 2026 |date=27 October 2026}}</ref>
+
+In October 2026, ICC confirmed the expansion of the tournament to ten teams, with the inclusion of five [[List of ICC members#Full members|full member teams]] alongside the associate member teams with ODI status.<ref>{{cite web |url=https://www.icc-cricket.com/media-releases/five-full-members-join-ten-team-icc-women-s-emerging-nations-trophy-in-november |title=Five full members join ten-team ICC Women's Emerging Nations Trophy in November |work=International Cricket Council |access-date=6 November 2026 |date=29 October 2026}}</ref>
+
+==Teams and qualification==
+Unlike the previous edition, which featured eight associate member teams, the expanded tournament will be contested by the five [[List of ICC members#Associate members|associate member teams]] with [[Women's One-day International|ODI]] status, along with the five lowest ranked full member teams.<ref>{{cite web |url=https://www.cricbuzz.com/cricket-news/138886/icc-to-widen-womens-emerging-nations-trophy-cricbuzzcom |title=ICC to widen Women's Emerging Nations Trophy |work=Cricbuzz |access-date=7 November 2026 |date=22 May 2026}}</ref>
+
+{|class="wikitable"
+!Means of qualification 
+!Berth(s)
+!Qualified
+|-
+|rowspan="5" |Full member teams
+|rowspan="5" style="text-align:center;"|'''5'''
+|{{crw|BAN}}
+|-
+|{{crw|IRE}}
+|-
+|{{crw|PAK}}
+|-
+|{{crw|SL}}
+|-
+|{{crw|ZIM}}
+|-
+|rowspan="5" |Associate member teams with ODI status
+|rowspan="5" style="text-align:center;"|'''5'''
+|{{crw|NED}}
+|-
+|{{crw|PNG}}
+|-
+|{{crw|SCO}}
+|-
+|{{crw|THA}}
+|-
+|{{nobr|{{crw|UAE}}}}
+|-
+!Total
+!10
+!
+|}
+
+==Squads==
+{| class="wikitable nowrap" style="text-align:left; margin:auto"
+|-
+! {{crw|BAN}}<ref>{{cite web |title=Bangladesh unveil squad for Emerging Nations Trophy event |url=https://www.icc-cricket.com/tournaments/icc-women-s-emerging-nations-trophy-2026/news/bangladesh-unveil-squad-for-emerging-nations-trophy-event |publisher=[[International Cricket Council]] |date=4 November 2026 |access-date=8 November 2026}}</ref>
+! {{crw|IRE}}<ref>{{cite web |title=Ireland Women's squad announced for ICC Emerging Nations Trophy |url=https://cricketireland.ie/news/squad-announced-2/ |publisher=[[Cricket Ireland]] |date=6 November 2026 |access-date=8 November 2026}}</ref>
+! {{crw|NED}}<ref>{{cite web |title=Netherlands name Women's Emerging Nations Trophy squad |url=https://www.icc-cricket.com/news/netherlands-name-women-s-emerging-nations-trophy-squad |publisher=[[International Cricket Council]] |date=2 November 2026 |access-date=8 November 2026}}</ref>
+! {{crw|PAK}}<ref>{{cite web |title=Muneeba to lead Pakistan in ICC Emerging Nations Trophy |url=https://www.cricinfo.com/story/pakistan-squad-muneeba-ali-to-lead-pakistan-in-women-s-emerging-nations-trophy-1560544 |publisher=[[Cricinfo]] |date=29 October 2026 |access-date=8 November 2026}}</ref>
+! {{crw|PNG}}<ref name="ICC">{{cite web |title=All the squads at the ICC Women's Emerging Nations Trophy 2026 |url=https://www.icc-cricket.com/tournaments/icc-women-s-emerging-nations-trophy-2026/news/all-the-squads-at-the-icc-women-s-emerging-nations-trophy-2026 |publisher=[[International Cricket Council]] |date=4 November 2026 |access-date=8 November 2026}}</ref>
+|-
+|valign=top|
+* [[Nahida Akter]] ([[Captain (cricket)|c]])
+* [[Sobhana Mostary]] ([[Captain (cricket)#Vice-captain|vc]])
+* [[Dilara Akter]] ([[Wicket-keeper|wk]])
+* [[Sharmin Akhter]]
+* [[Shorna Akter]]
+* [[Disha Biswas]]
+* [[Juairiya Ferdous]] ([[Wicket-keeper|wk]])
+* [[Jannatul Ferdus (cricketer)|Jannatul Ferdus]]
+* [[Rabeya Khan]]
+* [[Fahima Khatun]]
+* [[Sanjida Akter Meghla]]
+* [[Ritu Moni]]
+* [[Shathi Rani]]
+* [[Nigar Sultana (cricketer)|Nigar Sultana]] ([[Wicket-keeper|wk]])
+* [[Fariha Trisna]]
+|valign=top|
+* [[Gaby Lewis]] ([[Captain (cricket)|c]])
+* [[Amy Hunter (Irish cricketer)|Amy Hunter]] ([[Captain (cricket)#Vice-captain|vc]], [[Wicket-keeper|wk]])
+* [[Zara Craig]]
+* [[Alana Dalzell]]
+* [[Laura Delany]]
+* [[Georgina Dempsey]]
+* Abbi Harrison
+* [[Louise Little (cricketer)|Louise Little]]
+* [[Aimee Maguire]]
+* [[Jane Maguire]]
+* [[Lara Maritz]]
+* [[Lara McBride]]
+* Kia McCartney
+* [[Cara Murray]]
+|valign=top|
+* [[Babette de Leede]] ([[Captain (cricket)|c]], [[Wicket-keeper|wk]])
+* [[Caroline de Lange]]
+* [[Sterre Kalis]]
+* [[Sanya Khurana]]
+* [[Hannah Landheer]]
+* Rosalie Ann Lawrence ([[Wicket-keeper|wk]])
+* [[Phebe Molkenboer]]
+* [[Frederique Overdijk]]
+* [[Robine Rijke]]
+* [[Heather Siegers]]
+* [[Silver Siegers]]
+* [[Myrthe van den Raad]]
+* Carlijn van Koolwijk
+* [[Iris Zwilling]]
+|valign=top|
+* [[Muneeba Ali]] ([[Captain (cricket)|c]], [[Wicket-keeper|wk]])
+* [[Ayesha Zafar]] ([[Captain (cricket)#Vice-captain|vc]])
+* [[Waheeda Akhtar]]
+* [[Eyman Fatima]]
+* [[Gull Feroza]] ([[Wicket-keeper|wk]])
+* [[Umm-e-Hani]]
+* [[Tuba Hassan]]
+* Saira Jabeen
+* Eman Naseer
+* Momina Riasat
+* [[Tasmia Rubab]]
+* [[Nashra Sandhu]]
+* [[Sadaf Shamas]]
+* [[Omaima Sohail]]
+* [[Shawaal Zulfiqar]]
+|valign=top|
+* [[Brenda Tau]] ([[Captain (cricket)|c]], [[Wicket-keeper|wk]])
+* Vicky Baruka
+* [[Hollan Doriga]]
+* Kevau Gabe
+* [[Sibona Jimmy]]
+* Dika Lohia
+* Eranai Pokana
+* [[Lakshmi Rajadurai]]
+* [[Tanya Ruma]]
+* [[Pauke Siaka]]
+* Hane Tau
+* Henao Thomas
+* [[Geua Tom]]
+* [[Naoani Vare]]
+|-
+! {{crw|SCO}}<ref>{{cite web |title=Scotland name Kathryn Bryce-led squad for ICC Women's Emerging Nations Trophy |url=https://ianslive.in/scotland-name-kathryn-bryce-led-squad-for-icc-womens-emerging-nations-trophy--20261105130625 |publisher=[[Indo-Asian News Service]] |date=5 November 2026 |access-date=8 November 2026}}</ref>
+! {{crw|SL}}<ref>{{cite web |title=Sri Lanka Squad for the ICC Women’s Emerging Nations Tournament |url=https://srilankacricket.lk/2026/11/sri-lanka-squad-for-the-icc-womens-emerging-nations-tournament/ |publisher=[[Sri Lanka Cricket]] |date=4 November 2026 |access-date=8 November 2026}}</ref>
+! {{crw|THA}}<ref name="ICC" />
+! {{crw|UAE}}<ref>{{cite web |title=ICC Women's Emerging Nations Trophy 2026 – Esha Oza to lead UAE’s squad |url=https://emiratescricket.com/news-detail/wX90Gz3YaOZGexqlW142 |publisher=[[Emirates Cricket Board]] |date=9 November 2026 |access-date=9 November 2026}}</ref>
+! {{crw|ZIM}}<ref>{{cite web |title=Zimbabwe Women set for Emerging Nations Trophy debut |url=https://www.zimcricket.org/news/5282/Zimbabwe-Women-set-for-Emerging-Nations-Trophy-debut |publisher=[[Zimbabwe Cricket]] |date=9 November 2026 |access-date=9 November 2026}}</ref>
+|-
+|valign=top|
+* [[Kathryn Bryce]] ([[Captain (cricket)|c]])
+* [[Chloe Abel]]
+* [[Sarah Bryce]] ([[Wicket-keeper|wk]])
+* [[Darcey Carter]] ([[Wicket-keeper|wk]])
+* [[Priyanaz Chatterji]]
+* Gabriella Fontenla
+* [[Katherine Fraser (cricketer)|Katherine Fraser]]
+* [[Kirstie Gordon]]
+* [[Abtaha Maqsood]]
+* [[Megan McColl]]
+* [[Hannah Rainey]]
+* [[Nayma Sheikh]]
+* [[Pippa Sproul]] ([[Wicket-keeper|wk]])
+* Isabella Watson
+|valign=top|
+* [[Harshitha Samarawickrama]] ([[Captain (cricket)|c]])
+* [[Kavisha Dilhari]] ([[Captain (cricket)#Vice-captain|vc]])
+* [[Imesha Dulani]]
+* [[Vishmi Gunaratne]]
+* Sanjana Kavindi
+* [[Sugandika Kumari]]
+* [[Malki Madara]]
+* [[Nimasha Meepage]]{{efn|name=Praboda}}
+* [[Kaushini Nuthyangana]] ([[Wicket-keeper|wk]])
+* [[Hasini Perera]] ([[Wicket-keeper|wk]])
+* Chamudi Praboda{{efn|name=Praboda|Chamudi Praboda was ruled out due to an injury and was replaced by [[Nimasha Meepage]].<ref>{{cite news |url=https://dailynews.lk/2026/11/07/sports/1049255/chamudi-praboda-ruled-out-of-emerging-nations-trophy/ |title=Chamudi Praboda ruled out of Emerging Nations Trophy |access-date=22 November 2026 |date=7 November 2026 |work=[[Daily News (Sri Lanka)|Daily News]]}}</ref>}}
+* [[Sathya Sandeepani]]
+* [[Rashmika Sewwandi]]
+* [[Nilakshi de Silva]]
+* [[Chethana Vimukthi]]
+|valign=top|
+* [[Naruemol Chaiwai]] ([[Captain (cricket)|c]])
+* [[Nannaphat Chaihan]]
+* [[Natthakan Chantham]]
+* [[Sunida Chaturongrattana]]
+* Naomi Hamilton
+* [[Onnicha Kamchomphu]]
+* [[Nannapat Koncharoenkai]] ([[Wicket-keeper|wk]])
+* [[Suleeporn Laomi]]
+* [[Phannita Maya]]
+* Chayanisa Phengpaen
+* Sarnsiree Plant
+* [[Thipatcha Putthawong]]
+* [[Chanida Sutthiruang]]
+* [[Aphisara Suwanchonrathi]]
+|valign=top|
+* [[Esha Oza]] ([[Captain (cricket)|c]])
+* [[Samaira Dharnidharka]]
+* [[Heena Hotchandani]]
+* Uttara Iyer
+* Al Maseera Jahangir
+* [[Suraksha Kotte]]
+* Mehul Kulkarni
+* [[Indhuja Nandakumar]]
+* Rinitha Rajith
+* [[Theertha Satish]] ([[Wicket-keeper|wk]])
+* Simran Sheth
+* Sashikala Silva
+* Archara Supriya
+* Janani Thirukkumari
+|valign=top|
+* [[Josephine Nkomo]] ([[Captain (cricket)|c]])
+* Beloved Biza
+* Olinder Chare
+* [[Chiedza Dhururu]] ([[Wicket-keeper|wk]])
+* [[Nyasha Gwanzura]]
+* Tendai Makusha
+* Michelle Mavunga
+* [[Sharne Mayers]]
+* [[Chipo Mugeri-Tiripano]]
+* [[Modester Mupachikwa]] ([[Wicket-keeper|wk]])
+* Christina Mutasa
+* [[Kelis Ndhlovu]]
+* [[Loryn Phiri]]
+* [[Nomvelo Sibanda]]
+|}
+
+==Group stage==
+===Group A===
+<section begin="GroupA" />{{#invoke:Sports table|main|style=CricketRR
+|title=Group A standings
+|source=Cricinfo<ref name="PT">{{cite web |url=https://www.cricinfo.com/series/icc-women-s-emerging-nations-trophy-2026-27-1557518/points-table-standings |title=ICC Women's Emerging Nations Trophy 2026 Points Table & Team Standings |work=[[Cricinfo]] |access-date=18 November 2026}}</ref>
+|show_tie=no
+|show_nr=no
+|update=complete
+
+|team_order=SL, SCO, IRE, UAE, PNG
+
+|win_IRE=2 |loss_IRE=2 |nr_IRE= |rs_IRE=502 |or_IRE=80 |rc_IRE=402 |ob_IRE=61.3
+|win_PNG= |loss_PNG=4 |nr_PNG= |rs_PNG=349 |or_PNG=80 |rc_PNG=534 |ob_PNG=73.1
+|win_SCO=3 |loss_SCO=1 |nr_SCO= |rs_SCO=420 |or_SCO=59.5 |rc_SCO=416 |ob_SCO=78.1
+|win_SL=4 |loss_SL= |nr_SL= |rs_SL=482 |or_SL=66.1 |rc_SL=405 |ob_SL=80
+|win_UAE=1 |loss_UAE=3 |nr_UAE= |rs_UAE=488 |or_UAE=80 |rc_UAE=484 |ob_UAE=73.1 |status_UAE=H
+
+|result1=Q|result2=Q|result3=Q
+
+|name_IRE={{crw|IRE}}
+|name_PNG={{crw|PNG}}
+|name_SCO={{crw|SCO}}
+|name_SL={{crw|SL}}
+|name_UAE={{crw|UAE}}
+
+|res_col_header=Q
+|col_Q=green1
+|text_Q={{nowrap|Advanced to the<br /> [[#Super Six|Super Six]]}}
+}}<section end="GroupA" />
+----
+{{Single-innings cricket match
+| round = {{anchor|match1}}'''Match 1'''
+| date = 12 November 2026
+| time = {{UTZ|09:00|4}}
+| daynight = 
+| team1 = {{crw-rt|IRE}} 
+| team2 = {{crw|SL}}
+| score1 = 105/9 (20 overs)
+| runs1 = [[Louise Little (cricketer)|Louise Little]] 28 (36)
+| wickets1 = [[Sathya Sandeepani]] 3/9 (4 overs)
+| score2 = 110/0 (13 overs)
+| runs2 = [[Vishmi Gunaratne]] 53[[not out|*]] (37)
+| result = Sri Lanka won by 10 wickets
+| report = [https://www.espncricinfo.com/ci/engine/match/1557543.html Scorecard]
+| venue = Karwan Sports Club Cricket Ground, [[Ajman]]
+| umpires = [[Champa Chakma]] (Ban) and Precious Smith (Ber)
+| motm = [[Sathya Sandeepani]] (SL)
+| toss = Sri Lanka won the toss and elected to field.
+| notes = Abbi Harrison and Kia McCartney (Ire) both made their T20I debuts.
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match2}}'''Match 2'''
+| date = 12 November 2026
+| time = {{UTZ|09:00|4}}
+| team1 = {{crw-rt|PNG}} 
+| team2 = {{crw|SCO}}
+| score1 = 93 (20 overs)
+| runs1 = [[Pauke Siaka]] 24 (28)
+| wickets1 = [[Katherine Fraser (cricketer)|Katherine Fraser]] 3/10 (4 overs)
+| score2 = 95/3 (13.1 overs)
+| runs2 = [[Katherine Fraser (cricketer)|Katherine Fraser]] 45 (29)
+| wickets2 = Hane Tau 1/8 (2 overs)
+| result = Scotland won by 7 wickets
+| report = [https://www.espncricinfo.com/ci/engine/match/1557544.html Scorecard]
+| venue = Seven Districts Sports Club, [[Ajman]]
+| umpires = Ankita Guha (Ind) and [[Gayathri Venugopalan]] (Ind)
+| motm = [[Katherine Fraser (cricketer)|Katherine Fraser]] (Sco)
+| toss = Scotland won the toss and elected to field.
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match5}}'''Match 5'''
+| date = 13 November 2026
+| time = {{UTZ|09:00|4}}
+| daynight = 
+| team1 = {{crw-rt|SCO}} 
+| team2 = {{crw|SL}}
+| score1 = 111/8 (20 overs)
+| runs1 =  [[Darcey Carter]] 62 (55)
+| wickets1 = [[Sugandika Kumari]] 2/15 (4 overs) 
+| score2 = 115/6 (18.1 overs)
+| runs2 = [[Vishmi Gunaratne]] 49 (41)
+| wickets2 = [[Abtaha Maqsood]] 3/18 (4 overs) 
+| result = Sri Lanka won by 4 wickets
+| report = [https://www.espncricinfo.com/ci/engine/match/1557547.html Scorecard]
+| venue = Karwan Sports Club Cricket Ground, [[Ajman]]
+| umpires = Precious Smith (Ber) and [[Gayathri Venugopalan]] (Ind)
+| motm = [[Vishmi Gunaratne]] (SL)
+| toss = Sri Lanka won the toss and elected to field.
+| rain = 
+| notes = [[Harshitha Samarawickrama]] (SL) scored her 2,000th run in T20Is.{{cn|date=November 2026}}
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match6}}'''Match 6'''
+| date = 13 November 2026
+| time = {{UTZ|09:00|4}}
+| daynight = 
+| team1 = {{crw-rt|IRE}} 
+| team2 = {{crw|UAE}}
+| score1 = 171/5 (20 overs)
+| runs1 = [[Gaby Lewis]] 71 (40)
+| wickets1 = Janani Thirukkumari 2/20 (4 overs)
+| score2 = 110/8 (20 overs)
+| runs2 = [[Esha Oza]] 51 (45)
+| wickets2 = [[Cara Murray]] 2/21 (4 overs)
+| result = Ireland won by 61 runs
+| report = [https://www.espncricinfo.com/ci/engine/match/1557548.html Scorecard]
+| venue = Seven Districts Sports Club, [[Ajman]]
+| umpires = [[Dolly Rani]] (Ban) and [[Dedunu de Silva]] (SL)
+| motm = [[Gaby Lewis]] (Ire)
+| toss = United Arab Emirates won the toss and elected to field.
+| rain = 
+| notes = 
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match11}}'''Match 11'''
+| date = 15 November 2026
+| time = {{UTZ|13:15|4}}
+| daynight = 
+| team1 = {{crw-rt|UAE}} 
+| team2 = {{crw|SCO}}
+| score1 = 138/4 (20 overs)
+| runs1 = [[Esha Oza]] 64[[not out|*]] (52)
+| wickets1 = [[Kirstie Gordon]] 2/24 (4 overs)
+| score2 = 142/3 (18.1 overs)
+| runs2 = [[Kathryn Bryce]] 51[[not out|*]] (36)
+| wickets2 = [[Samaira Dharnidharka]] 2/22 (4 overs)
+| result = Scotland won by 7 wickets
+| report = [https://www.espncricinfo.com/ci/engine/match/1557553.html Scorecard]
+| venue = Karwan Sports Club Cricket Ground, [[Ajman]]
+| umpires = Ankita Guha (Ind) and [[Dedunu de Silva]] (SL)
+| motm = [[Kathryn Bryce]] (Sco)
+| toss = United Arab Emirates won the toss and elected to bat.
+| rain = 
+| notes = 
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match12}}'''Match 12'''
+| date = 15 November 2026
+| time = {{UTZ|13:15|4}}
+| daynight = 
+| team1 = {{crw-rt|SL}} 
+| team2 = {{crw|PNG}}
+| score1 = 150/5 (20 overs)
+| runs1 = [[Vishmi Gunaratne]] 51 (48)
+| wickets1 = [[Naoani Vare]] 3/17 (4 overs)
+| score2 = 83/9 (20 overs)
+| runs2 = [[Pauke Siaka]] 25 (25)
+| wickets2 = [[Sugandika Kumari]] 2/10 (3 overs)
+| result = Sri Lanka won by 67 runs
+| report = [https://www.espncricinfo.com/ci/engine/match/1557554.html Scorecard]
+| venue = Seven Districts Sports Club, [[Ajman]]
+| umpires = [[Dolly Rani]] (Ban) and [[Gayathri Venugopalan]] (Ind)
+| motm = [[Vishmi Gunaratne]] (SL)
+| toss = Papua New Guinea won the toss and elected to field.
+| rain = 
+| notes = 
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match15}}'''Match 15'''
+| date = 16 November 2026
+| time = {{UTZ|13:15|4}}
+| daynight = 
+| team1 = {{crw-rt|IRE}} 
+| team2 = {{crw|PNG}}
+| score1 = 155/4 (20 overs)
+| runs1 = [[Gaby Lewis]] 60 (40)
+| wickets1 = Henao Thomas 3/32 (4 overs)
+| score2 = 110/8 (20 overs)
+| runs2 = [[Naoani Vare]] 39 (56)
+| wickets2 = [[Cara Murray]] 3/12 (4 overs)
+| result = Ireland won by 45 runs
+| report = [https://www.espncricinfo.com/ci/engine/match/1557557.html Scorecard]
+| venue = Karwan Sports Club Cricket Ground, [[Ajman]]
+| umpires = [[Nimali Perera]] (SL) and Precious Smith (Ber)
+| motm = [[Gaby Lewis]] (Ire)
+| toss = Papua New Guinea won the toss and elected to field.
+| rain = 
+| notes = 
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match16}}'''Match 16'''
+| date = 16 November 2026
+| time = {{UTZ|13:15|4}}
+| daynight = 
+| team1 = {{crw-rt|UAE}} 
+| team2 = {{crw|SL}}
+| score1 = 106/8 (20 overs)
+| runs1 = [[Esha Oza]] 42 (41)
+| wickets1 = [[Kavisha Dilhari]] 3/22 (4 overs)
+| score2 = 107/5 (15 overs)
+| runs2 = [[Vishmi Gunaratne]] 63[[not out|*]] (45)
+| wickets2 = [[Esha Oza]] 1/5 (2 overs)
+| result = Sri Lanka won by 5 wickets
+| report = [https://www.espncricinfo.com/ci/engine/match/1557558.html Scorecard]
+| venue = Seven Districts Sports Club, [[Ajman]]
+| umpires = [[Champa Chakma]] (Ban) and [[Dolly Rani]] (Ban)
+| motm = [[Kavisha Dilhari]] (SL)
+| toss = United Arab Emirates won the toss and elected to bat.
+| rain = 
+| notes = [[Kavisha Dilhari]] (SL) played her 100th match in T20Is.{{cn|date=November 2026}}
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match17}}'''Match 17'''
+| date = 18 November 2026
+| time = {{UTZ|09:00|4}}
+| daynight = 
+| team1 = {{crw-rt|UAE}} 
+| team2 = {{crw|PNG}}
+| score1 = 134/7 (20 overs)
+| runs1 = [[Esha Oza]] 77 (64)
+| wickets1 = Vicky Buruka 4/23 (3 overs)
+| score2 = 64 (18.1 overs)
+| runs2 = [[Pauke Siaka]] 15 (20)
+| wickets2 = [[Suraksha Kotte]] 4/15 (3.1 overs)
+| result = United Arab Emirates won by 70 runs
+| report = [https://www.espncricinfo.com/ci/engine/match/1557559.html Scorecard]
+| venue = Karwan Sports Club Cricket Ground, [[Ajman]]
+| umpires = [[Champa Chakma]] (Ban) and Ankita Guha (Ind)
+| motm = [[Esha Oza]] (UAE)
+| toss = United Arab Emirates won the toss and elected to bat.
+| rain = 
+| notes = Kevau Gabe (PNG) made her T20I debut.
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match18}}'''Match 18'''
+| date = 18 November 2026
+| time = {{UTZ|09:00|4}}
+| daynight = 
+| team1 = {{crw-rt|IRE}} 
+| team2 = {{crw|SCO}}
+| score1 = 71 (19.3 overs)
+| runs1 = [[Gaby Lewis]] 20 (22)
+| wickets1 = [[Kirstie Gordon]] 4/4 (4 overs)
+| score2 = 72/2 (8.3 overs)
+| runs2 = [[Darcey Carter]] 30 (31)
+| wickets2 = [[Georgina Dempsey]] 1/8 (1 over)
+| result = Scotland won by 8 wickets
+| report = [https://www.espncricinfo.com/ci/engine/match/1557560.html Scorecard]
+| venue = Seven Districts Sports Club, [[Ajman]]
+| umpires = [[Nimali Perera]] (SL) and [[Dolly Rani]] (Ban)
+| motm = [[Kirstie Gordon]] (Sco)
+| toss = Ireland won the toss and elected to bat.
+| rain = 
+| notes = 
+}}
+
+===Group B===
+<section begin="GroupB" />{{#invoke:Sports table|main|style=CricketRR
+|title=Group B standings
+|source=Cricinfo<ref name="PT"/>
+|show_tie=no
+|show_nr=no
+|update=complete
+
+|team_order=PAK, NED, ZIM, BAN, THA
+
+|win_BAN=2 |loss_BAN=2 |nr_BAN= |rs_BAN=501 |or_BAN=77.3 |rc_BAN=503 |ob_BAN=75.3
+|win_NED=3 |loss_NED=1 |nr_NED= |rs_NED=522 |or_NED=74 |rc_NED=551 |ob_NED=80
+|win_PAK=3 |loss_PAK=1 |nr_PAK= |rs_PAK=568 |or_PAK=75.5 |rc_PAK=490 |ob_PAK=74.5
+|win_THA= |loss_THA=4 |nr_THA= |rs_THA=503 |or_THA=80 |rc_THA=559 |ob_THA=79.3
+|win_ZIM=2 |loss_ZIM=2 |nr_ZIM= |rs_ZIM=500 |or_ZIM=80 |rc_ZIM=491 |ob_ZIM=77.3
+
+|result1=Q|result2=Q|result3=Q
+
+|name_BAN={{crw|BAN}}
+|name_NED={{crw|NED}}
+|name_PAK={{crw|PAK}}
+|name_THA={{crw|THA}}
+|name_ZIM={{crw|ZIM}}
+
+|res_col_header=Q
+|col_Q=green1
+|text_Q={{nowrap|Advanced to the<br /> [[#Super Six|Super Six]]}}
+}}<section end="GroupB" />
+----
+{{Single-innings cricket match
+| round = {{anchor|match3}}'''Match 3'''
+| date = 12 November 2026
+| time = {{UTZ|13:15|4}}
+| daynight = 
+| team1 = {{crw-rt|BAN}} 
+| team2 = {{crw|PAK}}
+| score1 = 108/9 (20 overs)
+| runs1 = [[Nigar Sultana (cricketer)|Nigar Sultana]] 27 (20)
+| wickets1 = [[Tuba Hassan]] 3/26 (4 overs)
+| score2 = 112/2 (15.5 overs)
+| runs2 = [[Sadaf Shamas]] 37 (37)
+| wickets2 = [[Sobhana Mostary]] 1/4 (0.2 overs)
+| result = Pakistan won by 8 wickets
+| report = [https://www.espncricinfo.com/ci/engine/match/1557545.html Scorecard]
+| venue = Karwan Sports Club Cricket Ground, [[Ajman]]
+| umpires = [[Nimali Perera]] (SL) and [[Dedunu de Silva]] (SL)
+| motm = [[Tuba Hassan]] (Pak)
+| toss = Bangladesh won the toss and elected to bat.
+| notes = [[Disha Biswas]] (Ban) made her T20I debut.
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match4}}'''Match 4'''
+| date = 12 November 2026
+| time = {{UTZ|13:15|4}}
+| daynight = 
+| team1 = {{crw-rt|THA}} 
+| team2 = {{crw|NED}}
+| score1 = 136/2 (20 overs)
+| runs1 = [[Natthakan Chantham]] 55 (47)
+| wickets1 = [[Heather Siegers]] 2/15 (4 overs)
+| score2 = 137/5 (19.3 overs)
+| runs2 = [[Heather Siegers]] 42 (28)
+| wickets2 = [[Sunida Chaturongrattana]] 2/26 (4 overs)
+| result = Netherlands won by 5 wickets
+| report = [https://www.espncricinfo.com/ci/engine/match/1557546.html Scorecard]
+| venue = Seven Districts Sports Club, [[Ajman]]
+| umpires = Ankita Guha (Ind) and [[Dolly Rani]] (Ban)
+| motm = [[Heather Siegers]] (Ned)
+| toss = Thailand won the toss and elected to bat.
+| notes = Sarnsiree Plant (Tha) made her T20I debut.
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match7}}'''Match 7'''
+| date = 13 November 2026
+| time = {{UTZ|13:15|4}}
+| daynight = 
+| team1 = {{crw-rt|PAK}} 
+| team2 = {{crw|THA}}
+| score1 = 180/2 (20 overs)
+| runs1 = [[Ayesha Zafar]] 59[[not out|*]] (26)
+| wickets1 = [[Suleeporn Laomi]] 1/28 (4 overs)
+| score2 = 156/7 (20 overs)
+| runs2 = [[Natthakan Chantham]] 43 (24)
+| wickets2 = [[Tasmia Rubab]] 4/18 (3 overs)
+| result = Pakistan won by 24 runs
+| report = [https://www.espncricinfo.com/ci/engine/match/1557549.html Scorecard]
+| venue = Karwan Sports Club Cricket Ground, [[Ajman]]
+| umpires = [[Champa Chakma]] (Ban) and [[Gayathri Venugopalan]] (Ind)
+| motm = [[Ayesha Zafar]] (Pak)
+| toss = Pakistan won the toss and elected to bat.
+| rain = 
+| notes = 
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match8}}'''Match 8'''
+| date = 13 November 2026
+| time = {{UTZ|13:15|4}}
+| daynight = 
+| team1 = {{crw-rt|ZIM}} 
+| team2 = {{crw|BAN}}
+| score1 = 131/7 (20 overs)
+| runs1 = [[Chipo Mugeri-Tiripano]] 40 (30)
+| wickets1 = [[Rabeya Khan]] 3/26 (4 overs)
+| score2 = 132/1 (17.3 overs)
+| runs2 = [[Dilara Akter]] 68[[not out|*]] (49)
+| wickets2 = Michelle Mavunga 1/24 (4 overs)
+| result = Bangladesh won by 9 wickets
+| report = [https://www.espncricinfo.com/ci/engine/match/1557550.html Scorecard]
+| venue = Seven Districts Sports Club, [[Ajman]]
+| umpires = Ankita Guha (Ind) and [[Nimali Perera]] (SL)
+| motm = [[Dilara Akter]] (Ban)
+| toss = Zimbabwe won the toss and elected to bat.
+| rain = 
+| notes = 
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match9}}'''Match 9'''
+| date = 15 November 2026
+| time = {{UTZ|09:00|4}}
+| daynight = 
+| team1 = {{crw-rt|ZIM}} 
+| team2 = {{crw|THA}}
+| score1 = 110/5 (20 overs)
+| runs1 = [[Kelis Ndhlovu]] 56 (49)
+| wickets1 = [[Phannita Maya]] 2/20 (4 overs)
+| score2 = 82 (16.4 overs)
+| runs2 = [[Phannita Maya]] 19 (15)
+| wickets2 = Christine Mutasa 6/10 (4 overs)
+| result = Zimbabwe won by 28 runs
+| report = [https://www.espncricinfo.com/ci/engine/match/1557551.html Scorecard]
+| venue = Karwan Sports Club Cricket Ground, [[Ajman]]
+| umpires = [[Dolly Rani]] (Ban) and Precious Smith (Ber)
+| motm = Christine Mutasa (Zim)
+| toss = Thailand won the toss and elected to field.
+| rain = 
+| notes = Christine Mutasa (Zim) took her maiden [[five-wicket haul]] in T20Is.{{cn|date=November 2026}}
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match10}}'''Match 10'''
+| date = 15 November 2026
+| time = {{UTZ|09:00|4}}
+| daynight = 
+| team1 = {{crw-rt|PAK}} 
+| team2 = {{crw|NED}}
+| score1 = 126/7 (20 overs)
+| runs1 = [[Gull Feroza]] 23[[not out|*]] (21)
+| wickets1 = [[Frederique Overdijk]] 3/18 (3 overs)
+| score2 = 127/2 (14.5 overs)
+| runs2 = [[Babette de Leede]] 39 (23)
+| wickets2 = [[Tuba Hassan]] 2/14 (3 overs)
+| result = Netherlands won by 8 wickets
+| report = [https://www.espncricinfo.com/ci/engine/match/1557552.html Scorecard]
+| venue = Seven Districts Sports Club, [[Ajman]]
+| umpires = [[Champa Chakma]] (Ban) and [[Nimali Perera]] (SL)
+| motm = [[Heather Siegers]] (Ned)
+| toss = Netherlands won the toss and elected to field.
+| rain = 
+| notes = 
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match13}}'''Match 13'''
+| date = 16 November 2026
+| time = {{UTZ|09:00|4}}
+| daynight = 
+| team1 = {{crw-rt|BAN}} 
+| team2 = {{crw|NED}}
+| score1 = 129/8 (20 overs)
+| runs1 = [[Dilara Akter]] 51 (46)
+| wickets1 = [[Heather Siegers]] 4/21 (4 overs)
+| score2 = 131/5 (19.4 overs)
+| runs2 = [[Sterre Kalis]] 68[[not out|*]] (50)
+| wickets2 = [[Rabeya Khan]] 2/22 (4 overs)
+| result = Netherlands won by 5 wickets
+| report = [https://www.espncricinfo.com/ci/engine/match/1557555.html Scorecard]
+| venue = Karwan Sports Club Cricket Ground, [[Ajman]]
+| umpires = Ankita Guha (Ind) and Precious Smith (Ber)
+| motm = [[Sterre Kalis]] (Ned)
+| toss = Netherlands won the toss and elected to field.
+| rain = 
+| notes = 
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match14}}'''Match 14'''
+| date = 16 November 2026
+| time = {{UTZ|09:00|4}}
+| daynight = 
+| team1 = {{crw-rt|PAK}} 
+| team2 = {{crw|ZIM}}
+| score1 = 150/6 (20 overs)
+| runs1 = [[Muneeba Ali]] 51 (49)
+| wickets1 = Christine Mutasa 2/30 (4 overs)
+| score2 = 99/8 (20 overs)
+| runs2 = [[Chipo Mugeri-Tiripano]] 31 (34)
+| wickets2 = [[Nashra Sandhu]] 3/8 (3 overs)
+| result = Pakistan won by 51 runs
+| report = [https://www.espncricinfo.com/ci/engine/match/1557556.html Scorecard]
+| venue = Seven Districts Sports Club, [[Ajman]]
+| umpires = [[Dedunu de Silva]] (SL) and [[Gayathri Venugopalan]] (Ind)
+| motm = [[Muneeba Ali]] (Pak)
+| toss = Zimbabwe won the toss and elected to field.
+| rain = 
+| notes = 
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match19}}'''Match 19'''
+| date = 18 November 2026
+| time = {{UTZ|13:15|4}}
+| daynight = 
+| team1 = {{crw-rt|ZIM}} 
+| team2 = {{crw|NED}}
+| score1 = 160/2 (20 overs)
+| runs1 = [[Kelis Ndhlovu]] 74 (45)
+| wickets1 = [[Frederique Overdijk]] 1/26 (3 overs)
+| score2 = 127/7 (20 overs)
+| runs2 = [[Robine Rijke]] 52 (51)
+| wickets2 = Christine Mutasa 3/18 (4 overs)
+| result = Zimbabwe won by 33 runs
+| report = [https://www.espncricinfo.com/ci/engine/match/1557561.html Scorecard]
+| venue = Karwan Sports Club Cricket Ground, [[Ajman]]
+| umpires = [[Nimali Perera]] (SL) and [[Gayathri Venugopalan]] (Ind)
+| motm = [[Kelis Ndhlovu]] (Zim)
+| toss = Zimbabwe won the toss and elected to bat.
+| rain = 
+| notes = 
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match20}}'''Match 20'''
+| date = 18 November 2026
+| time = {{UTZ|13:15|4}}
+| daynight = 
+| team1 = {{crw-rt|BAN}} 
+| team2 = {{crw|THA}}
+| score1 = 132/6 (20 overs)
+| runs1 = [[Nigar Sultana (cricketer)|Nigar Sultana]] 45 (36)
+| wickets1 = [[Chanida Sutthiruang]] 2/11 (2 overs)
+| score2 = 129/5 (20 overs)
+| runs2 = [[Nannapat Koncharoenkai]] 57 (51)
+| wickets2 = [[Sanjida Akter Meghla]] 2/24 (4 overs)
+| result = Bangladesh won by 3 runs
+| report = [https://www.espncricinfo.com/ci/engine/match/1557562.html Scorecard]
+| venue = Seven Districts Sports Club, [[Ajman]]
+| umpires = [[Dedunu de Silva]] (SL) and Precious Smith (Ber)
+| motm = [[Nigar Sultana (cricketer)|Nigar Sultana]] (Ban)
+| toss = Thailand won the toss and elected to field.
+| rain = 
+| notes = 
+}}
+
+==Super Six==
+<section begin="SuperSix" />{{#invoke:Sports table|main|style=CricketRR
+| title=Super Six standings
+|source=Cricinfo<ref name="PT"/>
+|show_tie=no
+|update=complete
+
+|team_order=SL, IRE, SCO, PAK, NED, ZIM
+
+|win_IRE=3 |loss_IRE=2 |nr_IRE= |rs_IRE=570 |or_IRE=93 |rc_IRE=527 |ob_IRE=81.3
+|win_NED=2 |loss_NED=3 |nr_NED= |rs_NED=584 |or_NED=94.3 |rc_NED=660 |ob_NED=87.2
+|win_PAK=2 |loss_PAK=3 |nr_PAK= |rs_PAK=647 |or_PAK=97.1|rc_PAK=601 |ob_PAK=88.1
+|win_SCO=2 |loss_SCO=3 |nr_SCO= |rs_SCO=607 |or_SCO=88.3 |rc_SCO=541 |ob_SCO=95
+|win_SL=5 |loss_SL= |nr_SL= |rs_SL=492 |or_SL=70 |rc_SL=477 |ob_SL=100
+|win_ZIM=1 |loss_ZIM=4 |nr_ZIM= |rs_ZIM=519 |or_ZIM=100 |rc_ZIM=613 |ob_ZIM=91.1
+
+|result1=Q |result2=Q
+
+|name_SL={{crw|SL}}
+|name_IRE={{crw|IRE}}
+|name_NED={{crw|NED}}
+|name_PAK={{crw|PAK}}
+|name_SCO={{crw|SCO}}
+|name_ZIM={{crw|ZIM}}
+
+|res_col_header=Qualification
+|col_Q=green1
+|text_Q=Advanced to the [[#Final|final]]
+}}<section end="SuperSix" />
+----
+{{Single-innings cricket match
+| round = {{anchor|match21}}'''Match 21'''
+| date = 20 November 2026
+| time = {{UTZ|09:00|4}}
+| daynight = 
+| team1 = {{crw-rt|SCO}}
+| team2 = {{crw|NED}}
+| score1 = 154/7 (20 overs)
+| runs1 = [[Kathryn Bryce]] 34 (31)
+| wickets1 = [[Caroline de Lange]] 2/19 (4 overs)
+| score2 = 155/3 (19.4 overs)
+| runs2 = [[Sterre Kalis]] 52[[not out|*]] (27)
+| wickets2 = [[Kathryn Bryce]] 1/32 (4 overs)
+| result = Netherlands won by 7 wickets
+| report = [https://www.espncricinfo.com/ci/engine/match/1557563.html Scorecard]
+| venue = Karwan Sports Club Cricket Ground, [[Ajman]]
+| umpires = [[Dolly Rani]] (Ban) and [[Gayathri Venugopalan]] (Ind)
+| motm = [[Sterre Kalis]] (Ned)
+| toss = Netherlands won the toss and elected to field.
+| rain = 
+| notes = 
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match22}}'''Match 22'''
+| date = 20 November 2026
+| time = {{UTZ|09:00|4}}
+| daynight = 
+| team1 = {{crw-rt|ZIM}}
+| team2 = {{crw|SL}}
+| score1 = 68 (19.1 overs)
+| runs1 = [[Kelis Ndhlovu]] 19 (24)
+| wickets1 = [[Kavisha Dilhari]] 3/8 (4 overs)
+| score2 = 69/1 (11.3 overs)
+| runs2 = [[Vishmi Gunaratne]] 39[[not out|*]] (35)
+| wickets2 = Beloved Biza 1/7 (1.3 overs)
+| result = Sri Lanka won by 9 wickets
+| report = [https://www.espncricinfo.com/ci/engine/match/1557564.html Scorecard]
+| venue = Seven Districts Sports Club, [[Ajman]]
+| umpires = [[Champa Chakma]] (Ban) and Ankita Guha (Ind)
+| motm = [[Kavisha Dilhari]] (SL)
+| toss = Zimbabwe won the toss and elected to bat.
+| rain = 
+| notes = 
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match23}}'''Match 23'''
+| date = 20 November 2026
+| time = {{UTZ|13:15|4}}
+| daynight = 
+| team1 = {{crw-rt|PAK}}
+| team2 = {{crw|IRE}}
+| score1 = 107 (18.4 overs)
+| runs1 = [[Omaima Sohail]] 35 (30)
+| wickets1 = [[Louise Little (cricketer)|Louise Little]] 3/21 (3.4 overs)
+| score2 = 111/1 (13.2 overs)
+| runs2 = [[Gaby Lewis]] 71 (46)
+| wickets2 = [[Omaima Sohail]] 1/14 (2 overs)
+| result = Ireland won by 9 wickets
+| report = [https://www.espncricinfo.com/ci/engine/match/1557565.html Scorecard]
+| venue = Karwan Sports Club Cricket Ground, [[Ajman]]
+| umpires = [[Nimali Perera]] (SL) and [[Dedunu de Silva]] (SL)
+| motm = [[Gaby Lewis]] (Ire)
+| toss = Pakistan won the toss and elected to bat.
+| rain = 
+| notes = 
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match24}}'''Match 24'''
+| date = 22 November 2026
+| time = {{UTZ|09:00|4}}
+| daynight = 
+| team1 = {{crw-rt|NED}}
+| team2 = {{crw|SL}}
+| score1 = 57 (17.4 overs)
+| runs1 = [[Sterre Kalis]] 26 (40)
+| wickets1 = [[Kavisha Dilhari]] 2/8 (4 overs)
+| score2 = 58/1 (7.2 overs)
+| runs2 = [[Vishmi Gunaratne]] 29[[not out|*]] (23)
+| wickets2 = [[Iris Zwilling]] 1/16 (3 overs)
+| result = Sri Lanka won by 9 wickets
+| report = [https://www.espncricinfo.com/ci/engine/match/1557566.html Scorecard]
+| venue = Karwan Sports Club Cricket Ground, [[Ajman]]
+| umpires = Precious Smith (Ber) and [[Gayathri Venugopalan]] (Ind)
+| motm = [[Kavisha Dilhari]] (SL)
+| toss = Sri Lanka won the toss and elected to field.
+| rain = 
+| notes = 
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match25}}'''Match 25'''
+| date = 22 November 2026
+| time = {{UTZ|09:00|4}}
+| daynight = 
+| team1 = {{crw-rt|SCO}}
+| team2 = {{crw|PAK}}
+| score1 = 124/5 (20 overs)
+| runs1 = [[Kathryn Bryce]] 53 (36)
+| wickets1 = [[Umm-e-Hani]] 2/19 (3 overs)
+| score2 = 128/1 (17.1 overs)
+| runs2 = [[Muneeba Ali]] 59[[not out|*]] (48)
+| wickets2 = [[Hannah Rainey]] 1/22 (3.1 overs)
+| result = Pakistan won by 9 wickets
+| report = [https://www.espncricinfo.com/ci/engine/match/1557567.html Scorecard]
+| venue = Seven Districts Sports Club, [[Ajman]]
+| umpires = Ankita Guha (Ind) and [[Dedunu de Silva]] (SL)
+| motm = [[Muneeba Ali]] (Pak)
+| toss = Pakistan won the toss and elected to field.
+| rain = 
+| notes = 
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match26}}'''Match 26'''
+| date = 22 November 2026
+| time = {{UTZ|13:15|4}}
+| daynight = 
+| team1 = {{crw-rt|ZIM}}
+| team2 = {{crw|IRE}}
+| score1 = 120/9 (20 overs)
+| runs1 = [[Nyasha Gwanzura]] 38 (30)
+| wickets1 = Kia McCartney 3/27 (4 overs)
+| score2 = 121/7 (19.4 overs)
+| runs2 = [[Amy Hunter]] 52 (47)
+| wickets2 = [[Nyasha Gwanzura]] 3/16 (2 overs)
+| result = Ireland won by 3 wickets
+| report = [https://www.espncricinfo.com/ci/engine/match/1557568.html Scorecard]
+| venue = Seven Districts Sports Club, [[Ajman]]
+| umpires = [[Champa Chakma]] (Ban) and [[Nimali Perera]] (SL)
+| motm = [[Amy Hunter]] (Ire)
+| toss = Zimbabwe won the toss and elected to bat.
+| rain = 
+| notes = 
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match27}}'''Match 27'''
+| date = 23 November 2026
+| time = {{UTZ|09:00|4}}
+| daynight = 
+| team1 = {{crw-rt|SL}}
+| team2 = {{crw|PAK}}
+| score1 = 140/6 (20 overs)
+| runs1 = [[Imesha Dulani]] 56 (38)
+| wickets1 = [[Umm-e-Hani]] 3/17 (4 overs)
+| score2 = 136/9 (20 overs)
+| runs2 = [[Omaima Sohail]] 36 (37)
+| wickets2 = [[Sathya Sandeepani]] 3/29 (4 overs)
+| result = Sri Lanka won by 4 runs
+| report = [https://www.espncricinfo.com/ci/engine/match/1557569.html Scorecard]
+| venue = Karwan Sports Club Cricket Ground, [[Ajman]]
+| umpires = Precious Smith (Ber) and [[Gayathri Venugopalan]] (Ind)
+| motm = [[Imesha Dulani]] (SL)
+| toss = Sri Lanka won the toss and elected to bat.
+| rain = 
+| notes = 
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match28}}'''Match 28'''
+| date = 23 November 2026
+| time = {{UTZ|13:15|4}}
+| daynight = 
+| team1 = {{crw-rt|SCO}}
+| team2 = {{crw|ZIM}}
+| score1 = 146/8 (20 overs)
+| runs1 = [[Kathryn Bryce]] 69 (48)
+| wickets1 = Christine Mutasa 4/26 (4 overs)
+| score2 = 72 (16.2 overs)
+| runs2 = [[Chipo Mugeri-Tiripano]] 22 (23)
+| wickets2 = [[Kirstie Gordon]] 4/13 (4 overs)
+| result = Scotland won by 74 runs
+| report = [https://www.espncricinfo.com/ci/engine/match/1557570.html Scorecard]
+| venue = Karwan Sports Club Cricket Ground, [[Ajman]]
+| umpires = [[Dolly Rani]] (Ban) and [[Dedunu de Silva]] (SL)
+| motm = [[Kathryn Bryce]] (Sco)
+| toss = Scotland won the toss and elected to bat.
+| rain = 
+| notes = 
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match29}}'''Match 29'''
+| date = 23 November 2026
+| time = {{UTZ|13:15|4}}
+| daynight = 
+| team1 = {{crw-rt|IRE}}
+| team2 = {{crw|NED}}
+| score1 = 162/3 (20 overs)
+| runs1 = [[Lara Maritz]] 57[[not out|*]] (45)
+| wickets1 = [[Silver Siegers]] 2/24 (4 overs)
+| score2 = 118 (19.3 overs)
+| runs2 = [[Phebe Molkenboer]] 46 (38)
+| wickets2 = [[Cara Murray]] 5/17 (4 overs)
+| result = Ireland won by 44 runs
+| report = [https://www.espncricinfo.com/ci/engine/match/1557571.html Scorecard]
+| venue = Seven Districts Sports Club, [[Ajman]]
+| umpires = [[Nimali Perera]] (SL) and [[Dolly Rani]] (Ban)<!--Rani cannot have been umpiring this game and Sco-Zim at the same time-->
+| motm = [[Lara Maritz]] (Ire)
+| toss = Netherlands won the toss and elected to field.
+| rain = 
+| notes = [[Cara Murray]] (Ire) took her maiden WT20I [[Five-wicket haul|five-wicket haul]].<ref>{{cite web|url=https://www.bbc.co.uk/sport/cricket/articles/c3j4r2w48znno |title=Maritz and Murray star as Ireland seal final berth|work=[[BBC Sport]] |date=23 November 2026 |accessdate=24 November 2026}}</ref>
+* [[Zara Craig]] (Ire) made her T20I debut.
+}}
+
+==Final==
+{{Single-innings cricket match
+| round = {{anchor|Final}}'''Final'''
+| date = 25 November 2026
+| time = {{UTZ|09:00|4}}
+| daynight = 
+| team1 = {{crw-rt|IRE}}
+| team2 = {{crw|SL}}
+| score1 = 96 (19.3 overs)
+| runs1 = [[Alana Dalzell]] 25 (27)
+| wickets1 = [[Sathya Sandeepani]] 4/13 (4 overs)
+| score2 = 99/4 (12.4 overs)
+| runs2 = [[Imesha Dulani]] 44[[not out|*]] (25)
+| wickets2 = Kia McCartney 2/16 (3 overs)
+| result = Sri Lanka won by 6 wickets
+| report = [https://www.espncricinfo.com/ci/engine/match/1557572.html Scorecard]
+| venue = Karwan Sports Club Cricket Ground, [[Ajman]]
+| umpires = Precious Smith (Ber) and [[Ankita Guha]] (Ind)
+| motm = [[Sathya Sandeepani]] (SL)
+| toss = Sri Lanka won the toss and elected to field.
+| rain = 
+| notes = 
+}}
+
+==Statistics==
+{{Updated|23 November 2026}}
+{| class="wikitable" style=white-space:nowrap
+|+ Most runs<ref>{{cite web |url=https://www.cricinfo.com/records/tournament/batting-most-runs-career/icc-women-s-emerging-nations-trophy-2026-27-18651 |title=Most runs in ICC Women's Emerging Nations Trophy, 2026/27 |work=Cricinfo |access-date=20 November 2026}}</ref>
+! scope=col | [[Run (cricket)|Runs]]
+! scope=col | Player
+! scope=col | Team
+! scope=col | Inns.
+! scope=col | Avg.
+|-
+! 314
+| [[Vishmi Gunaratne]] 
+| {{crw|SL}}
+|style=text-align:center| 7
+|style=text-align:center| 104.66
+|-
+! 264
+| [[Gaby Lewis]]
+| {{crw|IRE}}
+|style=text-align:center| 7
+|style=text-align:center| 37.71
+|-
+! 234
+| [[Esha Oza]]
+| {{crw|UAE}}
+|style=text-align:center| 4
+|style=text-align:center| 78.00
+|-
+! 232
+| [[Kathryn Bryce]]
+| {{crw|SCO}}
+|style=text-align:center| 7
+|style=text-align:center| 46.40
+|-
+! 225
+| [[Sterre Kalis]]
+| {{crw|NED}}
+|style=text-align:center| 7
+|style=text-align:center| 72.00
+|}
+
+{| class="wikitable" style=white-space:nowrap
+|+ Most wickets<ref>{{cite web |url=https://www.cricinfo.com/records/tournament/bowling-most-wickets-career/icc-women-s-emerging-nations-trophy-2026-27-18651 |title=Most wickets in ICC Women's Emerging Nations Trophy, 2026/27 |work=Cricinfo |access-date=20 November 2026}}</ref>
+! scope=col | [[Wicket]]s
+! scope=col | Player
+! scope=col | Team
+! scope=col | Inns.
+! scope=col | Econ
+|-
+! 16
+| Christina Mutasa
+| {{crw|ZIM}}
+|style=text-align:center| 7
+|style=text-align:center| 5.06
+|-
+! 15
+| [[Cara Murray]]
+| {{crw|IRE}}
+|style=text-align:center| 7
+|style=text-align:center| 5.52
+|-
+!rowspan="2"| 13
+| [[Sathya Sandeepani]]
+| {{crw|SL}}
+|style=text-align:center| 7
+|style=text-align:center| 4.44
+|-
+| [[Kavisha Dilhari]]
+| {{crw|SL}}
+|style=text-align:center| 7
+|style=text-align:center| 4.70
+|-
+! 12
+| [[Kirstie Gordon]]
+| {{crw|SCO}}
+|style=text-align:center| 7
+|style=text-align:center| 4.75
+|}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://www.cricinfo.com/series/icc-women-s-emerging-nations-trophy-2026-27-1557518/match-schedule-fixtures-and-results Series home at Cricinfo]
+
+{{International cricket in 2026–27}}
+
+[[Category:International cricket competitions in the United Arab Emirates]]
+[[Category:2026 in women's cricket]]
+[[Category:Associate international cricket competitions in 2026–27]]
+[[Category:Women's Emerging Nations Trophy]]
+[[Category:November 2026 sports events in the United Arab Emirates|Emerging Nations Trophy]]
+[[Category:Current sports events|Women's Emerging Nations Trophy]]

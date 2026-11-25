@@ -1,0 +1,1202 @@
+{{Short description|Fifth season of ILT20}}
+{{Infobox cricket tournament
+| name                 = 2026 International League T20
+| image                = 
+| caption              = 
+| administrator        = [[Emirates Cricket Board]]
+| cricket format       = [[Twenty20]]
+| tournament format    = [[Round-robin tournament|Double round-robin]] and [[Playoffs#Cricket|playoffs]]
+| host                 = {{flag|United Arab Emirates}}
+| fromdate             = 21 November
+| todate               = 20 December 2026
+| participants         = 6
+| matches              = 34
+| champions            = 
+| runner_up            = 
+| player_of_the_series = 
+| most_runs            = 
+| most_wickets         = 
+| website              = {{URL|ilt20.ae}}
+| previous_year        = 2025–26
+| previous_tournament  = 2025–26 International League T20
+| next_year            = 2027
+| next_tournament      = 2027 International League T20
+}}
+
+The '''2026 International League T20''', also known as '''DP World ILT20 Season 5''', for sponsorship reasons, is the fifth season of the [[International League T20]], a professional [[Twenty20]] cricket league in the [[United Arab Emirates]]. The tournament is scheduled to be held from 21 November to 20 December 2026.<ref>{{cite news |title=ILT20 Season 5 to run from November 22 to December 20 |work=[[ESPNCricinfo]] |access-date=13 April 2026 |date=13 April 2026 |url=https://www.espncricinfo.com/story/ilt20-2026-27-to-run-from-november-22-to-december-20-in-dubai-abu-dhabi-and-sharjah-1531771}}</ref><ref>{{cite news |title=DP World ILT20 Season 5 to begin on Sunday, 22 November 2026 |date=13 April 2026 |access-date=13 April 2026 |work=[[International League T20]] |url=https://www.ilt20.ae/news/dp-world-ilt20-season-5-to-begin-on-sunday-22-november-2026}}</ref>
+
+The [[Desert Vipers]] are the defending champions, having won their maiden title in the [[2025–26 International League T20|previous season]] by defeating [[MI Emirates]] in the final.<ref>{{cite web |access-date=13 April 2026 |title=Curran, bowlers lead Desert Vipers to maiden ILT20 title |url=https://www.espncricinfo.com/series/international-league-t20-2025-26-1501317/desert-vipers-vs-mi-emirates-final-1501351/match-report |work=ESPNCricinfo}}</ref>
+
+==Background==
+On 13 April 2026, the [[Emirates Cricket Board]] confirmed the window for the fifth season. To avoid overlapping with other global T20 leagues like the [[SA20]], the tournament was moved forward to a November–December window, continuing the trend of shifting away from the original January–February slot used in the first three editions.<ref>{{cite news |title=Season 5 of ILT20, UAE's IPL-style league, to begin on November 22 |work=[[Khaleej Times]] |access-date=13 April 2026 |date=13 April 2026 |url=https://www.khaleejtimes.com/sports/cricket/season-5-of-ilt20-uaes-ipl-style-league-to-begin-on-november-22}}</ref><ref>{{cite news |title=ILT20 schedule: Season 5 to begin on November 22, final on December 20 in Dubai |date=13 April 2026 |access-date=13 April 2026 |work=[[The Times of India]] |url=https://timesofindia.indiatimes.com/sports/cricket/news/ilt20-schedule-season-5-to-begin-on-november-22-final-on-december-20-in-dubai/articleshow/130234447.cms}}</ref><ref>{{cite news |title=Schedule announced for ILT20 season five |date=13 April 2026 |access-date=13 April 2026 |work=[[Geo Super]] |url=https://www.geosuper.tv/latest/55178-schedule-announced-for-ilt20-season-five}}</ref><ref>{{cite news |title=ILT20 2026 to be played in November-December window to avoid crowded early-year schedule |date=13 April 2026 |access-date=13 April 2026 |work=[[Wisden]] |url=https://www.wisden.com/cricket-news/ilt20-2026-to-be-played-in-november-december-window-to-avoid-crowded-early-year-schedule}}</ref>
+
+The player auction was held in Jumeirah, [[Dubai]] on 1 October 2026.<ref>{{Cite web|url=https://m.cricbuzz.com/cricket-news/140256/ilt20-auction-in-dubai-on-october-1|title=ILT20 auction in Dubai on October 1|access-date=20 September 2026|work=Cricinfo}}</ref><ref>{{Cite web|url=https://www.cricinfo.com/story/uae-players-availability-uncertain-ahead-of-ilt20-auction-1556058|title=UAE players availability uncertain ahead of ILT20 auction|access-date=28 September 2026|work=Cricinfo}}</ref><ref>{{Cite web|url=https://www.ilt20.ae/news/babar-banton-salt-hasaranga-gurbaz-joseph-and-du-plessis-to-go-under-the-hammer-at-the-dp-world-ilt20-season-5-player-auction|title=Babar, Banton, Salt, Hasaranga, Gurbaz, Joseph and Du Plessis to go under the hammer at the DP World ILT20 Season 5 Player Auction |access-date=28 September 2026|work=ilt20.ae}}</ref>
+
+==Teams==
+The tournament features the same six franchises from the previous editions.
+
+{| class="wikitable" style="text-align:left; white-space:nowrap; font-size:100%"
+! Team !! Captain !! Head coach
+|-
+| [[Abu Dhabi Knight Riders]]
+|[[Jason Holder]] 
+|[[Dwayne Bravo]]
+|-
+| [[Desert Vipers]] || [[Shadab Khan]] || [[James Foster (cricketer, born 1980)|James Foster]]
+|-
+| [[Dubai Capitals]] || [[Sam Billings]] || Hemang Badani
+|-
+| [[Gulf Giants]] || [[Heinrich Klaasen]] || [[Simon Helmot]]
+|-
+| [[MI Emirates]] || [[Kieron Pollard]] || [[Mark Boucher]]
+|-
+| [[Sharjah Warriorz]] || [[Sikandar Raza]] || [[Adrian Birrell]]
+|}
+
+==Squads==
+{{main|List of 2026 International League T20 auctions and personnel signings}}
+Retained players were announced on 11 August 2026.<ref>{{Cite web|url=https://www.espncricinfo.com/story/heinrich-klaasen-david-miller-finn-allen-set-to-make-their-ilt20-debuts-1549401|title=Klaasen, Miller, Allen set to make ILT20 debuts|access-date=11 August 2026|work=Cricinfo}}</ref><ref>{{Cite web|url=https://www.ilt20.ae/news/t20-superstars-david-miller-finn-allen-heinrich-klaasen-and-marcus-stoinis-headline-dp-world-ilt20-season-5-pre-auction-signings|title=T20 superstars David Miller, Finn Allen, Heinrich Klaasen and Marcus Stoinis headline DP World ILT20 Season 5 Pre-Auction Signings|access-date=11 August 2026|work=ILT20}}</ref> The player auction took place on 1 October 2026.<ref>{{Cite web|url=https://m.cricbuzz.com/cricket-news/140363/farooqi-shatters-ilt20-auction-record-at-usd-380000-bid-from-mi-emirates|title=Farooqi shatters ILT20 auction record at USD 380,000 bid from MI Emirates|access-date=1 October 2026|work=Cricbuzz}}</ref><ref>{{Cite web|url=https://www.cricinfo.com/story/ilt20-auction-mi-emirates-bag-fazalhaq-farooqi-with-record-bid-babar-azam-heads-desert-vipers-pakistan-contingent-1556885|title=MI Emirates bag Farooqi with record bid, Babar heads Vipers' Pakistan contingent|access-date=2 October 2026|work=Cricinfo}}</ref> On November wild card picks announced.<ref>{{Cite web|url=https://www.cricinfo.com/story/ilt20-2026-andre-russell-tim-seifert-akeal-hosein-named-wild-card-picks-for-ilt20-2026-1562864|title=Russell, Seifert, Hosein named wild card picks for ILT20 2026|access-date=16 November 2026|work=Cricinfo}}</ref><ref>{{Cite web|url=https://www.ilt20.ae/news/dp-world-ilt20-season-5-wildcard-signings-russell-tom-curran-billings-hosein-pollard-seifert|title=Russell, Tom Curran, Billings, Hosein, Pollard and Seifert bolster DP World ILT20 Season 5 squads as wildcards|access-date=16 November 2026|work=Cricinfo}}</ref>
+
+{| class="wikitable" style="text-align:left; white-space:nowrap; font-size:100%"
+|-
+! [[Abu Dhabi Knight Riders]]
+! [[Desert Vipers]]
+! [[Dubai Capitals]]
+! [[Gulf Giants]]
+! [[MI Emirates]]
+! [[Sharjah Warriorz]]
+|-
+| valign=top |
+* [[Jason Holder]] ([[Captain (cricket)|c]])
+* [[Finn Allen]]
+* [[Kane Williamson]]
+* [[Sunil Narine]]
+* [[Moeen Ali]]
+* [[Andre Fletcher]]
+* [[Colin Munro]]
+* [[Qais Ahmad]]
+* [[Lorcan Tucker]]
+* [[Usman Tariq]]
+* [[Michael Pepper]]
+* [[Matthew Tromp]]
+* [[Gulbadin Naib]]
+* [[Amshi de Silva]]
+* [[Jakeem Pollard]]
+* [[Muhammad Rohid]]
+* [[Alishan Sharafu]]
+* [[Arab Gul]]
+* [[Abdullah Tarakhail]]
+* [[Ravija Sandaruwan]]
+
+| valign=top |
+* [[Shadab Khan]] ([[Captain (cricket)|c]])
+* [[Joe Clarke (cricketer)|Joe Clarke]]
+* [[Andries Gous]]
+* [[Shimron Hetmyer]]
+* [[Harry Tector]]
+* [[Dan Lawrence]]
+* [[Mujeeb Ur Rahman]]
+* [[Babar Azam]]
+* [[Naseem Shah]]
+* [[Fakhar Zaman (cricketer)|Fakhar Zaman]]
+* [[David Payne (cricketer)|David Payne]]
+* [[Aneurin Donald]]
+* [[Khuzaima Tanveer]]
+* [[Vriitya Aravind]]
+* [[Nilansh Keswani]]
+* [[Nangeyalia Kharote]]
+* [[Saleem Safi]]
+* [[Abdullah Ahmadzai]]
+* [[Bilal Tahir]]
+* [[Sanjay Pahal]]
+* [[Wali Muhammad]]
+* [[Ishtiaq Ahmed (cricketer)|Ishtiaq Ahmed]]
+
+| valign=top |
+* [[Sam Billings]] ([[Captain (cricket)|c]])
+* [[Faf du Plessis]]
+* [[Phil Salt]]
+* [[Marcus Stoinis]]
+* [[Dasun Shanaka]]
+* [[Rovman Powell]]
+* [[Max Holden (cricketer)|Max Holden]]
+* [[Tom Moores]]
+* [[Luke Wood (cricketer)|Luke Wood]]
+* [[Matthew Potts]]
+* [[Mark Adair]]
+* [[Mustafizur Rahman]]
+* [[Noor Ahmad]]
+* [[Darwish Rasooli]]
+* [[Sediqullah Atal]]
+* [[Karim Janat]]
+* [[Hassan Khan (cricketer)|Hassan Khan]]
+* [[Zuhaib Zubair]]
+* [[Aayan Afzal Khan]]
+* [[Haider Ali (Emirati cricketer)|Haider Ali]]
+* [[Masood ul Rahman Gurbaz]]
+* [[Anudeep Chenthamara]]
+* [[Usman Najeeb]]
+
+| valign=top |
+* [[Heinrich Klaasen]] ([[Captain (cricket)|c]])
+* [[David Miller (South African cricketer)|David Miller]]
+* [[Jos Buttler]]
+* [[Liam Livingstone]]
+* [[Curtis Campher]]
+* [[Rahmanullah Gurbaz]]
+* [[Ibrahim Zadran]]
+* [[Azmatullah Omarzai]]
+* [[David Wiese]]
+* [[Alzarri Joseph]]
+* [[Shamar Joseph]]
+* [[Tabraiz Shamsi]]
+* [[Blessing Muzarabani]]
+* [[Matiullah Khan]]
+* [[Dhruv Parashar]]
+* [[Imran Mir]]
+* [[Shubham Ranjane]]
+* [[Meet Bhavsar]]
+* [[Haider Rarraq]]
+* [[Alick Athanaze]]
+* [[Sagar Kalyan]]
+* [[Awais Ahmad]]
+* [[Wahidullah Zadran]]
+
+| valign=top |
+* [[Nicholas Pooran]] ([[Captain (cricket)|c]])
+* [[Jonny Bairstow]]
+* [[James Coles]]
+* [[Rashid Khan]]
+* [[Kieron Pollard]]<ref>{{Cite web|url=https://www.cricinfo.com/story/kieron-pollard-joins-mi-emirates-as-their-wildcard-signing-for-ilt20-1562592|title=Kieron Pollard joins MI Emirates as their wildcard signing for ILT20|access-date=16 November 2026|work=Cricinfo}}</ref>
+* [[Romario Shepherd]]
+* [[Sherfane Rutherford]]
+* [[Muhammad Waseem]]
+* [[Jordon Thompson]]
+* [[Ross Adair]]
+* [[Kusal Perera]]
+* [[Asa Tribe]]
+* [[Chris Jordan (cricketer)|Chris Jordan]]
+* [[Lizaad Williams]]
+* [[Fazalhaq Farooqi]]
+* [[Allah Ghazanfar]]
+* [[Zahoor Khan]]
+* [[Wasim Akram (UAE cricketer)|Wasim Akram]]
+* [[Faridoon Dawoodzai]]
+* [[Sanjay Krishnamurthi]]
+* [[Raizal Nadir Nather Shah]]
+* [[Zain ul Abidin]]
+* [[Mohammad Shafeeq]]
+
+| valign=top |
+* [[James Vince]] ([[Captain (cricket)|c]])
+* [[Tom Banton]]
+* [[Adam Milne]]
+* [[Logan van Beek]]
+* [[George Dockrell]]
+* [[Richard Gleeson]]
+* [[George Linde]]
+* [[Brandon McMullen]]
+* [[Mohammad Nabi]]
+* [[Craig Overton]]
+* [[Sikandar Raza]]
+* [[Adil Rashid]]
+* [[James Rew]]
+* [[Paul Walter]]
+* [[Fareed Malik]]
+* [[Waqar Salamkheil]]
+* [[Tanish Suri]]
+* [[Junaid Siddique]]
+* [[Ali Aamer Naseer]]
+* [[Sarafuddin Ashraf]]
+* [[Arunraj Selvaraj]]
+* [[Mohammad Saqib]]
+|-
+!colspan="6" |Replacements
+|-
+| valign=top |
+| valign=top |
+| valign=top |
+* [[Dushmantha Chameera]]
+* [[Tom Kohler-Cadmore]]
+| valign=top |
+| valign=top |
+| valign=top |
+|-
+!colspan="6"| Sources:<ref>{{Cite web|url=https://www.cricinfo.com/live-blog/ilt20-auction-live-desert-vipers-mi-emirates-dubai-capitals-abu-dhabi-knight-riders-gulf-giants-sharjah-warriorz-1556724|title=ILT20 auction|access-date=1 October 2026|work=Cricinfo}}</ref><ref>{{Cite web|url=https://www.ilt20.ae/|title=DP WORLD ILT20 Season 5 Player Auction|access-date=1 October 2026|work=ILT20}}</ref><ref>{{Cite web|url=https://www.wisden.com/series/ilt20-2026-27/cricket-news/ilt20-202627-auction-live-updates-players-sold-unsold-and-purse-remaining-for-each-team|title=ILT20 2026/27 auction, complete updates: Babar Azam to play for Desert Vipers, Imran Tahir goes unsold|access-date=1 October 2026|work=Wisden}}</ref><ref>{{Cite web|url=https://www.wisden.com/series/ilt20-2026-27/cricket-news/ilt20-202627-auction-live-updated-squads-and-remaining-purse-after-each-round|title=ILT20 2026/27 auction, live: Updated squads and remaining purse after complete auction|access-date=1 October 2026|work=Wisden}}</ref>
+|}
+
+==Venues==
+{{Location map+|United Arab Emirates|float=center|width=270|caption=|places=
+{{Location map~|United Arab Emirates|lat_deg=25|lat_min=2|lon_deg=55|lon_min=13|position=left|background=|label=[[Dubai]]}}
+{{Location map~|United Arab Emirates|lat_deg=25|lat_min=19|lon_deg=55|lon_min=25|position=left|background=|label=[[Sharjah (emirate)|Sharjah]]}}
+{{Location map~|United Arab Emirates|lat_deg=24|lat_min=28|lon_deg=54|lon_min=22|position=left|background=|label=[[Abu Dhabi]]}}
+}}
+
+{| class="wikitable" style="text-align:center;margin:auto;font-size:90%"
+|-
+!colspan="3"| United Arab Emirates
+|-
+! [[Dubai]]
+! [[Sharjah]]
+! [[Abu Dhabi]]
+|-
+| [[Dubai International Cricket Stadium]]
+| [[Sharjah Cricket Stadium]]
+| [[Sheikh Zayed Cricket Stadium]]
+|-
+| Capacity: 25,000
+| Capacity: 16,000
+| Capacity: 20,000
+|-
+| [[File:Emarat Road Abudhabi to Dubai 2013 pic 96 - panoramio.jpg|150px]]
+| [[File:SharjahCricket.JPG|150px]]
+| [[File:Sheikh Zayed Cricket Stadium-01.jpg|150px]]
+|}
+== Match officials ==
+On 12 November 2026, the ILT20 released the list of [[match referee]]s and [[Umpire (cricket)|umpire]]s for the tournament.<ref>{{cite web |title=Simon Taufel returns to lead match officials’ panel for DP World ILT20 Season 5 |url=https://www.ilt20.ae/news/dp-world-ilt20-season-5-simon-taufel-returns-match-officials-panel |website=DP World ILT20}}</ref> 
+===Match referees===
+*[[Simon Taufel]]
+*[[Roshan Mahanama]]
+===Umpires===
+*[[Akbar Ali (umpire)|Akbar Ali]]
+*[[Chris Brown (umpire)|Chris Brown]]
+*[[Adrian Holdstock]]
+*[[Richard Illingworth]]
+*[[Aasif Iqbal]]
+*[[Wayne Knights]]
+*[[Ahmed Shah Pakteen]]
+*[[Leslie Reifer (umpire)|Leslie Reifer]]
+*[[Martin Saggers]]
+*[[Shiju Sam]]
+*[[Paul Wilson (cricketer)|Paul Wilson]]
+
+==Standings==
+===Points table===
+{{#invoke:Sports table|main|style=CricketRR
+|update=22 November 2026
+|source=[https://www.cricinfo.com/series/international-league-t20-2026-27-1557442/points-table-standings Cricinfo]
+|show_tie=no
+
+|team_order=ADKR, MIE, GG, SW, DV, DC
+
+|win_ADKR=1 |loss_ADKR=0 |nr_ADKR=0 |nrr_ADKR=2.750
+|win_DV=0 |loss_DV=1 |nr_DV=0 |nrr_DV=-2.600
+|win_DC=0 |loss_DC=1 |nr_DC=0 |nrr_DC=-2.750
+|win_GG=1 |loss_GG=0 |nr_GG=0 |nrr_GG=0.350
+|win_MIE=1 |loss_MIE=0 |nr_MIE=0 |nrr_MIE=2.600
+|win_SW=0 |loss_SW=1 |nr_SW=0 |nrr_SW=-0.350
+
+|name_ADKR=[[Abu Dhabi Knight Riders]]
+|name_DV=[[Desert Vipers]]
+|name_DC=[[Dubai Capitals]]
+|name_GG=[[Gulf Giants]]
+|name_MIE=[[MI Emirates]]
+|name_SW=[[Sharjah Warriorz]]
+
+|result1=
+|result2=
+|result3=
+|result4=
+|result5=
+|result6=
+
+|col_P=#cfc
+|col_E=#ffc
+|res_col_header=Q
+|text_Q=Advanced to [[#Qualifier 1|Qualifier 1]]
+|text_P=Advanced to [[#Eliminator|Eliminator]]
+|text_E=Eliminated
+}}
+
+===Match summary===
+{{International League T20 results summary|mode=progression/summary|dls=Y
+<!--| Home team | Away team | result | margin | DLS method? -->
+
+|DV|MIE|A|52R|
+|SW|GG|A|7R|
+|DC|ADKR|A|55R|
+|SW|DV|A|6W|
+|GG|MIE|H|6W|
+
+|DC|DV|||
+|MIE|ADKR|||
+|SW|DC|||
+|MIE|DV|||
+|DC|GG|||
+
+|ADKR|SW|||
+|DV|GG|||
+|ADKR|MIE|||
+|GG|SW|||
+|ADKR|DV|||
+
+|DC|MIE|||
+|GG|ADKR|||
+|DV|SW|||
+|ADKR|GG|||
+|MIE|SW|||
+
+|DV|DC|||
+|MIE|GG|||
+|DC|SW|||
+|SW|ADKR|||
+|GG|DC|||
+
+|SW|MIE|||
+|DV|ADKR|||
+|MIE|DC|||
+|GG|DV|||
+|ADKR|DC|||
+
+|P1W=|P1L=
+|P2W=|P2L=
+|P3W=|P3L=
+|P4W=|P4L=
+}}
+
+==League stage==
+{{hatnote|All times listed below are [[Gulf Standard Time]] ([[UTC+4]]).}}
+The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https://gulfnews.com/sport/ilt20-season-5-schedule-release-dubai-to-host-final-1.500701663|title=ILT20 Season 5 schedule release: Dubai to host final|access-date=7 October 2026|work=Gulf News}}</ref><ref>{{Cite web|url=https://m.cricbuzz.com/cricket-news/140421/holders-desert-vipers-face-mi-emirates-in-ilt20-2026-opener|title=Holders Desert Vipers face MI Emirates in ILT20 2026 opener|access-date=7 October 2026|work=Cricbuzz}}</ref>
+
+{{Single-innings cricket match
+| round = {{anchor|match1}} '''Match 1'''
+| date = 21 November 2026
+| time = 18:30
+| night = y
+| team1 = [[MI Emirates]]
+| team2 = [[Desert Vipers]]
+| score1 = 174/8 (20 overs)
+| runs1 = [[Kusal Perera]] 58 (40)
+| wickets1 = [[Naseem Shah]] 2/24 (4 overs)
+| score2 = 122 (19.1 overs)
+| runs2 = [[Joe Clarke (cricketer)|Joe Clarke]] 35 (28)
+| wickets2 = [[Chris Jordan (cricketer)|Chris Jordan]] 4/19 (3 overs)
+| result = MI Emirates won by 52 runs
+| report = [https://www.cricinfo.com/ci/engine/match/1557443.html Scorecard]
+| venue = [[Dubai International Cricket Stadium]], [[Dubai]]
+| umpires = [[Chris Brown (umpire)|Chris Brown]] (NZ) and [[Martin Saggers]] (Eng)
+| motm = [[Kusal Perera]] (MI Emirates)
+| toss = Desert Vipers won the toss and elected to field.
+| notes = [[Kieron Pollard]] (MI Emirates) scored his 15,000th runs in T20s.
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match2}} '''Match 2'''
+| date = 22 November 2026
+| time = 14:00
+| team1 = [[Gulf Giants]]
+| team2 = [[Sharjah Warriorz]]
+| score1 = 168/8 (20 overs)
+| runs1 = [[Ibrahim Zadran]] 84 (53)
+| wickets1 = [[Junaid Siddique]] 2/30 (4 overs)
+| score2 = 161/7 (20 overs)
+| runs2 = [[Paul Walter]] 40 (24)
+| wickets2 = [[David Wiese]] 2/16 (4 overs)
+| result = Gulf Giants won by 7 runs
+| report = [https://www.cricinfo.com/ci/engine/match/1557444.html Scorecard]
+| venue = [[Sharjah Cricket Stadium]], [[Sharjah]]
+| umpires = [[Martin Saggers]] (Eng) and [[Shiju Sam]] (UAE)
+| motm = [[Ibrahim Zadran]] (Gulf Giants)
+| toss = Sharjah Warriorz won the toss and elected to field.
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match3}} '''Match 3'''
+| date = 22 November 2026
+| time = 18:30
+| night = y
+| team1 = [[Abu Dhabi Knight Riders]]
+| team2 = [[Dubai Capitals]]
+| score1 = 167/6 (20 overs)
+| runs1 = [[Finn Allen]] 74 (38)
+| wickets1 = [[Karim Janat]] 2/8 (1 over)
+| score2 = 112 (17.5 overs)
+| runs2 = [[Marcus Stoinis]] 47 (32)
+| wickets2 = [[Usman Tariq]] 4/27 (4 overs)
+| result = Abu Dhabi Knight Riders won by 55 runs
+| report = [https://www.cricinfo.com/ci/engine/match/1557445.html Scorecard]
+| venue = [[Dubai International Cricket Stadium]], [[Dubai]]
+| umpires = [[Akbar Ali (umpire)|Akbar Ali]] (UAE) and [[Wayne Knights]] (NZ)
+| motm = [[Finn Allen]] (Abu Dhabi Knight Riders)
+| toss = Abu Dhabi Knight Riders won the toss and elected to bat.
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match4}} '''Match 4'''
+| date = 23 November 2026
+| time = 18:30
+| night = y
+| team1 = [[Sharjah Warriorz]]
+| team2 = [[Desert Vipers]]
+| score1 = 166 (20 overs)
+| runs1 = [[Paul Walter]] 75 (43)
+| wickets1 = [[Shadab Khan]] 3/18 (4 overs)
+| score2 = 167/4 (17.3 overs)
+| runs2 = [[Babar Azam]] 86 (51)
+| wickets2 = [[Adam Milne]] 2/42 (3.3 overs)
+| result = Desert Vipers won by 6 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1557446.html Scorecard]
+| venue = [[Sharjah Cricket Stadium]], [[Sharjah]]
+| umpires = [[Adrian Holdstock]] (SA) and [[Ahmed Shah Pakteen]] (Afg)
+| motm = [[Babar Azam]] (Desert Vipers)
+| toss = Desert Vipers won the toss and elected to field.
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match5}} '''Match 5'''
+| date = 24 November 2026
+| time = 18:30
+| night = y
+| team1 = [[MI Emirates]]
+| team2 = [[Gulf Giants]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557447.html Scorecard]
+| venue = [[Dubai International Cricket Stadium]], [[Dubai]]
+| umpires = [[Chris Brown (umpire)|Chris Brown]] (NZ) and [[Wayne Knights]] (NZ)
+| motm = [[Shamar Joseph]] (Gulf Giants)
+| toss = MI Emirates won the toss and elected to bat.
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match6}} '''Match 6'''
+| date = 25 November 2026
+| time = 18:30
+| night = y
+| team1 = [[Dubai Capitals]]
+| team2 = [[Desert Vipers]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557448.html Scorecard]
+| venue = [[Dubai International Cricket Stadium]], [[Dubai]]
+| umpires = [[Ahmed Shah Pakteen]] (Afg) and [[Martin Saggers]] (Eng)
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match7}} '''Match 7'''
+| date = 26 November 2026
+| time = 18:30
+| night = y
+| team1 = [[Abu Dhabi Knight Riders]]
+| team2 = [[MI Emirates]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557449.html Scorecard]
+| venue = [[Sheikh Zayed Cricket Stadium]], [[Abu Dhabi]]
+| umpires = 
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match8}} '''Match 8'''
+| date = 27 November 2026
+| time = 18:30
+| night = y
+| team1 = [[Sharjah Warriorz]]
+| team2 = [[Dubai Capitals]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557450.html Scorecard]
+| venue = [[Sharjah Cricket Stadium]], [[Sharjah]]
+| umpires = 
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match9}} '''Match 9'''
+| date = 28 November 2026
+| time = 14:00
+| team1 = [[Desert Vipers]]
+| team2 = [[MI Emirates]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557451.html Scorecard]
+| venue = [[Sheikh Zayed Cricket Stadium]], [[Abu Dhabi]]
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match10}} '''Match 10'''
+| date = 28 November 2026
+| time = 18:30
+| night = y
+| team1 = [[Dubai Capitals]]
+| team2 = [[Gulf Giants]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557452.html Scorecard]
+| venue = [[Dubai International Cricket Stadium]], [[Dubai]]
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match11}} '''Match 11'''
+| date = 29 November 2026
+| time = 14:00
+| team1 = [[Abu Dhabi Knight Riders]]
+| team2 = [[Sharjah Warriorz]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557453.html Scorecard]
+| venue = [[Sheikh Zayed Cricket Stadium]], [[Abu Dhabi]]
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match12}} '''Match 12'''
+| date = 29 November 2026
+| time = 18:30
+| night = y
+| team1 = [[Desert Vipers]]
+| team2 = [[Gulf Giants]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557454.html Scorecard]
+| venue = [[Dubai International Cricket Stadium]], [[Dubai]]
+| umpires = 
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match13}} '''Match 13'''
+| date = 30 November 2026
+| time = 18:30
+| night = y
+| team1 = [[Abu Dhabi Knight Riders]]
+| team2 = [[MI Emirates]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557455.html Scorecard]
+| venue = [[Sheikh Zayed Cricket Stadium]], [[Abu Dhabi]]
+| umpires = 
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match14}} '''Match 14'''
+| date = 1 December 2026
+| time = 18:30
+| night = y
+| team1 = [[Sharjah Warriorz]]
+| team2 = [[Gulf Giants]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557456.html Scorecard]
+| venue = [[Sharjah Cricket Stadium]], [[Sharjah]]
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match15}} '''Match 15'''
+| date = 2 December 2026
+| time = 14:00
+| team1 = [[Abu Dhabi Knight Riders]]
+| team2 = [[Desert Vipers]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557457.html Scorecard]
+| venue = [[Sheikh Zayed Cricket Stadium]], [[Abu Dhabi]]
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match16}} '''Match 16'''
+| date = 2 December 2026
+| time = 18:30
+| night = y
+| team1 = [[Dubai Capitals]]
+| team2 = [[MI Emirates]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557458.html Scorecard]
+| venue = [[Dubai International Cricket Stadium]], [[Dubai]]
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match17}} '''Match 17'''
+| date = 3 December 2026
+| time = 18:30
+| night = y
+| team1 = [[Gulf Giants]]
+| team2 = [[Abu Dhabi Knight Riders]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557459.html Scorecard]
+| venue = [[Dubai International Cricket Stadium]], [[Dubai]]
+| umpires = 
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match18}} '''Match 18'''
+| date = 4 December 2026
+| time = 18:30
+| night = y
+| team1 = [[Sharjah Warriorz]]
+| team2 = [[Desert Vipers]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557460.html Scorecard]
+| venue = [[Sharjah Cricket Stadium]], [[Sharjah]]
+| umpires = 
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match19}} '''Match 19'''
+| date = 5 December 2026
+| time = 18:30
+| night = y
+| team1 = [[Abu Dhabi Knight Riders]]
+| team2 = [[Gulf Giants]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557461.html Scorecard]
+| venue = [[Sheikh Zayed Cricket Stadium]], [[Abu Dhabi]]
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match20}} '''Match 20'''
+| date = 6 December 2026
+| time = 14:00
+| team1 = [[MI Emirates]]
+| team2 = [[Sharjah Warriorz]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557462.html Scorecard]
+| venue = [[Sheikh Zayed Cricket Stadium]], [[Abu Dhabi]]
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match21}} '''Match 21'''
+| date = 6 December 2026
+| time = 18:30
+| night = y
+| team1 = [[Dubai Capitals]]
+| team2 = [[Desert Vipers]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557463.html Scorecard]
+| venue = [[Dubai International Cricket Stadium]], [[Dubai]]
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match22}} '''Match 22'''
+| date = 7 December 2026
+| time = 18:30
+| night = y
+| team1 = [[Gulf Giants]]
+| team2 = [[MI Emirates]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557464.html Scorecard]
+| venue = [[Sheikh Zayed Cricket Stadium]], [[Abu Dhabi]]
+| umpires = 
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match23}} '''Match 23'''
+| date = 8 December 2026
+| time = 18:30
+| night = y
+| team1 = [[Dubai Capitals]]
+| team2 = [[Sharjah Warriorz]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557465.html Scorecard]
+| venue = [[Dubai International Cricket Stadium]], [[Dubai]]
+| umpires = 
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match24}} '''Match 24'''
+| date = 9 December 2026
+| time = 18:30
+| night = y
+| team1 = [[Sharjah Warriorz]]
+| team2 = [[Abu Dhabi Knight Riders]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557466.html Scorecard]
+| venue = [[Sharjah Cricket Stadium]], [[Sharjah]]
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match25}} '''Match 25'''
+| date = 10 December 2026
+| time = 18:30
+| night = y
+| team1 = [[Dubai Capitals]]
+| team2 = [[Gulf Giants]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557467.html Scorecard]
+| venue = [[Dubai International Cricket Stadium]], [[Dubai]]
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match26}} '''Match 26'''
+| date = 11 December 2026
+| time = 18:30
+| night = y
+| team1 = [[Sharjah Warriorz]]
+| team2 = [[MI Emirates]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557468.html Scorecard]
+| venue = [[Sharjah Cricket Stadium]], [[Sharjah]]
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match27}} '''Match 27'''
+| date = 12 December 2026
+| time = 18:30
+| night = y
+| team1 = [[Abu Dhabi Knight Riders]]
+| team2 = [[Desert Vipers]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557469.html Scorecard]
+| venue = [[Dubai International Cricket Stadium]], [[Dubai]]
+| umpires = 
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match28}} '''Match 28'''
+| date = 13 December 2026
+| time = 14:00
+| team1 = [[Dubai Capitals]]
+| team2 = [[MI Emirates]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557470.html Scorecard]
+| venue = [[Sheikh Zayed Cricket Stadium]], [[Abu Dhabi]]
+| umpires = 
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match29}} '''Match 29'''
+| date = 13 December 2026
+| time = 18:30
+| night = y
+| team1 = [[Desert Vipers]]
+| team2 = [[Gulf Giants]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557471.html Scorecard]
+| venue = [[Dubai International Cricket Stadium]], [[Dubai]]
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+----
+{{Single-innings cricket match
+| round = {{anchor|match30}} '''Match 30'''
+| date = 14 December 2026
+| time = 18:30
+| night = y
+| team1 = [[Abu Dhabi Knight Riders]]
+| team2 = [[Dubai Capitals]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557472.html Scorecard]
+| venue = [[Sheikh Zayed Cricket Stadium]], [[Abu Dhabi]]
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+
+==Playoffs==
+=== Bracket ===
+<section begin=bracket />
+{{4TeamBracket-PagePlayoff
+| team-width=150px
+| score-width=150px
+| nowrap=y
+
+| RD1 = '''[[#match31|Qualifier 1]]'''
+| RD1-text1= 16 December 2026 — [[Sheikh Zayed Cricket Stadium|Abu Dhabi]]
+| RD1-seed1= 1
+| RD1-team1= 1st placed team
+| RD1-score1=
+| RD1-seed2= 2
+| RD1-team2= 2nd placed team
+| RD1-score2= 
+| P1Winner= 
+| P1Margin= 
+| P1Matchno= 31
+
+| RD1b= '''[[#match32|Eliminator]]'''
+| RD1b-text1=17 December 2026 — [[Dubai International Cricket Stadium|Dubai]]
+| RD1b-seed1= 3
+| RD1b-team1= 3rd placed team
+| RD1b-score1= 
+| RD1b-seed2= 4
+| RD1b-team2= 4th placed team
+| RD1b-score2=
+| P2Winner= 
+| P2Margin=
+| P2Matchno= 32
+
+| RD2= '''[[#match33|Qualifier 2]]'''
+| RD2-text1=18 December 2026 — [[Sharjah Cricket Stadium|Sharjah]]
+| RD2-seed1= Q1L
+| RD2-team1= Loser of Qualifier 1
+| RD2-score1= 
+| RD2-seed2= EW
+| RD2-team2= Winner of Eliminator
+| RD2-score2= 
+| P3Winner= 
+| P3Margin=
+| P3Matchno= 33
+
+| RD3 = '''[[#match34|Final]]'''
+| RD3-text1= 20 December 2026 — [[Dubai International Cricket Stadium|Dubai]]
+| RD3-seed1= Q1W
+| RD3-team1= Winner of Qualifier 1
+| RD3-score1= 
+| RD3-seed2= Q2W
+| RD3-team2= Winner of Qualifier 2
+| RD3-score2= 
+| FinalWinner= 
+| FinalMargin= 
+| FinalMatchno= 34
+}}<section end="bracket" />
+
+===Qualifier 1===
+{{Single-innings cricket match
+| round = {{anchor|match31}} '''Qualifier 1'''
+| date = 16 December 2026
+| time = 18:30
+| night = y
+| team1 = 1st placed team
+| team2 = 2nd placed team
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557473.html Scorecard]
+| venue = [[Sheikh Zayed Cricket Stadium]], [[Abu Dhabi]]
+| umpires = 
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+
+===Eliminator===
+{{Single-innings cricket match
+| round = {{anchor|match32}} '''Eliminator'''
+| date = 17 December 2026
+| time = 18:30
+| night = y
+| team1 = 3rd placed team
+| team2 = 4th placed team
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557474.html Scorecard]
+| venue = [[Dubai International Cricket Stadium]], [[Dubai]]
+| umpires = 
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+
+===Qualifier 2===
+{{Single-innings cricket match
+| round = {{anchor|match33}} '''Qualifier 2'''
+| date = 18 December 2026
+| time = 18:30
+| night = y
+| team1 = Loser of Qualifier 1
+| team2 = Winner of Eliminator
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557475.html Scorecard]
+| venue = [[Sharjah Cricket Stadium]], [[Sharjah]]
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+
+===Final===
+{{main|2026 International League T20 final}}
+{{Single-innings cricket match
+| round = {{anchor|match34}} '''Final'''
+| date = 20 December 2026
+| time = 18:30
+| night = y
+| team1 = Winner of Qualifier 1
+| team2 = Winner of Qualifier 2
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1557476.html Scorecard]
+| venue = [[Dubai International Cricket Stadium]], [[Dubai]]
+| motm =
+| toss =
+| rain =
+| notes =
+}}
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://www.cricinfo.com/series/international-league-t20-2026-27-1557442 Tournament home at Cricinfo]
+* {{Official website|https://ilt20uae.com/}}
+{{International League T20}}
+
+[[Category:2026 in Emirati cricket|International League T20]]
+[[Category:Domestic cricket competitions in 2026|International League T20]]

@@ -33,12 +33,36 @@
    "n": 12
   }
  },
+ "dataGap": {
+  "India": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 6,
+   "by": {
+    "test_m": 1,
+    "odi_m": 5
+   }
+  },
+  "Sri Lanka": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 2,
+   "by": {
+    "test_m": 2
+   }
+  }
+ },
  "h2h": {
   "matches": 33,
   "wins": {
    "India": 24,
    "Sri Lanka": 9
   },
+  "supplement": 0,
   "other": 0,
   "since": "2009-02-10",
   "last5": [
@@ -46,31 +70,36 @@
     "date": "2026-10-01",
     "match_id": 1552777,
     "venue": "Korogi Sports Park",
-    "result": "India won by 124 runs"
+    "result": "India won by 124 runs",
+    "supplement": false
    },
    {
     "date": "2025-09-26",
     "match_id": 1496937,
     "venue": "Dubai International Stadium",
-    "result": "Match tied"
+    "result": "Match tied",
+    "supplement": false
    },
    {
     "date": "2024-07-30",
     "match_id": 1442989,
     "venue": "Pallekele Stadium, Kandy",
-    "result": "Match tied"
+    "result": "Match tied",
+    "supplement": false
    },
    {
     "date": "2024-07-28",
     "match_id": 1442988,
     "venue": "Pallekele Stadium, Kandy",
-    "result": "India won by 7 wickets"
+    "result": "India won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2024-07-27",
     "match_id": 1442987,
     "venue": "Pallekele Stadium, Kandy",
-    "result": "India won by 43 runs"
+    "result": "India won by 43 runs",
+    "supplement": false
    }
   ],
   "last_turning": {
@@ -108,31 +137,36 @@
     "date": "2026-11-01",
     "opp": "New Zealand",
     "res": "L",
-    "result": "New Zealand won by 7 wickets"
+    "result": "New Zealand won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2026-10-30",
     "opp": "New Zealand",
     "res": "L",
-    "result": "New Zealand won by 87 runs"
+    "result": "New Zealand won by 87 runs",
+    "supplement": false
    },
    {
     "date": "2026-10-27",
     "opp": "New Zealand",
     "res": "W",
-    "result": "India won by 6 wickets"
+    "result": "India won by 6 wickets",
+    "supplement": false
    },
    {
     "date": "2026-10-24",
     "opp": "New Zealand",
     "res": "W",
-    "result": "India won by 4 wickets"
+    "result": "India won by 4 wickets",
+    "supplement": false
    },
    {
     "date": "2026-10-22",
     "opp": "New Zealand",
     "res": "W",
-    "result": "India won by 4 wickets"
+    "result": "India won by 4 wickets",
+    "supplement": false
    }
   ],
   "Sri Lanka": [
@@ -140,31 +174,36 @@
     "date": "2026-10-13",
     "opp": "Pakistan",
     "res": "W",
-    "result": "Sri Lanka won by 8 wickets"
+    "result": "Sri Lanka won by 8 wickets",
+    "supplement": false
    },
    {
     "date": "2026-10-11",
     "opp": "Pakistan",
     "res": "L",
-    "result": "Pakistan won by 82 runs"
+    "result": "Pakistan won by 82 runs",
+    "supplement": false
    },
    {
     "date": "2026-10-09",
     "opp": "Pakistan",
     "res": "L",
-    "result": "Pakistan won by 4 wickets"
+    "result": "Pakistan won by 4 wickets",
+    "supplement": false
    },
    {
     "date": "2026-10-03",
     "opp": "Bangladesh",
     "res": "W",
-    "result": "Sri Lanka won by 63 runs"
+    "result": "Sri Lanka won by 63 runs",
+    "supplement": false
    },
    {
     "date": "2026-10-01",
     "opp": "India",
     "res": "L",
-    "result": "India won by 124 runs"
+    "result": "India won by 124 runs",
+    "supplement": false
    }
   ]
  },
@@ -371,6 +410,7 @@
     "official": {
      "format": "T20I",
      "as_of": "2026-11-11",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Arshdeep_Singh",
      "matches": 104,
      "runs": 120,
@@ -399,6 +439,7 @@
     "official": {
      "format": "T20I",
      "as_of": "2026-02-26",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Axar_Patel",
      "matches": 112,
      "runs": 824,
@@ -427,6 +468,7 @@
     "official": {
      "format": "T20I",
      "as_of": "2026-10-27",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Abhishek_Sharma",
      "matches": 72,
      "runs": 2268,
@@ -455,6 +497,7 @@
     "official": {
      "format": "T20I",
      "as_of": "2025-11-15",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Bhuvneshwar_Kumar",
      "matches": 91,
      "runs": 73,
@@ -483,6 +526,7 @@
     "official": {
      "format": "T20I",
      "as_of": "2026-11-02",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Tilak_Varma",
      "matches": 75,
      "runs": 1940,
@@ -511,6 +555,7 @@
     "official": {
      "format": "T20I",
      "as_of": "2026-11-01",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Ishan_Kishan",
      "matches": 69,
      "runs": 2016,
@@ -539,6 +584,7 @@
     "official": {
      "format": "T20I",
      "as_of": "2026-11-02",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Varun_Chakravarthy",
      "matches": 50,
      "runs": 8,
@@ -567,6 +613,7 @@
     "official": {
      "format": "T20I",
      "as_of": "2026-11-01",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Shreyas_Iyer",
      "matches": 77,
      "runs": 1820,
@@ -595,6 +642,7 @@
     "official": {
      "format": "T20I",
      "as_of": "2026-11-02",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Sanju_Samson",
      "matches": 82,
      "runs": 1842,
@@ -623,6 +671,7 @@
     "official": {
      "format": "T20I",
      "as_of": "2026-08-21",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Mayank_Yadav",
      "matches": 12,
      "runs": 4,
@@ -651,6 +700,7 @@
     "official": {
      "format": "T20I",
      "as_of": "2026-11-01",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Nitish_Kumar_Reddy",
      "matches": 14,
      "runs": 224,
@@ -679,6 +729,7 @@
     "official": {
      "format": "T20I",
      "as_of": "2026-10-24",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Prince_Yadav",
      "matches": 9,
      "runs": 26,
@@ -707,6 +758,7 @@
     "official": {
      "format": "T20I",
      "as_of": "2026-10-23",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Naman_Dhir",
      "matches": 14,
      "runs": 272,
@@ -737,6 +789,7 @@
     "official": {
      "format": "T20I",
      "as_of": "2025-09-28",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Dasun_Shanaka",
      "matches": 157,
      "runs": 2364,
@@ -764,13 +817,14 @@
     "player": "Kusal Mendis",
     "official": {
      "format": "T20I",
-     "as_of": "2025-09-28",
+     "as_of": "2026-11-20",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Kusal_Mendis",
      "matches": 112,
      "runs": 2791,
      "wickets": null,
-     "added_matches": 22,
-     "added_runs": 593,
+     "added_matches": 0,
+     "added_runs": 0,
      "added_wickets": 0
     },
     "data_since": "2016",
@@ -793,6 +847,7 @@
     "official": {
      "format": "T20I",
      "as_of": "2026-06-06",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Maheesh_Theekshana",
      "matches": 89,
      "runs": 149,
@@ -821,6 +876,7 @@
     "official": {
      "format": "T20I",
      "as_of": "2026-08-27",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Kamindu_Mendis",
      "matches": 52,
      "runs": 901,
@@ -849,6 +905,7 @@
     "official": {
      "format": "T20I",
      "as_of": "2025-09-28",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Nuwan_Thushara",
      "matches": 35,
      "runs": 12,
@@ -877,6 +934,7 @@
     "official": {
      "format": "T20I",
      "as_of": "2026-07-17",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Binura_Fernando",
      "matches": 28,
      "runs": 43,
@@ -905,6 +963,7 @@
     "official": {
      "format": "T20I",
      "as_of": "2026-02-08",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Eshan_Malinga",
      "matches": 17,
      "runs": 19,
@@ -933,6 +992,7 @@
     "official": {
      "format": "T20I",
      "as_of": "2024-08-14",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Lahiru_Udara",
      "matches": 7,
      "runs": 133,
@@ -961,6 +1021,7 @@
     "official": {
      "format": "T20I",
      "as_of": "2025-03-18",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Sahan_Arachchige",
      "matches": 5,
      "runs": 65,
@@ -989,6 +1050,7 @@
     "official": {
      "format": "T20I",
      "as_of": "2025-12-25",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Vijayakanth_Viyaskanth",
      "matches": 5,
      "runs": 19,
@@ -1017,6 +1079,7 @@
     "official": {
      "format": "T20I",
      "as_of": "2024-10-17",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Chamindu_Wickramasinghe",
      "matches": 4,
      "runs": 43,

@@ -45,7 +45,7 @@ export default function Results() {
               <span className="col-span-4 sm:col-span-2 num text-[14px]">{fmtDate(m.date)}</span>
               <span className="col-span-8 sm:col-span-2 display text-[11px] text-steel">{m.compLabel}</span>
               <span className="col-span-12 sm:col-span-4 display text-[13px] group-hover:text-live">{m.teams.join(" v ")}</span>
-              <span className="col-span-12 sm:col-span-4 text-[14px]">{m.result}</span>
+              <span className="col-span-12 sm:col-span-4 text-[14px]">{m.result}{m.basic ? <span className="block text-[12px] text-steel">Scorecard summary; ball-by-ball data pending</span> : null}</span>
             </Link>
           </li>))}
       </ul>

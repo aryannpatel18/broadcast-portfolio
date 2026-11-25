@@ -1,0 +1,179 @@
+{{Short description|International cricket tour}}
+{{Use dmy dates|date=September 2026}}
+{{Infobox cricket tour
+| series_name              = West Indian cricket team in Bangladesh in 2026–27
+| team1_image              = Flag of Bangladesh.svg
+| team1_name               = Bangladesh
+| team2_image              = WestIndiesCricketFlagPre1999.svg
+| team2_name               = West Indies
+| from_date                = 22 October
+| to_date                  = 9 November 2026
+| team1_captain            = [[Najmul Hossain Shanto]]
+| team2_captain            = [[Roston Chase]]
+| no_of_tests              = 2
+| team1_tests_won          = 0
+| team2_tests_won          = 1
+| team1_tests_most_runs    = [[Tawhid Hridoy]] (366)
+| team2_tests_most_runs    = [[Kavem Hodge]] (181)
+| team1_tests_most_wickets = [[Hasan Mahmud (cricketer)|Hasan Mahmud]] (8)
+| team2_tests_most_wickets = [[Jomel Warrican]] (16)
+| player_of_test_series    = [[Jomel Warrican]] (WI)
+}}
+
+The [[West Indies national cricket team|West Indies cricket team]] toured Bangladesh in October and November 2026 to play two [[Test cricket|Test matches]] against the [[Bangladesh national cricket team|Bangladesh cricket team]].<ref>{{Cite web |url=https://www.daily-sun.com/sports/902891/ |title=West Indies to play two Tests in Bangladesh |work=[[Daily Sun (Bangladesh)|Daily Sun]] |date=11 October 2026 |access-date=15 October 2026}}</ref><ref>{{Cite web |url=https://www.bbc.com/sport/cricket/articles/cx2znk189nqo |title=West Indies in Bangladesh 2026 |work=[[BBC Sport]] |date=10 September 2026 |access-date=14 September 2026}}</ref><ref>{{cite web |title=Men's Future Tours Program |url=https://resources.pulse.icc-cricket.com/ICC/document/2022/08/17/9ecd5af8-4657-475f-ae1e-733b04f69750/Men-s-FTP-upto-2027.pdf |access-date=18 August 2022 |work=International Cricket Council |archive-date=26 December 2022 |archive-url=https://web.archive.org/web/20221226133751/https://resources.pulse.icc-cricket.com/ICC/document/2022/08/17/9ecd5af8-4657-475f-ae1e-733b04f69750/Men-s-FTP-upto-2027.pdf |url-status=dead}}</ref> The series formed part of the [[2025–2027 World Test Championship]] cycle.<ref>{{cite web |title=Men's Future Tours Program |url=https://resources.pulse.icc-cricket.com/ICC/document/2022/08/17/9ecd5af8-4657-475f-ae1e-733b04f69750/Men-s-FTP-upto-2027.pdf |access-date=2 April 2025 |work=[[International Cricket Council]]}}</ref> In August 2026, the [[Bangladesh Cricket Board]] (BCB) announced the fixtures for the tour.<ref>{{Cite web |url=https://www.icc-cricket.com/news/bangladesh-reveal-schedule-for-crucial-west-indies-wtc-series |title=Bangladesh reveal schedule for crucial West Indies WTC series |work=[[International Cricket Council]] |date=8 September 2026 |access-date=17 September 2026}}</ref><ref>{{Cite web |last=Koushik R |first=Ajay |date=8 September 2026 |url=https://www.crictracker.com/cricket-news/bangladesh-announce-two-match-home-test-series-against-west-indies-5208/ |title=Bangladesh announce two-match home Test series against West Indies |work=CricTracker |access-date=16 September 2026}}</ref>
+
+==Squads==
+{| class="wikitable" style="text-align:center;white-space:nowrap;margin:auto"
+|- 
+!{{cr|BAN}}<ref>{{cite web |title=Star pacer returns as Bangladesh name squad for West Indies |url=https://www.icc-cricket.com/news/star-pacer-returns-as-bangladesh-name-squad-for-west-indies |work=[[International Cricket Council]] |date=23 October 2026 |access-date=23 October 2026}}</ref>
+!{{cr|WIN}}<ref>{{cite web |url=https://www.windiescricket.com/news/wickham-earns-maiden-test-call-up-as-west-indies-name-squad-to-finish-world-test-championship-cycle-in-bangladesh/ |title=Wickham earns maiden Test call-up as West Indies name squad to finish World Test Championship cycle in Bangladesh |work=[[Cricket West Indies]] |date=13 October 2026 |access-date=14 October 2026}}</ref>
+|- style="vertical-align:top"
+|
+* [[Najmul Hossain Shanto]] ([[Captain (cricket)|c]])
+* [[Taskin Ahmed]]
+* [[Jaker Ali]] ([[Wicket-keeper|wk]])
+* [[Litton Das]] ([[Wicket-keeper|wk]])
+* [[Mominul Haque]]
+* [[Amite Hasan]] ([[Wicket-keeper|wk]])
+* [[Nayeem Hasan]]
+* [[Tanzid Hasan]]
+* [[Ebadot Hossain]]
+* [[Tawhid Hridoy]]
+* [[Shadman Islam]]
+* [[Shoriful Islam]]
+* [[Taijul Islam]]
+* [[Hasan Mahmud (cricketer)|Hasan Mahmud]]
+* [[Mehidy Hasan Miraz]]
+* [[Mushfiqur Rahim]]
+|
+* [[Roston Chase]] ([[Captain (cricket)|c]])
+* [[Jomel Warrican]] ([[Captain (cricket)#Vice-captain|vc]])
+* [[Joshua Bishop]]
+* [[John Campbell (cricketer)|John Campbell]]
+* [[Tagenarine Chanderpaul]]
+* [[Joshua Da Silva]] ([[Wicket-keeper|wk]])
+* [[Justin Greaves]]
+* [[Kavem Hodge]]
+* [[Amir Jangoo]]
+* [[Shamar Joseph]]
+* [[Brandon King (cricketer)|Brandon King]]
+* [[Keemo Paul]]
+* [[Kemar Roach]]
+* [[Jayden Seales]]
+* [[Kevin Wickham (cricketer)|Kevin Wickham]]
+|}
+
+On 31 October, [[Mominul Haque]] was ruled out of 2nd Test due to head injury and was replaced by [[Amite Hasan]].<ref>{{cite web |access-date=31 October 2026 |title=Bangladesh bring in Amite Hasan for Mominul Haque for Sylhet Test |url=https://www.cricinfo.com/story/ban-vs-wi-bangladesh-bring-in-amite-hasan-for-mominul-haque-for-sylhet-test-1560887 |work=[[Cricinfo]]}}</ref>
+
+==Tour match==
+
+{{Two-innings cricket match
+| date = 22–23 October 2026
+| team1 = [[Bangladesh Cricket Board XI|BCB XI]] {{flagdeco|BAN}}
+| team2 = {{cr|WIN}}
+
+| score-team1-inns1 = 371/7[[Declaration and forfeiture|d]] (90 overs)
+| runs-team1-inns1 = Kalam Siddiki 135 (184)
+| wickets-team1-inns1 = [[Kavem Hodge]] 2/34 (6 overs)
+
+| score-team2-inns1 = 336/6 (80 overs)
+| runs-team2-inns1 = [[Kevin Wickham (cricketer)|Kevin Wickham]] 67[[not out|*]] (107)
+| wickets-team2-inns1 = Md Hossain 4/55 (12.2 overs)
+
+| result = Match drawn
+| report = [https://www.cricinfo.com/ci/engine/match/1553294.html Scorecard]
+| venue = [[Bashundhara Kings Arena|Bashundhara Sports City Cricket Ground]], [[Dhaka]]
+| umpires = [[Sajidul Islam]] (Ban) and [[Morshed Ali Khan]] (Ban)
+| toss = West Indies won the toss and elected to field.
+}}
+
+==Test series==
+===1st Test===
+{{Two-innings cricket match
+| date = 28–31 October 2026<ref name="Day" group="n">While five days of play were scheduled for this Test, the test reached a result in four days.</ref>
+| team1 = {{cr-rt|BAN}}
+| team2 = {{cr|WIN}}
+
+| score-team1-inns1 = 272 (97.4 overs)
+| runs-team1-inns1 = [[Shadman Islam]] 105 (234)
+| wickets-team1-inns1 = [[Jomel Warrican]] 5/53 (23.4 overs)
+
+| score-team2-inns1 = 245 (82.5 overs)
+| runs-team2-inns1 = [[Tagenarine Chanderpaul]] 56 (184)
+| wickets-team2-inns1 = [[Nayeem Hasan]] 4/33 (10.5 overs)
+
+| score-team1-inns2 = 142 (38.4 overs)
+| runs-team1-inns2 = [[Nayeem Hasan]] 52 (91)
+| wickets-team1-inns2 = [[Roston Chase]] 5/36 (15.4 overs)
+
+| score-team2-inns2 = 170/2 (35.1 overs)
+| runs-team2-inns2 = [[Brandon King (cricketer)|Brandon King]] 81[[not out|*]] (115)
+| wickets-team2-inns2 = [[Hasan Mahmud (cricketer)|Hasan Mahmud]] 1/14 (3 overs)
+
+| result = West Indies won by 8 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1553295.html Scorecard]
+| venue = [[Sher-e-Bangla National Cricket Stadium]], [[Dhaka]]
+| umpires = [[Nitin Menon]] (Ind) and [[Sam Nogajski]] (Aus)
+| motm = [[Jomel Warrican]] (WI)
+| toss = Bangladesh won the toss and elected to bat.
+| rain =
+| notes = [[Joshua Bishop]] (WI) made his Test debut.
+| WTC Points = West Indies 12, Bangladesh 0
+}}
+
+===2nd Test===
+{{Two-innings cricket match
+| date = 5–9 November 2026
+| team1 = {{cr-rt|WIN}}
+| team2 = {{cr|BAN}}
+
+| score-team1-inns1 = 356 (106.4 overs)
+| runs-team1-inns1 = [[Amir Jangoo]] 133 (212)
+| wickets-team1-inns1 = [[Hasan Mahmud (cricketer)|Hasan Mahmud]] 6/90 (24 overs)
+
+| score-team2-inns1 = 386 (111.5 overs)
+| runs-team2-inns1 = [[Tawhid Hridoy]] 242[[not out|*]] (359)
+| wickets-team2-inns1 = [[Jomel Warrican]] 4/104 (41 overs)
+
+| score-team1-inns2 = 398/6[[Declaration and forfeiture|d]] (93 overs)
+| runs-team1-inns2 = [[Kavem Hodge]] 142 (194)
+| wickets-team1-inns2 = [[Nayeem Hasan]] 2/72 (15 overs)
+
+| score-team2-inns2 = 184/4 (59 overs)
+| runs-team2-inns2 = [[Tawhid Hridoy]] 82 (140)
+| wickets-team2-inns2 = [[Jomel Warrican]] 3/44 (18 overs)
+
+| result = Match drawn
+| report = [https://www.cricinfo.com/ci/engine/match/1553296.html Scorecard]
+| venue = [[Sylhet International Cricket Stadium]], [[Sylhet]]
+| umpires = [[Nitin Menon]] (Ind) and [[Asif Yaqoob]] (Pak)
+| motm = [[Tawhid Hridoy]] (Ban)
+| toss = West Indies won the toss and elected to bat.
+| rain =
+| notes = [[Kevin Wickham (cricketer)|Kevin Wickham]] (WI) made his Test debut..
+* [[Tawhid Hridoy]] (Ban) scored his maiden [[century (cricket)|century]] and double century in Tests.<ref>{{cite news |title=Hridoy remains unbeaten on 242 as Tigers take the lead |access-date=7 November 2026 |work=[[The Daily Star (Bangladesh)|The Daily Star]] |url=https://www.thedailystar.net/sports/cricket/news/hridoy-reaches-200-join-mushfiqur-tamim-shakib-4317516}}</ref> He also recorded the [[List of Bangladesh Test cricket records#Highest individual score|highest individual score in Tests for Bangladesh]], breaking [[Mushfiqur Rahim]]'s record of 219.<ref>{{cite web |access-date=7 November 2026 |title=Towhid Hridoy hits the high notes in record-breaking 242* for Bangladesh |url=https://www.cricinfo.com/story/towhid-hridoy-smashes-test-records-with-242-for-bangladesh-against-west-indies-1561794 |work=Cricinfo}}</ref> He has also hit 11 sixes in the innings and scored 158 runs from boundaries, the most by any Bangaladeshi batter in a test match.<ref>{{cite news |title=Tawhid Hridoy 242 Not Out Against West Indies {{!}} 242 not out: The records Tawhid Hridoy set in Sylhet {{!}} The Daily Star |url=https://www.thedailystar.net/sports/cricket/news/242-not-out-the-records-tawhid-hridoy-set-sylhet-4317631 |access-date=9 November 2026 |work=www.thedailystar.net |date=9 November 2026 |language=en}}</ref> He also became the first Bangladeshi batter to score 300+ runs in a match.<ref>{{cite news |last1=Isam |first1=Mohammad |title=Hridoy ensures draw in Sylhet; WI beat Bangladesh 1-0 in series |url=https://www.cricinfo.com/series/west-indies-in-bangladesh-2026-27-1553291/bangladesh-vs-west-indies-2nd-test-1553296/match-report-5 |access-date=9 November 2026 |work=Cricinfo |language=en}}</ref>
+* [[Kavem Hodge]] (WI) scored his 1,000th run in Tests.<ref>{{cite web |date=8 November 2026 |title=Advantage West Indies after Hodge ton |url=https://www.cricbuzz.com/cricket-news/140831/advantage-west-indies-after-kavem-hodge-ton-in-sylhet-vs-bangladesh |work=[[Cricbuzz]]}}</ref>
+* [[Mushfiqur Rahim]] scored his 7,000th run in Tests, thus becoming the first Bangladeshi batter to achieve this record.<ref>{{cite web |access-date=9 November 2026 |title=Mushfiqur becomes first Bangladesh batter to score 7000 runs in Tests |url=https://www.cricinfo.com/story/ban-vs-wi-2nd-test-mushfiqur-rahim-becomes-first-bangladesh-batter-to-score-7000-runs-in-tests-1561964 |work=Cricinfo}}</ref>
+* [[Jomel Warrican]] (WI) took his 100th wicket in Tests.<ref>{{cite web |access-date=9 November 2026 |title=West Indies clinch WTC27 series after stalemate in Sylhet |url=https://www.icc-cricket.com/tournaments/world-test-championship/news/west-indies-clinch-wtc27-series-after-stalemate-in-sylhet |work=[[International Cricket Council]]}}</ref>
+| WTC Points = Bangladesh 4, West Indies 4
+}}
+
+==Notes==
+{{reflist|group=n}}
+
+==References==
+{{Reflist}}
+
+==External links==
+* [https://www.cricinfo.com/series/_/id/24756/24756 Series home] at [[Cricinfo]]
+
+{{International cricket tours of Bangladesh}}
+{{International cricket in 2026–27}}
+{{International cricket in 2026}}
+{{2025–2027 ICC World Test Championship}}
+
+{{DEFAULTSORT:West Indian cricket team in Bangladesh in 2026-27}}
+[[Category:2026 in Bangladeshi cricket]]
+[[Category:2026 in West Indian cricket]]
+[[Category:International cricket competitions in 2026–27]]
+[[Category:West Indian cricket tours of Bangladesh]]

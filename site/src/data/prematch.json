@@ -10,14 +10,15 @@
     "match": "1st ODI",
     "series": "Sri Lanka tour of India",
     "venue": "ACA-VDCA Stadium, Visakhapatnam",
-    "venueFull": "ACA-VDCA Stadium, Visakhapatnam",
+    "venueFull": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium",
     "badge": "auto-checked",
+    "competition": "odi_m",
     "fact": {
-     "text": "Virat Kohli averages 108.67 at ACA-VDCA Stadium, Visakhapatnam (8 innings), against 58.54 in all ODIs in the data since 2008 (302 innings).",
-     "coverage": "gap",
-     "note": "India v Afghanistan 13 Jun 2026 (Afghanistan match: withheld by Cricsheet); India v Afghanistan 17 Jun 2026 (Afghanistan match: withheld by Cricsheet); India v Afghanistan 20 Jun 2026 (Afghanistan match: withheld by Cricsheet)",
-     "sample": "8 innings here",
-     "toVerify": false
+     "text": "Dunith Wellalage needs 1 wicket for 50 ODI wickets.",
+     "coverage": "unchecked",
+     "note": "no official match list checked for this team",
+     "sample": "49 now: official total to 2025-09-28 (https://en.wikipedia.org/wiki/Dunith_Wellalage) + 10 later matches in the data",
+     "toVerify": true
     }
    }
   },
@@ -31,8 +32,9 @@
     "match": "Match 1",
     "series": "BBL|16",
     "venue": "Chepauk, Chennai",
-    "venueFull": "Chepauk, Chennai",
+    "venueFull": "MA Chidambaram Stadium",
     "badge": "auto-checked",
+    "competition": "bbl",
     "fact": {
      "text": "Perth Scorchers have won their last 5 matches in the BBL (data since 2011).",
      "coverage": "unchecked",
@@ -54,6 +56,7 @@
     "venue": "Kotambi Stadium, Vadodara",
     "venueFull": "Kotambi Stadium, Vadodara",
     "badge": "auto-checked",
+    "competition": "wpl",
     "fact": {
      "text": "Shabnim Ismail has bowled 219 balls in a row without conceding a six in the WPL (data since 2023).",
      "coverage": "unchecked",
@@ -67,21 +70,16 @@
    "key": "australia-men",
    "label": "Australia men",
    "pack": {
-    "slug": "2026-11-24-australia-v-england-2nd-t20i",
-    "date": "2026-11-24",
+    "slug": "2026-11-27-australia-v-england-3rd-t20i",
+    "date": "2026-11-27",
     "teams": "Australia v England",
-    "match": "2nd T20I",
+    "match": "3rd T20I",
     "series": "England tour of Australia",
-    "venue": "Carrara Oval, Gold Coast",
-    "venueFull": "Carrara Oval, Gold Coast",
+    "venue": "The Gabba, Brisbane",
+    "venueFull": "Brisbane Cricket Ground",
     "badge": "auto-checked",
-    "fact": {
-     "text": "Matt Renshaw has faced 64 balls of spin in a row without being out to it, scoring 101 in T20Is (data since 2005).",
-     "coverage": "clear",
-     "note": "no missing matches in this period",
-     "sample": "103 balls v spin (known types only)",
-     "toVerify": true
-    }
+    "competition": "t20i_m",
+    "fact": null
    }
   }
  ],
@@ -104,7 +102,7 @@
    "id": "form",
    "title": "Form",
    "what": "Each side's last five in this format, newest first.",
-   "example": "Last 5 Tests, newest first: India D W L L W; Australia L L W W L.",
+   "example": "Last 5 Tests, newest first: India D D W L L; Australia L L W W L.",
    "note": "W won, L lost, D drawn."
   },
   {

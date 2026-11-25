@@ -1,0 +1,222 @@
+{{short description|24th tri-nation series round in 2024-26 WCL2}}
+{{Use dmy dates|date=June 2026}}
+{{Infobox cricket series
+| series = 2026 United Arab Emirates Tri-Nation Series
+| image = ICC Men's CWC League 2 logo (Round-24).svg
+| image_size = 250px
+| caption = '''Round 24'''
+| partof = [[2024–2026 Cricket World Cup League 2]]
+| date = 25 October – 4 November 2026
+| place = United Arab Emirates
+| team1 = {{cr|NED}}
+| team2 = {{cr|OMA}}
+| team3 = {{cr|UAE}}
+| captain1 = [[Bas de Leede]]
+| captain2 = [[Vinayak Shukla]]
+| captain3 = [[Rahul Chopra]]
+| runs1 = [[Max O'Dowd]] (301)
+| runs2 = [[Jatinder Singh]] (188)
+| runs3 = [[Akshdeep Nath]] (197)
+| wickets1 = [[Aryan Dutt]] (6)
+| wickets2 = [[Samay Shrivastava]] (6)
+| wickets3 = [[Awais Ali Shah]] (7)
+| previous = [[2026 Oman Tri-Nation Series|Oman 2026]]
+}}
+
+The '''2026 United Arab Emirates Tri-Nation Series''' was the 24th and the final round of the [[2024–2026 Cricket World Cup League 2]] [[cricket]] tournament that taking place in United Arab Emirates from October to November 2026. It was a tri-nation series contested by the men's national teams of [[Netherlands national cricket team|Netherlands]], [[Oman national cricket team|Oman]] and the [[United Arab Emirates national cricket team|United Arab Emirates]].<ref>{{cite web |date=8 October 2026 |url=https://czarsportzauto.com/uae-netherlands-oman-odi-tri-series-2026/ |title=Emirates Cricket to host Oman and Netherlands for ODI Tri-series in October/November 2026 |work=Czarsports |access-date=8 October 2026}}</ref> All the matches were played with [[One Day International]] (ODI) status.<ref> {{cite web |url=https://www.icc-cricket.com/news/eight-team-cwc-league-2-begins-in-nepal-on-the-road-to-2027 |title=Eight-team CWC League 2 begins in Nepal on the road to 2027 |work=[[International Cricket Council]] |access-date=25 April 2026}}</ref>
+
+==Squads==
+{| class="wikitable" style="text-align:left;white-space:nowrap; margin:auto" 
+|- 
+!{{cr|NED}}<ref>{{Cite web|title=Netherlands name squad for ICC CWC League 2 games |url=https://www.icc-cricket.com/news/netherlands-name-squad-for-icc-cwc-league-2-games |access-date=15 October 2026 |work=[[International Cricket Council]]}}</ref>
+!{{cr|OMA}}<ref>{{cite web |date=25 October 2026 |title=Here's the Squad for our tri-series vs UAE and Canada Netherlands for our final leg of the ICC Men's CWC League 2 2024-26! |url=https://www.instagram.com/p/De7DcPWAUXK/ |work=[[Oman Cricket]] |access-date=25 October 2026 |via=[[Instagram]]}}</ref>
+!{{cr|UAE}}<ref>{{Cite web|title=ICC CWC League 2 Tri-Series, Dubai 2026 - UAE to host Netherlands and Oman |url=https://www.emiratescricket.com/news-detail/rgP8V4y1aK6zeQGw5Wvz |access-date=23 October 2026 |work=[[Emirates Cricket Board]]}}</ref>
+|-
+|valign="top"|
+* [[Bas de Leede]] ([[Captain (cricket)|c]])
+* [[Colin Ackermann]]
+* [[Shariz Ahmad]]
+* [[Noah Croes]] ([[Wicket-keeper|wk]])
+* [[Cedric de Lange]]
+* [[Daniel Doram]]
+* [[Aryan Dutt]]
+* [[Scott Edwards (cricketer)|Scott Edwards]] ([[Wicket-keeper|wk]])
+* [[Fred Klaassen]]
+* [[Kyle Klein]]
+* [[Michael Levitt (cricketer)|Michael Levitt]]
+* [[Zach Lion-Cachet]]
+* [[Max O'Dowd]]
+* [[Timm van der Gugten]]
+* [[Paul van Meekeren]]
+|valign="top"|
+* [[Vinayak Shukla]] ([[captain (cricket)|c]], [[Wicket-keeper|wk]])
+* [[Shakeel Ahmed (Omani cricketer)|Shakeel Ahmed]]
+* Mujibur Ali
+* Aryan Bisht
+* [[Shah Faisal (Omani cricketer)|Shah Faisal]]
+* Muhammed Imran
+* Zikria Islam
+* [[Hammad Mirza]]
+* Saishiv Narayan
+* [[Jay Odedra]]
+* [[Hassnain Shah]]
+* Jeet Shah
+* [[Samay Shrivastava]]
+* [[Jatinder Singh]]
+* Hasnain Ul Wahab
+|valign="top"|
+* [[Rahul Chopra]] ([[Captain (cricket)|c]])
+* [[Muhammad Arfan (cricketer)|Muhammad Arfan]]
+* [[Basil Hameed]]
+* [[Aayan Afzal Khan]]
+* [[Sohaib Khan]]
+* [[Akshdeep Nath]]
+* [[Muhammad Rohid Khan|Muhammad Rohid]]
+* [[Awais Ali Shah]]
+* Muhammad Shahdad
+* [[Aryansh Sharma]] ([[Wicket-keeper|wk]])
+* [[Junaid Siddique (United Arab Emirates cricketer)|Junaid Siddique]]
+* [[Tanish Suri]] ([[Wicket-keeper|wk]])
+* [[Khuzaima Tanveer]]
+* [[Adeeb Usmani]] ([[Wicket-keeper|wk]])
+* [[Muhammad Waseem (cricketer)|Muhammad Waseem]]
+|}
+
+==Fixtures==
+===1st ODI===
+{{Single-innings cricket match
+| date = 25 October 2026
+| time = 09:30
+| team1 = {{cr-rt|UAE}}
+| team2 = {{cr|NED}}
+| score1 = 244/8 (50 overs)
+| runs1 = [[Rahul Chopra]] 82[[not out|*]] (102)
+| wickets1 = [[Timm van der Gugten]] 5/39 (10 overs)
+| score2 = 245/7 (43.5 overs)
+| runs2 = [[Max O'Dowd]] 103 (79)
+| wickets2 = [[Khuzaima Tanveer]] 4/43 (9.5 overs)
+| result = Netherlands won by 3 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1559563.html Scorecard]
+| venue = [[ICC Academy Ground]], [[Dubai]]
+| umpires = [[Akbar Ali (umpire)|Akbar Ali]] (UAE) and [[Virender Sharma]] (Ind)
+| motm = [[Max O'Dowd]] (Ned)
+| toss = United Arab Emirates won the toss and elected to bat.
+}}
+
+===2nd ODI===
+{{Single-innings cricket match
+| date = 27 October 2026
+| time = 09:30
+| team1 = {{cr-rt|NED}}
+| team2 = {{cr|OMA}}
+| score1 = 371/5 (50 overs)
+| runs1 = [[Bas de Leede]] 145[[not out|*]] (110)
+| wickets1 = Aryan Bisht 2/32 (7 overs)
+| score2 = 265 (49.3 overs)
+| runs2 = Zikria Islam 77 (46)
+| wickets2 = [[Zach Lion-Cachet]] 3/43 (8.3 overs)
+| result =  Netherlands won by 106 runs
+| report = [https://www.cricinfo.com/ci/engine/match/1559564.html Scorecard]
+| venue = [[ICC Academy Ground]], [[Dubai]]
+| umpires = Aasif Iqbal (UAE) and [[Shiju Sam]] (UAE)
+| motm = [[Bas de Leede]] (Ned)
+| toss = Oman won the toss and elected to field.
+| notes = Cedric de Lange (Ned) scored his first [[Century (cricket)|century]] in ODIs.{{cn|date=October 2026}}
+}}
+
+===3rd ODI===
+{{Single-innings cricket match
+| date = 29 October 2026
+| time = 09:30
+| team1 = {{cr-rt|OMA}}
+| team2 = {{cr|UAE}}
+| score1 = 196 (45.1 overs)
+| runs1 = [[Jatinder Singh]] 88 (107)
+| wickets1 = [[Awais Ali Shah]] 5/33 (10 overs)
+| score2 = 199/6 (47.3 overs)
+| runs2 = [[Aryansh Sharma]] 49 (61)
+| wickets2 = [[Samay Shrivastava]] 3/27 (10 overs)
+| result = United Arab Emirates won by 4 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1559565.html Scorecard]
+| venue = [[ICC Academy Ground]], [[Dubai]]
+| umpires = [[Akbar Ali (umpire)|Akbar Ali]] (UAE) and [[Virender Sharma]] (Ind)
+| motm = [[Awais Ali Shah]] (UAE)
+| toss = United Arab Emirates won the toss and elected to field.
+}}
+
+===4th ODI===
+{{Single-innings cricket match
+| date = 31 October 2026
+| time = 09:30
+| team1 = {{cr-rt|NED}}
+| team2 = {{cr|UAE}}
+| score1 = 263/4 (50 overs)
+| runs1 = [[Max O'Dowd]] 106 (119)
+| wickets1 = [[Aayan Afzal Khan]] 3/48 (10 overs)
+| score2 = 266/5 (49 overs)
+| runs2 = [[Akshdeep Nath]] 99 (88)
+| wickets2 = [[Bas de Leede]] 2/44 (9 overs)
+| result = United Arab Emirates won by 5 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1559566.html Scorecard]
+| venue = [[ICC Academy Ground]], [[Dubai]]
+| umpires = [[Shiju Sam]] (UAE) and [[Virender Sharma]] (Ind) 
+| motm = [[Akshdeep Nath]] (UAE)
+| toss = Netherlands won the toss and elected to bat.
+}}
+
+===5th ODI===
+{{Single-innings cricket match
+| date = 2 November 2026
+| time = 09:30
+| team1 = {{cr-rt|OMA}}
+| team2 = {{cr|NED}}
+| score1 = 182 (49.2 overs)
+| runs1 = Mujibur Ali 44 (78)
+| wickets1 = [[Colin Ackermann]] 4/23 (10 overs)
+| score2 = 183/3 (36 overs)
+| runs2 = [[Cedric de Lange]] 79 (107)
+| wickets2 = [[Nadeem Khan (Omani cricketer)|Nadeem Khan]] 1/38 (9 overs)
+| result = Netherlands won by 7 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1559567.html Scorecard]
+| venue = [[ICC Academy Ground]], [[Dubai]]
+| umpires = [[Akbar Ali (umpire)|Akbar Ali]] (UAE) and Aasif Iqbal (UAE)
+| motm = [[Colin Ackermann]] (Ned)
+| toss = Netherlands won the toss and elected to field.
+}}
+
+===6th ODI===
+{{Single-innings cricket match
+| date = 4 November 2026
+| time = 09:30
+| team1 = {{cr-rt|UAE}}
+| team2 = {{cr|OMA}}
+| score1 = 226/8 (50 overs)
+| runs1 = [[Adeeb Usmani]] 47 (53)
+| wickets1 = [[Shakeel Ahmed (Omani cricketer)|Shakeel Ahmed]] 3/42 (10 overs)
+| score2 = 184/9 (50 overs)
+| runs2 = Mujibur Ali 65 (84)
+| wickets2 = [[Muhammad Rohid Khan|Muhammad Rohid]] 2/21 (7 overs)<br/>[[Khuzaima Tanveer]] 2/21 (7 overs)
+| result = United Arab Emitates won by 42 runs
+| report = [https://www.cricinfo.com/ci/engine/match/1559568.html Scorecard]
+| venue = [[ICC Academy Ground]], [[Dubai]]
+| umpires = [[Akbar Ali (umpire)|Akbar Ali]] (UAE) and [[Virender Sharma]] (Ind)
+| motm = [[Basil Hameed]] (UAE)
+| toss = Oman won the toss and elected to field.
+}}
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://www.cricinfo.com/series/icc-men-s-cricket-world-cup-league-2-2023-24-2027-1420525 CWCL2 home at Cricinfo]
+
+{{2027 Cricket World Cup}}
+{{Cricket World Cup}}
+{{International cricket in 2026-27}}
+
+[[Category:2026 in Emirati cricket]]
+[[Category:2026 in Dutch cricket]]
+[[Category:2026 in Omani cricket]]
+[[Category:2024–2026 ICC Cricket World Cup League 2|22]]
+[[Category:International cricket competitions in 2026]]
+[[Category:International cricket competitions in the United Arab Emirates]]

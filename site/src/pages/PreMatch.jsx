@@ -5,6 +5,7 @@ import { Link } from "react-router-dom";
 import d from "../data/prematch.json";
 import meta from "../data/meta.json";
 import { fixtureState, fmtDate } from "../lib/format.js";
+import DataGap from "../components/DataGap.jsx";
 import { Fact, InfoButton, InfoPanel, Legend, Note, useInfo } from "../components/Dot.jsx";
 
 function H2({ id, kicker, title, children }) {
@@ -50,6 +51,7 @@ export default function PreMatch() {
               <div className="display text-[12px] text-live">{n.label} · <span className="num">{fmtDate(p.date)}</span></div>
               <Link to={`/matches/upcoming/${p.slug}`} className="display text-2xl leading-tight mt-1 block hover:text-live">{p.teams}</Link>
               <div className="text-[14px] text-steel">{p.match} · {p.venue}{p.venueFull && p.venueFull !== p.venue ? <Note label="Full ground name">{p.venueFull}</Note> : null}</div>
+              <DataGap teams={p.teams.split(" v ")} comp={p.competition} className="mt-2" />
               {p.fact ? <Fact f={p.fact} className="mt-3 max-w-[65ch]" textClass="text-[16px]"
                 extra={p.fact.coverage !== "clear" ? "No fact in this pack is checked yet, so this is its top fact" : null} />
                 : <p className="text-[15px] text-steel mt-3">No facts passed the checks for this fixture.</p>}

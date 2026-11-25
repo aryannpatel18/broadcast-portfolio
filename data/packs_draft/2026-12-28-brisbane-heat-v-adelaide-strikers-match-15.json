@@ -32,12 +32,31 @@
    "n": 13
   }
  },
+ "dataGap": {
+  "Brisbane Heat": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 0,
+   "by": {}
+  },
+  "Adelaide Strikers": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 0,
+   "by": {}
+  }
+ },
  "h2h": {
   "matches": 22,
   "wins": {
    "Brisbane Heat": 12,
    "Adelaide Strikers": 10
   },
+  "supplement": 0,
   "other": 0,
   "since": "2012-12-13",
   "last5": [
@@ -45,31 +64,36 @@
     "date": "2025-12-31",
     "match_id": 1493254,
     "venue": "Adelaide Oval",
-    "result": "Adelaide Strikers won by 7 wickets"
+    "result": "Adelaide Strikers won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2025-12-27",
     "match_id": 1493250,
     "venue": "Brisbane Cricket Ground",
-    "result": "Brisbane Heat won by 7 runs"
+    "result": "Brisbane Heat won by 7 runs",
+    "supplement": false
    },
    {
     "date": "2025-01-11",
     "match_id": 1443087,
     "venue": "Adelaide Oval",
-    "result": "Adelaide Strikers won by 56 runs"
+    "result": "Adelaide Strikers won by 56 runs",
+    "supplement": false
    },
    {
     "date": "2024-12-22",
     "match_id": 1443065,
     "venue": "Brisbane Cricket Ground",
-    "result": "Brisbane Heat won by 3 wickets"
+    "result": "Brisbane Heat won by 3 wickets",
+    "supplement": false
    },
    {
     "date": "2024-01-22",
     "match_id": 1386136,
     "venue": "Heritage Bank Stadium, Carrara",
-    "result": "Brisbane Heat won by 54 runs"
+    "result": "Brisbane Heat won by 54 runs",
+    "supplement": false
    }
   ]
  },
@@ -79,31 +103,36 @@
     "date": "2026-01-18",
     "opp": "Sydney Sixers",
     "res": "L",
-    "result": "Sydney Sixers won by 5 wickets"
+    "result": "Sydney Sixers won by 5 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-14",
     "opp": "Hobart Hurricanes",
     "res": "W",
-    "result": "Brisbane Heat won by 3 runs"
+    "result": "Brisbane Heat won by 3 runs",
+    "supplement": false
    },
    {
     "date": "2026-01-10",
     "opp": "Sydney Thunder",
     "res": "W",
-    "result": "Brisbane Heat won by 7 wickets"
+    "result": "Brisbane Heat won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-05",
     "opp": "Sydney Sixers",
     "res": "L",
-    "result": "Sydney Sixers won by 3 wickets"
+    "result": "Sydney Sixers won by 3 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-02",
     "opp": "Melbourne Stars",
     "res": "W",
-    "result": "Brisbane Heat won by 4 wickets"
+    "result": "Brisbane Heat won by 4 wickets",
+    "supplement": false
    }
   ],
   "Adelaide Strikers": [
@@ -111,31 +140,36 @@
     "date": "2026-01-17",
     "opp": "Melbourne Renegades",
     "res": "W",
-    "result": "Adelaide Strikers won by 8 wickets"
+    "result": "Adelaide Strikers won by 8 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-13",
     "opp": "Melbourne Stars",
     "res": "L",
-    "result": "Melbourne Stars won by 6 wickets"
+    "result": "Melbourne Stars won by 6 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-11",
     "opp": "Perth Scorchers",
     "res": "L",
-    "result": "Perth Scorchers won by 32 runs"
+    "result": "Perth Scorchers won by 32 runs",
+    "supplement": false
    },
    {
     "date": "2026-01-09",
     "opp": "Hobart Hurricanes",
     "res": "L",
-    "result": "Hobart Hurricanes won by 37 runs"
+    "result": "Hobart Hurricanes won by 37 runs",
+    "supplement": false
    },
    {
     "date": "2026-01-06",
     "opp": "Sydney Thunder",
     "res": "W",
-    "result": "Adelaide Strikers won by 6 runs"
+    "result": "Adelaide Strikers won by 6 runs",
+    "supplement": false
    }
   ]
  },

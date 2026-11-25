@@ -3112,15 +3112,17 @@
   "teams": "Gulf Giants v MI Emirates",
   "match": "Match 5",
   "status": "official",
-  "published": true,
-  "badge": "auto-checked",
+  "published": false,
+  "badge": null,
   "competition": "ilt20",
-  "why": [],
+  "why": [
+   "built before the data gap guard"
+  ],
   "endDate": null,
   "venue": "Dubai International Stadium",
   "venueFull": "Dubai International Cricket Stadium",
   "city": "Dubai",
-  "state": "upcoming",
+  "state": "awaiting",
   "resultId": null
  },
  {
@@ -3130,16 +3132,18 @@
   "teams": "Australia v England",
   "match": "2nd T20I",
   "status": "official",
-  "published": true,
-  "badge": "auto-checked",
+  "published": false,
+  "badge": null,
   "competition": "t20i_m",
-  "why": [],
+  "why": [
+   "built before the data gap guard"
+  ],
   "endDate": null,
   "venue": "Carrara Oval, Gold Coast",
   "venueFull": "Carrara Oval",
   "city": "Gold Coast",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1528707
  },
  {
   "slug": "2026-11-23-sharjah-warriorz-v-desert-vipers-match-4",
@@ -3151,8 +3155,8 @@
   "published": false,
   "endDate": null,
   "competition": "ilt20",
-  "state": "awaiting",
-  "resultId": null,
+  "state": "result",
+  "resultId": 1557446,
   "venue": "Sharjah Stadium",
   "venueFull": "Sharjah Cricket Stadium",
   "city": "Sharjah"
@@ -3183,8 +3187,8 @@
   "published": false,
   "endDate": null,
   "competition": "ilt20",
-  "state": "awaiting",
-  "resultId": null,
+  "state": "result",
+  "resultId": 1557444,
   "venue": "Sharjah Stadium",
   "venueFull": "Sharjah Cricket Stadium",
   "city": "Sharjah"
@@ -3199,8 +3203,8 @@
   "published": false,
   "endDate": null,
   "competition": "ilt20",
-  "state": "awaiting",
-  "resultId": null,
+  "state": "result",
+  "resultId": 1557445,
   "venue": "Dubai International Stadium",
   "venueFull": "Dubai International Cricket Stadium",
   "city": "Dubai"
@@ -3215,8 +3219,8 @@
   "published": false,
   "endDate": null,
   "competition": "ilt20",
-  "state": "awaiting",
-  "resultId": null,
+  "state": "result",
+  "resultId": 1557443,
   "venue": "Dubai International Stadium",
   "venueFull": "Dubai International Cricket Stadium",
   "city": "Dubai"
@@ -3231,8 +3235,8 @@
   "published": false,
   "endDate": null,
   "competition": "t20i_m",
-  "state": "awaiting",
-  "resultId": null,
+  "state": "result",
+  "resultId": 1528706,
   "venue": "MCG, Melbourne",
   "venueFull": "Melbourne Cricket Ground",
   "city": "Melbourne"

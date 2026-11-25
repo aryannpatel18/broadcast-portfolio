@@ -1,0 +1,1553 @@
+{{short description|International cricket season}}
+{{Use dmy dates|date=January 2024}}
+{{International cricket years|2026|2027}}
+
+The '''2026–27 International cricket season''' is taking place from late September 2026 to March 2027.<ref>{{Cite web |title=Men's Future Tours Programme 2023 to 2027 |url=https://resources.pulse.icc-cricket.com/ICC/document/2022/08/17/9ecd5af8-4657-475f-ae1e-733b04f69750/Men-s-FTP-upto-2027.pdf |archive-url=https://web.archive.org/web/20221110152130/https://resources.pulse.icc-cricket.com/ICC/document/2022/08/17/9ecd5af8-4657-475f-ae1e-733b04f69750/Men-s-FTP-upto-2027.pdf |archive-date=10 November 2022 |access-date=14 March 2023 |website=International Cricket Council}}</ref><ref>{{cite web|url=https://www.icc-cricket.com/media-releases/2747093 |title=Men's FTP for 2023-2027 announced |accessdate=14 March 2023 |work=International Cricket Council}}</ref> This calendar includes [[Test cricket|men's Test]], [[One Day International|men's One Day International]] (ODI), [[Twenty20 International|men's Twenty20 International]] (T20I), [[Women's Test cricket|women's Test]], [[women's One Day International]] (ODI) and [[women's Twenty20 International]] (T20I) matches, as well as some other significant [[Limited overs cricket|series]].<ref>{{cite web|url=https://www.cricinfo.com/ci/engine/series/index.html |title=Season archive |access-date=4 June 2023 |work=[[Cricinfo]]}}</ref> In addition to the matches shown here, a number of other T20I [[Associate international cricket in 2026–27|series involving associate nations]] are being played during this period. 
+
+The inaugural [[2027 ICC Women's Champions Trophy]] is scheduled to be held in India in February 2027.<ref>{{cite web|url=https://www.icc-cricket.com/news/venues-dates-confirmed-for-inaugural-icc-women-s-champions-trophy |title=Venues confirmed for first Women's Champions Trophy |work=[[International Cricket Council]] |date=2 September 2026 |accessdate=2 September 2026}}</ref> 
+
+Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test against England in March 2027 to celebrate 150 years of Test cricket.<ref>{{cite web|url=https://www.icc-cricket.com/news/australia-to-host-england-in-one-off-match-in-2027-to-celebrate-150-years-of-test-cricket |title=Australia to host England in one-off match in 2027 to celebrate 150 years of Test cricket |work=[[International Cricket Council]] |date=18 August 2024 |accessdate=2 April 2025}}</ref><ref>{{cite web|url=https://www.cricbuzz.com/cricket-news/131339/australia-england-to-play-one-off-match-at-mcg-for-150th-test-anniversary-in-2027 |title=Australia, England to play one-off match at MCG for 150th Test anniversary in 2027 |work=[[Cricbuzz]] |accessdate=2 April 2025}}</ref><ref>{{cite web|url=https://www.cricinfo.com/story/australia-england-150th-anniversary-test-in-2027-to-be-a-pink-ball-day-night-match-at-mcg-1476705 |title=Australia-England 150th anniversary Test in 2027 will be a pink-ball day-night match |work=[[Cricinfo]] |accessdate=2 April 2025}}</ref>
+
+{{TOC right|limit=2}}
+
+==Season overview==
+
+=== Men's events ===
+{| class="wikitable ubsortable" style="text-align:center; white-space:nowrap"
+! colspan=6 | International tours
+|-
+! rowspan=2 | Start date
+! rowspan=2 | Home team
+! rowspan=2 | Away team
+! colspan=3 | Results [Matches]
+|-
+! width=100 | [[Test cricket|Test]]
+! width=100 | [[One Day International|ODI]]
+! width=100 | [[Twenty20 International|T20I]]
+|-
+| style="text-align:left" | [[#Australia in South Africa|24 September 2026]]
+| style="text-align:left" | {{cr|SA}}
+| style="text-align:left" | {{cr|AUS}}
+| 2–1 [3] || 2–1 [3] || {{n/a}}
+|-
+| style="text-align:left" | [[#West Indies in India|27 September 2026]]
+| style="text-align:left" | {{cr|IND}}
+| style="text-align:left" | {{cr|WIN}}
+| {{n/a}} || 2–1 [3] || 2–2 [5]
+|-
+| style="text-align:left" | [[#Bangladesh against Afghanistan in the UAE|9 October 2026]]
+| style="text-align:left" | {{flagicon|UAE}} {{cr|AFG}}
+| style="text-align:left" | {{cr|BAN}}
+| 0–0 [1] || {{n/a}} || {{n/a}}
+|-
+| style="text-align:left" | [[#Sri Lanka in Pakistan|9 October 2026]]
+| style="text-align:left" | {{cr|PAK}}
+| style="text-align:left" | {{cr|SRI}}
+| 1–0 [2] || {{n/a}} || 2–1 [3]
+|-
+| style="text-align:left" | [[#India in New Zealand|22 October 2026]]
+| style="text-align:left" | {{cr|NZ}}
+| style="text-align:left" | {{cr|IND}}
+| [2] || 1–3 [5] || 2–3 [5]
+|-
+| style="text-align:left" | [[#Ireland in Namibia|22 October 2026]]
+| style="text-align:left" | {{cr|NAM}}
+| style="text-align:left" | {{cr|IRE}}
+| {{n/a}} || 3–2 [5] || {{n/a}}
+|-
+| style="text-align:left" | [[#Zimbabwe against Afghanistan in the UAE|27 October 2026]]
+| style="text-align:left" | {{flagicon|UAE}} {{cr|AFG}}
+| style="text-align:left" | {{cr|ZIM}}
+| 0–1 [2] || {{n/a}} || 3–0 [3]
+|-
+| style="text-align:left" | [[#West Indies in Bangladesh|28 October 2026]]
+| style="text-align:left" | {{cr|BAN}}
+| style="text-align:left" | {{cr|WIN}}
+| 0–1 [2] || {{n/a}} || {{n/a}}
+|-
+| style="text-align:left" | [[#England in Australia|13 November 2026]]
+| style="text-align:left" | {{cr|AUS}}
+| style="text-align:left" | {{cr|ENG}}
+| [1] || 1–2 [3] || [5]
+|-
+| style="text-align:left" | [[#Bangladesh in South Africa|15 November 2026]]
+| style="text-align:left" | {{cr|SA}}
+| style="text-align:left" | {{cr|BAN}}
+| [2] || [3] || [3]
+|-
+| style="text-align:left" | [[#New Zealand in Australia|9 December 2026]]
+| style="text-align:left" | {{cr|AUS}}
+| style="text-align:left" | {{cr|NZ}}
+| [4] || {{n/a}} || {{n/a}}
+|-
+| style="text-align:left" | [[#Sri Lanka in India|13 December 2026]]
+| style="text-align:left" | {{cr|IND}}
+| style="text-align:left" | {{cr|SL}}
+| {{n/a}} || [3] || [3]
+|-
+| style="text-align:left" | [[#England in South Africa|17 December 2026]]
+| style="text-align:left" | {{cr|SA}}
+| style="text-align:left" | {{cr|ENG}}
+| [3] || [3] || {{n/a}}
+|-
+| style="text-align:left" | [[#Zimbabwe in India|3 January 2027]]
+| style="text-align:left" | {{cr|IND}}
+| style="text-align:left" | {{cr|ZIM}}
+| {{n/a}} || [3] || {{n/a}}
+|-
+| style="text-align:left" | [[#Sri Lanka in New Zealand|16 January 2027]]
+| style="text-align:left" | {{cr|NZ}}
+| style="text-align:left" | {{cr|SL}}
+| [2] || [3] || [3]
+|-
+| style="text-align:left" | [[#Australia in India|21 January 2027]]
+| style="text-align:left" | {{cr|IND}}
+| style="text-align:left" | {{cr|AUS}}
+| [5] || {{n/a}} || {{n/a}}
+|-
+| style="text-align:left" | [[#Afghanistan in the West Indies|February 2027]]
+| style="text-align:left" | {{cr|WIN}}
+| style="text-align:left" | {{cr|AFG}}
+| [1] || [3] || [3]
+|-
+| style="text-align:left" | [[#England in Bangladesh|February 2027]]
+| style="text-align:left" | {{cr|BAN}}
+| style="text-align:left" | {{cr|ENG}}
+| [2] || {{n/a}} || {{n/a}}
+|-
+| style="text-align:left" | [[#South Africa in Sri Lanka|February 2027]]
+| style="text-align:left" | {{cr|SL}}
+| style="text-align:left" | {{cr|SA}}
+| [2] || {{n/a}} || {{n/a}}
+|-
+| style="text-align:left" | {{dts|March 2027}}
+| style="text-align:left" | {{cr|AFG}}
+| style="text-align:left" | {{cr|IRE}}
+| [1] || [3] || [3]
+|-
+| style="text-align:left" | [[#New Zealand in Pakistan|March 2027]]
+| style="text-align:left" | {{cr|PAK}}
+| style="text-align:left" | {{cr|NZ}}
+| [2] || {{n/a}} || {{n/a}}
+|-
+| style="text-align:left" | [[#Bangladesh in Nepal|26 March 2027]]
+| style="text-align:left" | {{cr|NEP}}
+| style="text-align:left" | {{cr|BAN}}
+| {{n/a}} || {{n/a}} || [3]
+|-
+! colspan=6 | Men's international tournaments
+|-
+! Start date
+! colspan=4 | Tournament
+! Winners
+|- style="text-align:left"
+| style="text-align:left" | [[#2026 United States Tri-Nation Series (round 22)|3 October 2026]]
+| style="text-align:left" colspan=4 | {{flagicon|USA}} [[2026 United States Tri-Nation Series|2026 United States Tri-Nation Series (round 22)]]
+| {{n/a}}
+|-
+|- style="text-align:left"
+| style="text-align:left" | [[#2026 Oman Tri-Nation Series (round 23)|9 October 2026]]
+| style="text-align:left" colspan=4 | {{flagicon|OMA}} [[2026 Oman Tri-Nation Series|2026 Oman Tri-Nation Series (round 23)]]
+| {{n/a}}
+|-
+| style="text-align:left" | [[#2026 Afghanistan Tri-Nation Series|17 October 2026]]
+| style="text-align:left" colspan=4 |{{flagicon|UAE}} {{cricon|AFG}} [[2026 Afghanistan Tri-Nation Series]]
+| style="text-align:left" | {{cr|AFG}}
+|-
+| style="text-align:left" | [[#2026–27 Pakistan ODI Tri-Series|18 October 2026]]
+| style="text-align:left" colspan=4 | {{flagicon|PAK}} [[2026–27 Pakistan ODI Tri-Series]]
+| style="text-align:left" | {{cr|PAK}}
+|-
+| style="text-align:left" | [[#2026 Cricket World Cup Challenge League A (Kenya)|21 October 2026]]
+| style="text-align:left" colspan=4 | {{flagicon|KEN}} [[2026 Cricket World Cup Challenge League A (Kenya)|2026 Cricket World Cup Challenge League A]] 
+| {{n/a}}
+|-
+|- style="text-align:left"
+| style="text-align:left" | [[#2026 United Arab Emirates Tri-Nation Series (round 24)|25 October 2026]]
+| style="text-align:left" colspan=4 | {{flagicon|UAE}} [[2026 United Arab Emirates Tri-Nation Series|2026 United Arab Emirates Tri-Nation Series (round 24)]]
+| {{n/a}}
+|-
+|- style="text-align:left"
+| style="text-align:left" | [[#2026 ACC Under-19 Asia Cup|5 November 2026]]
+| style="text-align:left" colspan=4 | {{flagicon|OMA}} [[2026 ACC Under-19 Asia Cup]]
+| style="text-align:left" | {{cr19|IND}}
+|-
+|- style="text-align:left"
+| style="text-align:left" | [[#2026 Asia Cup Rising Stars|19 November 2026]]
+| style="text-align:left" colspan=4 | {{flagicon|QAT}} [[2026 Asia Cup Rising Stars]]
+| style="text-align:left" | 
+|-
+| style="text-align:left" | [[#2026 Cricket World Cup Qualifier Play-off|4 December 2026]]
+| style="text-align:left" colspan=4 | {{flagicon|NEP}} [[2026 Cricket World Cup Qualifier Play-off]]
+| style="text-align:left" | 
+|-
+| style="text-align:left" | [[#2027 Cricket World Cup Qualifier|22 February 2027]]
+| style="text-align:left" colspan=4 | {{flagicon|SA}} {{flagicon|NAM}} [[2027 Cricket World Cup Qualifier]]
+| style="text-align:left" | 
+|}
+
+=== Women's events ===
+{|class="wikitable" style="text-align:center; white-space:nowrap"
+! colspan="6" |Women's international tours
+|-
+! rowspan="2" |Start date
+! rowspan="2" |Home team
+! rowspan="2" |Away team
+! colspan="3" |Results [Matches]
+|-
+! width=80 |[[Women's Test cricket|WTest]]
+! width=80 |[[Women's One Day International|WODI]]
+! width=80 |[[Women's Twenty20 International|WT20I]]
+|-
+| style="text-align:left" | [[#West Indies women in Zimbabwe|24 September 2026]]
+| style="text-align:left" | {{crw|ZIM}}
+| style="text-align:left" | {{crw|WIN}}
+| {{n/a}} || 1–2 [3] || 0–3 [3]
+|-
+| style="text-align:left" | [[#Bangladesh women in Australia|9 October 2026]]
+| style="text-align:left" | {{crw|AUS}}
+| style="text-align:left" | {{crw|BAN}}
+| {{n/a}} || 3–0 [3] || {{n/a}}
+|-
+| style="text-align:left" | [[#Zimbabwe women in India|16 October 2026]]
+| style="text-align:left" | {{crw|IND}}
+| style="text-align:left" | {{crw|ZIM}}
+| {{n/a}} || 3–0 [3] || 3–0 [3]
+|-
+| style="text-align:left" | [[#New Zealand women in Australia|18 October 2026]]
+| style="text-align:left" | {{crw|AUS}}
+| style="text-align:left" | {{crw|NZL}}
+| {{n/a}} || [3] || 2–0 [3] 
+|-
+| style="text-align:left" | [[#Pakistan women in the West Indies|8 December 2026]]
+| style="text-align:left" | {{crw|WIN}}
+| style="text-align:left" | {{crw|PAK}}
+| {{n/a}} || [3] || [3]
+|-
+| style="text-align:left" | [[#India women in South Africa|9 December 2026]]
+| style="text-align:left" | {{crw|RSA}}
+| style="text-align:left" | {{crw|IND}}
+| [1] || [3] || [3]
+|-
+| style="text-align:left" | [[#Bangladesh women in New Zealand|10 December 2026]]
+| style="text-align:left" | {{crw|NZ}}
+| style="text-align:left" | {{crw|BAN}}
+| {{n/a}} || [3] || [3]
+|-
+| style="text-align:left" | [[#Australia women in Sri Lanka|15 December 2026]]
+| style="text-align:left" | {{crw|SL}}
+| style="text-align:left" | {{crw|AUS}}
+| {{n/a}} || [3] || {{n/a}}
+|-
+| style="text-align:left" | [[#England women in Sri Lanka|1 February 2027]]
+| style="text-align:left" | {{crw|SL}}
+| style="text-align:left" | {{crw|ENG}}
+| {{n/a}} || [3] || [3]
+|-
+| style="text-align:left" | [[#Australia women in South Africa|24 March 2027]]
+| style="text-align:left" | {{crw|RSA}}
+| style="text-align:left" | {{crw|AUS}}
+| [1] || [3] || [3] 
+|-
+! scope=colgroup colspan=6 | International tournaments
+|-
+! scope=col | Start date
+! scope=colgroup colspan=4 | Tournament
+! scope=col | Winners
+|-
+| style="text-align:left" | [[#2026 Women's Emerging Nations Trophy|12 November 2026]]
+| style="text-align:left" colspan=4 | {{flagicon|UAE}} [[2026 Women's Emerging Nations Trophy]]
+| style="text-align:left" | {{crw|SL}}
+|-
+|- style="text-align:left"
+| [[#2027 ICC Under-19 Women's T20 World Cup|21 January 2027]]
+| colspan="4" |{{flagicon|BAN}} {{flagicon|NEP}}  [[2027 Under-19 Women's T20 World Cup]]
+| 
+|- 
+| style="text-align:left" | [[#2027 Women's Champions Trophy|14 February 2027]]
+| style="text-align:left" colspan=4 | {{nobr|{{flagicon|IND}} [[2027 ICC Women's Champions Trophy|2027 Women's Champions Trophy]]}}
+| style="text-align:left" | 
+|}
+
+==September==
+===West Indies women in Zimbabwe===
+{{main|West Indies women's cricket team in Zimbabwe in 2026–27}}
+{| class="wikitable"
+|-
+! colspan="4" | {{nowrap|[[2025–2029 ICC Women's Championship]] — WODI series}}
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1554975.html WODI 1565] || 24 September || [[Harare Sports Club]], [[Harare]] || {{crw|WIN}} by 99 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1554976.html WODI 1566] || 27 September || [[Harare Sports Club]], [[Harare]] || {{crw|ZIM}} by 4 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1554977.html WODI 1567] || 30 September || [[Harare Sports Club]], [[Harare]] || {{crw|WIN}} by 91 runs
+|-
+! colspan="4"| WT20I series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1554978.html WT20I 3029] || 3 October || [[Takashinga Cricket Club]], [[Harare]] || {{crw|WIN}} by 8 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1554979.html WT20I 3030] || 5 October || [[Takashinga Cricket Club]], [[Harare]] || {{crw|WIN}} by 8 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1554980.html WT20I 3031] || 7 October || [[Takashinga Cricket Club]], [[Harare]] || {{crw|WIN}} by 8 wickets
+|}
+
+===Australia in South Africa===
+{{main|Australian cricket team in South Africa in 2026–27}}
+
+{| class="wikitable"
+|+
+! colspan="4"| ODI series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1525655.html ODI 5017] || 24 September || [[Kingsmead Cricket Ground]], [[Durban]] || {{cr|SA}} by 67 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1525656.html ODI 5019] || 27 September || [[Wanderers Stadium]], [[Johannesburg]] || {{cr|SA}} by 32 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1525657.html ODI 5023] || 30 September || [[JB Marks Oval]], [[Potchefstroom]] || {{cr|AUS}} by 45 runs ([[Duckworth-Lewis-Stern method|DLS]])
+|-
+! colspan="4"| {{nowrap|[[2025–2027 World Test Championship|2025–2027 ICC World Test Championship]] – Test series}}
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1525659.html Test 2637] || 9–13 October || [[Kingsmead Cricket Ground]], [[Durban]] || {{cr|AUS}} by 214 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1525660.html Test 2638] || 18–22 October || [[St George's Park Cricket Ground]], [[Gqeberha]] || {{cr|SA}} by an innings and 31 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1525661.html Test 2639] || 27–31 October || [[Newlands Cricket Ground]], [[Cape Town]] || {{cr|SA}} by 176 runs
+|}
+
+===West Indies in India===
+{{main|West Indian cricket team in India in 2026–27}}
+
+{| class="wikitable"
+|+
+! colspan="4"| ODI series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1529227.html ODI 5020] || 27 September || [[Greenfield International Stadium]], [[Thiruvananthapuram]] || {{cr|IND}} by 8 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1529228.html ODI 5022] || 30 September || [[Assam Cricket Association Stadium]], [[Guwahati]] || {{cr|IND}} by 8 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1529229.html ODI 5024] || 3 October || [[Maharaja Yadavindra Singh International Cricket Stadium]], [[New Chandigarh]] || {{cr|WIN}} by 5 wickets
+|-
+! colspan="4"| T20I Series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1529230.html T20I 4166] || 6 October || [[Ekana Cricket Stadium]], [[Lucknow]] || {{cr|IND}} by 8 wickets
+|-    
+| [https://www.cricinfo.com/ci/engine/match/1529231.html T20I 4179] || 9 October || [[JSCA International Stadium Complex]], [[Ranchi]] || {{cr|WIN}} by 6 wickets
+|-    
+| [https://www.cricinfo.com/ci/engine/match/1529232.html T20I 4187] || 11 October || [[Holkar Stadium]], [[Indore]] || {{cr|IND}} by 14 runs
+|-    
+| [https://www.cricinfo.com/ci/engine/match/1529233.html T20I 4202] || 14 October || [[Rajiv Gandhi International Cricket Stadium]], [[Hyderabad]] || {{cr|WIN}} by 24 runs
+|-    
+| [https://www.cricinfo.com/ci/engine/match/1529234.html T20I 4203] || 17 October || [[M. Chinnaswamy Stadium]], [[Bengaluru]] || No result
+|}
+
+==October==
+===2026 United States Tri-Nation Series (round 22)===
+{{main|2026 United States Tri-Nation Series}}
+
+{| class="wikitable"
+|+
+! colspan="6" | [[2024–2026 Cricket World Cup League 2]] – Tri-series
+|-
+! No.
+! Date
+! Team 1
+! Team 2
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1554409.html ODI 5025] || 3 October || {{cr|NAM}} || {{cr|UAE}} || [[Grand Prairie Stadium]], [[Grand Prairie, Texas|Grand Prairie]] || No result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1554410.html ODI 5026] || 5 October || {{cr|USA}} || {{cr|UAE}} || [[Grand Prairie Stadium]], [[Grand Prairie, Texas|Grand Prairie]] || {{cr|USA}} by 6 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1554411.html ODI 5027] || 7 October || {{cr|USA}} || {{cr|NAM}} || [[Grand Prairie Stadium]], [[Grand Prairie, Texas|Grand Prairie]] || {{cr|USA}} by 4 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1554412.html ODI 5029] || 9 October || {{cr|NAM}} || {{cr|UAE}} || [[Grand Prairie Stadium]], [[Grand Prairie, Texas|Grand Prairie]] || {{cr|NAM}} by 8 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1554413.html ODI 5031] || 11 October || {{cr|USA}} || {{cr|UAE}} || [[Grand Prairie Stadium]], [[Grand Prairie, Texas|Grand Prairie]] || {{cr|USA}} by 5 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1554414.html ODI 5033] || 13 October || {{cr|USA}} || {{cr|NAM}} || [[Grand Prairie Stadium]], [[Grand Prairie, Texas|Grand Prairie]] || {{cr|NAM}} by 6 wickets
+|}
+
+===Bangladesh women in Australia===
+{{main|Bangladesh women's cricket team in Australia in 2026–27}}
+{| class="wikitable"
+|-
+! colspan="4"| {{nowrap|[[2025–2029 ICC Women's Championship]] — WODI series}}
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528716.html WODI 1568] || 9 October || [[Allan Border Field]], [[Brisbane]] || {{crw|AUS}} by 7 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528717.html WODI 1569] || 11 October || [[Allan Border Field]], [[Brisbane]] || {{crw|AUS}} by 9 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528718.html WODI 1570] || 14 October || [[Allan Border Field]], [[Brisbane]] || {{crw|AUS}} by 8 wickets
+|}
+
+===Bangladesh against Afghanistan in the UAE===
+{{main|Bangladeshi cricket team against Afghanistan in the UAE in 2026–27}}
+
+{| class="wikitable"
+|+
+! colspan="4" | Only Test
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1555116.html Test 2636] || 9–13 October || [[Sheikh Zayed Cricket Stadium]], [[Abu Dhabi]] || Match drawn
+|}
+
+===2026 Oman Tri-Nation Series (round 23)===
+{{main|2026 Oman Tri-Nation Series}}
+
+{| class="wikitable"
+|+
+! colspan="6" | [[2024–2026 Cricket World Cup League 2]] – Tri-series
+|-
+! No.
+! Date
+! Team 1
+! Team 2
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1554415.html ODI 5028] || 9 October || {{cr|OMA}} || {{cr|CAN}} || [[Oman Cricket Academy Ground|Oman Cricket Academy Ground Turf 1]], [[Al Amarat]] || {{cr|OMA}} by 41 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1554416.html ODI 5030] || 11 October || {{cr|CAN}} || {{cr|NEP}} || [[Oman Cricket Academy Ground|Oman Cricket Academy Ground Turf 1]], [[Al Amarat]] || {{cr|NEP}} by 24 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1554417.html ODI 5032] || 13 October || {{cr|OMA}} || {{cr|NEP}} || [[Oman Cricket Academy Ground|Oman Cricket Academy Ground Turf 1]], [[Al Amarat]] || {{cr|NEP}} by 113 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1554418.html ODI 5034] || 15 October || {{cr|OMA}} || {{cr|CAN}} || [[Oman Cricket Academy Ground|Oman Cricket Academy Ground Turf 1]], [[Al Amarat]] || {{cr|CAN}} by 58 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1554419.html ODI 5035] || 17 October || {{cr|CAN}} || {{cr|NEP}} || [[Oman Cricket Academy Ground|Oman Cricket Academy Ground Turf 1]], [[Al Amarat]] || {{cr|CAN}} by 24 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1554420.html ODI 5038] || 19 October || {{cr|OMA}} || {{cr|NEP}} || [[Oman Cricket Academy Ground|Oman Cricket Academy Ground Turf 1]], [[Al Amarat]] || {{cr|NEP}} by 10 runs 
+|}
+
+===Sri Lanka in Pakistan===
+{{main|Sri Lankan cricket team in Pakistan in 2026–27}}
+{| class="wikitable"
+|+
+! colspan="4"| T20I series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1550708.html T20I 4180] || 9 October || [[Rawalpindi Cricket Stadium]], [[Rawalpindi]] || {{cr|PAK}} by 4 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1550709.html T20I 4188] || 11 October || [[Rawalpindi Cricket Stadium]], [[Rawalpindi]] || {{cr|PAK}} by 82 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1550710.html T20I 4195] || 13 October || [[Rawalpindi Cricket Stadium]], [[Rawalpindi]] || {{cr|SL}} by 8 wickets
+|-
+! colspan="4"| [[2025–2027 ICC World Test Championship]] — Test Series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1550711.html Test 2643] || 9–13 November || [[Rawalpindi Cricket Stadium]], [[Rawalpindi]] || Match drawn
+|-    
+| [https://www.cricinfo.com/ci/engine/match/1550712.html Test 2646] || 17–21 November || [[Rawalpindi Cricket Stadium]], [[Rawalpindi]] || {{cr|PAK}} by 8 wickets
+|}
+
+===Zimbabwe women in India===
+{{main|Zimbabwe women's cricket team in India in 2026–27}}
+{| class="wikitable"
+|-
+! colspan="4"| WT20I series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1535652.html WT20I 3036] || 16 October || [[Shaheed Veer Narayan Singh International Cricket Stadium]], [[Raipur]] || {{crw|IND}} by 4 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1535653.html WT20I 3042] || 18 October || [[Shaheed Veer Narayan Singh International Cricket Stadium]], [[Raipur]] || {{crw|IND}} by 9 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1535654.html WT20I 3044] || 20 October || [[Shaheed Veer Narayan Singh International Cricket Stadium]], [[Raipur]] || {{crw|IND}} by 92 runs
+|-
+! colspan="4" | {{nowrap|[[2025–2029 ICC Women's Championship]] — WODI series}}
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1535655.html WODI 1571] || 23 October || [[Baroda Cricket Association Stadium]], [[Vadodara]] || {{crw|IND}} by 9 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1535656.html WODI 1572] || 25 October || [[Baroda Cricket Association Stadium]], [[Vadodara]] || {{crw|IND}} by 121 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1535657.html WODI 1573] || 28 October || [[Baroda Cricket Association Stadium]], [[Vadodara]] || {{crw|IND}} by 8 wickets
+|}
+
+===2026 Afghanistan Tri-Nation Series===
+{{main|2026 Afghanistan Tri-Nation Series}}
+
+{{#section:2026 Afghanistan Tri-Nation Series|PTS}}
+
+{| class="wikitable"
+|+
+! colspan="6" |Round-robin
+|-
+! No.
+! Date
+! Team 1
+! Team 2
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1555117.html ODI 5036] || 17 October || {{cr|BAN}} || {{cr|ZIM}} || [[Sheikh Zayed Cricket Stadium]], [[Abu Dhabi]] || {{cr|ZIM}} by 99 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1555118.html ODI 5039] || 19 October || {{cr|AFG}} || {{cr|ZIM}} || [[Sheikh Zayed Cricket Stadium]], [[Abu Dhabi]] || {{cr|AFG}} by 158 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1555119.html ODI 5041] || 21 October || {{cr|AFG}} || {{cr|BAN}} || [[Sharjah Cricket Stadium]], [[Sharjah]] || {{cr|AFG}} by 7 wickets
+|-
+! colspan="6" |Final
+|-
+| [https://www.cricinfo.com/ci/engine/match/1556871.html ODI 5043] || 23 October || {{cr|AFG}} || {{cr|ZIM}} || [[Sharjah Cricket Stadium]], [[Sharjah]] || {{cr|AFG}} by 7 wickets
+|}
+
+===2026–27 Pakistan ODI Tri-Series===
+{{main|2026–27 Pakistan ODI Tri-Series}}
+{{#section:2026–27 Pakistan ODI Tri-Series|PTS}}
+
+{| class="wikitable"
+|+
+! colspan="6" |Round-robin
+|-
+! No.
+! Date
+! Team 1
+! Team 2
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1550713.html ODI 5037] || 18 October || {{cr|PAK}} || {{cr|SL}} || [[Rawalpindi Cricket Stadium]], [[Rawalpindi]] || {{cr|PAK}} by 37 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1550714.html ODI 5040] || 20 October || {{cr|PAK}} || {{cr|ENG}} || [[Rawalpindi Cricket Stadium]], [[Rawalpindi]] || {{cr|PAK}} by 87 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1550715.html ODI 5042] || 22 October || {{cr|ENG}} || {{cr|SL}} || [[Rawalpindi Cricket Stadium]], [[Rawalpindi]] || {{cr|SL}} by 2 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1550716.html ODI 5044] || 25 October || {{cr|PAK}} || {{cr|ENG}} || [[Gaddafi Stadium]], [[Lahore]] || {{cr|PAK}} by 1 wicket
+|-
+| [https://www.cricinfo.com/ci/engine/match/1550717.html ODI 5045] || 27 October || {{cr|PAK}} || {{cr|SL}} || [[Gaddafi Stadium]], [[Lahore]] || {{cr|SL}} by 8 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1550718.html ODI 5046] || 29 October || {{cr|ENG}} || {{cr|SL}} || [[Gaddafi Stadium]], [[Lahore]] || {{cr|ENG}} by 55 runs
+|-
+! colspan="6" |Final
+|-
+| [https://www.cricinfo.com/ci/engine/match/1550719.html ODI 5047] || 31 October || {{cr|PAK}} || {{cr|SL}} || [[Gaddafi Stadium]], [[Lahore]] || {{cr|PAK}} by 3 wickets
+|}
+
+===New Zealand women in Australia===
+{{main|New Zealand women's cricket team in Australia in 2026–27}}
+{| class="wikitable"
+|-
+! colspan="4" | WT20I series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528722.html WT20I 3040] || 18 October || [[North Sydney Oval]], [[Sydney]] || {{crw|AUS}} by 2 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528723.html WT20I 3043] || 20 October || [[North Sydney Oval]], [[Sydney]] || {{crw|AUS}} by 40 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528724.html WT20I 3045] || 22 October || [[North Sydney Oval]], [[Sydney]] || No result
+|-
+! colspan="4"| {{nowrap|[[2025–2029 ICC Women's Championship]] — WODI series}}
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528725.html 1st WODI] || 6 March || [[Manuka Oval]], [[Canberra]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528726.html 2nd WODI] || 8 March || [[Junction_Oval|CitiPower Centre]], [[Melbourne]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528727.html 3rd WODI] || 10 March || [[Junction_Oval|CitiPower Centre]], [[Melbourne]] ||  
+|}
+
+===2026 Cricket World Cup Challenge League A (Kenya)===
+{{main|2026 Cricket World Cup Challenge League A (Kenya)}}
+
+{| class="wikitable"
+|+
+! colspan="7" |[[2024–2026 Cricket World Cup Challenge League|2024–2026 ICC Cricket World Cup Challenge League]] – List A series
+|-
+!No.
+!Date
+!Team 1
+!Team 2
+!Venue
+!Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1559440.html 1st Match] || 21 October || {{cr|KEN}} || {{cr|DEN}} || [[Gymkhana Club Ground]], [[Nairobi]] || {{cr|KEN}} by 103 runs
+|-                                                              
+| [https://www.cricinfo.com/ci/engine/match/1559441.html 2nd Match] || 22 October || {{cr|JER}} || {{cr|PNG}} || [[Gymkhana Club Ground]], [[Nairobi]] || {{cr|JER}} by 172 runs
+|-                                                              
+| [https://www.cricinfo.com/ci/engine/match/1559442.html 3rd Match] || 22 October || {{cr|KUW}} || {{cr|QAT}} || [[Ruaraka Sports Club Ground]], [[Nairobi]] || {{cr|QAT}} by 5 wickets
+|-                                                              
+| [https://www.cricinfo.com/ci/engine/match/1559443.html 4th Match] || 24 October || {{cr|DEN}} || {{cr|KUW}} || [[Gymkhana Club Ground]], [[Nairobi]] || {{cr|DEN}} by 102 runs
+|-                                                              
+| [https://www.cricinfo.com/ci/engine/match/1559444.html 5th Match] || 24 October || {{cr|KEN}} || {{cr|QAT}} || [[Ruaraka Sports Club Ground]], [[Nairobi]] || {{cr|QAT}} by 4 runs
+|-                                                              
+| [https://www.cricinfo.com/ci/engine/match/1559445.html 6th Match] || 25 October || {{cr|KEN}} || {{cr|JER}} || [[Gymkhana Club Ground]], [[Nairobi]] || {{cr|JER}} by 123 runs
+|-                                                              
+| [https://www.cricinfo.com/ci/engine/match/1559446.html 7th Match] || 25 October || {{cr|DEN}} || {{cr|PNG}} || [[Ruaraka Sports Club Ground]], [[Nairobi]] || {{cr|PNG}} by 4 wickets
+|-                                                              
+| [https://www.cricinfo.com/ci/engine/match/1559447.html 8th Match] || 27 October || {{cr|PNG}} || {{cr|QAT}} || [[Gymkhana Club Ground]], [[Nairobi]] || {{cr|QAT}} by 9 wickets
+|-                                                              
+| [https://www.cricinfo.com/ci/engine/match/1559448.html 9th Match] || 27 October || {{cr|KUW}} || {{cr|JER}} || [[Ruaraka Sports Club Ground]], [[Nairobi]] || {{cr|KUW}} by 7 wickets
+|-                                                              
+| [https://www.cricinfo.com/ci/engine/match/1559449.html 10th Match] || 28 October || {{cr|DEN}} || {{cr|QAT}} || [[Gymkhana Club Ground]], [[Nairobi]] || {{cr|DEN}} by 52 runs
+|-                                                              
+| [https://www.cricinfo.com/ci/engine/match/1559450.html 11th Match] || 28 October || {{cr|KEN}} || {{cr|KUW}} || [[Ruaraka Sports Club Ground]], [[Nairobi]] || {{cr|KUW}} by 150 runs
+|-                                                              
+| [https://www.cricinfo.com/ci/engine/match/15594451.html 12th Match] || 30 October || {{cr|KUW}} || {{cr|PNG}} || [[Gymkhana Club Ground]], [[Nairobi]] || {{cr|KUW}} by 10 wickets
+|-                                                              
+| [https://www.cricinfo.com/ci/engine/match/1559452.html 13th Match] || 30 October || {{cr|DEN}} || {{cr|JER}} || [[Ruaraka Sports Club Ground]], [[Nairobi]] || {{cr|JER}} by 72 runs
+|-                                                              
+| [https://www.cricinfo.com/ci/engine/match/1559453.html 14th Match] || 31 October || {{cr|KEN}} || {{cr|PNG}} || [[Gymkhana Club Ground]], [[Nairobi]] || {{cr|KEN}} by 88 runs
+|-                                                              
+| [https://www.cricinfo.com/ci/engine/match/1559454.html 15th Match] || 31 October || {{cr|JER}} || {{cr|QAT}} || [[Ruaraka Sports Club Ground]], [[Nairobi]] || {{cr|JER}} by 34 runs
+|}
+
+===India in New Zealand===
+{{main|Indian cricket team in New Zealand in 2026–27}}
+
+{| class="wikitable"
+|+
+! colspan="4" | T20I series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539432.html T20I 4210] || 22 October || [[Hagley Oval]], [[Christchurch]] || {{cr|IND}} by 4 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539433.html T20I 4214] || 24 October || [[Hagley Oval]], [[Christchurch]] || {{cr|IND}} by 4 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539434.html T20I 4221] || 27 October || [[Wellington Regional Stadium]], [[Wellington]] || {{cr|IND}} by 6 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539435.html T20I 4224] || 30 October || [[Eden Park]], [[Auckland]] || {{cr|NZ}} by 87 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539436.html T20I 4225] || 1 November || [[Seddon Park]], [[Hamilton, New Zealand|Hamilton]] ||  {{cr|NZ}} by 7 wickets
+|-
+! colspan="4" | ODI series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539437.html ODI 5058] || 4 November || [[Eden Park]], [[Auckland]] || {{cr|IND}} by 5 wickets ([[Duckworth-Lewis-Stern method|DLS]])
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539438.html ODI 5060] || 7 November || [[Wellington Regional Stadium]], [[Wellington]] || {{cr|IND}} by 4 runs ([[Duckworth-Lewis-Stern method|DLS]])
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539439.html ODI 5061] || 10 November || [[Seddon Park]], [[Hamilton, New Zealand|Hamilton]] || No result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539440.html ODI 5062] || 13 November || [[Bay Oval]], [[Mount Maunganui]] || {{cr|NZ}} by 244 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539441.html ODI 5064] || 15 November || [[Bay Oval]], [[Mount Maunganui]] || {{cr|IND}} by 22 runs
+|-
+! colspan="4"| {{nowrap|[[2025–2027 World Test Championship|2025–2027 ICC World Test Championship]] – Test series}}
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539442.html Test 2647] || 19–23 November || [[Basin Reserve]], [[Wellington]] || Match drawn
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539443.html Test 2649] || 27 November–1 December || [[Hagley Oval]], [[Christchurch]] ||
+|}
+
+===Ireland in Namibia===
+{{main|Irish cricket team in Namibia in 2026–27}}
+{| class="wikitable"
+|+
+! colspan="4" | ODI series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1558231.html ODI 5043] || 22 October || [[Namibia Cricket Ground#High Performance Oval|High Performance Oval]], [[Windhoek]] || {{cr|IRE}} by 55 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1558232.html ODI 5045] || 24 October || [[Namibia Cricket Ground#High Performance Oval|High Performance Oval]], [[Windhoek]] || {{cr|NAM}} by 31 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1558233.html ODI 5049] || 27 October || [[Namibia Cricket Ground#High Performance Oval|High Performance Oval]], [[Windhoek]] || {{cr|NAM}} by 63 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1558234.html ODI 5053] || 30 October || [[Namibia Cricket Ground#High Performance Oval|High Performance Oval]], [[Windhoek]] || {{cr|IRE}} by 130 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1558235.html ODI 5056] || 1 November || [[Namibia Cricket Ground#High Performance Oval|High Performance Oval]], [[Windhoek]] || {{cr|NAM}} by 5 wickets
+|}
+
+===2026 United Arab Emirates Tri-Nation Series (round 24)===
+{{main|2026 United Arab Emirates Tri-Nation Series}}
+
+{| class="wikitable"
+|+
+! colspan="6" | [[2024–2026 Cricket World Cup League 2]] – Tri-series
+|-
+! No.
+! Date
+! Team 1
+! Team 2
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1559563.html ODI 5046] || 25 October || {{cr|UAE}} || {{cr|NED}} || [[ICC Academy Ground]], [[Dubai]] || {{cr|NED}} by 3 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1559564.html ODI 5048] || 27 October || {{cr|NED}} || {{cr|OMA}} || [[ICC Academy Ground]], [[Dubai]] || {{cr|NED}} by 106 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1559565.html ODI 5051] || 29 October || {{cr|UAE}} || {{cr|OMA}} || [[ICC Academy Ground]], [[Dubai]] || {{cr|UAE}} by 4 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1559566.html ODI 5054] || 31 October || {{cr|UAE}} || {{cr|NED}} || [[ICC Academy Ground]], [[Dubai]] || {{cr|UAE}} by 5 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1559567.html ODI 5057] || 2 November || {{cr|NED}} || {{cr|OMA}} || [[ICC Academy Ground]], [[Dubai]] || {{cr|NED}} by 7 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1559568.html ODI 5059] || 4 November || {{cr|UAE}} || {{cr|OMA}} || [[ICC Academy Ground]], [[Dubai]] || {{cr|UAE}} by 42 runs
+|}
+
+===Zimbabwe against Afghanistan in the UAE===
+{{main|Zimbabwean cricket team against Afghanistan in the UAE in 2026–27}}
+
+{| class="wikitable"
+|+
+! colspan="4" | T20I series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1555120.html T20I 4222] || 27 October || [[Sharjah Cricket Stadium]], [[Sharjah]] || {{cr|AFG}} by 37 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1555121.html T20I 4223] || 29 October || [[Sharjah Cricket Stadium]], [[Sharjah]] || {{cr|AFG}} by 19 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1555122.html T20I 4226] || 1 November || [[Sharjah Cricket Stadium]], [[Sharjah]] || {{cr|AFG}} by 7 wickets
+|-
+! colspan="4"| Test series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1555123.html Test 2642] || 5–9 November || [[Sharjah Cricket Stadium]], [[Sharjah]] || Match drawn
+|-
+| [https://www.cricinfo.com/ci/engine/match/1555124.html Test 2643] || 13–17 November || [[Sharjah Cricket Stadium]], [[Sharjah]] || {{cr|ZIM}} by 57 runs
+|}
+
+===West Indies in Bangladesh===
+{{main|West Indian cricket team in Bangladesh in 2026–27}}
+
+{| class="wikitable"
+|-
+! colspan="4"| {{nowrap|[[2025–2027 World Test Championship|2025–2027 ICC World Test Championship]] – Test series}}
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1553295.html Test 2640] || 28–31 October || [[Sher-e-Bangla National Cricket Stadium]], [[Dhaka]] || {{cr|WIN}} by 8 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1553296.html Test 2641] || 5–9 November || [[Sylhet International Cricket Stadium]], [[Sylhet]] || Match drawn
+|}
+
+==November==
+===2026 ACC Under-19 Asia Cup===
+{{main|2026 ACC Under-19 Asia Cup}}
+
+===2026 Women's Emerging Nations Trophy===
+{{main|2026 Women's Emerging Nations Trophy}}
+; Group stage
+{{#section:2026 Women's Emerging Nations Trophy|GroupA}}
+{{#section:2026 Women's Emerging Nations Trophy|GroupB}}
+
+{| class="wikitable"
+! colspan="6" |Group stage
+|-
+! No.
+! Date
+! Team 1
+! Team 2
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557543.html WT20I 3059] || 12 November || {{crw|IRE}} || {{crw|SL}} || Karwan Cricket Ground, [[Ajman]] || {{crw|SL}} by 10 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557544.html WT20I 3060] || 12 November || {{crw|PNG}} || {{crw|SCO}} || Seven Districts Ground, [[Ajman]] || {{crw|SCO}} by 7 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557545.html WT20I 3062] || 12 November || {{crw|BAN}} || {{crw|PAK}} || Karwan Cricket Ground, [[Ajman]] || {{crw|PAK}} by 8 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557546.html WT20I 3063] || 12 November || {{crw|NED}} || {{crw|THA}} || Seven Districts Ground, [[Ajman]] || {{crw|NED}} by 5 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557547.html WT20I 3065] || 13 November || {{crw|SCO}} || {{crw|SL}} || Karwan Cricket Ground, [[Ajman]] || {{crw|SL}} by 6 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557548.html WT20I 3066] || 13 November || {{crw|UAE}} || {{crw|IRE}} || Seven Districts Ground, [[Ajman]] || {{crw|IRE}} by 61 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557549.html WT20I 3067] || 13 November || {{crw|PAK}} || {{crw|THA}} || Karwan Cricket Ground, [[Ajman]] || {{crw|PAK}} by 24 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557550.html WT20I 3068] || 13 November || {{crw|BAN}} || {{crw|ZIM}} || Seven Districts Ground, [[Ajman]] || {{crw|BAN}} by 9 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557551.html WT20I 3071] || 15 November || {{crw|THA}} || {{crw|ZIM}} || Karwan Cricket Ground, [[Ajman]] || {{crw|ZIM}} by 28 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557552.html WT20I 3072] || 15 November || {{crw|NED}} || {{crw|PAK}} || Seven Districts Ground, [[Ajman]] || {{crw|NED}} by 8 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557553.html WT20I 3073] || 15 November || {{crw|UAE}} || {{crw|SCO}} || Karwan Cricket Ground, [[Ajman]] || {{crw|SCO}} by 7 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557554.html WT20I 3074] || 15 November || {{crw|PNG}} || {{crw|SL}} || Seven Districts Ground, [[Ajman]] || {{crw|SL}} by 67 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557555.html WT20I 3075] || 16 November || {{crw|BAN}} || {{crw|NED}} || Karwan Cricket Ground, [[Ajman]] || {{crw|NED}} by 5 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557556.html WT20I 3076] || 16 November || {{crw|PAK}} || {{crw|ZIM}} || Seven Districts Ground, [[Ajman]] || {{crw|PAK}} by 51 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557557.html WT20I 3077] || 16 November || {{crw|IRE}} || {{crw|PNG}} || Karwan Cricket Ground, [[Ajman]] || {{crw|IRE}} by 45 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557558.html WT20I 3078] || 16 November || {{crw|UAE}} || {{crw|SL}} || Seven Districts Ground, [[Ajman]] || {{crw|SL}} by 5 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557559.html WT20I 3079] || 18 November || {{crw|UAE}} || {{crw|PNG}} || Karwan Cricket Ground, [[Ajman]] || {{crw|UAE}} by 70 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557560.html WT20I 3080] || 18 November || {{crw|IRE}} || {{crw|SCO}} || Seven Districts Ground, [[Ajman]] || {{crw|SCO}} by 8 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557561.html WT20I 3081] || 18 November || {{crw|NED}} || {{crw|ZIM}} || Karwan Cricket Ground, [[Ajman]] || {{crw|ZIM}} by 34 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557562.html WT20I 3082] || 18 November || {{crw|BAN}} || {{crw|THA}} || Seven Districts Ground, [[Ajman]] || {{crw|BAN}} by 3 runs
+|}
+; Super six
+{{#section:2026 Women's Emerging Nations Trophy|SuperSix}}
+
+{| class="wikitable"
+! colspan="6" |Super six
+|-
+! No.
+! Date
+! Team 1
+! Team 2
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557563.html WT20I 3084] || 20 November || {{crw|NED}} || {{crw|SCO}} || Karwan Cricket Ground, [[Ajman]] || {{crw|NED}} by 7 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557564.html WT20I 3085] || 20 November || {{crw|SL}} || {{crw|ZIM}} || Seven Districts Ground, [[Ajman]] || {{crw|SL}} by 9 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557565.html WT20I 3086] || 20 November || {{crw|IRE}} || {{crw|PAK}} || Karwan Cricket Ground, [[Ajman]] || {{crw|IRE}} by 9 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557566.html WT20I 3089] || 22 November || {{crw|NED}} || {{crw|SL}} || Karwan Cricket Ground, [[Ajman]] || {{crw|SL}} by 9 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557567.html WT20I 3090] || 22 November || {{crw|PAK}} || {{crw|SCO}} || Seven Districts Ground, [[Ajman]] || {{crw|PAK}} by 9 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557568.html WT20I 3091] || 22 November || {{crw|IRE}} || {{crw|ZIM}} || Karwan Cricket Ground, [[Ajman]] || {{crw|IRE}} by 3 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557569.html WT20I 3093] || 23 November || {{crw|PAK}} || {{crw|SL}} || Karwan Cricket Ground, [[Ajman]] || {{crw|SL}} by 4 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557570.html WT20I 3094] || 23 November || {{crw|SCO}} || {{crw|ZIM}} || Karwan Cricket Ground, [[Ajman]] || {{crw|SCO}} by 74 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557571.html WT20I 3095] || 23 November || {{crw|IRE}} || {{crw|NED}} || Seven Districts Ground, [[Ajman]] || {{crw|IRE}} by 44 runs
+|-
+! colspan="6" |Final
+|-
+| [https://www.cricinfo.com/ci/engine/match/1557572.html WT20I 3098] || 25 November || {{crw|IRE}} || {{crw|SL}} || Karwan Cricket Ground, [[Ajman]] || {{crw|SL}} by 6 wickets
+|}
+
+=== England in Australia ===
+{{Main|English cricket team in Australia in 2026–27}}
+
+{| class="wikitable"
+|-
+! colspan="4"| ODI series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528703.html ODI 5063] || 13 November || [[Perth Stadium]], [[Perth]] || {{cr|AUS}} by 7 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528704.html ODI 5065] || 15 November || [[Adelaide Oval]], [[Adelaide]] || {{cr|ENG}} by 135 runs
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528705.html ODI 5066] || 18 November || [[Bellerive Oval]], [[Hobart]] || {{cr|ENG}} by 97 runs
+|-
+! colspan="4"| T20I series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528706.html T20I 4235] || 21 November || [[Melbourne Cricket Ground]], [[Melbourne]] || {{cr|AUS}} by 3 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528707.html T20I 4236] || 24 November || [[Carrara Stadium]], [[Gold Coast, Queensland|Gold Coast]] || {{cr|ENG}} by 8 wickets
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528708.html T20I 4237] || 27 November || [[The Gabba]], [[Brisbane]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528709.html T20I 4238] || 29 November || [[Sydney Cricket Ground]], [[Sydney]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528710.html 5th T20I] || 2 December || [[Manuka Oval]], [[Canberra]] ||
+|-
+! colspan="4"| Only Test
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528715.html Only Test] || 11–15 March || [[Melbourne Cricket Ground]], [[Melbourne]] || 
+|}
+
+=== Bangladesh in South Africa===
+{{Main|Bangladeshi cricket team in South Africa in 2026–27}}
+
+{| class="wikitable"
+|-
+! colspan="4"| {{nowrap|[[2025–2027 World Test Championship|2025–2027 ICC World Test Championship]] – Test series}}
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1525662.html Test 2645] || 15–19 November || [[Wanderers Stadium]], [[Johannesburg]] || {{cr|SA}} by 9 wickets 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1525663.html Test 2648] || 23–27 November || [[Centurion Park]], [[Centurion, South Africa|Centurion]] ||
+|-
+! colspan="4"| ODI series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1525664.html 1st ODI] || 1 December || [[Buffalo Park]], [[East London, South Africa|East London]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1525665.html 2nd ODI] || 4 December || [[St George's Park Cricket Ground]], [[Gqeberha]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1525666.html 3rd ODI] || 7 December || [[Newlands Cricket Ground]], [[Cape Town]] ||
+|-
+! colspan="4"| T20I series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1525667.html 1st T20I] || 10 December || [[De Beers Diamond Oval]], [[Kimberley, South Africa|Kimberley]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1525668.html 2nd T20I] || 12 December || [[Willowmoore Park]], [[Benoni, South Africa|Benoni]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1525669.html 3rd T20I] || 13 December || [[Centurion Park]], [[Centurion, South Africa|Centurion]] ||
+|}
+
+===2026 Asia Cup Rising Stars===
+{{main|2026 Asia Cup Rising Stars}}
+
+{{#section:2026 Asia Cup Rising Stars|GroupA}}
+{{#section:2026 Asia Cup Rising Stars|GroupB}}
+
+{| class="wikitable"
+! colspan="6" |Round-robin
+|- +
+! No.
+! Date
+! Team 1
+! Team 2
+! Venue
+! Result
+|- 
+| [https://www.cricinfo.com/ci/engine/match/1562342.html 1st Match] || 19 November || {{flagdeco|BAN}} [[Bangladesh A cricket team|Bangladesh A]] || {{cr|HK}} || [[University of Doha for Science and Technology Cricket Ground|UDST Cricket Ground]], [[Doha]] || {{flagdeco|BAN}} [[Bangladesh A cricket team|Bangladesh A]] by 8 wickets
+|- 
+| [https://www.cricinfo.com/ci/engine/match/1562343.html 2nd Match] || 19 November || {{flagdeco|AFG|cricket}} [[Afghanistan A cricket team|Afghanistan A]] || {{flagdeco|SL}} [[Sri Lanka A cricket team|Sri Lanka A]] || [[West End Park International Cricket Stadium]], [[Doha]] || {{flagdeco|SL}} [[Sri Lanka A cricket team|Sri Lanka A]] by 6 wickets
+|- 
+| [https://www.cricinfo.com/ci/engine/match/1562344.html 3rd Match] || 20 November || {{flagdeco|PAK}} [[Pakistan A cricket team|Pakistan Shaheens]] || {{cr|UAE}} || [[University of Doha for Science and Technology Cricket Ground|UDST Cricket Ground]], [[Doha]] || {{flagdeco|PAK}} [[Pakistan A cricket team|Pakistan Shaheens]] by 61 runs
+|- 
+| [https://www.cricinfo.com/ci/engine/match/1562345.html 4th Match] || 20 November || {{flagdeco|IND}} [[India A cricket team|India A]] || {{cr|NEP}} || [[West End Park International Cricket Stadium]], [[Doha]] || {{flagdeco|IND}} [[India A cricket team|India A]] by 306 runs
+|- 
+| [https://www.cricinfo.com/ci/engine/match/1562346.html 5th Match] || 21 November || {{cr|HK}} || {{flagdeco|SL}} [[Sri Lanka A cricket team|Sri Lanka A]] || [[University of Doha for Science and Technology Cricket Ground|UDST Cricket Ground]], [[Doha]] || {{flagdeco|SL}} [[Sri Lanka A cricket team|Sri Lanka A]] by 24 runs
+|- 
+| [https://www.cricinfo.com/ci/engine/match/1562347.html 6th Match] || 21 November || {{flagdeco|AFG|cricket}} [[Afghanistan A cricket team|Afghanistan A]] || {{flagdeco|BAN}} [[Bangladesh A cricket team|Bangladesh A]] || [[West End Park International Cricket Stadium]], [[Doha]] || {{flagdeco|BAN}} [[Bangladesh A cricket team|Bangladesh A]] by 1 wicket
+|- 
+| [https://www.cricinfo.com/ci/engine/match/1562348.html ODI 5067] || 22 November || {{cr|NEP}} || {{cr|UAE}} || [[University of Doha for Science and Technology Cricket Ground|UDST Cricket Ground]], [[Doha]] || {{cr|NEP}} by 6 wickets
+|- 
+| [https://www.cricinfo.com/ci/engine/match/1562349.html 8th Match] || 22 November || {{flagdeco|IND}} [[India A cricket team|India A]] || {{flagdeco|PAK}} [[Pakistan A cricket team|Pakistan Shaheens]] || [[West End Park International Cricket Stadium]], [[Doha]] || {{flagdeco|PAK}} [[Pakistan A cricket team|Pakistan Shaheens]] by 48 runs
+|- 
+| [https://www.cricinfo.com/ci/engine/match/1562350.html 9th Match] || 23 November || {{flagdeco|AFG|cricket}} [[Afghanistan A cricket team|Afghanistan A]] || {{cr|HK}} || [[University of Doha for Science and Technology Cricket Ground|UDST Cricket Ground]], [[Doha]] || {{flagdeco|AFG|cricket}} [[Afghanistan A cricket team|Afghanistan A]] by 7 wickets
+|- 
+| [https://www.cricinfo.com/ci/engine/match/1562351.html 10th Match] || 23 November || {{flagdeco|BAN}} [[Bangladesh A cricket team|Bangladesh A]] || {{flagdeco|SL}} [[Sri Lanka A cricket team|Sri Lanka A]] || [[West End Park International Cricket Stadium]], [[Doha]] || {{flagdeco|SL}} [[Sri Lanka A cricket team|Sri Lanka A]] by 7 wickets
+|- 
+| [https://www.cricinfo.com/ci/engine/match/1562352.html 11th Match] || 24 November || {{flagdeco|IND}} [[India A cricket team|India A]] || {{cr|UAE}} || [[University of Doha for Science and Technology Cricket Ground|UDST Cricket Ground]], [[Doha]] || {{flagdeco|IND}} [[India A cricket team|India A]] by 7 wickets
+|- 
+| [https://www.cricinfo.com/ci/engine/match/1562353.html 12th Match] || 24 November || {{cr|NEP}} || {{flagdeco|PAK}} [[Pakistan A cricket team|Pakistan Shaheens]] || [[West End Park International Cricket Stadium]], [[Doha]] || {{flagdeco|PAK}} [[Pakistan A cricket team|Pakistan Shaheens]] by 96 runs
+|- 
+! colspan="6" |Semi-finals
+|-
+| [https://www.cricinfo.com/ci/engine/match/1562354.html 13th Match] || 26 November || {{flagdeco|IND}} [[India A cricket team|India A]] || {{flagdeco|SL}} [[Sri Lanka A cricket team|Sri Lanka A]] || [[West End Park International Cricket Stadium]], [[Doha]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1562355.html 14th Match] || 27 November || {{flagdeco|BAN}} [[Bangladesh A cricket team|Bangladesh A]] || {{flagdeco|PAK}} [[Pakistan A cricket team|Pakistan Shaheens]] || [[West End Park International Cricket Stadium]], [[Doha]] || 
+|-
+! colspan="6" |Final
+|-
+| [https://www.cricinfo.com/ci/engine/match/1562356.html 15th Match] || 29 November || TBD || TBD || [[West End Park International Cricket Stadium]], [[Doha]] || 
+|}
+
+==December==
+=== 2026 Cricket World Cup Qualifier Play-off ===
+{{main|2026 Cricket World Cup Qualifier Play-off}}
+{{#section: 2026 Cricket World Cup Qualifier Play-off|PTS}}
+
+{| class="wikitable"
+! colspan="6" |Group stage
+|-
+! No.
+! Date
+! Team 1
+! Team 2
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561100.html 1st ODI] || 4 December || {{cr|NEP}} || {{cr|ITA}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561101.html 2nd ODI] || 4 December || {{cr|NAM}} || {{cr|UGA}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561102.html 3rd ODI] || 5 December || {{cr|JER}} || {{cr|UAE}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561103.html 4th ODI] || 5 December || {{cr|CAN}} || {{cr|KUW}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561104.html 5th ODI] || 6 December || {{cr|NEP}} || {{cr|UGA}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561105.html 6th ODI] || 6 December || {{cr|ITA}} || {{cr|NAM}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561106.html 7th ODI] || 7 December || {{cr|JER}} || {{cr|KUW}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561107.html 8th ODI] || 7 December || {{cr|CAN}} || {{cr|UAE}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561108.html 9th ODI] || 9 December || {{cr|CAN}} || {{cr|ITA}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561109.html 10th ODI] || 9 December || {{cr|JER}} || {{cr|UGA}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561110.html 11th ODI] || 10 December || {{cr|NEP}} || {{cr|UAE}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561111.html 12th ODI] || 10 December || {{cr|KUW}} || {{cr|NAM}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561112.html 13th ODI] || 12 December || {{cr|NEP}} || {{cr|JER}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561113.html 14th ODI] || 12 December || {{cr|CAN}} || {{cr|NAM}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561114.html 15th ODI] || 13 December || {{cr|KUW}} || {{cr|UGA}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561115.html 16th ODI] || 13 December || {{cr|ITA}} || {{cr|UAE}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561116.html 17th ODI] || 14 December || {{cr|NEP}} || {{cr|CAN}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561117.html 18th ODI] || 14 December || {{cr|JER}} || {{cr|NAM}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561118.html 19th ODI] || 15 December || {{cr|ITA}} || {{cr|UGA}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561119.html 20th ODI] || 15 December || {{cr|KUW}} || {{cr|UAE}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561120.html 21st ODI] || 17 December || {{cr|ITA}} || {{cr|KUW}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561121.html 22nd ODI] || 17 December || {{cr|CAN}} || {{cr|JER}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561122.html 23rd ODI] || 18 December || {{cr|NEP}} || {{cr|NAM}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561123.html 24th ODI] || 18 December || {{cr|UGA}} || {{cr|UAE}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561124.html 25th ODI] || 20 December || {{cr|NAM}} || {{cr|UAE}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561125.html 26th ODI] || 20 December || {{cr|ITA}} || {{cr|JER}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561126.html 27th ODI] || 21 December || {{cr|NEP}} || {{cr|KUW}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1561127.html 28th ODI] || 21 December || {{cr|CAN}} || {{cr|UGA}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
+|}
+
+===New Zealand in Australia===
+{{main| New Zealand cricket team in Australia in 2026–27}}
+
+{| class="wikitable"
+|-
+! colspan="4"| {{nowrap|[[2025–2027 World Test Championship|2025–2027 ICC World Test Championship]] – Test series}}
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528711.html 1st Test] || 9–13 December || [[Perth Stadium]], [[Perth]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528712.html 2nd Test] || 17–21 December || [[Adelaide Oval]], [[Adelaide]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528713.html 3rd Test] || 26–30 December || [[Melbourne Cricket Ground]], [[Melbourne]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528714.html 4th Test] || 4–8 January || [[Sydney Cricket Ground]], [[Sydney]] ||
+|}
+
+===Pakistan women in the West Indies===
+{{main|Pakistan women's cricket team in the West Indies in 2026–27}}
+
+{| class="wikitable"
+|+
+! colspan="4" | WT20I series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| 1st WT20I || 8 December || [[Windsor Park (Dominica)|Windsor Park]], [[Dominica]] ||
+|-
+| 2nd WT20I || 10 December || [[Windsor Park (Dominica)|Windsor Park]], [[Dominica]] ||
+|-
+| 3rd WT20I || 12 December || [[Windsor Park (Dominica)|Windsor Park]], [[Dominica]] ||
+|-
+! colspan="4" | {{nowrap|[[2025–2029 ICC Women's Championship]] — WODI series}}
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| 1st WODI || 15 December || [[Windsor Park (Dominica)|Windsor Park]], [[Dominica]] ||
+|-
+| 2nd WODI || 17 December || [[Windsor Park (Dominica)|Windsor Park]], [[Dominica]] ||
+|-
+| 3rd WODI || 20 December || [[Windsor Park (Dominica)|Windsor Park]], [[Dominica]] ||
+|}
+
+===India women in South Africa===
+{{main|India women's cricket team in South Africa in 2026–27}}
+{| class="wikitable"
+|-
+! colspan="4"| WTest match
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1543896.html Only WTest] || 9–12 December || [[St George's Park Cricket Ground]], [[Gqeberha]] ||
+|-
+! colspan="4"| {{nowrap|[[2025–2029 ICC Women's Championship]] — WODI series}}
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1543893.html 1st WODI] || 16 December || [[Boland Park]], [[Paarl]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1543894.html 2nd WODI] || 19 December || [[Newlands Cricket Ground]], [[Cape Town]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1543895.html 3rd WODI] || 22 December || [[Mangaung Oval|Maunguang Oval]], [[Bloemfontein]] || 
+|-
+! colspan="4"| WT20I series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1548868.html 1st WT20I] || 26 December || [[Willowmoore Park]], [[Benoni, South Africa|Benoni]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1548869.html 2nd WT20I] || 29 December || [[JB Marks Oval]], [[Potchefstroom]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1548870.html 3rd WT20I] || 30 December || [[JB Marks Oval]], [[Potchefstroom]] || 
+|-
+|}
+
+===Bangladesh women in New Zealand===
+{{main|Bangladesh women's cricket team in New Zealand in 2026–27}}
+
+{| class="wikitable"
+|+
+! colspan="4" | WT20I series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539521.html 1st WT20I] || 10 December || [[Saxton Oval]], [[Nelson, New Zealand|Nelson]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539522.html 2nd WT20I] || 12 December || [[Saxton Oval]], [[Nelson, New Zealand|Nelson]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539523.html 3rd WT20I] || 15 December || [[Basin Reserve]], [[Wellington]] ||
+|-
+! colspan="4" | WODI series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539524.html 1st WODI] || 18 December || [[Basin Reserve]], [[Wellington]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539525.html 2nd WODI] || 21 December || [[Bay Oval]], [[Tauranga]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539526.html 3rd WODI] || 23 December || [[Bay Oval]], [[Tauranga]] ||
+|}
+
+===Sri Lanka  in India===
+{{main|Sri Lankan cricket team in India in 2026–27}}
+
+{| class="wikitable"
+|+
+! colspan="4"| ODI series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1529235.html 1st ODI] || 13 December || [[ACA–VDCA Cricket Stadium]], [[Visakhapatnam]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1529236.html 2nd ODI] || 16 December || [[M. Chinnaswamy Stadium]], [[Bengaluru]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1529237.html 3rd ODI] || 19 December || [[Narendra Modi Stadium]], [[Ahmedabad]] ||
+|-
+! colspan="4"| T20I Series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1529238.html 1st T20I] || 22 December || [[Niranjan Shah Stadium]], [[Rajkot]] ||
+|-    
+| [https://www.cricinfo.com/ci/engine/match/1529239.html 2nd T20I] || 24 December || [[Barabati Stadium]], [[Cuttack]] ||
+|-    
+| [https://www.cricinfo.com/ci/engine/match/1529240.html 3rd T20I] || 27 December || [[Maharashtra Cricket Association Stadium]], [[Pune]] ||
+|}
+
+===Australia women in Sri Lanka===
+{{main|Australia women's cricket team in Sri Lanka in 2026–27}}
+{| class="wikitable"
+|-
+! colspan="4"| {{nowrap|[[2025–2029 ICC Women's Championship]] — WODI series}}
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| 1st WODI || 15 December || [[Rangiri Dambulla International Stadium]], [[Dambulla]] ||
+|-
+| 2nd WODI || 18 December || [[Rangiri Dambulla International Stadium]], [[Dambulla]] || 
+|-
+| 3rd WODI || 20 December || [[Rangiri Dambulla International Stadium]], [[Dambulla]] || 
+|}
+
+===England in South Africa===
+{{main|English cricket team in South Africa in 2026–27}}
+{| class="wikitable"
+|-
+! colspan="4"| {{nowrap|[[2025–2027 World Test Championship|2025–2027 ICC World Test Championship]] – Test series}}
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1525671.html 1st Test] || 17–21 December || [[Wanderers Stadium]], [[Johannesburg]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1525672.html 2nd Test] || 26–30 December || [[Centurion Park]], [[Centurion, South Africa|Centurion]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1525673.html 3rd Test] || 3–7 January || [[Newlands Cricket Ground]], [[Cape Town]] || 
+|-
+! colspan="4"| ODI series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1525674.html 1st ODI] || 10 January || [[Boland Park]], [[Paarl]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1525675.html 2nd ODI] || 13 January || [[Mangaung Oval]], [[Bloemfontein]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1525676.html 3rd ODI] || 15 January || [[Mangaung Oval]], [[Bloemfontein]] ||
+|}
+
+==January==
+===Zimbabwe  in India===
+{{main|Zimbabwean cricket team in India in 2026–27}}
+
+{| class="wikitable"
+|+
+! colspan="4"| ODI series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1529241.html 1st ODI] || 3 January || [[Eden Gardens]], [[Kolkata]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1529242.html 2nd ODI] || 6 January || [[Rajiv Gandhi International Cricket Stadium]], [[Hyderabad]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1529243.html 3rd ODI] || 9 January || [[Wankhede Stadium]], [[Mumbai]] ||
+|}
+
+===Sri Lanka in New Zealand===
+{{main|Sri Lanka cricket team in New Zealand in 2026–27}}
+{| class="wikitable"
+|+
+! colspan="4" | ODI series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539444.html 1st ODI] || 16 January || [[McLean Park]], [[Napier, New Zealand|Napier]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539445.html 2nd ODI] || 19 January || [[Basin Reserve]], [[Wellington]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539446.html 3rd ODI] || 22 January || [[University of Otago Oval]], [[Dunedin]] ||
+|-
+! colspan="4" | T20I series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539447.html 1st T20I] || 26 January || [[Hagley Oval]], [[Christchurch]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539448.html 2nd T20I] || 29 January || [[Saxton Oval]], [[Nelson, New Zealand|Nelson]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539449.html 3rd T20I] || 31 January || [[Saxton Oval]], [[Nelson, New Zealand|Nelson]] ||
+|-
+! colspan="4"| {{nowrap|[[2025–2027 World Test Championship|2025–2027 ICC World Test Championship]] – Test series}}
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539450.html 1st Test] || 4–8 February || [[Bay Oval]], [[Tauranga]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1539451.html 2nd Test] || 12–16 February || [[Seddon Park]], [[Hamilton, New Zealand|Hamilton]] ||
+|}
+
+===2027 ICC Under-19 Women's T20 World Cup===
+{{main|2027 Under-19 Women's T20 World Cup}}
+
+===Australia in India===
+{{main|Australian cricket team in India in 2026–27}}
+
+{| class="wikitable"
+|+
+! colspan="4"| {{nowrap|[[2025–2027 World Test Championship|2025–2027 ICC World Test Championship]] – Test series}}
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1529244.html 1st Test] || 21–25 January || [[Vidarbha Cricket Association Stadium]], [[Nagpur]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1529245.html 2nd Test] || 29 January–2 February || [[M. A. Chidambaram Stadium]], [[Chennai]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1529246.html 3rd Test] || 11–15 February || [[Assam Cricket Association Stadium]], [[Guwahati]] ||
+|-    
+| [https://www.cricinfo.com/ci/engine/match/1529247.html 4th Test] || 19–23 February || [[JSCA International Stadium Complex]], [[Ranchi]] ||
+|-    
+| [https://www.cricinfo.com/ci/engine/match/1529248.html 5th Test] || 27 February–3 March || [[Narendra Modi Stadium]], [[Ahmedabad]] ||
+|}
+
+==February==
+===England women in Sri Lanka===
+{{main| England women's cricket team in Sri Lanka in 2026–27}}
+
+{| class="wikitable"
+|-
+! colspan="4" | WT20I series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| 1st WT20I || 1 February || [[Pallekele International Cricket Stadium]], [[Kandy]] || 
+|-
+| 2nd WT20I || 3 February || [[Pallekele International Cricket Stadium]], [[Kandy]] || 
+|-
+| 3rd WT20I || 5 February || [[Pallekele International Cricket Stadium]], [[Kandy]] ||
+|-
+! colspan="4"| {{nowrap|[[2025–2029 ICC Women's Championship]] — WODI series}}
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| 1st WODI || 4 March || [[Rangiri Dambulla International Stadium]], [[Dambulla]] || 
+|-
+| 2nd WODI || 6 March || [[Rangiri Dambulla International Stadium]], [[Dambulla]] || 
+|-
+| 3rd WODI || 8 March || [[Rangiri Dambulla International Stadium]], [[Dambulla]] ||  
+|}
+
+===England in Bangladesh===
+{{main| English cricket team in Bangladesh in 2026–27}}
+
+{| class="wikitable"
+|-
+! colspan="4"| {{nowrap|[[2025–2027 World Test Championship|2025–2027 ICC World Test Championship]] – Test series}}
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| 1st Test ||  ||  ||
+|-
+| 2nd Test ||  ||  ||
+|}
+
+===South Africa in Sri Lanka===
+{{main| South African cricket team in Sri Lanka in 2026–27}}
+
+{| class="wikitable"
+|-
+! colspan="4"| {{nowrap|[[2025–2027 World Test Championship|2025–2027 ICC World Test Championship]] – Test series}}
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| 1st Test ||  ||  ||
+|-
+| 2nd Test ||  ||  ||
+|}
+
+===2027 Women's Champions Trophy===
+{{main|2027 ICC Women's Champions Trophy}}
+
+===2027 Cricket World Cup Qualifier===
+{{main|2027 Cricket World Cup Qualifier}}
+
+==March==
+===Australia women in South Africa===
+{{main|Australia women's cricket team in South Africa in 2026–27}}
+
+{| class="wikitable"
+|-
+! colspan="4"| WT20I series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1543897.html 1st WT20I] || 24 March || [[De Beers Diamond Oval]], [[Kimberley, South Africa|Kimberley]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1543898.html 2nd WT20I] || 27 March || [[Willowmoore Park]], [[Benoni, South Africa|Benoni]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1543899.html 3rd WT20I] || 30 March || [[JB Marks Oval]], [[Potchefstroom]] || 
+|-
+! colspan="4"| {{nowrap|[[2025–2029 ICC Women's Championship]] — WODI series}}
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1543900.html 1st WODI] || 3 April || [[Kingsmead Cricket Ground]], [[Durban]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1543901.html 2nd WODI] || 7 April || [[Boland Park]], [[Paarl]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1543902.html 3rd WODI] || 10 April || [[St George's Park Cricket Ground]], [[Gqeberha]] ||
+|-
+! colspan="4"| WTest match
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1543903.html Only WTest] || 15–18 April || [[Buffalo Park]], [[East London, South Africa|East London]] ||
+|}
+
+===Bangladesh in Nepal===
+{{Main|Bangladeshi cricket team in Nepal in 2026–27}}
+
+{| class="wikitable"
+|+
+! colspan="4" | T20I series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1554983.html 1st T20I] || 26 March || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1554984.html 2nd T20I] || 28 March || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+|-
+| [https://www.cricinfo.com/ci/engine/match/1554985.html 3rd T20I] || 30 March || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+|}
+
+==See also==
+* [[Associate international cricket in 2026–27]] 
+* [[International cricket in 2026]]
+* [[International cricket in 2027]]
+
+== References ==
+{{Reflist}}
+
+{{International cricket seasons}}
+{{International cricket in 2026–27}}
+
+[[Category:2026 in cricket]]
+[[Category:2027 in cricket]]
+[[Category:International cricket competitions in 2026–27]]
+[[Category:International cricket competitions by season]]
+[[Category:Current cricket seasons]]

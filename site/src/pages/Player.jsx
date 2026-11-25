@@ -2,6 +2,7 @@
 // Every competition on its own row (never added together), each labelled "in the data since"; official totals beside them.
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
+import DataGap from "../components/DataGap.jsx";
 import { useCrumb } from "../components/Crumbs.jsx";
 import { Btn, SectionHead, Table } from "../components/hub.jsx";
 import { fmtDate } from "../lib/format.js";
@@ -29,6 +30,8 @@ export default function Player() {
   if (err) return <section className="mx-auto max-w-[1200px] px-4 pt-12"><p>No profile for this player (profiles cover players since 2023 for full-member teams and in our leagues). <Link className="underline" to="/players">Find a player</Link></p></section>;
   if (!p) return <div className="mx-auto max-w-[1200px] px-4 pt-12 display text-sm text-steel" role="status">Loading…</div>;
   const bat = p.comps.filter((c) => c.bat), bowl = p.comps.filter((c) => c.bowl && c.bowl.balls);
+  // One banner per national team / league he currently plays for (teamComps from the export).
+  const gaps = Object.entries(p.teamComps || {}).filter(([c], i, a) => !/^(test|odi|t20i)_/.test(c) || a.findIndex(([x]) => /^(test|odi|t20i)_/.test(x)) === i);
   const M = fam ? p.matchups[fam] : null;
   return (
     <article className="mx-auto max-w-[1200px] px-4 pt-6 pb-16">
@@ -38,6 +41,8 @@ export default function Player() {
         Played {fmtDate(p.first)} to {fmtDate(p.last)} in the data{p.name !== p.scorecard ? `; scorecard name ${p.scorecard}` : ""}.
         {!p.fullNameSourced ? <Note label="About the name">Full name not yet sourced: scorecard name shown.</Note> : null}
       </p>
+
+      {gaps.map(([c, t]) => <DataGap key={c + t} teams={[t]} comp={c} className="mt-4" />)}
 
       {bat.length ? <>
         <SectionHead id="batting" kicker="Batting" title="By competition" />

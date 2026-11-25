@@ -1,0 +1,1965 @@
+{{short description|Cricket tournament}}
+{{For|the men's tournament|2026–27 Big Bash League season}}
+{{use Australian English|date=April 2026}}
+{{Use dmy dates|date=April 2026}}
+{{Infobox cricket tournament
+| name = 2026–27 Women's Big Bash League
+| image = 
+| fromdate = 29 October 
+| todate = 5 December 2026
+| administrator = [[Cricket Australia]]
+| cricket format = [[Women's Twenty20|Twenty20]]
+| tournament format = Double [[Round-robin tournament|round-robin]] and knockout finals
+| champions = 
+| runner up = 
+| count = 
+| participants = 8
+| matches = 43
+| attendance = 
+| player of the series = 
+| most runs = 
+| most wickets = 
+| previous_year = 2025–26
+| previous_tournament = 2025–26 Women's Big Bash League season
+| next_year = 2027–28
+| next_tournament = 2027–28 Women's Big Bash League season
+| website = {{URL|https://www.cricket.com.au/matches/series/CA:4687/weber-wbbl-12|WBBL}}
+}}
+
+The '''2026–27 Women's Big Bash League season''' or '''WBBL|12''' is the 12th season of the [[Women's Big Bash League]] (WBBL). The tournament started on 29 October 2026 and the final is scheduled to be held on 5 December 2026. The [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]] are the defending champions.
+
+== Background ==
+The [[Women's Big Bash League]] is a professional [[Women's Twenty20]] [[cricket]] league held in Australia and organised by [[Cricket Australia]].<ref name="WBBL">{{Cite web|url=https://www.cricket.com.au/news/4597039/ultimate-guide-womens-big-bash-league-2026-2027-wbbl-wbbl12-broadcast-streaming-details-how-to-watch-schedule-tickets-fixtures-new-season?|title=Ultimate Guide: All you need to know for WBBL{{!}}12|access-date=28 October 2026|work=Cricket Australia}}</ref><ref>{{Cite web|url=https://www.wisden.com/cricket-news/wbbl-2026-all-you-need-to-know-full-schedule-squads-venues-and-match-timings-for-womens-big-bash-league-2026|title=WBBL 2026, all you need to know: Full schedule, squads, venues and match timings for Women's Big bash League 2026|access-date=28 October 2026|work=Wisden}}</ref> It was first held in [[2015–16 Women's Big Bash League season|2015–16]], following the creation of the [[Big Bash League|men's league]] a few years prior, with the 2026–27 season marking its twelfth edition.<ref>{{Cite web |last=McGlashan |first=Andrew |date=2 July 2026 |url=https://www.espncricinfo.com/story/wbbl-still-the-best-competition-despite-growth-of-wpl-and-hundred-1543928 |title=WBBL still 'the best' competition despite growth of WPL and Hundred |access-date=2 July 2026 |work=Cricinfo}}</ref><ref>{{Cite web|url=https://www.cricket.com.au/news/4597648/womens-big-bash-wbbl12-season-preview-launch-ellyse-perry-sophie-devine?tags=9037|title=The benchmark': stars hail WBBL ahead of new season|access-date=23 October 2026|work=Cricinfo}}</ref> The eleventh edition was won by the [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]], who defeated the [[Perth Scorchers (WBBL)|Perth Scorchers]] in the final.<ref>{{Cite web |author=Australia Associated Press (AAP) |date=13 December 2025 |title=Lizelle Lee's 77* takes Hobart Hurricanes to first WBBL win |url=https://www.cricinfo.com/series/women-s-big-bash-league-2025-26-1490537/hobart-hurricanes-women-vs-perth-scorchers-women-final-1494568/match-report |access-date=2 July 2026 |work=Cricinfo}}</ref>
+
+=== Format changes ===
+Over-rate penalty rules will be changed enforcing full [[Powerplay (cricket)|powerplay]] restrictions on teams who breach the over-rate timer.<ref>{{cite web |last=Paynter |first=Jack |date=31 August 2026 |title=Big Bash batters to benefit from change to over-rate penalties |url=https://www.cricket.com.au/news/4568917/big-bash-league-batters-to-benefit-from-tougher-over-rate-penalties-bbl16-wbbl12-playing-conditions-changes-countdown-timer-powerplay |website=Cricket Australia |access-date=1 September 2026}}</ref><ref>{{Cite web|url=https://femalecricket.com/women-cricket-news/99003-wbbl-2026-finals-format-explained-knockout-challenger-and-final-dates.html|title=WBBL 2026 Finals Format Explained: Knockout, Challenger and Final Dates|access-date=26 October 2026|work=Female Cricket}}</ref>
+
+===Schedule===
+On 18 June 2026, [[Cricket Australia]] announced the schedule for the 12th season of the [[Women's Big Bash League]].<ref>{{Cite web|url=https://www.cricket.com.au/news/4529034/wbbl12-season-womens-big-bash-league-opening-day-double-header-melbourne-stars-renegades-new-era-under-lights-junction-oval |title=Melbourne teams begin new era to light up WBBL season |access-date=2 July 2026 |work=Cricket Australia}}</ref> The competition was scheduled to be held from 29 October to 5 December 2026, with the opening match featuring [[Melbourne Renegades]] against [[Sydney Thunder]] at [[Junction Oval]] in [[Melbourne]].<ref>{{Cite web |date=2 July 2026 |url=https://www.cricbuzz.com/cricket-news/139416/junction-oval-to-host-wbbl-2026-opening-day-double-header-cricbuzzcom |title=Junction Oval to host WBBL 2026 opening day double-header |access-date=2 July 2026 |work=Cricbuzz}}</ref> The final was scheduled to take place on 5 December 2026.<ref>{{Cite web|url=https://www.cricinfo.com/story/faqs-what-s-in-store-for-you-at-wbbl-2026-27-1559624|title=FAQs - What's in store for you at WBBL 2026-27?|access-date=26 October 2026|work=Cricinfo}}</ref>
+
+== Teams ==
+{| class="wikitable"
+|+
+!scope="col" style="background:#000028; color:white; text-align:center;"| Team
+!scope="col" style="background:#000028; color:white; text-align:center;"| Home ground(s)
+!scope="col" style="background:#000028; color:white; text-align:center;"| Captain
+!scope="col" style="background:#000028; color:white; text-align:center;"| Head coach<ref name="SquadCoach">{{Cite web |date=2 September 2026 |url=https://www.cricket.com.au/news/4434038/wbbl12-player-squads-lists-movement-signings-contracts-womens-big-bash-renegades-stars-hurricanes-heat-scorchers-strikers-thunder-sixers?tags=9037 |title=Full squads: How each club's list is shaping up for WBBL{{!}}12|access-date=3 September 2026 |work=Cricket Australia}}</ref>
+!scope="col" style="background:#000028; color:white; text-align:center;"|ref
+|-
+| [[2026–27 Adelaide Strikers (WBBL) season|Adelaide Strikers]]
+| [[Karen Rolton Oval]]
+| [[Tahlia McGrath]]
+| [[Luke Williams (cricketer)|Luke Williams]]
+|<ref>{{Cite web|url=https://www.cricket.com.au/news/4594248/adelaide-strikers-womens-big-bash-wbbl12-season-preview-schedule-recruits-squad-internationals-overseas-players-mcgrath-schutt-brown-ecclestone-bouchier-wolvaardt|title=Clean slate for Strikers following 'unique' season|access-date=23 October 2026|work=Cricket Australia}}</ref><ref>{{Cite web|url=https://www.cricket.com.au/news/4600007/a-good-problem-tahlia-mcgrath-relishing-wbbl-opportunities-australia-cricket?|title=Forgotten star hopes WBBL can revitalise her Australian career|access-date=28 October 2026|work=Cricinfo}}</ref>
+|-
+| [[2026–27 Brisbane Heat (WBBL) season|Brisbane Heat]]
+| [[Allan Border Field]]
+| [[Georgia Redmayne]]
+| Mark Sorell
+|<ref>{{Cite web|url=https://www.cricket.com.au/news/4597017/brisbane-heat-womens-big-bash-wbbl12-season-preview-schedule-recruits-squad-internationals-overseas-players-redmayne-prendergast-glenn-jonassen-knott-ginger-hamilton|title=Back to basics as Heat look to snap winless streak|access-date=23 October 2026|work=Cricket Australia}}</ref><ref>{{Cite web|url=https://www.brisbaneheat.com.au/news/4580429/redmayne-leads-way-for-heat|title=Redmayne Leads Way For Heat|access-date=23 September 2026|work=Brisbane Heat}}</ref>
+|-
+| [[2026–27 Hobart Hurricanes (WBBL) season|Hobart Hurricanes]]
+| [[Bellerive Oval]]
+| [[Nicola Carey]]
+| [[Jude Coleman]]
+|<ref>{{Cite web|url=https://www.cricket.com.au/news/4598490/hobart-hurricanes-womens-big-bash-wbbl12-season-preview-schedule-recruits-squad-internationals-overseas-players-carey-graham-lee-henry-villani-athapaththu-coleman?|title=Hurricanes eye history despite missing key players|access-date=28 October 2026|work=Cricket Australia}}</ref><ref>{{Cite web|url=https://www.cricket.com.au/news/4599399/nicola-carey-hobart-hurricanes-captain-big-bash-leagues-2026-2027-wbbl-title-defence-villani-lee?tags=9037|title=Carey to lead Hurricanes' WBBL title defence|access-date=28 October 2026|work=Cricket Australia}}</ref>
+|-
+| [[2026–27 Melbourne Renegades (WBBL) season|Melbourne Renegades]]
+| [[Junction Oval]]
+| [[Sophie Molineux]]
+| Gavan Twining
+|<ref>{{Cite web|url=https://www.cricket.com.au/news/4594250/melbourne-renegades-womens-big-bash-wbbl12-season-preview-schedule-recruits-squad-internationals-overseas-players-molineux-matthews-wareham-tryon-dottin-vlaeminck|title=Molineux, Twining bring brash Aussie brand to the 'Gades|access-date=23 October 2026|work=Cricket Australia}}</ref><ref>{{cite web|title=Melbourne Renegades name Gavan Twining their WBBL coach|url=https://www.espncricinfo.com/story/melbourne-renegades-name-gavan-twining-their-wbbl-coach-1549801|website=Cricinfo|date=14 August 2026|access-date=28 October 2026}}</ref>
+|-
+| [[2026–27 Melbourne Stars (WBBL) season|Melbourne Stars]]
+| [[Junction Oval]]
+| [[Meg Lanning]]
+| [[Richard Pyrah]]
+|<ref>{{Cite web|url=https://www.cricket.com.au/news/4597282/melbourne-stars-womens-big-bash-wbbl12-season-preview-schedule-recruits-squad-internationals-overseas-players-lanning-sutherland-dean-jones-gibson-garth?tags=9037|title=Stars call on experienced heads to go deeper in WBBL{{!}}12|access-date=26 October 2026|work=cricket Australia}}</ref><ref>{{Cite web|url=https://www.cricket.com.au/news/4600037/meg-lanning-melbourne-stars-captain-wbbl12-womens-big-bash-t20-freelancer?|title=Relaxed Lanning eager to 'go with the flow' in captaincy return|access-date=28 October 2026|work=Cricinfo}}</ref>
+|-
+| [[2026–27 Perth Scorchers (WBBL) season|Perth Scorchers]]
+| [[WACA Ground]]
+| [[Beth Mooney]]
+| [[Becky Grundy]]
+|<ref>{{Cite web|url=https://www.cricket.com.au/news/4601003/beth-mooney-named-perth-scorchers-captain-big-bash-leagues-2026-2027-sophie-devine-becky-grundy-wbbl-captain?tags=9037&|title=Mooney to lead Scorchers as Devine's reign ends|access-date=30 October 2026|work=Cricinfo}}</ref>
+|-
+| [[2026–27 Sydney Sixers (WBBL) season|Sydney Sixers]]
+| [[North Sydney Oval]]
+| [[Ashleigh Gardner]]
+| Peter Clarke
+|<ref>{{Cite web|url=https://www.cricket.com.au/news/4594919/sydney-sixers-womens-big-bash-wbbl12-season-preview-schedule-recruits-squad-internationals-overseas-players-gardner-perry-dunkley-capsey-kerr|title=Strong, in-form list sets up Sixers for success in WBBL 12|access-date=23 October 2026|work=Cricket Australia}}</ref>
+|-
+| [[2026–27 Sydney Thunder (WBBL) season|Sydney Thunder]]
+| [[Drummoyne Oval]]
+| [[Phoebe Litchfield]]
+| [[Lisa Keightley]]
+|<ref>{{Cite web|url=https://www.cricket.com.au/news/4594921/sydney-thunder-womens-big-bash-wbbl12-season-preview-schedule-recruits-squad-internationals-overseas-players-litchfield-voll-bell-knight-darlington-learoyd|title=Canny recruits set Thunder on path to success|access-date=26 October 2026|work=Cricket Australia}}</ref><ref>{{Cite web|url=https://www.cricket.com.au/news/4600135/phoebe-litchfield-sydney-thunder-captain-wbbl12-womens-big-bash-league?tags=9037|title=Imposter no more: Litchfield embraces captaincy challenge|access-date=29 October 2026|work=Cricket Australia}}</ref>
+|}
+
+=== Personnel changes ===
+==== Coaching changes ====
+Peter Clarke became the head coach of the [[Sydney Sixers (WBBL)|Sydney Sixers]] in July 2026 following [[Matthew Mott]]'s move to the [[Sydney Sixers|men's team]].<ref>{{cite web |last=Malcolm |first=Alex |date=23 July 2026 |title=Peter Clarke named Sydney Sixers WBBL coach |url=https://www.cricinfo.com/story/peter-clarke-named-sydney-sixers-wbbl-coach-1547210 |website=Cricinfo |access-date=3 September 2026}}</ref> [[Richard Pyrah]] was announced as the head coach of the [[Melbourne Stars (WBBL)|Melbourne Stars]] in August, following [[Andy Christie]]'s move to assistant coach.<ref name="Stars">{{cite web |last=Jolly |first=Laura |date=25 August 2026 |title=Stars lock in Yorkshire mentor as new head coach for WBBL{{!}}12 |url=https://www.cricket.com.au/news/4565952/melbourne-stars-wbbl12-womens-big-bash-new-head-coach-richard-pyrah |website=Cricket Australia |access-date=3 September 2026}}</ref> That same month, Gavan Twining was announced as the head coach of the [[Melbourne Renegades (WBBL)|Melbourne Renegades]].<ref>{{cite press release |date=14 August 2026 |title=Gavan Twining appointed WBBL{{!}}12 Head Coach |url=https://www.melbournerenegades.com.au/news/4559239/gavan-twining-appointed-wbbl12-head-coach |website=Melbourne Renegades |publisher=Cricket Victoria |access-date=3 September 2026}}</ref>
+
+==== Captaincy changes ====
+Previous [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]] captain [[Elyse Villani]] announced her retirement from the Women's Big Bash League in December 2025.<ref>{{cite web |last=Jolly |first=Laura |date=13 December 2025 |title=Fairytale finish: Villani lifts trophy, calls time on Big Bash career |url=https://www.cricket.com.au/news/4419121/elyse-villani-hobart-hurricanes-perth-scorchers-wbbl11-final-womens-big-bash-ninja-stadium-retirement |website=Cricket Australia |access-date=3 September 2026}}</ref> [[Jess Jonassen]] stepped down also as captain in March 2026, but will continue to play.<ref>{{cite press release |date=10 March 2026 |title=JONASSEN STEPS DOWN AS CAPTAIN {{!}} Will Play On In WBBL{{!}}12 |url=https://www.brisbaneheat.com.au/news/4465362/jonassen-steps-down-as-captain-will-play-on-in-wbbl12 |website=Brisbane Heat |access-date=3 September 2026}}</ref>
+
+== Squads ==
+{{Main|List of 2026–27 Women's Big Bash League personnel signings}}
+Each team is allowed to sign an 15-player squad, including a maximum of 10 players signed before 27 August 2026.<ref>{{cite web |last=Paynter |first=Jack |date=26 August 2026 |title=Contracting changes set to boost earning power of Big Bash stars |url=https://www.cricket.com.au/news/4566624/big-bash-contracting-changes-announced-boost-earning-power-of-homegrown-australia-stars-overseas-player-draft-wbbl12-bbl16 |website=Cricket Australia |access-date=1 September 2026}}</ref> Teams are allowed to sign additional replacement players in the instance that one of their players is unavailable.<ref>{{cite web |last=Burnett |first=Adam |date=20 May 2014 |title=Dummies Guide to BBL contracts |url=https://www.cricket.com.au/news/3260980/dummies-guide-to-bbl-contracts |website=Cricket Australia |access-date=3 September 2026}}</ref> Following the removal of the International Player Draft, teams are able to sign foreign players directly.<ref>{{cite web |last=Malcolm |first=Alex |date=26 August 2026 |title=Australia and overseas stars set for BBL payday under new contracting rules |url=https://www.cricinfo.com/story/australia-and-overseas-stars-set-for-bbl-payday-under-new-contracting-rules-1551458 |website=Cricinfo |access-date=3 September 2026}}</ref>
+
+<div class="overflowbugx" style="overflow-x:auto;">
+{| class="wikitable" style="white-space:nowrap;"
+|+Squads contracted for the 2026–27 Women's Big Bash League season<ref name="SquadCoach" /><ref>{{cite web |title=Signings, overseas players: How the WBBL and BBL squads for 2026-27 stack up |url=https://www.cricinfo.com/story/signings-overseas-players-how-the-wbbl-and-bbl-squads-for-2026-27-stack-up-1551479 |website=Cricinfo |access-date=12 October 2026}}</ref><ref>{{cite web |title=WBBL{{!}}12 Player Movement Live Blog |url=https://www.cricket.com.au/news/4570831/wbbl-wbbl12-big-bash-follow-live-blog-player-movement-tracker-new-signings-contracting-rule-changes-overseas-players |website=Cricket Australia |access-date=12 October 2026}}</ref>
+|-
+!scope="col" style="background:#009FDF; color:white;" |[[Adelaide Strikers (WBBL)|<span style="color:white;">Adelaide Strikers</span>]]
+!scope="col" style="background:#00c1c1; color:white" |[[Brisbane Heat (WBBL)|<span style="color:white;">Brisbane Heat</span>]]
+!scope="col" style="background:#69359c; color:#e6e6fa;" |[[Hobart Hurricanes (WBBL)|<span style="color:white;">Hobart Hurricanes</span>]]
+!scope="col" style="background:red; color:white; text-align:center;" |[[Melbourne Renegades (WBBL)|<span style="color:white;">Melbourne Renegades</span>]]
+!scope="col" style="background:#00B13F; color:white;" |[[Melbourne Stars (WBBL)|<span style="color:white;">Melbourne Stars</span>]]
+!scope="col" style="background:#ff8000; color:black;" |[[Perth Scorchers (WBBL)|<span style="color:white;">Perth Scorchers</span>]]
+!scope="col" style="background:#ff0090; color: white;" |[[Sydney Sixers (WBBL)|<span style="color:white;">Sydney Sixers</span>]] 
+!scope="col" style="background:#96d701; color:black;" |[[Sydney Thunder (WBBL)|<span style="color:white;">Sydney Thunder</span>]]
+|-
+| valign="top" |
+* [[Tahlia McGrath]] ([[Captain (cricket)|c]])
+* [[Maia Bouchier]] ([[England women's cricket team|ENG]])
+* <s>[[Darcie Brown]]</s><ref>{{Cite web|url=https://www.cricinfo.com/story/darcie-brown-ruled-out-of-wbbl-with-a-back-injury-1559019|title=Darcie Brown ruled out of WBBL with a back injury|access-date=19 October 2026|work=Cricinfo}}</ref>
+* [[Emma de Broughe]]
+* [[Sophie Ecclestone]] ([[England women's cricket team|ENG]])
+* [[Ellie Johnston (cricketer)|Ellie Johnston]]
+* [[Eleanor Larosa]]
+* [[Bridget Patterson]]
+* [[Madeline Penna]]
+* [[Anesu Mushangwe]]
+* [[Megan Schutt]]
+* [[Amanda-Jade Wellington]]
+* [[Ella Wilson]]
+* [[Laura Wolvaardt]] ([[South Africa women's national cricket team|SA]])
+| valign="top" |
+* [[Georgia Redmayne]] ([[Captain (cricket)|c]])
+* [[Lily Bassingthwaighte]]
+* [[Bonnie Berry]]
+* [[Yastika Bhatia]] ([[India women's national cricket team|IND]])
+* [[Lucy Bourke]]
+* [[Sianna Ginger]]
+* [[Sarah Glenn]] ([[England women's cricket team|ENG]])
+* [[Lucy Hamilton (cricketer)|Lucy Hamilton]]
+* [[Grace Harris]]
+* <s>[[Jess Jonassen]]</s><ref>{{Cite web|url=https://www.brisbaneheat.com.au/news/4598957/jonassen-to-miss-wbbl-ruled-out-for-competition|title=JONASSEN TO MISS WBBL Ruled Out For Competition|access-date=26 October 2026|work=Brisbane Heat}}</ref>
+* [[Charli Knott]]
+* [[Annie O'Neil]]
+* [[Grace Parsons]]
+* [[Orla Prendergast]] ([[Ireland women's cricket team|IRL]])
+* [[Mikayla Wrigley]]
+| valign="top" |
+* [[Nicola Carey]] ([[Captain (cricket)|c]])
+* [[Chamari Athapaththu]] ([[Sri Lanka women's national cricket team|SL]])
+* [[Heather Graham]]
+* [[Maddy Green]] ([[New Zealand women's national cricket team|NZ]])
+* [[Ella Hayward]]
+* [[Chinelle Henry]] ([[West Indies women's cricket team|WIN]])
+* [[Ruth Johnston]]
+* [[Lizelle Lee]]
+* [[Kate Pelle]]
+* [[Hayley Silver-Holmes]]
+* [[Amy Smith (cricketer)|Amy Smith]]
+* [[Lauren Smith (cricketer)|Lauren Smith]]
+* [[Linsey Smith]] ([[England women's cricket team|ENG]])
+* [[Molly Strano]]
+* [[Rachel Trenaman]]
+* [[Callie Wilson]]
+* <s>[[Danni Wyatt-Hodge]] ([[England women's cricket team|ENG]])</s><ref name="Danni Wyatt-Hodge">{{Cite web|url=https://www.hobarthurricanes.com.au/news/4598659/hurricanes-bolster-wbbl-squad-with-international-star-and-rising-talent|title=Hurricanes bolster WBBL squad with international star and rising talent|access-date=26 October 2026|work=Hobart Hurricanes}}</ref>
+| valign="top" |
+* [[Sophie Molineux]] ([[Captain (cricket)|c]])
+* [[Deandra Dottin]] ([[West Indies women's cricket team|WIN]])
+* [[Nicole Faltum]]
+* [[Tess Flintoff]]
+* [[Milly Illingworth]]
+* [[Sara Kennedy]]
+* [[Hayley Matthews]] ([[West Indies women's cricket team|WIN]])
+* [[Olivia Porter (cricketer)|Olivia Porter]]
+* [[Sophie Reid]]
+* [[Chloe Tryon]] ([[South Africa women's cricket team|SA]])
+* [[Tayla Vlaeminck]]
+* [[Georgia Wareham]]
+* [[Courtney Webb]]
+* [[Lucy Wilson]]
+* [[Annie Wikman]]
+| valign="top" |
+* [[Meg Lanning]] ([[Captain (cricket)|c]])
+* [[Sophie Day]]
+* [[Tia Davidge]]
+* [[Charlie Dean]] ([[England women's cricket team|ENG]])
+* [[Kim Garth]]
+* [[Dani Gibson]] ([[England women's cricket team|ENG]])
+* [[Maisy Gibson]]
+* [[Amy Jones (cricketer)|Amy Jones]] ([[England women's cricket team|ENG]])
+* [[Carly Leeson]]
+* [[Rhys McKenna]]
+* [[Indigo Noble]]
+* [[Georgia Prestwidge]]
+* [[Zoe Samuel]]
+* [[Naomi Stalenberg]]
+* [[Annabel Sutherland]]
+| valign="top" |
+* [[Beth Mooney]] ([[Captain (cricket)|c]])
+* [[Chloe Ainsworth]]
+* [[Sophie Devine]] ([[New Zealand women's national cricket team|NZ]])
+* [[Amy Edgar]]
+* [[Mikayla Hinkley]]
+* [[Ebony Hoskin]]
+* [[Freya Kemp]] ([[England women's cricket team|ENG]])
+* [[Alana King]]
+* [[Katie Mack (cricketer)|Katie Mack]]
+*[[Ines McKeon]]
+* [[Lilly Mills]]
+* [[Chloe Piparo]]
+* [[Taneale Peschel]]
+* [[Fatima Sana]] ([[Pakistan women's national cricket team|PAK]])
+* [[Ruby Strange]]
+| valign="top" |
+* [[Ashleigh Gardner]] ([[Captain (cricket)|c]])
+* [[Caoimhe Bray]]
+* [[Maitlan Brown]]
+* [[Erin Burns]]
+* [[Alice Capsey]] ([[England women's cricket team|ENG]])
+* [[Lauren Cheatle]]
+* [[Sarah Coyte]]
+* <s>[[Maddy Darke]]</s><ref name="Maddy Darke" >{{Cite web|url=https://femalecricket.com/women-cricket-news/98931-sydney-sixers-maddy-darke-ruled-out-of-wbbl-12-grace-lyons-named-replacement.html|title=Sydney Sixers’ Maddy Darke Ruled Out of WBBL 12; Grace Lyons Named Replacement|access-date=26 October 2026|work=Female Cricket}}</ref>
+* [[Sophia Dunkley]] ([[England women's cricket team|ENG]])
+* [[Elsa Hunter]]
+* [[Amelia Kerr]] ([[New Zealand women's national cricket team|NZL]])
+* [[Grace Lyons (cricketer)|Grace Lyons]]
+* [[Frankie Nicklin]]
+* [[Ellyse Perry]]
+* [[Eva Ragg]]
+* [[Courtney Sippel]]
+| valign="top" |
+* [[Phoebe Litchfield]] ([[Captain (cricket)|c]])
+* [[Jemma Barsby]]
+* [[Samantha Bates]]
+* [[Lauren Bell]] ([[England women's cricket team|ENG]])
+* [[Hannah Darlington]]
+* [[Nadine de Klerk]] ([[South Africa women's cricket team|SA]])
+* [[Lucy Finn]]
+* [[Hasrat Gill]]
+* [[Nicola Hancock]]
+* [[Laura Harris]]
+* [[Heather Knight]] ([[England women's cricket team|ENG]])
+* [[Anika Learoyd]]
+* [[Claire Moore (cricketer)|Claire Moore]]
+* [[Georgia Voll]]
+* [[Tahlia Wilson]]
+|}
+</div>
+''{{asof|2026|10|29}}''
+;Notes
+* Unless otherwise specified, all players are Australian.
+=== Replacements ===
+*[[Grace Lyons (cricketer)|Grace Lyons]] replaced [[Maddy Darke]] due to injury.<ref name="Maddy Darke" />
+*[[Chamari Athapaththu]] replaced [[Danni Wyatt-Hodge]] due to injury.<ref name="Danni Wyatt-Hodge" />
+*[[Yastika Bhatia]] replaced [[Jess Jonassen]] due to injury.<ref>{{Cite web|url=https://www.cricket.com.au/news/4599418/yastika-bhatia-signs-with-brisbane-heat-big-bash-leagues-2026-2027-wbbl-jonassen-injury-replacement|title= Bhatia back in Big Bash as Heat complete WBBL squad|access-date=27 October 2026|work=[[Cricket Australia]]}}</ref>
+
+== Venues ==
+Eight venues were selected to host the tournament.<ref>{{Cite web |date=2 July 2026 |url=https://femalecricket.com/women-cricket-news/93252-wbbl-12-schedule-announced-full-fixtures-dates-and-venues-for-womens-big-bash-league-2026.html |title=WBBL 12 Schedule Announced: Full Fixtures, Dates and Venues for Women’s Big Bash League 2026 |access-date=2 July 2026 |work=Female Cricket}}</ref>
+{| class="wikitable" style="text-align:center;font-size:90%"
+|-
+! colspan="2"| [[Adelaide]]
+! [[Brisbane]]
+! [[Hobart]]
+|-
+| [[Adelaide Oval]]
+| [[Karen Rolton Oval]]
+| [[Allan Border Field]]
+| [[Bellerive Oval]]
+|-
+| [[File:Adelaide_Oval_NE_Dec2010.jpg|125px]]
+| [[File:Katen_Roltron_Oval.jpg|125px]]
+| [[File:Stuart_Law_stand_1a.jpg|125px]]
+| [[File:Members_area_and_view_of_ground.jpg|125px]]
+|-
+| Capacity; 53,500
+| Capacity; 5,000
+| Capacity; 6,500
+| Capacity; 19,500
+|-
+| colspan="4" |{{location map+ |Australia |width=350 |float=center|caption= |places=
+{{location map~ |Australia |lat=-34.5539 |long=138.36 |label=[[Adelaide]] |position=left }}
+{{location map~ |Australia |lat=-27.2804 |long=153.0141 |label=[[Brisbane]] |position=left }}
+{{location map~ |Australia |lat=-33.8511 |long=151.1545 |label=[[Drummoyne]] |position=bottom }}
+{{location map~ |Australia |lat=-42.5250 |long=147.1930 |label=[[Hobart]] |position=left }}
+{{location map~ |Australia |lat=-37.4851 |long=144.5747 |label=[[Melbourne]] |position=left }}
+{{location map~ |Australia |lat=-31.5721 |long=115.5138 |label=[[Perth]] |position=right }}
+{{location map~ |Australia |lat=-33.5204 |long=151.1236 |label=[[North Sydney]] |position=top }}
+}}
+<div style="clear:both" ></div>
+|-
+! [[Melbourne]]
+! [[Perth]]
+! colspan="2"| [[Sydney]]
+|-
+| [[Junction Oval]]
+| [[WACA Ground]]
+| [[Drummoyne Oval]]
+| [[North Sydney Oval]]
+|-
+| [[File:Junction_Oval_Victoria_V_South_Australia_30-09-2018_007.JPG|125px]]
+| [[File:Ashes_2010-11_3rd_Test_at_the_WACA_day2.jpg|125px]]
+| [[File:DrummoyneOval.jpg|125px]]
+| [[File:North_Sydney_Oval_Ellyse_Perry_bowling.jpg|125px]]
+|-
+| Capacity; 7,000
+| Capacity; 10,000
+| Capacity; 5,500
+| Capacity; 10,000
+|}
+
+== Teams and standings ==
+=== Points table ===
+<section begin=table />
+{{#invoke:Sports table|main|style=CricketRR
+|source=[https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/points-table-standings Cricinfo]
+|show_tie=no
+|col_F=#cfc
+|col_C=#ffc
+|col_K=blue1
+|showteam={{{team|}}}
+|update=22 November 2026
+
+|team_order=SS,PS,AS,BH,MR,ST,MS,HH
+
+|win_AS=5 |loss_AS=3 |nr_AS=0 |nrr_AS=0.136
+|win_BH=4 |loss_BH=4 |nr_BH=0 |nrr_BH=0.595
+|win_HH=1 |loss_HH=7 |nr_HH=0 |nrr_HH=-1.499
+|win_MR=3 |loss_MR=4 |nr_MR=1 |nrr_MR=-0.380
+|win_MS=2 |loss_MS=5 |nr_MS=1 |nrr_MS=-0.456
+|win_PS=6 |loss_PS=2 |nr_PS=0 |nrr_PS=0.697
+|win_SS=7 |loss_SS=1 |nr_SS=0 |nrr_SS=1.063
+|win_ST=3 |loss_ST=5 |nr_ST=0 |nrr_ST=-0.155
+
+|result1=F
+|result2=C
+|result3=K
+|result4=K
+
+|name_AS={{color box|#009FDF}} [[Adelaide Strikers (WBBL)|Adelaide Strikers]] 
+|name_BH={{color box|#00B3C4}}  [[Brisbane Heat (WBBL)|Brisbane Heat]]
+|name_HH={{color box|#69359C}} [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]] 
+|name_MR={{color box|red}} [[Melbourne Renegades (WBBL)|Melbourne Renegades]]
+|name_MS={{color box|#00B13F}} [[Melbourne Stars (WBBL)|Melbourne Stars]]
+|name_PS={{color box|#ff8000}} [[Perth Scorchers (WBBL)|Perth Scorchers]] 
+|name_SS={{color box|#FF0090}} [[Sydney Sixers (WBBL)|Sydney Sixers]]
+|name_ST={{color box|#96d701}} [[Sydney Thunder (WBBL)|Sydney Thunder]]
+
+|res_col_header=Q
+|text_K= Advanced to the [[2026–27 Women's Big Bash League season#match41|Knockout]]
+|text_C= {{nobr|Advanced to the [[2026–27 Women's Big Bash League season#match42|Challenger]]}}
+|text_F=Advanced to the [[2026–27 Women's Big Bash League season#match43|Final]]
+}}<section end=table />
+
+=== League progression ===
+{{Women's Big Bash League results summary|mode=progression/summary|dls=Y
+| Home team | Away team | result | margin R/W/SO| DLS method? N/Y
+
+|MLR|SYT|A|6W|
+|MLS|HBH|H|18R|
+|BRH|SYS|A|4W|
+|ADS|MLS|H|21R|
+|PRS|MLR|H|9W|
+
+|SYT|BRH|H|6W|
+|SYS|HBH|H|87R|
+|MLS|PRS|A|18R|
+|HBH|MLR|A|4W|
+|ADS|BRH|A|14R|
+
+|SYT|PRS|A|17R|
+|MLS|SYS|A|1R|
+|MLR|ADS|H|36R|
+|BRH|HBH|H|4W|
+|SYS|SYT|H|9R|Y
+
+|PRS|MLS|H|6W|
+|HBH|ADS|A|4W|
+|PRS|SYT|H|4W|
+|MLS|BRH|A|8R|
+|MLR|SYS|A|11R|
+
+|HBH|BRH|A|10W|
+|PRS|ADS|A|51R|
+|SYS|MLR|A|2W|
+|SYT|MLS|A|6R|
+|ADS|SYS|A|9W|
+
+|HBH|PRS|A|28R|
+|BRH|SYT|A|6W|
+|ADS|MLR|H|4W|
+|HBH|SYT|H|8W|
+|SYS|PRS|H|4W|Y
+
+|BRH|ADS|A|37R|
+|MLS|MLR|N||
+|MLR|BRH|||
+|SYT|ADS|||
+|SYS|MLS|||
+
+|PRS|HBH|||
+|MLR|MLS|||
+|SYT|SYS|||
+|BRH|PRS|||
+|ADS|HBH|||
+
+|P1W=
+|P1L=
+|P2W=
+|P2L=
+|P3W=
+|P3L=
+}}
+
+=== Win–loss table ===
+Below is a summary of results for each team's ten regular season matches, plus finals where applicable, in chronological order. A team's opponent for any given match is listed above the margin of victory/defeat.
+
+{| class="wikitable" style="font-size:85%; text-align:center;"
+|-
+! Team
+! 1
+! 2
+! 3
+! 4
+! 5
+! 6
+! 7
+! 8
+! 9
+! 10
+! {{Abbr|K|Knock-out}}
+! {{Abbr|C|Challenger}}
+! {{Abbr|F|Final}}
+! {{Abbr|Pos.|Position on points table}}
+|-
+|align="left"| [[2026–27 Adelaide Strikers (WBBL) season|Adelaide<br>Strikers (ADS)]]
+|style="background:#cfc;"|'''MLS<br>[[#match4|21 runs]]'''
+|style="background:#FFCFCF;"|BRH<br>[[#match10|14 runs]]
+|style="background:#FFCFCF;"|MLR<br>[[#match13|36 runs]]
+|style="background:#cfc;"|'''HBH<br>[[#match17|4 wickets]]'''
+|style="background:#cfc;"|'''PRS<br>[[#match22|51 runs]]'''
+|style="background:#FFCFCF;"|SYS<br>[[#match25|9 wickets]]
+|style="background:#cfc;"|'''MLR<br>[[#match28|5 wickets]]'''
+|style="background:#cfc;"|'''BRH<br>[[#match31|37 runs]]'''
+|
+|
+|
+|
+|
+|
+|-
+|align="left"| [[2026–27 Brisbane Heat (WBBL) season|Brisbane<br>Heat (BRH)]]
+|style="background:#FFCFCF;"|SYS<br>[[#match3|4 wickets]]
+|style="background:#FFCFCF;"|SYT<br>[[#match6|6 wickets]]
+|style="background:#cfc;"|'''ADS<br>[[#match10|14 runs]]'''
+|style="background:#cfc;"|'''HBH<br>[[#match14|4 wickets]]'''
+|style="background:#cfc;"|'''MLS<br>[[#match19|8 wickets]]'''
+|style="background:#cfc;"|'''HBH<br>{{nobr|[[#match21|10 wickets]]}}'''
+|style="background:#FFCFCF;"|SYT<br>[[#match27|6 wickets]]
+|style="background:#FFCFCF;"|ADS<br>[[#match31|37 runs]]
+|
+|
+|
+|
+|
+|
+|-
+|align="left"| [[2026–27 Hobart Hurricanes (WBBL) season|Hobart<br>Hurricanes (HBH)]]
+|style="background:#FFCFCF;"|MLS<br>[[#match2|18 runs]]
+|style="background:#FFCFCF;"|SYS<br>[[#match7|87 runs]]
+|style="background:#FFCFCF;"|MLR<br>[[#match9|4 wickets]]
+|style="background:#FFCFCF;"|BRH<br>[[#match14|4 wickets]]
+|style="background:#FFCFCF;"|ADS<br>[[#match17|4 wickets]]
+|style="background:#FFCFCF;"|BRH<br>[[#match21|10 wickets]]
+|style="background:#FFCFCF;"|PRS<br>[[#match26|28 runs]]
+|style="background:#cfc;"|'''SYT<br>[[#match29|8 wickets]]'''
+|
+|
+|X
+|X
+|X
+|
+|-
+|align="left"| [[2026–27 Melbourne Renegades (WBBL) season|Melbourne<br>Renegades (MLR)]]
+|style="background:#FFCFCF;"|SYT<br>[[#match1|6 wickets]]
+|style="background:#FFCFCF;"|PRS<br>[[#match5|9 wickets]]
+|style="background:#cfc;"|'''HBH<br>{{nobr|[[#match9|4 wickets]]}}'''
+|style="background:#cfc;"|'''ADS<br>[[#match13|36 runs]]'''
+|style="background:#FFCFCF;"|SYS<br>[[#match20|11 runs]]
+|style="background:#cfc;"|'''SYS<br>[[#match23|2 wickets]]'''
+|style="background:#FFCFCF;"|ADS<br>[[#match28|5 wickets]]
+|style="background:#cfcfff;"|''MLS<br>[[#match32|N/R]]''
+|
+|
+|
+|
+|
+|
+|-
+|align="left"| [[2026–27 Melbourne Stars (WBBL) season|Melbourne<br>Stars (MLS)]]
+|style="background:#cfc;"|'''HBH<br>[[#match2|18 runs]]'''
+|style="background:#FFCFCF;"|ADS<br>[[#match4|21 runs]]
+|style="background:#FFCFCF;"|PRS<br>[[#match8|15 runs]]
+|style="background:#FFCFCF;"|SYS<br>[[#match12|1 run]]
+|style="background:#FFCFCF;"|PRS<br>[[#match16|6 wickets]]
+|style="background:#FFCFCF;"|BRH<br>[[#match19|8 wickets]]
+|style="background:#cfc;"|'''SYT<br>[[#match24|6 runs]]'''
+|style="background:#cfcfff;"|''MLR<br>[[#match32|N/R]]''
+|
+|
+|
+|
+|
+|
+|-
+|align="left"| [[2026–27 Perth Scorchers (WBBL) season|Perth<br>Scorchers (PRS)]]
+|style="background:#cfc;"|'''MLR<br>{{nobr|[[#match5|9 wickets]]}}'''
+|style="background:#cfc;"|'''MLS<br>[[#match8|15 runs]]'''
+|style="background:#cfc;"|'''SYT<br>[[#match11|17 runs]]'''
+|style="background:#cfc;"|'''MLS<br>{{nobr|[[#match16|6 wickets]]}}'''
+|style="background:#cfc;"|'''SYT<br>{{nobr|[[#match18|4 wickets]]}}'''
+|style="background:#FFCFCF;"|ADS<br>[[#match22|51 runs]]
+|style="background:#cfc;"|'''HBH<br>[[#match26|28 runs]]'''
+|style="background:#FFCFCF;"|SYS<br>[[#match30|4 wickets]]<br>([[Duckworth–Lewis–Stern method|DLS]])
+|
+|
+|
+|
+|
+|
+|-
+|align="left"| [[2026–27 Sydney Sixers (WBBL) season|Sydney<br>Sixers (SYS)]]
+|style="background:#cfc;"|'''BRH<br>[[#match3|4 wickets]]'''
+|style="background:#cfc;"|'''HBH<br>[[#match7|87 runs]]'''
+|style="background:#cfc;"|'''MLS<br>[[#match12|1 run]]'''
+|style="background:#cfc;"|'''SYT<br>[[#match15|9 runs]]'''<br>([[Duckworth–Lewis–Stern method|DLS]])
+|style="background:#cfc;"|'''MLR<br>[[#match20|11 runs]]'''
+|style="background:#FFCFCF;"|MLR<br>[[#match23|2 wickets]]
+|style="background:#cfc;"|'''ADS<br>{{nobr|[[#match25|9 wickets]]}}'''
+|style="background:#cfc;"|'''PRS<br>{{nobr|[[#match30|4 wickets]]}}'''<br>([[Duckworth–Lewis–Stern method|DLS]])
+|
+|
+|
+|
+|
+|
+|-
+|align="left"| [[2026–27 Sydney Thunder (WBBL) season|Sydney<br>Thunder (SYT)]]
+|style="background:#cfc;"|'''MLR<br>[[#match1|6 wickets]]'''
+|style="background:#cfc;"|'''BRH<br>{{nobr|[[#match6|6 wickets]]}}'''
+|style="background:#FFCFCF;"|PRS<br>[[#match11|17 runs]]
+|style="background:#FFCFCF;"|SYS<br>[[#match15|9 runs]]<br>([[Duckworth–Lewis–Stern method|DLS]])
+|style="background:#FFCFCF;"|PRS<br>[[#match18|4 wickets]]
+|style="background:#FFCFCF;"|MLS<br>[[#match24|6 runs]]
+|style="background:#cfc;"|'''BRH<br>[[#match27|6 wickets]]'''
+|style="background:#FFCFCF;"|HBH<br>[[#match29|8 wickets]]
+|
+|
+|
+|
+|
+|
+|}
+
+{| style="margin-right:0; font-size:85%" class="wikitable"
+|-
+! Team's results→
+|style="background-color:#cfc;"|'''Won'''
+|style="background-color:#F0E68C;"|''Tied''
+|style="background-color:#FFCFCF;"|Lost
+|style="background-color:#CFCFFF;"|''{{Abbr|N/R|No result}}''
+|-
+|}
+
+== League stage ==
+{{hatnote|All times in [[Daylight saving time in Australia|Australian Eastern Daylight Time]] ([[UTC+11:00]])}}
+
+On 2 July 2026, [[Cricket Australia]] confirmed the full schedule for the tournament.<ref>{{Cite web|url=https://www.cricket.com.au/news/4529622/wbbl12-schedule-fixture-announced-womens-big-bash-2026-where-are-scorchers-strikers-sixers-heat-renegades-stars-hurricanes-thunder-playing?utm_source=chatgpt.com|title=Boost for home fans as WBBL 12 schedule revealed|access-date=26 October 2026|work=Cricket Australia}}</ref><ref>{{Cite web |date=2 July 2026 |url=https://femalecricket.com/women-cricket-news/93252-wbbl-12-schedule-announced-full-fixtures-dates-and-venues-for-womens-big-bash-league-2026.html |title=WBBL 12 Schedule Announced: Full Fixtures, Dates and Venues for Women’s Big Bash League 2026 |access-date=27 October 2026 |work=Female Cricket}}</ref>
+
+<section begin=match1/>{{Single-innings cricket match
+| round = {{anchor|match1}} '''Match 1'''
+| date = 29 October 2026
+| time = 15:40
+| team1 = [[Melbourne Renegades (WBBL)|Melbourne Renegades]] (H)
+| team2 = [[Sydney Thunder (WBBL)|Sydney Thunder]]
+| score1 = 9/138 (20 overs)
+| runs1 = [[Hayley Matthews]] 45 (30)
+| wickets1 = [[Georgia Voll]] 4/26 (4 overs)
+| score2 = 4/140 (17 overs)
+| runs2 = [[Anika Learoyd]] 48 (37)
+| wickets2 = [[Tayla Vlaeminck]] 2/23 (4 overs)
+| result = Sydney Thunder won by 6 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1543944.html Scorecard]
+| venue = [[Junction Oval]], [[Melbourne]]
+| umpires = Clare Haysom and Bede Sajowitz
+| motm = [[Georgia Voll]] (Sydney Thunder)
+| toss = Sydney Thunder won the toss and elected to field.
+| rain =
+| notes = 
+}}
+<section end=match1/>
+----
+<section begin=match2/>
+{{Single-innings cricket match
+| round = {{anchor|match2}} '''Match 2'''
+| date = 29 October 2026
+| time = 19:10
+| night = y
+| team1 = [[Melbourne Stars (WBBL)|Melbourne Stars]] (H)
+| team2 = [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]]
+| score1 = 4/192 (20 overs)
+| runs1 = [[Meg Lanning]] 71 (52)
+| wickets1 = [[Heather Graham (cricketer)|Heather Graham]] 2/31 (4 overs)
+| score2 = 8/174 (20 overs)
+| runs2 = [[Lizelle Lee]] 57 (33)
+| wickets2 = [[Annabel Sutherland]] 3/34 (4 overs)
+| result = Melbourne Stars won by 18 runs
+| report = [https://www.cricinfo.com/ci/engine/match/1543945.html Scorecard]
+| venue = [[Junction Oval]], [[Melbourne]]
+| umpires = Clare Haysom and Bede Sajowitz
+| motm = [[Annabel Sutherland]] (Melbourne Stars)
+| toss = Hobart Hurricanes won the toss and elected to field.
+| rain =
+| notes = 
+}}
+<section end=match2/>
+----
+<section begin=match3/>
+{{Single-innings cricket match
+| round = {{anchor|match3}} '''Match 3'''
+| date = 30 October 2026
+| time = 19:10
+| night = y
+| team1 = [[Brisbane Heat (WBBL)|Brisbane Heat]] (H)
+| team2 = [[Sydney Sixers (WBBL)|Sydney Sixers]]
+| score1 = 5/154 (20 overs)
+| runs1 = [[Georgia Redmayne]] 58 (44)
+| wickets1 = [[Ashleigh Gardner]] 2/25 (4 overs)
+| score2 = 6/157 (20 overs)
+| runs2 = [[Ellyse Perry]] 58 (38)
+| wickets2 = [[Charli Knott]] 2/25 (3 overs)
+| result = Sydney Sixers won by 4 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1543946.html Scorecard]
+| venue = [[Allan Border Field]], [[Brisbane]]
+| umpires = Nathan James and Kylie White
+| motm = [[Ellyse Perry]] (Sydney Sixers)
+| toss = Sydney Sixers won the toss and elected to field.
+| rain =
+| notes = 
+}}
+<section end=match3/>
+----
+<section begin=match4/>
+{{Single-innings cricket match
+| round = {{anchor|match4}} '''Match 4'''
+| date = 31 October 2026
+| time = 15:40
+| team1 = [[Adelaide Strikers (WBBL)|Adelaide Strikers]] (H)
+| team2 = [[Melbourne Stars (WBBL)|Melbourne Stars]]
+| score1 = 2/185 (20 overs)
+| runs1 = [[Laura Wolvaardt]] 70 (50)
+| wickets1 = [[Kim Garth]] 1/27 (4 overs)
+| score2 = 7/164 (20 overs)
+| runs2 = [[Rhys McKenna]] 40 (31)
+| wickets2 = [[Amanda-Jade Wellington]] 3/28 (4 overs)
+| result = Adelaide Strikers won by 21 runs
+| report = [https://www.cricinfo.com/ci/engine/match/1543947.html Scorecard]
+| venue = [[Karen Rolton Oval]], [[Adelaide]]
+| umpires = Dhaval Bhatt and Kurt Miegel
+| motm = [[Amanda-Jade Wellington]] (Adelaide Strikers)
+| toss = Melbourne Stars won the toss and elected to field.
+| rain =
+| notes = 
+}}
+<section end=match4/>
+----
+<section begin=match5/>
+{{Single-innings cricket match
+| round = {{anchor|match5}} '''Match 5'''
+| date = 31 October 2026
+| time = 19:10
+| daynight = y
+| team1 = [[Perth Scorchers (WBBL)|Perth Scorchers]] (H)
+| team2 = [[Melbourne Renegades (WBBL)|Melbourne Renegades]]
+| score1 = 6/136 (20 overs)
+| runs1 = [[Georgia Wareham]] 62 (39)
+| wickets1 = [[Chloe Ainsworth]] 2/22 (4 overs)
+| score2 = 1/138 (13.3 overs)
+| runs2 = [[Beth Mooney]] 58* (40)
+| wickets2 = [[Tayla Vlaeminck]] 1/29 (4 overs)
+| result = Perth Scorchers won by 9 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1543948.html Scorecard]
+| venue = [[WACA Ground]], [[Perth]]
+| umpires =
+| motm = [[Beth Mooney]] (Perth Scorchers)
+| toss = Perth Scorchers won the toss and elected to field.
+| rain =
+| notes = 
+}}
+<section end=match5/>
+----
+<section begin=match6/>
+{{Single-innings cricket match
+| round = {{anchor|match6}} '''Match 6'''
+| date = 1 November 2026
+| time = 15:40
+| team1 = [[Brisbane Heat (WBBL)|Brisbane Heat]]
+| team2 = [[Sydney Thunder (WBBL)|Sydney Thunder]] (H)
+| score1 = 5/178 (20 overs)
+| runs1 = [[Grace Harris]] 58 (37)
+| wickets1 = [[Georgia Voll]] 2/25 (3 overs)
+| score2 = 4/180 (16.4 overs)
+| runs2 = [[Heather Knight]] 54[[not out|*]] (29)
+| wickets2 = [[Lily Bassingthwaighte]] 2/31 (3.4 overs)
+| result = Sydney Thunder won by 6 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1543949.html Scorecard]
+| venue = [[Drummoyne Oval]], [[Sydney]]
+| umpires =
+| motm = [[Heather Knight]] (Sydney Thunder)
+| toss = Brisbane Heat won the toss and elected to bat.
+| rain =
+| notes = 
+}}
+<section end=match6/>
+----
+<section begin=match7/>
+{{Single-innings cricket match
+| round = {{anchor|match7}} '''Match 7'''
+| date = 1 November 2026
+| time = 19:10
+| night = y
+| team1 = [[Sydney Sixers (WBBL)|Sydney Sixers]] (H)
+| team2 = [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]]
+| score1 = 8/196 (20 overs)
+| runs1 = [[Ashleigh Gardner]] 124 (60)
+| wickets1 = [[Nicola Carey]] 3/31 (4 overs)
+| score2 = 109 (17.4 overs)
+| runs2 = [[Maddy Green]] 42[[not out|*]] (33)
+| wickets2 = [[Ashleigh Gardner]] 3/23 (3 overs)
+| result = Sydney Sixers won by 87 runs
+| report = [https://www.cricinfo.com/ci/engine/match/1543950.html Scorecard]
+| venue = [[Drummoyne Oval]], [[Sydney]]
+| umpires = Patrick Jackson and Sharad Patel
+| motm = [[Ashleigh Gardner]] (Sydney Sixers)
+| toss = Hobart Hurricanes won the toss and elected to field.
+| rain =
+| notes = 
+}}
+<section end=match7/>
+----
+<section begin=match8/>
+{{Single-innings cricket match
+| round = {{anchor|match8}} '''Match 8'''
+| date = 2 November 2026
+| time = 19:10
+| night = y
+| team1 = [[Perth Scorchers (WBBL)|Perth Scorchers]]
+| team2 = [[Melbourne Stars (WBBL)|Melbourne Stars]] (H)
+| score1 = 9/124 (20 overs)
+| runs1 = [[Alana King]] 18 (21)
+| wickets1 = [[Maisy Gibson]] 2/10 (3 overs)
+| score2 = 109 (18.1 overs)
+| runs2 = [[Meg Lanning]] 41 (36)
+| wickets2 = [[Sophie Devine]] 4/19 (4 overs)
+| result = Perth Scorchers won by 15 runs
+| report = [https://www.cricinfo.com/ci/engine/match/1543951.html Scorecard]
+| venue = [[Junction Oval]], [[Melbourne]]
+| umpires = Chris Grant and Louise Broadfoot
+| motm = [[Sophie Devine]] (Perth Scorchers)
+| toss = Melbourne Stars won the toss and elected to field.
+| rain =
+| notes = 
+}}
+<section end=match8/>
+----
+<section begin=match9/>
+{{Single-innings cricket match
+| round = {{anchor|match9}} '''Match 9'''
+| date = 4 November 2026
+| time = 19:10
+| night = y
+| team1 = [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]] (H)
+| team2 = [[Melbourne Renegades (WBBL)|Melbourne Renegades]]
+| score1 = 7/154 (20 overs)
+| runs1 = [[Nicola Carey]] 62 (43)
+| wickets1 = [[Sophie Molineux]] 4/22 (4 overs)
+| score2 = 6/155 (19.5 overs)
+| runs2 = [[Hayley Matthews]] 59 (44)
+| wickets2 = [[Heather Graham]] 3/24 (4 overs)
+| result = Melbourne Renegades won by 4 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1543952.html Scorecard]
+| venue = [[Bellerive Oval]], [[Hobart]]
+| umpires = Sam Burns and Simon Burns
+| motm = [[Sophie Molineux]] (Melbourne Renegades)
+| toss = Melbourne Renegades won the toss and elected to field.
+| rain =
+| notes = 
+}}
+<section end=match9/>
+----
+<section begin=match10/>
+{{Single-innings cricket match
+| round = {{anchor|match10}} '''Match 10'''
+| date = 5 November 2026
+| time = 15:40
+| team1 = [[Brisbane Heat (WBBL)|Brisbane Heat]]
+| team2 = [[Adelaide Strikers (WBBL)|Adelaide Strikers]] (H)
+| score1 = 4/184 (20 overs)
+| runs1 = [[Charli Knott]] 104 (61)
+| wickets1 = [[Sophie Ecclestone]] 1/18 (4 overs)
+| score2 = 5/170 (20 overs)
+| runs2 = [[Laura Wolvaardt]] 75 (48)
+| wickets2 = [[Grace Harris]] 2/19 (2 overs)
+| result = Brisbane Heat won by 14 runs
+| report = [https://www.cricinfo.com/ci/engine/match/1543953.html Scorecard]
+| venue = [[Drummoyne Oval]], [[Sydney]]
+| umpires = Mitchell Claydon and Sharad Patel
+| motm = [[Charli Knott]] (Brisbane Heat)
+| toss = Adelaide Strikers won the toss and elected to field.
+| rain =
+| notes = 
+}}
+<section end=match10/>
+----
+<section begin=match11/>
+{{Single-innings cricket match
+| round = {{anchor|match11}} '''Match 11'''
+| date = 5 November 2026
+| time = 19:10
+| night = y
+| team1 = [[Perth Scorchers (WBBL)|Perth Scorchers]]
+| team2 = [[Sydney Thunder (WBBL)|Sydney Thunder]] (H)
+| score1 = 3/183 (20 overs)
+| runs1 = [[Beth Mooney]] 80[[not out|*]] (55) 
+| wickets1 = [[Jemma Barsby]] 1/18 (3 overs)
+| score2 = 166 (19 overs)
+| runs2 = [[Phoebe Litchfield]] 34 (19)
+| wickets2 = [[Alana King]] 4/35 (4 overs)
+| result = Perth Scorchers won by 17 runs
+| report = [https://www.cricinfo.com/ci/engine/match/1543954.html Scorecard]
+| venue = [[Drummoyne Oval]], [[Sydney]]
+| umpires = Roberto Howard and Sharad Patel
+| motm = [[Beth Mooney]] (Perth Scorchers)
+| toss = Sydney Thunder won the toss and elected to field.
+| rain =
+| notes = 
+}}
+<section end=match11/>
+----
+<section begin=match12/>
+{{Single-innings cricket match
+| round = {{anchor|match12}} '''Match 12'''
+| date = 6 November 2026
+| time = 19:10
+| night = y
+| team1 = [[Sydney Sixers (WBBL)|Sydney Sixers]]
+| team2 = [[Melbourne Stars (WBBL)|Melbourne Stars]] (H)
+| score1 = 5/160 (20 overs)
+| runs1 = [[Ellyse Perry]] 84[[not out|*]] (57) 
+| wickets1 = [[Maisy Gibson]] 1/18 (2 overs)
+| score2 = 7/159 (20 overs)
+| runs2 = [[Dani Gibson]] 31 (20)
+| wickets2 = [[Ellyse Perry]] 1/5 (1 over)
+| result = Sydney Sixers won by 1 run
+| report = [https://www.cricinfo.com/ci/engine/match/1543955.html Scorecard]
+| venue = [[Junction Oval]], [[Melbourne]]
+| umpires = Chris Grant and Clare Haysom
+| motm = [[Ellyse Perry]] (Sydney Sixers)
+| toss = Sydney Sixers won the toss and elected to bat.
+| rain =
+| notes = 
+}}
+<section end=match12/>
+----
+<section begin=match13/>
+{{Single-innings cricket match
+| round = {{anchor|match13}} '''Match 13'''
+| date = 7 November 2026
+| time = 15:40
+| team1 = [[Melbourne Renegades (WBBL)|Melbourne Renegades]] (H)
+| team2 = [[Adelaide Strikers (WBBL)|Adelaide Strikers]]
+| score1 = 3/188 (20 overs)
+| runs1 = [[Georgia Wareham]] 73[[not out|*]] (31) 
+| wickets1 = [[Anesu Mushangwe]] 1/21 (2 overs)
+| score2 = 8/152 (20 overs)
+| runs2 = [[Maia Bouchier]] 54 (38)
+| wickets2 = [[Milly Illingworth]] 3/29 (3 overs)
+| result = Melbourne Renegades won by 36 runs
+| report = [https://www.cricinfo.com/ci/engine/match/1543956.html Scorecard]
+| venue = [[Junction Oval]], [[Melbourne]]
+| umpires = Chris Grant and Malcolm Wood
+| motm = [[Georgia Wareham]] (Melbourne Renegades)
+| toss = Adelaide Strikers won the toss and elected to field.
+| rain =
+| notes = 
+}}
+<section end=match13/>
+----
+<section begin=match14/>
+{{Single-innings cricket match
+| round = {{anchor|match14}} '''Match 14'''
+| date = 7 November 2026
+| time = 19:10
+| night = y
+| team1 = [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]]
+| team2 = [[Brisbane Heat (WBBL)|Brisbane Heat]] (H)
+| score1 = 9/116 (20 overs)
+| runs1 = [[Rachel Trenaman]] 25 (33)
+| wickets1 = [[Lily Bassingthwaighte]] 3/16 (4 overs)
+| score2 = 6/119 (18.2 overs)
+| runs2 = [[Annie O'Neil]] 32[[not out|*]] (28) 
+| wickets2 = [[Heather Graham]] 2/20 (4 overs)
+| result = Brisbane Heat won by 4 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1543957.html Scorecard]
+| venue = [[Allan Border Field]], [[Brisbane]]
+| umpires = Kylie White and Riki Wessels
+| motm = [[Lily Bassingthwaighte]] (Brisbane Heat)
+| toss = Brisbane Heat won the toss and elected to field.
+| rain =
+| notes = 
+}}
+<section end=match14/>
+----
+<section begin=match15/>
+{{Single-innings cricket match
+| round = {{anchor|match15}} '''Match 15'''
+| date = 8 November 2026
+| time = 13:40
+| team1 = [[Sydney Sixers (WBBL)|Sydney Sixers]] (H)
+| team2 = [[Sydney Thunder (WBBL)|Sydney Thunder]]
+| score1 = 2/162 (16 overs)
+| runs1 = [[Ashleigh Gardner]] 64[[not out|*]] (25)
+| wickets1 = [[Lauren Bell]] 1/26 (3 overs)
+| score2 = 158 (15.3 overs)
+| runs2 = [[Laura Harris (cricketer)|Laura Harris]] 35 (10)
+| wickets2 = [[Caoimhe Bray]] 4/28 (4 overs)
+| result = Sydney Sixers won by 9 runs ([[Duckworth–Lewis–Stern method|DLS method]])
+| report = [https://www.cricinfo.com/ci/engine/match/1543958.html Scorecard]
+| venue = [[North Sydney Oval]], [[Sydney]]
+| umpires = Mitchell Claydon and Roberto Howard
+| motm = [[Ashleigh Gardner]] (Sydney Sixers)  
+| toss = Sydney Thunder won the toss and elected to field.
+| rain = Match was reduced to 16 overs per side due to rain.
+| notes = Sydney Thunder were set a revised target of 168 runs.
+}}
+<section end=match15/>
+----
+<section begin=match16/>
+{{Single-innings cricket match
+| round = {{anchor|match16}} '''Match 16'''
+| date = 8 November 2026
+| time = 17:10
+| daynight = y
+| team1 = [[Melbourne Stars (WBBL)|Melbourne Stars]]
+| team2 = [[Perth Scorchers (WBBL)|Perth Scorchers]] (H)
+| score1 = 6/136 (20 overs)
+| runs1 = [[Meg Lanning]] 56 (46)
+| wickets1 = [[Sophie Devine]] 2/18 (3 overs)
+| score2 = 4/137 (15 overs)
+| runs2 = [[Sophie Devine]] 55 (24)
+| wickets2 = [[Sophie Day]] 2/34 (4 overs)
+| result = Perth Scorchers won by 6 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1543959.html Scorecard]
+| venue = [[North Sydney Oval]], [[Sydney]]
+| umpires = Mitchell Claydon and Roberto Howard
+| motm = [[Sophie Devine]] (Perth Scorchers)
+| toss = Melbourne Stars won the toss and elected to bat.
+| rain =
+| notes = 
+}}
+<section end=match16/>
+----
+<section begin=match17/>
+{{Single-innings cricket match
+| round = {{anchor|match17}} '''Match 17'''
+| date = 10 November 2026
+| time = 19:10
+| night = y
+| team1 = [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]] (H)
+| team2 = [[Adelaide Strikers (WBBL)|Adelaide Strikers]]
+| score1 = 5/138 (20 overs)
+| runs1 = [[Nicola Carey]] 66[[not out|*]] (53)
+| wickets1 = [[Madeline Penna]] 1/14 (1 over)
+| score2 = 6/139 (20 overs)
+| runs2 = [[Emma de Broughe]] 41 (37)
+| wickets2 = [[Lauren Smith (cricketer)|Lauren Smith]] 2/6 (2 overs)
+| result = Adelaide Strikers won by 4 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1543960.html Scorecard]
+| venue = [[Bellerive Oval]], [[Hobart]]
+| umpires = Sam Burns and Simon Burns
+| motm = [[Emma de Broughe]] (Adelaide Strikers)
+| toss = Adelaide Strikers won the toss and elected to field.
+| rain =
+| notes = 
+}}
+<section end=match17/>
+----
+<section begin=match18/>
+{{Single-innings cricket match
+| round = {{anchor|match18}} '''Match 18'''
+| date = 11 November 2026
+| time = 19:10
+| daynight = y
+| team1 = [[Sydney Thunder (WBBL)|Sydney Thunder]]
+| team2 = [[Perth Scorchers (WBBL)|Perth Scorchers]] (H)
+| score1 = 5/159 (20 overs)
+| runs1 = [[Heather Knight]] 71 (46)
+| wickets1 = [[Chloe Ainsworth]] 1/22 (3 overs)
+| score2 = 6/160 (18.3 overs)
+| runs2 = [[Sophie Devine]] 37 (32)
+| wickets2 = [[Jemma Barsby]] 1/19 (2 overs)
+| result = Perth Scorchers won by 4 wickets 
+| report = [https://www.cricinfo.com/ci/engine/match/1543961.html Scorecard]
+| venue = [[WACA Ground]], [[Perth]]
+| umpires = Ahmad Khan and Lauren McGill
+| motm = [[Heather Knight]] (Sydney Thunder)
+| toss = Sydney Thunder won the toss and elected to bat.
+| rain =
+| notes = 
+}}
+<section end=match18/>
+----
+<section begin=match19/>
+{{Single-innings cricket match
+| round = {{anchor|match19}} '''Match 19'''
+| date = 12 November 2026
+| time = 15:40
+| team1 = [[Melbourne Stars (WBBL)|Melbourne Stars]] (H)
+| team2 = [[Brisbane Heat (WBBL)|Brisbane Heat]]
+| score1 = 5/165 (20 overs)
+| runs1 = [[Amy Jones (cricketer)|Amy Jones]] 74 (52)
+| wickets1 = [[Sianna Ginger]] 2/22 (3 overs)
+| score2 = 2/166 (18.5 overs)
+| runs2 = [[Georgia Redmayne]] 74[[not out|*]] (50)
+| wickets2 = [[Annabel Sutherland]] 1/32 (4 overs)
+| result = Brisbane Heat won by 8 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1543962.html Scorecard]
+| venue = [[Junction Oval]], [[Melbourne]]
+| umpires = Louise Broadfoot and Malcolm Wood
+| motm = [[Georgia Redmayne]] (Brisbane Heat)
+| toss = Melbourne Stars won the toss and elected to bat.
+| rain =
+| notes = 
+}}
+<section end=match19/>
+----
+<section begin=match20/>
+{{Single-innings cricket match
+| round = {{anchor|match20}} '''Match 20'''
+| date = 12 November 2026
+| time = 19:10
+| night = y
+| team1 = [[Sydney Sixers (WBBL)|Sydney Sixers]]
+| team2 = [[Melbourne Renegades (WBBL)|Melbourne Renegades]] (H)
+| score1 = 6/140 (20 overs)
+| runs1 = [[Melie Kerr]] 53 (34)
+| wickets1 = [[Milly Illingworth]] 2/24 (3 overs)
+| score2 = 129 (20 overs)
+| runs2 = [[Tess Flintoff]] 44 (31)
+| wickets2 = [[Ashleigh Gardner]] 3/13 (3 overs)
+| result = Sydney Sixers won by 11 runs
+| report = [https://www.cricinfo.com/ci/engine/match/1543963.html Scorecard]
+| venue = [[Junction Oval]], [[Melbourne]]
+| umpires = Louise Broadfoot and Malcolm Wood
+| motm = [[Melie Kerr]] (Sydney Sixers)
+| toss = Sydney Sixers won the toss and elected to bat.
+| rain =
+| notes = 
+}}
+<section end=match20/>
+----
+<section begin=match21/>
+{{Single-innings cricket match
+| round = {{anchor|match21}} '''Match 21'''
+| date = 14 November 2026
+| time = 15:40
+| team1 = [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]] (H)
+| team2 = [[Brisbane Heat (WBBL)|Brisbane Heat]]
+| score1 = 86 (17.5 overs)
+| runs1 = [[Lauren Smith (cricketer)|Lauren Smith]] 20 (20)
+| wickets1 = [[Lily Bassingthwaighte]] 3/25 (4 overs)
+| score2 = 0/88 (5.4 overs)
+| runs2 = [[Grace Harris]] 52[[not out|*]] (22)
+| wickets2 = 
+| result = Brisbane Heat won by 10 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1543964.html Scorecard]
+| venue = [[Bellerive Oval]], [[Hobart]]
+| umpires = Muhammad Qureshi and Simon Burns
+| motm = [[Lily Bassingthwaighte]] (Brisbane Heat)
+| toss = Brisbane Heat won the toss and elected to field.
+| rain =
+| notes = 
+}}
+<section end=match21/>
+----
+<section begin=match22/>
+{{Single-innings cricket match
+| round = {{anchor|match22}} '''Match 22'''
+| date = 14 November 2026
+| time = 19:10
+| daynight = y
+| team1 = [[Adelaide Strikers (WBBL)|Adelaide Strikers]]
+| team2 = [[Perth Scorchers (WBBL)|Perth Scorchers]] (H)
+| score1 = 4/202 (20 overs)
+| runs1 = [[Laura Wolvaardt]] 83[[not out|*]] (45)
+| wickets1 = [[Chloe Ainsworth]] 1/23 (4 overs)
+| score2 = 9/151 (20 overs)
+| runs2 = [[Mikayla Hinkley]] 41 (30)
+| wickets2 = [[Anesu Mushangwe]] 5/11 (4 overs)
+| result = Adelaide Strikers won by 51 runs
+| report = [https://www.cricinfo.com/ci/engine/match/1543965.html Scorecard]
+| venue = [[WACA Ground]], [[Perth]]
+| umpires = Jarryd Buscall and Peta Merrilees
+| motm = [[Anesu Mushangwe]] (Adelaide Strikers)
+| toss = Adelaide Strikers won the toss and elected to bat.
+| rain =
+| notes = 
+}}
+<section end=match22/>
+----
+<section begin=match23/>
+{{Single-innings cricket match
+| round = {{anchor|match23}} '''Match 23'''
+| date = 15 November 2026
+| time = 11:00
+| team1 = [[Sydney Sixers (WBBL)|Sydney Sixers]] (H)
+| team2 = [[Melbourne Renegades (WBBL)|Melbourne Renegades]]
+| score1 = 6/152 (20 overs)
+| runs1 = [[Ashleigh Gardner]] 55 (31)
+| wickets1 = [[Georgia Wareham]] 3/19 (4 overs)
+| score2 = 8/156 (20 overs)
+| runs2 = [[Chloe Tryon]] 43 (23)
+| wickets2 = [[Ashleigh Gardner]] 4/33 (4 overs)
+| result = Melbourne Renegades won by 2 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1543966.html Scorecard]
+| venue = [[North Sydney Oval]], [[Sydney]]
+| umpires = Kate Rowlands and Patrick Jackson
+| motm = [[Chloe Tryon]] (Melbourne Renegades)
+| toss = Melbourne Renegades won the toss and elected to field.
+| rain =
+| notes = 
+}}
+<section end=match23/>
+----
+<section begin=match24/>
+{{Single-innings cricket match
+| round = {{anchor|match24}} '''Match 24'''
+| date = 16 November 2026
+| time = 19:10
+| night = y
+| team1 = [[Melbourne Stars (WBBL)|Melbourne Stars]]
+| team2 = [[Sydney Thunder (WBBL)|Sydney Thunder]] (H)
+| score1 = 8/120 (20 overs)
+| runs1 = [[Meg Lanning]] 28 (23)
+| wickets1 = [[Nicola Hancock]] 4/17 (4 overs)
+| score2 = 114 (19.3 overs)
+| runs2 = [[Anika Learoyd]] 33 (42)
+| wickets2 = [[Georgia Prestwidge]] 5/25 (4 overs)
+| result = Melbourne Stars won by 6 runs
+| report = [https://www.cricinfo.com/ci/engine/match/1543967.html Scorecard]
+| venue = [[Drummoyne Oval]], [[Sydney]]
+| umpires = Kate Rowlands and Patrick Jackson
+| motm = [[Georgia Prestwidge]] (Melbourne Stars)
+| toss = Sydney Thunder won the toss and elected to field.
+| rain =
+| notes = 
+}}
+<section end=match24/>
+----
+<section begin=match25/>
+{{Single-innings cricket match
+| round = {{anchor|match25}} '''Match 25'''
+| date = 17 November 2026
+| time = 19:10
+| night = y
+| team1 = [[Adelaide Strikers (WBBL)|Adelaide Strikers]] (H)
+| team2 = [[Sydney Sixers (WBBL)|Sydney Sixers]]
+| score1 = 124 (18.1 overs)
+| runs1 = [[Laura Wolvaardt]] 37 (26)
+| wickets1 = [[Melie Kerr]] 3/23 (4 overs)
+| score2 = 1/126 (15 overs)
+| runs2 = [[Sophia Dunkley]] 72 (44)
+| wickets2 = [[Megan Schutt]] 1/20 (3 overs)
+| result = Sydney Sixers won by 9 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1543968.html Scorecard]
+| venue = [[Karen Rolton Oval]], [[Adelaide]]
+| umpires = James Cushway and Peter George
+| motm = [[Sophia Dunkley]] (Sydney Sixers)
+| toss = Adelaide Strikers won the toss and elected to bat.
+| rain =
+| notes = 
+}}
+<section end=match25/>
+----
+<section begin=match26/>
+{{Single-innings cricket match
+| round = {{anchor|match26}} '''Match 26'''
+| date = 19 November 2026
+| time = 15:40
+| team1 = [[Perth Scorchers (WBBL)|Perth Scorchers]]
+| team2 = [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]] (H)
+| score1 = 148 (19.3 overs)
+| runs1 = [[Freya Kemp]] 40 (20)
+| wickets1 = [[Nicola Carey]] 3/14 (3.3 overs)
+| score2 = 120 (17.3 overs)
+| runs2 = [[Maddy Green]] 51 (32)
+| wickets2 = [[Chloe Ainsworth]] 4/27 (4 overs)
+| result = Perth Scorchers won by 28 runs
+| report = [https://www.cricinfo.com/ci/engine/match/1543969.html Scorecard]
+| venue = [[Allan Border Field]], [[Brisbane]]
+| umpires = Benjamin Farrell and Stephen Dionysius
+| motm = [[Chloe Ainsworth]] (Perth Scorchers)
+| toss = Hobart Hurricanes won the toss and elected to field.
+| rain =
+| notes = 
+}}
+<section end=match26/>
+----
+<section begin=match27/>
+{{Single-innings cricket match
+| round = {{anchor|match27}} '''Match 27'''
+| date = 19 November 2026
+| time = 19:10
+| night = y
+| team1 = [[Brisbane Heat (WBBL)|Brisbane Heat]] (H)
+| team2 = [[Sydney Thunder (WBBL)|Sydney Thunder]]
+| score1 = 3/225 (20 overs)
+| runs1 = [[Grace Harris]] 121[[not out|*]] (67)
+| wickets1 = [[Samantha Bates]] 3/33 (4 overs)
+| score2 = 4/226 (19.2 overs)
+| runs2 = [[Laura Harris (cricketer)|Laura Harris]] 63[[not out|*]] (20)
+| wickets2 = [[Sianna Ginger]] 2/45 (4 overs)
+| result = Sydney Thunder won by 6 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1543970.html Scorecard]
+| venue = [[Allan Border Field]], [[Brisbane]]
+| umpires = Nathan James and Stephen Dionysius
+| motm = [[Laura Harris (cricketer)|Laura Harris]] (Sydney Thunder)
+| toss = Sydney Thunder won the toss and elected to field.
+| rain =
+| notes = 
+}}
+<section end=match27/>
+----
+<section begin=match28/>
+{{Single-innings cricket match
+| round = {{anchor|match28}} '''Match 28'''
+| date = 20 November 2026
+| time = 19:10
+| night = y
+| team1 = [[Melbourne Renegades (WBBL)|Melbourne Renegades]]
+| team2 = [[Adelaide Strikers (WBBL)|Adelaide Strikers]] (H) 
+| score1 = 4/165 (20 overs)
+| runs1 = [[Sophie Molineux]] 63[[not out|*]] (38)
+| wickets1 = [[Tahlia McGrath]] 1/24 (3 overs)
+| score2 = 5/168 (19.5 overs)
+| runs2 = [[Laura Wolvaardt]] 91 (58)
+| wickets2 = [[Georgia Wareham]] 2/17 (4 overs)
+| result = Adelaide Strikers won by 5 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1543971.html Scorecard]
+| venue = [[Adelaide Oval]], [[Adelaide]]
+| umpires = Ali Cheema and Eloise Sheridan
+| motm = [[Laura Wolvaardt]] (Adelaide Strikers)
+| toss = Adelaide Strikers won the toss and elected to field.
+| rain =
+| notes = 
+}}
+<section end=match28/>
+----
+<section begin=match29/>
+{{Single-innings cricket match
+| round = {{anchor|match29}} '''Match 29'''
+| date = 21 November 2026
+| time = 12:00
+| team1 = [[Sydney Thunder (WBBL)|Sydney Thunder]]
+| team2 = [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]] (H)
+| score1 = 5/150 (20 overs)
+| runs1 = [[Nadine de Klerk]] 36[[not out|*]] (26)
+| wickets1 = [[Linsey Smith]] 3/19 (3 overs)
+| score2 = 2/151 (15.1 overs)
+| runs2 = [[Rachel Trenaman]] 55[[not out|*]] (33)
+| wickets2 = [[Jemma Barsby]] 3/24 (3.1 overs)
+| result = Hobart Hurricanes won by 8 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1543972.html Scorecard]
+| venue = [[Bellerive Oval]], [[Hobart]]
+| umpires = Jason Shelton and Scolyer
+| motm = [[Linsey Smith]] (Hobart Hurricanes)
+| toss = Hobart Hurricanes won the toss and elected to field.
+| rain =
+| notes = 
+}}
+<section end=match29/>
+----
+<section begin=match30/>
+{{Single-innings cricket match
+| round = {{anchor|match30}} '''Match 30'''
+| date = 21 November 2026
+| time = 15:30
+| team1 = [[Perth Scorchers (WBBL)|Perth Scorchers]]
+| team2 = [[Sydney Sixers (WBBL)|Sydney Sixers]]
+| score1 = 7/142 (20 overs)
+| runs1 = [[Freya Kemp]] 43 (30)
+| wickets1 = [[Ashleigh Gardner]] 3/24 (4 overs)
+| score2 = 6/120 (14.5 overs)
+| runs2 = [[Sophia Dunkley]] 54 (29)
+| wickets2 = [[Sophie Devine]] 2/22 (2.5 overs)
+| result = Sydney Sixers won by 4 wickets ([[Duckworth–Lewis–Stern method|DLS method]])
+| report = [https://www.cricinfo.com/ci/engine/match/1543973.html Scorecard]
+| venue = [[North Sydney Oval]], [[Sydney]]
+| umpires = Jeff Egan and Mitchell Claydon
+| motm = [[Sophia Dunkley]] (Sydney Sixers)
+| toss = Sydney Sixers won the toss and elected to field.
+| rain = Sydney Sixers were set a revised target of 120 runs from 16 overs due to rain.
+| notes = 
+}}
+<section end=match30/>
+----
+<section begin=match31/>
+{{Single-innings cricket match
+| round = {{anchor|match31}} '''Match 31'''
+| date = 22 November 2026
+| time = 15:40
+| team1 = [[Adelaide Strikers (WBBL)|Adelaide Strikers]]
+| team2 = [[Brisbane Heat (WBBL)|Brisbane Heat]] (H)
+| score1 = 4/179 (20 overs)
+| runs1 = [[Tahlia McGrath]] 64 (36)
+| wickets1 = [[Lily Bassingthwaighte]] 2/32 (4 overs)
+| score2 = 9/142 (20 overs)
+| runs2 = [[Yastika Bhatia]] 35[[not out|*]] (23)
+| wickets2 = [[Anesu Mushangwe]] 4/23 (3 overs)
+| result = Adelaide Strikers won by 37 runs
+| report = [https://www.cricinfo.com/ci/engine/match/1543974.html Scorecard]
+| venue = [[Allan Border Field]], [[Brisbane]]
+| umpires = 
+| motm = [[Tahlia McGrath]] (Adelaide Strikers)
+| toss = Brisbane Heat won the toss and elected to field.
+| rain =
+| notes = 
+}}
+<section end=match31/>
+----
+<section begin=match32/>
+{{Single-innings cricket match
+| round = {{anchor|match32}} '''Match 32'''
+| date = 22 November 2026
+| time = 19:10
+| night = y
+| team1 = [[Melbourne Stars (WBBL)|Melbourne Stars]] (H)
+| team2 = [[Melbourne Renegades (WBBL)|Melbourne Renegades]] 
+| score1 = 7/159 (20 overs)
+| runs1 = [[Amy Jones (cricketer)|Amy Jones]] 57 (43)
+| wickets1 = [[Hayley Matthews]] 2/20 (3 overs)
+| score2 = 0/28 (3 overs)
+| runs2 = [[Tess Flintoff]] 14[[not out|*]] (9)
+| wickets2 = 
+| result = No result
+| report = [https://www.cricinfo.com/ci/engine/match/1543975.html Scorecard]
+| venue = [[Junction Oval]], [[Melbourne]]
+| umpires = Clare Haysom and Louise Broadfoot
+| motm = 
+| toss = Melbourne Stars won the toss and elected to bat.
+| rain = No further play was possible due to rain.
+| notes = 
+}}
+<section end=match32/>
+----
+<section begin=match33/>
+{{Single-innings cricket match
+| round = {{anchor|match33}} '''Match 33'''
+| date = 25 November 2026
+| time = 19:10
+| night = y
+| team1 = [[Melbourne Renegades (WBBL)|Melbourne Renegades]] (H)
+| team2 = [[Brisbane Heat (WBBL)|Brisbane Heat]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1543976.html Scorecard]
+| venue = [[Junction Oval]], [[Melbourne]]
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes = 
+}}
+<section end=match33/>
+----
+<section begin=match34/>
+{{Single-innings cricket match
+| round = {{anchor|match34}} '''Match 34'''
+| date = 26 November 2026
+| time = 15:40
+| team1 = [[Sydney Thunder (WBBL)|Sydney Thunder]] (H)
+| team2 = [[Adelaide Strikers (WBBL)|Adelaide Strikers]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1543977.html Scorecard]
+| venue = [[North Sydney Oval]], [[Sydney]]
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes = 
+}}
+<section end=match34/>
+----
+<section begin=match35/>
+{{Single-innings cricket match
+| round = {{anchor|match35}} '''Match 35'''
+| date = 26 November 2026
+| time = 19:10
+| night = y
+| team1 = [[Sydney Sixers (WBBL)|Sydney Sixers]] (H)
+| team2 = [[Melbourne Stars (WBBL)|Melbourne Stars]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1543978.html Scorecard]
+| venue = [[North Sydney Oval]], [[Sydney]]
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes = 
+}}
+<section end=match35/>
+----
+<section begin=match36/>
+{{Single-innings cricket match
+| round = {{anchor|match36}} '''Match 36'''
+| date = 27 November 2026
+| time = 21:10
+| daynight = y
+| team1 = [[Perth Scorchers (WBBL)|Perth Scorchers]] (H)
+| team2 = [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1543979.html Scorecard]
+| venue = [[WACA Ground]], [[Perth]]
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes = 
+}}
+<section end=match36/>
+----
+<section begin=match37/>
+{{Single-innings cricket match
+| round = {{anchor|match37}} '''Match 37'''
+| date = 28 November 2026
+| time = 15:40
+| team1 = [[Melbourne Renegades (WBBL)|Melbourne Renegades]] (H)
+| team2 = [[Melbourne Stars (WBBL)|Melbourne Stars]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1543980.html Scorecard]
+| venue = [[Junction Oval]], [[Melbourne]]
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes = 
+}}
+<section end=match37/>
+----
+<section begin=match38/>
+{{Single-innings cricket match
+| round = {{anchor|match38}} '''Match 38'''
+| date = 28 November 2026
+| time = 19:10
+| night = y
+| team1 = [[Sydney Thunder (WBBL)|Sydney Thunder]] (H)
+| team2 = [[Sydney Sixers (WBBL)|Sydney Sixers]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1543981.html Scorecard]
+| venue = [[Drummoyne Oval]], [[Sydney]]
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes = 
+}}
+<section end=match38/>
+----
+<section begin=match39/>
+{{Single-innings cricket match
+| round = {{anchor|match39}} '''Match 39'''
+| date = 29 November 2026
+| time = 12:00
+| team1 = [[Brisbane Heat (WBBL)|Brisbane Heat]] (H)
+| team2 = [[Perth Scorchers (WBBL)|Perth Scorchers]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1543982.html Scorecard]
+| venue = [[Karen Rolton Oval]], [[Adelaide]]
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes = 
+}}
+<section end=match39/>
+----
+<section begin=match40/>
+{{Single-innings cricket match
+| round = {{anchor|match40}} '''Match 40'''
+| date = 29 November 2026
+| time = 15:30
+| team1 = [[Adelaide Strikers (WBBL)|Adelaide Strikers]] (H)
+| team2 = [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]]
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1543983.html Scorecard]
+| venue = [[Karen Rolton Oval]], [[Adelaide]]
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes = 
+}}
+<section end=match40/>
+
+== Knockout stage ==
+{{4TeamBracket-WPS
+| RD1='''[[#Knockout|Knockout]]'''
+| RD2='''[[#Challenger|Challenger]]'''
+| RD3='''[[#The Final|The Final]]'''
+| team-width=150px
+| score-width=150px
+
+| RD1-seed1=3
+| RD1-team1=3rd placed team
+| RD1-score1=
+| RD1-seed2=4
+| RD1-team2=4th placed team
+| RD1-score2=
+
+| RD2-seed1=2
+| RD2-team1=2nd placed team
+| RD2-score1= 
+| RD2-seed2=KW
+| RD2-team2=Winner of Knockout
+| RD2-score2=
+
+| RD3-seed1=1
+| RD3-team1=1st placed team
+| RD3-score1= 
+| RD3-seed2=CW
+| RD3-team2=Winner of Challenger
+| RD3-score2= 
+}}
+
+===Knockout===
+<section begin=match41/>
+{{Single-innings cricket match
+| round = {{anchor|match41}}
+| date = 1 December 2026
+| time = 19:10
+| night = 
+| team1 = 3rd placed team
+| team2 = 4th placed team
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1543984.html Scorecard]
+| venue = TBD
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes = 
+}}<section end=match41/>
+
+===Challenger===
+<section begin=match42/>
+{{Single-innings cricket match
+| round = {{anchor|match42}}
+| date = 3 December 2026
+| time = 
+| team1 = 2nd placed team
+| team2 = Winner of Knockout
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1543985.html Scorecard]
+| venue = TBD
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes = 
+}}<section end=match42/>
+
+===The Final===
+{{Main|2026–27 Women's Big Bash League final}}
+<section begin=match43/>
+{{Single-innings cricket match
+| round = {{anchor|match43}}
+| date = 5 December 2026
+| time = 15:30
+| team1 = 1st placed team
+| team2 = Winner of Challenger
+| score1 =
+| runs1 =
+| wickets1 =
+| score2 =
+| runs2 =
+| wickets2 =
+| result =
+| report = [https://www.cricinfo.com/ci/engine/match/1543986.html Scorecard]
+| venue = TBD
+| umpires =
+| motm =
+| toss =
+| rain =
+| notes = 
+}}<section end=match43/>
+
+== Statistics ==
+{{Updated|22 November 2026}}
+
+{| class="wikitable"
+|+ Most runs<ref>{{cite web|title=Women's Big Bash League 2026 – Most runs|url=https://www.cricinfo.com/records/tournament/batting-most-runs-career/women-s-big-bash-league-2026-27-18345|website=Cricinfo|access-date=2026-10-29}}</ref>
+! scope=col | [[Run (cricket)|Runs]]
+! scope=col | Player
+! scope=col | Team
+|-
+!439
+|[[Laura Wolvaardt]]
+|{{color box|#009FDF}} [[Adelaide Strikers (WBBL)|Adelaide Strikers]]
+|-
+!331
+|[[Charli Knott]]
+|{{Colour box|#00c1c1}} [[Brisbane Heat (WBBL)|Brisbane Heat]]
+|-
+!326
+|[[Meg Lanning]]
+|{{color box|#00B13F}} [[Melbourne Stars (WBBL)|Melbourne Stars]]
+|-
+!321
+|[[Ashleigh Gardner]]
+|{{color box|#ff0090}} [[Sydney Sixers (WBBL)|Sydney Sixers]] 
+|-
+!293
+|[[Grace Harris]]
+|{{Colour box|#00c1c1}} [[Brisbane Heat (WBBL)|Brisbane Heat]]
+|}
+
+{| class="wikitable"
+|+ Most wickets<ref>{{cite web|title=Women's Big Bash League 2026 – Most wickets|url=https://www.cricinfo.com/records/tournament/bowling-most-wickets-career/women-s-big-bash-league-2026-27-18345|website=Cricinfo|access-date=2026-10-29}}</ref>
+! scope=col | [[Wicket (cricket)|Wickets]]
+! scope=col | Player
+! scope=col | Team
+|-
+!20
+|[[Ashleigh Gardner]]
+|{{color box|#ff0090}} [[Sydney Sixers (WBBL)|Sydney Sixers]] 
+|-
+!14
+|[[Sophie Devine]]
+|{{color box|#ff8000}} [[Perth Scorchers (WBBL)|Perth Scorchers]]
+|-
+! rowspan=2 |12
+|[[Alana King]]
+|{{color box|#ff8000}} [[Perth Scorchers (WBBL)|Perth Scorchers]]
+|-
+|[[Melie Kerr]]
+|{{color box|#ff0090}} [[Sydney Sixers (WBBL)|Sydney Sixers]] 
+|-
+!11
+|[[Chloe Ainsworth]]
+|{{color box|#ff8000}} [[Perth Scorchers (WBBL)|Perth Scorchers]]
+|-
+|}
+
+==Media coverage==
+All 43 matches of WBBL|12 will be broadcast on [[Kayo Sports]] and [[Foxtel]], with 20 matches exclusive to [[Fox Cricket]].<ref>{{Cite web|url=https://www.foxsports.com.au/cricket/domestic-cricket/wbbl/wbbl-2026-cricket-news-season-preview-how-to-watch-and-stream-fixtures-which-players-are-still-playing-from-inaugural-season-in-2016/news-story/8794eedf05ddf6f0c23fe900ed7df158|title=Stars who have featured in every WBBL as new season starts with big rules twist — Guide|access-date=29 October 2026|work=Fox Sports}}</ref> In addition, 20 regular-season matches and all finals will be broadcast live and free-to-air on [[Seven Network]] and streamed on [[7plus]].<ref name="WBBL"/>
+
+===Broadcasting===
+The broadcasting rights for the [[Women's Big Bash League]] were held by [[Foxtel]] and the [[Seven Network]] under agreement with [[Cricket Australia]] running until the 2030–31 season.<ref>{{Cite web|url=https://www.cricket.com.au/our-partners/our-broadcast-partners?utm_source=chatgpt.com|title=Our Broadcast Partners|access-date=27 October 2026|work=Cricket Australia}}</ref> [[Foxtel]] broadcast matches through [[Fox Cricket]] and streamed them on [[Kayo Sports]], while the [[Seven Network]] provided free-to-air television coverage of selected matches, with streaming available on [[7plus]].<ref>{{cite web|title=WBBL 2026, all you need to know: Full schedule, squads, venues and match timings for Women's Big bash League 2026|url=https://www.wisden.com/cricket-news/wbbl-2026-live-streaming-and-tv-channels-where-to-watch-live-and-start-time-for-womens-big-bash-league-2026|website=Wisden|access-date=27 October 2026}}</ref>
+{| class="wikitable"
+|+List of broadcaster<ref>{{Cite web|url=https://sports.yahoo.com/articles/watch-wbbl-2026-live-start-013000897.html|title=How to watch WBBL 2026 live: Start time, schedule, TV channel and streaming details for Women's Big Bash League matches|access-date=30 October 2026|work=Yahoo Sports}}</ref>
+|-
+! Countries
+! Television rights
+! Streaming rights
+|-
+| [[Australia]]
+| [[Fox Cricket]]<br>[[Seven Network]]
+| [[Kayo Sports]]<br>[[7plus]] 
+|-
+| [[South Asia]]
+| [[Star Sports (India)|Star Sports]]
+|[[FanCode]]
+|-
+| [[New Zealand]]
+| [[Sky Sport (New Zealand)|Sky Sport NZ]]
+| Sky Sport Now
+|-
+| [[United Kingdom]]
+| rowspan="2" | [[Sky Sports]]
+| rowspan="2" | [[TNT Sports]] via [[Discovery+]]
+|-
+|[[Ireland]]
+|-
+|[[Caribbean]]
+|SportsMax
+|
+|-
+| [[United States]]
+|rowspan="2"| [[Willow]]
+|rowspan="2"| [[Cricbuzz]]
+|-
+| [[Canada]]
+|-
+| [[South Africa]]
+| [[SuperSport (South African broadcaster)|SuperSport]]
+| {{n/a}}
+|-
+|[[Pacific Islands]]
+|[[Pacific TV]]
+|
+|}
+
+===Match reports===
+{| class="wikitable sortable" style="text-align: center; font-size:90%;"
+|+ Match reports
+!rowspan="2"| Match
+!rowspan="2"| Teams
+!colspan="2"| Reports
+|-
+!width=200px| [[Cricinfo]]
+!width=200px| [[Cricket Australia]]
+|-
+| [[#match1|1]]
+| [[Melbourne Renegades (WBBL)|Melbourne Renegades]] vs [[Sydney Thunder (WBBL)|Sydney Thunder]]
+| [https://www.espncricinfo.com/series/women-s-big-bash-league-2026-27-1543943/melbourne-renegades-women-vs-sydney-thunder-women-1st-match-1543944/match-report Voll stars with ball to set up Sydney Thunder victory]
+| [https://www.cricket.com.au/news/4600558/renegades-v-thunder-wbbl12-highlights-scores-report-opening-day-junction-oval Thunder kick off WBBL12 with comfortable win over 'Gades]
+|-
+| [[#match2|2]]
+| [[Melbourne Stars (WBBL)|Melbourne Stars]] vs [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]]
+| [https://www.espncricinfo.com/series/women-s-big-bash-league-2026-27-1543943/melbourne-stars-women-vs-hobart-hurricanes-women-2nd-match-1543945/match-report Lanning and Sutherland power Melbourne Stars to opening win]
+| [https://www.cricket.com.au/news/4600707/melbourne-stars-hobart-hurricanes-big-bash-leagues-2026-2027-wbbl12-highlights-scores-report-lanning-sutherland-dean-lee Stars knock off reigning champs under Junction lights]
+|-
+| [[#match3|3]]
+| [[Brisbane Heat (WBBL)|Brisbane Heat]] vs [[Sydney Sixers (WBBL)|Sydney Sixers]]
+| [https://www.espncricinfo.com/series/women-s-big-bash-league-2026-27-1543943/brisbane-heat-women-vs-sydney-sixers-women-3rd-match-1543946/match-report Perry, Coyte help Sixers seal a final ball thriller over Heat]
+| [https://www.cricket.com.au/news/4601414/wbbl12-match-report-brisbane-heat-sydney-sixers-charli-knott-georgia-redmayne-ellyse-perry-ash-gardner-caoimhe-bray Nerves of steel Sixers sink gallant Heat in last-ball thriller]
+|-
+| [[#match4|4]]
+| [[Adelaide Strikers (WBBL)|Adelaide Strikers]] vs [[Melbourne Stars (WBBL)|Melbourne Stars]]
+| —
+| [https://www.cricket.com.au/news/4601941/match-report-wbbl12-adelaide-strikers-melbourne-stars-maddie-penna-maia-bouchier-tahlia-mcgrath-laura-wolvaardt-annabel-sutherland Scary-good Strikers blitz Stars on action-packed Halloween]
+|-
+| [[#match5|5]]
+| [[Perth Scorchers (WBBL)|Perth Scorchers]] vs [[Melbourne Renegades (WBBL)|Melbourne Renegades]]
+| —
+| [https://www.cricket.com.au/news/4602025/wbbl12-match-report-perth-scorchers-melbourne-renegades-sophie-devine-beth-mooney-sophie-molineux-tayla-vlaeminck Scorchers pummel wasteful 'Gades as skippers new and old star]
+|-
+| [[#match6|6]]
+| [[Sydney Thunder (WBBL)|Sydney Thunder]] vs [[Brisbane Heat (WBBL)|Brisbane Heat]]
+| [https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/sydney-thunder-women-vs-brisbane-heat-women-6th-match-1543949/match-report Litchfield, Laura Harris and Knight blaze away to continue Heat's drought]
+| [https://www.cricket.com.au/news/4602353/wbbl12-match-report-sydney-thunder-brisbane-heat-heather-knight-grace-harris-laura-harris-phoebe-litchfield-georgia-redmayne-orla-prendergast Fast-finishing Thunder outmuscle Heat as Harris sisters go big]
+|-
+| [[#match7|7]]
+| [[Sydney Sixers (WBBL)|Sydney Sixers]] vs [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]]
+| [https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/sydney-sixers-women-vs-hobart-hurricanes-women-7th-match-1543950/match-report Gardner's 124 diffuses Hurricanes as Sixers script stunning comeback win]
+| [https://www.cricket.com.au/news/4602387/wbbl12-match-report-scores-video-highlights-sydney-sixers-hobart-hurricanes-ashleigh-gardner-alice-capsey Centurion Gardner's epic heroics blast 'Canes off the park]
+|-
+| [[#match8|8]]
+| [[Melbourne Stars (WBBL)|Melbourne Stars]] vs [[Perth Scorchers (WBBL)|Perth Scorchers]]
+| [https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/melbourne-stars-women-vs-perth-scorchers-women-8th-match-1543951/match-report Sophie Devine four-for seals low-scoring encounter for Scorchers]
+| [https://www.cricket.com.au/news/4602990/wbbl12-match-report-scores-video-highlights-melbourne-stars-perth-scorchers-lanning-sutherland-mooney-devine-day-ainsworth Devine, King star with the ball as miserly Scorchers upend Stars]
+|-
+| [[#match9|9]]
+| [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]] vs [[Melbourne Renegades (WBBL)|Melbourne Renegades]]
+| [https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/hobart-hurricanes-women-vs-melbourne-renegades-women-9th-match-1543952/match-report No-ball drama hands Renegades last-ball win against Hurricanes]
+| [https://www.cricket.com.au/news/4604271/hobart-hurricanes-v-melbourne-renegades-wbbl12-big-bash-bellerive-oval-report-scores-highlights-carey-molineux-matthews-no-ball-call Rare rule hands Renegades thrilling win over Hurricanes]
+|-
+| [[#match10|10]]
+| [[Adelaide Strikers (WBBL)|Adelaide Strikers]] vs [[Brisbane Heat (WBBL)|Brisbane Heat]]
+| [https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/adelaide-strikers-women-vs-brisbane-heat-women-10th-match-1543953/match-report Charli Knott's 61-ball 104 ends Brisbane Heat's 706-day winless streak in the WBBL]
+| [https://www.cricket.com.au/news/4604748/match-report-adelaide-strikers-brisbane-heat-charli-knott-century-laura-wolvaardt-tahlia-mcgrath-grace-harris-yastika-bhatia Brisbane's back: Heat snap 706-day WBBL drought]
+|-
+| [[#match11|11]]
+| [[Sydney Thunder (WBBL)|Sydney Thunder]] vs [[Perth Scorchers (WBBL)|Perth Scorchers]]
+| [https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/sydney-thunder-women-vs-perth-scorchers-women-11th-match-1543954/match-report Mooney, Devine, King power Scorchers past Thunder]
+| [https://www.cricket.com.au/news/4604869/perth-scorchers-sydney-thunder-match-report-wbbl-12-beth-mooney King and Mooney lead Scorchers to top of the table]
+|-
+| [[#match12|12]]
+| [[Melbourne Stars (WBBL)|Melbourne Stars]] vs [[Sydney Sixers (WBBL)|Sydney Sixers]]
+| —
+| [https://www.cricket.com.au/news/4605535/sydney-sixers-melbourne-stars-elysse-perry-wbbl-12-match-report Wily Coyte does it again as Sixers sink Stars in one-run thriller]
+|-
+| [[#match13|13]]
+| [[Melbourne Renegades (WBBL)|Melbourne Renegades]] vs [[Adelaide Strikers (WBBL)|Adelaide Strikers]]
+| —
+| [https://www.cricket.com.au/news/4605905/melbourne-renegades-adelaide-strikers-wbbl12-womens-big-bash-report-scores-video-highlights-matthews-molineux-wareham-wolvaardt-penna Wareham wows to set up Renegades' victory over Strikers]
+|-
+| [[#match14|14]]
+| [[Brisbane Heat (WBBL)|Brisbane Heat]] vs [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]]
+| —
+| [https://www.cricket.com.au/news/4605906/brisbane-heat-hobart-hurricanes-wbbl12-womens-big-bash-report-scores-video-highlights-bassingthwaighte-oneil Two on the trot for Heat, as Hurricanes remain winless]
+|-
+| [[#match15|15]]
+| [[Sydney Sixers (WBBL)|Sydney Sixers]] vs [[Sydney Thunder (WBBL)|Sydney Thunder]]
+| —
+| [https://www.cricket.com.au/news/4606148/sydney-smash-sixers-thunder-wbbl12-womens-big-bash-report-scores-video-highlights-gardner-perry-voll-litchfield-bray-harris Gardner explodes before Sixers teen takes stunner]
+|-
+| [[#match16|16]]
+| [[Perth Scorchers (WBBL)|Perth Scorchers]] vs [[Melbourne Stars (WBBL)|Melbourne Stars]]
+| —
+| [https://www.cricket.com.au/news/4606149/perth-scorchers-melbourne-stars-wbbl12-womens-big-bash-report-scores-video-highlights-kim-garth-100-games-mooney-sutherland-king-lanning Devine, Mooney help Scorchers stay unbeaten in WBBL12]
+|-
+| [[#match17|17]]
+| [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]] vs [[Adelaide Strikers (WBBL)|Adelaide Strikers]]
+| [https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/hobart-hurricanes-women-vs-adelaide-strikers-women-17th-match-1543960/match-report Defending champions Hurricanes on brink of elimination after last-ball heartbreak]
+| [https://www.cricket.com.au/news/4607292/wbbl-wbbl12-match-report-hobart-hurricanes-adelaide-strikers-nicola-carey-tahlia-mcgrath-megan-schutt-chamari-athapaththu Ecclestone's last-ball heroics leave Hurricanes' finals hopes in tatters]
+|-
+| [[#match18|18]]
+| [[Perth Scorchers (WBBL)|Perth Scorchers]] vs [[Sydney Thunder (WBBL)|Sydney Thunder]]
+| [https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/perth-scorchers-women-vs-sydney-thunder-women-18th-match-1543961/match-report Scorchers stay unbeaten despite Knight's blitz]
+| [https://www.cricket.com.au/news/4607784/wbbl12-perth-scorchers-sydney-thunder-heather-knight Valiant Knight no match for stellar undefeated Scorchers]
+|-
+| [[#match19|19]]
+| [[Melbourne Stars (WBBL)|Melbourne Stars]] vs [[Brisbane Heat (WBBL)|Brisbane Heat]]
+| [https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/melbourne-stars-women-vs-brisbane-heat-women-19th-match-1543962/match-report Redmayne's unbeaten 74 caps Heat's third win in a row]
+| [https://www.cricket.com.au/news/4608112/wbbl12-melbourne-stars-brisbane-heat-amy-jones-meg-lanning-t20-cricket Brisbane on a WBBL12 heater after Redmayne ambush]
+|-
+| [[#match20|20]]
+| [[Melbourne Renegades (WBBL)|Melbourne Renegades]] vs [[Sydney Sixers (WBBL)|Sydney Sixers]]
+| —
+| [https://www.cricket.com.au/news/4608200/sydney-sixers-wbbl12-melbourne-renegades-melie-kerr Melie masterclass guides Sydney Sixers to fifth WBBL12 win]
+|-
+| [[#match21|21]]
+| [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]] vs [[Brisbane Heat (WBBL)|Brisbane Heat]]
+| [https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/hobart-hurricanes-women-vs-brisbane-heat-women-21st-match-1543964/match-report Harris leads Brisbane Heat to victory in record time]
+| [https://www.cricket.com.au/news/4608986/brisbane-heat-thrash-hobart-hurricanes-by-record-margin-86-all-out-grace-harris-fastest-fifty-wbbl12-womens-big-bash-match-report-highlights Hard-hitting Harris helps Heat hammer hapless Hobart]
+|-
+| [[#match22|22]]
+| [[Perth Scorchers (WBBL)|Perth Scorchers]] vs [[Adelaide Strikers (WBBL)|Adelaide Strikers]]
+| [https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/perth-scorchers-women-vs-adelaide-strikers-women-22nd-match-1543965/match-report Wolvaardt, Penna, Mushangwe end Scorchers' winning streak]
+| [https://www.cricket.com.au/news/4609036/perth-scorchers-adelaide-strikers-wbbl12-match-report-highlights-waca-wolvaardt-mushangwe-de-broughe-penna-devine-mooney-king Mighty Mushangwe helps Strikers spoil Perth's perfect record]
+|-
+| [[#match23|23]]
+| [[Sydney Sixers (WBBL)|Sydney Sixers]] vs [[Melbourne Renegades (WBBL)|Melbourne Renegades]]
+| [https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/sydney-sixers-women-vs-melbourne-renegades-women-23rd-match-1543966/match-report Tryon helps Renegades to vital last-ball victory]
+| [https://www.cricket.com.au/news/4609230/sydney-sixers-melbourne-renegades-match-report-scorecard-highlights-video-north-sydney-oval-gardner-wareham-tryon-wbbl-womens-big-bash Renegades snatch vital win to end Sixers' unbeaten run]
+|-
+| [[#match24|24]]
+| [[Sydney Thunder (WBBL)|Sydney Thunder]] vs [[Melbourne Stars (WBBL)|Melbourne Stars]]
+| —
+| [https://www.cricket.com.au/news/4609775/wbbl12-melbourne-stars-sydney-thunder-nicola-hancock-match-report Dean stunner seals incredible Melbourne Stars comeback]
+|-
+| [[#match25|25]]
+| [[Adelaide Strikers (WBBL)|Adelaide Strikers]] vs [[Sydney Sixers (WBBL)|Sydney Sixers]]
+| [https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/adelaide-strikers-women-vs-sydney-sixers-women-25th-match-1543968/match-report Dunkley's onslaught keeps Sixers top of the table]
+| [https://www.cricket.com.au/news/4610195/wbbl12-adelaide-strikers-sydney-sixers-t20-match-report Delightful Dunkley leads Sydney's perfect Adelaide ambush]
+|-
+| [[#match26|26]]
+| [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]] vs [[Perth Scorchers (WBBL)|Perth Scorchers]]
+| [https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/hobart-hurricanes-women-vs-perth-scorchers-women-26th-match-1543969/match-report Ainsworth overcomes illness to continue Hurricanes' miserable season]
+| [https://www.cricket.com.au/news/4611199/match-report-wbbl12-perth-scorchers-nicola-carey-hobart-hurricanes Young quick stars as Scorchers overcome Hurricanes scare]
+|-
+| [[#match27|27]]
+| [[Brisbane Heat (WBBL)|Brisbane Heat]] vs [[Sydney Thunder (WBBL)|Sydney Thunder]]
+| [https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/brisbane-heat-women-vs-sydney-thunder-women-27th-match-1543970/match-report Laura Harris wins family battle with record-breaking 15-ball fifty]
+| [https://www.cricket.com.au/news/4611299/match-report-grace-harris-century-wbbl12-sydney-thunder-brisbane-heat Spectacular Harris achieves impossible chase, breaks records]
+|-
+| [[#match28|28]]
+| [[Adelaide Strikers (WBBL)|Adelaide Strikers]] vs [[Melbourne Renegades (WBBL)|Melbourne Renegades]]
+| —
+| [https://www.cricket.com.au/news/4611901/adelaide-strikers-melbourne-renegades-wbbl12-adelaide-oval-wolvaardt-dottin-molineux Wolvaardt's WBBL best gets Strikers home in final over]
+|-
+| [[#match29|29]]
+| [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]] vs [[Sydney Thunder (WBBL)|Sydney Thunder]]
+| [https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/hobart-hurricanes-women-vs-sydney-thunder-women-29th-match-1543972/match-report Linsey Smith and Lizelle Lee give Hurricanes their first win of the season]
+| [https://www.cricket.com.au/news/4612209/wbbl12-hobart-hurricanes-sydney-thunder-match-report Reigning champs find their spark, first win of WBBL12]
+|-
+| [[#match30|30]]
+| [[Sydney Sixers (WBBL)|Sydney Sixers]] vs [[Perth Scorchers (WBBL)|Perth Scorchers]]
+| [https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/sydney-sixers-women-vs-perth-scorchers-women-30th-match-1543973/match-report Sydney Sixers survive scare to secure finals berth]
+| [https://www.cricket.com.au/news/4612320/sydney-sixers-perth-scorchers-rain-wbbl-highlights Dunkley books Sixers' finals spot in rain-affected win]
+|-
+| [[#match31|31]]
+| [[Brisbane Heat (WBBL)|Brisbane Heat]] vs [[Adelaide Strikers (WBBL)|Adelaide Strikers]]
+| [https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/brisbane-heat-women-vs-adelaide-strikers-women-31st-match-1543974/match-report McGrath, Mushangwe star to lift Adelaide Strikers to third]
+| [https://www.cricket.com.au/news/4612607/adelaide-strikers-brisbane-heat-wbbl12-womens-big-bash-league-highlights-report-scores-mcgrath-wolvaardt-mushangwe McGrath shines as Strikers boost finals hopes on the road]
+|-
+| [[#match32|32]]
+| [[Melbourne Stars (WBBL)|Melbourne Stars]] vs [[Melbourne Renegades (WBBL)|Melbourne Renegades]]
+| —
+| [https://www.cricket.com.au/news/4612671/melbourne-stars-renegades-derby-wbbl12-womens-big-bash-league-highlights-report-scores-jones-lanning-matthews-flintoff Lightning strikes Melbourne derby to shake up finals race]
+|}
+
+== See also ==
+* [[2026–27 Big Bash League season]]
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://www.bigbash.com.au/}}
+* [https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943 Series home on Cricinfo]
+
+{{Women's Big Bash League}}
+{{Australian cricket season}}
+{{Women's Big Bash League 2026–27 team's seasons}}
+
+{{DEFAULTSORT:2026-27 Women's Big Bash League season}}
+[[Category:Women's Big Bash League seasons]]
+[[Category:2026–27 Australian women's cricket season]]
+[[Category:Domestic cricket competitions in 2026–27|Women's Big Bash League]]
+[[Category:2026–27 Women's Big Bash League season by team]]

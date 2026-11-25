@@ -61,223 +61,317 @@
   "since": 2019
  },
  "lead": {
-  "slug": "2026-11-24-australia-v-england-2nd-t20i",
-  "fact_id": "cad0df1fe339",
+  "slug": "2026-12-22-india-v-sri-lanka-1st-t20i",
+  "fact_id": "fe38d71fce0d",
   "is_next": false,
-  "next_slug": "2026-11-24-gulf-giants-v-mi-emirates-match-5",
+  "next_slug": "2026-11-25-dubai-capitals-v-desert-vipers-match-6",
   "nextFixture": {
-   "date": "2026-11-24",
+   "date": "2026-11-25",
    "end_date": null,
    "format": "T20",
    "gender": "male",
    "competition": "ilt20",
-   "team1": "Gulf Giants",
-   "team2": "MI Emirates",
+   "team1": "Dubai Capitals",
+   "team2": "Desert Vipers",
    "venue": "Dubai International Stadium",
    "city": "Dubai",
    "series": "ILT20 Season 5",
-   "match_no": "Match 5",
+   "match_no": "Match 6",
    "status": "official",
    "source_url": "https://www.ilt20.ae/assets/Calendar/DP%20World%20ILT20%20Season%205.ics",
    "notes": null,
-   "slug": "2026-11-24-gulf-giants-v-mi-emirates-match-5"
+   "slug": "2026-11-25-dubai-capitals-v-desert-vipers-match-6"
   },
   "pack": {
    "fixture": {
-    "date": "2026-11-24",
+    "date": "2026-12-22",
     "end_date": null,
     "format": "T20I",
     "gender": "male",
     "competition": "t20i_m",
-    "team1": "Australia",
-    "team2": "England",
-    "venue": "Carrara Oval, Gold Coast",
-    "city": "Gold Coast",
-    "series": "England tour of Australia",
-    "match_no": "2nd T20I",
+    "team1": "India",
+    "team2": "Sri Lanka",
+    "venue": "Niranjan Shah Stadium, Rajkot",
+    "city": "Rajkot",
+    "series": "Sri Lanka tour of India",
+    "match_no": "1st T20I",
     "status": "official",
-    "source_url": "https://www.cricket.com.au/news/4473637/australian-cricket-schedule-2026-27-summer-tests-odi-t20i-bangladesh-new-zealand-england-150th-women-fixtures-dates-start-times",
-    "notes": "CA calls it Gold Coast Stadium",
-    "slug": "2026-11-24-australia-v-england-2nd-t20i"
+    "source_url": "https://www.bcci.tv/news/article/fixtures-unveiled-for-team-india-s-international-home-season-2026-27",
+    "notes": null,
+    "slug": "2026-12-22-india-v-sri-lanka-1st-t20i"
    },
    "venue": {
-    "matched": false,
-    "note": "ground not in grounds.csv or no matches there in the data"
+    "matched": true,
+    "names": [
+     "Niranjan Shah Stadium, Rajkot",
+     "Saurashtra Cricket Association Stadium, Rajkot"
+    ],
+    "matches": 6,
+    "first": "2013-10-10",
+    "teams": {
+     "India": {
+      "played": 6,
+      "won": 4
+     },
+     "Sri Lanka": {
+      "played": 1,
+      "won": 0
+     }
+    },
+    "highest": {
+     "runs": 228,
+     "wkts": 5,
+     "team": "India",
+     "date": "2023-01-07"
+    },
+    "avg_first_innings": 186.3,
+    "n_first_innings": 6,
+    "par_recent": {
+     "avg": 189.3,
+     "n": 3,
+     "years": 5
+    },
+    "results": {
+     "bat_first_won": 4,
+     "chase_won": 2,
+     "n": 6
+    },
+    "toss": {
+     "chose_bat": 2,
+     "chose_field": 4,
+     "toss_winner_won": 4,
+     "n": 6
+    },
+    "highest_chase": {
+     "runs": 202,
+     "team": "India"
+    }
    },
    "h2h": {
-    "matches": 26,
+    "matches": 33,
     "wins": {
-     "Australia": 12,
-     "England": 12
+     "India": 24,
+     "Sri Lanka": 9
     },
-    "other": 2,
-    "since": "2005-06-13",
+    "supplement": 0,
+    "other": 0,
+    "since": "2009-02-10",
     "last5": [
      {
-      "date": "2024-09-13",
-      "match_id": 1385698,
-      "venue": "Sophia Gardens, Cardiff",
-      "result": "England won by 3 wickets"
+      "date": "2026-10-01",
+      "match_id": 1552777,
+      "venue": "Korogi Sports Park",
+      "result": "India won by 124 runs",
+      "supplement": false
      },
      {
-      "date": "2024-09-11",
-      "match_id": 1385697,
-      "venue": "The Rose Bowl, Southampton",
-      "result": "Australia won by 28 runs"
+      "date": "2025-09-26",
+      "match_id": 1496937,
+      "venue": "Dubai International Stadium",
+      "result": "Match tied",
+      "supplement": false
      },
      {
-      "date": "2024-06-08",
-      "match_id": 1415717,
-      "venue": "Kensington Oval",
-      "result": "Australia won by 36 runs"
+      "date": "2024-07-30",
+      "match_id": 1442989,
+      "venue": "Pallekele Stadium, Kandy",
+      "result": "Match tied",
+      "supplement": false
      },
      {
-      "date": "2022-10-14",
-      "match_id": 1317488,
-      "venue": "Manuka Oval, Canberra",
-      "result": "No result"
+      "date": "2024-07-28",
+      "match_id": 1442988,
+      "venue": "Pallekele Stadium, Kandy",
+      "result": "India won by 7 wickets",
+      "supplement": false
      },
      {
-      "date": "2022-10-12",
-      "match_id": 1317487,
-      "venue": "Manuka Oval, Canberra",
-      "result": "England won by 8 runs"
+      "date": "2024-07-27",
+      "match_id": 1442987,
+      "venue": "Pallekele Stadium, Kandy",
+      "result": "India won by 43 runs",
+      "supplement": false
      }
     ]
    },
    "facts": {
     "top": [
      {
-      "id": "ede145021e9c",
-      "kind": "type drought",
-      "text": "Harry Brook has faced 98 balls of pace in a row without being out to it, scoring 183 in T20Is (data since 2005).",
-      "sample": "473 balls v pace (known types only)",
-      "score": 2.49,
+      "id": "738b38175b08",
+      "kind": "head to head",
+      "text": "Sri Lanka have not beaten India in T20Is (data since 2005) since January 2023: 6 matches without a win.",
+      "sample": "33 meetings",
+      "score": 1.81,
       "scope": "in Cricsheet data",
       "to_verify": true,
       "coverage": "unchecked",
-      "coverage_note": "no official match list checked for this team",
-      "period_from": "2026-07-09"
+      "coverage_note": "official match list checked only Sep 2025 to Sep 2025; Sep 2025 to Nov 2026",
+      "period_from": "2023-01-07"
      },
      {
-      "id": "cab1e13a8846",
-      "kind": "team streak",
-      "text": "England have won their last 7 matches in T20Is (data since 2005).",
-      "sample": "230 matches",
-      "score": 2.11,
+      "id": "0f1c0e897cdb",
+      "kind": "toss streak",
+      "text": "Sri Lanka have won the toss in their last 5 matches in T20Is (data since 2005).",
+      "sample": "5 tosses",
+      "score": 1.51,
       "scope": "in Cricsheet data",
       "to_verify": true,
       "coverage": "unchecked",
-      "coverage_note": "no official match list checked for this team",
-      "period_from": "2026-07-04"
+      "coverage_note": "official match list checked only Sep 2025 to Sep 2025",
+      "period_from": "2026-10-01"
      },
      {
-      "id": "cad0df1fe339",
-      "kind": "type drought",
-      "text": "Matt Renshaw has faced 64 balls of spin in a row without being out to it, scoring 101 in T20Is (data since 2005).",
-      "sample": "103 balls v spin (known types only)",
-      "score": 1.53,
+      "id": "9258952dca7e",
+      "kind": "milestone",
+      "text": "Binura Fernando needs 1 wicket for 25 T20I wickets.",
+      "sample": "24 now: official total to 2026-07-17 (https://en.wikipedia.org/wiki/Binura_Fernando) + 3 later matches in the data",
+      "score": 1.3,
+      "scope": "in Cricsheet data",
+      "to_verify": true,
+      "coverage": "unchecked",
+      "coverage_note": "official match list checked only Sep 2025 to Sep 2025",
+      "period_from": "2026-07-17"
+     },
+     {
+      "id": "fe38d71fce0d",
+      "kind": "milestone",
+      "text": "Tilak Varma needs 60 runs for 2,000 T20I runs.",
+      "sample": "1,940 now: official total to 2026-11-02 (https://en.wikipedia.org/wiki/Tilak_Varma)",
+      "score": 1.3,
       "scope": "in Cricsheet data",
       "to_verify": true,
       "coverage": "clear",
       "coverage_note": "no missing matches in this period",
-      "period_from": "2026-02-13"
+      "period_from": "2026-11-02"
      },
      {
-      "id": "3a20f78a5027",
+      "id": "6e801cf2b624",
       "kind": "fixture record",
-      "text": "The highest total in Australia v England matches in T20Is (data since 2005) is 248/6 by Australia (2013).",
-      "sample": "26 meetings",
+      "text": "The highest total in India v Sri Lanka matches in T20Is (data since 2005) is 260/5 by India (2017).",
+      "sample": "33 meetings",
       "score": 1.0,
       "scope": "in Cricsheet data",
       "to_verify": true,
       "coverage": "unchecked",
-      "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
-      "period_from": "2005-06-13"
+      "coverage_note": "official match list checked only Sep 2025 to Nov 2026; Sep 2025 to Sep 2025",
+      "period_from": "2009-02-10"
      },
      {
-      "id": "cdf192cf7054",
+      "id": "ede6f7c9d126",
       "kind": "fixture record",
-      "text": "The highest individual score in Australia v England matches in T20Is (data since 2005) is 156 off 63 by AJ Finch (2013).",
-      "sample": "26 meetings",
+      "text": "The highest individual score in India v Sri Lanka matches in T20Is (data since 2005) is 118 off 43 by Rohit Sharma (2017).",
+      "sample": "33 meetings",
       "score": 1.0,
       "scope": "in Cricsheet data",
       "to_verify": true,
       "coverage": "unchecked",
-      "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
-      "period_from": "2005-06-13"
+      "coverage_note": "official match list checked only Sep 2025 to Nov 2026; Sep 2025 to Sep 2025",
+      "period_from": "2009-02-10"
      }
     ],
-    "all_count": 6,
+    "all_count": 7,
     "dropped": []
    },
    "form": {
-    "Australia": [
+    "India": [
      {
-      "date": "2026-06-21",
-      "opp": "Bangladesh",
-      "res": "W",
-      "result": "Australia won by 7 wickets"
-     },
-     {
-      "date": "2026-06-19",
-      "opp": "Bangladesh",
-      "res": "W",
-      "result": "Australia won by 7 runs"
-     },
-     {
-      "date": "2026-06-17",
-      "opp": "Bangladesh",
-      "res": "W",
-      "result": "Australia won by 4 wickets"
-     },
-     {
-      "date": "2026-02-20",
-      "opp": "Oman",
-      "res": "W",
-      "result": "Australia won by 9 wickets"
-     },
-     {
-      "date": "2026-02-16",
-      "opp": "Sri Lanka",
+      "date": "2026-11-01",
+      "opp": "New Zealand",
       "res": "L",
-      "result": "Sri Lanka won by 8 wickets"
+      "result": "New Zealand won by 7 wickets",
+      "supplement": false
+     },
+     {
+      "date": "2026-10-30",
+      "opp": "New Zealand",
+      "res": "L",
+      "result": "New Zealand won by 87 runs",
+      "supplement": false
+     },
+     {
+      "date": "2026-10-27",
+      "opp": "New Zealand",
+      "res": "W",
+      "result": "India won by 6 wickets",
+      "supplement": false
+     },
+     {
+      "date": "2026-10-24",
+      "opp": "New Zealand",
+      "res": "W",
+      "result": "India won by 4 wickets",
+      "supplement": false
+     },
+     {
+      "date": "2026-10-22",
+      "opp": "New Zealand",
+      "res": "W",
+      "result": "India won by 4 wickets",
+      "supplement": false
      }
     ],
-    "England": [
+    "Sri Lanka": [
      {
-      "date": "2026-09-19",
-      "opp": "Sri Lanka",
+      "date": "2026-10-13",
+      "opp": "Pakistan",
       "res": "W",
-      "result": "England won by 8 wickets"
+      "result": "Sri Lanka won by 8 wickets",
+      "supplement": false
      },
      {
-      "date": "2026-09-17",
-      "opp": "Sri Lanka",
-      "res": "W",
-      "result": "England won by 6 wickets"
+      "date": "2026-10-11",
+      "opp": "Pakistan",
+      "res": "L",
+      "result": "Pakistan won by 82 runs",
+      "supplement": false
      },
      {
-      "date": "2026-09-15",
-      "opp": "Sri Lanka",
-      "res": "W",
-      "result": "England won by 119 runs"
+      "date": "2026-10-09",
+      "opp": "Pakistan",
+      "res": "L",
+      "result": "Pakistan won by 4 wickets",
+      "supplement": false
      },
      {
-      "date": "2026-07-11",
+      "date": "2026-10-03",
+      "opp": "Bangladesh",
+      "res": "W",
+      "result": "Sri Lanka won by 63 runs",
+      "supplement": false
+     },
+     {
+      "date": "2026-10-01",
       "opp": "India",
-      "res": "W",
-      "result": "England won by 56 runs"
-     },
-     {
-      "date": "2026-07-09",
-      "opp": "India",
-      "res": "W",
-      "result": "England won by 9 wickets"
+      "res": "L",
+      "result": "India won by 124 runs",
+      "supplement": false
      }
     ]
    },
-   "milestones": [],
+   "milestones": [
+    {
+     "team": "Sri Lanka",
+     "player": "Binura Fernando",
+     "what": "25 T20I wickets",
+     "unit": "wickets",
+     "now": 24,
+     "needs": 1,
+     "basis": "official total to 2026-07-17 (https://en.wikipedia.org/wiki/Binura_Fernando) + 3 later matches in the data",
+     "as_of": "2026-07-17",
+     "to_verify": true
+    },
+    {
+     "team": "India",
+     "player": "Tilak Varma",
+     "what": "2,000 T20I runs",
+     "unit": "runs",
+     "now": 1940,
+     "needs": 60,
+     "basis": "official total to 2026-11-02 (https://en.wikipedia.org/wiki/Tilak_Varma)",
+     "as_of": "2026-11-02",
+     "to_verify": true
+    }
+   ],
    "badge": "auto-checked"
   }
  },

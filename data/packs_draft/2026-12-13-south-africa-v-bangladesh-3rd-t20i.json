@@ -32,12 +32,35 @@
    "n": 13
   }
  },
+ "dataGap": {
+  "South Africa": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 1,
+   "by": {
+    "test_m": 1
+   }
+  },
+  "Bangladesh": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 2,
+   "by": {
+    "test_m": 2
+   }
+  }
+ },
  "h2h": {
   "matches": 9,
   "wins": {
    "South Africa": 9,
    "Bangladesh": 0
   },
+  "supplement": 0,
   "other": 0,
   "since": "2007-09-15",
   "last5": [
@@ -45,31 +68,36 @@
     "date": "2024-06-10",
     "match_id": 1415721,
     "venue": "Nassau County International Cricket Stadium, New York",
-    "result": "South Africa won by 4 runs"
+    "result": "South Africa won by 4 runs",
+    "supplement": false
    },
    {
     "date": "2022-10-27",
     "match_id": 1298156,
     "venue": "Sydney Cricket Ground",
-    "result": "South Africa won by 104 runs"
+    "result": "South Africa won by 104 runs",
+    "supplement": false
    },
    {
     "date": "2021-11-02",
     "match_id": 1273741,
     "venue": "Sheikh Zayed Stadium, Abu Dhabi",
-    "result": "South Africa won by 6 wickets"
+    "result": "South Africa won by 6 wickets",
+    "supplement": false
    },
    {
     "date": "2017-10-29",
     "match_id": 1075508,
     "venue": "Senwes Park, Potchefstroom",
-    "result": "South Africa won by 83 runs"
+    "result": "South Africa won by 83 runs",
+    "supplement": false
    },
    {
     "date": "2017-10-26",
     "match_id": 1075507,
     "venue": "Mangaung Oval, Bloemfontein",
-    "result": "South Africa won by 20 runs"
+    "result": "South Africa won by 20 runs",
+    "supplement": false
    }
   ]
  },
@@ -79,31 +107,36 @@
     "date": "2026-09-06",
     "opp": "Zimbabwe",
     "res": "W",
-    "result": "South Africa won by 48 runs"
+    "result": "South Africa won by 48 runs",
+    "supplement": false
    },
    {
     "date": "2026-09-04",
     "opp": "Namibia",
     "res": "W",
-    "result": "South Africa won by 11 runs"
+    "result": "South Africa won by 11 runs",
+    "supplement": false
    },
    {
     "date": "2026-09-01",
     "opp": "Zimbabwe",
     "res": "W",
-    "result": "South Africa won by 43 runs"
+    "result": "South Africa won by 43 runs",
+    "supplement": false
    },
    {
     "date": "2026-08-29",
     "opp": "Zimbabwe",
     "res": "W",
-    "result": "South Africa won by 7 wickets"
+    "result": "South Africa won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2026-08-28",
     "opp": "Namibia",
     "res": "L",
-    "result": "Namibia won by 18 runs"
+    "result": "Namibia won by 18 runs",
+    "supplement": false
    }
   ],
   "Bangladesh": [
@@ -111,31 +144,36 @@
     "date": "2026-10-03",
     "opp": "Sri Lanka",
     "res": "L",
-    "result": "Sri Lanka won by 63 runs"
+    "result": "Sri Lanka won by 63 runs",
+    "supplement": false
    },
    {
     "date": "2026-10-01",
     "opp": "Pakistan",
     "res": "L",
-    "result": "Pakistan won by 6 wickets"
+    "result": "Pakistan won by 6 wickets",
+    "supplement": false
    },
    {
     "date": "2026-07-19",
     "opp": "Zimbabwe",
     "res": "W",
-    "result": "Bangladesh won by 4 wickets"
+    "result": "Bangladesh won by 4 wickets",
+    "supplement": false
    },
    {
     "date": "2026-07-17",
     "opp": "Zimbabwe",
     "res": "W",
-    "result": "Bangladesh won by 34 runs"
+    "result": "Bangladesh won by 34 runs",
+    "supplement": false
    },
    {
     "date": "2026-07-15",
     "opp": "Zimbabwe",
     "res": "L",
-    "result": "Zimbabwe won by 32 runs"
+    "result": "Zimbabwe won by 32 runs",
+    "supplement": false
    }
   ]
  },

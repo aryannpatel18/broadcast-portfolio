@@ -56,7 +56,7 @@ for key, label, test in GROUPS:
     p = load(hit["slug"])
     fx = p["fixture"]
     nxt.append({"key": key, "label": label, "pack": {"slug": hit["slug"], "date": fx["date"], "teams": f"{fx['team1']} v {fx['team2']}",
-                "match": fx["match_no"], "series": fx["series"], "venue": fx["venue"], "venueFull": fx.get("venue_full") or fx["venue"], "badge": p["badge"], "fact": best_fact(p)}})
+                "match": fx["match_no"], "series": fx["series"], "venue": fx["venue"], "venueFull": fx.get("venue_full") or fx["venue"], "badge": p["badge"], "competition": fx["competition"], "fact": best_fact(p)}})
 
 # Anatomy of the sample pack
 p = load(SAMPLE)

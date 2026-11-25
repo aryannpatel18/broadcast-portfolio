@@ -8,6 +8,6 @@ Data through 2026-11-02. Tick each line on ESPNcricinfo. When all are done, set 
 
 ## Did you know facts
 
-- [ ] Gulf Giants have lost their last 6 matches in the ILT20 (data since 2023). (sample: 43 matches; coverage not checked: coverage not audited for this competition; period from 2025-12-12) [Cricinfo](https://www.espncricinfo.com/search?q=Gulf+Giants+v+Sharjah+Warriorz)
-- [ ] The highest total in Gulf Giants v Sharjah Warriorz matches in the ILT20 (data since 2023) is 175/7 by Sharjah Warriorz (2025). (sample: 4 meetings; coverage not checked: coverage not audited for this competition; period from 2025-01-12) [Cricinfo](https://www.espncricinfo.com/search?q=Gulf+Giants+v+Sharjah+Warriorz)
-- [ ] The highest individual score in Gulf Giants v Sharjah Warriorz matches in the ILT20 (data since 2023) is 85 off 60 by TP Alsop (2025). (sample: 4 meetings; coverage not checked: coverage not audited for this competition; period from 2025-01-12) [Cricinfo](https://www.espncricinfo.com/search?q=Gulf+Giants+v+Sharjah+Warriorz)
+- dropped: The highest total in Gulf Giants v Sharjah Warriorz matches in the ILT20 (data since 2023) is 175/7 by Sharjah Warriorz (2025). (data gap: 1 match since the data ends)
+- dropped: The highest individual score in Gulf Giants v Sharjah Warriorz matches in the ILT20 (data since 2023) is 85 off 60 by TP Alsop (2025). (data gap: 1 match since the data ends)
+- dropped: The best bowling in Gulf Giants v Sharjah Warriorz matches in the ILT20 (data since 2023) is 3-17 by Aayan Afzal Khan (2025). (data gap: 1 match since the data ends)

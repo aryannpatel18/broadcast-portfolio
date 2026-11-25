@@ -140,6 +140,15 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   behind (i), printed). `fmtDate` uses non-breaking spaces (dates never wrap); `fmtRange`. Match charts have labelled axes;
   win-line over ticks come from the export (`win.ticks`, every delivery counted). Match pages link "What the notes said
   before the match" when a published pack's fixture became that match (`pack` in the match JSON).
+- **DATA GAP GUARD + recent results (25 Nov 2026, Aryan):** Cricsheet stopped at 2 Nov. `data/update_recent.py` ->
+  `data/recent_results.csv` (Wikipedia raw text; key = Cricinfo match id = Cricsheet id; `check` empty = margin agrees with the
+  totals and, for internationals, with the season page; failing rows are never used). `packs/recent.py`: rows drop out by
+  themselves once Cricsheet has the match; `gap()` per team AND competition. With a gap: facts the missing matches could change are
+  dropped, milestones hidden unless `career_totals.csv gap_checked_to` covers it, banner (`components/DataGap.jsx`,
+  `datagap.json` from export_gap.py) on packs, Home, Next up, hubs, players; notes on form / h2h / venue / matchups. Form, h2h,
+  series score, result streaks and results pages ("Scorecard summary; ball-by-ball data pending") use the supplement; balls never.
+  Wikipedia prints only each innings' top batter/bowler, so milestones are NEVER totals + those scores: `data/update_career.py`
+  re-reads the infobox and moves a row only if its match count includes every match since. Both run in refresh.py.
 - **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
   Graphics package, Storylines, WPL, About/Contact.
 

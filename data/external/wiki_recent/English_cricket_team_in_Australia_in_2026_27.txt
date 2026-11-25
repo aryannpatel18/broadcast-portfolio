@@ -1,0 +1,395 @@
+{{Short description|International cricket tour}}
+{{Use dmy dates|date=April 2025}}
+{{Infobox cricket tour
+| series_name                  = English cricket team in Australia in 2026–27
+| team1_image                  = Flag of Australia.svg
+| team1_name                   = Australia
+| team2_image                  = Flag of England.svg
+| team2_name                   = England
+| from_date                    = 13 November 2026
+| to_date                      = 15 March 2027
+| team1_captain                = [[Mitchell Marsh]]
+| team2_captain                = [[Harry Brook]]
+| no_of_tests                  = 1
+| team1_tests_won              = 
+| team2_tests_won              = 
+| team1_tests_most_runs        = 
+| team2_tests_most_runs        = 
+| team1_tests_most_wickets     = 
+| team2_tests_most_wickets     = 
+| player_of_test_series        = 
+| no_of_ODIs                   = 3
+| team1_ODIs_won               = 1
+| team2_ODIs_won               = 2
+| team1_ODIs_most_runs         = [[Matt Renshaw]] (144)
+| team2_ODIs_most_runs         = [[Tom Banton]] (190)
+| team1_ODIs_most_wickets      = [[Mahli Beardman]] (6)
+| team2_ODIs_most_wickets      = [[Gus Atkinson]] (6)
+| player_of_ODI_series         = [[Tom Banton]] (Eng)
+| no_of_twenty20s              = 5
+| team1_twenty20s_won          = 
+| team2_twenty20s_won          = 
+| team1_twenty20s_most_runs    = 
+| team2_twenty20s_most_runs    = 
+| team1_twenty20s_most_wickets = 
+| team2_twenty20s_most_wickets = 
+| player_of_twenty20_series    = 
+}}
+
+The [[England cricket team]] is touring Australia in November 2026 to play three [[One Day International]] (ODI) and five [[Twenty20 International]] (T20I) matches.<ref>{{cite web |title=Men's Future Tours Program |url=https://resources.pulse.icc-cricket.com/ICC/document/2022/08/17/9ecd5af8-4657-475f-ae1e-733b04f69750/Men-s-FTP-upto-2027.pdf |access-date=8 July 2025 |work=[[International Cricket Council]]}}</ref> They will return in March 2027 to play one-off [[Day/night cricket|day/night]] [[Test cricket|Test]] match against [[Australia national cricket team|Australia cricket team]].<ref>{{cite web|url=https://www.icc-cricket.com/news/australia-to-host-england-in-one-off-match-in-2027-to-celebrate-150-years-of-test-cricket |title=Australia to host England in one-off match in 2027 to celebrate 150 years of Test cricket |work=[[International Cricket Council]] |date=18 August 2024 |accessdate=30 April 2025}}</ref><ref>{{cite web|url=https://www.espncricinfo.com/story/australia-england-test-to-celebrate-150-years-of-tests-scheduled-for-march-11-in-2027-1461069 |title=Australia-England Test to mark 150 years of Tests scheduled for March 11 in 2027 |work=[[Cricinfo]] |accessdate=30 April 2025}}</ref> The match will be a part of celebration of [[150th Anniversary Test match|150th anniversary]] of Test cricket and will be a day-night Test match.<ref>{{cite web|url=https://www.cricbuzz.com/cricket-news/131339/australia-england-to-play-one-off-match-at-mcg-for-150th-test-anniversary-in-2027 |title=Australia, England to play one-off match at MCG for 150th Test anniversary in 2027 |work=[[Cricbuzz]] |accessdate=30 April 2025}}</ref><ref>{{cite web|url=https://www.espncricinfo.com/story/australia-england-150th-anniversary-test-in-2027-to-be-a-pink-ball-day-night-match-at-mcg-1476705 |title=Australia-England 150th anniversary Test in 2027 will be a pink-ball day-night match |work=[[Cricinfo]] |accessdate=30 April 2025}}</ref> The match will be played at the [[Melbourne Cricket Ground]].<ref>{{cite web|url=https://www.thehindu.com/sport/cricket/mcg-to-host-a-night-match-between-australia-and-england-to-mark-150-years-of-test-cricket/article69316607.ece |title=MCG to host a night match between Australia and England to mark 150 years of Test cricket |work=[[The Hindu]] |date=11 March 2025 |accessdate=30 April 2025}}</ref><ref>{{cite web|url=https://www.bbc.co.uk/sport/cricket/articles/cx2leg1w08ro |title=MCG to host Australia v England 150th anniversary Test |work=[[BBC Sport]] |date=18 August 2024 |accessdate=30 April 2025}}</ref>
+
+Following criticism over their preparation for the [[2025–26 Ashes series|previous Ashes series]] in Australia, England also currently intend to play warm-up matches against local teams ahead of 150th Anniversary Test though any opponents have not yet been confirmed.<ref>{{cite web |last=Henry |first=Matt |date=12 February 2026 |url=https://www.bbc.co.uk/sport/cricket/articles/cg5n7nzl7lgo |title=England planning warm-up before anniversary Test |work=BBC Sport |access-date=12 February 2026}}</ref>
+
+England won the 3-match ODI series by 2–1, making a comeback after losing the 1st ODI.<ref>{{cite web |access-date=18 November 2026 |title=Duckett century, Baker four-for seal series win for England |url=https://www.cricinfo.com/series/england-in-australia-2026-27-1528677/australia-vs-england-3rd-odi-1528705/match-report |work=[[Cricinfo]]}}</ref>
+
+==Squads==
+{| class="wikitable" style="text-align:center ;white-space:nowrap ;margin:auto"
+|- 
+!colspan=2|{{cr|AUS}}<ref>{{Cite web|url=https://www.icc-cricket.com/news/key-players-out-as-aussies-name-white-ball-squads-for-england|title=Key players out as Aussies name white-ball squads for England|access-date=2 November 2026|work=icc}}</ref>
+!colspan=2|{{cr|ENG}} <ref>{{Cite web|url=https://www.icc-cricket.com/news/england-bolstered-by-return-of-key-duo-for-australia-tour|title=England bolstered by return of key duo for Australia tour|access-date=13 October 2026|work=icc}}</ref>
+|-
+!ODIs<ref>{{cite web|url=https://www.cricket.com.au/news/4602323/australia-men-t20-odi-squad-england-white-ball-tour-selection-beardman-edwards-peake-david-schedule?tags=9037 |title=Fresh faces add new look to Aussie white-ball squads |work=[[Cricket Australia]] |access-date= 2 November 2026}}</ref>
+!T20Is<ref>{{cite web|url=https://www.cricinfo.com/story/beardman-set-for-odi-debut-harper-fraser-mcgurk-shaw-in-t20-squad-1561051 |title=Beardman set for ODI debut, Harper, Fraser-McGurk, Shaw in T20 squad |work=[[Cricinfo]] |access-date= 2 November 2026}}</ref>
+!ODIs<ref>{{cite web|url=https://www.ecb.co.uk/news/4591096/england-men-announce-whiteball-squads-for-australia |title=England Men announce white-ball squads for Australia |work=[[England and Wales Cricket Board]] |access-date= 13 October 2026}}</ref>
+!T20Is<ref>{{cite web|url=https://www.cricinfo.com/story/england-rest-jofra-archer-gus-atkinson-josh-tongue-australia-t20is-1558275 |title=England rest Archer, Atkinson, Tongue for Australia T20Is |work=[[Cricinfo]] |access-date= 13 October 2026}}</ref>
+|- style="vertical-align:top"
+|
+* [[Mitchell Marsh]] ([[Captain (cricket)|c]])
+* [[Xavier Bartlett]]
+* [[Mahli Beardman]]
+* [[Alex Carey]]
+* [[Cooper Connolly]]
+* [[Jack Edwards (cricketer, born 2000)|Jack Edwards]]
+* [[Cameron Green]]
+* [[Travis Head]]
+* [[Josh Inglis]]
+* [[Spencer Johnson (cricketer)|Spencer Johnson]]
+* [[Riley Meredith]]{{efn|Only for the 2nd and 3rd ODIs}}
+* [[Ollie Peake]]
+* [[Matt Renshaw]]
+* [[Liam Scott]]
+* [[Adam Zampa]]
+|
+* [[Mitchell Marsh]] ([[Captain (cricket)|c]])
+* <s>[[Xavier Bartlett]]</s>
+* <s>[[Mahli Beardman]]</s>
+* [[Nikhil Chaudhary (cricketer)|Nikhil Chaudhary]]
+* [[Tim David]]
+* [[Joel Davies]]
+* [[Ben Dwarshuis]]
+* [[Jack Edwards (cricketer, born 2000)|Jack Edwards]]
+* <s>[[Nathan Ellis]]</s>
+* [[Jake Fraser-McGurk]]
+* [[Sam Harper (cricketer)|Sam Harper]]
+* [[Spencer Johnson (cricketer)|Spencer Johnson]]
+* [[Riley Meredith]]
+* [[Mitch Owen]]
+* [[Lachlan Shaw (cricketer)|Lachlan Shaw]]
+* [[Billy Stanlake]]
+* [[Henry Thornton (cricketer)|Henry Thornton]]
+* [[Adam Zampa]]
+|
+* [[Harry Brook]] ([[Captain (cricket)|c]])
+* [[Jofra Archer]]
+* [[Gus Atkinson]]
+* [[Sonny Baker]]
+* [[Tom Banton]]
+* <s>[[Jacob Bethell]]</s>
+* [[James Coles]]
+* [[Jordan Cox (cricketer)|Jordan Cox]] ([[Wicket-keeper|wk]])
+* [[Henry Crocombe]]
+* [[Sam Curran]]
+* [[Liam Dawson]]
+* [[Ben Duckett]]
+* [[Eddie Jack]]
+* [[Will Jacks]]
+* [[Jamie Overton]]
+* [[Adil Rashid]]
+* [[Joe Root]]
+* <s>[[Josh Tongue]]</s>
+|
+* [[Harry Brook]] ([[Captain (cricket)|c]])
+* [[Tom Banton]]
+* <s>[[Jacob Bethell]]</s>
+* [[James Coles]]
+* [[Jordan Cox (cricketer)|Jordan Cox]] ([[Wicket-keeper|wk]])
+* [[Henry Crocombe]]
+* [[Sam Curran]]
+* [[Scott Currie]]{{efn|Only for 5th T20I}}
+* [[Liam Dawson]]
+* [[Aneurin Donald]]
+* [[Eddie Jack]]
+* [[Will Jacks]]
+* [[Jamie Overton]]
+* [[Adil Rashid]]
+* [[Thomas Rew (cricketer)|Thomas Rew]]
+* [[Phil Salt]]
+* [[Luke Wood (cricketer)|Luke Wood]]
+|}
+
+On 7 November 2026, [[Josh Tongue]] was ruled out of the ODI series due to toe injury.<ref>{{cite web |date=7 November 2026 |access-date=8 November 2026 |title=Injured Josh Tongue out of Australia ODIs |url=https://www.cricinfo.com/story/eng-in-aus-injured-josh-tongue-out-of-australia-odis-1561802?platform=amp |work=[[Cricinfo]]}}</ref> On 11 November, [[Jacob Bethell]] was ruled out of the tour due to a reoccurrence of a knee injury, with [[James Coles]] and [[Eddie Jack]] added to the ODI squad.<ref>{{cite web |date=11 November 2026 |access-date=11 November 2026 |title=Bethell out of Australia white-ball tour with knee injury 'setback' |url=https://www.cricinfo.com/story/england-in-australia-bethell-out-of-australia-white-ball-tour-with-recurrence-of-knee-injury-1562238 |work=[[Cricinfo]]}}</ref> On 15 November, [[Riley Meredith]] was added to the ODI squad ahead of the second match.<ref>{{cite web |date=14 November 2026 |title=Riley Meredith Added To Australia's ODI Squad For Last 2 Matches vs England |url=https://crex.com/cricket-news/riley-meredith-added-to-australias-odi-squad-for-last-2-matches-vs-england-6af7f5d4525603a2aa21c870 |website=CREX |access-date=14 November 2026}}</ref> [[Nathan Ellis]] was ruled out of the T20I series due to side strain injury and was replaced by [[Ben Dwarshuis]].<ref>{{cite web |last=Paynter |first=Jack |date=15 November 2026 |title=Beardman to sit out second ODI amid Aussie pace changes |url=https://www.cricket.com.au/news/4609268/australia-v-england-second-odi-news-adelaide-oval-mahli-beardman-ben-dwarshuis-nathan-ellis-injury-side-strain-riley-meredith? |website=Cricket Australia |location=Adelaide, South Australia |access-date=15 November 2026}}</ref> [[Riley Meredith]] and [[Henry Thornton (cricketer)|Henry Thornton]] were added to the T20I squad on 19 November.<ref>{{cite web |date=19 November 2026 |title=Thornton in line for T20I debut as Australia add pace options |url=https://www.cricinfo.com/story/henry-thornton-in-line-for-t20i-debut-as-australia-add-pace-options-1563177 |website=Cricinfo |access-date=19 November 2026}}</ref> [[Xavier Bartlett]] and [[Mahli Beardman]] were then ruled out of the T20I series due to a knee and quad injury, respectively, with [[Billy Stanlake]] added on 20 November.<ref>{{cite web |last=Cameron |first=Louis |date=20 November 2026 |title=Beardman, Bartlett out of T20I series with injury, Stanlake recalled |url=https://www.cricket.com.au/news/4611842 |website=Cricket Australia |access-date=20 November 2026}}</ref> [[Scott Currie]] was added to England's squad for the fifth T20I.<ref>{{cite web |date=21 November 2026 |title=Hampshire seamer earns callup for fifth T20I |url=https://www.thecricketer.com/Topics/oscar-ress/hampshire_seamer_earns_callup_for_fifth_t20i.html |work=[[The Cricketer]]}}</ref> [[Will Jacks]] fractured his hand during the first T20I and was ruled out of the remainder of the series.<ref>{{cite web |date=22 November 2026 |title=Injured Jacks out of T20 Australia tour |url=https://www.bbc.co.uk/sport/cricket/articles/c8p3v1p45360o |work=BBC Sport}}</ref>
+
+== Tour matches ==
+===Western Australia v England===
+{{Single-innings cricket match
+| date = 7 November 2026
+| time = 11:30
+| team2 = {{Cr-Aus|WA|l}}
+| team1 = {{cr|ENG}}
+| score2 = 159 (32.3 overs)
+| runs2 = [[Corey Wasley]] 41 (34)
+| wickets2 = [[Adil Rashid]] 4/35 (7.3 overs)
+| score1 = 251 (48.0 overs)
+| runs1 = [[Ben Duckett]] 59 (66)
+| wickets1 = [[Brody Couch]] 4/47 (9.0 overs)
+| result = England won by 92 runs
+| report = [https://www.cricket.com.au/matches/CA:41024?tab=summary Scorecard]
+| venue = [[WACA Ground]], [[Perth]]
+| umpires = [[Shawn Craig]] and Ahmad Khan
+| motm = [[Ben Duckett]] (Eng)
+| toss = England won the toss and elected to bat.
+| rain = 
+| notes = 12 players per side (11 batting, 11 fielding)
+}}
+
+== ODI series ==
+===1st ODI===
+{{Single-innings cricket match
+| date = 13 November 2026
+| time = 11:30
+| daynight = y
+| team1 = {{cr-rt|ENG}}
+| team2 = {{cr|AUS}}
+| score1 = 131 (33.4 overs)
+| runs1 = [[Gus Atkinson]] 29[[not out|*]] (32)
+| wickets1 = [[Mahli Beardman]] 6/24 (7.4 overs)
+| score2 = 3/132 (23.3 overs)
+| runs2 = [[Mitchell Marsh]] 50 (30)
+| wickets2 = [[Jamie Overton]] 1/35 (4.3 overs)
+| result = Australia won by 7 wickets 
+| report = [https://www.espncricinfo.com/ci/engine/match/1528703.html Scorecard]
+| venue = [[Perth Stadium]], [[Perth]]
+| umpires = [[Sam Nogajski]] (Aus) and [[Sharfuddoula]] (Ban)
+| motm = [[Mahli Beardman]] (Aus)
+| toss = Australia won the toss and elected to field.
+| rain = 
+| notes = [[Joe Root]] (Eng) played in his 200th ODI.<ref>{{cite web |date=11 November 2026 |title=Root ready for 200th ODI as England prep takes a back seat |url=https://www.cricinfo.com/story/root-ready-for-200th-odi-as-england-prep-takes-a-back-seat-1562226?platform=amp |work=[[Cricinfo]]}}</ref>
+* [[Mahli Beardman]]'s 6/24 was the best bowling figures [[List of cricketers who have taken five-wicket hauls on One Day International debut|by an Australian on ODI debut]], surpassing [[Tony Dodemaide]]'s 5/21 in 1988.<ref>{{cite web |access-date=13 November 2026 |title=Beardman revels in 'surreal' debut as six-for routs England |url=https://www.cricinfo.com/story/aus-vs-eng-1st-odi-beardman-revels-in-surreal-debut-as-six-for-routs-england-1562515 |work=[[Cricinfo]]}}</ref>
+}}
+
+===2nd ODI===
+{{Single-innings cricket match
+| date = 15 November 2026
+| time = 14:00
+| daynight = y
+| team1 = {{cr-rt|ENG}}
+| team2 = {{cr|AUS}}
+| score1 = 6/355 (50 overs)
+| runs1 = [[Tom Banton]] 121 (99)
+| wickets1 = [[Xavier Bartlett]] 3/72 (10 overs)
+| score2 = 220 (44.3 overs)
+| runs2 = [[Cameron Green]] 64 (82)
+| wickets2 = [[Gus Atkinson]] 4/28 (10 overs)
+| result = England won by 135 runs
+| report = [https://www.espncricinfo.com/ci/engine/match/1528704.html Scorecard]
+| venue = [[Adelaide Oval]], [[Adelaide]]
+| umpires = [[Chris Gaffaney]] (NZ) and [[Donovan Koch]] (Aus)
+| motm = [[Tom Banton]] (Eng)
+| toss = Australia won the toss and elected to field.
+| rain = 
+| notes = 
+}}
+
+===3rd ODI===
+{{Single-innings cricket match
+| date = 18 November 2026
+| time = 14:30
+| daynight = y
+| team1 = {{cr-rt|ENG}}
+| team2 = {{cr|AUS}}
+| score1 = 328 (48.3 overs)
+| runs1 = [[Ben Duckett]] 133 (115)
+| wickets1 = [[Jack Edwards (cricketer, born 2000)|Jack Edwards]] 4/31 (5.3 overs)
+| score2 = 231 (46.5 overs)
+| runs2 = [[Matt Renshaw]] 55 (70)
+| wickets2 = [[Sonny Baker]] 4/45 (10 overs)
+| result = England won by 97 runs
+| report = [https://www.espncricinfo.com/ci/engine/match/1528705.html Scorecard]
+| venue = [[Bellerive Oval]], [[Hobart]]
+| umpires = [[Sharfuddoula]] (Ban) and [[Shaun Haig]] (NZ)
+| motm = [[Ben Duckett]] (Eng)
+| toss = England won the toss and elected to bat.
+| rain = 
+| notes = 
+}}
+
+== T20I series ==
+===1st T20I===
+{{Single-innings cricket match
+| date = 21 November 2026
+| time = 19:15
+| night = y
+| team1 = {{cr-rt|ENG}}
+| team2 = {{cr|AUS}}
+| score1 = 9/187 (20 overs)
+| runs1 = [[Harry Brook]] 65 (28)
+| wickets1 = [[Nikhil Chaudhary (cricketer)|Nikhil Chaudhary]] 2/21 (4 overs)
+| score2 = 7/191 (19.5 overs)
+| runs2 = [[Nikhil Chaudhary (cricketer)|Nikhil Chaudhary]] 66 (38)
+| wickets2 = [[Will Jacks]] 2/29 (2.4 overs)
+| result = Australia won by 3 wickets
+| report = [https://www.espncricinfo.com/ci/engine/match/1528706.html Scorecard]
+| venue = [[Melbourne Cricket Ground]], [[Melbourne]]
+| umpires = [[Donovan Koch]] (Aus) and [[Sam Nogajski]] (Aus)
+| motm = [[Nikhil Chaudhary (cricketer)|Nikhil Chaudhary]] (Aus) 
+| toss = Australia won the toss and elected to field. 
+| rain = 
+| notes = [[Sam Harper (cricketer)|Sam Harper]], [[Lachlan Shaw (cricketer)|Lachlan Shaw]] (Aus) and [[Henry Crocombe]] (Eng) all made their T20I debuts.
+}}
+
+===2nd T20I===
+{{Single-innings cricket match
+| date = 24 November 2026
+| time = 18:15
+| night = y
+| team1 = {{cr-rt|AUS}}
+| team2 = {{cr|ENG}}
+| score1 = 8/184 (20 overs)
+| runs1 = [[Nikhil Chaudhary (cricketer)|Nikhil Chaudhary]] 45 (35)
+| wickets1 = [[Sam Curran]] 2/29 (4 overs)
+| score2 = 2/188 (13.1 overs)
+| runs2 = [[Aneurin Donald]] 85 (32)
+| wickets2 = [[Riley Meredith]] 1/18 (3 overs)
+| result = England won by 8 wickets
+| report = [https://www.espncricinfo.com/ci/engine/match/1528707.html Scorecard]
+| venue = [[Carrara Stadium]], [[Gold Coast, Queensland|Gold Coast]]
+| umpires = [[Shaun Haig]] (NZ) and [[Donovan Koch]] (Aus)
+| motm = [[Aneurin Donald]] (Eng)
+| toss = Australia won the toss and elected to bat.
+| rain = 
+| notes = [[James Coles]] (Eng) made his T20I debut.
+}}
+
+===3rd T20I===
+{{Single-innings cricket match
+| date = 27 November 2026
+| time = 18:15
+| night = y
+| team1 = {{cr-rt|AUS}}
+| team2 = {{cr|ENG}}
+| score1 = 
+| runs1 = 
+| wickets1 = 
+| score2 = 
+| runs2 = 
+| wickets2 = 
+| result = 
+| report = [https://www.espncricinfo.com/ci/engine/match/1528708.html Scorecard]
+| venue = [[The Gabba]], [[Brisbane]]
+| umpires = 
+| motm = 
+| toss = 
+| rain = 
+| notes = 
+}}
+
+===4th T20I===
+{{Single-innings cricket match
+| date = 29 November 2026
+| time = 19:15
+| night = y
+| team1 = {{cr-rt|AUS}}
+| team2 = {{cr|ENG}}
+| score1 = 
+| runs1 = 
+| wickets1 = 
+| score2 = 
+| runs2 = 
+| wickets2 = 
+| result = 
+| report = [https://www.espncricinfo.com/ci/engine/match/1528709.html Scorecard]
+| venue = [[Sydney Cricket Ground]], [[Sydney]]
+| umpires = 
+| motm = 
+| toss = 
+| rain = 
+| notes = 
+}}
+
+===5th T20I===
+{{Single-innings cricket match
+| date = 2 December 2026
+| time = 19:15
+| night = y
+| team1 = {{cr-rt|AUS}}
+| team2 = {{cr|ENG}}
+| score1 = 
+| runs1 = 
+| wickets1 = 
+| score2 = 
+| runs2 = 
+| wickets2 = 
+| result = 
+| report = [https://www.espncricinfo.com/ci/engine/match/1528710.html Scorecard]
+| venue = [[Manuka Oval]], [[Canberra]]
+| umpires = 
+| motm = 
+| toss = 
+| rain = 
+| notes = 
+}}
+
+==Only Test==
+{{main|150th Anniversary Test match}}
+{{Two-innings cricket match
+| date = 11–15 March 2027
+| daynight = Y
+| team1 = {{cr-rt|AUS}}
+| team2 = {{cr|ENG}}
+
+| score-team1-inns1 = 
+| runs-team1-inns1 = 
+| wickets-team1-inns1 =
+
+| score-team2-inns1 = 
+| runs-team2-inns1 = 
+| wickets-team2-inns1 =
+
+| score-team1-inns2 = 
+| runs-team1-inns2 = 
+| wickets-team1-inns2 =
+
+| score-team2-inns2 = 
+| runs-team2-inns2 =
+| wickets-team2-inns2 =
+
+| result = 
+| report = [https://www.espncricinfo.com/ci/engine/match/1528715.html Scorecard]
+| venue = [[Melbourne Cricket Ground]], [[Melbourne]]
+| umpires = 
+| motm = 
+| toss = 
+| rain = 
+| notes = 
+}}
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{Reflist}}
+
+==External links==
+* [https://www.espncricinfo.com/series/england-in-australia-2026-27-1528677 Series home at Cricinfo]
+
+{{International cricket tours of Australia}}
+{{International cricket in 2026–27}}
+
+[[Category:2026 in Australian cricket]]
+[[Category:2027 in Australian cricket]]
+[[Category:2026 in English cricket]]
+[[Category:2027 in English cricket]]
+[[Category:International cricket competitions in 2026–27]]
+[[Category:English cricket tours of Australia]]
+[[Category:2026–27 Australian cricket season]]
+[[Category:Current cricket tours]]

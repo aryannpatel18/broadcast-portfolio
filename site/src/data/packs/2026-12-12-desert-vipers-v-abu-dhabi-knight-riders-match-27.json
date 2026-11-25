@@ -33,12 +33,35 @@
    "n": 13
   }
  },
+ "dataGap": {
+  "Desert Vipers": {
+   "n": 2,
+   "covered": 2,
+   "pending": 0,
+   "last": "2026-11-23",
+   "total": 2,
+   "by": {
+    "ilt20": 2
+   }
+  },
+  "Abu Dhabi Knight Riders": {
+   "n": 1,
+   "covered": 1,
+   "pending": 0,
+   "last": "2026-11-22",
+   "total": 1,
+   "by": {
+    "ilt20": 1
+   }
+  }
+ },
  "h2h": {
   "matches": 8,
   "wins": {
    "Desert Vipers": 5,
    "Abu Dhabi Knight Riders": 3
   },
+  "supplement": 0,
   "other": 0,
   "since": "2023-01-18",
   "last5": [
@@ -46,31 +69,36 @@
     "date": "2025-12-16",
     "match_id": 1501334,
     "venue": "Zayed Stadium, Abu Dhabi",
-    "result": "Abu Dhabi Knight Riders won by 1 run"
+    "result": "Abu Dhabi Knight Riders won by 1 run",
+    "supplement": false
    },
    {
     "date": "2025-12-05",
     "match_id": 1501321,
     "venue": "Sharjah Stadium",
-    "result": "Desert Vipers won by 2 wickets"
+    "result": "Desert Vipers won by 2 wickets",
+    "supplement": false
    },
    {
     "date": "2025-01-18",
     "match_id": 1462181,
     "venue": "Dubai International Stadium",
-    "result": "Desert Vipers won by 53 runs"
+    "result": "Desert Vipers won by 53 runs",
+    "supplement": false
    },
    {
     "date": "2025-01-12",
     "match_id": 1462174,
     "venue": "Zayed Stadium, Abu Dhabi",
-    "result": "Desert Vipers won by 7 wickets"
+    "result": "Desert Vipers won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2024-01-27",
     "match_id": 1406898,
     "venue": "Zayed Stadium, Abu Dhabi",
-    "result": "Abu Dhabi Knight Riders won by 6 wickets"
+    "result": "Abu Dhabi Knight Riders won by 6 wickets",
+    "supplement": false
    }
   ],
   "last_turning": {
@@ -80,66 +108,76 @@
  "form": {
   "Desert Vipers": [
    {
+    "date": "2026-11-23",
+    "opp": "Sharjah Warriorz",
+    "res": "W",
+    "result": "Desert Vipers won by 6 wickets",
+    "supplement": true
+   },
+   {
+    "date": "2026-11-21",
+    "opp": "MI Emirates",
+    "res": "L",
+    "result": "MI Emirates won by 52 runs",
+    "supplement": true
+   },
+   {
     "date": "2026-01-04",
     "opp": "MI Emirates",
     "res": "W",
-    "result": "Desert Vipers won by 46 runs"
+    "result": "Desert Vipers won by 46 runs",
+    "supplement": false
    },
    {
     "date": "2025-12-30",
     "opp": "MI Emirates",
     "res": "W",
-    "result": "Desert Vipers won by 45 runs"
+    "result": "Desert Vipers won by 45 runs",
+    "supplement": false
    },
    {
     "date": "2025-12-26",
     "opp": "Sharjah Warriorz",
     "res": "W",
-    "result": "Desert Vipers won by 5 wickets"
-   },
-   {
-    "date": "2025-12-21",
-    "opp": "MI Emirates",
-    "res": "L",
-    "result": "MI Emirates won by 4 wickets"
-   },
-   {
-    "date": "2025-12-20",
-    "opp": "Sharjah Warriorz",
-    "res": "W",
-    "result": "Desert Vipers won by 4 wickets"
+    "result": "Desert Vipers won by 5 wickets",
+    "supplement": false
    }
   ],
   "Abu Dhabi Knight Riders": [
    {
+    "date": "2026-11-22",
+    "opp": "Dubai Capitals",
+    "res": "W",
+    "result": "Abu Dhabi Knight Riders won by 55 runs",
+    "supplement": true
+   },
+   {
     "date": "2026-01-02",
     "opp": "MI Emirates",
     "res": "L",
-    "result": "MI Emirates won by 7 wickets"
+    "result": "MI Emirates won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-01",
     "opp": "Dubai Capitals",
     "res": "W",
-    "result": "Abu Dhabi Knight Riders won by 50 runs"
+    "result": "Abu Dhabi Knight Riders won by 50 runs",
+    "supplement": false
    },
    {
     "date": "2025-12-28",
     "opp": "Gulf Giants",
     "res": "W",
-    "result": "Abu Dhabi Knight Riders won by 32 runs"
+    "result": "Abu Dhabi Knight Riders won by 32 runs",
+    "supplement": false
    },
    {
     "date": "2025-12-22",
     "opp": "Sharjah Warriorz",
     "res": "L",
-    "result": "Sharjah Warriorz won by 4 wickets"
-   },
-   {
-    "date": "2025-12-20",
-    "opp": "MI Emirates",
-    "res": "L",
-    "result": "MI Emirates won by 35 runs"
+    "result": "Sharjah Warriorz won by 4 wickets",
+    "supplement": false
    }
   ]
  },
@@ -839,66 +877,6 @@
  "facts": {
   "top": [
    {
-    "id": "f155ff1de8bd",
-    "kind": "six drought",
-    "text": "Jason Holder has bowled 125 balls in a row without conceding a six in the ILT20 (data since 2023).",
-    "sample": "623 balls bowled",
-    "score": 2.98,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "coverage not audited for this competition",
-    "period_from": "2025-12-18"
-   },
-   {
-    "id": "d9b386b8c2db",
-    "kind": "six drought",
-    "text": "Andre Russell has bowled 90 balls in a row without conceding a six in the ILT20 (data since 2023).",
-    "sample": "459 balls bowled",
-    "score": 2.15,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "coverage not audited for this competition",
-    "period_from": "2025-12-07"
-   },
-   {
-    "id": "21d6331d32f9",
-    "kind": "type drought",
-    "text": "AGS Gous has faced 56 balls of pace in a row without being out to it, scoring 105 in the ILT20 (data since 2023).",
-    "sample": "143 balls v pace (known types only)",
-    "score": 1.37,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "coverage not audited for this competition",
-    "period_from": "2025-12-02"
-   },
-   {
-    "id": "39254192e5d6",
-    "kind": "player at venue",
-    "text": "MS Pepper averages 42.00 at Dubai International Stadium (6 innings), against 23.52 in all matches in the data since 2024 (21 innings).",
-    "sample": "6 innings here",
-    "score": 1.29,
-    "scope": "in Cricsheet data",
-    "to_verify": false,
-    "coverage": "unchecked",
-    "coverage_note": "coverage not audited for this competition",
-    "period_from": "2024-01-21"
-   },
-   {
-    "id": "78cb48c1c013",
-    "kind": "player at venue",
-    "text": "AGS Gous averages 52.60 at Dubai International Stadium (6 innings), against 34.93 in all matches in the data since 2024 (17 innings).",
-    "sample": "6 innings here",
-    "score": 1.01,
-    "scope": "in Cricsheet data",
-    "to_verify": false,
-    "coverage": "unchecked",
-    "coverage_note": "coverage not audited for this competition",
-    "period_from": "2024-01-21"
-   },
-   {
     "id": "65fd55e6ec59",
     "kind": "fixture record",
     "text": "The highest total in Desert Vipers v Abu Dhabi Knight Riders matches in the ILT20 (data since 2023) is 219/4 by Desert Vipers (2023).",
@@ -923,8 +901,34 @@
     "period_from": "2023-01-18"
    }
   ],
-  "all_count": 8,
-  "dropped": []
+  "all_count": 3,
+  "dropped": [
+   {
+    "kind": "player at venue",
+    "text": "AGS Gous averages 52.60 at Dubai International Stadium (6 innings), against 34.93 in all matches in the data since 2024 (17 innings).",
+    "why": "data gap: 2 matches since the data ends"
+   },
+   {
+    "kind": "player at venue",
+    "text": "MS Pepper averages 42.00 at Dubai International Stadium (6 innings), against 23.52 in all matches in the data since 2024 (21 innings).",
+    "why": "data gap: 1 match since the data ends"
+   },
+   {
+    "kind": "six drought",
+    "text": "Andre Russell has bowled 90 balls in a row without conceding a six in the ILT20 (data since 2023).",
+    "why": "data gap: 1 match since the data ends"
+   },
+   {
+    "kind": "six drought",
+    "text": "Jason Holder has bowled 125 balls in a row without conceding a six in the ILT20 (data since 2023).",
+    "why": "data gap: 1 match since the data ends"
+   },
+   {
+    "kind": "type drought",
+    "text": "AGS Gous has faced 56 balls of pace in a row without being out to it, scoring 105 in the ILT20 (data since 2023).",
+    "why": "data gap: 2 matches since the data ends"
+   }
+  ]
  },
  "checks": [],
  "held": false,

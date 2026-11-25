@@ -1,0 +1,296 @@
+{{Short description|International cricket tour}}
+{{Use dmy dates|date=September 2026}}
+{{Use Australian English|date=September 2026}}
+{{Infobox cricket tour
+| series_name              = Sri Lankan cricket team in Pakistan in 2026–27
+| team1_image              = Flag of Pakistan.svg
+| team1_name               = Pakistan
+| team2_image              = Flag of Sri Lanka.svg
+| team2_name               = Sri Lanka
+| from_date                = 9 October
+| to_date                  = 21 November 2026
+| team1_captain            = [[Babar Azam]] <small>(Tests)<br/></small>[[Sahibzada Farhan]] <small>(T20Is)</small>
+| team2_captain            = [[Kusal Mendis]] <small>(Tests & T20Is)</small>
+| no_of_tests              = 2
+| team1_tests_won          = 1
+| team2_tests_won          = 0
+| team1_tests_most_runs    = [[Saud Shakeel]] (214)
+| team2_tests_most_runs    = [[Dhananjaya de Silva]] (205)
+| team1_tests_most_wickets = Saqib Khan (9)
+| team2_tests_most_wickets = [[Asitha Fernando]] (9)<br>[[Lahiru Kumara]] (9)
+| player_of_test_series    = [[Mohammad Abbas (cricketer)|Mohammad Abbas]] (Pak)
+| no_of_twenty20s          = 3
+| team1_twenty20s_won      = 2
+| team2_twenty20s_won      = 1
+| team1_twenty20s_most_runs = [[Sahibzada Farhan]] (237)
+| team2_twenty20s_most_runs = [[Lahiru Udara]] (97)
+| team1_twenty20s_most_wickets = [[Mohammad Imran Randhawa]] (6)
+| team2_twenty20s_most_wickets = [[Eshan Malinga]] (5)
+| player_of_twenty20_series = [[Sahibzada Farhan]] (Pak)
+}}
+
+The [[Sri Lanka national cricket team|Sri Lankan cricket team]] toured Pakistan in October and November 2026 to play against the [[Pakistan cricket team]].<ref>{{Cite web |title=Pakistan to host Sri Lanka, England for tri-series action |url=https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/pakistan-to-host-sri-lanka-england-in-upcoming-home-series |work=[[International Cricket Council]] |date=2026-08-19 |access-date=2026-08-28}}</ref> The tour consists of two [[Test cricket|Test]] matches, an [[2026–27 Pakistan ODI Tri-Series|ODI tri nations series with England]] and three [[Twenty20 International]] (T20I) matches.<ref>{{cite web |last=Iftikhar Nagi |first=Ahsan |date=19 September 2026 |url=https://www.cricinfo.com/story/pakistan-to-host-sri-lanka-for-tests-and-t20is-and-odi-tri-series-with-england-1550668 |title=Pakistan to host SL for Tests and T20Is, and ODI tri-series with England |work=[[Cricinfo]] |access-date=28 September 2026}}</ref> The Test series will form part of the [[2025–2027 World Test Championship]] cycle.<ref>{{cite web |title=Men's Future Tours Program |url=https://resources.pulse.icc-cricket.com/ICC/document/2022/08/17/9ecd5af8-4657-475f-ae1e-733b04f69750/Men-s-FTP-upto-2027.pdf |access-date=5 August 2026 |work=[[International Cricket Council]] |archive-url=https://web.archive.org/web/20221226133751/https://resources.pulse.icc-cricket.com/ICC/document/2022/08/17/9ecd5af8-4657-475f-ae1e-733b04f69750/Men-s-FTP-upto-2027.pdf |archive-date=26 December 2022 |url-status=dead}}</ref> In August 2026, the [[Pakistan Cricket Board]] (PCB) confirmed the fixtures for the tour.<ref>{{Cite web |title=Pakistan to host Sri Lanka and England for T20Is, ODI tri-series and Tests |url=https://www.pcb.com.pk/press-release-detail/pakistan-to-host-sri-lanka-and-england-for-t20is-odi-tri-series-and-tests.html |work=[[Pakistan Cricket Board]] |date=2026-08-19 |access-date=2026-08-27}}</ref>
+
+Pakistan won the [[Twenty20 International|T20I]] series by 2–1<ref>{{Cite web |title=Maaz, Farhan star as Pakistan crush Sri Lanka to seal T20I series |url=https://a-sports.tv/pakistan-vs-sri-lanka-second-t20i |work=[[A Sports]] |date=2026-10-11 |access-date=2026-10-13}}</ref> alongside the ODI tri-series, beating Sri Lanka in the final.<ref>{{cite web |date=31 October 2026 |title=Pakistan clinch tri-series with big chase against Sri Lanka |url=https://www.icc-cricket.com/news/pakistan-clinch-tri-series-with-big-chase-against-sri-lanka |work=[[International Cricket Council]]}}</ref> Pakistan also won the Test series by 1–0.<ref>{{cite web |access-date=20 November 2026 |title=Pakistan canter to eight-wicket win over Sri Lanka to take the series |url=https://www.cricinfo.com/series/sri-lanka-in-pakistan-2026-27-1550703/pakistan-vs-sri-lanka-2nd-test-1550712/match-report-4 |work=[[Cricinfo]]}}</ref>
+
+==Squads==
+{| class="wikitable" style="text-align:center;white-space:nowrap ;margin:auto"
+|- 
+!colspan=2|{{cr|PAK}}
+!colspan=2|{{cr|SL}}
+|-
+!Tests<ref>{{cite web |title=Pakistan Test squad announced for upcoming two-match WTC series against Sri Lanka |url=https://www.pcb.com.pk/press-release-detail/pakistan-test-squad-announced-for-upcoming-two-match-wtc-series-against-sri-lanka.html |work=[[Pakistan Cricket Board]] |date=24 October 2026 |access-date=24 October 2026}}</ref>
+!T20Is<ref>{{cite web |title=Pakistan squads announced for Sri Lanka T20Is and ODI tri-series |url=https://www.pcb.com.pk/press-release-detail/pakistan-squads-announced-for-sri-lanka-t20is-and-odi-tri-series.html |work=[[Pakistan Cricket Board]] |date=5 October 2026 |access-date=11 October 2026}}</ref>
+!Tests<ref>{{cite web |title=Sri Lanka Test Squad for Pakistan Tour 2026 |url=https://srilankacricket.lk/2026/10/sri-lanka-test-squad-for-pakistan-tour-2026/ |work=[[Sri Lanka Cricket]] |date=13 October 2026 |access-date=14 October 2026}}</ref>
+!T20Is<ref>{{cite web |title=Sri Lanka National Men’s T20I Squad for the Sri Lanka Tour of Pakistan 2026 |url=https://srilankacricket.lk/2026/10/sri-lanka-national-mens-t20i-squad-for-the-sri-lanka-tour-of-pakistan-2026/ |work=[[Sri Lanka Cricket]] |date=2 October 2026 |access-date=9 October 2026}}</ref>
+|- style="vertical-align:top"
+|
+* [[Babar Azam]] ([[captain (cricket)|c]])
+* [[Mohammad Abbas (cricketer)|Mohammad Abbas]]
+* [[Salman Ali Agha]]
+* Tayyab Arif
+* [[Azan Awais]]
+* [[Saad Baig]] ([[Wicket-keeper|wk]])
+* [[Ghazi Ghori]] ([[Wicket-keeper|wk]])
+* [[Aamir Jamal]]
+* [[Saqib Khan]]
+* [[Razaullah Mashwani]]
+* [[Arafat Minhas]]
+* [[Sameer Minhas]]
+* Ali Shabbir
+* [[Saud Shakeel]]
+* Mohammad Suleman
+* [[Mohammad Taha (cricketer)|Mohammad Taha]]
+|
+* [[Sahibzada Farhan]] ([[captain (cricket)|c]])
+* [[Abdul Samad (Pakistani cricketer)|Abdul Samad]] 
+* [[Abrar Ahmed]]
+* [[Arafat Minhas]]
+* [[Fakhar Zaman (cricketer)|Fakhar Zaman]]
+* [[Hassan Nawaz (cricketer)|Hassan Nawaz]]
+* [[Mohammad Imran Randhawa|Imran Randhawa]]
+* [[Khawaja Nafay]] ([[Wicket-keeper|wk]])
+* [[Maaz Sadaqat]]
+* [[Naseem Shah]]
+* [[Razaullah Mashwani]]
+* [[Saim Ayub]]
+* [[Salman Mirza]]
+* [[Shadab Khan]]
+* [[Sufyan Moqim]]
+|
+* [[Kusal Mendis]] ([[captain (cricket)|c]], [[Wicket-keeper|wk]])
+* Anjala Bandara ([[Wicket-keeper|wk]])
+* [[Dinesh Chandimal]] ([[Wicket-keeper|wk]])
+* [[Sonal Dinusha]]
+* [[Asitha Fernando]]
+* [[Prabath Jayasuriya]]
+* [[Lahiru Kumara]]
+* [[Dilshan Madushanka]]
+* [[Eshan Malinga]]
+* [[Kamindu Mendis]]
+* <s>[[Pathum Nissanka]]</s>
+* [[Keshara Nuwantha]]
+* [[Milan Rathnayake]]
+* [[Dhananjaya de Silva]]
+* [[Pasindu Sooriyabandara]]
+* [[Lahiru Udara]] ([[Wicket-keeper|wk]])
+|
+* [[Kusal Mendis]] ([[captain (cricket)|c]], [[Wicket-keeper|wk]])
+* [[Sahan Arachchige]]
+* [[Dushmantha Chameera]]
+* [[Binura Fernando]]
+* [[Sineth Jayawardena]]
+* [[Eshan Malinga]]
+* [[Kamindu Mendis]]
+* [[Kamil Mishara]]
+* [[Dasun Shanaka]]
+* [[Maheesh Theekshana]]
+* [[Nuwan Thushara]]
+* [[Lahiru Udara]] ([[Wicket-keeper|wk]])
+* [[Vijayakanth Viyaskanth]]
+* [[Dunith Wellalage]]
+* [[Chamindu Wickramasinghe]]
+|}
+
+On 27 October 2026, [[Pathum Nissanka]] was ruled out of the Test series due to hamstring injury and was replaced by [[Lahiru Udara]].<ref>{{cite web |access-date=8 November 2026 |date=27 October 2026 |title=Udara replaces injured Nissanka in SL Test squad for Pakistan tour |url=https://www.cricinfo.com/story/lahiru-udara-replaces-injured-pathum-nissanka-in-sri-lanka-test-squad-for-pakistan-tour-1560225?platform=amp |work=[[Cricinfo]]}}</ref> On 7 November, Tayyab Arif, [[Aamir Jamal]], Saqib Khan and Ali Shabbir were added to the squad, while [[Abdullah Fazal]] and [[Ali Usman]] were released from the squad.<ref>{{cite web |date=7 November 2026 |access-date=8 November 2026 |title=Update on Pakistan Test squad |url=https://www.pcb.com.pk/press-release-detail/update-on-pakistan-test-squad-2.html |work=[[Pakistan Cricket Board]]}}</ref>
+
+==Tour match==
+{{Two-innings cricket match
+| date = 04–06 November 2026
+| team1 = {{cr-rt|SL}}
+| team2 = {{flagdeco|PAK}} [[Pakistan Cricket Board XI|PCB Patron's XI]]
+
+| score-team1-inns1 = 223/7[[Declaration and forfeiture|d]] (58 overs)
+| runs-team1-inns1 = [[Kusal Mendis]] 66 (72)
+| wickets-team1-inns1 = Ali Shabbir 2/28 (8 overs)
+
+| score-team2-inns1 = 151/8[[Declaration and forfeiture|d]] (47 overs)
+| runs-team2-inns1 = [[Azan Awais]] 50 (85)
+| wickets-team2-inns1 = [[Lahiru Kumara]] 2/16 (9 overs)
+
+| score-team1-inns2 = 181 (54.3 overs)
+| runs-team1-inns2 = [[Milan Rathnayake]] 40 (77)
+| wickets-team1-inns2 = Shoaib Akhtar 3/26 (13 overs)
+
+| score-team2-inns2 = 111 (27.1 overs)
+| runs-team2-inns2 = Tayyab Arif 32 (31)
+| wickets-team2-inns2 = [[Keshara Nuwantha]] 4/26 (7 overs)
+
+| result = Sri Lanka won by 142 runs
+| report = [https://www.cricinfo.com/ci/engine/match/1553591.html Scorecard]
+| venue = Islamabad Club Cricket Oval, [[Islamabad]]
+| umpires = [[Tariq Rasheed]] (Pak) and [[Ahsan Raza]] (Pak)
+| toss = Sri Lanka won the toss and elected to bat.
+}}
+
+==T20I series==
+{{hatnote|All times are in [[Pakistan Standard Time]] ([[UTC+05:00]])}}
+
+===1st T20I===
+{{Single-innings cricket match
+| date = 9 October 2026
+| time = 18:00
+| night = y
+| team1 = {{cr-rt|SL}}
+| team2 = {{cr|PAK}}
+| score1 = 182/8 (20 overs)
+| runs1 = [[Lahiru Udara]] 91 (55)
+| wickets1 = [[Naseem Shah]] 3/36 (4 overs)
+| score2 = 187/6 (18.5 overs)
+| runs2 = [[Sahibzada Farhan]] 89 (53)
+| wickets2 = [[Maheesh Theekshana]] 2/36 (4 overs)
+| result = Pakistan won by 4 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1550708.html Scorecard]
+| venue = [[Rawalpindi Cricket Stadium]], [[Rawalpindi]]
+| umpires = Nasir Hussain (Pak) and [[Rashid Riaz]] (Pak)
+| motm = [[Sahibzada Farhan]] (Pak)
+| toss = Sri Lanka won the toss and elected to bat.
+| notes = [[Razaullah Mashwani]] and [[Mohammad Imran Randhawa]] (Pak) both made their T20I debuts.
+* [[Dushmantha Chameera]] (SL) took his 100th wicket in T20Is.
+}}
+
+===2nd T20I===
+{{Single-innings cricket match
+| date = 11 October 2026
+| time = 18:00
+| night = y
+| team1 = {{cr-rt|PAK}}
+| team2 = {{cr|SL}}
+| score1 = 215/3 (20 overs)
+| runs1 = [[Maaz Sadaqat]] 96 (51)
+| wickets1 = [[Dasun Shanaka]] 1/30 (3 overs)
+| score2 = 133/7 (20 overs)
+| runs2 = [[Maheesh Theekshana]] 32[[not out|*]] (26)
+| wickets2 = [[Mohammad Imran Randhawa]] 3/11 (4 overs)
+| result = Pakistan won by 82 runs
+| report = [https://www.cricinfo.com/ci/engine/match/1550709.html Scorecard]
+| venue = [[Rawalpindi Cricket Stadium]], [[Rawalpindi]]
+| umpires = [[Faisal Afridi]] (Pak) and Nasir Hussain (Pak)
+| motm = [[Maaz Sadaqat]] (Pak)
+| toss = Sri Lanka won the toss and elected to field.
+}}
+
+===3rd T20I===
+{{Single-innings cricket match
+| date = 13 October 2026
+| time = 18:00
+| night = y
+| team1 = {{cr-rt|PAK}}
+| team2 = {{cr|SL}}
+| score1 = 168/8 (20 overs)
+| runs1 = [[Sahibzada Farhan]] 76 (47)
+| wickets1 = [[Dasun Shanaka]] 3/21 (4 overs)
+| score2 = 172/2 (17.1 overs)
+| runs2 = [[Kusal Mendis]] 87[[not out|*]] (48)
+| wickets2 = [[Arafat Minhas]] 1/26 (3 overs)
+| result = Sri Lanka won by 8 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1550710.html Scorecard]
+| venue = [[Rawalpindi Cricket Stadium]], [[Rawalpindi]]
+| umpires = [[Faisal Afridi]] (Pak) and [[Rashid Riaz]] (Pak)
+| motm = [[Kusal Mendis]] (SL)
+| toss = Sri Lanka won the toss and elected to field.
+}}
+
+==ODI Tri-Series==
+{{Main|2026–27 Pakistan ODI Tri-Series}}
+Following the [[Twenty20 International|T20I]] series, Pakistan and Sri Lanka competed in a [[One Day International|ODI]] tri-series alongside [[England cricket team|England]] in [[Pakistan]] from 18 to 31 October 2026.<ref>{{Cite web |title=Sri Lanka to play tri-series with England during Pakistan tour |url=https://supersport.com/cricket/news/740aea74-2175-4f1c-a0ee-49140871a53e/sri-lanka-to-play-tri-series-with-england-during-pakistan-tour |work=[[SuperSport (SA)|SuperSport]] |date=10 September 2026 |access-date=16 September 2026}}</ref><ref>{{cite web |url=https://www.pakistantoday.com.pk/2026/08/19/pcb-announces-pakistan-home-schedule-featuring-sri-lanka-and-england |title=PCB announces Pakistan home schedule featuring Sri Lanka and England |work=[[Pakistan Today]] |date=19 August 2026 |access-date=13 September 2026}}</ref> Pakistan later won the series.
+
+==Test series==
+===1st Test===
+{{Two-innings cricket match
+| date = 9–13 November 2026
+| team1 = {{cr-rt|PAK}}
+| team2 = {{cr|SL}}
+
+| score-team1-inns1 = 434/9[[Declaration and forfeiture#Declaration|d]] (106.3 overs)
+| runs-team1-inns1 = [[Saud Shakeel]] 93 (199)
+| wickets-team1-inns1 = [[Asitha Fernando]] 3/107 (26 overs)
+
+| score-team2-inns1 = 446 (117.2 overs)
+| runs-team2-inns1 = [[Dhananjaya de Silva]] 167 (246)
+| wickets-team2-inns1 = Saqib Khan 7/130 (34 overs)
+
+| score-team1-inns2 = 284/8 (84.5 overs)
+| runs-team1-inns2 = [[Saud Shakeel]] 97 (210)
+| wickets-team1-inns2 = [[Milan Rathnayake]] 3/47 (20 overs)
+
+| result = Match drawn
+| report = [https://www.cricinfo.com/ci/engine/match/1550711.html Scorecard]
+| venue = [[Rawalpindi Cricket Stadium]], [[Rawalpindi]]
+| umpires = [[Adrian Holdstock]] (SA) and [[Rod Tucker]] (Aus)
+| motm = Saqib Khan (Pak)
+| toss = Sri Lanka won the toss and elected to field.
+| notes = Tayyab Arif, Saqib Khan, [[Arafat Minhas]] and [[Mohammad Taha (cricketer)|Mohammad Taha]] (Pak) all made their Test debuts.
+* [[Asitha Fernando]] (SL) took his 100th wicket in Tests.
+* [[Kusal Mendis]] (SL) scored his 13,000th run in international cricket.<ref>{{cite web |last=Balasuriya |first=Madushka |date=11 November 2026 |title=Kusal Mendis goes from cautionary tale to Sri Lanka's batting elite |url=https://www.cricinfo.com/story/pak-vs-sl-1st-test-kusal-mendis-goes-from-cautionary-tale-to-sri-lanka-s-batting-elite-1562256 |work=[[Cricinfo]] |access-date=14 November 2026}}</ref>
+* Saqib Khan (Pak) took his first [[Five-wicket haul|five-wicket]] haul in Tests.<ref>{{cite web |title=7-star Saqib helps Pak dominate fourth day |url=https://www.qatar-tribune.com/article/264126/sports/7-star-saqib-helps-pak-dominate-fourth-day |work=[[Qatar Tribune]] |date=13 November 2026 |access-date=14 November 2026}}</ref>
+| WTC Points = Pakistan –1, Sri Lanka –11<ref>{{cite web|url=https://www.icc-cricket.com/tournaments/world-test-championship/news/pakistan-sri-lanka-handed-big-wtc27-points-deduction |title=PAKISTAN, SRI LANKA HANDED BIG WTC27 POINTS DEDUCTION |work=[[International Cricket Council]] |date=17 November 2026 |access-date=17 November 2026}}</ref>
+}}
+
+===2nd Test===
+{{Two-innings cricket match
+| date = 17–20 November 2026
+| team1 = {{cr-rt|SL}}
+| team2 = {{cr|PAK}}
+
+| score-team1-inns1 = 98 (35.3 overs)
+| runs-team1-inns1 = [[Kusal Mendis]] 32 (50)
+| wickets-team1-inns1 = [[Mohammad Abbas (cricketer)|Mohammad Abbas]] 3/14 (14 overs)
+
+| score-team2-inns1 = 325 (87.5 overs)
+| runs-team2-inns1 = [[Ghazi Ghori]] 54 (90)
+| wickets-team2-inns1 = [[Lahiru Kumara]] 5/95 (21.5 overs)
+
+| score-team1-inns2 = 316 (95 overs)
+| runs-team1-inns2 = [[Milan Rathnayake]] 66[[not out|*]] (88)
+| wickets-team1-inns2 = [[Mohammad Abbas (cricketer)|Mohammad Abbas]] 3/55 (34 overs)
+
+| score-team2-inns2 = 90/2 (13 overs)
+| runs-team2-inns2 = [[Aamer Jamal]] 34[[not out|*]] (22)
+| wickets-team2-inns2 = [[Lahiru Kumara]] 1/27 (5 overs)
+
+| result = Pakistan won by 8 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1550712.html Scorecard]
+| venue = [[Rawalpindi Cricket Stadium]], [[Rawalpindi]]
+| umpires = [[Adrian Holdstock]] (SA) and [[Allahudien Paleker]] (SA)
+| motm = [[Mohammad Abbas (cricketer)|Mohammad Abbas]] (Pak)
+| toss = Pakistan won the toss and elected to field.
+| rain =
+| notes = The match was originally scheduled to be played at [[Gaddafi Stadium]] in [[Lahore]], but was relocated to Rawalpindi due to prevailing weather conditions.<ref>{{cite news |work=Newswire |access-date=10 November 2026 |title=Pakistan-Sri Lanka second Test shifted to Rawalpindi due to Lahore smog |url=https://www.newswire.lk/2026/11/10/pakistan-sri-lanka-second-test-shifted-to-rawalpindi-due-to-lahore-smog/}}</ref>
+* [[Kusal Mendis]] (SL) scored his 5,000th run in Tests.<ref>{{cite web |date=19 November 2026 |title=Sri Lanka fightback delays Pakistan victory |url=https://www.thedailystar.net/sports/cricket/news/sri-lanka-fightback-delays-pakistan-victory-4328366 |work=The Daily Star}}</ref>
+| WTC Points = Pakistan 12, Sri Lanka 0
+}}
+
+== References ==
+{{Reflist}}
+
+==External links==
+* [https://www.cricinfo.com/series/_/id/24707 Series home] at [[Cricinfo]]
+
+{{International cricket tours of Pakistan}}
+{{International cricket in 2026-27}}
+
+[[Category:2026 in Pakistani cricket]]
+[[Category:2026 in Sri Lankan cricket]]
+[[Category:International cricket competitions in 2026]]
+[[Category:Sri Lankan cricket tours of Pakistan]]

@@ -33,12 +33,36 @@
    "n": 12
   }
  },
+ "dataGap": {
+  "India": {
+   "n": 5,
+   "covered": 5,
+   "pending": 0,
+   "last": "2026-11-15",
+   "total": 6,
+   "by": {
+    "test_m": 1,
+    "odi_m": 5
+   }
+  },
+  "Sri Lanka": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 2,
+   "by": {
+    "test_m": 2
+   }
+  }
+ },
  "h2h": {
   "matches": 90,
   "wins": {
    "India": 59,
    "Sri Lanka": 25
   },
+  "supplement": 0,
   "other": 6,
   "since": "2003-03-10",
   "last5": [
@@ -46,31 +70,36 @@
     "date": "2024-08-07",
     "match_id": 1442992,
     "venue": "R Premadasa Stadium, Colombo",
-    "result": "Sri Lanka won by 110 runs"
+    "result": "Sri Lanka won by 110 runs",
+    "supplement": false
    },
    {
     "date": "2024-08-04",
     "match_id": 1442991,
     "venue": "R Premadasa Stadium, Colombo",
-    "result": "Sri Lanka won by 32 runs"
+    "result": "Sri Lanka won by 32 runs",
+    "supplement": false
    },
    {
     "date": "2024-08-02",
     "match_id": 1442990,
     "venue": "R Premadasa Stadium, Colombo",
-    "result": "Match tied"
+    "result": "Match tied",
+    "supplement": false
    },
    {
     "date": "2023-11-02",
     "match_id": 1384424,
     "venue": "Wankhede, Mumbai",
-    "result": "India won by 302 runs"
+    "result": "India won by 302 runs",
+    "supplement": false
    },
    {
     "date": "2023-09-17",
     "match_id": 1388414,
     "venue": "R Premadasa Stadium, Colombo",
-    "result": "India won by 10 wickets"
+    "result": "India won by 10 wickets",
+    "supplement": false
    }
   ],
   "last_turning": {
@@ -80,34 +109,39 @@
  "form": {
   "India": [
    {
-    "date": "2026-10-03",
-    "opp": "West Indies",
-    "res": "L",
-    "result": "West Indies won by 5 wickets"
-   },
-   {
-    "date": "2026-09-30",
-    "opp": "West Indies",
+    "date": "2026-11-15",
+    "opp": "New Zealand",
     "res": "W",
-    "result": "India won by 8 wickets"
+    "result": "India won by 22 runs",
+    "supplement": true
    },
    {
-    "date": "2026-09-27",
-    "opp": "West Indies",
+    "date": "2026-11-13",
+    "opp": "New Zealand",
+    "res": "L",
+    "result": "New Zealand won by 244 runs",
+    "supplement": true
+   },
+   {
+    "date": "2026-11-10",
+    "opp": "New Zealand",
+    "res": "NR",
+    "result": "No result",
+    "supplement": true
+   },
+   {
+    "date": "2026-11-07",
+    "opp": "New Zealand",
     "res": "W",
-    "result": "India won by 8 wickets"
+    "result": "India won by 4 runs",
+    "supplement": true
    },
    {
-    "date": "2026-07-19",
-    "opp": "England",
-    "res": "L",
-    "result": "England won by 27 runs"
-   },
-   {
-    "date": "2026-07-16",
-    "opp": "England",
-    "res": "L",
-    "result": "England won by 4 wickets"
+    "date": "2026-11-04",
+    "opp": "New Zealand",
+    "res": "W",
+    "result": "India won by 5 wickets",
+    "supplement": true
    }
   ],
   "Sri Lanka": [
@@ -115,31 +149,36 @@
     "date": "2026-10-31",
     "opp": "Pakistan",
     "res": "L",
-    "result": "Pakistan won by 3 wickets"
+    "result": "Pakistan won by 3 wickets",
+    "supplement": false
    },
    {
     "date": "2026-10-29",
     "opp": "England",
     "res": "L",
-    "result": "England won by 55 runs"
+    "result": "England won by 55 runs",
+    "supplement": false
    },
    {
     "date": "2026-10-27",
     "opp": "Pakistan",
     "res": "W",
-    "result": "Sri Lanka won by 8 wickets"
+    "result": "Sri Lanka won by 8 wickets",
+    "supplement": false
    },
    {
     "date": "2026-10-22",
     "opp": "England",
     "res": "W",
-    "result": "Sri Lanka won by 2 wickets"
+    "result": "Sri Lanka won by 2 wickets",
+    "supplement": false
    },
    {
     "date": "2026-10-18",
     "opp": "Pakistan",
     "res": "L",
-    "result": "Pakistan won by 37 runs"
+    "result": "Pakistan won by 37 runs",
+    "supplement": false
    }
   ]
  },
@@ -405,6 +444,7 @@
     "official": {
      "format": "ODI",
      "as_of": "2026-11-04",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Virat_Kohli",
      "matches": 318,
      "runs": 15183,
@@ -433,6 +473,7 @@
     "official": {
      "format": "ODI",
      "as_of": "2026-10-03",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Rohit_Sharma",
      "matches": 291,
      "runs": 12120,
@@ -461,6 +502,7 @@
     "official": {
      "format": "ODI",
      "as_of": "2026-01-18",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Ravindra_Jadeja",
      "matches": 212,
      "runs": 2905,
@@ -489,6 +531,7 @@
     "official": {
      "format": "ODI",
      "as_of": "2026-11-13",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Kuldeep_Yadav",
      "matches": 125,
      "runs": 216,
@@ -517,6 +560,7 @@
     "official": {
      "format": "ODI",
      "as_of": "2026-06-23",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Shubman_Gill",
      "matches": 76,
      "runs": 4235,
@@ -545,6 +589,7 @@
     "official": {
      "format": "ODI",
      "as_of": "2026-01-18",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/KL_Rahul",
      "matches": 104,
      "runs": 3683,
@@ -573,6 +618,7 @@
     "official": {
      "format": "ODI",
      "as_of": "2026-06-08",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Mohammed_Siraj",
      "matches": 51,
      "runs": 57,
@@ -601,6 +647,7 @@
     "official": {
      "format": "ODI",
      "as_of": "2026-07-28",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Prasidh_Krishna",
      "matches": 30,
      "runs": 2,
@@ -629,6 +676,7 @@
     "official": {
      "format": "ODI",
      "as_of": "2026-06-08",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Ruturaj_Gaikwad",
      "matches": 12,
      "runs": 329,
@@ -657,6 +705,7 @@
     "official": {
      "format": "ODI",
      "as_of": "2026-06-29",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Gurnoor_Brar",
      "matches": 19,
      "runs": 36,
@@ -703,6 +752,7 @@
     "official": {
      "format": "ODI",
      "as_of": "2026-10-23",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Naman_Dhir",
      "matches": 8,
      "runs": 90,
@@ -749,6 +799,7 @@
     "official": {
      "format": "ODI",
      "as_of": "2026-11-16",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Auqib_Nabi",
      "matches": 6,
      "runs": 11,
@@ -778,13 +829,14 @@
     "player": "Kusal Mendis",
     "official": {
      "format": "ODI",
-     "as_of": "2025-09-28",
+     "as_of": "2026-11-20",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Kusal_Mendis",
-     "matches": 163,
+     "matches": 164,
      "runs": 5283,
      "wickets": 0,
-     "added_matches": 15,
-     "added_runs": 586,
+     "added_matches": 0,
+     "added_runs": 0,
      "added_wickets": 0
     },
     "data_since": "2016",
@@ -807,6 +859,7 @@
     "official": {
      "format": "ODI",
      "as_of": "2026-06-06",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Maheesh_Theekshana",
      "matches": 62,
      "runs": 353,
@@ -835,6 +888,7 @@
     "official": {
      "format": "ODI",
      "as_of": "2025-09-28",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Dasun_Shanaka",
      "matches": 75,
      "runs": 1445,
@@ -863,6 +917,7 @@
     "official": {
      "format": "ODI",
      "as_of": "2025-04-04",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Avishka_Fernando",
      "matches": 56,
      "runs": 1793,
@@ -891,6 +946,7 @@
     "official": {
      "format": "ODI",
      "as_of": "2025-09-28",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Dunith_Wellalage",
      "matches": 41,
      "runs": 531,
@@ -919,6 +975,7 @@
     "official": {
      "format": "ODI",
      "as_of": "2026-11-03",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Dilshan_Madushanka",
      "matches": 36,
      "runs": 39,
@@ -947,6 +1004,7 @@
     "official": {
      "format": "ODI",
      "as_of": "2026-09-28",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Janith_Liyanage",
      "matches": 43,
      "runs": 1243,
@@ -975,6 +1033,7 @@
     "official": {
      "format": "ODI",
      "as_of": "2026-08-27",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Asitha_Fernando",
      "matches": 47,
      "runs": 28,
@@ -1003,6 +1062,7 @@
     "official": {
      "format": "ODI",
      "as_of": "2026-08-27",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Kamindu_Mendis",
      "matches": 37,
      "runs": 878,
@@ -1031,6 +1091,7 @@
     "official": {
      "format": "ODI",
      "as_of": "2026-10-22",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Pavan_Rathnayake",
      "matches": 14,
      "runs": 724,
@@ -1059,6 +1120,7 @@
     "official": {
      "format": "ODI",
      "as_of": "2026-02-08",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Eshan_Malinga",
      "matches": 13,
      "runs": 31,
@@ -1087,6 +1149,7 @@
     "official": {
      "format": "ODI",
      "as_of": "2025-03-18",
+     "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Sahan_Arachchige",
      "matches": 10,
      "runs": 150,
@@ -1137,7 +1200,7 @@
   {
    "player": "Ravindra Jadeja",
    "what": "3,000 ODI runs",
-   "why": "India v Afghanistan 13 Jun 2026 (Afghanistan match: withheld by Cricsheet); India v Afghanistan 17 Jun 2026 (Afghanistan match: withheld by Cricsheet); India v Afghanistan 20 Jun 2026 (Afghanistan match: withheld by Cricsheet)"
+   "why": "data gap: India have played 5 since the data ends"
   }
  ],
  "facts": {
@@ -1208,7 +1271,7 @@
    {
     "kind": "type drought",
     "text": "Virat Kohli has faced 338 balls of spin in a row without being out to it, scoring 353 in ODIs (data since 2002).",
-    "why": "coverage gap: India v Afghanistan 13 Jun 2026 (Afghanistan match: withheld by Cricsheet); India v Afghanistan 17 Jun 2026 (Afghanistan match: withheld by Cricsheet); India v Afghanistan 20 Jun 2026 (Afghanistan match: withheld by Cricsheet)"
+    "why": "data gap: 5 matches since the data ends"
    }
   ]
  },

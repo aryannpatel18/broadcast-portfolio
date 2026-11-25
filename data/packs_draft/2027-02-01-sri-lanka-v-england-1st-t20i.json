@@ -32,12 +32,33 @@
    "n": 11
   }
  },
+ "dataGap": {
+  "Sri Lanka": {
+   "n": 8,
+   "covered": 7,
+   "pending": 1,
+   "last": "2026-11-25",
+   "total": 8,
+   "by": {
+    "t20i_w": 8
+   }
+  },
+  "England": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 0,
+   "by": {}
+  }
+ },
  "h2h": {
   "matches": 9,
   "wins": {
    "Sri Lanka": 2,
    "England": 7
   },
+  "supplement": 0,
   "other": 0,
   "since": "2014-03-30",
   "last5": [
@@ -45,65 +66,75 @@
     "date": "2026-06-12",
     "match_id": 1490677,
     "venue": "Edgbaston",
-    "result": "England won by 87 runs"
+    "result": "England won by 87 runs",
+    "supplement": false
    },
    {
     "date": "2023-09-06",
     "match_id": 1336082,
     "venue": "The County Ground, Derby",
-    "result": "Sri Lanka won by 7 wickets"
+    "result": "Sri Lanka won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2023-09-02",
     "match_id": 1336081,
     "venue": "The County Ground, Chelmsford",
-    "result": "Sri Lanka won by 8 wickets"
+    "result": "Sri Lanka won by 8 wickets",
+    "supplement": false
    },
    {
     "date": "2023-08-31",
     "match_id": 1336080,
     "venue": "The County Ground, Hove",
-    "result": "England won by 12 runs"
+    "result": "England won by 12 runs",
+    "supplement": false
    },
    {
     "date": "2022-07-30",
     "match_id": 1289262,
     "venue": "Edgbaston",
-    "result": "England won by 5 wickets"
+    "result": "England won by 5 wickets",
+    "supplement": false
    }
   ]
  },
  "form": {
   "Sri Lanka": [
    {
-    "date": "2026-09-22",
-    "opp": "India",
-    "res": "L",
-    "result": "India won by 147 runs"
+    "date": "2026-11-25",
+    "opp": "Ireland",
+    "res": "W",
+    "result": "Sri Lanka won by 6 wickets",
+    "supplement": true
    },
    {
-    "date": "2026-09-20",
+    "date": "2026-11-23",
     "opp": "Pakistan",
     "res": "W",
-    "result": "Sri Lanka won by 8 wickets"
+    "result": "Sri Lanka won by 4 runs",
+    "supplement": true
    },
    {
-    "date": "2026-09-18",
-    "opp": "Malaysia",
+    "date": "2026-11-22",
+    "opp": "Netherlands",
     "res": "W",
-    "result": "Sri Lanka won by 86 runs"
+    "result": "Sri Lanka won by 9 wickets",
+    "supplement": true
    },
    {
-    "date": "2026-09-13",
-    "opp": "India",
-    "res": "L",
-    "result": "India won by 72 runs"
-   },
-   {
-    "date": "2026-09-11",
-    "opp": "Pakistan",
+    "date": "2026-11-20",
+    "opp": "Zimbabwe",
     "res": "W",
-    "result": "Sri Lanka won by 4 wickets"
+    "result": "Sri Lanka won by 9 wickets",
+    "supplement": true
+   },
+   {
+    "date": "2026-11-16",
+    "opp": "United Arab Emirates",
+    "res": "W",
+    "result": "Sri Lanka won by 5 wickets",
+    "supplement": true
    }
   ],
   "England": [
@@ -111,31 +142,36 @@
     "date": "2026-07-05",
     "opp": "Australia",
     "res": "L",
-    "result": "Australia won by 7 wickets"
+    "result": "Australia won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2026-07-02",
     "opp": "South Africa",
     "res": "W",
-    "result": "England won by 40 runs"
+    "result": "England won by 40 runs",
+    "supplement": false
    },
    {
     "date": "2026-06-27",
     "opp": "New Zealand",
     "res": "W",
-    "result": "England won by 9 wickets"
+    "result": "England won by 9 wickets",
+    "supplement": false
    },
    {
     "date": "2026-06-24",
     "opp": "West Indies",
     "res": "W",
-    "result": "England won by 38 runs"
+    "result": "England won by 38 runs",
+    "supplement": false
    },
    {
     "date": "2026-06-20",
     "opp": "Scotland",
     "res": "W",
-    "result": "England won by 38 runs"
+    "result": "England won by 38 runs",
+    "supplement": false
    }
   ]
  },
@@ -778,7 +814,13 @@
    }
   ],
   "all_count": 4,
-  "dropped": []
+  "dropped": [
+   {
+    "kind": "team streak",
+    "text": "Sri Lanka have won their last 7 matches in T20Is (data since 2009).",
+    "why": "data gap: 8 matches since the data ends"
+   }
+  ]
  },
  "checks": [
   "fixture not official"

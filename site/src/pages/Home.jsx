@@ -6,6 +6,7 @@ import graphics from "../data/graphics.json";
 import home from "../data/home.json";
 import { fmtDate } from "../lib/format.js";
 import { Fact, InfoButton, InfoPanel, Legend, Note, useInfo } from "../components/Dot.jsx";
+import DataGap from "../components/DataGap.jsx";
 import { headlineOf } from "../lib/facts.js";
 
 const pack = home.lead.pack; // only the parts Home shows (scripts/export_home.py); packs load per page
@@ -106,6 +107,7 @@ export default function Home() {
         <div className="display text-sm text-live">{home.lead.is_next ? "Next up" : "Coming up"} · {t1} v {t2}, {fx.match_no} · {fx.venue} · {fmtDate(fx.date)}{fx.venue_full && fx.venue_full !== fx.venue ? <Note label="Full ground name">{fx.venue_full}, {fx.city}.</Note> : null}</div>
         <h1 className="head text-[2.4rem] md:text-[4rem] mt-3">{headline}</h1>
         <Fact f={best} className="mt-4 max-w-[65ch]" textClass="text-lg leading-relaxed" />
+        <DataGap teams={[t1, t2]} comp={fx.competition} className="mt-4" />
         <Legend className="mt-3" />
         <div className="mt-8 border-t border-rule pt-4 max-w-[65ch]">
           <div className="display text-xs text-steel mb-3">Also in the notes</div>

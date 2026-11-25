@@ -33,12 +33,31 @@
    "n": 11
   }
  },
+ "dataGap": {
+  "Sydney Thunder": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 0,
+   "by": {}
+  },
+  "Sydney Sixers": {
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 0,
+   "by": {}
+  }
+ },
  "h2h": {
   "matches": 29,
   "wins": {
    "Sydney Thunder": 7,
    "Sydney Sixers": 20
   },
+  "supplement": 0,
   "other": 2,
   "since": "2012-01-08",
   "last5": [
@@ -46,31 +65,36 @@
     "date": "2026-01-16",
     "match_id": 1493274,
     "venue": "SCG, Sydney",
-    "result": "Sydney Sixers won by 5 wickets"
+    "result": "Sydney Sixers won by 5 wickets",
+    "supplement": false
    },
    {
     "date": "2025-12-20",
     "match_id": 1493244,
     "venue": "Showground Stadium, Sydney",
-    "result": "Sydney Sixers won by 47 runs"
+    "result": "Sydney Sixers won by 47 runs",
+    "supplement": false
    },
    {
     "date": "2025-01-24",
     "match_id": 1443099,
     "venue": "SCG, Sydney",
-    "result": "Sydney Thunder won by 4 wickets"
+    "result": "Sydney Thunder won by 4 wickets",
+    "supplement": false
    },
    {
     "date": "2025-01-17",
     "match_id": 1443093,
     "venue": "SCG, Sydney",
-    "result": "No result"
+    "result": "No result",
+    "supplement": false
    },
    {
     "date": "2024-12-21",
     "match_id": 1443064,
     "venue": "Showground Stadium, Sydney",
-    "result": "Sydney Sixers won by 5 wickets"
+    "result": "Sydney Sixers won by 5 wickets",
+    "supplement": false
    }
   ],
   "last_turning": {
@@ -83,31 +107,36 @@
     "date": "2026-01-16",
     "opp": "Sydney Sixers",
     "res": "L",
-    "result": "Sydney Sixers won by 5 wickets"
+    "result": "Sydney Sixers won by 5 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-12",
     "opp": "Melbourne Renegades",
     "res": "W",
-    "result": "Sydney Thunder won by 4 wickets"
+    "result": "Sydney Thunder won by 4 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-10",
     "opp": "Brisbane Heat",
     "res": "L",
-    "result": "Brisbane Heat won by 7 wickets"
+    "result": "Brisbane Heat won by 7 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-06",
     "opp": "Adelaide Strikers",
     "res": "L",
-    "result": "Adelaide Strikers won by 6 runs"
+    "result": "Adelaide Strikers won by 6 runs",
+    "supplement": false
    },
    {
     "date": "2026-01-03",
     "opp": "Hobart Hurricanes",
     "res": "L",
-    "result": "Hobart Hurricanes won by 6 wickets"
+    "result": "Hobart Hurricanes won by 6 wickets",
+    "supplement": false
    }
   ],
   "Sydney Sixers": [
@@ -115,31 +144,36 @@
     "date": "2026-01-25",
     "opp": "Perth Scorchers",
     "res": "L",
-    "result": "Perth Scorchers won by 6 wickets"
+    "result": "Perth Scorchers won by 6 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-23",
     "opp": "Hobart Hurricanes",
     "res": "W",
-    "result": "Sydney Sixers won by 57 runs"
+    "result": "Sydney Sixers won by 57 runs",
+    "supplement": false
    },
    {
     "date": "2026-01-20",
     "opp": "Perth Scorchers",
     "res": "L",
-    "result": "Perth Scorchers won by 48 runs"
+    "result": "Perth Scorchers won by 48 runs",
+    "supplement": false
    },
    {
     "date": "2026-01-18",
     "opp": "Brisbane Heat",
     "res": "W",
-    "result": "Sydney Sixers won by 5 wickets"
+    "result": "Sydney Sixers won by 5 wickets",
+    "supplement": false
    },
    {
     "date": "2026-01-16",
     "opp": "Sydney Thunder",
     "res": "W",
-    "result": "Sydney Sixers won by 5 wickets"
+    "result": "Sydney Sixers won by 5 wickets",
+    "supplement": false
    }
   ]
  },

@@ -53,13 +53,15 @@ def fixtures_for(comps, team=None):
 
 
 def results_for(comps, team=None, n=12):
-    m = M[M.comp.isin(comps)]
+    from packs.recent import with_recent
+    m = pd.concat([with_recent(M[M.comp == c], c) for c in comps])   # incl. scorecard-only results
     if team:
         m = m[(m.team1 == team) | (m.team2 == team)]
+    m["comp_name"] = m.comp_name.fillna("")
     m = m.sort_values(["date", "match_id"]).tail(n).iloc[::-1]
     from packs.data import result_text
     return [{"id": int(r.match_id), "date": f"{r.date:%Y-%m-%d}", "comp": LABEL.get(r.comp, r.comp_name), "teams": [r.team1, r.team2],
-             "venue": r.venue, "result": result_text(r) if callable(result_text) else r.outcome, "event": r.event} for r in m.itertuples()]
+             "venue": r.venue, "result": result_text(r) if callable(result_text) else r.outcome, "event": r.event if isinstance(r.event, str) else "", "basic": bool(r.supplement)} for r in m.itertuples()]
 
 
 def phase_rpo(d, by):

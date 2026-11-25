@@ -17,6 +17,7 @@ import pandas as pd
 from packs import sections as S
 from packs.data import DATA, deliveries, grounds, matches, slugify
 from packs.facts import Facts
+from packs.recent import team_gaps
 
 OUT = Path(__file__).resolve().parent / "site" / "src" / "data" / "packs"
 DRAFTS = DATA / "packs_draft"
@@ -126,6 +127,7 @@ def build(fx):
         "fixture": {k: (None if pd.isna(v) else v) for k, v in fx._asdict().items() if k not in ("Index",)},
         "dataThrough": f"{m_all.date.max():%Y-%m-%d}", "scope": SCOPE.get(fx.competition, ""),
         "squads": {t: {"source": sq_src[t], "n": len(ids)} for t, ids in sq.items()},
+        "dataGap": {t: team_gaps(fx.competition, t) for t in (fx.team1, fx.team2)},
         "h2h": S.head_to_head(fx, m), "form": S.form(fx, m), "series": S.series(fx, m, d),
         "captains": S.captain_records(fx, m, d), "venue": S.venue(fx, m, d, venues),
         "phases": S.phases(fx, m, d), "paceSpin": S.pace_spin(fx, m, d),
@@ -177,6 +179,12 @@ def main():
             from packs.display import short_ground
             x["venue"], x["venueFull"], x["city"] = short_ground(r.venue), r.venue, r.city
         x.setdefault("competition", r.competition if r is not None else "")
+        # Past packs published before the data gap guard existed (25 Nov 2026): their facts weren't guarded, so they come down.
+        old_pack = OUT / f"{x['slug']}.json"
+        if x["published"] and x["date"] < date.today().isoformat() and x["date"] >= "2026-11-03" and old_pack.exists():
+            if "dataGap" not in json.loads(old_pack.read_text(encoding="utf-8")):
+                old_pack.replace(DRAFTS / old_pack.name)
+                x["published"], x["badge"], x["why"] = False, None, ["built before the data gap guard"]
         x["state"], x["resultId"] = state(x["competition"], x["date"], end, *x["teams"].split(" v ", 1))
     idx.write_text(json.dumps(sorted(keep.values(), key=lambda x: x["date"], reverse=True), indent=1), encoding="utf-8")
     print(f"packs built: {len(built)}")

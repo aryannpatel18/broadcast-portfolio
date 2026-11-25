@@ -1,0 +1,655 @@
+{{Short description|International cricket tour}}
+{{Use dmy dates|date=September 2026}}
+{{Infobox cricket tour
+| series_name                  = Indian cricket team in New Zealand in 2026–27
+| team1_image                  = Flag of New Zealand.svg
+| team1_name                   = New Zealand
+| team2_image                  = Flag of India.svg
+| team2_name                   = India
+| from_date                    = 22 October
+| to_date                      = 1 December 2026
+| team1_captain                = [[Tom Latham (cricketer)|Tom Latham]] <small>(Tests)</small><br />[[Mitchell Santner]] <small>(ODIs & T20Is)</small>
+| team2_captain                = [[Shubman Gill]] <small>(Tests & ODIs){{Efn|name=Iyer|[[Shreyas Iyer]] captained India in 4th and 5th ODIs}}</small><br />[[Shreyas Iyer]] <small>(T20Is)</small>
+
+| no_of_tests                  = 2
+| team1_tests_won              = 
+| team2_tests_won              = 
+| team1_tests_most_runs        = 
+| team2_tests_most_runs        = 
+| team1_tests_most_wickets     = 
+| team2_tests_most_wickets     = 
+| player_of_test_series        = 
+
+| no_of_ODIs                   = 5
+| team1_ODIs_won               = 1
+| team2_ODIs_won               = 3
+| team1_ODIs_most_runs         = [[Will Young (cricketer)|Will Young]] (162)
+| team2_ODIs_most_runs         = [[Virat Kohli]] (86)
+| team1_ODIs_most_wickets      = [[Jacob Duffy]] (9)
+| team2_ODIs_most_wickets      = [[Gurnoor Brar]] (9)
+| player_of_ODI_series         = [[Gurnoor Brar]] (Ind)
+
+| no_of_twenty20s              = 5
+| team1_twenty20s_won          = 2
+| team2_twenty20s_won          = 3
+| team1_twenty20s_most_runs    = [[Glenn Phillips (cricketer)|Glenn Phillips]] (341) 
+| team2_twenty20s_most_runs    = [[Abhishek Sharma]] (197)
+| team1_twenty20s_most_wickets = [[Mitchell Santner]] (9)
+| team2_twenty20s_most_wickets = [[Arshdeep Singh]] (6)
+| player_of_twenty20_series    = [[Glenn Phillips (cricketer)|Glenn Phillips]] (NZ)
+}}
+[[File:New Zealand v India, 1st Test (November 2026) – 01.jpg|thumb|1st Test match between [[New Zealand national cricket team|New Zealand]] and [[India national cricket team|India]] at the [[Basin Reserve]] in [[Wellington]]]]
+
+The [[India national cricket team|India cricket team]] is touring [[New Zealand]] from October to December 2026 to play two [[Test cricket|Tests]], five [[One Day International]]s (ODIs) and five [[Twenty20 International]] (T20I) matches.<ref>{{cite web|url=https://www.icc-cricket.com/news/new-zealand-announce-schedule-for-action-packed-home-summer |title=New Zealand announce schedule for action-packed home summer |work=[[International Cricket Council]] |access-date=23 September 2026}}</ref><ref>{{cite web|url=https://www.cricinfo.com/story/nz-home-summer-to-start-with-blockbuster-all-format-india-tour-1539389 |title=New Zealand home summer to start with blockbuster all-format India tour |work=[[Cricinfo]] |access-date=23 September 2026}}</ref><ref>{{cite web|url=https://www.nzc.nz/news-items/historic-india-mega-tour-headlines-international-home-schedule/ |title=Historic India Mega-Tour Headlines International Home Schedule |work=[[New Zealand Cricket]] |access-date=23 September 2026}}</ref> The Test series forms a part of the [[2025–2027 World Test Championship]] cycle.<ref>{{cite web |title=Men's Future Tours Program |url=https://resources.pulse.icc-cricket.com/ICC/document/2022/08/17/9ecd5af8-4657-475f-ae1e-733b04f69750/Men-s-FTP-upto-2027.pdf |access-date=2 April 2025 |work=[[International Cricket Council]]}}</ref> In June 2026, [[New Zealand Cricket]] (NZC) confirmed the fixtures for the tour, as a part of the 2026 home international season.<ref>{{cite web|url=https://www.cricbuzz.com/cricket-news/139025/india-to-tour-new-zealand-for-multi-format-series-in-october-2026-cricbuzzcom |title=India series headlines New Zealand's bumper home summer |work=[[Cricbuzz]] |access-date=23 September 2026}}</ref> This is the biggest bilateral series played between both nations.<ref>{{cite web |access-date=3 June 2026 |title=12 matches in 40 days: India set for biggest cricket tour to New Zealand in October |url=https://indianexpress.com/article/sports/cricket/india-tour-of-new-zealand-2026-largest-series-12-matches-40-days-10721270/ |website=[[The Indian Express]]}}</ref>
+
+India won the five-match T20I series by 3–2, after winning the initial three T20Is, despite a late comeback by New Zealand.<ref>{{cite web |first=Alagappan |last=Muthu |date=1 November 2026 |access-date=6 November 2026 |title=T20 cricket and the art of staying one step ahead |url=https://www.cricinfo.com/story/nz-vs-ind-t20-cricket-and-the-art-of-staying-one-step-ahead-1560982 |work=[[Cricinfo]]}}</ref> India also won the five-match ODI series by 3–1.<ref>{{cite web |access-date=15 November 2026 |title=India clinch first ODI series win in NZ in seven years, defend 209 in Tauranga |url=https://indianexpress.com/article/sports/cricket/india-clinch-odi-series-win-new-zealand-defend-209-runs-tauranga-10964007/lite |work=[[The Indian Express]]}}</ref>
+
+==Squads==
+{| class="wikitable" style="text-align:center; margin:auto" style=white-space:nowrap
+|-
+!colspan=3|{{cr|NZ}}
+!colspan=3|{{cr|IND}}
+|-
+! Tests<ref>{{cite web |access-date=11 November 2026 |title=BLACKCAPS name strong Test squad for India clash |url=https://www.nzc.nz/blackcaps-name-strong-test-squad-for-india-clash/ |website=[[New Zealand Cricket|NZC]]}}</ref>
+! ODIs<ref>{{cite web |access-date=10 October 2026 |title=Allen, Ferguson & Seifert make ODI comeback {{!}} Ravindra returns |url=https://www.nzc.nz/allen-ferguson-seifert-make-odi-comeback-ravindra-returns/ |website=[[New Zealand Cricket|NZC]]}}</ref>
+! T20Is<ref>{{cite web |access-date=23 September 2026 |title=BLACKCAPS unleash pace attack {{!}} Milne returns - Ravindra ruled out |url=https://www.nzc.nz/blackcaps-unleash-pace-attack-milne-returns-ravindra-ruled-out/ |website=[[New Zealand Cricket|NZC]]}}</ref>
+! Tests<ref>{{cite web |access-date=16 October 2026 |title=Star pacer returns in India Test squad for New Zealand |url=https://www.icc-cricket.com/news/star-pacer-returns-in-india-test-squad-for-new-zealand |website=[[International Cricket Council]]}}</ref>
+! ODIs<ref>{{cite web |access-date=16 October 2026 |title=India’s ODI and Test squads for New Zealand tour announced |url=https://www.bcci.tv/news/article/indias-odi-and-test-squads-for-new-zealand-tour-announced |website=[[Board of Control for Cricket in India]]}}</ref>
+! T20Is<ref>{{cite web |access-date=6 October 2026 |title=India and India A squads for New Zealand tour announced |url=https://www.bcci.tv/news/article/india-and-india-a-squads-for-new-zealand-tour-announced |website=[[Board of Control for Cricket in India]]}}</ref>
+|- style="vertical-align:top"
+|
+* [[Tom Latham (cricketer)|Tom Latham]] ([[captain (cricket)|c]])
+* [[Tom Blundell (cricketer)|Tom Blundell]] ([[Wicket-keeper|wk]])
+* [[Devon Conway]] ([[Wicket-keeper|wk]])
+* [[Jacob Duffy]]
+* [[Matthew Fisher (New Zealand cricketer)|Matthew Fisher]]
+* [[Dean Foxcroft]]
+* [[Matt Henry (cricketer)|Matt Henry]]
+* [[Kyle Jamieson]]
+* [[Daryl Mitchell (New Zealand cricketer)|Daryl Mitchell]]
+* [[Henry Nicholls (cricketer)|Henry Nicholls]]
+* [[Glenn Phillips (cricketer)|Glenn Phillips]]
+* [[Rachin Ravindra]]
+* <s>[[Mitchell Santner]]</s>
+* [[Nathan Smith (New Zealand cricketer)|Nathan Smith]]
+* <s>[[Blair Tickner]]</s>
+* [[Will Young (cricketer)|Will Young]]
+|
+* [[Mitchell Santner]] ([[captain (cricket)|c]])
+* [[Finn Allen]]{{Efn|name=ODI4&5|Only for 4th and 5th ODIs}}
+* [[Michael Bracewell (cricketer)|Michael Bracewell]]
+* <s>[[Mark Chapman (cricketer)|Mark Chapman]]</s>
+* <s>[[Devon Conway]] ([[Wicket-keeper|wk]]){{Efn|name=ODI1,2&3|Only for 1st, 2nd and 3rd ODIs}}</s>
+* [[Kristian Clarke]]
+* [[Josh Clarkson]]{{Efn|Only for 5th ODI}}
+* [[Jacob Duffy]]
+* [[Lockie Ferguson]]{{Efn|name=ODI4&5}}
+* [[Matthew Fisher (New Zealand cricketer)|Matthew Fisher]]{{Efn|Matthew Fisher was originally in squad for 4th and 5th ODIs, however he was added to squad in 2nd ODI due to Blair Ticker's concussion injury.}}
+* [[Dean Foxcroft]]{{Efn|name=ODI4&5}}
+* [[Mitchell Hay]] ([[Wicket-keeper|wk]]){{Efn|name=ODI4&5}}
+* [[Matt Henry (cricketer)|Matt Henry]]{{Efn|Matt Henry was originally in squad for first three ODIs, however as he was ruled out from them he was subsequently cleared for 4th and 5th ODIs.}}
+* [[Kyle Jamieson]]{{Efn|Jamieson was initially in squad for first three ODIs, however he was later added to squad for 4th and 5th ODIs.}}
+* [[Nick Kelly (cricketer)|Nick Kelly]]
+* [[Tom Latham (cricketer)|Tom Latham]] ([[Wicket-keeper|wk]]){{Efn|name=ODI1,2&3}}
+* [[Daryl Mitchell (New Zealand cricketer)|Daryl Mitchell]]{{Efn|name=ODI1,2&3}}
+* [[Henry Nicholls (cricketer)|Henry Nicholls]]{{Efn|name=ODI1,2&3}}
+* [[Glenn Phillips (cricketer)|Glenn Phillips]]{{Efn|name=ODI1,2&3}}
+* [[Brett Randell]]{{Efn|name=ODI4&5}}
+* <s>[[Rachin Ravindra]]{{Efn|name=ODI1,2&3}}</s>
+* [[Tim Seifert]] ([[Wicket-keeper|wk]])
+* [[Nathan Smith (New Zealand cricketer)|Nathan Smith]]{{Efn|name=ODI1,2&3}}
+* [[Blair Tickner]]
+* [[Will Young (cricketer)|Will Young]]
+|
+* [[Mitchell Santner]] ([[captain (cricket)|c]])
+* [[Finn Allen]]
+* [[Michael Bracewell (cricketer)|Michael Bracewell]]
+* <s>[[Mark Chapman (cricketer)|Mark Chapman]]</s>
+* [[Josh Clarkson]]
+* [[Devon Conway]] ([[Wicket-keeper|wk]])
+* [[Jacob Duffy]]
+* [[Lockie Ferguson]]
+* [[Matthew Fisher (New Zealand cricketer)|Matthew Fisher]]
+* <s>[[Zak Foulkes]]</s>
+* [[Matt Henry (cricketer)|Matt Henry]]
+* [[Bevon Jacobs]]
+* [[Kyle Jamieson]]
+* [[Adam Milne]]
+* [[Daryl Mitchell (New Zealand cricketer)|Daryl Mitchell]]
+* [[Glenn Phillips (cricketer)|Glenn Phillips]]
+* [[Tim Seifert]] ([[Wicket-keeper|wk]])
+* [[Nathan Smith (New Zealand cricketer)|Nathan Smith]]
+* [[Blair Tickner]]
+|
+* [[Shubman Gill]] ([[Captain (cricket)|c]])
+* [[KL Rahul]] ([[Captain (cricket)#Vice-captain|vc]])
+* [[Gurnoor Brar]]
+* [[Jasprit Bumrah]]
+* [[Akash Deep]]
+* [[Ravindra Jadeja]]
+* [[Yashasvi Jaiswal]]
+* [[Dhruv Jurel]] ([[Wicket-keeper|wk]])
+* [[Anshul Kamboj]] 
+* [[Prasidh Krishna]]
+* [[Devdutt Padikkal]]
+* [[Rishabh Pant]] ([[Wicket-keeper|wk]])
+* [[Nitish Kumar Reddy]]
+* [[Mohammed Siraj]]
+* [[Sai Sudharsan]]
+* [[Washington Sundar]]
+* <s>[[Kuldeep Yadav]]</s>
+|
+* [[Shubman Gill]] ([[Captain (cricket)|c]]){{Efn|name=ODI1,2&3}}
+* [[Shreyas Iyer]] ([[Captain (cricket)#Vice-captain|vc]]){{Efn|name=Iyer}}
+* [[Gurnoor Brar]]
+* [[Naman Dhir]]
+* [[Ruturaj Gaikwad]]
+* [[Anshul Kamboj]]{{Efn|name=ODI1,2&3}}
+* [[Ishan Kishan]] ([[Wicket-keeper|wk]]){{efn|Kishan was India's vice-captain for the 4th and 5th ODIs}}
+* [[Virat Kohli]]
+* <s>[[Prasidh Krishna]]{{Efn|name=ODI1,2&3}}</s>
+* [[Kumar Kushagra]] ([[Wicket-keeper|wk]]){{Efn|name=ODI4&5}}
+* [[Auqib Nabi]]
+* [[Axar Patel]]
+* [[KL Rahul]] ([[Wicket-keeper|wk]]){{Efn|name=ODI1,2&3}}
+* [[Nitish Kumar Reddy]]{{Efn|Only for 1st ODI.}}
+* [[Rohit Sharma]]
+* [[Arshdeep Singh]]
+* [[Mohammed Siraj]]
+* [[Yash Thakur]]{{Efn|name=ODI4&5}}
+* [[Tilak Varma]]{{Efn|name=ODI4&5}}
+* [[Kuldeep Yadav]]
+|
+* [[Shreyas Iyer]] ([[Captain (cricket)|c]])
+* [[Tilak Varma]] ([[Captain (cricket)#Vice-captain|vc]])
+* [[Varun Chakaravarthy]]
+* [[Naman Dhir]]
+* [[Shivam Dube]]
+* [[Ishan Kishan]] ([[Wicket-keeper|wk]])
+* [[Bhuvneshwar Kumar]]
+* [[Axar Patel]]
+* [[Nitish Kumar Reddy]]
+* [[Sanju Samson]] ([[Wicket-keeper|wk]])
+* [[Abhishek Sharma]]
+* [[Arshdeep Singh]]
+* [[Vaibhav Sooryavanshi]]
+* [[Kuldeep Yadav]]
+* [[Mayank Yadav]]
+* [[Prince Yadav]]
+|}
+
+On 9 October, [[Mark Chapman (cricketer)|Mark Chapman]] and [[Zak Foulkes]] were ruled out of the T20I series due to hamstring and hip flexor injuries respectively. They were replaced by [[Josh Clarkson]] and [[Blair Tickner]].<ref>{{cite web |access-date=9 October 2026 |title=Chapman and Foulkes ruled out of India T20Is {{!}} Clarkson and Tickner called in |url=https://www.nzc.nz/chapman-and-foulkes-ruled-out-of-india-t20is-clarkson-and-tickner-called-in/ |website=[[New Zealand Cricket|NZC]]}}</ref> On 28 October, [[Lockie Ferguson]] and [[Matt Henry (cricketer)|Matt Henry]] were ruled out from the 4th and 5th T20Is due to calf injury and quad injury respectively. Later, [[Matthew Fisher (New Zealand cricketer)|Matthew Fisher]] was announced as the replacement.<ref>{{cite web |access-date=28 October 2026 |title=New Zealand lose two key bowlers to injury for India T20Is |url=https://www.icc-cricket.com/news/new-zealand-lose-two-key-bowlers-to-injury-for-india-t20is |work=International Cricket Council}}</ref> On 30 October, [[Prasidh Krishna]] was ruled out of the ODI series due to hamstring injury.<ref name="BCCI">{{cite web |access-date=30 October 2026 |title=India and India A squad updates for New Zealand Tour |url=https://www.bcci.tv/news/article/india-and-india-a-squad-updates-for-new-zealand-tour |work=BCCI}}</ref> On 31 October, [[Auqib Nabi]] who was originally in squad for only 4th and 5th ODIs was added for all five ODI matches.<ref>{{cite web |access-date=31 October 2026 |title=Squad Update: Auqib Nabi added to squad for first three ODIs against New Zealand |url=https://www.bcci.tv/news/article/squad-update-auqib-nabi-added-to-squad-for-first-three-odis-against-new-zealand |work=BCCI}}</ref> On 1 November, Mark Chapman and [[Rachin Ravindra]] were ruled out of the ODI series due to hamstring and shoulder injuries respectively.<ref>{{cite web |access-date=1 November 2026 |title=New Zealand lose key duo for home ODI series against India |url=https://www.icc-cricket.com/news/new-zealand-lose-key-duo-for-home-odi-series-against-india |work=International Cricket Council}}</ref> Later, [[Tim Seifert]] was made available for all five ODI matches while [[Dean Foxcroft]] and [[Henry Nicholls (cricketer)|Henry Nicholls]] were added to the squad as replacements.<ref>{{cite web |access-date=2 November 2026 |title=Mark Chapman, Rachin Ravindra ruled out of India ODIs |url=https://www.cricbuzz.com/cricket-news/140751/mark-chapman-rachin-ravindra-ruled-out-of-india-odis |work=Cricbuzz}}</ref> On 6 November, [[Devon Conway]] was ruled out of the ODI series due to concussion injury. Later, [[Nick Kelly (cricketer)|Nick Kelly]] was included for all five ODI games.<ref>{{cite web |access-date=6 November 2026 |title=Conway ruled out of ODI series with concussion, Kelly called in |url=https://www.cricinfo.com/story/devon-conway-ruled-out-of-odi-series-with-concussion-nick-kelly-called-in-1561595 |work=Cricinfo}}</ref> On 9 November, Lockie Ferguson was ruled out of remaining ODI matches, Matt Henry was cleared for 4th ODI and [[Blair Tickner]] was ruled out due to concussion. He was later replaced by [[Kristian Clarke]].<ref>{{cite web |date=9 November 2026 |title=Clarke added as cover with Tickner following stand-down protocols |url=https://www.cricinfo.com/story/nz-vs-ind-3rd-odi-kristian-clarke-added-as-cover-with-blair-tickner-following-stand-down-protocol-1561927 |work=Cricinfo}}</ref> On 12 November, [[Brett Randell]] was added to the squad for 4th and 5th ODIs while [[Josh Clarkson]] was added in squad for 5th ODI.<ref>{{cite web |access-date=12 November 2026 |title=Randell earns maiden BLACKCAPS call up {{!}} Clarkson in for fifth ODI |url=https://www.nzc.nz/randell-earns-maiden-blackcaps-call-up-clarkson-in-for-fifth-odi/ |work=[[New Zealand Cricket|NZC]]}}</ref> On 14 November, [[Gurnoor Brar]] was added to India's Test squad while [[Kuldeep Yadav]] was released from the squad.<ref>{{cite web |access-date=14 November 2026 |title=Gurnoor Brar added to India’s Test squad; Kuldeep Yadav released |url=https://www.bcci.tv/news/article/gurnoor-brar-added-to-indias-test-squad-kuldeep-yadav-released |work=[[Board of Control for Cricket in India|BCCI]]}}</ref> On 17 November, [[Mitchell Santner]] was ruled out of the Test series due to fractur in his right hand and was replaced by [[Dean Foxcroft]] in New Zealand's squad.<ref>{{cite web|url=https://www.nzc.nz/santner-ruled-out-of-india-tests-foxcroft-called-up/ |title=Santner ruled out of India Tests; Foxcroft called up |work=[[New Zealand Cricket|NZC]] |access-date=17 November 2026}}</ref> On 24 November, Blair Tickner was ruled out of the Test series due to hamstring injury and was replaced by Matthew Fisher.<ref>{{cite web |access-date=24 November 2026 |title=Tickner sustains hamstring injury {{!}} Fisher called into Test squad |url=https://www.nzc.nz/tickner-sustains-hamstring-injury-fisher-called-into-test-squad/ |work=[[New Zealand Cricket|NZC]]}}</ref>
+
+==T20I series==
+===1st T20I===
+{{Single-innings cricket match
+| date = 22 October 2026
+| time = 20:00
+| night = y
+| team1 = {{cr-rt|NZ}}
+| team2 = {{cr|IND}}
+| score1 = 225/4 (20 overs)
+| runs1 = [[Glenn Phillips (cricketer)|Glenn Phillips]] 82[[not out|*]] (40)
+| wickets1 = [[Mayank Yadav]] 1/40 (4 overs)
+| score2 = 230/6 (19.4 overs)
+| runs2 = [[Sanju Samson]] 67 (33)
+| wickets2 = [[Michael Bracewell (cricketer)|Michael Bracewell]] 2/37 (4 overs)
+| result = India won by 4 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1539432.html Scorecard]
+| venue = [[Hagley Oval]], [[Christchurch]]
+| umpires = [[Chris Brown (umpire)|Chris Brown]] (NZ) and [[Shaun Haig]] (NZ)
+| motm = [[Sanju Samson]] (Ind)
+| toss = India won the toss and elected to field.
+| notes = [[Arshdeep Singh]] (Ind) played his 100th T20I match.<ref>{{cite web |access-date=22 October 2026 |title=Arshdeep Singh Becomes Just The Second Indian Pacer To Play 100 T20I Matches |url=https://crex.com/cricket-records/arshdeep-singh-becomes-just-the-second-indian-pacer-to-play-100-t20i-matches-6ad9b7b86ae34843fed802d0 |work=CREX}}</ref>
+* This was New Zealand's highest total at this venue in T20Is.<ref>{{cite web |access-date=22 October 2026 |title=Glenn Phillip’s unbeaten 82 lifts New Zealand to 225/4 against India in 1st T20I |url=https://theprint.in/sport/glenn-phillips-unbeaten-82-lifts-new-zealand-to-225-4-against-india-in-1st-t20i/3078610 |work=ThePrint}}</ref>
+* This was India's [[List of India Twenty20 International cricket records#Highest successful run chases|highest successful run-chase]] in T20Is.<ref>{{cite web |access-date=22 October 2026 |title=Samson, Iyer and Dhir pull off record chase against NZ in T20I series opener |url=https://www.cricinfo.com/series/india-in-new-zealand-2026-27-1539421/new-zealand-vs-india-1st-t20i-1539432/match-report |work=Cricinfo}}</ref>
+}}
+
+===2nd T20I===
+{{Single-innings cricket match
+| date = 24 October 2026
+| time = 20:00
+| night = y
+| team1 = {{cr-rt|NZ}}
+| team2 = {{cr|IND}}
+| score1 = 180/5 (20 overs)
+| runs1 = [[Glenn Phillips (cricketer)|Glenn Phillips]] 70 (43)
+| wickets1 = [[Arshdeep Singh]] 2/33 (4 overs)
+| score2 = 181/6 (19.5 overs)
+| runs2 = [[Tilak Varma]] 51[[not out|*]] (26)
+| wickets2 = [[Mitchell Santner]] 4/21 (4 overs)
+| result = India won by 4 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1539433.html Scorecard]
+| venue = [[Hagley Oval]], [[Christchurch]]
+| umpires = [[Kim Cotton]] (NZ) and [[Shaun Haig]] (NZ)
+| motm = [[Tilak Varma]] (Ind)
+| toss = India won the toss and elected to field.
+| notes = This was India's 300th T20I.<ref>{{cite web |last=Bhattacharjee |first=Probuddha |date=25 October 2026 |title=India's 300 T20Is, 200 wins: The triumphs, setbacks and evolution of a cricketing powerhouse |url=https://www.hindustantimes.com/cricket/indias-300-t20is-200-wins-the-triumphs-setbacks-and-evolution-of-a-cricketing-powerhouse-101792859488160-amp.html |work=[[Hindustan Times]] |access-date=26 October 2026}}</ref>
+}}
+
+===3rd T20I===
+{{Single-innings cricket match
+| date = 27 October 2026
+| time = 20:00
+| night = y
+| team1 = {{cr-rt|NZ}}
+| team2 = {{cr|IND}}
+| score1 = 198/3 (20 overs)
+| runs1 = [[Daryl Mitchell (New Zealand cricketer)|Daryl Mitchell]] 89[[not out|*]] (52)
+| wickets1 = [[Arshdeep Singh]] 1/33 (4 overs)
+| score2 = 199/4 (13.2 overs)
+| runs2 = [[Abhishek Sharma]] 113 (38)
+| wickets2 = [[Kyle Jamieson]] 2/45 (3.2 overs)
+| result = India won by 6 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1539434.html Scorecard]
+| venue = [[Wellington Regional Stadium]], [[Wellington]]
+| umpires = Cory Black (NZ) and [[Chris Brown (umpire)|Chris Brown]] (NZ)
+| motm = [[Abhishek Sharma]] (Ind)
+| toss = India won the toss and elected to field.
+| notes = [[Glenn Phillips (cricketer)|Glenn Phillips]] (NZ) played his 100th T20I match.
+* [[Michael Bracewell (cricketer)|Michael Bracewell]] and [[Jacob Duffy]] (NZ) both played in their 50th T20I match.
+* [[Daryl Mitchell (New Zealand cricketer)|Daryl Mitchell]] (NZ) scored his 2,000th run in T20Is.<ref>{{cite web |access-date=27 October 2026 |title=Daryl Mitchell becomes 6th NZ batter to reach 2,000 T20I runs |url=https://www.aninews.in/news/sports/cricket/daryl-mitchell-becomes-6th-nz-batter-to-reach-2000-t20i-runs20261027165123 |work=[[Asian News International|ANI]]}}</ref>
+* This was the second quickest chase of 190 runs or more in the history of T20Is.<ref>{{cite web |access-date=27 October 2026 |title=India race to a historic chase to seal T20I series in Wellington |url=https://www.icc-cricket.com/news/india-race-to-a-historic-chase-to-seal-t20i-series-in-wellington |work=[[International Cricket Council]]}}</ref><ref>{{cite web |access-date=27 October 2026 |title=Abhishek and India break quick-scoring records in Wellington |url=https://www.cricinfo.com/story/abhishek-and-india-break-quick-scoring-records-against-new-zealand-in-wellington-1560253 |work=[[Cricinfo]]}}</ref>
+}}
+
+===4th T20I===
+{{Single-innings cricket match
+| date = 30 October 2026
+| time = 20:00
+| night = y
+| team1 = {{cr-rt|NZ}}
+| team2 = {{cr|IND}}
+| score1 = 259/7 (20 overs)
+| runs1 = [[Glenn Phillips (cricketer)|Glenn Phillips]] 107 (49)
+| wickets1 = [[Mayank Yadav]] 3/48 (4 overs)
+| score2 = 172/9 (20 overs)
+| runs2 = [[Tilak Varma]] 35 (35)
+| wickets2 = [[Jacob Duffy]] 4/23 (4 overs)
+| result = New Zealand won by 87 runs
+| report = [https://www.cricinfo.com/ci/engine/match/1539435.html Scorecard]
+| venue = [[Eden Park]], [[Auckland]]
+| umpires = [[Chris Brown (umpire)|Chris Brown]] (NZ) and [[Phillip Gillespie]] (Aus)
+| motm = [[Glenn Phillips (cricketer)|Glenn Phillips]] (NZ)
+| toss = India won the toss and elected to field.
+| notes = [[Arshdeep Singh]] (Ind) and [[Mitchell Santner]] (NZ) both took their 150th wicket in T20Is.<ref>{{cite web |access-date=30 October 2026 |title=Arshdeep Singh Becomes 1st Indian To Take 150 Wickets In T20Is |url=https://www.news18.com/amp/cricket/arshdeep-singh-becomes-1st-indian-to-take-150-wickets-in-t20is-10404817.html |work=News18}}</ref><ref>{{cite web |access-date=30 October 2026 |title=Mitchell Santner Completes 150 T20I Wickets, Joins Elite Club During 4th T20I Vs India |url=https://www.outlookindia.com/amp/story/sports/cricket/mitchell-santner-150-wicket-milestone-india-vs-new-zealand-4th-t20i-auckland-2026 |work=[[Outlook India]]}}</ref>
+* This was New Zealand's highest total in T20Is.<ref>{{cite web |access-date=30 October 2026 |title=Phillips' century, Duffy's four-for topple India |url=https://www.cricinfo.com/series/india-in-new-zealand-2026-27-1539421/new-zealand-vs-india-4th-t20i-1539435/match-report |work=[[Cricinfo]]}}</ref>
+}}
+
+===5th T20I===
+{{Single-innings cricket match
+| date = 1 November 2026
+| time = 20:00
+| night = y
+| team1 = {{cr-rt|IND}}
+| team2 = {{cr|NZ}}
+| score1 = 191/8 (20 overs)
+| runs1 = [[Ishan Kishan]] 61 (32)
+| wickets1 = [[Adam Milne]] 4/19 (4 overs)
+| score2 = 195/3 (18 overs)
+| runs2 = [[Tim Seifert]] 93 (50)
+| wickets2 = [[Nitish Kumar Reddy]] 1/19 (2 overs)
+| result = New Zealand won by 7 wickets
+| report = [https://www.cricinfo.com/ci/engine/match/1539436.html Scorecard]
+| venue = [[Seddon Park]], [[Hamilton, New Zealand|Hamilton]]
+| umpires = [[Phillip Gillespie]] (Aus) and [[Shaun Haig]] (NZ)
+| motm = [[Adam Milne]] (NZ)
+| toss = New Zealand won the toss and elected to field.
+| notes = [[Varun Chakaravarthy]] (Ind) played in his 50th T20I match.
+* [[Ishan Kishan]] (Ind) scored his 2,000th run in T20Is.<ref>{{cite web |access-date=1 November 2026 |title=Kishan completes 2,000 T20I runs, breaks Suryakumar's record for most runs in calendar year by an Indian |url=https://www.aninews.in/news/sports/cricket/kishan-completes-2000-t20i-runs-breaks-suryakumars-record-for-most-runs-in-calendar-year-by-an-indian20261101144619 |work=[[Asian News International|ANI]]}}</ref>
+* [[Glenn Phillips (cricketer)|Glenn Phillips]] (NZ) broke the record for most runs (341) in a five-match bilateral T20I series.<ref>{{cite web |date=3 November 2026 |access-date=6 November 2026 |title=341 runs and a statement: Glenn Phillips is ready for a bigger New Zealand role |url=https://www.hindustantimes.com/cricket/341-runs-and-a-statement-glenn-phillips-is-ready-for-a-bigger-new-zealand-role-101793640557822-amp.html |work=[[Hindustan Times]]}}</ref>
+}}
+
+==ODI series==
+===1st ODI===
+{{Single-innings cricket match
+| date = 4 November 2026
+| time = 15:00
+| daynight = y
+| team1 = {{cr-rt|NZ}}
+| team2 = {{cr|IND}}
+| score1 = 185 (40.2 overs)
+| runs1 = [[Tim Seifert]] 38 (43)
+| wickets1 = [[Arshdeep Singh]] 4/70 (10 overs)
+| score2 = 143/5 (22.4 overs)
+| runs2 = [[Virat Kohli]] 74 (51)
+| wickets2 = [[Jacob Duffy]] 3/49 (7 overs)
+| result = India won by 5 wickets ([[Duckworth-Lewis-Stern method|DLS method]])
+| report = [https://www.cricinfo.com/ci/engine/match/1539437.html Scorecard]
+| venue = [[Eden Park]], [[Auckland]]
+| umpires = [[Phillip Gillespie]] (Aus) and [[Paul Reiffel]] (Aus)
+| motm = [[Anshul Kamboj]] (Ind)
+| toss = India won the toss and elected to field.
+| rain = India were set a revised target of 143 from 32 overs due to rain.<ref>{{cite web |access-date=4 November 2026 |title=Kohli and quicks power India to 1-0 lead in Auckland |url=https://www.cricinfo.com/series/india-in-new-zealand-2026-27-1539421/new-zealand-vs-india-1st-odi-1539437/match-report |work=[[Cricinfo]]}}</ref>
+}}
+
+===2nd ODI===
+{{Single-innings cricket match
+| date = 7 November 2026
+| time = 15:00
+| daynight = y
+| team1 = {{cr-rt|NZ}}
+| team2 = {{cr|IND}}
+| score1 = 134 (41 overs)
+| runs1 = [[Daryl Mitchell (New Zealand cricketer)|Daryl Mitchell]] 55 (104)
+| wickets1 = [[Gurnoor Brar]] 4/30 (10 overs)
+| score2 = 113/7 (26 overs)
+| runs2 = [[Shreyas Iyer]] 30 (46)
+| wickets2 = [[Kyle Jamieson]] 3/35 (10 overs)
+| result = India won by 4 runs ([[Duckworth–Lewis–Stern method|DLS method]])
+| report = [https://www.cricinfo.com/ci/engine/match/1539438.html Scorecard]
+| venue = [[Wellington Regional Stadium]], [[Wellington]]
+| umpires = [[Chris Brown (umpire)|Chris Brown]] (NZ) and [[Kumar Dharmasena]] (SL)
+| motm = [[Gurnoor Brar]] (Ind)
+| toss = India won the toss and elected to field.
+| rain = No further play was possible due to rain.
+* India were 4 runs ahead of the DLS par score of 109 runs from 26 overs.<ref>{{cite web |date=7 November 2026 |access-date=7 November 2026 |title=India go 2-0 up after narrow DLS win in low-scoring suspenser |url=https://www.cricinfo.com/series/india-in-new-zealand-2026-27-1539421/new-zealand-vs-india-2nd-odi-1539438/match-report |work=Cricinfo}}</ref>
+| notes = [[Matthew Fisher (New Zealand cricketer)|Matthew Fisher]] (NZ) replaced [[Blair Tickner]] as [[Substitute (cricket)#Concussion substitute|a concussion substitute]] during the second innings of the match.<ref>{{cite web |title=NZ vs IND, 2nd ODI: Matt Fisher replaces Blair Tickner as concussion substitute in Wellington |url=https://sportstar.thehindu.com/cricket/new-zealand-vs-india-concussion-substitute-matt-fisher-for-blair-tickner-ind-vs-nz-2nd-odi-latest/article71677491.ece/amp |work=[[Sportstar]] |date=7 November 2026 |access-date=8 November 2026}}</ref>
+}}
+
+===3rd ODI===
+{{Single-innings cricket match
+| date = 10 November 2026
+| time = 15:00
+| daynight = y
+| team1 = {{cr-rt|NZ}}
+| team2 = {{cr|IND}}
+| score1 = 
+| runs1 = 
+| wickets1 = 
+| score2 = 
+| runs2 = 
+| wickets2 = 
+| result = No result
+| report = [https://www.cricinfo.com/ci/engine/match/1539439.html Scorecard]
+| venue = [[Seddon Park]], [[Hamilton, New Zealand|Hamilton]]
+| umpires = [[Chris Brown (umpire)|Chris Brown]] (NZ) and [[Paul Reiffel]] (Aus)
+| motm = 
+| toss = India won the toss and elected to field.
+| rain = No play was possible due to rain.<ref>{{cite web |date=10 November 2026 |title=India hold on to series lead after washout as New Zealand's winning streak ends |url=https://www.cricinfo.com/series/india-in-new-zealand-2026-27-1539421/new-zealand-vs-india-3rd-odi-1539439/match-report |work=Cricinfo}}</ref>
+* [[Paul Reiffel]] (Aus) stood as the on-field umpire in his 100th ODI.<ref>{{cite web |access-date=11 November 2026 |title=ICC CONGRATULATES REIFFEL FOR OFFICIATING IN 100 ODIS |url=https://www.icc-cricket.com/media-releases/icc-congratulates-reiffel-for-officiating-in-100-odis |work=International Cricket Council}}</ref>
+| notes = 
+}}
+
+===4th ODI===
+{{Single-innings cricket match
+| date = 13 November 2026
+| time = 15:00
+| daynight = y
+| team1 = {{cr-rt|NZ}}
+| team2 = {{cr|IND}}
+| score1 = 333 (50 overs)
+| runs1 = [[Will Young (cricketer)|Will Young]] 125 (108)
+| wickets1 = [[Axar Patel]] 2/39 (10 overs)
+| score2 = 89 (26.4 overs)
+| runs2 = [[Ishan Kishan]] 27 (53)
+| wickets2 = [[Matt Henry (cricketer)|Matt Henry]] 6/27 (9.4 overs)
+| result = New Zealand won by 244 runs
+| report = [https://www.cricinfo.com/ci/engine/match/1539440.html Scorecard]
+| venue = [[Bay Oval]], [[Mount Maunganui]]
+| umpires = [[Chris Brown (umpire)|Chris Brown]] (NZ) and [[Kumar Dharmasena]] (SL)
+| motm = [[Matt Henry (cricketer)|Matt Henry]] (NZ)
+| toss = India won the toss and elected to field.
+| rain = 
+| notes = [[Shreyas Iyer]] captained India for the [[List of India national cricket captains#ODI|first time in ODIs]].<ref>{{cite web |access-date=13 November 2026 |title=NZ vs IND 4th ODI: New Zealand look to avoid series defeat, as Iyer set for ODI captaincy debut|url=https://www.aninews.in/news/sports/cricket/nz-vs-ind-4th-odi-new-zealand-look-to-avoid-series-defeat-as-iyer-set-for-odi-captaincy-debut16020261112192202/|work=ANI}}</ref>
+}}
+
+===5th ODI===
+{{Single-innings cricket match
+| date = 15 November 2026
+| time = 15:00
+| daynight = y
+| team1 = {{cr-rt|IND}}
+| team2 = {{cr|NZ}}
+| score1 = 209 (42.1 overs)
+| runs1 = [[Axar Patel]] 46 (55)
+| wickets1 = [[Mitchell Santner]] 3/47 (10 overs)
+| score2 = 187 (48.1 overs)
+| runs2 = [[Dean Foxcroft]] 31 (42)
+| wickets2 = [[Arshdeep Singh]] 3/30 (10 overs)
+| result = India won by 22 runs
+| report = [https://www.cricinfo.com/ci/engine/match/1539441.html Scorecard]
+| venue = [[Bay Oval]], [[Mount Maunganui]]
+| umpires = [[Wayne Knights]] (NZ) and [[Paul Reiffel]] (Aus)
+| motm = [[Arshdeep Singh]] (Ind)
+| toss = New Zealand won the toss and elected to field.
+| rain = 
+| notes = [[Yash Thakur]] (Ind) made his ODI debut.<ref>{{cite web |access-date=15 November 2026 |title=Yash Thakur Becomes 267th Player To Represent India In Men's ODI |url=https://www.news18.com/cricket/yash-thakur-becomes-267th-player-to-represent-india-in-mens-odi-ws-l-10426118.html |work=[[News18]]}}</ref>
+* [[Michael Bracewell (cricketer)|Michael Bracewell]] (NZ) played his 50th ODI match.<ref>{{cite web |access-date=15 November 2026 |title=India bowled out for 209 against New Zealand in fifth ODI as Santner, Duffy take three wickets each |url=https://telanganatoday.com/india-bowled-out-for-209-against-new-zealand-in-fifth-odi-as-santner-duffy-take-three-wickets-each |work=[[The Telegraph (India)|Telegraph India]]}}</ref>
+}}
+
+==Test series==
+===1st Test===
+{{Two-innings cricket match
+| date = 19–23 November 2026
+| team1 = {{cr-rt|NZ}}
+| team2 = {{cr|IND}}
+
+| score-team1-inns1 = 368 (121 overs)
+| runs-team1-inns1 = [[Henry Nicholls (cricketer)|Henry Nicholls]] 175[[not out|*]] (335)
+| wickets-team1-inns1 = [[Jasprit Bumrah]] 4/92 (29 overs)
+
+| score-team2-inns1 = 720/9[[Declaration and forfeiture#Declaration|d]] (166 overs)
+| runs-team2-inns1 = [[KL Rahul]] 136 (290)
+| wickets-team2-inns1 = [[Glenn Phillips (cricketer)|Glenn Phillips]] 3/154 (24 overs)
+
+| score-team1-inns2 = 239/5 (120 overs)
+| runs-team1-inns2 = [[Devon Conway]] 65 (165)
+| wickets-team1-inns2 = [[Prasidh Krishna]] 2/23 (19 overs)
+
+| result = Match drawn
+| report = [https://www.cricinfo.com/ci/engine/match/1539442.html Scorecard]
+| venue = [[Basin Reserve]], [[Wellington]]
+| umpires = [[Kumar Dharmasena]] (SL) and [[Richard Illingworth]] (Eng)
+| motm = [[Henry Nicholls (cricketer)|Henry Nicholls]] (NZ)
+| toss = India won the toss and elected to field.
+| rain =
+| notes = [[Glenn Phillips (cricketer)|Glenn Phillips]] (NZ) scored his 1,000th run in Tests.<ref>{{cite web |access-date=22 November 2026 |title=First Test: Nicholls, Phillips rescue New Zealand after Bumrah's early strikes|url=https://www.uniindia.com/sports/first-test-nicholls-phillips-rescue-new-zealand-after-bumrahs-early-strikes/250889 |work=[[United News of India]]}}</ref> He also became the first player to score centuries in all three formats of international cricket against India in a calendar year.<ref>{{cite web |access-date=21 November 2026 |title=Glenn Phillips scripts history, becomes first player ever to achieve rare batting feat against India |url=https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/glenn-phillips-scripts-history-becomes-first-batter-ever-to-achieve-rare-batting-feat-against-india/articleshow/136010121.cms |work=[[The Times of India]]}}</ref>
+* [[KL Rahul]] became the first Indian opener to hit Test centuries in all [[SENA (cricket)|SENA]] nations.<ref>{{cite web |access-date=21 November 2026 |title=KL Rahul becomes first Indian opener to hit hundred in all SENA countries with NZ ton |url=https://indianexpress.com/article/sports/cricket/kl-rahul-first-indian-opener-hundreds-all-sena-countries-ind-vs-new-zealand-1st-test-10972163/ |work=[[The Indian Express]]}}</ref>
+* [[Rishabh Pant]] (Ind) became the first Asian wicket-keeper to score Test centuries in all SENA nations.<ref>{{cite web |access-date=22 November 2026 |title=Rishabh Pant becomes first Asian wicketkeeper to score century in all SENA countries |url=https://www.hindustantimes.com/cricket/rishabh-pant-becomes-first-asian-wicketkeeper-to-score-century-in-all-sena-countries-101795304607065-amp.html |work=[[Hindustan Times]]}}</ref>
+* India's score of 720 runs was the highest Test total ever scored in New Zealand and also their highest total in overseas Tests.<ref>{{cite web |access-date=22 November 2026 |title=Stats: India's highest away total comes with a historic Test first |url=https://www.cricbuzz.com/cricket-news/141013/stats-indias-highest-away-total-comes-with-a-historic-test-first |work=[[Cricbuzz]]}}</ref>
+| WTC Points = New Zealand 4, India 4
+}}
+
+===2nd Test===
+{{Two-innings cricket match
+| date = 27 November–1 December 2026
+| team1 = {{cr-rt|NZ}}
+| team2 = {{cr|IND}}
+
+| score-team1-inns1 = 
+| runs-team1-inns1 = 
+| wickets-team1-inns1 =
+
+| score-team2-inns1 = 
+| runs-team2-inns1 = 
+| wickets-team2-inns1 =
+
+| score-team1-inns2 = 
+| runs-team1-inns2 = 
+| wickets-team1-inns2 =
+
+| score-team2-inns2 = 
+| runs-team2-inns2 = 
+| wickets-team2-inns2 =
+
+| result = 
+| report = [https://www.cricinfo.com/ci/engine/match/1539443.html Scorecard]
+| venue = [[Hagley Oval]], [[Christchurch]]
+| umpires = <!--[[Paul Reiffel]] (Aus)-->
+| motm = 
+| toss = 
+| rain =
+| notes =
+| WTC Points =
+}}
+
+==India A cricket team in New Zealand in 2026–27==
+{{Infobox cricket tour
+|  series_name            = India A cricket team in New Zealand in 2026–27
+|  team1_image            = Flag of New Zealand.svg
+|  team1_name             = New Zealand A
+|  team2_image            = Flag of India.svg
+|  team2_name             = India A
+|  from_date              = 24 October 
+|  to_date                = 10 November 2026
+|  team1_captain          = [[Rhys Mariu]]
+|  team2_captain          = [[Dhruv Jurel]]
+|  no_of_FCs              = 3
+|  team1_FCs_won          = 0
+|  team2_FCs_won          = 0
+|  team1_FCs_most_runs    = [[Dean Foxcroft]] (196)
+|  team2_FCs_most_runs    = [[Devdutt Padikkal]] (326)
+|  team1_FCs_most_wickets = [[Zak Gibson]] (8)
+|  team2_FCs_most_wickets = [[Auqib Nabi]] (6)
+}}
+
+[[India A cricket team]] toured [[New Zealand]] to play against [[New Zealand A cricket team]] in October and November 2026. The tour consisted of three [[First-class cricket|First-class]] matches.<ref>{{cite web |url=https://www.cricinfo.com/story/india-a-to-play-three-red-ball-matches-in-new-zealand-before-test-series-1552525 |title=India A to play three four-dayers in New Zealand before WTC Test series |work=[[Cricinfo]] |access-date=24 October 2026}}</ref>
+===Squad===
+{| class="wikitable" style="text-align:left;white-space:nowrap;margin:auto"
+|- 
+![[New Zealand A cricket team|New Zealand A]] {{flagdeco|NZ}}<ref>{{cite web |url=https://www.nzc.nz/eleven-blackcaps-named-in-new-zealand-a-red-ball-squad/ |title=Eleven BLACKCAPS named in New Zealand A red-ball squad |work=[[New Zealand Cricket]] |access-date=24 October 2025}}</ref>
+! [[India A cricket team|India A]] {{flagdeco|IND}}<ref>{{cite web |url=https://www.cricinfo.com/story/kl-rahul-yashasvi-jaiswal-picked-for-india-a-s-red-ball-matches-in-new-zealand-1557353 |title=Rahul and Jaiswal in India A squad for red-ball matches in New Zealand |work=[[Cricinfo]] |access-date=24 October 2026}}</ref>
+|- style="vertical-align:top"
+|
+* [[Rhys Mariu]] ([[Captain (cricket)|c]])
+* [[Adithya Ashok]]
+* [[Matt Boyle]]
+* [[Max Chu]]
+* [[Kristian Clarke]]
+* [[Matthew Fisher (New Zealand cricketer)|Matthew Fisher]]
+* [[Dean Foxcroft]]
+* [[Zak Gibson]]
+* [[Mitch Hay]] ([[Wicket-keeper|wk]])
+* [[Curtis Heaphy]]
+* [[Simon Keene]]
+* [[Nick Kelly (cricketer)|Nick Kelly]]
+* [[Jayden Lennox]]
+* [[Ben Lister]]
+* [[Jarrod McKay]]
+* [[Henry Nicholls (cricketer)|Henry Nicholls]]
+* [[Cameron Paul]]
+* [[Tim Robinson (New Zealand cricketer)|Tim Robinson]]
+* [[Fraser Sheat]]
+|
+* [[Dhruv Jurel]] ([[Captain (cricket)|c]], [[Wicket-keeper|wk]])
+* [[Jasprit Bumrah]]
+* [[Mukesh Choudhary]]
+* [[Akash Deep]]
+* [[Ravindra Jadeja]]
+* [[Yashasvi Jaiswal]]
+* [[Anshul Kamboj]]
+* [[Prasidh Krishna]]
+* [[Mukesh Kumar (cricketer)|Mukesh Kumar]]
+* [[Kumar Kushagra]] ([[Wicket-keeper|wk]])
+* [[Devdutt Padikkal]]
+* Shikhar Mohan
+* [[Auqib Nabi]]
+* <s>[[Rishabh Pant]] ([[Wicket-keeper|wk]])</s>
+* [[KL Rahul]]
+* [[Yash Rathod]]
+* [[Nitish Kumar Reddy]]
+* [[Mohammed Siraj]]
+* Ravichandran Smaran
+* [[Sai Sudharsan]]
+* [[Manav Suthar]]
+* [[Washington Sundar]]
+* [[Tilak Varma]]
+|}
+On 12 October 2026, [[Rishabh Pant]] was ruled out for the first two matches and was later replaced by [[Kumar Kushagra]].<ref>{{cite web |url=https://www.cricinfo.com/story/nz-a-vs-ind-a-kumar-kushagra-replaces-rishabh-pant-for-first-two-four-dayers-against-new-zealand-a-1558184 |title=Rishabh Pant ruled out of first two four-dayers against New Zealand A |work=[[Cricinfo]] |access-date=24 October 2026}}</ref> On 23 October 2026, Shikhar Mohan was added to the India A squad for the last two matches in the place of [[KL Rahul]].<ref>{{cite web |url=https://www.cricinfo.com/story/jharkhand-batter-shikhar-mohan-in-india-a-squad-for-last-two-four-dayers-against-new-zealand-a-1559675 |title=Shikhar Mohan in India A squad for last two four-dayers against New Zealand A |work=[[Cricinfo]] |access-date=24 October 2026}}</ref> [[Mohammed Siraj]] was added into the squad for the second match while [[Prasidh Krishna]] and [[Nitish Kumar Reddy]] were added to the squad for the third match.<ref name="BCCI" /> On 5 November, Rishabh Pant was ruled out of the entire series and later [[Jasprit Bumrah]] and [[Ravindra Jadeja]] were added to the squad for the third match.<ref>{{cite web |access-date=7 November 2026 |date=5 November 2026 |title=Pant set to miss third India A fixture; Bumrah, Jadeja join squad |url=https://www.cricinfo.com/story/rishabh-pant-set-to-miss-third-india-a-fixture-jasprit-bumrah-ravindra-jadeja-join-squad-1561559?platform=amp |work=Cricinfo}}</ref> [[Tilak Varma]] was also added to the squad for the third match.<ref>{{cite web |date=1 November 2026 |title=Tilak Varma To Be Added To India A Squad For 3rd Unofficial Test vs NZ A - Report |url=https://crex.com/cricket-news/tilak-varma-to-be-added-to-india-a-squad-for-3rd-unofficial-test-vs-nz-a-report-6ae6e460525603a2aa219d58 |work=CREX}}</ref>
+
+===First-class series===
+====1st unofficial Test====
+{{Two-innings cricket match
+| date = 24–27 October 2026
+| team1 = [[India A cricket team|India A]] {{flagdeco|IND}}
+| team2 = {{flagdeco|NZ}} [[New Zealand A cricket team|New Zealand A]]
+
+| score-team1-inns1 = 113 (39.3 overs)
+| runs-team1-inns1 = [[Yash Rathod]] 44[[not out|*]] (49)
+| wickets-team1-inns1 = [[Simon Keene]] 5/24 (11.3 overs)
+
+| score-team2-inns1 = 317 (89.3 overs)
+| runs-team2-inns1 = [[Rhys Mariu]] 76 (137)
+| wickets-team2-inns1 = [[Anshul Kamboj]] 3/52 (20 overs)
+
+| score-team1-inns2 = 516 (123.1 overs)
+| runs-team1-inns2 = [[Devdutt Padikkal]] 199 (248)
+| wickets-team1-inns2 = [[Zak Gibson]] 3/80 (20.1 overs)
+
+| score-team2-inns2 = 187/9 (65 overs)
+| runs-team2-inns2 = [[Curtis Heaphy]] 90[[not out|*]] (187)
+| wickets-team2-inns2 = [[Auqib Nabi]] 3/28 (10 overs)
+
+| result = Match drawn
+| report = [https://www.cricinfo.com/ci/engine/match/1552529.html Scorecard]
+| venue = [[Bert Sutcliffe Oval]], [[Lincoln, New Zealand|Lincoln]]
+| umpires = Kannan Jagannathan (NZ) and [[Brad Wilson (cricketer)|Brad Wilson]] (NZ)
+| toss = New Zealand A won the toss and elected to field.
+}}
+
+====2nd unofficial Test====
+{{Two-innings cricket match
+| date = 31 October – 3 November 2026
+| team1 = [[India A cricket team|India A]] {{flagdeco|IND}}
+| team2 = {{flagdeco|NZ}} [[New Zealand A cricket team|New Zealand A]]
+
+| score-team1-inns1 = 346 (102.4 overs)
+| runs-team1-inns1 = [[Dhruv Jurel]] 105 (171)
+| wickets-team1-inns1 = [[Fraser Sheat]] 4/63 (24 overs)
+
+| score-team2-inns1 = 424 (132.5 overs)
+| runs-team2-inns1 = [[Matt Boyle]] 110 (152)
+| wickets-team2-inns1 = [[Mukesh Kumar (cricketer)|Mukesh Kumar]] 5/87 (29 overs)
+
+| score-team1-inns2 = 282/2 (52.4 overs)
+| runs-team1-inns2 = [[Yashasvi Jaiswal]] 155[[not out|*]] (162)
+| wickets-team1-inns2 = [[Brett Randell]] 1/62 (14 overs)
+
+| result = Match drawn
+| report = [https://www.cricinfo.com/ci/engine/match/1552530.html Scorecard]
+| venue = [[Hagley Oval]], [[Christchurch]]
+| umpires = Cory Black (NZ) and [[Craig Pryor]] (NZ)
+| toss = New Zealand A won the toss and elected to field.
+}}
+
+====3rd unofficial Test====
+{{Two-innings cricket match
+| date = 7–10 November 2026
+| team1 = {{flagdeco|IND}} [[India A cricket team|India A]]
+| team2 = [[New Zealand A cricket team|New Zealand A]] {{flagdeco|NZ}}
+
+| score-team1-inns1 = 464/5[[Declaration and forfeiture#Declaration|d]] (146 overs)
+| runs-team1-inns1 = [[Yashasvi Jaiswal]] 102 (138)
+| wickets-team1-inns1 = [[Zak Gibson]] 2/73  (23.1 overs)
+
+| score-team2-inns1 = 36/2 (14 overs)
+| runs-team2-inns1 = [[Curtis Heaphy]] 19 (35)
+| wickets-team2-inns1 = [[Prasidh Krishna]] 2/12 (5 overs)
+
+| result = Match drawn
+| report = [https://www.cricinfo.com/ci/engine/match/1552531.html Scorecard]
+| venue = [[Bert Sutcliffe Oval]], [[Lincoln, New Zealand|Lincoln]]
+| umpires = [[Kim Cotton]] (NZ) and [[Shaun Haig]] (NZ)
+| motm = 
+| toss = New Zealand A won the toss and elected to field.
+| rain = No play was possible on Day 3 and Day 4 due to rain.
+| notes = 
+}}
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{Reflist}}
+
+==External links==
+{{Commons cat}}
+* [https://www.cricinfo.com/series/_/id/24469/24469 Series home] at [[Cricinfo]]
+
+{{International cricket tours of New Zealand}}
+{{International cricket in 2026–27}}
+
+[[Category:2026 in New Zealand cricket]]
+[[Category:2026 in Indian cricket]]
+[[Category:International cricket competitions in 2026–27]]
+[[Category:Indian cricket tours of New Zealand]]
