@@ -1,0 +1,3389 @@
+{
+ "dataThrough": "2026-11-02",
+ "series": [
+  {
+   "key": "bgt",
+   "title": "Border-Gavaskar Trophy",
+   "kind": "national",
+   "priority": 1,
+   "gender": "male",
+   "comp": "test_m",
+   "start": "2027-01-21",
+   "end": "2027-03-03",
+   "matches": 5,
+   "confirmed": 3,
+   "played": 0,
+   "next": {
+    "date": "2027-01-21",
+    "team1": "India",
+    "team2": "Australia",
+    "match": "1st Test",
+    "venue": "VCA Stadium, Nagpur",
+    "slug": "2027-01-21-india-v-australia-1st-test",
+    "hasPack": true,
+    "competition": "test_m"
+   },
+   "teams": [
+    "India",
+    "Australia"
+   ],
+   "captains": [
+    {
+     "team": "India",
+     "player": "Shubman Gill",
+     "format": "Test"
+    },
+    {
+     "team": "Australia",
+     "player": "Pat Cummins",
+     "format": "Test"
+    }
+   ],
+   "star": "bgt-test-mu-ravindra-jadeja-steven-smith",
+   "starGraphic": {
+    "id": "bgt-test-mu-ravindra-jadeja-steven-smith",
+    "template": "star",
+    "title": "Ravindra Jadeja v Steven Smith",
+    "bowler": "Ravindra Jadeja",
+    "batter": "Steven Smith",
+    "teams": [
+     "India",
+     "Australia"
+    ],
+    "flag": false,
+    "lines": {
+     "Tests": {
+      "balls": 806,
+      "runs": 322,
+      "outs": 8,
+      "sr": 39.95,
+      "dots": 76.6,
+      "since": 2013,
+      "comps": [
+       "Test"
+      ],
+      "matches": 14
+     }
+    },
+    "fact": {
+     "text": "Ravindra Jadeja has dismissed Steven Smith 8 times in Tests (data since 2001), in 806 balls.",
+     "sample": "806 balls, 14 matches",
+     "coverage": "unchecked",
+     "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
+     "to_verify": false
+    },
+    "cov": "unchecked",
+    "covNote": "official match list checked only Oct 2025 to Aug 2026",
+    "footer": {
+     "sample": "806 balls, 14 matches",
+     "coverage": "not checked"
+    }
+   },
+   "facts": [
+    {
+     "text": "Ravindra Jadeja has dismissed Pat Cummins 9 times in Tests (data since 2001), in 197 balls.",
+     "sample": "197 balls",
+     "coverage": "unchecked",
+     "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
+     "to_verify": true
+    },
+    {
+     "text": "Mitchell Starc has bowled 1041 balls in a row without conceding a six in Tests (data since 2001).",
+     "sample": "20980 balls bowled",
+     "coverage": "unchecked",
+     "coverage_note": "no official match list checked for this team",
+     "to_verify": true
+    },
+    {
+     "text": "Marnus Labuschagne needs 8 runs for 5,000 Test runs.",
+     "sample": "4,992 now: official total to 2026-10-01 (https://en.wikipedia.org/wiki/Marnus_Labuschagne) + 3 later matches in the data",
+     "coverage": "unchecked",
+     "coverage_note": "no official match list checked for this team",
+     "to_verify": true
+    }
+   ],
+   "legs": [
+    {
+     "comp": "test_m",
+     "label": "Tests",
+     "format": "Test",
+     "nextDate": "2027-01-21",
+     "team1": "India",
+     "team2": "Australia",
+     "matchups": [
+      {
+       "id": "bgt-test-mu-ravindra-jadeja-steven-smith",
+       "template": "star",
+       "title": "Ravindra Jadeja v Steven Smith",
+       "bowler": "Ravindra Jadeja",
+       "batter": "Steven Smith",
+       "teams": [
+        "India",
+        "Australia"
+       ],
+       "flag": false,
+       "lines": {
+        "Tests": {
+         "balls": 806,
+         "runs": 322,
+         "outs": 8,
+         "sr": 39.95,
+         "dots": 76.6,
+         "since": 2013,
+         "comps": [
+          "Test"
+         ],
+         "matches": 14
+        }
+       },
+       "fact": {
+        "text": "Ravindra Jadeja has dismissed Steven Smith 8 times in Tests (data since 2001), in 806 balls.",
+        "sample": "806 balls, 14 matches",
+        "coverage": "unchecked",
+        "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "official match list checked only Oct 2025 to Aug 2026",
+       "footer": {
+        "sample": "806 balls, 14 matches",
+        "coverage": "not checked"
+       }
+      },
+      {
+       "id": "bgt-test-mu-nathan-lyon-ravindra-jadeja",
+       "template": "star",
+       "title": "Nathan Lyon v Ravindra Jadeja",
+       "bowler": "Nathan Lyon",
+       "batter": "Ravindra Jadeja",
+       "teams": [
+        "Australia",
+        "India"
+       ],
+       "flag": false,
+       "lines": {
+        "Tests": {
+         "balls": 431,
+         "runs": 214,
+         "outs": 7,
+         "sr": 49.65,
+         "dots": 74.7,
+         "since": 2013,
+         "comps": [
+          "Test"
+         ],
+         "matches": 17
+        }
+       },
+       "fact": {
+        "text": "Nathan Lyon has dismissed Ravindra Jadeja 7 times in Tests (data since 2001), in 431 balls.",
+        "sample": "431 balls, 17 matches",
+        "coverage": "unchecked",
+        "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "official match list checked only Oct 2025 to Aug 2026",
+       "footer": {
+        "sample": "431 balls, 17 matches",
+        "coverage": "not checked"
+       }
+      },
+      {
+       "id": "bgt-test-mu-nathan-lyon-rishabh-pant",
+       "template": "star",
+       "title": "Nathan Lyon v Rishabh Pant",
+       "bowler": "Nathan Lyon",
+       "batter": "Rishabh Pant",
+       "teams": [
+        "Australia",
+        "India"
+       ],
+       "flag": false,
+       "lines": {
+        "Tests": {
+         "balls": 404,
+         "runs": 258,
+         "outs": 6,
+         "sr": 63.86,
+         "dots": 66.6,
+         "since": 2018,
+         "comps": [
+          "Test"
+         ],
+         "matches": 10
+        }
+       },
+       "fact": {
+        "text": "Nathan Lyon has dismissed Rishabh Pant 6 times in Tests (data since 2001), in 404 balls.",
+        "sample": "404 balls, 10 matches",
+        "coverage": "unchecked",
+        "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "official match list checked only Oct 2025 to Aug 2026",
+       "footer": {
+        "sample": "404 balls, 10 matches",
+        "coverage": "not checked"
+       }
+      },
+      {
+       "id": "bgt-test-mu-mohammed-siraj-marnus-labuschagne",
+       "template": "star",
+       "title": "Mohammed Siraj v Marnus Labuschagne",
+       "bowler": "Mohammed Siraj",
+       "batter": "Marnus Labuschagne",
+       "teams": [
+        "India",
+        "Australia"
+       ],
+       "flag": false,
+       "lines": {
+        "Tests": {
+         "balls": 388,
+         "runs": 189,
+         "outs": 4,
+         "sr": 48.71,
+         "dots": 77.6,
+         "since": 2020,
+         "comps": [
+          "Test"
+         ],
+         "matches": 11
+        }
+       },
+       "fact": {
+        "text": "Mohammed Siraj has dismissed Marnus Labuschagne 4 times in Tests (data since 2001), in 388 balls.",
+        "sample": "388 balls, 11 matches",
+        "coverage": "unchecked",
+        "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "official match list checked only Oct 2025 to Aug 2026",
+       "footer": {
+        "sample": "388 balls, 11 matches",
+        "coverage": "not checked"
+       }
+      },
+      {
+       "id": "bgt-test-mu-mitchell-starc-kl-rahul",
+       "template": "star",
+       "title": "Mitchell Starc v KL Rahul",
+       "bowler": "Mitchell Starc",
+       "batter": "KL Rahul",
+       "teams": [
+        "Australia",
+        "India"
+       ],
+       "flag": false,
+       "lines": {
+        "Tests": {
+         "balls": 348,
+         "runs": 194,
+         "outs": 6,
+         "sr": 55.75,
+         "dots": 74.7,
+         "since": 2015,
+         "comps": [
+          "Test"
+         ],
+         "matches": 11
+        }
+       },
+       "fact": {
+        "text": "Mitchell Starc has dismissed KL Rahul 6 times in Tests (data since 2001), in 348 balls.",
+        "sample": "348 balls, 11 matches",
+        "coverage": "unchecked",
+        "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "official match list checked only Oct 2025 to Aug 2026",
+       "footer": {
+        "sample": "348 balls, 11 matches",
+        "coverage": "not checked"
+       }
+      },
+      {
+       "id": "bgt-test-mu-pat-cummins-kl-rahul",
+       "template": "star",
+       "title": "Pat Cummins v KL Rahul",
+       "bowler": "Pat Cummins",
+       "batter": "KL Rahul",
+       "teams": [
+        "Australia",
+        "India"
+       ],
+       "flag": false,
+       "lines": {
+        "Tests": {
+         "balls": 340,
+         "runs": 165,
+         "outs": 5,
+         "sr": 48.53,
+         "dots": 79.7,
+         "since": 2017,
+         "comps": [
+          "Test"
+         ],
+         "matches": 10
+        }
+       },
+       "fact": {
+        "text": "Pat Cummins has dismissed KL Rahul 5 times in Tests (data since 2001), in 340 balls.",
+        "sample": "340 balls, 10 matches",
+        "coverage": "unchecked",
+        "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "official match list checked only Oct 2025 to Aug 2026",
+       "footer": {
+        "sample": "340 balls, 10 matches",
+        "coverage": "not checked"
+       }
+      }
+     ],
+     "forms": [
+      {
+       "id": "bgt-bgt-test-form-mitchell-starc",
+       "template": "spells",
+       "title": "Mitchell Starc: last 5 Test spells",
+       "items": [
+        {
+         "date": "2026-10-09",
+         "comp": "Test",
+         "opp": "South Africa",
+         "wkts": 2,
+         "runs": 63,
+         "overs": "17"
+        },
+        {
+         "date": "2026-10-09",
+         "comp": "Test",
+         "opp": "South Africa",
+         "wkts": 1,
+         "runs": 33,
+         "overs": "16"
+        },
+        {
+         "date": "2026-10-18",
+         "comp": "Test",
+         "opp": "South Africa",
+         "wkts": 3,
+         "runs": 89,
+         "overs": "24.1"
+        },
+        {
+         "date": "2026-10-27",
+         "comp": "Test",
+         "opp": "South Africa",
+         "wkts": 6,
+         "runs": 72,
+         "overs": "16.3"
+        },
+        {
+         "date": "2026-10-27",
+         "comp": "Test",
+         "opp": "South Africa",
+         "wkts": 3,
+         "runs": 65,
+         "overs": "24"
+        }
+       ],
+       "totals": {
+        "wkts": 15,
+        "runs": 322,
+        "econ": 3.3
+       },
+       "team": "Australia",
+       "flag": false,
+       "captain": false,
+       "player": "Mitchell Starc",
+       "color": null,
+       "cov": "unchecked",
+       "covNote": "no official match list checked for this team",
+       "footer": {
+        "sample": "5 spells, 2026-10-09 to 2026-10-27",
+        "coverage": "not checked"
+       }
+      },
+      {
+       "id": "bgt-bgt-test-form-nathan-lyon",
+       "template": "spells",
+       "title": "Nathan Lyon: last 5 Test spells",
+       "items": [
+        {
+         "date": "2026-08-22",
+         "comp": "Test",
+         "opp": "Bangladesh",
+         "wkts": 3,
+         "runs": 25,
+         "overs": "11.3"
+        },
+        {
+         "date": "2026-10-09",
+         "comp": "Test",
+         "opp": "South Africa",
+         "wkts": 2,
+         "runs": 58,
+         "overs": "22"
+        },
+        {
+         "date": "2026-10-09",
+         "comp": "Test",
+         "opp": "South Africa",
+         "wkts": 0,
+         "runs": 32,
+         "overs": "20"
+        },
+        {
+         "date": "2026-10-27",
+         "comp": "Test",
+         "opp": "South Africa",
+         "wkts": 2,
+         "runs": 71,
+         "overs": "23"
+        },
+        {
+         "date": "2026-10-27",
+         "comp": "Test",
+         "opp": "South Africa",
+         "wkts": 2,
+         "runs": 101,
+         "overs": "44"
+        }
+       ],
+       "totals": {
+        "wkts": 9,
+        "runs": 287,
+        "econ": 2.38
+       },
+       "team": "Australia",
+       "flag": false,
+       "captain": false,
+       "player": "Nathan Lyon",
+       "color": null,
+       "cov": "unchecked",
+       "covNote": "no official match list checked for this team",
+       "footer": {
+        "sample": "5 spells, 2026-08-22 to 2026-10-27",
+        "coverage": "not checked"
+       }
+      },
+      {
+       "id": "bgt-bgt-test-form-pat-cummins",
+       "template": "spells",
+       "title": "Pat Cummins: last 5 Test spells",
+       "items": [
+        {
+         "date": "2026-10-09",
+         "comp": "Test",
+         "opp": "South Africa",
+         "wkts": 3,
+         "runs": 54,
+         "overs": "15"
+        },
+        {
+         "date": "2026-10-09",
+         "comp": "Test",
+         "opp": "South Africa",
+         "wkts": 1,
+         "runs": 34,
+         "overs": "14"
+        },
+        {
+         "date": "2026-10-18",
+         "comp": "Test",
+         "opp": "South Africa",
+         "wkts": 0,
+         "runs": 96,
+         "overs": "26"
+        },
+        {
+         "date": "2026-10-27",
+         "comp": "Test",
+         "opp": "South Africa",
+         "wkts": 0,
+         "runs": 73,
+         "overs": "18"
+        },
+        {
+         "date": "2026-10-27",
+         "comp": "Test",
+         "opp": "South Africa",
+         "wkts": 2,
+         "runs": 71,
+         "overs": "24.4"
+        }
+       ],
+       "totals": {
+        "wkts": 6,
+        "runs": 328,
+        "econ": 3.36
+       },
+       "team": "Australia",
+       "flag": false,
+       "captain": true,
+       "player": "Pat Cummins",
+       "color": null,
+       "cov": "unchecked",
+       "covNote": "no official match list checked for this team",
+       "footer": {
+        "sample": "5 spells, 2026-10-09 to 2026-10-27",
+        "coverage": "not checked"
+       }
+      }
+     ],
+     "opener": {
+      "id": "bgt-test-opener",
+      "template": "opener",
+      "title": "India v Australia, 1st Test",
+      "teams": [
+       "India",
+       "Australia"
+      ],
+      "date": "2027-01-21",
+      "venue": "VCA Stadium, Nagpur",
+      "format": "Test",
+      "h2h": {
+       "matches": 48,
+       "wins": {
+        "India": 19,
+        "Australia": 16
+       },
+       "other": 13,
+       "since": "2003-12-04"
+      },
+      "last": {
+       "date": "2025-01-03",
+       "match_id": 1426559,
+       "venue": "SCG, Sydney",
+       "result": "Australia won by 6 wickets",
+       "supplement": false
+      },
+      "v": {
+       "matched": true,
+       "names": [
+        "Vidarbha Cricket Association Stadium, Jamtha, Nagpur"
+       ],
+       "matches": 7,
+       "first": "2008-11-06",
+       "teams": {
+        "India": {
+         "played": 7,
+         "won": 5
+        },
+        "Australia": {
+         "played": 2,
+         "won": 0
+        }
+       },
+       "highest": {
+        "runs": 610,
+        "wkts": 6,
+        "team": "India",
+        "date": "2017-11-24"
+       },
+       "avg_first_innings": 302.7,
+       "n_first_innings": 7,
+       "bat_first": {
+        "won": 3,
+        "lost": 3,
+        "drawn": 1
+       },
+       "fourth_innings": {
+        "n": 2,
+        "won_by_side_batting_4th": 0,
+        "highest_chase": null
+       },
+       "wickets_by_type": [
+        {
+         "innings": 1,
+         "pace": 13,
+         "spin": 27,
+         "unknown": 26
+        },
+        {
+         "innings": 2,
+         "pace": 7,
+         "spin": 9,
+         "unknown": 44
+        },
+        {
+         "innings": 3,
+         "pace": 11,
+         "spin": 23,
+         "unknown": 29
+        },
+        {
+         "innings": 4,
+         "pace": 2,
+         "spin": 7,
+         "unknown": 10
+        }
+       ]
+      },
+      "slug": "2027-01-21-india-v-australia-1st-test",
+      "cov": "unchecked",
+      "covNote": "official match list checked only Oct 2025 to Aug 2026",
+      "footer": {
+       "sample": "48 meetings, 7 matches at the ground",
+       "coverage": "not checked",
+       "note": "India have played 1 since the data ends: results included, ground numbers may be out of date."
+      }
+     },
+     "milestones": {
+      "id": "bgt-test-milestones",
+      "template": "milestones",
+      "title": "India v Australia",
+      "fixture": "Border-Gavaskar Trophy, Tests",
+      "items": [
+       {
+        "team": "Australia",
+        "player": "Marnus Labuschagne",
+        "what": "5,000 Test runs",
+        "unit": "runs",
+        "now": 4992,
+        "needs": 8,
+        "basis": "official total to 2026-10-01 (https://en.wikipedia.org/wiki/Marnus_Labuschagne) + 3 later matches in the data",
+        "as_of": "2026-10-01",
+        "to_verify": true
+       }
+      ],
+      "cov": "unchecked",
+      "covNote": "official totals plus later matches in the data",
+      "toVerify": true,
+      "footer": {
+       "sample": "official career totals + later matches in the data",
+       "coverage": "official totals · to verify"
+      }
+     }
+    }
+   ],
+   "held": [
+    "Ravindra Jadeja form: 1 Test match for India since the data ends",
+    "KL Rahul form: 1 Test match for India since the data ends",
+    "Jasprit Bumrah form: 1 Test match for India since the data ends",
+    "Mohammed Siraj form: 1 Test match for India since the data ends",
+    "Rishabh Pant form: 1 Test match for India since the data ends",
+    "Shubman Gill form: 1 Test match for India since the data ends",
+    "Yashasvi Bhupendra Jaiswal form: 1 Test match for India since the data ends",
+    "Prasidh Krishna form: 1 Test match for India since the data ends"
+   ],
+   "heldMatchups": 0,
+   "flagged": []
+  },
+  {
+   "key": "slind",
+   "title": "India v Sri Lanka",
+   "kind": "national",
+   "priority": 2,
+   "gender": "male",
+   "comp": "odi_m",
+   "start": "2026-12-13",
+   "end": "2026-12-27",
+   "matches": 6,
+   "confirmed": 6,
+   "played": 0,
+   "next": {
+    "date": "2026-12-13",
+    "team1": "India",
+    "team2": "Sri Lanka",
+    "match": "1st ODI",
+    "venue": "ACA-VDCA Stadium, Visakhapatnam",
+    "slug": "2026-12-13-india-v-sri-lanka-1st-odi",
+    "hasPack": true,
+    "competition": "odi_m"
+   },
+   "teams": [
+    "India",
+    "Sri Lanka"
+   ],
+   "captains": [
+    {
+     "team": "India",
+     "player": "Shubman Gill",
+     "format": "ODI"
+    },
+    {
+     "team": "Sri Lanka",
+     "player": "Kusal Mendis",
+     "format": "ODI"
+    },
+    {
+     "team": "India",
+     "player": "Shreyas Iyer",
+     "format": "T20I"
+    },
+    {
+     "team": "Sri Lanka",
+     "player": "Kusal Mendis",
+     "format": "T20I"
+    }
+   ],
+   "star": "slind-odi-mu-mohammed-siraj-kusal-mendis",
+   "starGraphic": {
+    "id": "slind-odi-mu-mohammed-siraj-kusal-mendis",
+    "template": "star",
+    "title": "Mohammed Siraj v Kusal Mendis",
+    "bowler": "Mohammed Siraj",
+    "batter": "Kusal Mendis",
+    "teams": [
+     "India",
+     "Sri Lanka"
+    ],
+    "flag": false,
+    "lines": {
+     "ODIs": {
+      "balls": 64,
+      "runs": 23,
+      "outs": 4,
+      "sr": 35.94,
+      "dots": 76.6,
+      "since": 2023,
+      "comps": [
+       "ODI"
+      ],
+      "matches": 9
+     }
+    },
+    "fact": {
+     "text": "Mohammed Siraj has dismissed Kusal Mendis 4 times in ODIs (data since 2002), in 64 balls.",
+     "sample": "64 balls, 9 matches",
+     "coverage": "unchecked",
+     "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
+     "to_verify": false
+    },
+    "cov": "unchecked",
+    "covNote": "official match list checked only Oct 2025 to Oct 2026",
+    "footer": {
+     "sample": "64 balls, 9 matches",
+     "coverage": "not checked"
+    }
+   },
+   "facts": [
+    {
+     "text": "Dunith Wellalage needs 1 wicket for 50 ODI wickets.",
+     "sample": "49 now: official total to 2025-09-28 (https://en.wikipedia.org/wiki/Dunith_Wellalage) + 10 later matches in the data",
+     "coverage": "unchecked",
+     "coverage_note": "no official match list checked for this team",
+     "to_verify": true
+    },
+    {
+     "text": "Mohammed Siraj has dismissed Avishka Fernando 4 times in ODIs (data since 2002), in 56 balls.",
+     "sample": "56 balls",
+     "coverage": "unchecked",
+     "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
+     "to_verify": true
+    },
+    {
+     "text": "The highest individual score in India v Sri Lanka matches in ODIs (data since 2002) is 264 off 173 by Rohit Sharma (2014).",
+     "sample": "90 meetings",
+     "coverage": "unchecked",
+     "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
+     "to_verify": true
+    }
+   ],
+   "legs": [
+    {
+     "comp": "odi_m",
+     "label": "ODIs",
+     "format": "ODI",
+     "nextDate": "2026-12-13",
+     "team1": "India",
+     "team2": "Sri Lanka",
+     "matchups": [
+      {
+       "id": "slind-odi-mu-mohammed-siraj-kusal-mendis",
+       "template": "star",
+       "title": "Mohammed Siraj v Kusal Mendis",
+       "bowler": "Mohammed Siraj",
+       "batter": "Kusal Mendis",
+       "teams": [
+        "India",
+        "Sri Lanka"
+       ],
+       "flag": false,
+       "lines": {
+        "ODIs": {
+         "balls": 64,
+         "runs": 23,
+         "outs": 4,
+         "sr": 35.94,
+         "dots": 76.6,
+         "since": 2023,
+         "comps": [
+          "ODI"
+         ],
+         "matches": 9
+        }
+       },
+       "fact": {
+        "text": "Mohammed Siraj has dismissed Kusal Mendis 4 times in ODIs (data since 2002), in 64 balls.",
+        "sample": "64 balls, 9 matches",
+        "coverage": "unchecked",
+        "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "official match list checked only Oct 2025 to Oct 2026",
+       "footer": {
+        "sample": "64 balls, 9 matches",
+        "coverage": "not checked"
+       }
+      },
+      {
+       "id": "slind-odi-mu-mohammed-siraj-avishka-fernando",
+       "template": "star",
+       "title": "Mohammed Siraj v Avishka Fernando",
+       "bowler": "Mohammed Siraj",
+       "batter": "Avishka Fernando",
+       "teams": [
+        "India",
+        "Sri Lanka"
+       ],
+       "flag": false,
+       "lines": {
+        "ODIs": {
+         "balls": 56,
+         "runs": 64,
+         "outs": 4,
+         "sr": 114.29,
+         "dots": 60.7,
+         "since": 2023,
+         "comps": [
+          "ODI"
+         ],
+         "matches": 6
+        }
+       },
+       "fact": {
+        "text": "Mohammed Siraj has dismissed Avishka Fernando 4 times in ODIs (data since 2002), in 56 balls.",
+        "sample": "56 balls, 6 matches",
+        "coverage": "unchecked",
+        "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "official match list checked only Oct 2025 to Oct 2026",
+       "footer": {
+        "sample": "56 balls, 6 matches",
+        "coverage": "not checked"
+       }
+      },
+      {
+       "id": "slind-odi-mu-dunith-wellalage-shubman-gill",
+       "template": "star",
+       "title": "Dunith Wellalage v Shubman Gill",
+       "bowler": "Dunith Wellalage",
+       "batter": "Shubman Gill",
+       "teams": [
+        "Sri Lanka",
+        "India"
+       ],
+       "flag": false,
+       "lines": {
+        "ODIs": {
+         "balls": 53,
+         "runs": 45,
+         "outs": 2,
+         "sr": 84.91,
+         "dots": 56.6,
+         "since": 2023,
+         "comps": [
+          "ODI"
+         ],
+         "matches": 5
+        }
+       },
+       "fact": {
+        "text": "Dunith Wellalage has dismissed Shubman Gill 2 times in ODIs (data since 2002), in 53 balls.",
+        "sample": "53 balls, 5 matches",
+        "coverage": "unchecked",
+        "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "official match list checked only Oct 2025 to Oct 2026",
+       "footer": {
+        "sample": "53 balls, 5 matches",
+        "coverage": "not checked"
+       }
+      },
+      {
+       "id": "slind-odi-mu-axar-patel-kusal-mendis",
+       "template": "star",
+       "title": "Axar Patel v Kusal Mendis",
+       "bowler": "Axar Patel",
+       "batter": "Kusal Mendis",
+       "teams": [
+        "India",
+        "Sri Lanka"
+       ],
+       "flag": false,
+       "lines": {
+        "ODIs": {
+         "balls": 49,
+         "runs": 30,
+         "outs": 1,
+         "sr": 61.22,
+         "dots": 61.2,
+         "since": 2017,
+         "comps": [
+          "ODI"
+         ],
+         "matches": 5
+        }
+       },
+       "fact": {
+        "text": "Axar Patel has dismissed Kusal Mendis 1 time in ODIs (data since 2002), in 49 balls.",
+        "sample": "49 balls, 5 matches",
+        "coverage": "unchecked",
+        "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "official match list checked only Oct 2025 to Oct 2026",
+       "footer": {
+        "sample": "49 balls, 5 matches",
+        "coverage": "not checked"
+       }
+      },
+      {
+       "id": "slind-odi-mu-kuldeep-singh-yadav-dunith-wellalage",
+       "template": "star",
+       "title": "Kuldeep Singh Yadav v Dunith Wellalage",
+       "bowler": "Kuldeep Singh Yadav",
+       "batter": "Dunith Wellalage",
+       "teams": [
+        "India",
+        "Sri Lanka"
+       ],
+       "flag": false,
+       "lines": {
+        "ODIs": {
+         "balls": 49,
+         "runs": 38,
+         "outs": 1,
+         "sr": 77.55,
+         "dots": 55.1,
+         "since": 2023,
+         "comps": [
+          "ODI"
+         ],
+         "matches": 5
+        }
+       },
+       "fact": {
+        "text": "Kuldeep Singh Yadav has dismissed Dunith Wellalage 1 time in ODIs (data since 2002), in 49 balls.",
+        "sample": "49 balls, 5 matches",
+        "coverage": "unchecked",
+        "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "official match list checked only Oct 2025 to Oct 2026",
+       "footer": {
+        "sample": "49 balls, 5 matches",
+        "coverage": "not checked"
+       }
+      },
+      {
+       "id": "slind-odi-mu-axar-patel-avishka-fernando",
+       "template": "star",
+       "title": "Axar Patel v Avishka Fernando",
+       "bowler": "Axar Patel",
+       "batter": "Avishka Fernando",
+       "teams": [
+        "India",
+        "Sri Lanka"
+       ],
+       "flag": false,
+       "lines": {
+        "ODIs": {
+         "balls": 45,
+         "runs": 22,
+         "outs": 0,
+         "sr": 48.89,
+         "dots": 62.2,
+         "since": 2024,
+         "comps": [
+          "ODI"
+         ],
+         "matches": 2
+        }
+       },
+       "fact": {
+        "text": "Axar Patel has never dismissed Avishka Fernando in ODIs (data since 2002): 22 runs off 45 balls.",
+        "sample": "45 balls, 2 matches",
+        "coverage": "unchecked",
+        "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "official match list checked only Oct 2025 to Oct 2026",
+       "footer": {
+        "sample": "45 balls, 2 matches",
+        "coverage": "not checked"
+       }
+      }
+     ],
+     "forms": [
+      {
+       "id": "slind-slind-odi-form-kusal-mendis",
+       "template": "form",
+       "title": "Kusal Mendis: last 5 ODI innings",
+       "items": [
+        {
+         "date": "2026-09-27",
+         "comp": "ODI",
+         "opp": "England",
+         "runs": 35,
+         "balls": 26,
+         "out": true
+        },
+        {
+         "date": "2026-10-18",
+         "comp": "ODI",
+         "opp": "Pakistan",
+         "runs": 18,
+         "balls": 34,
+         "out": true
+        },
+        {
+         "date": "2026-10-27",
+         "comp": "ODI",
+         "opp": "Pakistan",
+         "runs": 8,
+         "balls": 6,
+         "out": true
+        },
+        {
+         "date": "2026-10-29",
+         "comp": "ODI",
+         "opp": "England",
+         "runs": 89,
+         "balls": 71,
+         "out": true
+        },
+        {
+         "date": "2026-10-31",
+         "comp": "ODI",
+         "opp": "Pakistan",
+         "runs": 8,
+         "balls": 12,
+         "out": true
+        }
+       ],
+       "totals": {
+        "runs": 158,
+        "balls": 149,
+        "sr": 106.04
+       },
+       "team": "Sri Lanka",
+       "flag": false,
+       "captain": true,
+       "player": "Kusal Mendis",
+       "color": null,
+       "cov": "unchecked",
+       "covNote": "no official match list checked for this team",
+       "footer": {
+        "sample": "5 innings, 2026-09-27 to 2026-10-31",
+        "coverage": "not checked"
+       }
+      },
+      {
+       "id": "slind-slind-odi-form-janith-liyanage",
+       "template": "form",
+       "title": "Janith Liyanage: last 5 ODI innings",
+       "items": [
+        {
+         "date": "2026-09-27",
+         "comp": "ODI",
+         "opp": "England",
+         "runs": 19,
+         "balls": 20,
+         "out": true
+        },
+        {
+         "date": "2026-10-18",
+         "comp": "ODI",
+         "opp": "Pakistan",
+         "runs": 60,
+         "balls": 74,
+         "out": true
+        },
+        {
+         "date": "2026-10-22",
+         "comp": "ODI",
+         "opp": "England",
+         "runs": 61,
+         "balls": 27,
+         "out": false
+        },
+        {
+         "date": "2026-10-29",
+         "comp": "ODI",
+         "opp": "England",
+         "runs": 27,
+         "balls": 17,
+         "out": true
+        },
+        {
+         "date": "2026-10-31",
+         "comp": "ODI",
+         "opp": "Pakistan",
+         "runs": 6,
+         "balls": 9,
+         "out": true
+        }
+       ],
+       "totals": {
+        "runs": 173,
+        "balls": 147,
+        "sr": 117.69
+       },
+       "team": "Sri Lanka",
+       "flag": false,
+       "captain": false,
+       "player": "Janith Liyanage",
+       "color": null,
+       "cov": "unchecked",
+       "covNote": "no official match list checked for this team",
+       "footer": {
+        "sample": "5 innings, 2026-09-27 to 2026-10-31",
+        "coverage": "not checked"
+       }
+      },
+      {
+       "id": "slind-slind-odi-form-asitha-fernando",
+       "template": "spells",
+       "title": "Asitha Fernando: last 5 ODI spells",
+       "items": [
+        {
+         "date": "2026-10-18",
+         "comp": "ODI",
+         "opp": "Pakistan",
+         "wkts": 3,
+         "runs": 59,
+         "overs": "10"
+        },
+        {
+         "date": "2026-10-22",
+         "comp": "ODI",
+         "opp": "England",
+         "wkts": 1,
+         "runs": 68,
+         "overs": "10"
+        },
+        {
+         "date": "2026-10-27",
+         "comp": "ODI",
+         "opp": "Pakistan",
+         "wkts": 1,
+         "runs": 34,
+         "overs": "6"
+        },
+        {
+         "date": "2026-10-29",
+         "comp": "ODI",
+         "opp": "England",
+         "wkts": 2,
+         "runs": 63,
+         "overs": "10"
+        },
+        {
+         "date": "2026-10-31",
+         "comp": "ODI",
+         "opp": "Pakistan",
+         "wkts": 2,
+         "runs": 72,
+         "overs": "9"
+        }
+       ],
+       "totals": {
+        "wkts": 9,
+        "runs": 296,
+        "econ": 6.58
+       },
+       "team": "Sri Lanka",
+       "flag": false,
+       "captain": false,
+       "player": "Asitha Fernando",
+       "color": null,
+       "cov": "unchecked",
+       "covNote": "no official match list checked for this team",
+       "footer": {
+        "sample": "5 spells, 2026-10-18 to 2026-10-31",
+        "coverage": "not checked"
+       }
+      }
+     ],
+     "opener": {
+      "id": "slind-odi-opener",
+      "template": "opener",
+      "title": "India v Sri Lanka, 1st ODI",
+      "teams": [
+       "India",
+       "Sri Lanka"
+      ],
+      "date": "2026-12-13",
+      "venue": "ACA-VDCA Stadium, Visakhapatnam",
+      "format": "ODI",
+      "h2h": {
+       "matches": 90,
+       "wins": {
+        "India": 59,
+        "Sri Lanka": 25
+       },
+       "other": 6,
+       "since": "2003-03-10"
+      },
+      "last": {
+       "date": "2024-08-07",
+       "match_id": 1442992,
+       "venue": "R Premadasa Stadium, Colombo",
+       "result": "Sri Lanka won by 110 runs",
+       "supplement": false
+      },
+      "v": {
+       "matched": true,
+       "names": [
+        "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+        "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam"
+       ],
+       "matches": 11,
+       "first": "2005-04-05",
+       "teams": {
+        "India": {
+         "played": 11,
+         "won": 8
+        },
+        "Sri Lanka": {
+         "played": 2,
+         "won": 0
+        }
+       },
+       "highest": {
+        "runs": 387,
+        "wkts": 5,
+        "team": "India",
+        "date": "2019-12-18"
+       },
+       "avg_first_innings": 276.4,
+       "n_first_innings": 11,
+       "par_recent": {
+        "avg": 193.5,
+        "n": 2,
+        "years": 5
+       },
+       "results": {
+        "bat_first_won": 3,
+        "chase_won": 7,
+        "n": 10
+       },
+       "toss": {
+        "chose_bat": 3,
+        "chose_field": 8,
+        "toss_winner_won": 9,
+        "n": 10
+       },
+       "highest_chase": {
+        "runs": 292,
+        "team": "India"
+       }
+      },
+      "slug": "2026-12-13-india-v-sri-lanka-1st-odi",
+      "cov": "unchecked",
+      "covNote": "official match list checked only Oct 2025 to Oct 2026",
+      "footer": {
+       "sample": "90 meetings, 11 matches at the ground",
+       "coverage": "not checked",
+       "note": "India have played 5 since the data ends: results included, ground numbers may be out of date."
+      }
+     },
+     "milestones": {
+      "id": "slind-odi-milestones",
+      "template": "milestones",
+      "title": "India v Sri Lanka",
+      "fixture": "India v Sri Lanka, ODIs",
+      "items": [
+       {
+        "team": "Sri Lanka",
+        "player": "Dunith Wellalage",
+        "what": "50 ODI wickets",
+        "unit": "wickets",
+        "now": 49,
+        "needs": 1,
+        "basis": "official total to 2025-09-28 (https://en.wikipedia.org/wiki/Dunith_Wellalage) + 10 later matches in the data",
+        "as_of": "2025-09-28",
+        "to_verify": true
+       }
+      ],
+      "cov": "unchecked",
+      "covNote": "official totals plus later matches in the data",
+      "toVerify": true,
+      "footer": {
+       "sample": "official career totals + later matches in the data",
+       "coverage": "official totals · to verify"
+      }
+     }
+    },
+    {
+     "comp": "t20i_m",
+     "label": "T20Is",
+     "format": "T20I",
+     "nextDate": "2026-12-22",
+     "team1": "India",
+     "team2": "Sri Lanka",
+     "matchups": [],
+     "forms": [
+      {
+       "id": "slind-slind-t20i-form-axar-patel",
+       "template": "spells",
+       "title": "Axar Patel: last 5 T20I spells",
+       "items": [
+        {
+         "date": "2026-10-14",
+         "comp": "T20I",
+         "opp": "West Indies",
+         "wkts": 1,
+         "runs": 45,
+         "overs": "4"
+        },
+        {
+         "date": "2026-10-22",
+         "comp": "T20I",
+         "opp": "New Zealand",
+         "wkts": 1,
+         "runs": 51,
+         "overs": "4"
+        },
+        {
+         "date": "2026-10-24",
+         "comp": "T20I",
+         "opp": "New Zealand",
+         "wkts": 0,
+         "runs": 28,
+         "overs": "4"
+        },
+        {
+         "date": "2026-10-27",
+         "comp": "T20I",
+         "opp": "New Zealand",
+         "wkts": 1,
+         "runs": 36,
+         "overs": "4"
+        },
+        {
+         "date": "2026-10-30",
+         "comp": "T20I",
+         "opp": "New Zealand",
+         "wkts": 1,
+         "runs": 43,
+         "overs": "3"
+        }
+       ],
+       "totals": {
+        "wkts": 4,
+        "runs": 203,
+        "econ": 10.68
+       },
+       "team": "India",
+       "flag": false,
+       "captain": false,
+       "player": "Axar Patel",
+       "color": null,
+       "cov": "clear",
+       "covNote": "no missing matches in this period",
+       "footer": {
+        "sample": "5 spells, 2026-10-14 to 2026-10-30",
+        "coverage": "clear"
+       }
+      },
+      {
+       "id": "slind-slind-t20i-form-arshdeep-singh",
+       "template": "spells",
+       "title": "Arshdeep Singh: last 5 T20I spells",
+       "items": [
+        {
+         "date": "2026-10-22",
+         "comp": "T20I",
+         "opp": "New Zealand",
+         "wkts": 1,
+         "runs": 45,
+         "overs": "4"
+        },
+        {
+         "date": "2026-10-24",
+         "comp": "T20I",
+         "opp": "New Zealand",
+         "wkts": 2,
+         "runs": 33,
+         "overs": "4"
+        },
+        {
+         "date": "2026-10-27",
+         "comp": "T20I",
+         "opp": "New Zealand",
+         "wkts": 1,
+         "runs": 33,
+         "overs": "4"
+        },
+        {
+         "date": "2026-10-30",
+         "comp": "T20I",
+         "opp": "New Zealand",
+         "wkts": 1,
+         "runs": 38,
+         "overs": "4"
+        },
+        {
+         "date": "2026-11-01",
+         "comp": "T20I",
+         "opp": "New Zealand",
+         "wkts": 1,
+         "runs": 40,
+         "overs": "4"
+        }
+       ],
+       "totals": {
+        "wkts": 6,
+        "runs": 189,
+        "econ": 9.45
+       },
+       "team": "India",
+       "flag": false,
+       "captain": false,
+       "player": "Arshdeep Singh",
+       "color": null,
+       "cov": "clear",
+       "covNote": "no missing matches in this period",
+       "footer": {
+        "sample": "5 spells, 2026-10-22 to 2026-11-01",
+        "coverage": "clear"
+       }
+      },
+      {
+       "id": "slind-slind-t20i-form-abhishek-sharma",
+       "template": "form",
+       "title": "Abhishek Sharma: last 5 T20I innings",
+       "items": [
+        {
+         "date": "2026-10-22",
+         "comp": "T20I",
+         "opp": "New Zealand",
+         "runs": 29,
+         "balls": 12,
+         "out": true
+        },
+        {
+         "date": "2026-10-24",
+         "comp": "T20I",
+         "opp": "New Zealand",
+         "runs": 27,
+         "balls": 21,
+         "out": true
+        },
+        {
+         "date": "2026-10-27",
+         "comp": "T20I",
+         "opp": "New Zealand",
+         "runs": 113,
+         "balls": 38,
+         "out": true
+        },
+        {
+         "date": "2026-10-30",
+         "comp": "T20I",
+         "opp": "New Zealand",
+         "runs": 27,
+         "balls": 15,
+         "out": true
+        },
+        {
+         "date": "2026-11-01",
+         "comp": "T20I",
+         "opp": "New Zealand",
+         "runs": 1,
+         "balls": 2,
+         "out": true
+        }
+       ],
+       "totals": {
+        "runs": 197,
+        "balls": 88,
+        "sr": 223.86
+       },
+       "team": "India",
+       "flag": false,
+       "captain": false,
+       "player": "Abhishek Sharma",
+       "color": null,
+       "cov": "clear",
+       "covNote": "no missing matches in this period",
+       "footer": {
+        "sample": "5 innings, 2026-10-22 to 2026-11-01",
+        "coverage": "clear"
+       }
+      },
+      {
+       "id": "slind-slind-t20i-form-dasun-shanaka",
+       "template": "form",
+       "title": "Dasun Shanaka: last 5 T20I innings",
+       "items": [
+        {
+         "date": "2026-09-15",
+         "comp": "T20I",
+         "opp": "England",
+         "runs": 24,
+         "balls": 14,
+         "out": true
+        },
+        {
+         "date": "2026-09-17",
+         "comp": "T20I",
+         "opp": "England",
+         "runs": 4,
+         "balls": 4,
+         "out": true
+        },
+        {
+         "date": "2026-09-19",
+         "comp": "T20I",
+         "opp": "England",
+         "runs": 12,
+         "balls": 13,
+         "out": true
+        },
+        {
+         "date": "2026-10-09",
+         "comp": "T20I",
+         "opp": "Pakistan",
+         "runs": 18,
+         "balls": 15,
+         "out": true
+        },
+        {
+         "date": "2026-10-11",
+         "comp": "T20I",
+         "opp": "Pakistan",
+         "runs": 9,
+         "balls": 8,
+         "out": true
+        }
+       ],
+       "totals": {
+        "runs": 67,
+        "balls": 54,
+        "sr": 124.07
+       },
+       "team": "Sri Lanka",
+       "flag": false,
+       "captain": false,
+       "player": "Dasun Shanaka",
+       "color": null,
+       "cov": "unchecked",
+       "covNote": "official match list checked only Sep 2025 to Sep 2025",
+       "footer": {
+        "sample": "5 innings, 2026-09-15 to 2026-10-11",
+        "coverage": "not checked"
+       }
+      },
+      {
+       "id": "slind-slind-t20i-form-dushmantha-chameera",
+       "template": "spells",
+       "title": "Dushmantha Chameera: last 5 T20I spells",
+       "items": [
+        {
+         "date": "2026-06-13",
+         "comp": "T20I",
+         "opp": "West Indies",
+         "wkts": 3,
+         "runs": 9,
+         "overs": "3.1"
+        },
+        {
+         "date": "2026-06-14",
+         "comp": "T20I",
+         "opp": "West Indies",
+         "wkts": 1,
+         "runs": 64,
+         "overs": "4"
+        },
+        {
+         "date": "2026-09-15",
+         "comp": "T20I",
+         "opp": "England",
+         "wkts": 1,
+         "runs": 53,
+         "overs": "4"
+        },
+        {
+         "date": "2026-09-17",
+         "comp": "T20I",
+         "opp": "England",
+         "wkts": 1,
+         "runs": 29,
+         "overs": "3"
+        },
+        {
+         "date": "2026-10-09",
+         "comp": "T20I",
+         "opp": "Pakistan",
+         "wkts": 1,
+         "runs": 40,
+         "overs": "3"
+        }
+       ],
+       "totals": {
+        "wkts": 7,
+        "runs": 195,
+        "econ": 11.36
+       },
+       "team": "Sri Lanka",
+       "flag": false,
+       "captain": false,
+       "player": "Dushmantha Chameera",
+       "color": null,
+       "cov": "unchecked",
+       "covNote": "official match list checked only Sep 2025 to Sep 2025",
+       "footer": {
+        "sample": "5 spells, 2026-06-13 to 2026-10-09",
+        "coverage": "not checked"
+       }
+      },
+      {
+       "id": "slind-slind-t20i-form-kusal-mendis",
+       "template": "form",
+       "title": "Kusal Mendis: last 5 T20I innings",
+       "items": [
+        {
+         "date": "2026-06-13",
+         "comp": "T20I",
+         "opp": "West Indies",
+         "runs": 31,
+         "balls": 19,
+         "out": true
+        },
+        {
+         "date": "2026-06-14",
+         "comp": "T20I",
+         "opp": "West Indies",
+         "runs": 5,
+         "balls": 5,
+         "out": true
+        },
+        {
+         "date": "2026-10-09",
+         "comp": "T20I",
+         "opp": "Pakistan",
+         "runs": 1,
+         "balls": 2,
+         "out": true
+        },
+        {
+         "date": "2026-10-11",
+         "comp": "T20I",
+         "opp": "Pakistan",
+         "runs": 9,
+         "balls": 15,
+         "out": true
+        },
+        {
+         "date": "2026-10-13",
+         "comp": "T20I",
+         "opp": "Pakistan",
+         "runs": 87,
+         "balls": 48,
+         "out": false
+        }
+       ],
+       "totals": {
+        "runs": 133,
+        "balls": 89,
+        "sr": 149.44
+       },
+       "team": "Sri Lanka",
+       "flag": false,
+       "captain": true,
+       "player": "Kusal Mendis",
+       "color": null,
+       "cov": "unchecked",
+       "covNote": "official match list checked only Sep 2025 to Sep 2025",
+       "footer": {
+        "sample": "5 innings, 2026-06-13 to 2026-10-13",
+        "coverage": "not checked"
+       }
+      }
+     ],
+     "opener": {
+      "id": "slind-t20i-opener",
+      "template": "opener",
+      "title": "India v Sri Lanka, 1st T20I",
+      "teams": [
+       "India",
+       "Sri Lanka"
+      ],
+      "date": "2026-12-22",
+      "venue": "Niranjan Shah Stadium, Rajkot",
+      "format": "T20I",
+      "h2h": {
+       "matches": 33,
+       "wins": {
+        "India": 24,
+        "Sri Lanka": 9
+       },
+       "other": 0,
+       "since": "2009-02-10"
+      },
+      "last": {
+       "date": "2026-10-01",
+       "match_id": 1552777,
+       "venue": "Korogi Sports Park",
+       "result": "India won by 124 runs",
+       "supplement": false
+      },
+      "v": {
+       "matched": true,
+       "names": [
+        "Niranjan Shah Stadium, Rajkot",
+        "Saurashtra Cricket Association Stadium, Rajkot"
+       ],
+       "matches": 6,
+       "first": "2013-10-10",
+       "teams": {
+        "India": {
+         "played": 6,
+         "won": 4
+        },
+        "Sri Lanka": {
+         "played": 1,
+         "won": 0
+        }
+       },
+       "highest": {
+        "runs": 228,
+        "wkts": 5,
+        "team": "India",
+        "date": "2023-01-07"
+       },
+       "avg_first_innings": 186.3,
+       "n_first_innings": 6,
+       "par_recent": {
+        "avg": 189.3,
+        "n": 3,
+        "years": 5
+       },
+       "results": {
+        "bat_first_won": 4,
+        "chase_won": 2,
+        "n": 6
+       },
+       "toss": {
+        "chose_bat": 2,
+        "chose_field": 4,
+        "toss_winner_won": 4,
+        "n": 6
+       },
+       "highest_chase": {
+        "runs": 202,
+        "team": "India"
+       }
+      },
+      "slug": "2026-12-22-india-v-sri-lanka-1st-t20i",
+      "cov": "unchecked",
+      "covNote": "official match list checked only Sep 2025 to Nov 2026; Sep 2025 to Sep 2025",
+      "footer": {
+       "sample": "33 meetings, 6 matches at the ground",
+       "coverage": "not checked"
+      }
+     },
+     "milestones": {
+      "id": "slind-t20i-milestones",
+      "template": "milestones",
+      "title": "India v Sri Lanka",
+      "fixture": "India v Sri Lanka, T20Is",
+      "items": [
+       {
+        "team": "India",
+        "player": "Tilak Varma",
+        "what": "2,000 T20I runs",
+        "unit": "runs",
+        "now": 1940,
+        "needs": 60,
+        "basis": "official total to 2026-11-02 (https://en.wikipedia.org/wiki/Tilak_Varma)",
+        "as_of": "2026-11-02",
+        "to_verify": true
+       }
+      ],
+      "cov": "unchecked",
+      "covNote": "official totals plus later matches in the data",
+      "toVerify": true,
+      "footer": {
+       "sample": "official career totals + later matches in the data",
+       "coverage": "official totals · to verify"
+      }
+     }
+    }
+   ],
+   "held": [
+    "Virat Kohli form: 5 ODI matches for India since the data ends",
+    "Rohit Sharma form: 5 ODI matches for India since the data ends",
+    "Kuldeep Singh Yadav form: 5 ODI matches for India since the data ends",
+    "Shubman Gill form: 5 ODI matches for India since the data ends",
+    "Axar Patel form: 5 ODI matches for India since the data ends",
+    "KL Rahul form: 5 ODI matches for India since the data ends",
+    "Shreyas Iyer form: 5 ODI matches for India since the data ends",
+    "Mohammed Siraj form: 5 ODI matches for India since the data ends"
+   ],
+   "heldMatchups": 0,
+   "flagged": []
+  },
+  {
+   "key": "bbl",
+   "title": "BBL|16",
+   "kind": "league",
+   "priority": 3,
+   "gender": "male",
+   "comp": "bbl",
+   "start": "2026-12-12",
+   "end": "2027-01-26",
+   "matches": 44,
+   "confirmed": 13,
+   "played": 0,
+   "next": {
+    "date": "2026-12-12",
+    "team1": "Melbourne Renegades",
+    "team2": "Perth Scorchers",
+    "match": "Match 1",
+    "venue": "Chepauk, Chennai",
+    "slug": "2026-12-12-melbourne-renegades-v-perth-scorchers-match-1",
+    "hasPack": true,
+    "competition": "bbl"
+   },
+   "teams": [
+    "Adelaide Strikers",
+    "Brisbane Heat",
+    "Hobart Hurricanes",
+    "Melbourne Renegades",
+    "Melbourne Stars",
+    "Perth Scorchers",
+    "Sydney Sixers",
+    "Sydney Thunder"
+   ],
+   "captains": [],
+   "star": "bbl-mu-chris-jordan-marcus-stoinis",
+   "starGraphic": {
+    "id": "bbl-mu-chris-jordan-marcus-stoinis",
+    "template": "star",
+    "title": "Chris Jordan v Marcus Stoinis",
+    "bowler": "Chris Jordan",
+    "batter": "Marcus Stoinis",
+    "teams": [
+     "Sydney Sixers",
+     "Melbourne Stars"
+    ],
+    "flag": false,
+    "lines": {
+     "All T20 in the data": {
+      "balls": 88,
+      "runs": 201,
+      "outs": 2,
+      "sr": 228.41,
+      "dots": 20.5,
+      "since": 2016,
+      "comps": [
+       "T20I",
+       "IPL",
+       "BBL"
+      ],
+      "matches": 13
+     }
+    },
+    "fact": {
+     "text": "Chris Jordan has dismissed Marcus Stoinis 2 times in all T20 (data since 2005), in 88 balls.",
+     "sample": "88 balls, 13 matches",
+     "coverage": "unchecked",
+     "coverage_note": "league matches not audited",
+     "to_verify": false
+    },
+    "cov": "unchecked",
+    "covNote": "league matches not audited",
+    "footer": {
+     "sample": "88 balls, 13 matches",
+     "coverage": "not checked",
+     "note": "All T20 = T20I, IPL, BBL. The Hundred left out (100-ball format)."
+    }
+   },
+   "facts": [
+    {
+     "text": "Chris Jordan has dismissed Glenn Maxwell 4 times in all T20 (data since 2005), in 84 balls.",
+     "sample": "84 balls, 12 matches",
+     "coverage": "unchecked",
+     "coverage_note": "league matches not audited",
+     "to_verify": false
+    },
+    {
+     "text": "Chris Green has dismissed Shai Hope 3 times in all T20 (data since 2005), in 82 balls.",
+     "sample": "82 balls, 15 matches",
+     "coverage": "unchecked",
+     "coverage_note": "league matches not audited",
+     "to_verify": false
+    },
+    {
+     "text": "Ben Dwarshuis has dismissed Glenn Maxwell 4 times in all T20 (data since 2005), in 80 balls.",
+     "sample": "80 balls, 13 matches",
+     "coverage": "unchecked",
+     "coverage_note": "league matches not audited",
+     "to_verify": false
+    }
+   ],
+   "legs": [
+    {
+     "comp": "bbl",
+     "label": "BBL|16",
+     "format": "T20",
+     "nextDate": "2026-12-12",
+     "team1": "Melbourne Renegades",
+     "team2": "Perth Scorchers",
+     "matchups": [
+      {
+       "id": "bbl-mu-chris-jordan-marcus-stoinis",
+       "template": "star",
+       "title": "Chris Jordan v Marcus Stoinis",
+       "bowler": "Chris Jordan",
+       "batter": "Marcus Stoinis",
+       "teams": [
+        "Sydney Sixers",
+        "Melbourne Stars"
+       ],
+       "flag": false,
+       "lines": {
+        "All T20 in the data": {
+         "balls": 88,
+         "runs": 201,
+         "outs": 2,
+         "sr": 228.41,
+         "dots": 20.5,
+         "since": 2016,
+         "comps": [
+          "T20I",
+          "IPL",
+          "BBL"
+         ],
+         "matches": 13
+        }
+       },
+       "fact": {
+        "text": "Chris Jordan has dismissed Marcus Stoinis 2 times in all T20 (data since 2005), in 88 balls.",
+        "sample": "88 balls, 13 matches",
+        "coverage": "unchecked",
+        "coverage_note": "league matches not audited",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "88 balls, 13 matches",
+        "coverage": "not checked",
+        "note": "All T20 = T20I, IPL, BBL. The Hundred left out (100-ball format)."
+       }
+      },
+      {
+       "id": "bbl-mu-chris-jordan-glenn-maxwell",
+       "template": "star",
+       "title": "Chris Jordan v Glenn Maxwell",
+       "bowler": "Chris Jordan",
+       "batter": "Glenn Maxwell",
+       "teams": [
+        "Sydney Sixers",
+        "Melbourne Stars"
+       ],
+       "flag": false,
+       "lines": {
+        "All T20 in the data": {
+         "balls": 84,
+         "runs": 149,
+         "outs": 4,
+         "sr": 177.38,
+         "dots": 27.4,
+         "since": 2018,
+         "comps": [
+          "T20I",
+          "IPL",
+          "BBL"
+         ],
+         "matches": 12
+        }
+       },
+       "fact": {
+        "text": "Chris Jordan has dismissed Glenn Maxwell 4 times in all T20 (data since 2005), in 84 balls.",
+        "sample": "84 balls, 12 matches",
+        "coverage": "unchecked",
+        "coverage_note": "league matches not audited",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "84 balls, 12 matches",
+        "coverage": "not checked",
+        "note": "All T20 = T20I, IPL, BBL. The Hundred left out (100-ball format)."
+       }
+      },
+      {
+       "id": "bbl-mu-chris-green-shai-hope",
+       "template": "star",
+       "title": "Chris Green v Shai Hope",
+       "bowler": "Chris Green",
+       "batter": "Shai Hope",
+       "teams": [
+        "Sydney Thunder",
+        "Hobart Hurricanes"
+       ],
+       "flag": false,
+       "lines": {
+        "All T20 in the data": {
+         "balls": 82,
+         "runs": 97,
+         "outs": 3,
+         "sr": 118.29,
+         "dots": 37.8,
+         "since": 2018,
+         "comps": [
+          "CPL"
+         ],
+         "matches": 15
+        }
+       },
+       "fact": {
+        "text": "Chris Green has dismissed Shai Hope 3 times in all T20 (data since 2005), in 82 balls.",
+        "sample": "82 balls, 15 matches",
+        "coverage": "unchecked",
+        "coverage_note": "league matches not audited",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "82 balls, 15 matches",
+        "coverage": "not checked",
+        "note": "All T20 = CPL. The Hundred left out (100-ball format)."
+       }
+      },
+      {
+       "id": "bbl-mu-ben-dwarshuis-glenn-maxwell",
+       "template": "star",
+       "title": "Ben Dwarshuis v Glenn Maxwell",
+       "bowler": "Ben Dwarshuis",
+       "batter": "Glenn Maxwell",
+       "teams": [
+        "Sydney Sixers",
+        "Melbourne Stars"
+       ],
+       "flag": false,
+       "lines": {
+        "All T20 in the data": {
+         "balls": 80,
+         "runs": 162,
+         "outs": 4,
+         "sr": 202.5,
+         "dots": 30.0,
+         "since": 2015,
+         "comps": [
+          "BBL"
+         ],
+         "matches": 13
+        }
+       },
+       "fact": {
+        "text": "Ben Dwarshuis has dismissed Glenn Maxwell 4 times in all T20 (data since 2005), in 80 balls.",
+        "sample": "80 balls, 13 matches",
+        "coverage": "unchecked",
+        "coverage_note": "league matches not audited",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "80 balls, 13 matches",
+        "coverage": "not checked",
+        "note": "All T20 = BBL. The Hundred left out (100-ball format)."
+       }
+      },
+      {
+       "id": "bbl-mu-daniel-sams-josh-philippe",
+       "template": "star",
+       "title": "Daniel Sams v Josh Philippe",
+       "bowler": "Daniel Sams",
+       "batter": "Josh Philippe",
+       "teams": [
+        "Sydney Thunder",
+        "Sydney Sixers"
+       ],
+       "flag": false,
+       "lines": {
+        "All T20 in the data": {
+         "balls": 72,
+         "runs": 86,
+         "outs": 3,
+         "sr": 119.44,
+         "dots": 44.4,
+         "since": 2017,
+         "comps": [
+          "IPL",
+          "BBL"
+         ],
+         "matches": 11
+        }
+       },
+       "fact": {
+        "text": "Daniel Sams has dismissed Josh Philippe 3 times in all T20 (data since 2005), in 72 balls.",
+        "sample": "72 balls, 11 matches",
+        "coverage": "unchecked",
+        "coverage_note": "league matches not audited",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "72 balls, 11 matches",
+        "coverage": "not checked",
+        "note": "All T20 = IPL, BBL. The Hundred left out (100-ball format)."
+       }
+      },
+      {
+       "id": "bbl-mu-sean-abbott-ashton-turner",
+       "template": "star",
+       "title": "Sean Abbott v Ashton Turner",
+       "bowler": "Sean Abbott",
+       "batter": "Ashton Turner",
+       "teams": [
+        "Sydney Sixers",
+        "Perth Scorchers"
+       ],
+       "flag": false,
+       "lines": {
+        "All T20 in the data": {
+         "balls": 72,
+         "runs": 122,
+         "outs": 4,
+         "sr": 169.44,
+         "dots": 26.4,
+         "since": 2014,
+         "comps": [
+          "BBL"
+         ],
+         "matches": 15
+        }
+       },
+       "fact": {
+        "text": "Sean Abbott has dismissed Ashton Turner 4 times in all T20 (data since 2005), in 72 balls.",
+        "sample": "72 balls, 15 matches",
+        "coverage": "unchecked",
+        "coverage_note": "league matches not audited",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "72 balls, 15 matches",
+        "coverage": "not checked",
+        "note": "All T20 = BBL. The Hundred left out (100-ball format)."
+       }
+      }
+     ],
+     "forms": [
+      {
+       "id": "bbl-bbl-form-haris-rauf",
+       "template": "spells",
+       "title": "Haris Rauf: last 5 T20 spells",
+       "items": [
+        {
+         "date": "2026-07-05",
+         "comp": "MLC",
+         "opp": "MI New York",
+         "wkts": 1,
+         "runs": 13,
+         "overs": "4"
+        },
+        {
+         "date": "2026-07-08",
+         "comp": "MLC",
+         "opp": "MI New York",
+         "wkts": 2,
+         "runs": 24,
+         "overs": "4"
+        },
+        {
+         "date": "2026-07-10",
+         "comp": "MLC",
+         "opp": "Los Angeles Knight Riders",
+         "wkts": 3,
+         "runs": 25,
+         "overs": "3"
+        },
+        {
+         "date": "2026-07-15",
+         "comp": "MLC",
+         "opp": "Los Angeles Knight Riders",
+         "wkts": 0,
+         "runs": 53,
+         "overs": "4"
+        },
+        {
+         "date": "2026-07-16",
+         "comp": "MLC",
+         "opp": "Washington Freedom",
+         "wkts": 0,
+         "runs": 52,
+         "overs": "4"
+        }
+       ],
+       "totals": {
+        "wkts": 6,
+        "runs": 167,
+        "econ": 8.79
+       },
+       "team": "Adelaide Strikers",
+       "flag": false,
+       "captain": false,
+       "player": "Haris Rauf",
+       "color": "#0072CE",
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "5 spells, 2026-07-05 to 2026-07-16",
+        "coverage": "not checked",
+        "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
+       },
+       "lead": true
+      },
+      {
+       "id": "bbl-bbl-form-jimmy-peirson",
+       "template": "form",
+       "title": "Jimmy Peirson: last 5 T20 innings",
+       "items": [
+        {
+         "date": "2025-12-31",
+         "comp": "BBL",
+         "opp": "Adelaide Strikers",
+         "runs": 13,
+         "balls": 12,
+         "out": true
+        },
+        {
+         "date": "2026-01-02",
+         "comp": "BBL",
+         "opp": "Melbourne Stars",
+         "runs": 14,
+         "balls": 8,
+         "out": true
+        },
+        {
+         "date": "2026-01-05",
+         "comp": "BBL",
+         "opp": "Sydney Sixers",
+         "runs": 10,
+         "balls": 10,
+         "out": true
+        },
+        {
+         "date": "2026-01-14",
+         "comp": "BBL",
+         "opp": "Hobart Hurricanes",
+         "runs": 8,
+         "balls": 8,
+         "out": true
+        },
+        {
+         "date": "2026-01-18",
+         "comp": "BBL",
+         "opp": "Sydney Sixers",
+         "runs": 1,
+         "balls": 2,
+         "out": true
+        }
+       ],
+       "totals": {
+        "runs": 46,
+        "balls": 40,
+        "sr": 115.0
+       },
+       "team": "Brisbane Heat",
+       "flag": false,
+       "captain": false,
+       "player": "Jimmy Peirson",
+       "color": "#00A3AD",
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "5 innings, 2025-12-31 to 2026-01-18",
+        "coverage": "not checked",
+        "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
+       },
+       "lead": true
+      },
+      {
+       "id": "bbl-bbl-form-ben-mcdermott",
+       "template": "form",
+       "title": "Ben McDermott: last 5 T20 innings",
+       "items": [
+        {
+         "date": "2026-01-03",
+         "comp": "BBL",
+         "opp": "Sydney Thunder",
+         "runs": 10,
+         "balls": 7,
+         "out": true
+        },
+        {
+         "date": "2026-01-09",
+         "comp": "BBL",
+         "opp": "Adelaide Strikers",
+         "runs": 18,
+         "balls": 23,
+         "out": true
+        },
+        {
+         "date": "2026-01-14",
+         "comp": "BBL",
+         "opp": "Brisbane Heat",
+         "runs": 59,
+         "balls": 36,
+         "out": true
+        },
+        {
+         "date": "2026-01-21",
+         "comp": "BBL",
+         "opp": "Melbourne Stars",
+         "runs": 12,
+         "balls": 7,
+         "out": true
+        },
+        {
+         "date": "2026-01-23",
+         "comp": "BBL",
+         "opp": "Sydney Sixers",
+         "runs": 40,
+         "balls": 26,
+         "out": true
+        }
+       ],
+       "totals": {
+        "runs": 139,
+        "balls": 99,
+        "sr": 140.4
+       },
+       "team": "Hobart Hurricanes",
+       "flag": false,
+       "captain": false,
+       "player": "Ben McDermott",
+       "color": "#6F2C91",
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "5 innings, 2026-01-03 to 2026-01-23",
+        "coverage": "not checked",
+        "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
+       },
+       "lead": true
+      },
+      {
+       "id": "bbl-bbl-form-michael-bracewell",
+       "template": "form",
+       "title": "Michael Bracewell: last 5 T20 innings",
+       "items": [
+        {
+         "date": "2025-11-06",
+         "comp": "T20I",
+         "opp": "West Indies",
+         "runs": 5,
+         "balls": 6,
+         "out": true
+        },
+        {
+         "date": "2025-11-09",
+         "comp": "T20I",
+         "opp": "West Indies",
+         "runs": 11,
+         "balls": 10,
+         "out": true
+        },
+        {
+         "date": "2026-10-22",
+         "comp": "T20I",
+         "opp": "India",
+         "runs": 7,
+         "balls": 6,
+         "out": false
+        },
+        {
+         "date": "2026-10-24",
+         "comp": "T20I",
+         "opp": "India",
+         "runs": 10,
+         "balls": 2,
+         "out": false
+        },
+        {
+         "date": "2026-10-30",
+         "comp": "T20I",
+         "opp": "India",
+         "runs": 65,
+         "balls": 25,
+         "out": true
+        }
+       ],
+       "totals": {
+        "runs": 98,
+        "balls": 49,
+        "sr": 200.0
+       },
+       "team": "Melbourne Renegades",
+       "flag": false,
+       "captain": false,
+       "player": "Michael Bracewell",
+       "color": "#E4002B",
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "5 innings, 2025-11-06 to 2026-10-30",
+        "coverage": "not checked",
+        "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
+       },
+       "lead": true
+      },
+      {
+       "id": "bbl-bbl-form-finn-allen",
+       "template": "form",
+       "title": "Finn Allen: last 5 T20 innings",
+       "items": [
+        {
+         "date": "2026-10-22",
+         "comp": "T20I",
+         "opp": "India",
+         "runs": 45,
+         "balls": 24,
+         "out": true
+        },
+        {
+         "date": "2026-10-24",
+         "comp": "T20I",
+         "opp": "India",
+         "runs": 16,
+         "balls": 14,
+         "out": true
+        },
+        {
+         "date": "2026-10-27",
+         "comp": "T20I",
+         "opp": "India",
+         "runs": 40,
+         "balls": 25,
+         "out": true
+        },
+        {
+         "date": "2026-10-30",
+         "comp": "T20I",
+         "opp": "India",
+         "runs": 31,
+         "balls": 17,
+         "out": true
+        },
+        {
+         "date": "2026-11-01",
+         "comp": "T20I",
+         "opp": "India",
+         "runs": 2,
+         "balls": 3,
+         "out": true
+        }
+       ],
+       "totals": {
+        "runs": 134,
+        "balls": 83,
+        "sr": 161.45
+       },
+       "team": "Melbourne Stars",
+       "flag": false,
+       "captain": false,
+       "player": "Finn Allen",
+       "color": "#00A651",
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "5 innings, 2026-10-22 to 2026-11-01",
+        "coverage": "not checked",
+        "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
+       },
+       "lead": true
+      },
+      {
+       "id": "bbl-bbl-form-ashton-turner",
+       "template": "form",
+       "title": "Ashton Turner: last 5 T20 innings",
+       "items": [
+        {
+         "date": "2026-01-11",
+         "comp": "BBL",
+         "opp": "Adelaide Strikers",
+         "runs": 20,
+         "balls": 8,
+         "out": false
+        },
+        {
+         "date": "2026-01-15",
+         "comp": "BBL",
+         "opp": "Melbourne Renegades",
+         "runs": 13,
+         "balls": 6,
+         "out": true
+        },
+        {
+         "date": "2026-01-17",
+         "comp": "BBL",
+         "opp": "Melbourne Stars",
+         "runs": 3,
+         "balls": 6,
+         "out": false
+        },
+        {
+         "date": "2026-01-20",
+         "comp": "BBL",
+         "opp": "Sydney Sixers",
+         "runs": 29,
+         "balls": 21,
+         "out": true
+        },
+        {
+         "date": "2026-01-25",
+         "comp": "BBL",
+         "opp": "Sydney Sixers",
+         "runs": 2,
+         "balls": 6,
+         "out": true
+        }
+       ],
+       "totals": {
+        "runs": 67,
+        "balls": 47,
+        "sr": 142.55
+       },
+       "team": "Perth Scorchers",
+       "flag": false,
+       "captain": false,
+       "player": "Ashton Turner",
+       "color": "#F26522",
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "5 innings, 2026-01-11 to 2026-01-25",
+        "coverage": "not checked",
+        "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
+       },
+       "lead": true
+      },
+      {
+       "id": "bbl-bbl-form-trent-boult",
+       "template": "spells",
+       "title": "Trent Boult: last 5 T20 spells",
+       "items": [
+        {
+         "date": "2026-07-04",
+         "comp": "MLC",
+         "opp": "Los Angeles Knight Riders",
+         "wkts": 0,
+         "runs": 28,
+         "overs": "4"
+        },
+        {
+         "date": "2026-07-08",
+         "comp": "MLC",
+         "opp": "San Francisco Unicorns",
+         "wkts": 0,
+         "runs": 41,
+         "overs": "3"
+        },
+        {
+         "date": "2026-07-10",
+         "comp": "MLC",
+         "opp": "Seattle Orcas",
+         "wkts": 0,
+         "runs": 29,
+         "overs": "4"
+        },
+        {
+         "date": "2026-07-12",
+         "comp": "MLC",
+         "opp": "Washington Freedom",
+         "wkts": 2,
+         "runs": 33,
+         "overs": "4"
+        },
+        {
+         "date": "2026-07-15",
+         "comp": "MLC",
+         "opp": "Washington Freedom",
+         "wkts": 0,
+         "runs": 47,
+         "overs": "4"
+        }
+       ],
+       "totals": {
+        "wkts": 2,
+        "runs": 178,
+        "econ": 9.37
+       },
+       "team": "Sydney Thunder",
+       "flag": false,
+       "captain": false,
+       "player": "Trent Boult",
+       "color": "#8DC63F",
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "5 spells, 2026-07-04 to 2026-07-15",
+        "coverage": "not checked",
+        "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
+       },
+       "lead": true
+      }
+     ],
+     "opener": {
+      "id": "bbl-opener",
+      "template": "opener",
+      "title": "Melbourne Renegades v Perth Scorchers, Match 1",
+      "teams": [
+       "Melbourne Renegades",
+       "Perth Scorchers"
+      ],
+      "date": "2026-12-12",
+      "venue": "Chepauk, Chennai",
+      "format": "T20",
+      "h2h": {
+       "matches": 24,
+       "wins": {
+        "Melbourne Renegades": 6,
+        "Perth Scorchers": 17
+       },
+       "other": 1,
+       "since": "2011-12-22"
+      },
+      "last": {
+       "date": "2026-01-15",
+       "match_id": 1493273,
+       "venue": "Marvel Stadium, Melbourne",
+       "result": "Perth Scorchers won by 50 runs",
+       "supplement": false
+      },
+      "v": null,
+      "slug": "2026-12-12-melbourne-renegades-v-perth-scorchers-match-1",
+      "cov": "unchecked",
+      "covNote": "coverage not audited for this competition",
+      "footer": {
+       "sample": "24 meetings",
+       "coverage": "not checked"
+      }
+     },
+     "milestones": null
+    }
+   ],
+   "held": [
+    "Matt Short form: 2 T20I matches for Australia since the data ends",
+    "Xavier Bartlett form: 2 T20I matches for Australia since the data ends",
+    "Tom Curran form: ILT20 matches since the data ends",
+    "Adam Zampa form: ILT20 matches since the data ends",
+    "Shai Hope form: ILT20 matches since the data ends",
+    "Tim David form: ILT20 matches since the data ends",
+    "Nathan Ellis form: 2 T20I matches for Australia since the data ends",
+    "Mustafizur Rahman form: ILT20 matches since the data ends",
+    "Jonny Bairstow form: ILT20 matches since the data ends",
+    "Jake Fraser-McGurk form: 2 T20I matches for Australia since the data ends",
+    "Marcus Stoinis form: 2 T20I matches for Australia since the data ends",
+    "Glenn Maxwell form: 2 T20I matches for Australia since the data ends",
+    "Mitchell Marsh form: 2 T20I matches for Australia since the data ends",
+    "Tim Seifert form: ILT20 matches since the data ends",
+    "Ben Dwarshuis form: 2 T20I matches for Australia since the data ends",
+    "Chris Jordan form: ILT20 matches since the data ends",
+    "Sean Abbott form: 2 T20I matches for Australia since the data ends",
+    "Josh Philippe form: 2 T20I matches for Australia since the data ends"
+   ],
+   "heldMatchups": 5,
+   "flagged": [
+    "Alex Carey (Adelaide Strikers)",
+    "Matt Renshaw (Brisbane Heat)",
+    "Matthew Kuhnemann (Brisbane Heat)",
+    "Cooper Connolly (Perth Scorchers)",
+    "Steven Smith (Sydney Sixers)",
+    "Nic Maddinson (Sydney Thunder)"
+   ]
+  },
+  {
+   "key": "wpl",
+   "title": "WPL 2027",
+   "kind": "league",
+   "priority": 4,
+   "gender": "female",
+   "comp": "wpl",
+   "start": "2027-01-14",
+   "end": "2027-02-07",
+   "matches": 22,
+   "confirmed": 20,
+   "played": 0,
+   "next": {
+    "date": "2027-01-14",
+    "team1": "Royal Challengers Bengaluru",
+    "team2": "Mumbai Indians",
+    "match": "Match 1",
+    "venue": "Kotambi Stadium, Vadodara",
+    "slug": "2027-01-14-royal-challengers-bengaluru-v-mumbai-indians-match-1",
+    "hasPack": true,
+    "competition": "wpl"
+   },
+   "teams": [
+    "Delhi Capitals",
+    "Gujarat Giants",
+    "Mumbai Indians",
+    "Royal Challengers Bengaluru",
+    "UP Warriorz"
+   ],
+   "captains": [],
+   "star": "wpl-mu-ashleigh-gardner-harmanpreet-kaur",
+   "starGraphic": {
+    "id": "wpl-mu-ashleigh-gardner-harmanpreet-kaur",
+    "template": "star",
+    "title": "Ashleigh Gardner v Harmanpreet Kaur",
+    "bowler": "Ashleigh Gardner",
+    "batter": "Harmanpreet Kaur",
+    "teams": [
+     "Gujarat Giants",
+     "Mumbai Indians"
+    ],
+    "flag": false,
+    "lines": {
+     "All T20 in the data": {
+      "balls": 152,
+      "runs": 250,
+      "outs": 5,
+      "sr": 164.47,
+      "dots": 30.9,
+      "since": 2018,
+      "comps": [
+       "T20I",
+       "WPL",
+       "WBBL"
+      ],
+      "matches": 30
+     }
+    },
+    "fact": {
+     "text": "Ashleigh Gardner has dismissed Harmanpreet Kaur 5 times in all T20 (data since 2009), in 152 balls.",
+     "sample": "152 balls, 30 matches",
+     "coverage": "unchecked",
+     "coverage_note": "league matches not audited",
+     "to_verify": false
+    },
+    "cov": "unchecked",
+    "covNote": "league matches not audited",
+    "footer": {
+     "sample": "152 balls, 30 matches",
+     "coverage": "not checked",
+     "note": "All T20 = T20I, WPL, WBBL. The Hundred left out (100-ball format)."
+    }
+   },
+   "facts": [
+    {
+     "text": "Shabnim Ismail has bowled 219 balls in a row without conceding a six in the WPL (data since 2023).",
+     "sample": "646 balls bowled",
+     "coverage": "unchecked",
+     "coverage_note": "coverage not audited for this competition",
+     "to_verify": true
+    },
+    {
+     "text": "Nat Sciver-Brunt averages 152.00 at Kotambi Stadium, Vadodara (5 innings), against 49.93 in all matches in the data since 2023 (36 innings).",
+     "sample": "5 innings here",
+     "coverage": "unchecked",
+     "coverage_note": "coverage not audited for this competition",
+     "to_verify": false
+    },
+    {
+     "text": "Smriti Mandhana averages 50.17 at Kotambi Stadium, Vadodara (7 innings), against 31.00 in all matches in the data since 2023 (35 innings).",
+     "sample": "7 innings here",
+     "coverage": "unchecked",
+     "coverage_note": "coverage not audited for this competition",
+     "to_verify": false
+    }
+   ],
+   "legs": [
+    {
+     "comp": "wpl",
+     "label": "WPL 2027",
+     "format": "T20",
+     "nextDate": "2027-01-14",
+     "team1": "Royal Challengers Bengaluru",
+     "team2": "Mumbai Indians",
+     "matchups": [
+      {
+       "id": "wpl-mu-ashleigh-gardner-harmanpreet-kaur",
+       "template": "star",
+       "title": "Ashleigh Gardner v Harmanpreet Kaur",
+       "bowler": "Ashleigh Gardner",
+       "batter": "Harmanpreet Kaur",
+       "teams": [
+        "Gujarat Giants",
+        "Mumbai Indians"
+       ],
+       "flag": false,
+       "lines": {
+        "All T20 in the data": {
+         "balls": 152,
+         "runs": 250,
+         "outs": 5,
+         "sr": 164.47,
+         "dots": 30.9,
+         "since": 2018,
+         "comps": [
+          "T20I",
+          "WPL",
+          "WBBL"
+         ],
+         "matches": 30
+        }
+       },
+       "fact": {
+        "text": "Ashleigh Gardner has dismissed Harmanpreet Kaur 5 times in all T20 (data since 2009), in 152 balls.",
+        "sample": "152 balls, 30 matches",
+        "coverage": "unchecked",
+        "coverage_note": "league matches not audited",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "152 balls, 30 matches",
+        "coverage": "not checked",
+        "note": "All T20 = T20I, WPL, WBBL. The Hundred left out (100-ball format)."
+       }
+      },
+      {
+       "id": "wpl-mu-marizanne-kapp-smriti-mandhana",
+       "template": "star",
+       "title": "Marizanne Kapp v Smriti Mandhana",
+       "bowler": "Marizanne Kapp",
+       "batter": "Smriti Mandhana",
+       "teams": [
+        "Delhi Capitals",
+        "Royal Challengers Bengaluru"
+       ],
+       "flag": false,
+       "lines": {
+        "All T20 in the data": {
+         "balls": 142,
+         "runs": 160,
+         "outs": 5,
+         "sr": 112.68,
+         "dots": 51.4,
+         "since": 2018,
+         "comps": [
+          "T20I",
+          "WPL",
+          "WBBL"
+         ],
+         "matches": 20
+        }
+       },
+       "fact": {
+        "text": "Marizanne Kapp has dismissed Smriti Mandhana 5 times in all T20 (data since 2009), in 142 balls.",
+        "sample": "142 balls, 20 matches",
+        "coverage": "unchecked",
+        "coverage_note": "league matches not audited",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "142 balls, 20 matches",
+        "coverage": "not checked",
+        "note": "All T20 = T20I, WPL, WBBL. The Hundred left out (100-ball format)."
+       }
+      },
+      {
+       "id": "wpl-mu-amelia-kerr-ellyse-perry",
+       "template": "star",
+       "title": "Amelia Kerr v Ellyse Perry",
+       "bowler": "Amelia Kerr",
+       "batter": "Ellyse Perry",
+       "teams": [
+        "Mumbai Indians",
+        "Royal Challengers Bengaluru"
+       ],
+       "flag": false,
+       "lines": {
+        "All T20 in the data": {
+         "balls": 135,
+         "runs": 163,
+         "outs": 4,
+         "sr": 120.74,
+         "dots": 34.1,
+         "since": 2018,
+         "comps": [
+          "T20I",
+          "WPL",
+          "WBBL"
+         ],
+         "matches": 21
+        }
+       },
+       "fact": {
+        "text": "Amelia Kerr has dismissed Ellyse Perry 4 times in all T20 (data since 2009), in 135 balls.",
+        "sample": "135 balls, 21 matches",
+        "coverage": "unchecked",
+        "coverage_note": "league matches not audited",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "135 balls, 21 matches",
+        "coverage": "not checked",
+        "note": "All T20 = T20I, WPL, WBBL. The Hundred left out (100-ball format)."
+       }
+      },
+      {
+       "id": "wpl-mu-nat-sciver-brunt-ellyse-perry",
+       "template": "star",
+       "title": "Nat Sciver-Brunt v Ellyse Perry",
+       "bowler": "Nat Sciver-Brunt",
+       "batter": "Ellyse Perry",
+       "teams": [
+        "Mumbai Indians",
+        "Royal Challengers Bengaluru"
+       ],
+       "flag": false,
+       "lines": {
+        "All T20 in the data": {
+         "balls": 129,
+         "runs": 128,
+         "outs": 4,
+         "sr": 99.22,
+         "dots": 38.8,
+         "since": 2013,
+         "comps": [
+          "T20I",
+          "WPL",
+          "WBBL"
+         ],
+         "matches": 25
+        }
+       },
+       "fact": {
+        "text": "Nat Sciver-Brunt has dismissed Ellyse Perry 4 times in all T20 (data since 2009), in 129 balls.",
+        "sample": "129 balls, 25 matches",
+        "coverage": "unchecked",
+        "coverage_note": "league matches not audited",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "129 balls, 25 matches",
+        "coverage": "not checked",
+        "note": "All T20 = T20I, WPL, WBBL. The Hundred left out (100-ball format)."
+       }
+      },
+      {
+       "id": "wpl-mu-hayley-matthews-beth-mooney",
+       "template": "star",
+       "title": "Hayley Matthews v Beth Mooney",
+       "bowler": "Hayley Matthews",
+       "batter": "Beth Mooney",
+       "teams": [
+        "Mumbai Indians",
+        "Gujarat Giants"
+       ],
+       "flag": false,
+       "lines": {
+        "All T20 in the data": {
+         "balls": 126,
+         "runs": 198,
+         "outs": 4,
+         "sr": 157.14,
+         "dots": 24.6,
+         "since": 2017,
+         "comps": [
+          "T20I",
+          "WPL",
+          "WBBL"
+         ],
+         "matches": 19
+        }
+       },
+       "fact": {
+        "text": "Hayley Matthews has dismissed Beth Mooney 4 times in all T20 (data since 2009), in 126 balls.",
+        "sample": "126 balls, 19 matches",
+        "coverage": "unchecked",
+        "coverage_note": "league matches not audited",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "126 balls, 19 matches",
+        "coverage": "not checked",
+        "note": "All T20 = T20I, WPL, WBBL. The Hundred left out (100-ball format)."
+       }
+      },
+      {
+       "id": "wpl-mu-deepti-sharma-nat-sciver-brunt",
+       "template": "star",
+       "title": "Deepti Sharma v Nat Sciver-Brunt",
+       "bowler": "Deepti Sharma",
+       "batter": "Nat Sciver-Brunt",
+       "teams": [
+        "UP Warriorz",
+        "Mumbai Indians"
+       ],
+       "flag": false,
+       "lines": {
+        "All T20 in the data": {
+         "balls": 124,
+         "runs": 165,
+         "outs": 1,
+         "sr": 133.06,
+         "dots": 26.6,
+         "since": 2018,
+         "comps": [
+          "T20I",
+          "WPL"
+         ],
+         "matches": 19
+        }
+       },
+       "fact": {
+        "text": "Deepti Sharma has dismissed Nat Sciver-Brunt 1 time in all T20 (data since 2009), in 124 balls.",
+        "sample": "124 balls, 19 matches",
+        "coverage": "unchecked",
+        "coverage_note": "league matches not audited",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "124 balls, 19 matches",
+        "coverage": "not checked",
+        "note": "All T20 = T20I, WPL. The Hundred left out (100-ball format)."
+       }
+      }
+     ],
+     "forms": [
+      {
+       "id": "wpl-wpl-form-shafali-verma",
+       "template": "form",
+       "title": "Shafali Verma: last 5 T20 innings",
+       "items": [
+        {
+         "date": "2026-09-20",
+         "comp": "T20I",
+         "opp": "Bangladesh",
+         "runs": 100,
+         "balls": 49,
+         "out": false
+        },
+        {
+         "date": "2026-09-22",
+         "comp": "T20I",
+         "opp": "Sri Lanka",
+         "runs": 48,
+         "balls": 29,
+         "out": true
+        },
+        {
+         "date": "2026-10-16",
+         "comp": "T20I",
+         "opp": "Zimbabwe",
+         "runs": 4,
+         "balls": 2,
+         "out": true
+        },
+        {
+         "date": "2026-10-18",
+         "comp": "T20I",
+         "opp": "Zimbabwe",
+         "runs": 55,
+         "balls": 25,
+         "out": true
+        },
+        {
+         "date": "2026-10-20",
+         "comp": "T20I",
+         "opp": "Zimbabwe",
+         "runs": 69,
+         "balls": 37,
+         "out": true
+        }
+       ],
+       "totals": {
+        "runs": 276,
+        "balls": 142,
+        "sr": 194.37
+       },
+       "team": "Delhi Capitals",
+       "flag": false,
+       "captain": false,
+       "player": "Shafali Verma",
+       "color": "#17449B",
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "5 innings, 2026-09-20 to 2026-10-20",
+        "coverage": "not checked",
+        "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
+       },
+       "lead": true
+      },
+      {
+       "id": "wpl-wpl-form-harmanpreet-kaur",
+       "template": "form",
+       "title": "Harmanpreet Kaur: last 5 T20 innings",
+       "items": [
+        {
+         "date": "2026-09-13",
+         "comp": "T20I",
+         "opp": "Sri Lanka",
+         "runs": 14,
+         "balls": 14,
+         "out": true
+        },
+        {
+         "date": "2026-09-20",
+         "comp": "T20I",
+         "opp": "Bangladesh",
+         "runs": 40,
+         "balls": 33,
+         "out": true
+        },
+        {
+         "date": "2026-09-22",
+         "comp": "T20I",
+         "opp": "Sri Lanka",
+         "runs": 19,
+         "balls": 17,
+         "out": true
+        },
+        {
+         "date": "2026-10-16",
+         "comp": "T20I",
+         "opp": "Zimbabwe",
+         "runs": 1,
+         "balls": 4,
+         "out": true
+        },
+        {
+         "date": "2026-10-20",
+         "comp": "T20I",
+         "opp": "Zimbabwe",
+         "runs": 91,
+         "balls": 41,
+         "out": false
+        }
+       ],
+       "totals": {
+        "runs": 165,
+        "balls": 109,
+        "sr": 151.38
+       },
+       "team": "Mumbai Indians",
+       "flag": false,
+       "captain": false,
+       "player": "Harmanpreet Kaur",
+       "color": "#004BA0",
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "5 innings, 2026-09-13 to 2026-10-20",
+        "coverage": "not checked",
+        "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
+       },
+       "lead": true
+      },
+      {
+       "id": "wpl-wpl-form-richa-ghosh",
+       "template": "form",
+       "title": "Richa Ghosh: last 5 T20 innings",
+       "items": [
+        {
+         "date": "2026-09-18",
+         "comp": "T20I",
+         "opp": "Japan",
+         "runs": 12,
+         "balls": 6,
+         "out": false
+        },
+        {
+         "date": "2026-09-20",
+         "comp": "T20I",
+         "opp": "Bangladesh",
+         "runs": 2,
+         "balls": 4,
+         "out": true
+        },
+        {
+         "date": "2026-09-22",
+         "comp": "T20I",
+         "opp": "Sri Lanka",
+         "runs": 49,
+         "balls": 22,
+         "out": false
+        },
+        {
+         "date": "2026-10-16",
+         "comp": "T20I",
+         "opp": "Zimbabwe",
+         "runs": 7,
+         "balls": 5,
+         "out": true
+        },
+        {
+         "date": "2026-10-20",
+         "comp": "T20I",
+         "opp": "Zimbabwe",
+         "runs": 1,
+         "balls": 3,
+         "out": true
+        }
+       ],
+       "totals": {
+        "runs": 71,
+        "balls": 40,
+        "sr": 177.5
+       },
+       "team": "Royal Challengers Bengaluru",
+       "flag": false,
+       "captain": false,
+       "player": "Richa Ghosh",
+       "color": "#D1171B",
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "5 innings, 2026-09-18 to 2026-10-20",
+        "coverage": "not checked",
+        "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
+       },
+       "lead": true
+      }
+     ],
+     "opener": {
+      "id": "wpl-opener",
+      "template": "opener",
+      "title": "Royal Challengers Bengaluru v Mumbai Indians, Match 1",
+      "teams": [
+       "Royal Challengers Bengaluru",
+       "Mumbai Indians"
+      ],
+      "date": "2027-01-14",
+      "venue": "Kotambi Stadium, Vadodara",
+      "format": "T20",
+      "h2h": {
+       "matches": 9,
+       "wins": {
+        "Royal Challengers Bengaluru": 4,
+        "Mumbai Indians": 5
+       },
+       "other": 0,
+       "since": "2023-03-06"
+      },
+      "last": {
+       "date": "2026-01-26",
+       "match_id": 1513697,
+       "venue": "Kotambi Stadium, Vadodara",
+       "result": "Mumbai Indians won by 15 runs",
+       "supplement": false
+      },
+      "v": {
+       "matched": true,
+       "names": [
+        "Kotambi Stadium, Vadodara"
+       ],
+       "matches": 17,
+       "first": "2025-02-14",
+       "teams": {
+        "Royal Challengers Bengaluru": {
+         "played": 7,
+         "won": 5
+        },
+        "Mumbai Indians": {
+         "played": 5,
+         "won": 2
+        }
+       },
+       "highest": {
+        "runs": 204,
+        "wkts": 4,
+        "team": "Royal Challengers Bengaluru",
+        "date": "2026-02-05"
+       },
+       "avg_first_innings": 159.1,
+       "n_first_innings": 17,
+       "par_recent": {
+        "avg": 159.1,
+        "n": 17,
+        "years": 5
+       },
+       "results": {
+        "bat_first_won": 5,
+        "chase_won": 12,
+        "n": 17
+       },
+       "toss": {
+        "chose_bat": 1,
+        "chose_field": 16,
+        "toss_winner_won": 13,
+        "n": 17
+       },
+       "highest_chase": {
+        "runs": 204,
+        "team": "Royal Challengers Bengaluru"
+       }
+      },
+      "slug": "2027-01-14-royal-challengers-bengaluru-v-mumbai-indians-match-1",
+      "cov": "unchecked",
+      "covNote": "coverage not audited for this competition",
+      "footer": {
+       "sample": "9 meetings, 17 matches at the ground",
+       "coverage": "not checked"
+      }
+     },
+     "milestones": null
+    }
+   ],
+   "held": [
+    "Sophie Devine form: 6 WBBL matches for Perth Scorchers since the data ends",
+    "Beth Mooney form: 6 WBBL matches for Perth Scorchers since the data ends",
+    "Ashleigh Gardner form: 6 WBBL matches for Sydney Sixers since the data ends",
+    "Georgia Wareham form: 6 WBBL matches for Melbourne Renegades since the data ends",
+    "Orla Prendergast form: 8 T20I matches for Ireland since the data ends",
+    "Yastika Bhatia form: 6 WBBL matches for Brisbane Heat since the data ends",
+    "Hayley Matthews form: 6 WBBL matches for Melbourne Renegades since the data ends",
+    "Ellyse Perry form: 6 WBBL matches for Sydney Sixers since the data ends",
+    "Smriti Mandhana form: 7 WBBL matches for Adelaide Strikers since the data ends",
+    "Jess Jonassen form: 6 WBBL matches for Brisbane Heat since the data ends",
+    "Nadine de Klerk form: 6 WBBL matches for Sydney Thunder since the data ends",
+    "Lauren Bell form: 6 WBBL matches for Sydney Thunder since the data ends",
+    "Deepti Sharma form: 5 WBBL matches for Melbourne Stars since the data ends",
+    "Meg Lanning form: 5 WBBL matches for Melbourne Stars since the data ends",
+    "Sophie Ecclestone form: 7 WBBL matches for Adelaide Strikers since the data ends",
+    "Grace Harris form: 6 WBBL matches for Brisbane Heat since the data ends",
+    "Phoebe Litchfield form: 6 WBBL matches for Sydney Thunder since the data ends",
+    "Sophie Molineux form: 6 WBBL matches for Melbourne Renegades since the data ends"
+   ],
+   "heldMatchups": 141,
+   "flagged": []
+  }
+ ],
+ "_display": true
+}

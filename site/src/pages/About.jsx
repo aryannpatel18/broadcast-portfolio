@@ -16,7 +16,7 @@ export default function About() {
     <article className="mx-auto max-w-[1200px] px-4 pt-10 pb-16">
       <div className="display text-sm text-live">About</div>
       <h1 className="head text-[2.4rem] md:text-[4rem] leading-[1.05] mt-2 anim-rise">Aryan Patel - cricket analyst</h1>
-      <div className="grid grid-cols-12 gap-x-6 gap-y-10 mt-8">
+      <div className="grid grid-cols-12 gap-x-3 md:gap-x-6 gap-y-10 mt-8">
         <div className="col-span-12 md:col-span-7 space-y-4 text-[17px] leading-relaxed">
           <p>I played competitive cricket for 10+ years and represented the Baroda Cricket Association at U-14 level. I'm a Computer Science graduate, based in Vadodara.</p>
           <p>This site is my working notebook: <Link className="underline" to="/matches/upcoming">notes packs</Link> for upcoming fixtures, <Link className="underline" to="/matches/live">live match notes</Link>, <Link className="underline" to="/graphics">on-air graphics</Link> and original metrics (<Link className="underline" to="/analysis/swingers">Match Swingers</Link>, <Link className="underline" to="/analysis/turning-points">Turning Points</Link>, <Link className="underline" to="/analysis/captains-call">Captain's Call</Link>), built from ball-by-ball data, with every number checked and every limit stated.</p>

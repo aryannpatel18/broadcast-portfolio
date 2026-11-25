@@ -11,6 +11,6 @@ sys.path.insert(0, str(SITE.parent))
 from packs.display import apply_file  # noqa: E402
 
 DATA = SITE / "src" / "data"
-files = sorted((DATA / "packs").glob("2*.json")) + [DATA / f for f in ("graphics.json", "live.json", "sampleMatch.json", "home.json", "swingers.json", "turning.json", "captains.json", "bbl.json", "wpl.json", "storylines.json")] + sorted((DATA / "captains").glob("*.json")) + sorted((SITE / "public" / "data" / "hubs").glob("*.json")) + [f for f in (SITE / "public" / "data" / "matches").glob("*.json") if not f.name.startswith("_")] + sorted((SITE / "public" / "data" / "players").glob("*.json"))
+files = sorted((DATA / "packs").glob("2*.json")) + [DATA / f for f in ("graphics.json", "series.json", "live.json", "sampleMatch.json", "home.json", "swingers.json", "turning.json", "captains.json", "bbl.json", "wpl.json", "storylines.json")] + sorted((DATA / "captains").glob("*.json")) + sorted((SITE / "public" / "data" / "hubs").glob("*.json")) + [f for f in (SITE / "public" / "data" / "matches").glob("*.json") if not f.name.startswith("_")] + sorted((SITE / "public" / "data" / "players").glob("*.json"))
 done = sum(apply_file(f) for f in files if f.exists())
 print(f"display names applied to {done} files ({len(files) - done} already done or missing)")

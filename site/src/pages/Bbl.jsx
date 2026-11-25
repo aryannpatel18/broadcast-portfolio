@@ -38,7 +38,7 @@ function Teams() {
         <div className="flex-1 pl-4 md:pl-6 min-w-0">
           <h3 className="head text-2xl md:text-3xl">{T.team}</h3>
           <p className="mt-1 text-[16px]">{data.lastSeason}: won <span className="num">{T.won}</span> of {T.played}{T.champion ? ", champions" : ""}. Current run: {T.streak}. Titles: {T.titles.length}.</p>
-          <div className="grid grid-cols-12 gap-x-6 gap-y-6 mt-5">
+          <div className="grid grid-cols-12 gap-x-3 md:gap-x-6 gap-y-6 mt-5">
             <div className="col-span-12 md:col-span-5">
               <div className="display text-[12px] text-steel">Phase numbers v league · {data.lastSeason}</div>
               <div className="mt-3"><PhaseBars phases={T.phases} league={data.leagueRpo} labels={PH.filter(([k]) => data.leagueRpo[k] != null)} /></div>

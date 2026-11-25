@@ -52,7 +52,7 @@ export function Table({ head, rows, right = [], min = 560 }) {
   );
 }
 
-function useCountdown(date) {
+export function useCountdown(date) {
   const [now, setNow] = useState(null);
   useEffect(() => { setNow(Date.now()); const t = setInterval(() => setNow(Date.now()), 60000); return () => clearInterval(t); }, []);
   if (now == null) return null;

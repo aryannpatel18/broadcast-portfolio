@@ -43,7 +43,7 @@ export default function PreMatch() {
       <Legend className="mt-5" />
 
       <H2 id="next" kicker="Next up" title="The next pack for each audience" />
-      <ul className="grid grid-cols-12 gap-x-8 gap-y-10 mt-6">
+      <ul className="grid grid-cols-12 gap-x-3 md:gap-x-8 gap-y-10 mt-6">
         {next.map((n) => {
           const p = n.pack;
           return (
@@ -64,7 +64,7 @@ export default function PreMatch() {
       <H2 id="inside" kicker="Inside a pack" title={`${s.teams}, ${s.match}`}>One real example per section, from the {s.series} pack ({s.venue}, {fmtDate(s.date)}).</H2>
       <ol className="mt-6">
         {d.anatomy.map((a, i) => (
-          <li key={a.title} className="border-t border-rule py-5 grid grid-cols-12 gap-x-8 gap-y-2">
+          <li key={a.title} className="border-t border-rule py-5 grid grid-cols-12 gap-x-3 md:gap-x-8 gap-y-2">
             <div className="col-span-12 md:col-span-4">
               <div className="flex items-baseline gap-3"><span className="num text-[13px] text-steel">{String(i + 1).padStart(2, "0")}</span>
                 <Link to={`/matches/upcoming/${s.slug}#${a.id}`} className="display text-xl hover:text-live">{a.title}</Link></div>
@@ -76,7 +76,7 @@ export default function PreMatch() {
           </li>))}
       </ol>
 
-      <div className="grid grid-cols-12 gap-8 mt-16 md:mt-24">
+      <div className="grid grid-cols-12 gap-x-3 md:gap-x-8 gap-y-8 mt-16 md:mt-24">
         <section id="print" className="col-span-12 md:col-span-7 self-start data-panel cut p-5 sm:p-6">
           <div className="display text-[12px]" style={{ color: "var(--acc)" }}>Print it</div>
           <h2 className="display text-2xl mt-1">The {s.series} {s.match} pack as a PDF</h2>

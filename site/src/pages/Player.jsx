@@ -65,7 +65,7 @@ export default function Player() {
         </div>) : null}
 
       <SectionHead id="form" kicker="Recent form" title="Last 10 innings and spells" />
-      <div className="grid grid-cols-12 gap-6 mt-2">
+      <div className="grid grid-cols-12 gap-x-3 md:gap-x-6 gap-y-6 mt-2">
         {p.recentBat.length ? <div className="col-span-12 md:col-span-6"><Table head={["Date", "Comp", "v", "Runs"]} right={[3]} min={380}
           rows={p.recentBat.map((r) => [r.page ? <Link className="underline" to={`/matches/${r.id}`}>{fmtDate(r.date)}</Link> : fmtDate(r.date), r.comp, r.opp, `${r.runs}${r.out ? "" : "*"} (${r.balls})`])} /></div> : null}
         {p.recentBowl.length ? <div className="col-span-12 md:col-span-6"><Table head={["Date", "Comp", "v", "Figures"]} right={[3]} min={380}
@@ -75,7 +75,7 @@ export default function Player() {
       {M ? <>
         <SectionHead id="matchups" kicker="Key matchups · 30+ balls" title="Who has the edge">{fam === "T20" ? "All T20 in the data (T20Is + leagues, labelled; The Hundred left out)" : `${fam}s in the data`}: {M.comps.join(", ")}.</SectionHead>
         <div className="flex gap-2 mt-3">{Object.keys(p.matchups).map((f) => <Btn key={f} on={f === fam} onClick={() => setFam(f)}>{f === "Test" ? "Tests" : f === "ODI" ? "ODIs" : "T20"}</Btn>)}</div>
-        <div className="grid grid-cols-12 gap-6 mt-2">
+        <div className="grid grid-cols-12 gap-x-3 md:gap-x-6 gap-y-6 mt-2">
           <div className="col-span-12 md:col-span-6">
             <h3 className="display text-[12px] text-steel mt-3">As a batter: bowlers with the most dismissals</h3><MuTable rows={M.v_bowlers.most_outs} who="Bowler" />
             <h3 className="display text-[12px] text-steel mt-3">As a batter: fastest scoring against</h3><MuTable rows={M.v_bowlers.best} who="Bowler" />

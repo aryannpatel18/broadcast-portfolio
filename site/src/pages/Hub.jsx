@@ -44,7 +44,7 @@ function LeagueTeams({ h }) {
         <div className="flex-1 pl-4 md:pl-6 min-w-0">
           <h3 className="head text-2xl md:text-3xl">{T.team}</h3>
           <p className="mt-1 text-[16px]">{h.lastSeason}: won <span className="num">{T.won}</span> of {T.played}{T.nr ? ` (${T.nr} no result)` : ""}{T.champion ? ", champions" : ""}. Titles in the data: {T.titles.length ? T.titles.join(", ") : "none"}.</p>
-          <div className="grid grid-cols-12 gap-x-6 gap-y-6 mt-5">
+          <div className="grid grid-cols-12 gap-x-3 md:gap-x-6 gap-y-6 mt-5">
             <div className="col-span-12 md:col-span-5">
               <div className="display text-[12px] text-steel">Phase numbers v league · {h.lastSeason}</div>
               <div className="mt-3"><PhaseBars phases={T.phases} league={h.leagueRpo} labels={h.phases} /></div>
@@ -71,7 +71,7 @@ function NationalTeams({ h, fmt, setFmt }) {
       </div>
       <p className="mt-4 text-[16px]">Since {F.since}: won <span className="num">{F.won}</span>, lost {F.lost} of {F.played}.
         {F.small ? <Dot k="warn" why="small sample" /> : null}</p>
-      <div className="grid grid-cols-12 gap-x-6 gap-y-6 mt-4">
+      <div className="grid grid-cols-12 gap-x-3 md:gap-x-6 gap-y-6 mt-4">
         <div className="col-span-12 md:col-span-5">
           <Table head={["Opponent", "P", "W", "L"]} right={[1, 2, 3]} min={300} rows={F.opponents.map((o) => [o.opp, o.p, o.w, o.l])} />
         </div>

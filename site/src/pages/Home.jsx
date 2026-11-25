@@ -1,18 +1,15 @@
-// Home: "Match-day Edition" (docs/design-brief-v2.md). Every name and number comes from generated JSON.
+// Home: the next big series first (series.json via scripts/export_home.py), then the other series, the next packs and, lower,
+// the live-notes sample. Every name and number comes from generated JSON.
 import { Link } from "react-router-dom";
 import meta from "../data/meta.json";
 import sample from "../data/sampleMatch.json";
-import graphics from "../data/graphics.json";
 import home from "../data/home.json";
-import { fmtDate } from "../lib/format.js";
-import { Fact, InfoButton, InfoPanel, Legend, Note, useInfo } from "../components/Dot.jsx";
+import { fixtureState, fmtDate, fmtRange } from "../lib/format.js";
+import Stage from "../components/Stage.jsx";
 import DataGap from "../components/DataGap.jsx";
-import { headlineOf } from "../lib/facts.js";
-
-const pack = home.lead.pack; // only the parts Home shows (scripts/export_home.py); packs load per page
-const matchup = graphics.graphics.find((g) => g.id === "matchup-men");
-const TEAM = { India: "#1d4ed8", "New Zealand": "#e5e7eb" };
-const ord = (n) => n + (["th", "st", "nd", "rd"][(n % 100 > 10 && n % 100 < 14) ? 0 : n % 10] || "th");
+import { useCountdown } from "../components/hub.jsx";
+import { TEMPLATES } from "../components/graphics.jsx";
+import { CovDot, Fact, InfoButton, InfoPanel, Legend, useInfo } from "../components/Dot.jsx";
 
 function Bar({ label, v, max, n, color = "var(--acc)" }) {
   return (
@@ -24,146 +21,94 @@ function Bar({ label, v, max, n, color = "var(--acc)" }) {
   );
 }
 
-function Stat({ k, v, sub, keyNum }) {
-  return (
-    <div>
-      <div className={`num text-3xl leading-none ${keyNum ? "text-live" : ""}`}>{v}</div>
-      <div className="display text-[10px] opacity-60 mt-1">{k}</div>
-      {sub ? <div className="text-[11px] opacity-50">{sub}</div> : null}
-    </div>
-  );
+function Countdown({ date }) {
+  const cd = useCountdown(date);
+  if (!cd) return <span className="num text-[2.6rem] leading-none">–</span>;
+  if (cd.started) return <span className="display text-2xl text-live">Under way</span>;
+  return <span className="flex gap-6">{[["days", cd.days], ["hours", cd.hours]].map(([l, v]) => (
+    <span key={l}><span className="num text-[3rem] md:text-[4rem] leading-none text-live block">{v}</span><span className="display text-[11px] text-steel">{l}</span></span>))}</span>;
 }
 
-// 16:9 graphic: always the studio palette, whatever the page theme.
-function Matchup() {
-  const [t, a] = [matchup.lines["T20Is"], matchup.lines["All T20 in the data"]];
-  const s = home.matchupStory;
-  const dim = "#8b93a7", gold = "#e8b04b";
-  const allLab = `All T20 (${["T20Is", ...a.comps.slice(1)].join(" + ")})`;
-  const srMax = Math.max(s.v_bowler.sr, s.v_style.sr);
+function Hero({ s }) {
+  const g = s.graphic, T = g ? TEMPLATES[g.template] : null, n = s.next;
+  const unit = n.competition.startsWith("test") ? "Test" : "match";
   return (
-    <div className="onair-card relative overflow-hidden text-[#f5f3ee] md:aspect-video" style={{ background: "linear-gradient(120deg,#05070d 0%,#111a33 60%,#05070d 100%)" }}>
-      <div className="absolute inset-y-0 left-0 w-2" style={{ background: TEAM["New Zealand"] }} />
-      <div className="absolute inset-y-0 right-0 w-2" style={{ background: TEAM.India }} />
-      <div className="relative md:absolute md:inset-0 px-[6%] py-6 md:py-[3.5%] flex flex-col gap-4 md:gap-0 md:justify-between">
+    <section className="anim-rise">
+      <div className="display text-sm text-live">{s.played ? "Next match" : "The next big series"} · {n.match} · {n.venue}</div>
+      <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-5 mt-2">
         <div>
-          <div className="display text-[clamp(10px,1.2vw,15px)]" style={{ color: gold }}>The matchup · bowler v batter</div>
-          <div className="anton uppercase leading-[.9] text-[clamp(28px,4.6vw,66px)] mt-1">{matchup.bowler} <span style={{ color: dim }}>v</span> {matchup.batter}</div>
+          <h1 className="head text-[2.6rem] md:text-[5rem] leading-[1]">{s.title}</h1>
+          <p className="mt-3 text-lg"><span className="num">{fmtRange(s.start, s.end)}</span> · {s.matches} {s.matches === 1 ? unit : unit === "Test" ? "Tests" : "matches"}{s.kind === "national" ? ` · ${n.team1} v ${n.team2}` : ""}</p>
         </div>
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-2 md:gap-[1.6%]">
-          {s.dismissals.map((x, k) => (
-            <div key={k} className="border-l-2 pl-2 py-1" style={{ borderColor: gold, background: "rgba(255,255,255,.04)" }}>
-              <div className="display text-[clamp(9px,.95vw,12px)]" style={{ color: gold }}>Out {k + 1} · {fmtDate(x.date)}</div>
-              <div className="text-[clamp(11px,1.1vw,15px)] leading-tight mt-0.5">{x.comp}{x.match_no ? `, ${ord(x.match_no)} match` : ""} · {x.bat_team} v {x.bowl_team}</div>
-              <div className="display text-[clamp(10px,1vw,13px)] mt-0.5">{x.how} · ball {x.over}</div>
-            </div>
-          ))}
-        </div>
-        <div className="grid gap-1.5">
-          <div className="display text-[clamp(9px,.95vw,12px)]" style={{ color: dim }}>{matchup.batter}'s strike rate, {s.comps.join(" + ")}</div>
-          {[[`v ${matchup.bowler}`, s.v_bowler, gold], [`v all ${s.style} bowlers`, s.v_style, "#5b6b8f"]].map(([lab, l, c]) => (
-            <div key={lab} className="grid grid-cols-[minmax(0,34%)_1fr_auto] items-center gap-3">
-              <span className="text-[clamp(11px,1.1vw,15px)] truncate">{lab}</span>
-              <div className="h-[clamp(8px,1vw,14px)] bg-white/10"><div className="bar h-full origin-left" style={{ width: `${(l.sr / srMax) * 100}%`, background: c }} /></div>
-              <span className="anton text-[clamp(16px,2vw,28px)]">{l.sr} <span className="font-sans text-[clamp(9px,.9vw,12px)] tracking-wider" style={{ color: dim }}>{l.balls} balls</span></span>
-            </div>
-          ))}
-        </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-[5%]">
-          {[["T20Is", t], [allLab, a]].map(([lab, l]) => (
-            <div key={lab} className="border-t-2 pt-2" style={{ borderColor: gold }}>
-              <div className="display text-[clamp(10px,1.1vw,14px)]">{lab}</div>
-              <div className="text-[clamp(9px,.85vw,11px)] mb-1.5" style={{ color: dim }}>since {l.since} · {l.matches} matches</div>
-              <div className="grid grid-cols-4 gap-[4%] items-end">
-                {[["dismissals", l.outs], ["balls", l.balls], ["runs", l.runs], ["SR", l.sr]].map(([k, v], i) => (
-                  <div key={k}>
-                    <div className={`anton leading-none ${i ? "text-[clamp(18px,2.6vw,38px)]" : "text-[clamp(28px,4.2vw,60px)]"}`} style={i ? null : { color: gold }}>{v}</div>
-                    <div className="display text-[clamp(8px,.9vw,11px)] mt-1" style={{ color: dim }}>{k}</div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          ))}
-        </div>
-        <div className="text-[clamp(8px,.85vw,11px)]" style={{ color: dim }}>Cricsheet ball-by-ball · data through {fmtDate(graphics.dataThrough)} · {matchup.footer.coverage} · bowler style known for {s.type_coverage_pct}% of balls faced · The Hundred left out</div>
+        <Countdown date={n.date} />
       </div>
-    </div>
+      <div className="grid grid-cols-12 gap-x-3 md:gap-x-8 gap-y-8 mt-8">
+        {T ? (
+          <div className="col-span-12 lg:col-span-8">
+            <Stage id={g.id} dataThrough={home.dataThrough} footer={g.footer} filename={`graphic-${g.id}`}><T g={g} /></Stage>
+            <p className="text-[13px] text-steel mt-1">{g.title}<CovDot c={g.cov} note={g.covNote} /></p>
+          </div>) : null}
+        <div className={`col-span-12 ${T ? "lg:col-span-4" : ""}`}>
+          <div className="display text-[12px] text-live">Star facts</div>
+          <ul className="mt-2">
+            {s.facts.map((f) => <li key={f.text} className="border-t border-rule py-3"><Fact f={f} textClass="text-[16px] leading-snug" /></li>)}
+          </ul>
+          <div className="flex flex-wrap gap-3 mt-4">
+            <Link to={`/graphics?series=${s.key}`} className="display text-[13px] bg-live px-4 py-2">Graphics set</Link>
+            {n.hasPack ? <Link to={`/matches/upcoming/${n.slug}`} className="display text-[13px] border border-current px-4 py-2 hover:text-live">Notes pack</Link> : null}
+          </div>
+        </div>
+      </div>
+      {s.kind === "national" ? <DataGap teams={[n.team1, n.team2]} comp={n.competition} className="mt-6" /> : null}
+      <Legend className="mt-4" />
+    </section>
   );
 }
 
 export default function Home() {
   const ts = sample.topScorer, bb = sample.bestBowler;
-  const fx = pack.fixture, v = pack.venue, h = pack.h2h;
-  const best = pack.facts.top.find((f) => f.id === home.lead.fact_id);
-  const more = pack.facts.top.filter((f) => f.id !== best.id).slice(0, 3);
-  const headline = headlineOf(best.text);
-  const iH2h = useInfo(), iPar = useInfo(), iNext = useInfo();
-  const [t1, t2] = [fx.team1, fx.team2];
-  const nextPack = home.lead.is_next ? null : { fixture: home.lead.nextFixture };
+  const iPar = useInfo();
+  const next = home.next.filter((p) => fixtureState(p) === "upcoming");
   return (
-    <div className="mx-auto max-w-[1200px] px-4 grid grid-cols-12 gap-x-4 md:gap-x-8 gap-y-12 md:gap-y-16 mt-8 md:mt-12">
-      {/* Lead: the next published pack with a fully checked ("clear") fact */}
-      <section className="col-span-12 lg:col-span-7 anim-rise">
-        <div className="display text-sm text-live">{home.lead.is_next ? "Next up" : "Coming up"} · {t1} v {t2}, {fx.match_no} · {fx.venue} · {fmtDate(fx.date)}{fx.venue_full && fx.venue_full !== fx.venue ? <Note label="Full ground name">{fx.venue_full}, {fx.city}.</Note> : null}</div>
-        <h1 className="head text-[2.4rem] md:text-[4rem] mt-3">{headline}</h1>
-        <Fact f={best} className="mt-4 max-w-[65ch]" textClass="text-lg leading-relaxed" />
-        <DataGap teams={[t1, t2]} comp={fx.competition} className="mt-4" />
-        <Legend className="mt-3" />
-        <div className="mt-8 border-t border-rule pt-4 max-w-[65ch]">
-          <div className="display text-xs text-steel mb-3">Also in the notes</div>
-          <ul className="grid gap-3">
-            {more.map((f) => (
-              <li key={f.id} className="border-b border-[color:var(--rule-soft)] pb-3 break-words">
-                <Fact f={f} />
-              </li>
-            ))}
+    <div className="mx-auto max-w-[1200px] px-4 mt-8 md:mt-10 pb-8">
+      {home.hero ? <Hero s={home.hero} /> : <h1 className="head text-[2.6rem] md:text-[4rem]">No featured series ahead</h1>}
+
+      {home.others.length ? (
+        <section className="mt-16 md:mt-24">
+          <div className="rule2 mb-4" />
+          <h2 className="head text-[1.8rem] md:text-[2.6rem]">Also coming up</h2>
+          <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-10 mt-6">
+            {home.others.map((s) => (
+              <li key={s.key} className="border-t-[3px] border-ink pt-3">
+                <div className="num text-[13px] text-steel">{fmtRange(s.start, s.end)}</div>
+                <Link to={`/graphics?series=${s.key}`} className="display text-2xl leading-tight block mt-1 hover:text-live">{s.title}</Link>
+                <p className="text-[15px] mt-2">Next: {s.next.team1} v {s.next.team2}, {s.next.match}, <span className="whitespace-nowrap">{fmtDate(s.next.date)}</span>, {s.next.venue}.</p>
+                {s.star ? <p className="text-[14px] text-steel mt-2">Star matchup: {s.star}</p> : null}
+                <div className="flex flex-wrap gap-x-5 gap-y-1 mt-3 display text-[12px]">
+                  <Link className="underline" to={`/graphics?series=${s.key}`}>{s.cards} graphics</Link>
+                  {s.next.hasPack ? <Link className="underline" to={`/matches/upcoming/${s.next.slug}`}>Notes pack</Link> : null}
+                </div>
+              </li>))}
           </ul>
-          {nextPack ? (
-            <div className="mt-4">
-              <p className="text-[15px]">Before that: <Link className="underline" to={`/matches/upcoming/${nextPack.fixture.slug}`}>{nextPack.fixture.team1} v {nextPack.fixture.team2}, {nextPack.fixture.match_no}, {fmtDate(nextPack.fixture.date)}</Link>
-                <InfoButton open={iNext.open} onClick={iNext.toggle} controls={iNext.id} label="Why this one isn't the lead" /></p>
-              <InfoPanel info={iNext}>The lead is the next pack with a checked fact; this earlier pack has none yet.</InfoPanel>
-            </div>
-          ) : null}
-        </div>
-      </section>
-      <aside className="col-span-12 lg:col-span-5 anim-rise" style={{ animationDelay: "60ms" }}>
-        <div className="data-panel cut p-5">
-          <div className="display text-xs opacity-70">{fx.series} · {fx.venue}</div>
-          <div className="mt-5 display text-[11px] opacity-60">Head to head, {fx.format}s</div>
-          <div className="flex items-baseline justify-between mt-1">
-            <span className="display text-base">{t1}</span>
-            <span className="num text-5xl"><span className="text-live">{h.wins[t1]}</span><span className="opacity-40 mx-2">–</span>{h.wins[t2]}</span>
-            <span className="display text-base">{t2}</span>
-          </div>
-          <div className="text-xs opacity-60 mt-1">{h.matches} matches</div>
-          <div className="mt-4 grid gap-2">
-            <Bar label={`${t1} wins`} v={h.wins[t1]} max={h.matches} n={`${h.wins[t1]} of ${h.matches}`} />
-            <Bar label={`${t2} wins`} v={h.wins[t2]} max={h.matches} n={`${h.wins[t2]} of ${h.matches}`} />
-          </div>
-          {v.matched && v.matches ? (
-            <div className="grid grid-cols-3 gap-4 mt-5 pt-4 border-t border-white/10">
-              <Stat k="matches here" v={v.matches} />
-              <Stat k="avg 1st inns" v={v.avg_first_innings} />
-              <Stat k="bat 1st won" v={`${v.results.bat_first_won}/${v.results.n}`} />
-            </div>
-          ) : null}
-          <div className="mt-4 text-sm opacity-80">Last meeting: {fmtDate(h.last5[0].date)}, {h.last5[0].result}.<InfoButton open={iH2h.open} onClick={iH2h.toggle} controls={iH2h.id} label="About these numbers" /></div>
-          <InfoPanel info={iH2h} className="!text-[color:inherit] opacity-70">{fx.format}s in the data since {h.since.slice(0, 4)}{h.other ? `; ${h.other} no result or tied` : ""}. Ground: {fx.venue_full}, {v.matches} matches{v.matches < 10 ? " (small sample)" : ""}; average first innings from {v.n_first_innings} innings. Cricsheet withholds Afghanistan matches.</InfoPanel>
-          <Link to={`/matches/upcoming/${fx.slug}`} className="display text-xs inline-block mt-4 px-3 py-2" style={{ background: "var(--acc)", color: "#0a0a0a" }}>Open the notes pack</Link>
-        </div>
-      </aside>
+        </section>) : null}
 
-      {/* Graphic */}
-      <section className="col-span-12">
-        <div className="rule2 mb-4" />
-        <div className="flex flex-wrap items-baseline justify-between gap-2 mb-4">
-          <h2 className="head text-3xl md:text-5xl">{matchup.bowler} has dismissed {matchup.batter} {matchup.lines["All T20 in the data"].outs} times in {matchup.lines["All T20 in the data"].balls} balls</h2>
-          <Link to="/graphics" className="display text-xs border-b-2 border-current">Graphics package</Link>
-        </div>
-        <Matchup />
-      </section>
+      {next.length ? (
+        <section className="mt-16 md:mt-24">
+          <div className="rule2 mb-4" />
+          <div className="flex flex-wrap items-baseline justify-between gap-2"><h2 className="head text-[1.8rem] md:text-[2.6rem]">Next notes packs</h2>
+            <Link to="/matches/upcoming" className="display text-xs border-b-2 border-current">All fixtures</Link></div>
+          <ul className="mt-4">
+            {next.map((p) => (
+              <li key={p.slug} className="border-t border-rule">
+                <Link to={`/matches/upcoming/${p.slug}`} className="grid grid-cols-[auto_1fr] gap-x-5 py-2.5 items-baseline hover:text-live">
+                  <span className="num text-[14px] whitespace-nowrap">{fmtDate(p.date)}</span>
+                  <span><span className="display text-[16px]">{p.teams}</span><span className="block text-[13px] text-steel">{p.series} · {p.match} · {p.venue}</span></span>
+                </Link>
+              </li>))}
+          </ul>
+        </section>) : null}
 
+      <div className="grid grid-cols-12 gap-x-4 md:gap-x-8 gap-y-8 mt-16 md:mt-24">
       {/* Live notes sample */}
       <section className="col-span-12 lg:col-span-7">
         <div className="rule2 mb-4" />
@@ -206,6 +151,7 @@ export default function Home() {
           <InfoPanel info={iPar} className="!text-[color:inherit] opacity-70">Par = average score at that point, men's T20Is between full members since {home.samplePar[0].par_since} ({home.samplePar.map((p) => `${p.team}: ${p.par_n} innings`).join(", ")}). Built from {meta.nMatches.toLocaleString("en-IN")} matches of Cricsheet ball-by-ball data.</InfoPanel>
         </div>
       </aside>
+      </div>
     </div>
   );
 }

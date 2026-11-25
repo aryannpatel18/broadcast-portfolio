@@ -122,7 +122,7 @@ export default function Match() {
       </p>
 
       <SectionHead id="scorecard" kicker="Scorecard summary" title="Top batters and bowlers, each innings" />
-      <div className="grid grid-cols-12 gap-x-8 gap-y-10 mt-6">
+      <div className="grid grid-cols-12 gap-x-3 md:gap-x-8 gap-y-10 mt-6">
         {m.innings.map((inn, i) => (
           <div key={i} className="col-span-12 md:col-span-6 border-t-[3px] border-ink pt-3">
             <div className="flex justify-between items-baseline">

@@ -149,6 +149,13 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   series score, result streaks and results pages ("Scorecard summary; ball-by-ball data pending") use the supplement; balls never.
   Wikipedia prints only each innings' top batter/bowler, so milestones are NEVER totals + those scores: `data/update_career.py`
   re-reads the infobox and moves a row only if its match count includes every match since. Both run in refresh.py.
+- **Series graphics sets + Home hero (25 Nov 2026):** `data/star_players.csv` (proposed by `analysis/star_players/propose.py`,
+  approved by Aryan; re-runs keep answers) + `data/featured_series.csv` (priority: 1 = Home hero and first tab) ->
+  `scripts/export_series.py` -> `series.json` (before export_home; display names applied) -> Graphics tabs (`?series=`), Home.
+  A series drops out after its last fixture; add a row + approved stars for a new one. Rules: approved stars only; packs' minimum
+  balls; leagues = all T20, one gender, no Hundred; gap guard hides form cards / matchups (listed under "Held back");
+  "limited availability" (in Australia's latest Test squad, matched by player id) never in a team lead or the star matchup.
+  12-column grids use gap-x-3 on mobile (11 x 32px is wider than a phone).
 - **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
   Graphics package, Storylines, WPL, About/Contact.
 

@@ -1,5 +1,46 @@
 [
  {
+  "slug": "2027-02-27-india-v-australia-5th-test",
+  "date": "2027-02-27",
+  "series": "Border-Gavaskar Trophy",
+  "teams": "India v Australia",
+  "match": "5th Test",
+  "status": "provisional",
+  "published": false,
+  "badge": null,
+  "competition": "test_m",
+  "why": [
+   "fixture not official"
+  ],
+  "endDate": "2027-03-03",
+  "venue": "Narendra Modi Stadium, Ahmedabad",
+  "venueFull": "Narendra Modi Stadium",
+  "city": "Ahmedabad",
+  "state": "upcoming",
+  "resultId": null
+ },
+ {
+  "slug": "2027-02-19-india-v-australia-4th-test",
+  "date": "2027-02-19",
+  "series": "Border-Gavaskar Trophy",
+  "teams": "India v Australia",
+  "match": "4th Test",
+  "status": "provisional",
+  "published": false,
+  "badge": null,
+  "competition": "test_m",
+  "why": [
+   "fixture not official",
+   "ground not in grounds.csv: JSCA International Stadium Complex"
+  ],
+  "endDate": "2027-02-23",
+  "venue": "JSCA International Stadium Complex",
+  "venueFull": "JSCA International Stadium Complex",
+  "city": "Ranchi",
+  "state": "upcoming",
+  "resultId": null
+ },
+ {
   "slug": "2027-02-14-mi-cape-town-v-pretoria-capitals-match-30",
   "date": "2027-02-14",
   "series": "SA20 Season 5",

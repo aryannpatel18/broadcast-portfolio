@@ -17,7 +17,9 @@ const browsers = [
 ];
 const exe = browsers.find(existsSync);
 if (!exe) throw new Error("No Edge or Chrome found for headless export.");
-const all = JSON.parse(readFileSync(path.join(site, "src/data/graphics.json"), "utf8")).graphics.map((g) => g.id);
+const series = JSON.parse(readFileSync(path.join(site, "src/data/series.json"), "utf8")).series;
+const setOf = (l) => [...l.matchups, ...l.forms, l.opener, l.milestones].filter(Boolean).map((g) => g.id);
+const all = [...series.flatMap((s) => s.legs.flatMap(setOf)), ...JSON.parse(readFileSync(path.join(site, "src/data/graphics.json"), "utf8")).graphics.map((g) => g.id)];
 const ids = process.argv.slice(2).length ? process.argv.slice(2) : all;
 const out = path.join(site, "exports");
 mkdirSync(out, { recursive: true });

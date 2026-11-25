@@ -47,6 +47,28 @@ export function Matchup({ g }) {
   );
 }
 
+// One-line star matchup (series sets): the two names, then the numbers filling the frame. Dismissals are the key number.
+export function StarMatchup({ g }) {
+  const [label, l] = Object.entries(g.lines)[0];
+  const league = label.startsWith("All");
+  return (
+    <>
+      <StageTitle kicker={`Star matchup · ${label}`} title={<>{g.bowler} <span style={{ color: STEEL }}>v</span> {g.batter}</>}
+        sub={`${g.teams[0]} v ${g.teams[1]} · first met ${l.since} · ${l.matches} matches${league ? ` (${l.comps.join(", ")})` : ""}`} />
+      <div className="absolute left-[72px] right-[72px] top-[400px] bottom-[140px] flex gap-6">
+        <div className="flex flex-col justify-center px-14" style={{ background: LIVE, color: "#05070d", width: 520 }}>
+          <div className="num leading-none" style={{ fontSize: 280 }}>{l.outs}</div>
+          <div className="display tracking-wider text-[44px] mt-4">{l.outs === 1 ? "Dismissal" : "Dismissals"}</div>
+        </div>
+        <div className="grid grid-cols-2 grid-rows-2 gap-6 flex-1">
+          {[[l.balls, "Balls"], [l.runs, "Runs"], [fmt(l.sr), "Strike rate"], [l.dots != null ? `${l.dots}%` : "–", "Dot balls"]].map(([v, t]) => (
+            <Panel key={t} style={{ padding: "0 52px", display: "flex", flexDirection: "column", justifyContent: "center" }}><Stat v={v} l={t} big={116} /></Panel>))}
+        </div>
+      </div>
+    </>
+  );
+}
+
 export function DidYouKnow({ g }) {
   return (
     <>
@@ -65,7 +87,7 @@ export function Form({ g }) {
   const max = Math.max(...g.items.map((i) => i.runs), 50);
   return (
     <>
-      <StageTitle kicker={`${g.team} · form`} title={g.title}
+      <StageTitle kicker={`${g.team}${g.captain ? " · captain" : ""} · form`} title={g.title}
         sub={`${g.totals.runs} runs off ${g.totals.balls} balls · SR ${g.totals.sr}`} />
       <div className="absolute left-[72px] right-[72px] top-[380px] bottom-[110px] flex items-end gap-6">
         {g.items.map((i, k) => (
@@ -76,6 +98,54 @@ export function Form({ g }) {
             <div className="display text-[22px] text-center leading-tight" style={{ color: STEEL }}>v {i.opp}</div>
           </div>
         ))}
+      </div>
+    </>
+  );
+}
+
+// Last five bowling spells (innings bowled).
+export function Spells({ g }) {
+  const max = Math.max(...g.items.map((i) => i.wkts), 4);
+  return (
+    <>
+      <StageTitle kicker={`${g.team}${g.captain ? " · captain" : ""} · form`} title={g.title}
+        sub={`${g.totals.wkts} wickets for ${g.totals.runs} runs · economy ${fmt(g.totals.econ)}`} />
+      <div className="absolute left-[72px] right-[72px] top-[400px] bottom-[130px] flex items-end gap-8">
+        {g.items.map((i, k) => (
+          <div key={k} className="flex-1 flex flex-col items-center justify-end h-full">
+            <div className="num text-[60px] leading-none mb-3">{i.wkts}-{i.runs}</div>
+            <div style={{ height: `${(i.wkts / max) * 50}%`, width: "100%", background: i.wkts >= 3 ? LIVE : LINE, minHeight: 6 }} />
+            <div className="text-[24px] mt-3" style={{ color: STEEL }}>{i.overs} overs · {i.comp}</div>
+            <div className="display text-[26px] text-center leading-tight" style={{ color: STEEL }}>v {i.opp}</div>
+            <div className="text-[22px] whitespace-nowrap" style={{ color: STEEL }}>{fmtDate(i.date)}</div>
+          </div>
+        ))}
+      </div>
+    </>
+  );
+}
+
+// Series opener: head to head + the first match's ground.
+export function Opener({ g }) {
+  const [a, b] = g.teams, v = g.v;
+  const cells = !v ? [] : g.format === "Test"
+    ? [[v.matches, "Tests here"], [v.avg_first_innings, "Avg 1st innings"], [`${v.bat_first.won}-${v.bat_first.lost}-${v.bat_first.drawn}`, "Bat first W-L-D"]]
+    : [[v.matches, "matches here"], [v.avg_first_innings, "Avg 1st innings"], [`${v.results.bat_first_won}-${v.results.chase_won}`, "Bat first v chase"]];
+  return (
+    <>
+      <StageTitle kicker={`First up · ${fmtDate(g.date)}`} title={g.title} />
+      <div className="absolute left-[72px] right-[72px] top-[330px]">
+        <div className="display text-[30px] mb-3" style={{ color: STEEL }}>Head to head{g.h2h.since ? ` · in the data since ${g.h2h.since.slice(0, 4)} · ${g.h2h.matches} matches` : ""}</div>
+        {g.h2h.matches ? (
+          <div className="flex gap-6">
+            {[[g.h2h.wins[a], `${a} wins`], [g.h2h.wins[b], `${b} wins`], [g.h2h.other, g.format === "Test" ? "Drawn / tied" : "Tied / no result"]].map(([n, l]) => (
+              <Panel key={l} style={{ padding: "24px 40px", flex: 1 }}><Stat v={n} l={l} big={110} /></Panel>))}
+          </div>) : <div className="text-[40px]">No meetings in the data.</div>}
+        <div className="display text-[30px] mt-10 mb-3" style={{ color: STEEL }}>The ground · {g.venue}{v ? ` · since ${v.first.slice(0, 4)}` : ""}</div>
+        {v ? (
+          <div className="flex gap-6">
+            {cells.map(([n, l]) => <Panel key={l} style={{ padding: "24px 40px", flex: 1 }}><Stat v={n} l={l} big={84} /></Panel>)}
+          </div>) : <div className="text-[40px]">No match in this competition here in the data.</div>}
       </div>
     </>
   );
@@ -288,7 +358,7 @@ export function Video({ g }) {
   );
 }
 
-export const TEMPLATES = { matchup: Matchup, dyk: DidYouKnow, form: Form, phases: Phases, venue: Venue, h2h: H2H,
+export const TEMPLATES = { star: StarMatchup, spells: Spells, opener: Opener, matchup: Matchup, dyk: DidYouKnow, form: Form, phases: Phases, venue: Venue, h2h: H2H,
   chase: Chase, worm: Worm, leaders: Leaders, milestones: Milestones, video: Video };
 
 /* Match Swinger card (/swingers). x = one player row from swingers.json; every number from that JSON. */

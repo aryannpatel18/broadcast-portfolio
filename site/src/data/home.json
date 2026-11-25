@@ -1,380 +1,227 @@
 {
- "matchupStory": {
-  "dismissals": [
+ "dataThrough": "2026-11-02",
+ "hero": {
+  "key": "bgt",
+  "title": "Border-Gavaskar Trophy",
+  "kind": "national",
+  "start": "2027-01-21",
+  "end": "2027-03-03",
+  "matches": 5,
+  "confirmed": 3,
+  "played": 0,
+  "next": {
+   "date": "2027-01-21",
+   "team1": "India",
+   "team2": "Australia",
+   "match": "1st Test",
+   "venue": "VCA Stadium, Nagpur",
+   "slug": "2027-01-21-india-v-australia-1st-test",
+   "hasPack": true,
+   "competition": "test_m"
+  },
+  "teams": [
+   "India",
+   "Australia"
+  ],
+  "star": "Ravindra Jadeja v Steven Smith",
+  "cards": 11,
+  "graphic": {
+   "id": "bgt-test-mu-ravindra-jadeja-steven-smith",
+   "template": "star",
+   "title": "Ravindra Jadeja v Steven Smith",
+   "bowler": "Ravindra Jadeja",
+   "batter": "Steven Smith",
+   "teams": [
+    "India",
+    "Australia"
+   ],
+   "flag": false,
+   "lines": {
+    "Tests": {
+     "balls": 806,
+     "runs": 322,
+     "outs": 8,
+     "sr": 39.95,
+     "dots": 76.6,
+     "since": 2013,
+     "comps": [
+      "Test"
+     ],
+     "matches": 14
+    }
+   },
+   "fact": {
+    "text": "Ravindra Jadeja has dismissed Steven Smith 8 times in Tests (data since 2001), in 806 balls.",
+    "sample": "806 balls, 14 matches",
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
+    "to_verify": false
+   },
+   "cov": "unchecked",
+   "covNote": "official match list checked only Oct 2025 to Aug 2026",
+   "footer": {
+    "sample": "806 balls, 14 matches",
+    "coverage": "not checked"
+   }
+  },
+  "facts": [
    {
-    "date": "2019-04-11",
-    "comp": "IPL",
-    "event": "Indian Premier League",
-    "match_no": 25,
-    "how": "caught",
-    "bat_team": "Rajasthan Royals",
-    "bowl_team": "Chennai Super Kings",
-    "over": "5.2"
+    "text": "Ravindra Jadeja has dismissed Pat Cummins 9 times in Tests (data since 2001), in 197 balls.",
+    "sample": "197 balls",
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
+    "to_verify": true
    },
    {
-    "date": "2022-05-20",
-    "comp": "IPL",
-    "event": "Indian Premier League",
-    "match_no": 68,
-    "how": "caught and bowled",
-    "bat_team": "Rajasthan Royals",
-    "bowl_team": "Chennai Super Kings",
-    "over": "8.3"
+    "text": "Mitchell Starc has bowled 1041 balls in a row without conceding a six in Tests (data since 2001).",
+    "sample": "20980 balls bowled",
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "to_verify": true
    },
    {
-    "date": "2026-01-28",
-    "comp": "T20I",
-    "event": "New Zealand tour of India",
-    "match_no": 4,
-    "how": "bowled",
-    "bat_team": "India",
-    "bowl_team": "New Zealand",
-    "over": "6.4"
-   },
-   {
-    "date": "2026-10-22",
-    "comp": "T20I",
-    "event": "India tour of New Zealand",
-    "match_no": 1,
-    "how": "bowled",
-    "bat_team": "India",
-    "bowl_team": "New Zealand",
-    "over": "8.6"
+    "text": "Marnus Labuschagne needs 8 runs for 5,000 Test runs.",
+    "sample": "4,992 now: official total to 2026-10-01 (https://en.wikipedia.org/wiki/Marnus_Labuschagne) + 3 later matches in the data",
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "to_verify": true
    }
   ],
-  "style": "left-arm orthodox",
-  "v_bowler": {
-   "balls": 43,
-   "runs": 34,
-   "sr": 79.1
-  },
-  "v_style": {
-   "balls": 405,
-   "runs": 593,
-   "sr": 146.4
-  },
-  "type_coverage_pct": 71.2,
-  "comps": [
-   "T20I",
-   "IPL"
+  "captains": [
+   {
+    "team": "India",
+    "player": "Shubman Gill",
+    "format": "Test"
+   },
+   {
+    "team": "Australia",
+    "player": "Pat Cummins",
+    "format": "Test"
+   }
   ],
-  "since": 2019
+  "flagged": []
  },
- "lead": {
-  "slug": "2026-12-22-india-v-sri-lanka-1st-t20i",
-  "fact_id": "fe38d71fce0d",
-  "is_next": false,
-  "next_slug": "2026-11-25-dubai-capitals-v-desert-vipers-match-6",
-  "nextFixture": {
-   "date": "2026-11-25",
-   "end_date": null,
-   "format": "T20",
-   "gender": "male",
-   "competition": "ilt20",
-   "team1": "Dubai Capitals",
-   "team2": "Desert Vipers",
-   "venue": "Dubai International Stadium",
-   "city": "Dubai",
-   "series": "ILT20 Season 5",
-   "match_no": "Match 6",
-   "status": "official",
-   "source_url": "https://www.ilt20.ae/assets/Calendar/DP%20World%20ILT20%20Season%205.ics",
-   "notes": null,
-   "slug": "2026-11-25-dubai-capitals-v-desert-vipers-match-6"
+ "others": [
+  {
+   "key": "bbl",
+   "title": "BBL|16",
+   "kind": "league",
+   "start": "2026-12-12",
+   "end": "2027-01-26",
+   "matches": 44,
+   "confirmed": 13,
+   "played": 0,
+   "next": {
+    "date": "2026-12-12",
+    "team1": "Melbourne Renegades",
+    "team2": "Perth Scorchers",
+    "match": "Match 1",
+    "venue": "Chepauk, Chennai",
+    "slug": "2026-12-12-melbourne-renegades-v-perth-scorchers-match-1",
+    "hasPack": true,
+    "competition": "bbl"
+   },
+   "teams": [
+    "Adelaide Strikers",
+    "Brisbane Heat",
+    "Hobart Hurricanes",
+    "Melbourne Renegades",
+    "Melbourne Stars",
+    "Perth Scorchers",
+    "Sydney Sixers",
+    "Sydney Thunder"
+   ],
+   "star": "Chris Jordan v Marcus Stoinis",
+   "cards": 14
   },
-  "pack": {
-   "fixture": {
-    "date": "2026-12-22",
-    "end_date": null,
-    "format": "T20I",
-    "gender": "male",
-    "competition": "t20i_m",
+  {
+   "key": "slind",
+   "title": "India v Sri Lanka",
+   "kind": "national",
+   "start": "2026-12-13",
+   "end": "2026-12-27",
+   "matches": 6,
+   "confirmed": 6,
+   "played": 0,
+   "next": {
+    "date": "2026-12-13",
     "team1": "India",
     "team2": "Sri Lanka",
-    "venue": "Niranjan Shah Stadium, Rajkot",
-    "city": "Rajkot",
-    "series": "Sri Lanka tour of India",
-    "match_no": "1st T20I",
-    "status": "official",
-    "source_url": "https://www.bcci.tv/news/article/fixtures-unveiled-for-team-india-s-international-home-season-2026-27",
-    "notes": null,
-    "slug": "2026-12-22-india-v-sri-lanka-1st-t20i"
+    "match": "1st ODI",
+    "venue": "ACA-VDCA Stadium, Visakhapatnam",
+    "slug": "2026-12-13-india-v-sri-lanka-1st-odi",
+    "hasPack": true,
+    "competition": "odi_m"
    },
-   "venue": {
-    "matched": true,
-    "names": [
-     "Niranjan Shah Stadium, Rajkot",
-     "Saurashtra Cricket Association Stadium, Rajkot"
-    ],
-    "matches": 6,
-    "first": "2013-10-10",
-    "teams": {
-     "India": {
-      "played": 6,
-      "won": 4
-     },
-     "Sri Lanka": {
-      "played": 1,
-      "won": 0
-     }
-    },
-    "highest": {
-     "runs": 228,
-     "wkts": 5,
-     "team": "India",
-     "date": "2023-01-07"
-    },
-    "avg_first_innings": 186.3,
-    "n_first_innings": 6,
-    "par_recent": {
-     "avg": 189.3,
-     "n": 3,
-     "years": 5
-    },
-    "results": {
-     "bat_first_won": 4,
-     "chase_won": 2,
-     "n": 6
-    },
-    "toss": {
-     "chose_bat": 2,
-     "chose_field": 4,
-     "toss_winner_won": 4,
-     "n": 6
-    },
-    "highest_chase": {
-     "runs": 202,
-     "team": "India"
-    }
-   },
-   "h2h": {
-    "matches": 33,
-    "wins": {
-     "India": 24,
-     "Sri Lanka": 9
-    },
-    "supplement": 0,
-    "other": 0,
-    "since": "2009-02-10",
-    "last5": [
-     {
-      "date": "2026-10-01",
-      "match_id": 1552777,
-      "venue": "Korogi Sports Park",
-      "result": "India won by 124 runs",
-      "supplement": false
-     },
-     {
-      "date": "2025-09-26",
-      "match_id": 1496937,
-      "venue": "Dubai International Stadium",
-      "result": "Match tied",
-      "supplement": false
-     },
-     {
-      "date": "2024-07-30",
-      "match_id": 1442989,
-      "venue": "Pallekele Stadium, Kandy",
-      "result": "Match tied",
-      "supplement": false
-     },
-     {
-      "date": "2024-07-28",
-      "match_id": 1442988,
-      "venue": "Pallekele Stadium, Kandy",
-      "result": "India won by 7 wickets",
-      "supplement": false
-     },
-     {
-      "date": "2024-07-27",
-      "match_id": 1442987,
-      "venue": "Pallekele Stadium, Kandy",
-      "result": "India won by 43 runs",
-      "supplement": false
-     }
-    ]
-   },
-   "facts": {
-    "top": [
-     {
-      "id": "738b38175b08",
-      "kind": "head to head",
-      "text": "Sri Lanka have not beaten India in T20Is (data since 2005) since January 2023: 6 matches without a win.",
-      "sample": "33 meetings",
-      "score": 1.81,
-      "scope": "in Cricsheet data",
-      "to_verify": true,
-      "coverage": "unchecked",
-      "coverage_note": "official match list checked only Sep 2025 to Sep 2025; Sep 2025 to Nov 2026",
-      "period_from": "2023-01-07"
-     },
-     {
-      "id": "0f1c0e897cdb",
-      "kind": "toss streak",
-      "text": "Sri Lanka have won the toss in their last 5 matches in T20Is (data since 2005).",
-      "sample": "5 tosses",
-      "score": 1.51,
-      "scope": "in Cricsheet data",
-      "to_verify": true,
-      "coverage": "unchecked",
-      "coverage_note": "official match list checked only Sep 2025 to Sep 2025",
-      "period_from": "2026-10-01"
-     },
-     {
-      "id": "9258952dca7e",
-      "kind": "milestone",
-      "text": "Binura Fernando needs 1 wicket for 25 T20I wickets.",
-      "sample": "24 now: official total to 2026-07-17 (https://en.wikipedia.org/wiki/Binura_Fernando) + 3 later matches in the data",
-      "score": 1.3,
-      "scope": "in Cricsheet data",
-      "to_verify": true,
-      "coverage": "unchecked",
-      "coverage_note": "official match list checked only Sep 2025 to Sep 2025",
-      "period_from": "2026-07-17"
-     },
-     {
-      "id": "fe38d71fce0d",
-      "kind": "milestone",
-      "text": "Tilak Varma needs 60 runs for 2,000 T20I runs.",
-      "sample": "1,940 now: official total to 2026-11-02 (https://en.wikipedia.org/wiki/Tilak_Varma)",
-      "score": 1.3,
-      "scope": "in Cricsheet data",
-      "to_verify": true,
-      "coverage": "clear",
-      "coverage_note": "no missing matches in this period",
-      "period_from": "2026-11-02"
-     },
-     {
-      "id": "6e801cf2b624",
-      "kind": "fixture record",
-      "text": "The highest total in India v Sri Lanka matches in T20Is (data since 2005) is 260/5 by India (2017).",
-      "sample": "33 meetings",
-      "score": 1.0,
-      "scope": "in Cricsheet data",
-      "to_verify": true,
-      "coverage": "unchecked",
-      "coverage_note": "official match list checked only Sep 2025 to Nov 2026; Sep 2025 to Sep 2025",
-      "period_from": "2009-02-10"
-     },
-     {
-      "id": "ede6f7c9d126",
-      "kind": "fixture record",
-      "text": "The highest individual score in India v Sri Lanka matches in T20Is (data since 2005) is 118 off 43 by Rohit Sharma (2017).",
-      "sample": "33 meetings",
-      "score": 1.0,
-      "scope": "in Cricsheet data",
-      "to_verify": true,
-      "coverage": "unchecked",
-      "coverage_note": "official match list checked only Sep 2025 to Nov 2026; Sep 2025 to Sep 2025",
-      "period_from": "2009-02-10"
-     }
-    ],
-    "all_count": 7,
-    "dropped": []
-   },
-   "form": {
-    "India": [
-     {
-      "date": "2026-11-01",
-      "opp": "New Zealand",
-      "res": "L",
-      "result": "New Zealand won by 7 wickets",
-      "supplement": false
-     },
-     {
-      "date": "2026-10-30",
-      "opp": "New Zealand",
-      "res": "L",
-      "result": "New Zealand won by 87 runs",
-      "supplement": false
-     },
-     {
-      "date": "2026-10-27",
-      "opp": "New Zealand",
-      "res": "W",
-      "result": "India won by 6 wickets",
-      "supplement": false
-     },
-     {
-      "date": "2026-10-24",
-      "opp": "New Zealand",
-      "res": "W",
-      "result": "India won by 4 wickets",
-      "supplement": false
-     },
-     {
-      "date": "2026-10-22",
-      "opp": "New Zealand",
-      "res": "W",
-      "result": "India won by 4 wickets",
-      "supplement": false
-     }
-    ],
-    "Sri Lanka": [
-     {
-      "date": "2026-10-13",
-      "opp": "Pakistan",
-      "res": "W",
-      "result": "Sri Lanka won by 8 wickets",
-      "supplement": false
-     },
-     {
-      "date": "2026-10-11",
-      "opp": "Pakistan",
-      "res": "L",
-      "result": "Pakistan won by 82 runs",
-      "supplement": false
-     },
-     {
-      "date": "2026-10-09",
-      "opp": "Pakistan",
-      "res": "L",
-      "result": "Pakistan won by 4 wickets",
-      "supplement": false
-     },
-     {
-      "date": "2026-10-03",
-      "opp": "Bangladesh",
-      "res": "W",
-      "result": "Sri Lanka won by 63 runs",
-      "supplement": false
-     },
-     {
-      "date": "2026-10-01",
-      "opp": "India",
-      "res": "L",
-      "result": "India won by 124 runs",
-      "supplement": false
-     }
-    ]
-   },
-   "milestones": [
-    {
-     "team": "Sri Lanka",
-     "player": "Binura Fernando",
-     "what": "25 T20I wickets",
-     "unit": "wickets",
-     "now": 24,
-     "needs": 1,
-     "basis": "official total to 2026-07-17 (https://en.wikipedia.org/wiki/Binura_Fernando) + 3 later matches in the data",
-     "as_of": "2026-07-17",
-     "to_verify": true
-    },
-    {
-     "team": "India",
-     "player": "Tilak Varma",
-     "what": "2,000 T20I runs",
-     "unit": "runs",
-     "now": 1940,
-     "needs": 60,
-     "basis": "official total to 2026-11-02 (https://en.wikipedia.org/wiki/Tilak_Varma)",
-     "as_of": "2026-11-02",
-     "to_verify": true
-    }
+   "teams": [
+    "India",
+    "Sri Lanka"
    ],
-   "badge": "auto-checked"
+   "star": "Mohammed Siraj v Kusal Mendis",
+   "cards": 19
+  },
+  {
+   "key": "wpl",
+   "title": "WPL 2027",
+   "kind": "league",
+   "start": "2027-01-14",
+   "end": "2027-02-07",
+   "matches": 22,
+   "confirmed": 20,
+   "played": 0,
+   "next": {
+    "date": "2027-01-14",
+    "team1": "Royal Challengers Bengaluru",
+    "team2": "Mumbai Indians",
+    "match": "Match 1",
+    "venue": "Kotambi Stadium, Vadodara",
+    "slug": "2027-01-14-royal-challengers-bengaluru-v-mumbai-indians-match-1",
+    "hasPack": true,
+    "competition": "wpl"
+   },
+   "teams": [
+    "Delhi Capitals",
+    "Gujarat Giants",
+    "Mumbai Indians",
+    "Royal Challengers Bengaluru",
+    "UP Warriorz"
+   ],
+   "star": "Ashleigh Gardner v Harmanpreet Kaur",
+   "cards": 10
   }
- },
+ ],
+ "next": [
+  {
+   "slug": "2026-11-25-dubai-capitals-v-desert-vipers-match-6",
+   "date": "2026-11-25",
+   "teams": "Dubai Capitals v Desert Vipers",
+   "match": "Match 6",
+   "series": "ILT20 Season 5",
+   "venue": "Dubai International Stadium",
+   "venueFull": "Dubai International Cricket Stadium",
+   "endDate": null
+  },
+  {
+   "slug": "2026-11-26-abu-dhabi-knight-riders-v-mi-emirates-match-7",
+   "date": "2026-11-26",
+   "teams": "Abu Dhabi Knight Riders v MI Emirates",
+   "match": "Match 7",
+   "series": "ILT20 Season 5",
+   "venue": "Zayed Stadium, Abu Dhabi",
+   "venueFull": "Sheikh Zayed Stadium",
+   "endDate": null
+  },
+  {
+   "slug": "2026-11-27-sharjah-warriorz-v-dubai-capitals-match-8",
+   "date": "2026-11-27",
+   "teams": "Sharjah Warriorz v Dubai Capitals",
+   "match": "Match 8",
+   "series": "ILT20 Season 5",
+   "venue": "Sharjah Stadium",
+   "venueFull": "Sharjah Cricket Stadium",
+   "endDate": null
+  }
+ ],
  "samplePar": [
   {
    "team": "India",
