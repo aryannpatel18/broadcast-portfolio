@@ -13,6 +13,8 @@ const groupOf = (path) => {
   return best?.group;
 };
 
+let closer;
+
 function Panel({ g, open, setOpen, current }) {
   const btn = useRef(null), panel = useRef(null);
   const list = items(g);
@@ -25,10 +27,11 @@ function Panel({ g, open, setOpen, current }) {
     else if (e.key === "ArrowDown") { e.preventDefault(); l[Math.min(i + 1, l.length - 1)]?.focus(); }
     else if (e.key === "ArrowUp") { e.preventDefault(); i <= 0 ? btn.current?.focus() : l[i - 1].focus(); }
   };
-  const cls = `display text-[13px] px-3 py-2.5 inline-flex items-center gap-1.5 border-b-[3px] ${current ? "border-live" : "border-transparent"} hover:text-live`;
-  if (list.length <= 1) return <li><Link to={list[0]?.path || g.path} className={cls}>{g.label}</Link></li>;
+  const cls = `display text-[13px] px-3 h-full inline-flex items-center gap-1.5 border-b-[3px] ${current ? "border-live" : "border-transparent"} hover:text-live`;
+  if (list.length <= 1) return <li className="flex"><Link to={list[0]?.path || g.path} className={cls}>{g.label}</Link></li>;
   return (
-    <li onMouseEnter={() => setOpen(g.id)} onMouseLeave={() => setOpen(null)} onKeyDown={onKey}>
+    // The item fills the bar's height (no gap above the panel) and closing waits a moment, so the pointer can reach the panel.
+    <li className="flex" onMouseEnter={() => { clearTimeout(closer); setOpen(g.id); }} onMouseLeave={() => { closer = setTimeout(() => setOpen((o) => (o === g.id ? null : o)), 250); }} onKeyDown={onKey}>
       <button ref={btn} aria-expanded={isOpen} aria-controls={`mega-${g.id}`} className={cls}
         onClick={() => setOpen(isOpen ? null : g.id)}
         onKeyDown={(e) => { if (["Enter", " ", "ArrowDown"].includes(e.key)) { e.preventDefault(); if (panel.current) panel.current.dataset.kb = "1"; setOpen(g.id); } }}>
@@ -135,7 +138,7 @@ export default function NavV2() {
     <nav data-nav2 aria-label="Main" className="sticky top-0 z-40 bg-studio border-b border-rule">
       <div className="relative mx-auto max-w-[1200px] px-4 h-12 flex items-center gap-4">
         {pathname === "/" ? null : <Link to="/" className="head text-[1.35rem] leading-none whitespace-nowrap shrink-0">Aryan Patel</Link>}
-        <ul className="hidden lg:flex flex-1 justify-center items-center gap-1">
+        <ul className="hidden lg:flex flex-1 justify-center items-stretch self-stretch gap-1">
           {GROUPS.filter((g) => items(g).length).map((g) => <Panel key={g.id} g={g} open={open} setOpen={setOpen} current={cur === g.id} />)}
         </ul>
         <div className="ml-auto lg:ml-0 flex items-center gap-1 shrink-0">
