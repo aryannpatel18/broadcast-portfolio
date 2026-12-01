@@ -1,6 +1,6 @@
 # Verify: Pretoria Capitals v MI Cape Town, Match 27 (2027-02-12)
 
-Data through 2026-11-02. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-02-12-pretoria-capitals-v-mi-cape-town-match-27` in data/published_packs.csv; the pack then shows "verified".
+Data through 2026-11-25. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-02-12-pretoria-capitals-v-mi-cape-town-match-27` in data/published_packs.csv; the pack then shows "verified".
 
 ## Milestones (official total + later matches in the data)
 

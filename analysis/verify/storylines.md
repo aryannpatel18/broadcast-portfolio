@@ -1,9 +1,9 @@
 # Verify: Stat Storylines
 
-Data through 2026-11-02. Rewritten on every refresh; ticks are kept. Tick a line (`[x]`) once the dismissal is on the
+Data through 2026-11-25. Rewritten on every refresh; ticks are kept. Tick a line (`[x]`) once the dismissal is on the
 ESPNcricinfo scorecard (bowler, batter, how out). A story loses its "to verify" tag only when ALL its lines are ticked.
 
-## 6. Jadeja has Cummins' number: 9 Test dismissals
+## 6. Jadeja has Cummins' number: 5 Test dismissals
 
 - [ ] `jadeja_cummins:1062575:1:115.6` 2017-03-16, innings 1, ball 115.6, bowled [scorecard](https://www.espncricinfo.com/ci/engine/match/1062575.html)
 - [ ] `jadeja_cummins:1062576:3:47.4` 2017-03-25, innings 3, ball 47.4, caught [scorecard](https://www.espncricinfo.com/ci/engine/match/1062576.html)

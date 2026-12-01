@@ -21,7 +21,7 @@
   "slug": "2026-12-18-melbourne-stars-v-adelaide-strikers-match-5",
   "venue_full": "Melbourne Cricket Ground"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in the BBL",
  "squads": {
   "Melbourne Stars": {
@@ -98,7 +98,34 @@
    }
   ],
   "last_turning": {
-   "none": "The last meeting is outside the scored matches (2023-26, full-length, full-member)."
+   "id": 1493271,
+   "comp": "BBL",
+   "compKey": "bbl",
+   "date": "2026-01-13",
+   "teams": [
+    "Adelaide Strikers",
+    "Melbourne Stars"
+   ],
+   "series": "Big Bash League",
+   "matchNo": 34,
+   "venue": "MCG, Melbourne",
+   "result": "Melbourne Stars won by 6 wickets",
+   "indicative": false,
+   "finish": null,
+   "decided": {
+    "innings": 1,
+    "ball": "10.2",
+    "battingTeam": "Adelaide Strikers",
+    "score": "42/5",
+    "chanceBat1": 9,
+    "leaderIsBat1": false,
+    "line": "Decided by ball 10.2 of the first innings (Adelaide Strikers 42/5): from there the win chance never came back inside 10-90%."
+   },
+   "major": true,
+   "audience": true,
+   "kind": null,
+   "title": "No turning point",
+   "swing": 0
   }
  },
  "form": {

@@ -1,5 +1,5 @@
 {
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "series": [
   {
    "key": "bgt",
@@ -82,6 +82,13 @@
    },
    "facts": [
     {
+     "text": "Pat Cummins has dismissed Jasprit Bumrah 5 times in Tests (data since 2001), in 49 balls.",
+     "sample": "49 balls",
+     "coverage": "unchecked",
+     "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
+     "to_verify": true
+    },
+    {
      "text": "Ravindra Jadeja has dismissed Pat Cummins 9 times in Tests (data since 2001), in 197 balls.",
      "sample": "197 balls",
      "coverage": "unchecked",
@@ -91,13 +98,6 @@
     {
      "text": "Mitchell Starc has bowled 1041 balls in a row without conceding a six in Tests (data since 2001).",
      "sample": "20980 balls bowled",
-     "coverage": "unchecked",
-     "coverage_note": "no official match list checked for this team",
-     "to_verify": true
-    },
-    {
-     "text": "Marnus Labuschagne needs 8 runs for 5,000 Test runs.",
-     "sample": "4,992 now: official total to 2026-10-01 (https://en.wikipedia.org/wiki/Marnus_Labuschagne) + 3 later matches in the data",
      "coverage": "unchecked",
      "coverage_note": "no official match list checked for this team",
      "to_verify": true
@@ -1304,7 +1304,7 @@
       "footer": {
        "sample": "90 meetings, 11 matches at the ground",
        "coverage": "not checked",
-       "note": "India have played 5 since the data ends: results included, ground numbers may be out of date."
+       "note": "India have played 1 since the data ends: results included, ground numbers may be out of date."
       }
      },
      "milestones": {
@@ -1399,11 +1399,11 @@
        "captain": false,
        "player": "Axar Patel",
        "color": null,
-       "cov": "clear",
-       "covNote": "no missing matches in this period",
+       "cov": "unchecked",
+       "covNote": "official match list checked only Sep 2025 to Nov 2026",
        "footer": {
         "sample": "5 spells, 2026-10-14 to 2026-10-30",
-        "coverage": "clear"
+        "coverage": "not checked"
        }
       },
       {
@@ -1462,11 +1462,11 @@
        "captain": false,
        "player": "Arshdeep Singh",
        "color": null,
-       "cov": "clear",
-       "covNote": "no missing matches in this period",
+       "cov": "unchecked",
+       "covNote": "official match list checked only Sep 2025 to Nov 2026",
        "footer": {
         "sample": "5 spells, 2026-10-22 to 2026-11-01",
-        "coverage": "clear"
+        "coverage": "not checked"
        }
       },
       {
@@ -1525,11 +1525,11 @@
        "captain": false,
        "player": "Abhishek Sharma",
        "color": null,
-       "cov": "clear",
-       "covNote": "no missing matches in this period",
+       "cov": "unchecked",
+       "covNote": "official match list checked only Sep 2025 to Nov 2026",
        "footer": {
         "sample": "5 innings, 2026-10-22 to 2026-11-01",
-        "coverage": "clear"
+        "coverage": "not checked"
        }
       },
       {
@@ -1833,14 +1833,14 @@
     }
    ],
    "held": [
-    "Virat Kohli form: 5 ODI matches for India since the data ends",
-    "Rohit Sharma form: 5 ODI matches for India since the data ends",
-    "Kuldeep Yadav form: 5 ODI matches for India since the data ends",
-    "Shubman Gill form: 5 ODI matches for India since the data ends",
-    "Axar Patel form: 5 ODI matches for India since the data ends",
-    "KL Rahul form: 5 ODI matches for India since the data ends",
-    "Shreyas Iyer form: 5 ODI matches for India since the data ends",
-    "Mohammed Siraj form: 5 ODI matches for India since the data ends"
+    "Virat Kohli form: 1 ODI match for India since the data ends",
+    "Rohit Sharma form: 1 ODI match for India since the data ends",
+    "Kuldeep Yadav form: 1 ODI match for India since the data ends",
+    "Shubman Gill form: 1 ODI match for India since the data ends",
+    "Axar Patel form: 1 ODI match for India since the data ends",
+    "KL Rahul form: 1 ODI match for India since the data ends",
+    "Shreyas Iyer form: 1 ODI match for India since the data ends",
+    "Mohammed Siraj form: 1 ODI match for India since the data ends"
    ],
    "heldMatchups": 0,
    "flagged": []
@@ -1879,13 +1879,13 @@
     "Sydney Thunder"
    ],
    "captains": [],
-   "star": "bbl-mu-chris-jordan-marcus-stoinis",
+   "star": "bbl-mu-chris-jordan-glenn-maxwell",
    "starGraphic": {
-    "id": "bbl-mu-chris-jordan-marcus-stoinis",
+    "id": "bbl-mu-chris-jordan-glenn-maxwell",
     "template": "star",
-    "title": "Chris Jordan v Marcus Stoinis",
+    "title": "Chris Jordan v Glenn Maxwell",
     "bowler": "Chris Jordan",
-    "batter": "Marcus Stoinis",
+    "batter": "Glenn Maxwell",
     "teams": [
      "Sydney Sixers",
      "Melbourne Stars"
@@ -1893,23 +1893,23 @@
     "flag": false,
     "lines": {
      "All T20 in the data": {
-      "balls": 88,
-      "runs": 201,
-      "outs": 2,
-      "sr": 228.41,
-      "dots": 20.5,
-      "since": 2016,
+      "balls": 84,
+      "runs": 149,
+      "outs": 4,
+      "sr": 177.38,
+      "dots": 27.4,
+      "since": 2018,
       "comps": [
        "T20I",
        "IPL",
        "BBL"
       ],
-      "matches": 13
+      "matches": 12
      }
     },
     "fact": {
-     "text": "Chris Jordan has dismissed Marcus Stoinis 2 times in all T20 (data since 2005), in 88 balls.",
-     "sample": "88 balls, 13 matches",
+     "text": "Chris Jordan has dismissed Glenn Maxwell 4 times in all T20 (data since 2005), in 84 balls.",
+     "sample": "84 balls, 12 matches",
      "coverage": "unchecked",
      "coverage_note": "league matches not audited",
      "to_verify": false
@@ -1917,19 +1917,12 @@
     "cov": "unchecked",
     "covNote": "league matches not audited",
     "footer": {
-     "sample": "88 balls, 13 matches",
+     "sample": "84 balls, 12 matches",
      "coverage": "not checked",
      "note": "All T20 = T20I, IPL, BBL. The Hundred left out (100-ball format)."
     }
    },
    "facts": [
-    {
-     "text": "Chris Jordan has dismissed Glenn Maxwell 4 times in all T20 (data since 2005), in 84 balls.",
-     "sample": "84 balls, 12 matches",
-     "coverage": "unchecked",
-     "coverage_note": "league matches not audited",
-     "to_verify": false
-    },
     {
      "text": "Chris Green has dismissed Shai Hope 3 times in all T20 (data since 2005), in 82 balls.",
      "sample": "82 balls, 15 matches",
@@ -1940,6 +1933,13 @@
     {
      "text": "Ben Dwarshuis has dismissed Glenn Maxwell 4 times in all T20 (data since 2005), in 80 balls.",
      "sample": "80 balls, 13 matches",
+     "coverage": "unchecked",
+     "coverage_note": "league matches not audited",
+     "to_verify": false
+    },
+    {
+     "text": "Daniel Sams has dismissed Josh Philippe 3 times in all T20 (data since 2005), in 72 balls.",
+     "sample": "72 balls, 11 matches",
      "coverage": "unchecked",
      "coverage_note": "league matches not audited",
      "to_verify": false
@@ -1954,48 +1954,6 @@
      "team1": "Melbourne Renegades",
      "team2": "Perth Scorchers",
      "matchups": [
-      {
-       "id": "bbl-mu-chris-jordan-marcus-stoinis",
-       "template": "star",
-       "title": "Chris Jordan v Marcus Stoinis",
-       "bowler": "Chris Jordan",
-       "batter": "Marcus Stoinis",
-       "teams": [
-        "Sydney Sixers",
-        "Melbourne Stars"
-       ],
-       "flag": false,
-       "lines": {
-        "All T20 in the data": {
-         "balls": 88,
-         "runs": 201,
-         "outs": 2,
-         "sr": 228.41,
-         "dots": 20.5,
-         "since": 2016,
-         "comps": [
-          "T20I",
-          "IPL",
-          "BBL"
-         ],
-         "matches": 13
-        }
-       },
-       "fact": {
-        "text": "Chris Jordan has dismissed Marcus Stoinis 2 times in all T20 (data since 2005), in 88 balls.",
-        "sample": "88 balls, 13 matches",
-        "coverage": "unchecked",
-        "coverage_note": "league matches not audited",
-        "to_verify": false
-       },
-       "cov": "unchecked",
-       "covNote": "league matches not audited",
-       "footer": {
-        "sample": "88 balls, 13 matches",
-        "coverage": "not checked",
-        "note": "All T20 = T20I, IPL, BBL. The Hundred left out (100-ball format)."
-       }
-      },
       {
        "id": "bbl-mu-chris-jordan-glenn-maxwell",
        "template": "star",
@@ -2197,6 +2155,48 @@
         "sample": "72 balls, 15 matches",
         "coverage": "not checked",
         "note": "All T20 = BBL. The Hundred left out (100-ball format)."
+       }
+      },
+      {
+       "id": "bbl-mu-trent-boult-jonny-bairstow",
+       "template": "star",
+       "title": "Trent Boult v Jonny Bairstow",
+       "bowler": "Trent Boult",
+       "batter": "Jonny Bairstow",
+       "teams": [
+        "Sydney Thunder",
+        "Melbourne Renegades"
+       ],
+       "flag": false,
+       "lines": {
+        "All T20 in the data": {
+         "balls": 65,
+         "runs": 116,
+         "outs": 2,
+         "sr": 178.46,
+         "dots": 40.0,
+         "since": 2013,
+         "comps": [
+          "T20I",
+          "IPL",
+          "SA20"
+         ],
+         "matches": 13
+        }
+       },
+       "fact": {
+        "text": "Trent Boult has dismissed Jonny Bairstow 2 times in all T20 (data since 2005), in 65 balls.",
+        "sample": "65 balls, 13 matches",
+        "coverage": "unchecked",
+        "coverage_note": "league matches not audited",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "65 balls, 13 matches",
+        "coverage": "not checked",
+        "note": "All T20 = T20I, IPL, SA20. The Hundred left out (100-ball format)."
        }
       }
      ],
@@ -2462,65 +2462,65 @@
        "lead": true
       },
       {
-       "id": "bbl-bbl-form-finn-allen",
-       "template": "form",
-       "title": "Finn Allen: last 5 T20 innings",
+       "id": "bbl-bbl-form-peter-siddle",
+       "template": "spells",
+       "title": "Peter Siddle: last 5 T20 spells",
        "items": [
         {
-         "date": "2026-10-22",
-         "comp": "T20I",
-         "opp": "India",
-         "runs": 45,
-         "balls": 24,
-         "out": true
+         "date": "2026-01-21",
+         "comp": "BBL",
+         "opp": "Hobart Hurricanes",
+         "wkts": 0,
+         "runs": 19,
+         "overs": "2"
         },
         {
-         "date": "2026-10-24",
-         "comp": "T20I",
-         "opp": "India",
-         "runs": 16,
-         "balls": 14,
-         "out": true
+         "date": "2026-06-19",
+         "comp": "MLC",
+         "opp": "Los Angeles Knight Riders",
+         "wkts": 2,
+         "runs": 27,
+         "overs": "3"
         },
         {
-         "date": "2026-10-27",
-         "comp": "T20I",
-         "opp": "India",
-         "runs": 40,
-         "balls": 25,
-         "out": true
+         "date": "2026-06-20",
+         "comp": "MLC",
+         "opp": "Texas Super Kings",
+         "wkts": 3,
+         "runs": 36,
+         "overs": "4"
         },
         {
-         "date": "2026-10-30",
-         "comp": "T20I",
-         "opp": "India",
+         "date": "2026-06-24",
+         "comp": "MLC",
+         "opp": "Texas Super Kings",
+         "wkts": 1,
+         "runs": 34,
+         "overs": "4"
+        },
+        {
+         "date": "2026-07-11",
+         "comp": "MLC",
+         "opp": "Seattle Orcas",
+         "wkts": 1,
          "runs": 31,
-         "balls": 17,
-         "out": true
-        },
-        {
-         "date": "2026-11-01",
-         "comp": "T20I",
-         "opp": "India",
-         "runs": 2,
-         "balls": 3,
-         "out": true
+         "overs": "4"
         }
        ],
        "totals": {
-        "runs": 134,
-        "balls": 83,
-        "sr": 161.45
+        "wkts": 7,
+        "runs": 147,
+        "econ": 8.65
        },
        "team": "Melbourne Stars",
        "flag": false,
        "captain": false,
-       "player": "Finn Allen",
+       "player": "Peter Siddle",
        "color": "#00A651",
        "cov": "unchecked",
        "covNote": "league matches not audited",
        "footer": {
-        "sample": "5 innings, 2026-10-22 to 2026-11-01",
+        "sample": "5 spells, 2026-01-21 to 2026-07-11",
         "coverage": "not checked",
         "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
        },
@@ -2707,8 +2707,9 @@
     "Mustafizur Rahman form: ILT20 matches since the data ends",
     "Jonny Bairstow form: ILT20 matches since the data ends",
     "Jake Fraser-McGurk form: 2 T20I matches for Australia since the data ends",
-    "Marcus Stoinis form: 2 T20I matches for Australia since the data ends",
+    "Marcus Stoinis form: ILT20 matches since the data ends",
     "Glenn Maxwell form: 2 T20I matches for Australia since the data ends",
+    "Finn Allen form: ILT20 matches since the data ends",
     "Mitch Marsh form: 2 T20I matches for Australia since the data ends",
     "Tim Seifert form: ILT20 matches since the data ends",
     "Ben Dwarshuis form: 2 T20I matches for Australia since the data ends",
@@ -2716,7 +2717,7 @@
     "Sean Abbott form: 2 T20I matches for Australia since the data ends",
     "Josh Philippe form: 2 T20I matches for Australia since the data ends"
    ],
-   "heldMatchups": 5,
+   "heldMatchups": 8,
    "flagged": [
     "Alex Carey (Adelaide Strikers)",
     "Matt Renshaw (Brisbane Heat)",
@@ -2757,37 +2758,37 @@
     "UP Warriorz"
    ],
    "captains": [],
-   "star": "wpl-mu-ashleigh-gardner-harmanpreet-kaur",
+   "star": "wpl-mu-deepti-sharma-beth-mooney",
    "starGraphic": {
-    "id": "wpl-mu-ashleigh-gardner-harmanpreet-kaur",
+    "id": "wpl-mu-deepti-sharma-beth-mooney",
     "template": "star",
-    "title": "Ashleigh Gardner v Harmanpreet Kaur",
-    "bowler": "Ashleigh Gardner",
-    "batter": "Harmanpreet Kaur",
+    "title": "Deepti Sharma v Beth Mooney",
+    "bowler": "Deepti Sharma",
+    "batter": "Beth Mooney",
     "teams": [
-     "Gujarat Giants",
-     "Mumbai Indians"
+     "UP Warriorz",
+     "Gujarat Giants"
     ],
     "flag": false,
     "lines": {
      "All T20 in the data": {
-      "balls": 152,
-      "runs": 250,
-      "outs": 5,
-      "sr": 164.47,
-      "dots": 30.9,
-      "since": 2018,
+      "balls": 194,
+      "runs": 232,
+      "outs": 6,
+      "sr": 119.59,
+      "dots": 35.1,
+      "since": 2016,
       "comps": [
        "T20I",
        "WPL",
        "WBBL"
       ],
-      "matches": 30
+      "matches": 26
      }
     },
     "fact": {
-     "text": "Ashleigh Gardner has dismissed Harmanpreet Kaur 5 times in all T20 (data since 2009), in 152 balls.",
-     "sample": "152 balls, 30 matches",
+     "text": "Deepti Sharma has dismissed Beth Mooney 6 times in all T20 (data since 2009), in 194 balls.",
+     "sample": "194 balls, 26 matches",
      "coverage": "unchecked",
      "coverage_note": "league matches not audited",
      "to_verify": false
@@ -2795,7 +2796,7 @@
     "cov": "unchecked",
     "covNote": "league matches not audited",
     "footer": {
-     "sample": "152 balls, 30 matches",
+     "sample": "194 balls, 26 matches",
      "coverage": "not checked",
      "note": "All T20 = T20I, WPL, WBBL. The Hundred left out (100-ball format)."
     }
@@ -2832,6 +2833,132 @@
      "team1": "Royal Challengers Bengaluru",
      "team2": "Mumbai Indians",
      "matchups": [
+      {
+       "id": "wpl-mu-deepti-sharma-beth-mooney",
+       "template": "star",
+       "title": "Deepti Sharma v Beth Mooney",
+       "bowler": "Deepti Sharma",
+       "batter": "Beth Mooney",
+       "teams": [
+        "UP Warriorz",
+        "Gujarat Giants"
+       ],
+       "flag": false,
+       "lines": {
+        "All T20 in the data": {
+         "balls": 194,
+         "runs": 232,
+         "outs": 6,
+         "sr": 119.59,
+         "dots": 35.1,
+         "since": 2016,
+         "comps": [
+          "T20I",
+          "WPL",
+          "WBBL"
+         ],
+         "matches": 26
+        }
+       },
+       "fact": {
+        "text": "Deepti Sharma has dismissed Beth Mooney 6 times in all T20 (data since 2009), in 194 balls.",
+        "sample": "194 balls, 26 matches",
+        "coverage": "unchecked",
+        "coverage_note": "league matches not audited",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "194 balls, 26 matches",
+        "coverage": "not checked",
+        "note": "All T20 = T20I, WPL, WBBL. The Hundred left out (100-ball format)."
+       }
+      },
+      {
+       "id": "wpl-mu-marizanne-kapp-beth-mooney",
+       "template": "star",
+       "title": "Marizanne Kapp v Beth Mooney",
+       "bowler": "Marizanne Kapp",
+       "batter": "Beth Mooney",
+       "teams": [
+        "Delhi Capitals",
+        "Gujarat Giants"
+       ],
+       "flag": false,
+       "lines": {
+        "All T20 in the data": {
+         "balls": 194,
+         "runs": 210,
+         "outs": 4,
+         "sr": 108.25,
+         "dots": 49.0,
+         "since": 2018,
+         "comps": [
+          "T20I",
+          "WPL",
+          "WBBL"
+         ],
+         "matches": 24
+        }
+       },
+       "fact": {
+        "text": "Marizanne Kapp has dismissed Beth Mooney 4 times in all T20 (data since 2009), in 194 balls.",
+        "sample": "194 balls, 24 matches",
+        "coverage": "unchecked",
+        "coverage_note": "league matches not audited",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "194 balls, 24 matches",
+        "coverage": "not checked",
+        "note": "All T20 = T20I, WPL, WBBL. The Hundred left out (100-ball format)."
+       }
+      },
+      {
+       "id": "wpl-mu-ashleigh-gardner-smriti-mandhana",
+       "template": "star",
+       "title": "Ashleigh Gardner v Smriti Mandhana",
+       "bowler": "Ashleigh Gardner",
+       "batter": "Smriti Mandhana",
+       "teams": [
+        "Gujarat Giants",
+        "Royal Challengers Bengaluru"
+       ],
+       "flag": false,
+       "lines": {
+        "All T20 in the data": {
+         "balls": 171,
+         "runs": 176,
+         "outs": 8,
+         "sr": 102.92,
+         "dots": 48.5,
+         "since": 2018,
+         "comps": [
+          "T20I",
+          "WPL",
+          "WBBL"
+         ],
+         "matches": 29
+        }
+       },
+       "fact": {
+        "text": "Ashleigh Gardner has dismissed Smriti Mandhana 8 times in all T20 (data since 2009), in 171 balls.",
+        "sample": "171 balls, 29 matches",
+        "coverage": "unchecked",
+        "coverage_note": "league matches not audited",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "171 balls, 29 matches",
+        "coverage": "not checked",
+        "note": "All T20 = T20I, WPL, WBBL. The Hundred left out (100-ball format)."
+       }
+      },
       {
        "id": "wpl-mu-ashleigh-gardner-harmanpreet-kaur",
        "template": "star",
@@ -2875,6 +3002,49 @@
        }
       },
       {
+       "id": "wpl-mu-shabnim-ismail-meg-lanning",
+       "template": "star",
+       "title": "Shabnim Ismail v Meg Lanning",
+       "bowler": "Shabnim Ismail",
+       "batter": "Meg Lanning",
+       "teams": [
+        "Mumbai Indians",
+        "UP Warriorz"
+       ],
+       "flag": false,
+       "lines": {
+        "All T20 in the data": {
+         "balls": 142,
+         "runs": 150,
+         "outs": 3,
+         "sr": 105.63,
+         "dots": 56.3,
+         "since": 2016,
+         "comps": [
+          "T20I",
+          "WPL",
+          "WBBL",
+          "WCPL"
+         ],
+         "matches": 20
+        }
+       },
+       "fact": {
+        "text": "Shabnim Ismail has dismissed Meg Lanning 3 times in all T20 (data since 2009), in 142 balls.",
+        "sample": "142 balls, 20 matches",
+        "coverage": "unchecked",
+        "coverage_note": "league matches not audited",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "142 balls, 20 matches",
+        "coverage": "not checked",
+        "note": "All T20 = T20I, WPL, WBBL, WCPL. The Hundred left out (100-ball format)."
+       }
+      },
+      {
        "id": "wpl-mu-marizanne-kapp-smriti-mandhana",
        "template": "star",
        "title": "Marizanne Kapp v Smriti Mandhana",
@@ -2914,173 +3084,6 @@
         "sample": "142 balls, 20 matches",
         "coverage": "not checked",
         "note": "All T20 = T20I, WPL, WBBL. The Hundred left out (100-ball format)."
-       }
-      },
-      {
-       "id": "wpl-mu-amelia-kerr-ellyse-perry",
-       "template": "star",
-       "title": "Amelia Kerr v Ellyse Perry",
-       "bowler": "Amelia Kerr",
-       "batter": "Ellyse Perry",
-       "teams": [
-        "Mumbai Indians",
-        "Royal Challengers Bengaluru"
-       ],
-       "flag": false,
-       "lines": {
-        "All T20 in the data": {
-         "balls": 135,
-         "runs": 163,
-         "outs": 4,
-         "sr": 120.74,
-         "dots": 34.1,
-         "since": 2018,
-         "comps": [
-          "T20I",
-          "WPL",
-          "WBBL"
-         ],
-         "matches": 21
-        }
-       },
-       "fact": {
-        "text": "Amelia Kerr has dismissed Ellyse Perry 4 times in all T20 (data since 2009), in 135 balls.",
-        "sample": "135 balls, 21 matches",
-        "coverage": "unchecked",
-        "coverage_note": "league matches not audited",
-        "to_verify": false
-       },
-       "cov": "unchecked",
-       "covNote": "league matches not audited",
-       "footer": {
-        "sample": "135 balls, 21 matches",
-        "coverage": "not checked",
-        "note": "All T20 = T20I, WPL, WBBL. The Hundred left out (100-ball format)."
-       }
-      },
-      {
-       "id": "wpl-mu-nat-sciver-brunt-ellyse-perry",
-       "template": "star",
-       "title": "Nat Sciver-Brunt v Ellyse Perry",
-       "bowler": "Nat Sciver-Brunt",
-       "batter": "Ellyse Perry",
-       "teams": [
-        "Mumbai Indians",
-        "Royal Challengers Bengaluru"
-       ],
-       "flag": false,
-       "lines": {
-        "All T20 in the data": {
-         "balls": 129,
-         "runs": 128,
-         "outs": 4,
-         "sr": 99.22,
-         "dots": 38.8,
-         "since": 2013,
-         "comps": [
-          "T20I",
-          "WPL",
-          "WBBL"
-         ],
-         "matches": 25
-        }
-       },
-       "fact": {
-        "text": "Nat Sciver-Brunt has dismissed Ellyse Perry 4 times in all T20 (data since 2009), in 129 balls.",
-        "sample": "129 balls, 25 matches",
-        "coverage": "unchecked",
-        "coverage_note": "league matches not audited",
-        "to_verify": false
-       },
-       "cov": "unchecked",
-       "covNote": "league matches not audited",
-       "footer": {
-        "sample": "129 balls, 25 matches",
-        "coverage": "not checked",
-        "note": "All T20 = T20I, WPL, WBBL. The Hundred left out (100-ball format)."
-       }
-      },
-      {
-       "id": "wpl-mu-hayley-matthews-beth-mooney",
-       "template": "star",
-       "title": "Hayley Matthews v Beth Mooney",
-       "bowler": "Hayley Matthews",
-       "batter": "Beth Mooney",
-       "teams": [
-        "Mumbai Indians",
-        "Gujarat Giants"
-       ],
-       "flag": false,
-       "lines": {
-        "All T20 in the data": {
-         "balls": 126,
-         "runs": 198,
-         "outs": 4,
-         "sr": 157.14,
-         "dots": 24.6,
-         "since": 2017,
-         "comps": [
-          "T20I",
-          "WPL",
-          "WBBL"
-         ],
-         "matches": 19
-        }
-       },
-       "fact": {
-        "text": "Hayley Matthews has dismissed Beth Mooney 4 times in all T20 (data since 2009), in 126 balls.",
-        "sample": "126 balls, 19 matches",
-        "coverage": "unchecked",
-        "coverage_note": "league matches not audited",
-        "to_verify": false
-       },
-       "cov": "unchecked",
-       "covNote": "league matches not audited",
-       "footer": {
-        "sample": "126 balls, 19 matches",
-        "coverage": "not checked",
-        "note": "All T20 = T20I, WPL, WBBL. The Hundred left out (100-ball format)."
-       }
-      },
-      {
-       "id": "wpl-mu-deepti-sharma-nat-sciver-brunt",
-       "template": "star",
-       "title": "Deepti Sharma v Nat Sciver-Brunt",
-       "bowler": "Deepti Sharma",
-       "batter": "Nat Sciver-Brunt",
-       "teams": [
-        "UP Warriorz",
-        "Mumbai Indians"
-       ],
-       "flag": false,
-       "lines": {
-        "All T20 in the data": {
-         "balls": 124,
-         "runs": 165,
-         "outs": 1,
-         "sr": 133.06,
-         "dots": 26.6,
-         "since": 2018,
-         "comps": [
-          "T20I",
-          "WPL"
-         ],
-         "matches": 19
-        }
-       },
-       "fact": {
-        "text": "Deepti Sharma has dismissed Nat Sciver-Brunt 1 time in all T20 (data since 2009), in 124 balls.",
-        "sample": "124 balls, 19 matches",
-        "coverage": "unchecked",
-        "coverage_note": "league matches not audited",
-        "to_verify": false
-       },
-       "cov": "unchecked",
-       "covNote": "league matches not audited",
-       "footer": {
-        "sample": "124 balls, 19 matches",
-        "coverage": "not checked",
-        "note": "All T20 = T20I, WPL. The Hundred left out (100-ball format)."
        }
       }
      ],
@@ -3216,65 +3219,130 @@
        "lead": true
       },
       {
-       "id": "wpl-wpl-form-richa-ghosh",
+       "id": "wpl-wpl-form-smriti-mandhana",
        "template": "form",
-       "title": "Richa Ghosh: last 5 T20 innings",
+       "title": "Smriti Mandhana: last 5 T20 innings",
        "items": [
         {
-         "date": "2026-09-18",
+         "date": "2026-09-13",
          "comp": "T20I",
-         "opp": "Japan",
-         "runs": 12,
-         "balls": 6,
-         "out": false
+         "opp": "Sri Lanka",
+         "runs": 59,
+         "balls": 39,
+         "out": true
         },
         {
          "date": "2026-09-20",
          "comp": "T20I",
          "opp": "Bangladesh",
-         "runs": 2,
-         "balls": 4,
+         "runs": 37,
+         "balls": 19,
          "out": true
         },
         {
          "date": "2026-09-22",
          "comp": "T20I",
          "opp": "Sri Lanka",
-         "runs": 49,
-         "balls": 22,
-         "out": false
+         "runs": 79,
+         "balls": 45,
+         "out": true
         },
         {
          "date": "2026-10-16",
          "comp": "T20I",
          "opp": "Zimbabwe",
-         "runs": 7,
-         "balls": 5,
+         "runs": 9,
+         "balls": 6,
          "out": true
+        },
+        {
+         "date": "2026-10-18",
+         "comp": "T20I",
+         "opp": "Zimbabwe",
+         "runs": 47,
+         "balls": 25,
+         "out": false
+        }
+       ],
+       "totals": {
+        "runs": 231,
+        "balls": 134,
+        "sr": 172.39
+       },
+       "team": "Royal Challengers Bengaluru",
+       "flag": false,
+       "captain": false,
+       "player": "Smriti Mandhana",
+       "color": "#D1171B",
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "5 innings, 2026-09-13 to 2026-10-18",
+        "coverage": "not checked",
+        "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
+       },
+       "lead": true
+      },
+      {
+       "id": "wpl-wpl-form-deepti-sharma",
+       "template": "spells",
+       "title": "Deepti Sharma: last 5 T20 spells",
+       "items": [
+        {
+         "date": "2026-09-20",
+         "comp": "T20I",
+         "opp": "Bangladesh",
+         "wkts": 3,
+         "runs": 7,
+         "overs": "2.4"
+        },
+        {
+         "date": "2026-09-22",
+         "comp": "T20I",
+         "opp": "Sri Lanka",
+         "wkts": 3,
+         "runs": 6,
+         "overs": "4"
+        },
+        {
+         "date": "2026-10-16",
+         "comp": "T20I",
+         "opp": "Zimbabwe",
+         "wkts": 0,
+         "runs": 22,
+         "overs": "4"
+        },
+        {
+         "date": "2026-10-18",
+         "comp": "T20I",
+         "opp": "Zimbabwe",
+         "wkts": 1,
+         "runs": 13,
+         "overs": "3"
         },
         {
          "date": "2026-10-20",
          "comp": "T20I",
          "opp": "Zimbabwe",
-         "runs": 1,
-         "balls": 3,
-         "out": true
+         "wkts": 1,
+         "runs": 18,
+         "overs": "4"
         }
        ],
        "totals": {
-        "runs": 71,
-        "balls": 40,
-        "sr": 177.5
+        "wkts": 8,
+        "runs": 66,
+        "econ": 3.74
        },
-       "team": "Royal Challengers Bengaluru",
+       "team": "UP Warriorz",
        "flag": false,
        "captain": false,
-       "player": "Richa Ghosh",
-       "color": "#D1171B",
+       "player": "Deepti Sharma",
+       "color": "#7A2E8E",
        "cov": "unchecked",
        "covNote": "league matches not audited",
        "footer": {
-        "sample": "5 innings, 2026-09-18 to 2026-10-20",
+        "sample": "5 spells, 2026-09-20 to 2026-10-20",
         "coverage": "not checked",
         "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
        },
@@ -3366,26 +3434,16 @@
     }
    ],
    "held": [
-    "Sophie Devine form: 6 WBBL matches for Perth Scorchers since the data ends",
-    "Beth Mooney form: 6 WBBL matches for Perth Scorchers since the data ends",
-    "Ashleigh Gardner form: 6 WBBL matches for Sydney Sixers since the data ends",
-    "Georgia Wareham form: 6 WBBL matches for Melbourne Renegades since the data ends",
-    "Orla Prendergast form: 8 T20I matches for Ireland since the data ends",
-    "Yastika Bhatia form: 6 WBBL matches for Brisbane Heat since the data ends",
-    "Hayley Matthews form: 6 WBBL matches for Melbourne Renegades since the data ends",
-    "Ellyse Perry form: 6 WBBL matches for Sydney Sixers since the data ends",
-    "Smriti Mandhana form: 7 WBBL matches for Adelaide Strikers since the data ends",
-    "Jess Jonassen form: 6 WBBL matches for Brisbane Heat since the data ends",
-    "Nadine De Klerk form: 6 WBBL matches for Sydney Thunder since the data ends",
-    "Lauren Bell form: 6 WBBL matches for Sydney Thunder since the data ends",
-    "Deepti Sharma form: 5 WBBL matches for Melbourne Stars since the data ends",
-    "Meg Lanning form: 5 WBBL matches for Melbourne Stars since the data ends",
-    "Sophie Ecclestone form: 7 WBBL matches for Adelaide Strikers since the data ends",
-    "Grace Harris form: 6 WBBL matches for Brisbane Heat since the data ends",
-    "Phoebe Litchfield form: 6 WBBL matches for Sydney Thunder since the data ends",
-    "Sophie Molineux form: 6 WBBL matches for Melbourne Renegades since the data ends"
+    "Sophie Devine form: 2 WBBL matches for Perth Scorchers since the data ends",
+    "Beth Mooney form: 2 WBBL matches for Perth Scorchers since the data ends",
+    "Ashleigh Gardner form: 2 WBBL matches for Sydney Sixers since the data ends",
+    "Georgia Wareham form: 1 WBBL match for Melbourne Renegades since the data ends",
+    "Orla Prendergast form: 1 WBBL match for Brisbane Heat since the data ends",
+    "Yastika Bhatia form: 1 WBBL match for Brisbane Heat since the data ends",
+    "Hayley Matthews form: 1 WBBL match for Melbourne Renegades since the data ends",
+    "Ellyse Perry form: 2 WBBL matches for Sydney Sixers since the data ends"
    ],
-   "heldMatchups": 141,
+   "heldMatchups": 51,
    "flagged": []
   }
  ],

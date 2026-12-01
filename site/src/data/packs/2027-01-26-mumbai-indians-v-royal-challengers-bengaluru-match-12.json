@@ -21,7 +21,7 @@
   "slug": "2027-01-26-mumbai-indians-v-royal-challengers-bengaluru-match-12",
   "venue_full": "Wankhede Stadium"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in the WPL",
  "squads": {
   "Mumbai Indians": {
@@ -110,20 +110,22 @@
    "matchNo": 16,
    "venue": "Kotambi Stadium, Vadodara",
    "result": "Mumbai Indians won by 15 runs",
-   "headline": "GJ Naik v Shabnim Ismail",
-   "event": false,
-   "innings": 2,
-   "ball": "4.1",
-   "batter": "GJ Naik",
-   "bowler": "Shabnim Ismail",
-   "battingTeam": "Royal Challengers Bengaluru",
-   "bowlingTeam": "Mumbai Indians",
-   "what": "GJ Naik out, bowled",
-   "situation": "Royal Challengers Bengaluru 31/3, needing 169 off 96 balls",
-   "before": 10,
-   "after": 4,
-   "swing": -5.6,
-   "indicative": true
+   "indicative": true,
+   "finish": null,
+   "decided": {
+    "innings": 2,
+    "ball": "3.5",
+    "battingTeam": "Royal Challengers Bengaluru",
+    "score": "31/3",
+    "chanceBat1": 91,
+    "leaderIsBat1": false,
+    "line": "Decided by ball 3.5 of the second innings (Royal Challengers Bengaluru 31/3): from there the win chance never came back inside 10-90%."
+   },
+   "major": true,
+   "audience": true,
+   "kind": null,
+   "title": "No turning point",
+   "swing": 0
   }
  },
  "form": {
@@ -703,7 +705,7 @@
     }
    },
    {
-    "player": "Nadine De Klerk",
+    "player": "Nadine de Klerk",
     "official": null,
     "data_since": "2024",
     "matches": 10,

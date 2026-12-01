@@ -12,13 +12,13 @@
 | team2_captain                = [[Shubman Gill]] <small>(Tests & ODIs){{Efn|name=Iyer|[[Shreyas Iyer]] captained India in 4th and 5th ODIs}}</small><br />[[Shreyas Iyer]] <small>(T20Is)</small>
 
 | no_of_tests                  = 2
-| team1_tests_won              = 
-| team2_tests_won              = 
-| team1_tests_most_runs        = 
-| team2_tests_most_runs        = 
-| team1_tests_most_wickets     = 
-| team2_tests_most_wickets     = 
-| player_of_test_series        = 
+| team1_tests_won              = 0
+| team2_tests_won              = 0
+| team1_tests_most_runs        = [[Henry Nicholls (cricketer)|Henry Nicholls]] (244)
+| team2_tests_most_runs        = [[KL Rahul]] (223)
+| team1_tests_most_wickets     = [[Kyle Jamieson]] (5)
+| team2_tests_most_wickets     = [[Akash Deep]] (8)
+| player_of_test_series        = [[KL Rahul]] (Ind)
 
 | no_of_ODIs                   = 5
 | team1_ODIs_won               = 1
@@ -40,9 +40,9 @@
 }}
 [[File:New Zealand v India, 1st Test (November 2026) – 01.jpg|thumb|1st Test match between [[New Zealand national cricket team|New Zealand]] and [[India national cricket team|India]] at the [[Basin Reserve]] in [[Wellington]]]]
 
-The [[India national cricket team|India cricket team]] is touring [[New Zealand]] from October to December 2026 to play two [[Test cricket|Tests]], five [[One Day International]]s (ODIs) and five [[Twenty20 International]] (T20I) matches.<ref>{{cite web|url=https://www.icc-cricket.com/news/new-zealand-announce-schedule-for-action-packed-home-summer |title=New Zealand announce schedule for action-packed home summer |work=[[International Cricket Council]] |access-date=23 September 2026}}</ref><ref>{{cite web|url=https://www.cricinfo.com/story/nz-home-summer-to-start-with-blockbuster-all-format-india-tour-1539389 |title=New Zealand home summer to start with blockbuster all-format India tour |work=[[Cricinfo]] |access-date=23 September 2026}}</ref><ref>{{cite web|url=https://www.nzc.nz/news-items/historic-india-mega-tour-headlines-international-home-schedule/ |title=Historic India Mega-Tour Headlines International Home Schedule |work=[[New Zealand Cricket]] |access-date=23 September 2026}}</ref> The Test series forms a part of the [[2025–2027 World Test Championship]] cycle.<ref>{{cite web |title=Men's Future Tours Program |url=https://resources.pulse.icc-cricket.com/ICC/document/2022/08/17/9ecd5af8-4657-475f-ae1e-733b04f69750/Men-s-FTP-upto-2027.pdf |access-date=2 April 2025 |work=[[International Cricket Council]]}}</ref> In June 2026, [[New Zealand Cricket]] (NZC) confirmed the fixtures for the tour, as a part of the 2026 home international season.<ref>{{cite web|url=https://www.cricbuzz.com/cricket-news/139025/india-to-tour-new-zealand-for-multi-format-series-in-october-2026-cricbuzzcom |title=India series headlines New Zealand's bumper home summer |work=[[Cricbuzz]] |access-date=23 September 2026}}</ref> This is the biggest bilateral series played between both nations.<ref>{{cite web |access-date=3 June 2026 |title=12 matches in 40 days: India set for biggest cricket tour to New Zealand in October |url=https://indianexpress.com/article/sports/cricket/india-tour-of-new-zealand-2026-largest-series-12-matches-40-days-10721270/ |website=[[The Indian Express]]}}</ref>
+The [[India national cricket team|India cricket team]] toured [[New Zealand]] from October to December 2026 to play two [[Test cricket|Tests]], five [[One Day International]]s (ODIs) and five [[Twenty20 International]] (T20I) matches.<ref>{{cite web|url=https://www.icc-cricket.com/news/new-zealand-announce-schedule-for-action-packed-home-summer |title=New Zealand announce schedule for action-packed home summer |work=[[International Cricket Council]] |access-date=23 September 2026}}</ref><ref>{{cite web|url=https://www.cricinfo.com/story/nz-home-summer-to-start-with-blockbuster-all-format-india-tour-1539389 |title=New Zealand home summer to start with blockbuster all-format India tour |work=[[Cricinfo]] |access-date=23 September 2026}}</ref><ref>{{cite web|url=https://www.nzc.nz/news-items/historic-india-mega-tour-headlines-international-home-schedule/ |title=Historic India Mega-Tour Headlines International Home Schedule |work=[[New Zealand Cricket]] |access-date=23 September 2026}}</ref> The Test series formed part of the [[2025–2027 World Test Championship]] cycle.<ref>{{cite web |title=Men's Future Tours Program |url=https://resources.pulse.icc-cricket.com/ICC/document/2022/08/17/9ecd5af8-4657-475f-ae1e-733b04f69750/Men-s-FTP-upto-2027.pdf |access-date=2 April 2025 |work=[[International Cricket Council]]}}</ref> In June 2026, [[New Zealand Cricket]] (NZC) confirmed the fixtures for the tour, as a part of the 2026 home international season.<ref>{{cite web|url=https://www.cricbuzz.com/cricket-news/139025/india-to-tour-new-zealand-for-multi-format-series-in-october-2026-cricbuzzcom |title=India series headlines New Zealand's bumper home summer |work=[[Cricbuzz]] |access-date=23 September 2026}}</ref> This was the biggest bilateral series played between both nations.<ref>{{cite web |access-date=3 June 2026 |title=12 matches in 40 days: India set for biggest cricket tour to New Zealand in October |url=https://indianexpress.com/article/sports/cricket/india-tour-of-new-zealand-2026-largest-series-12-matches-40-days-10721270/ |website=[[The Indian Express]]}}</ref>
 
-India won the five-match T20I series by 3–2, after winning the initial three T20Is, despite a late comeback by New Zealand.<ref>{{cite web |first=Alagappan |last=Muthu |date=1 November 2026 |access-date=6 November 2026 |title=T20 cricket and the art of staying one step ahead |url=https://www.cricinfo.com/story/nz-vs-ind-t20-cricket-and-the-art-of-staying-one-step-ahead-1560982 |work=[[Cricinfo]]}}</ref> India also won the five-match ODI series by 3–1.<ref>{{cite web |access-date=15 November 2026 |title=India clinch first ODI series win in NZ in seven years, defend 209 in Tauranga |url=https://indianexpress.com/article/sports/cricket/india-clinch-odi-series-win-new-zealand-defend-209-runs-tauranga-10964007/lite |work=[[The Indian Express]]}}</ref>
+India won the five-match T20I series by 3–2, after winning the initial three T20Is, despite a late comeback by New Zealand.<ref>{{cite web |first=Alagappan |last=Muthu |date=1 November 2026 |access-date=6 November 2026 |title=T20 cricket and the art of staying one step ahead |url=https://www.cricinfo.com/story/nz-vs-ind-t20-cricket-and-the-art-of-staying-one-step-ahead-1560982 |work=[[Cricinfo]]}}</ref> India also won the five-match ODI series by 3–1.<ref>{{cite web |access-date=15 November 2026 |title=India clinch first ODI series win in NZ in seven years, defend 209 in Tauranga |url=https://indianexpress.com/article/sports/cricket/india-clinch-odi-series-win-new-zealand-defend-209-runs-tauranga-10964007/lite |work=[[The Indian Express]]}}</ref> The Test series ended in 0–0 after both the matches were drawn.<ref>{{cite web |first=Sidharth |last=Monga |access-date=1 December 2026 |title=New Zealand and India play out rare 0-0 series after rain spoils last day |url=https://www.cricinfo.com/series/india-in-new-zealand-2026-27-1539421/new-zealand-vs-india-2nd-test-1539443/match-report-5 |work=[[Cricinfo]]}}</ref>
 
 ==Squads==
 {| class="wikitable" style="text-align:center; margin:auto" style=white-space:nowrap
@@ -456,31 +456,33 @@ On 9 October, [[Mark Chapman (cricketer)|Mark Chapman]] and [[Zak Foulkes]] were
 | team1 = {{cr-rt|NZ}}
 | team2 = {{cr|IND}}
 
-| score-team1-inns1 = 
-| runs-team1-inns1 = 
-| wickets-team1-inns1 =
+| score-team1-inns1 = 356 (116.3 overs)
+| runs-team1-inns1 = [[Tom Blundell (cricketer)|Tom Blundell]] 89 (211)
+| wickets-team1-inns1 = [[Akash Deep]] 5/99 (31.3 overs)
 
-| score-team2-inns1 = 
-| runs-team2-inns1 = 
-| wickets-team2-inns1 =
+| score-team2-inns1 = 246 (86.1 overs)
+| runs-team2-inns1 = [[Dhruv Jurel]] 88 (170)
+| wickets-team2-inns1 = [[Kyle Jamieson]] 4/69 (25.1 overs)
 
-| score-team1-inns2 = 
-| runs-team1-inns2 = 
-| wickets-team1-inns2 =
+| score-team1-inns2 = 307/5[[Declaration and forfeiture|d]] (75 overs)
+| runs-team1-inns2 = [[Rachin Ravindra]] 120 (174)
+| wickets-team1-inns2 = [[Jasprit Bumrah]] 2/49 (16 overs)
 
-| score-team2-inns2 = 
-| runs-team2-inns2 = 
-| wickets-team2-inns2 =
+| score-team2-inns2 = 150/1 (65.4 overs)
+| runs-team2-inns2 = [[KL Rahul]] 62[[not out|*]] (185)
+| wickets-team2-inns2 = [[Nathan Smith (New Zealand cricketer)|Nathan Smith]] 1/27 (13 overs)
 
-| result = 
+| result = Match drawn
 | report = [https://www.cricinfo.com/ci/engine/match/1539443.html Scorecard]
 | venue = [[Hagley Oval]], [[Christchurch]]
-| umpires = <!--[[Paul Reiffel]] (Aus)-->
-| motm = 
-| toss = 
+| umpires = [[Richard Illingworth]] (Eng) and [[Paul Reiffel]] (Aus)
+| motm = [[Rachin Ravindra]] (NZ)
+| toss = India won the toss and elected to field.
 | rain =
-| notes =
-| WTC Points =
+| notes = [[Gurnoor Brar]] (Ind) made his Test debut.<ref>{{cite web |access-date=27 November 2026 |title=Gurnoor Brar Makes Test Debut For India, Replaces Prasidh Krishna In Playing XI |url=https://www.news18.com/cricket/gurnoor-brar-makes-test-debut-for-india-in-christchurch-ws-l-10442664.html |work=News18}}</ref>
+* [[Prasidh Krishna]] (Ind) replaced [[Akash Deep]] as [[Substitute (cricket)#Concussion substitute|a concussion substitute]] at the start of New Zealand's second innings (the third innings of the match). He becomes India's first concussion substitute in Tests.<ref>{{cite web |title=Prasidh Krishna replaces Akash Deep as concussion sub for Christchurch Test |url=https://www.cricbuzz.com/cricket-news/141100/prasidh-krishna-replaces-akash-deep-as-concussion-sub-for-christchurch-test |work=[[Cricbuzz]] |date=29 November 2026 |access-date=29 November 2026}}</ref>
+* [[Rachin Ravindra]] (NZ) scored his 2,000th run in Tests.<ref>{{cite web |access-date=30 November 2026 |title=Rachin Ravindra Becomes Joint-Second Fastest New Zealander To Score 2000 Test Runs|url=https://www.news18.com/cricket/rachin-ravindra-becomes-joint-second-fastest-new-zealander-to-score-2000-test-runs-ws-l-10445980.html |work=[[News18]]}}</ref>
+| WTC Points = New Zealand 4, India 4
 }}
 
 ==India A cricket team in New Zealand in 2026–27==

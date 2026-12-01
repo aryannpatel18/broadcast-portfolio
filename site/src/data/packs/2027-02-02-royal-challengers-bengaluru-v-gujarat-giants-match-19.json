@@ -21,7 +21,7 @@
   "slug": "2027-02-02-royal-challengers-bengaluru-v-gujarat-giants-match-19",
   "venue_full": "Wankhede Stadium"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in the WPL",
  "squads": {
   "Royal Challengers Bengaluru": {
@@ -110,20 +110,30 @@
    "matchNo": 12,
    "venue": "Kotambi Stadium, Vadodara",
    "result": "Royal Challengers Bengaluru won by 61 runs",
-   "headline": "Smriti Mandhana v Ashleigh Gardner",
-   "event": false,
-   "innings": 1,
-   "ball": "9.3",
-   "batter": "Smriti Mandhana",
-   "bowler": "Ashleigh Gardner",
-   "battingTeam": "Royal Challengers Bengaluru",
-   "bowlingTeam": "Gujarat Giants",
-   "what": "Smriti Mandhana out, lbw",
-   "situation": "Royal Challengers Bengaluru 69/2 with 64 balls left",
-   "before": 61,
-   "after": 48,
-   "swing": -12.4,
-   "indicative": true
+   "indicative": true,
+   "finish": null,
+   "decided": null,
+   "major": true,
+   "audience": true,
+   "kind": "tight over",
+   "title": "Sayali Satghare's 1-run over",
+   "what": "over 2: Sayali Satghare gave 1 run and took 2 wickets",
+   "innings": 2,
+   "over": 2,
+   "ball": "1.1",
+   "ballEnd": "1.6",
+   "batter": "Anushka Sharma",
+   "bowler": "Sayali Satghare",
+   "battingTeam": "Gujarat Giants",
+   "bowlingTeam": "Royal Challengers Bengaluru",
+   "situation": "Gujarat Giants 3/0, needing 176 off 114 balls",
+   "before": 32,
+   "after": 12,
+   "later": 10,
+   "swing": -20.0,
+   "nextBalls": 12,
+   "phase": "powerplay",
+   "laterLabel": "12 legal balls later"
   }
  },
  "form": {
@@ -458,7 +468,7 @@
     }
    },
    {
-    "player": "Nadine De Klerk",
+    "player": "Nadine de Klerk",
     "official": null,
     "data_since": "2024",
     "matches": 10,

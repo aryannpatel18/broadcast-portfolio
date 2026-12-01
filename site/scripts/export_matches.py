@@ -44,10 +44,11 @@ WL = WL[WL.comp.isin(["ipl", "wpl", "t20i_m_full", "t20i_w_full"])]
 WL_IDS = set(WL.match_id)
 CR = pd.read_parquet(MS / "credits.parquet")
 CR = CR[CR.comp.isin(["ipl", "wpl", "t20i_m_full", "t20i_w_full"]) & CR.match_id.isin(WL_IDS)]
-TP = pd.read_csv(MS / "turning_points.csv")
-TP = TP[TP.comp.isin(["ipl", "wpl", "t20i_m_full", "t20i_w_full"])]
+sys.path.insert(0, str(Path(__file__).parent))
+import turning_common as TC  # noqa: E402
+TPS = TC.load() or {}
 man = json.loads(MAN.read_text(encoding="utf-8")) if MAN.exists() else {}
-VERSION = "2"  # bump to force a full rewrite when the page schema changes
+VERSION = "4"  # bump to force a full rewrite when the page schema changes
 
 
 def ov(balls, bpo=6):
@@ -133,13 +134,10 @@ def win_block(mid):
         for t in (0, 5, 10, 15, 20):
             if t == 0 or (o >= t).any():
                 ticks.append([start + int((o < t).sum()), t, k])
-    t = TP[TP.match_id == mid]
+    t = TPS.get(int(mid))
     tp = None
-    if len(t):
-        x = t.loc[t.swing.abs().idxmax()]
-        tp = {"innings": int(x.innings), "ball": str(x.ball), "batter": nm(x.batter) if x.batter in NAMES else x.batter, "bowler": nm(x.bowler) if x.bowler in NAMES else x.bowler,
-              "battingTeam": x.batting_team, "runs": int(x.batter_runs + x.extras), "wicket": bool(x.is_wicket), "how": x.wicket_type if isinstance(x.wicket_type, str) else None,
-              "before": round(100 * x.p0, 1), "after": round(100 * x.pA, 1), "swing": round(100 * x.swing, 1)}
+    if t:   # turning points v2 (turning_common.py): turning fields flat, plus finish / decided
+        tp = {**(t["turning"] or {"kind": None, "title": "No turning point"}), "finish": t["finish"], "decided": t["decided"]}
     c = CR[CR.match_id == mid].groupby(["pid", "team"]).v.sum().sort_values(ascending=False)
     sw = [{"name": nm(p), "team": tm, "wins": round(float(v), 2)} for (p, tm), v in c.head(3).items()]
     comp = w.comp.iloc[0]

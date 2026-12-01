@@ -21,24 +21,24 @@
   "slug": "2026-12-13-gulf-giants-v-desert-vipers-match-29",
   "venue_full": "Dubai International Cricket Stadium"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in the ILT20",
  "squads": {
   "Gulf Giants": {
-   "source": "players from the last 2 matches: 23 Dec 2025, 28 Dec 2025",
-   "n": 17
+   "source": "players from the last 2 matches: 22 Nov 2026, 24 Nov 2026",
+   "n": 14
   },
   "Desert Vipers": {
-   "source": "players from the last 2 matches: 30 Dec 2025, 04 Jan 2026",
-   "n": 14
+   "source": "players from the last 2 matches: 23 Nov 2026, 25 Nov 2026",
+   "n": 15
   }
  },
  "dataGap": {
   "Gulf Giants": {
    "n": 2,
-   "covered": 1,
-   "pending": 1,
-   "last": "2026-11-24",
+   "covered": 2,
+   "pending": 0,
+   "last": "2026-11-29",
    "total": 2,
    "by": {
     "ilt20": 2
@@ -46,9 +46,9 @@
   },
   "Desert Vipers": {
    "n": 2,
-   "covered": 2,
-   "pending": 0,
-   "last": "2026-11-23",
+   "covered": 1,
+   "pending": 1,
+   "last": "2026-11-29",
    "total": 2,
    "by": {
     "ilt20": 2
@@ -56,15 +56,22 @@
   }
  },
  "h2h": {
-  "matches": 10,
+  "matches": 11,
   "wins": {
-   "Gulf Giants": 3,
+   "Gulf Giants": 4,
    "Desert Vipers": 7
   },
-  "supplement": 0,
+  "supplement": 1,
   "other": 0,
   "since": "2023-01-22",
   "last5": [
+   {
+    "date": "2026-11-29",
+    "match_id": 1557454,
+    "venue": "Dubai International Stadium",
+    "result": "Gulf Giants won by 4 wickets",
+    "supplement": true
+   },
    {
     "date": "2025-12-12",
     "match_id": 1501329,
@@ -92,13 +99,6 @@
     "venue": "Dubai International Stadium",
     "result": "Desert Vipers won by 6 wickets",
     "supplement": false
-   },
-   {
-    "date": "2024-02-03",
-    "match_id": 1406907,
-    "venue": "Dubai International Stadium",
-    "result": "Desert Vipers won by 6 wickets",
-    "supplement": false
    }
   ],
   "last_turning": {
@@ -108,11 +108,32 @@
  "form": {
   "Gulf Giants": [
    {
+    "date": "2026-11-29",
+    "opp": "Desert Vipers",
+    "res": "W",
+    "result": "Gulf Giants won by 4 wickets",
+    "supplement": true
+   },
+   {
+    "date": "2026-11-28",
+    "opp": "Dubai Capitals",
+    "res": "L",
+    "result": "Dubai Capitals won by 6 wickets",
+    "supplement": true
+   },
+   {
+    "date": "2026-11-24",
+    "opp": "MI Emirates",
+    "res": "W",
+    "result": "Gulf Giants won by 6 wickets",
+    "supplement": false
+   },
+   {
     "date": "2026-11-22",
     "opp": "Sharjah Warriorz",
     "res": "W",
     "result": "Gulf Giants won by 7 runs",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2025-12-28",
@@ -120,43 +141,36 @@
     "res": "L",
     "result": "Abu Dhabi Knight Riders won by 32 runs",
     "supplement": false
-   },
-   {
-    "date": "2025-12-23",
-    "opp": "MI Emirates",
-    "res": "L",
-    "result": "MI Emirates won by 8 wickets",
-    "supplement": false
-   },
-   {
-    "date": "2025-12-21",
-    "opp": "Dubai Capitals",
-    "res": "L",
-    "result": "Dubai Capitals won by 6 wickets",
-    "supplement": false
-   },
-   {
-    "date": "2025-12-18",
-    "opp": "Abu Dhabi Knight Riders",
-    "res": "L",
-    "result": "Abu Dhabi Knight Riders won by 4 wickets",
-    "supplement": false
    }
   ],
   "Desert Vipers": [
+   {
+    "date": "2026-11-29",
+    "opp": "Gulf Giants",
+    "res": "L",
+    "result": "Gulf Giants won by 4 wickets",
+    "supplement": true
+   },
+   {
+    "date": "2026-11-25",
+    "opp": "Dubai Capitals",
+    "res": "L",
+    "result": "Dubai Capitals won by 45 runs",
+    "supplement": false
+   },
    {
     "date": "2026-11-23",
     "opp": "Sharjah Warriorz",
     "res": "W",
     "result": "Desert Vipers won by 6 wickets",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2026-11-21",
     "opp": "MI Emirates",
     "res": "L",
     "result": "MI Emirates won by 52 runs",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2026-01-04",
@@ -164,25 +178,24 @@
     "res": "W",
     "result": "Desert Vipers won by 46 runs",
     "supplement": false
-   },
-   {
-    "date": "2025-12-30",
-    "opp": "MI Emirates",
-    "res": "W",
-    "result": "Desert Vipers won by 45 runs",
-    "supplement": false
-   },
-   {
-    "date": "2025-12-26",
-    "opp": "Sharjah Warriorz",
-    "res": "W",
-    "result": "Desert Vipers won by 5 wickets",
-    "supplement": false
    }
   ]
  },
  "series": {
-  "played": 0
+  "played": 1,
+  "supplement": 1,
+  "wins": {
+   "Gulf Giants": 1,
+   "Desert Vipers": 0
+  },
+  "games": [
+   {
+    "date": "2026-11-29",
+    "result": "Gulf Giants won by 4 wickets"
+   }
+  ],
+  "top_bat": [],
+  "top_bowl": []
  },
  "captains": [
   {
@@ -201,15 +214,15 @@
   "names": [
    "Dubai International Cricket Stadium"
   ],
-  "matches": 61,
+  "matches": 65,
   "first": "2023-01-13",
   "teams": {
    "Gulf Giants": {
-    "played": 26,
-    "won": 12
+    "played": 27,
+    "won": 13
    },
    "Desert Vipers": {
-    "played": 29,
+    "played": 31,
     "won": 19
    }
   },
@@ -219,23 +232,23 @@
    "team": "Dubai Capitals",
    "date": "2025-02-02"
   },
-  "avg_first_innings": 161.4,
-  "n_first_innings": 61,
+  "avg_first_innings": 160.6,
+  "n_first_innings": 65,
   "par_recent": {
-   "avg": 161.4,
-   "n": 61,
+   "avg": 160.6,
+   "n": 65,
    "years": 5
   },
   "results": {
-   "bat_first_won": 22,
-   "chase_won": 38,
-   "n": 60
+   "bat_first_won": 25,
+   "chase_won": 39,
+   "n": 64
   },
   "toss": {
-   "chose_bat": 5,
-   "chose_field": 56,
-   "toss_winner_won": 39,
-   "n": 60
+   "chose_bat": 7,
+   "chose_field": 58,
+   "toss_winner_won": 40,
+   "n": 64
   },
   "highest_chase": {
    "runs": 196,
@@ -252,35 +265,35 @@
    "Gulf Giants": {
     "batting": {
      "death": {
-      "rr": 8.45,
-      "wkts": 22,
-      "balls": 260
+      "rr": 8.4,
+      "wkts": 24,
+      "balls": 267
      },
      "middle": {
-      "rr": 8.1,
-      "wkts": 24,
-      "balls": 538
+      "rr": 7.61,
+      "wkts": 22,
+      "balls": 533
      },
      "powerplay": {
-      "rr": 8.32,
-      "wkts": 21,
+      "rr": 7.95,
+      "wkts": 23,
       "balls": 360
      }
     },
     "bowling": {
      "death": {
-      "rr": 10.98,
-      "wkts": 17,
-      "balls": 252
+      "rr": 9.76,
+      "wkts": 18,
+      "balls": 249
      },
      "middle": {
-      "rr": 8.07,
-      "wkts": 16,
+      "rr": 7.78,
+      "wkts": 19,
       "balls": 540
      },
      "powerplay": {
-      "rr": 7.57,
-      "wkts": 15,
+      "rr": 7.75,
+      "wkts": 16,
       "balls": 360
      }
     },
@@ -289,35 +302,35 @@
    "Desert Vipers": {
     "batting": {
      "death": {
-      "rr": 10.85,
-      "wkts": 20,
-      "balls": 246
+      "rr": 9.72,
+      "wkts": 19,
+      "balls": 232
      },
      "middle": {
-      "rr": 8.18,
-      "wkts": 16,
+      "rr": 7.81,
+      "wkts": 26,
       "balls": 533
      },
      "powerplay": {
-      "rr": 7.48,
+      "rr": 7.72,
       "wkts": 13,
       "balls": 360
      }
     },
     "bowling": {
      "death": {
-      "rr": 9.65,
-      "wkts": 24,
+      "rr": 9.15,
+      "wkts": 29,
       "balls": 263
      },
      "middle": {
       "rr": 7.48,
-      "wkts": 27,
+      "wkts": 29,
       "balls": 540
      },
      "powerplay": {
-      "rr": 7.12,
-      "wkts": 19,
+      "rr": 7.65,
+      "wkts": 16,
       "balls": 360
      }
     },
@@ -329,49 +342,49 @@
   "Gulf Giants": {
    "matches": 10,
    "pace": {
-    "runs": 689,
-    "balls": 490,
-    "outs": 28,
-    "sr": 140.61,
-    "avg": 24.61
+    "runs": 657,
+    "balls": 496,
+    "outs": 29,
+    "sr": 132.46,
+    "avg": 22.66
    },
    "spin": {
-    "runs": 347,
-    "balls": 310,
-    "outs": 15,
-    "sr": 111.94,
-    "avg": 23.13
+    "runs": 341,
+    "balls": 301,
+    "outs": 14,
+    "sr": 113.29,
+    "avg": 24.36
    },
    "unknown": {
-    "runs": 478,
-    "balls": 359,
-    "outs": 20,
-    "sr": 133.15,
-    "avg": 23.9
+    "runs": 454,
+    "balls": 365,
+    "outs": 22,
+    "sr": 124.38,
+    "avg": 20.64
    }
   },
   "Desert Vipers": {
    "matches": 10,
    "pace": {
-    "runs": 555,
-    "balls": 396,
-    "outs": 16,
-    "sr": 140.15,
-    "avg": 34.69
+    "runs": 576,
+    "balls": 417,
+    "outs": 20,
+    "sr": 138.13,
+    "avg": 28.8
    },
    "spin": {
-    "runs": 348,
-    "balls": 294,
-    "outs": 11,
-    "sr": 118.37,
-    "avg": 31.64
+    "runs": 341,
+    "balls": 312,
+    "outs": 15,
+    "sr": 109.29,
+    "avg": 22.73
    },
    "unknown": {
-    "runs": 637,
-    "balls": 452,
-    "outs": 17,
-    "sr": 140.93,
-    "avg": 37.47
+    "runs": 549,
+    "balls": 398,
+    "outs": 21,
+    "sr": 137.94,
+    "avg": 26.14
    }
   }
  },
@@ -379,215 +392,71 @@
  "players": {
   "Gulf Giants": [
    {
-    "player": "JM Vince",
+    "player": "Akeal Hosein",
     "official": null,
     "data_since": "2023",
-    "matches": 42,
-    "runs": 1239,
-    "balls": 967,
-    "outs": 38,
-    "sr": 128.13,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
+    "matches": 31,
+    "runs": 146,
+    "balls": 177,
+    "outs": 11,
+    "sr": 82.49,
+    "wkts": 22,
+    "balls_bowled": 629,
+    "econ": 7.07,
     "last10": {
      "inns": 10,
-     "runs": 191,
-     "balls": 172
+     "runs": 101,
+     "balls": 97
     }
    },
    {
-    "player": "Aayan Afzal Khan",
+    "player": "D Wiese",
     "official": null,
     "data_since": "2023",
-    "matches": 26,
-    "runs": 94,
-    "balls": 101,
+    "matches": 13,
+    "runs": 111,
+    "balls": 99,
     "outs": 7,
-    "sr": 93.07,
-    "wkts": 24,
-    "balls_bowled": 335,
-    "econ": 6.59,
+    "sr": 112.12,
+    "wkts": 23,
+    "balls_bowled": 276,
+    "econ": 6.54,
     "last10": {
      "inns": 10,
-     "runs": 79,
-     "balls": 82
-    }
-   },
-   {
-    "player": "Rahmanullah Gurbaz",
-    "official": null,
-    "data_since": "2023",
-    "matches": 29,
-    "runs": 567,
-    "balls": 398,
-    "outs": 29,
-    "sr": 142.46,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 10,
-     "runs": 246,
-     "balls": 165
+     "runs": 111,
+     "balls": 99
     }
    },
    {
     "player": "Azmatullah Omarzai",
     "official": null,
     "data_since": "2025",
-    "matches": 10,
-    "runs": 233,
-    "balls": 170,
-    "outs": 9,
-    "sr": 137.06,
-    "wkts": 12,
-    "balls_bowled": 162,
-    "econ": 9.37,
-    "last10": {
-     "inns": 10,
-     "runs": 233,
-     "balls": 170
-    }
-   },
-   {
-    "player": "MR Adair",
-    "official": null,
-    "data_since": "2025",
-    "matches": 17,
-    "runs": 89,
-    "balls": 72,
-    "outs": 6,
-    "sr": 123.61,
-    "wkts": 17,
-    "balls_bowled": 353,
-    "econ": 7.38,
-    "last10": {
-     "inns": 10,
-     "runs": 89,
-     "balls": 72
-    }
-   },
-   {
-    "player": "Kyle Mayers",
-    "official": null,
-    "data_since": "2025",
-    "matches": 15,
-    "runs": 318,
-    "balls": 242,
-    "outs": 14,
-    "sr": 131.4,
-    "wkts": 6,
-    "balls_bowled": 123,
-    "econ": 8.73,
-    "last10": {
-     "inns": 10,
-     "runs": 233,
-     "balls": 177
-    }
-   },
-   {
-    "player": "Moeen Ali",
-    "official": null,
-    "data_since": "2023",
-    "matches": 17,
-    "runs": 344,
-    "balls": 292,
-    "outs": 17,
-    "sr": 117.81,
-    "wkts": 3,
-    "balls_bowled": 120,
-    "econ": 8.25,
-    "last10": {
-     "inns": 10,
-     "runs": 268,
-     "balls": 224
-    }
-   },
-   {
-    "player": "Ali Khan",
-    "official": null,
-    "data_since": "2023",
-    "matches": 16,
-    "runs": 17,
-    "balls": 30,
-    "outs": 2,
-    "sr": 56.67,
+    "matches": 12,
+    "runs": 256,
+    "balls": 191,
+    "outs": 11,
+    "sr": 134.03,
     "wkts": 14,
-    "balls_bowled": 280,
-    "econ": 10.46,
+    "balls_bowled": 210,
+    "econ": 8.74,
     "last10": {
-     "inns": 3,
-     "runs": 17,
-     "balls": 30
+     "inns": 10,
+     "runs": 203,
+     "balls": 163
     }
    },
    {
-    "player": "Zuhaib Zubair",
+    "player": "Blessing Muzarabani",
     "official": null,
     "data_since": "2024",
-    "matches": 11,
-    "runs": 7,
-    "balls": 11,
-    "outs": 0,
-    "sr": 63.64,
-    "wkts": 12,
-    "balls_bowled": 168,
-    "econ": 8.25,
-    "last10": {
-     "inns": 4,
-     "runs": 7,
-     "balls": 11
-    }
-   },
-   {
-    "player": "FJ Klaassen",
-    "official": null,
-    "data_since": "2023",
-    "matches": 9,
-    "runs": 8,
-    "balls": 7,
-    "outs": 0,
-    "sr": 114.29,
-    "wkts": 10,
-    "balls_bowled": 198,
-    "econ": 8.52,
-    "last10": {
-     "inns": 2,
-     "runs": 8,
-     "balls": 7
-    }
-   },
-   {
-    "player": "Liam Dawson",
-    "official": null,
-    "data_since": "2023",
-    "matches": 12,
-    "runs": 89,
-    "balls": 59,
-    "outs": 4,
-    "sr": 150.85,
-    "wkts": 5,
-    "balls_bowled": 180,
-    "econ": 7.8,
-    "last10": {
-     "inns": 6,
-     "runs": 89,
-     "balls": 59
-    }
-   },
-   {
-    "player": "Tabraiz Shamsi",
-    "official": null,
-    "data_since": "2025",
-    "matches": 5,
+    "matches": 18,
     "runs": 0,
     "balls": 0,
     "outs": 0,
     "sr": null,
-    "wkts": 4,
-    "balls_bowled": 102,
-    "econ": 8.12,
+    "wkts": 23,
+    "balls_bowled": 379,
+    "econ": 7.28,
     "last10": {
      "inns": 0,
      "runs": 0,
@@ -595,53 +464,89 @@
     }
    },
    {
-    "player": "L Tucker",
+    "player": "Rahmanullah Gurbaz",
     "official": null,
     "data_since": "2023",
+    "matches": 31,
+    "runs": 570,
+    "balls": 410,
+    "outs": 31,
+    "sr": 139.02,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 234,
+     "balls": 168
+    }
+   },
+   {
+    "player": "AS Joseph",
+    "official": null,
+    "data_since": "2025",
+    "matches": 12,
+    "runs": 3,
+    "balls": 6,
+    "outs": 2,
+    "sr": 50.0,
+    "wkts": 18,
+    "balls_bowled": 278,
+    "econ": 8.42,
+    "last10": {
+     "inns": 3,
+     "runs": 3,
+     "balls": 6
+    }
+   },
+   {
+    "player": "Liam Livingstone",
+    "official": null,
+    "data_since": "2024",
+    "matches": 16,
+    "runs": 260,
+    "balls": 187,
+    "outs": 14,
+    "sr": 139.04,
+    "wkts": 4,
+    "balls_bowled": 90,
+    "econ": 7.53,
+    "last10": {
+     "inns": 10,
+     "runs": 124,
+     "balls": 104
+    }
+   },
+   {
+    "player": "Ibrahim Zadran",
+    "official": null,
+    "data_since": "2025",
     "matches": 6,
-    "runs": 99,
-    "balls": 88,
-    "outs": 6,
-    "sr": 112.5,
+    "runs": 179,
+    "balls": 138,
+    "outs": 5,
+    "sr": 129.71,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 6,
-     "runs": 99,
-     "balls": 88
-    }
-   },
-   {
-    "player": "Asif Khan",
-    "official": null,
-    "data_since": "2025",
-    "matches": 4,
-    "runs": 67,
-    "balls": 63,
-    "outs": 2,
-    "sr": 106.35,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 4,
-     "runs": 67,
-     "balls": 63
+     "runs": 179,
+     "balls": 138
     }
    },
    {
     "player": "Haider Razzaq",
     "official": null,
     "data_since": "2025",
-    "matches": 5,
+    "matches": 7,
     "runs": 0,
     "balls": 1,
     "outs": 1,
     "sr": 0.0,
-    "wkts": 2,
-    "balls_bowled": 72,
-    "econ": 8.58,
+    "wkts": 4,
+    "balls_bowled": 105,
+    "econ": 8.06,
     "last10": {
      "inns": 1,
      "runs": 0,
@@ -649,217 +554,17 @@
     }
    },
    {
-    "player": "SR Dickson",
+    "player": "Shamar Joseph",
     "official": null,
-    "data_since": "2025",
-    "matches": 4,
-    "runs": 12,
-    "balls": 13,
-    "outs": 3,
-    "sr": 92.31,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 4,
-     "runs": 12,
-     "balls": 13
-    }
-   },
-   {
-    "player": "BI Kellaway",
-    "official": null,
-    "data_since": "2025",
+    "data_since": "2026",
     "matches": 1,
-    "runs": 5,
-    "balls": 8,
-    "outs": 1,
-    "sr": 62.5,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 1,
-     "runs": 5,
-     "balls": 8
-    }
-   }
-  ],
-  "Desert Vipers": [
-   {
-    "player": "Sam Curran",
-    "official": null,
-    "data_since": "2024",
-    "matches": 27,
-    "runs": 808,
-    "balls": 601,
-    "outs": 16,
-    "sr": 134.44,
-    "wkts": 18,
-    "balls_bowled": 528,
-    "econ": 8.48,
-    "last10": {
-     "inns": 10,
-     "runs": 371,
-     "balls": 267
-    }
-   },
-   {
-    "player": "DW Lawrence",
-    "official": null,
-    "data_since": "2023",
-    "matches": 28,
-    "runs": 595,
-    "balls": 442,
-    "outs": 22,
-    "sr": 134.62,
-    "wkts": 6,
-    "balls_bowled": 198,
-    "econ": 7.09,
-    "last10": {
-     "inns": 10,
-     "runs": 237,
-     "balls": 179
-    }
-   },
-   {
-    "player": "Khuzaima Tanveer",
-    "official": null,
-    "data_since": "2025",
-    "matches": 18,
-    "runs": 94,
-    "balls": 49,
-    "outs": 4,
-    "sr": 191.84,
-    "wkts": 24,
-    "balls_bowled": 366,
-    "econ": 7.82,
-    "last10": {
-     "inns": 7,
-     "runs": 94,
-     "balls": 49
-    }
-   },
-   {
-    "player": "David Payne",
-    "official": null,
-    "data_since": "2025",
-    "matches": 17,
-    "runs": 9,
-    "balls": 8,
-    "outs": 1,
-    "sr": 112.5,
-    "wkts": 27,
-    "balls_bowled": 402,
-    "econ": 8.1,
-    "last10": {
-     "inns": 1,
-     "runs": 9,
-     "balls": 8
-    }
-   },
-   {
-    "player": "MDE Holden",
-    "official": null,
-    "data_since": "2024",
-    "matches": 20,
-    "runs": 656,
-    "balls": 500,
-    "outs": 17,
-    "sr": 131.2,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 10,
-     "runs": 343,
-     "balls": 269
-    }
-   },
-   {
-    "player": "AGS Gous",
-    "official": null,
-    "data_since": "2024",
-    "matches": 17,
-    "runs": 524,
-    "balls": 345,
-    "outs": 15,
-    "sr": 151.88,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 10,
-     "runs": 334,
-     "balls": 202
-    }
-   },
-   {
-    "player": "Fakhar Zaman",
-    "official": null,
-    "data_since": "2025",
-    "matches": 21,
-    "runs": 482,
-    "balls": 374,
-    "outs": 20,
-    "sr": 128.88,
-    "wkts": 0,
-    "balls_bowled": 3,
-    "econ": 14.0,
-    "last10": {
-     "inns": 10,
-     "runs": 222,
-     "balls": 185
-    }
-   },
-   {
-    "player": "Jason Roy",
-    "official": null,
-    "data_since": "2024",
-    "matches": 17,
-    "runs": 375,
-    "balls": 330,
-    "outs": 16,
-    "sr": 113.64,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 10,
-     "runs": 265,
-     "balls": 225
-    }
-   },
-   {
-    "player": "Naseem Shah",
-    "official": null,
-    "data_since": "2025",
-    "matches": 8,
-    "runs": 8,
-    "balls": 6,
-    "outs": 1,
-    "sr": 133.33,
-    "wkts": 12,
-    "balls_bowled": 185,
-    "econ": 6.97,
-    "last10": {
-     "inns": 2,
-     "runs": 8,
-     "balls": 6
-    }
-   },
-   {
-    "player": "Usman Tariq",
-    "official": null,
-    "data_since": "2025",
-    "matches": 2,
     "runs": 0,
     "balls": 0,
     "outs": 0,
     "sr": null,
-    "wkts": 5,
-    "balls_bowled": 48,
-    "econ": 6.62,
+    "wkts": 3,
+    "balls_bowled": 18,
+    "econ": 3.0,
     "last10": {
      "inns": 0,
      "runs": 0,
@@ -867,75 +572,347 @@
     }
    },
    {
-    "player": "Hassan Nawaz",
+    "player": "David Miller",
     "official": null,
-    "data_since": "2025",
-    "matches": 10,
-    "runs": 124,
-    "balls": 98,
-    "outs": 8,
-    "sr": 126.53,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 47,
+    "balls": 32,
+    "outs": 1,
+    "sr": 146.88,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
-     "inns": 10,
-     "runs": 124,
-     "balls": 98
+     "inns": 1,
+     "runs": 47,
+     "balls": 32
     }
    },
    {
-    "player": "TC Bruce",
+    "player": "D Parashar",
     "official": null,
     "data_since": "2025",
-    "matches": 4,
-    "runs": 25,
-    "balls": 19,
+    "matches": 5,
+    "runs": 20,
+    "balls": 23,
+    "outs": 2,
+    "sr": 86.96,
+    "wkts": 1,
+    "balls_bowled": 34,
+    "econ": 7.06,
+    "last10": {
+     "inns": 2,
+     "runs": 20,
+     "balls": 23
+    }
+   },
+   {
+    "player": "Heinrich Klaasen",
+    "official": null,
+    "data_since": "2026",
+    "matches": 2,
+    "runs": 17,
+    "balls": 21,
     "outs": 1,
-    "sr": 131.58,
+    "sr": 80.95,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 2,
+     "runs": 17,
+     "balls": 21
+    }
+   },
+   {
+    "player": "S Kalyan",
+    "official": null,
+    "data_since": "2024",
+    "matches": 4,
+    "runs": 8,
+    "balls": 18,
+    "outs": 4,
+    "sr": 44.44,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 4,
-     "runs": 25,
-     "balls": 19
+     "runs": 8,
+     "balls": 18
+    }
+   }
+  ],
+  "Desert Vipers": [
+   {
+    "player": "Khuzaima Tanveer",
+    "official": null,
+    "data_since": "2025",
+    "matches": 21,
+    "runs": 104,
+    "balls": 58,
+    "outs": 6,
+    "sr": 179.31,
+    "wkts": 32,
+    "balls_bowled": 438,
+    "econ": 8.03,
+    "last10": {
+     "inns": 9,
+     "runs": 104,
+     "balls": 58
+    }
+   },
+   {
+    "player": "Shimron Hetmeyer",
+    "official": null,
+    "data_since": "2023",
+    "matches": 41,
+    "runs": 821,
+    "balls": 547,
+    "outs": 30,
+    "sr": 150.09,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 175,
+     "balls": 115
+    }
+   },
+   {
+    "player": "Tom Curran",
+    "official": null,
+    "data_since": "2023",
+    "matches": 19,
+    "runs": 328,
+    "balls": 239,
+    "outs": 10,
+    "sr": 137.24,
+    "wkts": 17,
+    "balls_bowled": 396,
+    "econ": 8.76,
+    "last10": {
+     "inns": 10,
+     "runs": 262,
+     "balls": 186
+    }
+   },
+   {
+    "player": "AGS Gous",
+    "official": null,
+    "data_since": "2024",
+    "matches": 20,
+    "runs": 579,
+    "balls": 402,
+    "outs": 18,
+    "sr": 144.03,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 361,
+     "balls": 235
+    }
+   },
+   {
+    "player": "Fakhar Zaman",
+    "official": null,
+    "data_since": "2025",
+    "matches": 24,
+    "runs": 521,
+    "balls": 410,
+    "outs": 23,
+    "sr": 127.07,
+    "wkts": 0,
+    "balls_bowled": 3,
+    "econ": 14.0,
+    "last10": {
+     "inns": 10,
+     "runs": 211,
+     "balls": 173
+    }
+   },
+   {
+    "player": "JM Clarke",
+    "official": null,
+    "data_since": "2023",
+    "matches": 23,
+    "runs": 496,
+    "balls": 383,
+    "outs": 23,
+    "sr": 129.5,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 244,
+     "balls": 198
+    }
+   },
+   {
+    "player": "Naseem Shah",
+    "official": null,
+    "data_since": "2025",
+    "matches": 10,
+    "runs": 10,
+    "balls": 15,
+    "outs": 2,
+    "sr": 66.67,
+    "wkts": 15,
+    "balls_bowled": 226,
+    "econ": 7.17,
+    "last10": {
+     "inns": 3,
+     "runs": 10,
+     "balls": 15
+    }
+   },
+   {
+    "player": "Mujeeb Ur Rahman",
+    "official": null,
+    "data_since": "2023",
+    "matches": 13,
+    "runs": 9,
+    "balls": 12,
+    "outs": 2,
+    "sr": 75.0,
+    "wkts": 9,
+    "balls_bowled": 266,
+    "econ": 8.55,
+    "last10": {
+     "inns": 5,
+     "runs": 9,
+     "balls": 12
+    }
+   },
+   {
+    "player": "Shadab Khan",
+    "official": null,
+    "data_since": "2024",
+    "matches": 6,
+    "runs": 52,
+    "balls": 41,
+    "outs": 3,
+    "sr": 126.83,
+    "wkts": 5,
+    "balls_bowled": 108,
+    "econ": 9.06,
+    "last10": {
+     "inns": 5,
+     "runs": 52,
+     "balls": 41
+    }
+   },
+   {
+    "player": "Babar Azam",
+    "official": null,
+    "data_since": "2026",
+    "matches": 2,
+    "runs": 87,
+    "balls": 53,
+    "outs": 2,
+    "sr": 164.15,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 2,
+     "runs": 87,
+     "balls": 53
+    }
+   },
+   {
+    "player": "Nangeyalia Kharote",
+    "official": null,
+    "data_since": "2026",
+    "matches": 2,
+    "runs": 7,
+    "balls": 14,
+    "outs": 2,
+    "sr": 50.0,
+    "wkts": 1,
+    "balls_bowled": 24,
+    "econ": 7.5,
+    "last10": {
+     "inns": 2,
+     "runs": 7,
+     "balls": 14
     }
    },
    {
     "player": "V Aravind",
     "official": null,
     "data_since": "2023",
-    "matches": 3,
-    "runs": 10,
-    "balls": 13,
-    "outs": 1,
-    "sr": 76.92,
+    "matches": 4,
+    "runs": 31,
+    "balls": 24,
+    "outs": 2,
+    "sr": 129.17,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
-     "inns": 3,
-     "runs": 10,
-     "balls": 13
+     "inns": 4,
+     "runs": 31,
+     "balls": 24
     }
    },
    {
     "player": "S Pahal",
     "official": null,
     "data_since": "2025",
-    "matches": 2,
-    "runs": 4,
-    "balls": 2,
+    "matches": 3,
+    "runs": 6,
+    "balls": 6,
     "outs": 1,
-    "sr": 200.0,
+    "sr": 100.0,
     "wkts": 0,
-    "balls_bowled": 18,
+    "balls_bowled": 24,
+    "econ": 6.0,
+    "last10": {
+     "inns": 2,
+     "runs": 6,
+     "balls": 6
+    }
+   },
+   {
+    "player": "Mohammad Saleem",
+    "official": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 0,
+    "balls": 0,
+    "outs": 0,
+    "sr": null,
+    "wkts": 0,
+    "balls_bowled": 7,
+    "econ": 14.57,
+    "last10": {
+     "inns": 0,
+     "runs": 0,
+     "balls": 0
+    }
+   },
+   {
+    "player": "Hunain Shah",
+    "official": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 0,
+    "balls": 0,
+    "outs": 0,
+    "sr": null,
+    "wkts": 0,
+    "balls_bowled": 6,
     "econ": 5.0,
     "last10": {
-     "inns": 1,
-     "runs": 4,
-     "balls": 2
+     "inns": 0,
+     "runs": 0,
+     "balls": 0
     }
    }
   ]
@@ -947,55 +924,28 @@
  },
  "milestonesDropped": [],
  "facts": {
-  "top": [
-   {
-    "id": "9c07af92b7cf",
-    "kind": "head to head",
-    "text": "Gulf Giants have not beaten Desert Vipers in the ILT20 (data since 2023) since February 2023: 6 matches without a win.",
-    "sample": "10 meetings",
-    "score": 1.81,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "coverage not audited for this competition",
-    "period_from": "2024-01-24"
-   },
-   {
-    "id": "ee4bc137dbb5",
-    "kind": "fixture record",
-    "text": "The highest total in Gulf Giants v Desert Vipers matches in the ILT20 (data since 2023) is 196/5 by Gulf Giants (2023).",
-    "sample": "10 meetings",
-    "score": 1.0,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "coverage not audited for this competition",
-    "period_from": "2023-01-22"
-   },
-   {
-    "id": "5017933df946",
-    "kind": "fixture record",
-    "text": "The highest individual score in Gulf Giants v Desert Vipers matches in the ILT20 (data since 2023) is 99 off 57 by AD Hales (2023).",
-    "sample": "10 meetings",
-    "score": 1.0,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "coverage not audited for this competition",
-    "period_from": "2023-01-22"
-   }
-  ],
-  "all_count": 4,
+  "top": [],
+  "all_count": 0,
   "dropped": [
    {
-    "kind": "player at venue",
-    "text": "AGS Gous averages 52.60 at Dubai International Stadium (6 innings), against 34.93 in all matches in the data since 2024 (17 innings).",
+    "kind": "type drought",
+    "text": "AGS Gous has faced 86 balls of pace in a row without being out to it, scoring 142 in the ILT20 (data since 2023).",
     "why": "data gap: 2 matches since the data ends"
    },
    {
-    "kind": "type drought",
-    "text": "AGS Gous has faced 56 balls of pace in a row without being out to it, scoring 105 in the ILT20 (data since 2023).",
-    "why": "data gap: 2 matches since the data ends"
+    "kind": "fixture record",
+    "text": "The highest total in Gulf Giants v Desert Vipers matches in the ILT20 (data since 2023) is 196/5 by Gulf Giants (2023).",
+    "why": "data gap: 1 match since the data ends"
+   },
+   {
+    "kind": "fixture record",
+    "text": "The highest individual score in Gulf Giants v Desert Vipers matches in the ILT20 (data since 2023) is 99 off 57 by AD Hales (2023).",
+    "why": "data gap: 1 match since the data ends"
+   },
+   {
+    "kind": "fixture record",
+    "text": "The best bowling in Gulf Giants v Desert Vipers matches in the ILT20 (data since 2023) is 4-10 by Khuzaima Tanveer (2025).",
+    "why": "data gap: 1 match since the data ends"
    }
   ]
  },

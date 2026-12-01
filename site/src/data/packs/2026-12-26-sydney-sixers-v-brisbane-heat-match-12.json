@@ -21,7 +21,7 @@
   "slug": "2026-12-26-sydney-sixers-v-brisbane-heat-match-12",
   "venue_full": "Sydney Cricket Ground"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in the BBL",
  "squads": {
   "Sydney Sixers": {
@@ -98,7 +98,42 @@
    }
   ],
   "last_turning": {
-   "none": "The last meeting is outside the scored matches (2023-26, full-length, full-member)."
+   "id": 1493277,
+   "comp": "BBL",
+   "compKey": "bbl",
+   "date": "2026-01-18",
+   "teams": [
+    "Brisbane Heat",
+    "Sydney Sixers"
+   ],
+   "series": "Big Bash League",
+   "matchNo": 40,
+   "venue": "The Gabba, Brisbane",
+   "result": "Sydney Sixers won by 5 wickets",
+   "indicative": false,
+   "finish": null,
+   "decided": null,
+   "major": true,
+   "audience": true,
+   "kind": "boundary cluster",
+   "title": "2 boundaries off Marnus Labuschagne",
+   "what": "over 8: 2 boundaries off Marnus Labuschagne, 13 runs (MC Henriques top scorer)",
+   "innings": 2,
+   "over": 8,
+   "ball": "7.1",
+   "ballEnd": "7.6",
+   "batter": "MC Henriques",
+   "bowler": "Marnus Labuschagne",
+   "battingTeam": "Sydney Sixers",
+   "bowlingTeam": "Brisbane Heat",
+   "situation": "Sydney Sixers 59/2, needing 113 off 78 balls",
+   "before": 52,
+   "after": 64,
+   "later": 69,
+   "swing": 12.1,
+   "nextBalls": 12,
+   "phase": "middle",
+   "laterLabel": "12 legal balls later"
   }
  },
  "form": {
@@ -641,7 +676,7 @@
     }
    },
    {
-    "player": "Joel Davies",
+    "player": "JD Davies",
     "official": null,
     "data_since": "2023",
     "matches": 21,

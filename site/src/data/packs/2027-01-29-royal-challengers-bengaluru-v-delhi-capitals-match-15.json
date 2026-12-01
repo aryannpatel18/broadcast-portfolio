@@ -21,7 +21,7 @@
   "slug": "2027-01-29-royal-challengers-bengaluru-v-delhi-capitals-match-15",
   "venue_full": "Wankhede Stadium"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in the WPL",
  "squads": {
   "Royal Challengers Bengaluru": {
@@ -110,20 +110,38 @@
    "matchNo": null,
    "venue": "Kotambi Stadium, Vadodara",
    "result": "Royal Challengers Bengaluru won by 6 wickets",
-   "headline": "Radha Yadav v N Sree Charani",
-   "event": false,
+   "indicative": true,
+   "finish": {
+    "ball": "19.4",
+    "what": "Radha Yadav four off N Sree Charani",
+    "battingTeam": "Royal Challengers Bengaluru",
+    "situation": "Royal Challengers Bengaluru 200/4, needing 4 off 3 balls",
+    "before": 85,
+    "after": 100,
+    "swing": 14.6
+   },
+   "decided": null,
+   "major": true,
+   "audience": true,
+   "kind": "big over",
+   "title": "15 off N Sree Charani's over",
+   "what": "over 14: 15 runs off N Sree Charani (3 fours, 0 sixes; Smriti Mandhana top scorer)",
    "innings": 2,
-   "ball": "19.4",
-   "batter": "Radha Yadav",
+   "over": 14,
+   "ball": "13.1",
+   "ballEnd": "13.6",
+   "batter": "Smriti Mandhana",
    "bowler": "N Sree Charani",
    "battingTeam": "Royal Challengers Bengaluru",
    "bowlingTeam": "Delhi Capitals",
-   "what": "four",
-   "situation": "Royal Challengers Bengaluru 200/4, needing 4 off 3 balls",
-   "before": 85,
-   "after": 100,
-   "swing": 14.6,
-   "indicative": true
+   "situation": "Royal Challengers Bengaluru 135/1, needing 69 off 42 balls",
+   "before": 54,
+   "after": 81,
+   "later": 88,
+   "swing": 26.7,
+   "nextBalls": 12,
+   "phase": "middle",
+   "laterLabel": "12 legal balls later"
   }
  },
  "form": {
@@ -467,7 +485,7 @@
     }
    },
    {
-    "player": "Nadine De Klerk",
+    "player": "Nadine de Klerk",
     "official": null,
     "data_since": "2024",
     "matches": 10,

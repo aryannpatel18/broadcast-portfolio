@@ -116,16 +116,16 @@ S.append(dict(
 
 # 7 biggest turning point of 2026
 t26 = [x for x in tu["matches"] if x["date"].startswith("2026")]
-tp = max(t26, key=lambda x: abs(x["swing"]))
+tp = next(x for x in tu["matches"] if x["id"] == tu["lead"][0])     # turning points v2: biggest lasting swing, WPL left out
 S.append(dict(
     key="turning", page="/analysis/turning-points", graphic="TurningPoint",
-    headline=f"The ball of 2026: {tp['headline']}",
-    onair=(f"{tp['situation']} in match {tp['matchNo']} of the IPL. Win chance before the ball: {tp['before']}%. "
-           f"After it: {tp['after']}%. The biggest single swing of the year in our data."),
-    numbers=f"win chance {tp['before']}% -> {tp['after']}% ({tp['swing']:+.1f} pts)",
-    sample=f"biggest of {len(t26)} 2026 matches scored (IPL, WPL, full-member T20Is)", coverage="labelled model",
-    cov_note="win chance = look-up of past matches; ball itself from the scorecard", why="End-of-year package piece; re-usable as a 'remember this' cold open.",
-    surprise=2, relevance=1, rel_note="2026 review, no upcoming fixture", sur_note=f"ball {tp['ball']}, {tp['before']}% to {tp['after']}%"))
+    headline=f"The turning point of 2026: {tp['title']}",
+    onair=(f"{tp['teams'][0]} v {tp['teams'][1]}, {tp['comp']}: {tp['situation']}. Then {tp['what']}. Win chance before: {tp['before']}%. "
+           f"After it: {tp['after']}%, and {tp['later']}% {tp['nextBalls']} balls later. The biggest swing of the year in our data."),
+    numbers=f"win chance {tp['before']}% -> {tp['after']}% ({tp['swing']:+.1f} pts; {tp['later']}% {tp['laterLabel']})",
+    sample=f"biggest of {len(t26)} 2026 matches scored (IPL, full-member T20Is; WPL indicative, left out)", coverage="labelled model",
+    cov_note="win chance = look-up of past matches; the moment itself from the scorecard", why="End-of-year package piece; re-usable as a 'remember this' cold open.",
+    surprise=2, relevance=1, rel_note="2026 review, no upcoming fixture", sur_note=f"{tp['kind']}, {tp['before']}% to {tp['after']}%"))
 
 # 8 Delhi Capitals finals
 dc = wpl["dc"]

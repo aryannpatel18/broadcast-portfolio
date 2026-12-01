@@ -13,7 +13,7 @@
 | no_of_tests              = 2
 | team1_tests_won          = 0
 | team2_tests_won          = 1
-| team1_tests_most_runs    = [[Tawhid Hridoy]] (366)
+| team1_tests_most_runs    = [[Towhid Hridoy]] (366)
 | team2_tests_most_runs    = [[Kavem Hodge]] (181)
 | team1_tests_most_wickets = [[Hasan Mahmud (cricketer)|Hasan Mahmud]] (8)
 | team2_tests_most_wickets = [[Jomel Warrican]] (16)
@@ -38,7 +38,7 @@ The [[West Indies national cricket team|West Indies cricket team]] toured Bangla
 * [[Nayeem Hasan]]
 * [[Tanzid Hasan]]
 * [[Ebadot Hossain]]
-* [[Tawhid Hridoy]]
+* [[Towhid Hridoy]]
 * [[Shadman Islam]]
 * [[Shoriful Islam]]
 * [[Taijul Islam]]
@@ -132,7 +132,7 @@ On 31 October, [[Mominul Haque]] was ruled out of 2nd Test due to head injury an
 | wickets-team1-inns1 = [[Hasan Mahmud (cricketer)|Hasan Mahmud]] 6/90 (24 overs)
 
 | score-team2-inns1 = 386 (111.5 overs)
-| runs-team2-inns1 = [[Tawhid Hridoy]] 242[[not out|*]] (359)
+| runs-team2-inns1 = [[Towhid Hridoy]] 242[[not out|*]] (359)
 | wickets-team2-inns1 = [[Jomel Warrican]] 4/104 (41 overs)
 
 | score-team1-inns2 = 398/6[[Declaration and forfeiture|d]] (93 overs)
@@ -140,18 +140,18 @@ On 31 October, [[Mominul Haque]] was ruled out of 2nd Test due to head injury an
 | wickets-team1-inns2 = [[Nayeem Hasan]] 2/72 (15 overs)
 
 | score-team2-inns2 = 184/4 (59 overs)
-| runs-team2-inns2 = [[Tawhid Hridoy]] 82 (140)
+| runs-team2-inns2 = [[Towhid Hridoy]] 82 (140)
 | wickets-team2-inns2 = [[Jomel Warrican]] 3/44 (18 overs)
 
 | result = Match drawn
 | report = [https://www.cricinfo.com/ci/engine/match/1553296.html Scorecard]
 | venue = [[Sylhet International Cricket Stadium]], [[Sylhet]]
 | umpires = [[Nitin Menon]] (Ind) and [[Asif Yaqoob]] (Pak)
-| motm = [[Tawhid Hridoy]] (Ban)
+| motm = [[Towhid Hridoy]] (Ban)
 | toss = West Indies won the toss and elected to bat.
 | rain =
 | notes = [[Kevin Wickham (cricketer)|Kevin Wickham]] (WI) made his Test debut..
-* [[Tawhid Hridoy]] (Ban) scored his maiden [[century (cricket)|century]] and double century in Tests.<ref>{{cite news |title=Hridoy remains unbeaten on 242 as Tigers take the lead |access-date=7 November 2026 |work=[[The Daily Star (Bangladesh)|The Daily Star]] |url=https://www.thedailystar.net/sports/cricket/news/hridoy-reaches-200-join-mushfiqur-tamim-shakib-4317516}}</ref> He also recorded the [[List of Bangladesh Test cricket records#Highest individual score|highest individual score in Tests for Bangladesh]], breaking [[Mushfiqur Rahim]]'s record of 219.<ref>{{cite web |access-date=7 November 2026 |title=Towhid Hridoy hits the high notes in record-breaking 242* for Bangladesh |url=https://www.cricinfo.com/story/towhid-hridoy-smashes-test-records-with-242-for-bangladesh-against-west-indies-1561794 |work=Cricinfo}}</ref> He has also hit 11 sixes in the innings and scored 158 runs from boundaries, the most by any Bangaladeshi batter in a test match.<ref>{{cite news |title=Tawhid Hridoy 242 Not Out Against West Indies {{!}} 242 not out: The records Tawhid Hridoy set in Sylhet {{!}} The Daily Star |url=https://www.thedailystar.net/sports/cricket/news/242-not-out-the-records-tawhid-hridoy-set-sylhet-4317631 |access-date=9 November 2026 |work=www.thedailystar.net |date=9 November 2026 |language=en}}</ref> He also became the first Bangladeshi batter to score 300+ runs in a match.<ref>{{cite news |last1=Isam |first1=Mohammad |title=Hridoy ensures draw in Sylhet; WI beat Bangladesh 1-0 in series |url=https://www.cricinfo.com/series/west-indies-in-bangladesh-2026-27-1553291/bangladesh-vs-west-indies-2nd-test-1553296/match-report-5 |access-date=9 November 2026 |work=Cricinfo |language=en}}</ref>
+* [[Towhid Hridoy]] (Ban) scored his maiden [[century (cricket)|century]] and double century in Tests.<ref>{{cite news |title=Hridoy remains unbeaten on 242 as Tigers take the lead |access-date=7 November 2026 |work=[[The Daily Star (Bangladesh)|The Daily Star]] |url=https://www.thedailystar.net/sports/cricket/news/hridoy-reaches-200-join-mushfiqur-tamim-shakib-4317516}}</ref> He also recorded the [[List of Bangladesh Test cricket records#Highest individual score|highest individual score in Tests for Bangladesh]], breaking [[Mushfiqur Rahim]]'s record of 219.<ref>{{cite web |access-date=7 November 2026 |title=Towhid Hridoy hits the high notes in record-breaking 242* for Bangladesh |url=https://www.cricinfo.com/story/towhid-hridoy-smashes-test-records-with-242-for-bangladesh-against-west-indies-1561794 |work=Cricinfo}}</ref> He has also hit 11 sixes in the innings and scored 158 runs from boundaries, the most by any Bangaladeshi batter in a test match.<ref>{{cite news |title=Tawhid Hridoy 242 Not Out Against West Indies {{!}} 242 not out: The records Tawhid Hridoy set in Sylhet {{!}} The Daily Star |url=https://www.thedailystar.net/sports/cricket/news/242-not-out-the-records-tawhid-hridoy-set-sylhet-4317631 |access-date=9 November 2026 |work=www.thedailystar.net |date=9 November 2026 |language=en}}</ref> He also became the first Bangladeshi batter to score 300+ runs in a match.<ref>{{cite news |last1=Isam |first1=Mohammad |title=Hridoy ensures draw in Sylhet; WI beat Bangladesh 1-0 in series |url=https://www.cricinfo.com/series/west-indies-in-bangladesh-2026-27-1553291/bangladesh-vs-west-indies-2nd-test-1553296/match-report-5 |access-date=9 November 2026 |work=Cricinfo |language=en}}</ref>
 * [[Kavem Hodge]] (WI) scored his 1,000th run in Tests.<ref>{{cite web |date=8 November 2026 |title=Advantage West Indies after Hodge ton |url=https://www.cricbuzz.com/cricket-news/140831/advantage-west-indies-after-kavem-hodge-ton-in-sylhet-vs-bangladesh |work=[[Cricbuzz]]}}</ref>
 * [[Mushfiqur Rahim]] scored his 7,000th run in Tests, thus becoming the first Bangladeshi batter to achieve this record.<ref>{{cite web |access-date=9 November 2026 |title=Mushfiqur becomes first Bangladesh batter to score 7000 runs in Tests |url=https://www.cricinfo.com/story/ban-vs-wi-2nd-test-mushfiqur-rahim-becomes-first-bangladesh-batter-to-score-7000-runs-in-tests-1561964 |work=Cricinfo}}</ref>
 * [[Jomel Warrican]] (WI) took his 100th wicket in Tests.<ref>{{cite web |access-date=9 November 2026 |title=West Indies clinch WTC27 series after stalemate in Sylhet |url=https://www.icc-cricket.com/tournaments/world-test-championship/news/west-indies-clinch-wtc27-series-after-stalemate-in-sylhet |work=[[International Cricket Council]]}}</ref>

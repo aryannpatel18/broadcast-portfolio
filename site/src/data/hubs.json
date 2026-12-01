@@ -13,14 +13,14 @@
   },
   "fixtures": 11,
   "last": {
-   "id": 1539442,
-   "date": "2026-11-19",
+   "id": 1539443,
+   "date": "2026-11-27",
    "comp": "Tests",
    "teams": [
     "New Zealand",
     "India"
    ],
-   "venue": "Basin Reserve",
+   "venue": "Hagley Oval",
    "result": "Match drawn",
    "event": "",
    "basic": true
@@ -53,23 +53,23 @@
   "kicker": "Tests, ODIs and T20Is",
   "kind": "national",
   "next": {
-   "date": "2026-11-27",
+   "date": "2026-12-02",
    "team1": "Australia",
    "team2": "England",
-   "matchNo": "3rd T20I",
-   "venue": "The Gabba, Brisbane"
+   "matchNo": "5th T20I",
+   "venue": "Manuka Oval, Canberra"
   },
-  "fixtures": 12,
+  "fixtures": 10,
   "last": {
-   "id": 1528707,
-   "date": "2026-11-24",
+   "id": 1528709,
+   "date": "2026-11-29",
    "comp": "T20Is",
    "teams": [
-    "Australia",
-    "England"
+    "England",
+    "Australia"
    ],
-   "venue": "Carrara Stadium",
-   "result": "England won by 8 wickets",
+   "venue": "Sydney Cricket Ground",
+   "result": "England won by 7 runs",
    "event": "",
    "basic": true
   }
@@ -128,23 +128,23 @@
   "kicker": "International League T20 (UAE)",
   "kind": "league",
   "next": {
-   "date": "2026-11-26",
-   "team1": "Abu Dhabi Knight Riders",
-   "team2": "MI Emirates",
-   "matchNo": "Match 7",
-   "venue": "Zayed Stadium, Abu Dhabi"
+   "date": "2026-12-01",
+   "team1": "Gulf Giants",
+   "team2": "Sharjah Warriorz",
+   "matchNo": "Match 14",
+   "venue": "Sharjah Stadium"
   },
-  "fixtures": 28,
+  "fixtures": 21,
   "last": {
-   "id": 1557446,
-   "date": "2026-11-23",
+   "id": 1557455,
+   "date": "2026-11-30",
    "comp": "ILT20",
    "teams": [
-    "Sharjah Warriorz",
-    "Desert Vipers"
+    "Abu Dhabi Knight Riders",
+    "MI Emirates"
    ],
-   "venue": "Sharjah Cricket Stadium",
-   "result": "Desert Vipers won by 6 wickets",
+   "venue": "Sheikh Zayed Cricket Stadium",
+   "result": "MI Emirates won by 4 wickets",
    "event": "",
    "basic": true
   }

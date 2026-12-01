@@ -21,12 +21,12 @@
   "slug": "2027-01-09-india-v-zimbabwe-3rd-odi",
   "venue_full": "Wankhede Stadium"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in ODIs",
  "squads": {
   "India": {
-   "source": "players from the last 2 matches: 30 Sep 2026, 03 Oct 2026",
-   "n": 14
+   "source": "players from the last 2 matches: 13 Nov 2026, 15 Nov 2026",
+   "n": 13
   },
   "Zimbabwe": {
    "source": "players from the last 2 matches: 20 Sep 2026, 17 Oct 2026",
@@ -35,14 +35,14 @@
  },
  "dataGap": {
   "India": {
-   "n": 5,
-   "covered": 5,
+   "n": 1,
+   "covered": 1,
    "pending": 0,
-   "last": "2026-11-15",
-   "total": 6,
+   "last": "2026-11-10",
+   "total": 2,
    "by": {
     "test_m": 1,
-    "odi_m": 5
+    "odi_m": 1
    }
   },
   "Zimbabwe": {
@@ -113,14 +113,14 @@
     "opp": "New Zealand",
     "res": "W",
     "result": "India won by 22 runs",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2026-11-13",
     "opp": "New Zealand",
     "res": "L",
     "result": "New Zealand won by 244 runs",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2026-11-10",
@@ -134,14 +134,14 @@
     "opp": "New Zealand",
     "res": "W",
     "result": "India won by 4 runs",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2026-11-04",
     "opp": "New Zealand",
     "res": "W",
     "result": "India won by 5 wickets",
-    "supplement": true
+    "supplement": false
    }
   ],
   "Zimbabwe": [
@@ -257,35 +257,35 @@
    "India": {
     "batting": {
      "death": {
-      "rr": 9.09,
-      "wkts": 18,
-      "balls": 357
+      "rr": 9.52,
+      "wkts": 12,
+      "balls": 220
      },
      "middle": {
-      "rr": 6.51,
-      "wkts": 30,
-      "balls": 1799
+      "rr": 6.3,
+      "wkts": 36,
+      "balls": 1532
      },
      "powerplay": {
-      "rr": 5.75,
-      "wkts": 8,
+      "rr": 5.08,
+      "wkts": 16,
       "balls": 600
      }
     },
     "bowling": {
      "death": {
-      "rr": 8.52,
-      "wkts": 25,
-      "balls": 514
+      "rr": 8.02,
+      "wkts": 24,
+      "balls": 419
      },
      "middle": {
-      "rr": 6.01,
-      "wkts": 34,
+      "rr": 5.35,
+      "wkts": 44,
       "balls": 1800
      },
      "powerplay": {
-      "rr": 5.91,
-      "wkts": 8,
+      "rr": 6.06,
+      "wkts": 10,
       "balls": 600
      }
     },
@@ -334,25 +334,25 @@
   "India": {
    "matches": 10,
    "pace": {
-    "runs": 1760,
-    "balls": 1625,
-    "outs": 40,
-    "sr": 108.31,
-    "avg": 44.0
+    "runs": 1455,
+    "balls": 1515,
+    "outs": 51,
+    "sr": 96.04,
+    "avg": 28.53
    },
    "spin": {
-    "runs": 871,
-    "balls": 887,
-    "outs": 10,
-    "sr": 98.2,
-    "avg": 87.1
+    "runs": 642,
+    "balls": 629,
+    "outs": 9,
+    "sr": 102.07,
+    "avg": 71.33
    },
    "unknown": {
-    "runs": 311,
-    "balls": 250,
-    "outs": 3,
-    "sr": 124.4,
-    "avg": 103.67
+    "runs": 256,
+    "balls": 214,
+    "outs": 2,
+    "sr": 119.63,
+    "avg": 128.0
    }
   },
   "Zimbabwe": {
@@ -382,22 +382,13 @@
  },
  "matchups": [
   {
-   "batter": "BRM Taylor",
-   "bowler": "Ravindra Jadeja",
+   "batter": "Sikandar Raza",
+   "bowler": "Axar Patel",
    "team": "Zimbabwe",
-   "balls": 73,
-   "runs": 67,
-   "outs": 1,
-   "sr": 91.78
-  },
-  {
-   "batter": "KL Rahul",
-   "bowler": "AG Cremer",
-   "team": "India",
-   "balls": 45,
-   "runs": 46,
+   "balls": 91,
+   "runs": 50,
    "outs": 0,
-   "sr": 102.22
+   "sr": 54.95
   }
  ],
  "players": {
@@ -409,26 +400,26 @@
      "as_of": "2026-11-04",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Virat_Kohli",
-     "matches": 318,
-     "runs": 15183,
+     "matches": 321,
+     "runs": 15195,
      "wickets": 5,
-     "added_matches": 0,
-     "added_runs": 0,
+     "added_matches": 3,
+     "added_runs": 12,
      "added_wickets": 0
     },
     "data_since": "2008",
-    "matches": 304,
-    "runs": 14987,
-    "balls": 15892,
-    "outs": 256,
-    "sr": 94.31,
+    "matches": 308,
+    "runs": 15073,
+    "balls": 15961,
+    "outs": 260,
+    "sr": 94.44,
     "wkts": 5,
     "balls_bowled": 662,
     "econ": 6.16,
     "last10": {
      "inns": 10,
-     "runs": 617,
-     "balls": 513
+     "runs": 398,
+     "balls": 309
     }
    },
    {
@@ -438,55 +429,26 @@
      "as_of": "2026-10-03",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Rohit_Sharma",
-     "matches": 291,
-     "runs": 12120,
+     "matches": 295,
+     "runs": 12150,
      "wickets": 9,
-     "added_matches": 0,
-     "added_runs": 0,
+     "added_matches": 4,
+     "added_runs": 30,
      "added_wickets": 0
     },
     "data_since": "2007",
-    "matches": 277,
-    "runs": 11757,
-    "balls": 12673,
-    "outs": 242,
-    "sr": 92.77,
+    "matches": 281,
+    "runs": 11787,
+    "balls": 12721,
+    "outs": 246,
+    "sr": 92.66,
     "wkts": 9,
     "balls_bowled": 610,
     "econ": 5.24,
     "last10": {
      "inns": 10,
-     "runs": 536,
-     "balls": 526
-    }
-   },
-   {
-    "player": "Ravindra Jadeja",
-    "official": {
-     "format": "ODI",
-     "as_of": "2026-01-18",
-     "gap_checked_to": "",
-     "source": "https://en.wikipedia.org/wiki/Ravindra_Jadeja",
-     "matches": 212,
-     "runs": 2905,
-     "wickets": 234,
-     "added_matches": 2,
-     "added_runs": 0,
-     "added_wickets": 2
-    },
-    "data_since": "2009",
-    "matches": 205,
-    "runs": 2880,
-    "balls": 3362,
-    "outs": 89,
-    "sr": 85.66,
-    "wkts": 227,
-    "balls_bowled": 10356,
-    "econ": 4.92,
-    "last10": {
-     "inns": 10,
-     "runs": 149,
-     "balls": 156
+     "runs": 430,
+     "balls": 421
     }
    },
    {
@@ -504,76 +466,54 @@
      "added_wickets": 0
     },
     "data_since": "2017",
-    "matches": 119,
-    "runs": 202,
-    "balls": 399,
-    "outs": 21,
-    "sr": 50.63,
+    "matches": 120,
+    "runs": 203,
+    "balls": 403,
+    "outs": 22,
+    "sr": 50.37,
     "wkts": 198,
-    "balls_bowled": 6145,
-    "econ": 5.13,
+    "balls_bowled": 6193,
+    "econ": 5.16,
     "last10": {
      "inns": 10,
-     "runs": 42,
-     "balls": 109
+     "runs": 34,
+     "balls": 100
     }
    },
    {
-    "player": "Shubman Gill",
-    "official": {
-     "format": "ODI",
-     "as_of": "2026-06-23",
-     "gap_checked_to": "",
-     "source": "https://en.wikipedia.org/wiki/Shubman_Gill",
-     "matches": 76,
-     "runs": 4235,
-     "wickets": null,
-     "added_matches": 6,
-     "added_runs": 522,
-     "added_wickets": 0
-    },
-    "data_since": "2019",
-    "matches": 67,
-    "runs": 3475,
-    "balls": 3418,
-    "outs": 58,
-    "sr": 101.67,
-    "wkts": 0,
-    "balls_bowled": 18,
-    "econ": 8.33,
+    "player": "Axar Patel",
+    "official": null,
+    "data_since": "2014",
+    "matches": 76,
+    "runs": 992,
+    "balls": 1105,
+    "outs": 43,
+    "sr": 89.77,
+    "wkts": 86,
+    "balls_bowled": 3641,
+    "econ": 4.49,
     "last10": {
      "inns": 10,
-     "runs": 681,
-     "balls": 604
+     "runs": 238,
+     "balls": 289
     }
    },
    {
-    "player": "KL Rahul",
-    "official": {
-     "format": "ODI",
-     "as_of": "2026-01-18",
-     "gap_checked_to": "",
-     "source": "https://en.wikipedia.org/wiki/KL_Rahul",
-     "matches": 104,
-     "runs": 3683,
-     "wickets": null,
-     "added_matches": 3,
-     "added_runs": 142,
-     "added_wickets": 0
-    },
-    "data_since": "2016",
-    "matches": 87,
-    "runs": 3412,
-    "balls": 3694,
-    "outs": 66,
-    "sr": 92.37,
+    "player": "Shreyas Iyer",
+    "official": null,
+    "data_since": "2017",
+    "matches": 76,
+    "runs": 3120,
+    "balls": 3210,
+    "outs": 71,
+    "sr": 97.2,
     "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
+    "balls_bowled": 37,
+    "econ": 6.32,
     "last10": {
      "inns": 10,
-     "runs": 459,
-     "balls": 362
+     "runs": 228,
+     "balls": 287
     }
    },
    {
@@ -583,84 +523,62 @@
      "as_of": "2026-06-08",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Mohammed_Siraj",
-     "matches": 51,
-     "runs": 57,
-     "wickets": 77,
-     "added_matches": 1,
-     "added_runs": 0,
-     "added_wickets": 1
+     "matches": 52,
+     "runs": 71,
+     "wickets": 79,
+     "added_matches": 2,
+     "added_runs": 14,
+     "added_wickets": 3
     },
     "data_since": "2019",
-    "matches": 50,
-    "runs": 57,
-    "balls": 134,
+    "matches": 51,
+    "runs": 71,
+    "balls": 154,
     "outs": 8,
-    "sr": 42.54,
-    "wkts": 77,
-    "balls_bowled": 2245,
+    "sr": 46.1,
+    "wkts": 79,
+    "balls_bowled": 2305,
     "econ": 5.08,
     "last10": {
      "inns": 10,
-     "runs": 30,
-     "balls": 75
+     "runs": 41,
+     "balls": 90
     }
    },
    {
-    "player": "Prasidh Krishna",
-    "official": {
-     "format": "ODI",
-     "as_of": "2026-07-28",
-     "gap_checked_to": "",
-     "source": "https://en.wikipedia.org/wiki/Prasidh_Krishna",
-     "matches": 30,
-     "runs": 2,
-     "wickets": 53,
-     "added_matches": 2,
-     "added_runs": 0,
-     "added_wickets": 3
-    },
+    "player": "Ishan Kishan",
+    "official": null,
     "data_since": "2021",
-    "matches": 28,
-    "runs": 2,
-    "balls": 20,
-    "outs": 3,
-    "sr": 10.0,
-    "wkts": 48,
-    "balls_bowled": 1362,
-    "econ": 6.07,
-    "last10": {
-     "inns": 7,
-     "runs": 2,
-     "balls": 20
-    }
-   },
-   {
-    "player": "Ruturaj Gaikwad",
-    "official": {
-     "format": "ODI",
-     "as_of": "2026-06-08",
-     "gap_checked_to": "",
-     "source": "https://en.wikipedia.org/wiki/Ruturaj_Gaikwad",
-     "matches": 12,
-     "runs": 329,
-     "wickets": null,
-     "added_matches": 3,
-     "added_runs": 101,
-     "added_wickets": 0
-    },
-    "data_since": "2022",
-    "matches": 11,
-    "runs": 329,
-    "balls": 379,
-    "outs": 9,
-    "sr": 86.81,
+    "matches": 27,
+    "runs": 974,
+    "balls": 997,
+    "outs": 25,
+    "sr": 97.69,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 310,
-     "balls": 337
+     "runs": 198,
+     "balls": 270
+    }
+   },
+   {
+    "player": "Arshdeep Singh",
+    "official": null,
+    "data_since": "2022",
+    "matches": 19,
+    "runs": 85,
+    "balls": 65,
+    "outs": 9,
+    "sr": 130.77,
+    "wkts": 33,
+    "balls_bowled": 963,
+    "econ": 5.32,
+    "last10": {
+     "inns": 10,
+     "runs": 58,
+     "balls": 39
     }
    },
    {
@@ -670,44 +588,55 @@
      "as_of": "2026-06-29",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Gurnoor_Brar",
-     "matches": 19,
-     "runs": 36,
-     "wickets": 30,
-     "added_matches": 6,
-     "added_runs": 33,
-     "added_wickets": 7
+     "matches": 22,
+     "runs": 38,
+     "wickets": 39,
+     "added_matches": 9,
+     "added_runs": 35,
+     "added_wickets": 16
     },
     "data_since": "2026",
-    "matches": 6,
-    "runs": 33,
-    "balls": 35,
-    "outs": 1,
-    "sr": 94.29,
-    "wkts": 7,
-    "balls_bowled": 349,
-    "econ": 7.65,
+    "matches": 9,
+    "runs": 35,
+    "balls": 48,
+    "outs": 2,
+    "sr": 72.92,
+    "wkts": 16,
+    "balls_bowled": 525,
+    "econ": 6.72,
     "last10": {
-     "inns": 3,
-     "runs": 33,
-     "balls": 35
+     "inns": 4,
+     "runs": 35,
+     "balls": 48
     }
    },
    {
-    "player": "Nithish Kumar Reddy",
-    "official": null,
-    "data_since": "2025",
-    "matches": 6,
-    "runs": 109,
-    "balls": 115,
-    "outs": 4,
-    "sr": 94.78,
-    "wkts": 1,
-    "balls_bowled": 162,
-    "econ": 7.44,
+    "player": "Ruturaj Gaikwad",
+    "official": {
+     "format": "ODI",
+     "as_of": "2026-06-08",
+     "gap_checked_to": "",
+     "source": "https://en.wikipedia.org/wiki/Ruturaj_Gaikwad",
+     "matches": 14,
+     "runs": 352,
+     "wickets": null,
+     "added_matches": 5,
+     "added_runs": 124,
+     "added_wickets": 0
+    },
+    "data_since": "2022",
+    "matches": 13,
+    "runs": 352,
+    "balls": 419,
+    "outs": 11,
+    "sr": 84.01,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
     "last10": {
-     "inns": 5,
-     "runs": 109,
-     "balls": 115
+     "inns": 10,
+     "runs": 254,
+     "balls": 286
     }
    },
    {
@@ -717,44 +646,26 @@
      "as_of": "2026-10-23",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Naman_Dhir",
-     "matches": 8,
-     "runs": 90,
-     "wickets": 3,
-     "added_matches": 0,
-     "added_runs": 0,
-     "added_wickets": 0
+     "matches": 12,
+     "runs": 150,
+     "wickets": 5,
+     "added_matches": 4,
+     "added_runs": 60,
+     "added_wickets": 2
     },
     "data_since": "2026",
-    "matches": 3,
-    "runs": 30,
-    "balls": 21,
-    "outs": 1,
-    "sr": 142.86,
-    "wkts": 1,
-    "balls_bowled": 99,
-    "econ": 6.3,
+    "matches": 7,
+    "runs": 90,
+    "balls": 95,
+    "outs": 4,
+    "sr": 94.74,
+    "wkts": 3,
+    "balls_bowled": 135,
+    "econ": 6.09,
     "last10": {
-     "inns": 1,
-     "runs": 30,
-     "balls": 21
-    }
-   },
-   {
-    "player": "Anshul Kamboj",
-    "official": null,
-    "data_since": "2026",
-    "matches": 1,
-    "runs": 17,
-    "balls": 9,
-    "outs": 1,
-    "sr": 188.89,
-    "wkts": 0,
-    "balls_bowled": 54,
-    "econ": 9.11,
-    "last10": {
-     "inns": 1,
-     "runs": 17,
-     "balls": 9
+     "inns": 5,
+     "runs": 90,
+     "balls": 95
     }
    },
    {
@@ -772,18 +683,36 @@
      "added_wickets": 0
     },
     "data_since": "2026",
+    "matches": 5,
+    "runs": 11,
+    "balls": 18,
+    "outs": 2,
+    "sr": 61.11,
+    "wkts": 5,
+    "balls_bowled": 239,
+    "econ": 6.13,
+    "last10": {
+     "inns": 3,
+     "runs": 11,
+     "balls": 18
+    }
+   },
+   {
+    "player": "Yash Thakur",
+    "official": null,
+    "data_since": "2026",
     "matches": 1,
     "runs": 0,
-    "balls": 0,
-    "outs": 0,
-    "sr": null,
-    "wkts": 0,
-    "balls_bowled": 53,
-    "econ": 9.51,
+    "balls": 4,
+    "outs": 1,
+    "sr": 0.0,
+    "wkts": 1,
+    "balls_bowled": 60,
+    "econ": 3.8,
     "last10": {
-     "inns": 0,
+     "inns": 1,
      "runs": 0,
-     "balls": 0
+     "balls": 4
     }
    }
   ],
@@ -1045,10 +974,13 @@
  "milestones": [],
  "officialCoverage": {
   "format": "ODI",
-  "with_official": 12,
+  "with_official": 8,
   "missing": [
-   "Nithish Kumar Reddy",
-   "Anshul Kamboj",
+   "Shreyas Iyer",
+   "Ishan Kishan",
+   "Axar Patel",
+   "Arshdeep Singh",
+   "Yash Thakur",
    "Brian Bennett",
    "BJ Curran",
    "I Kaia",
@@ -1065,13 +997,7 @@
    "WP Masakadza"
   ]
  },
- "milestonesDropped": [
-  {
-   "player": "Ravindra Jadeja",
-   "what": "3,000 ODI runs",
-   "why": "data gap: India have played 5 since the data ends"
-  }
- ],
+ "milestonesDropped": [],
  "facts": {
   "top": [
    {
@@ -1099,6 +1025,18 @@
     "period_from": "2025-02-14"
    },
    {
+    "id": "d2fbac1c5b2e",
+    "kind": "never out",
+    "text": "Axar Patel has never dismissed Sikandar Raza in ODIs (data since 2002): 50 runs off 91 balls.",
+    "sample": "91 balls",
+    "score": 1.04,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
+    "period_from": "2015-07-10"
+   },
+   {
     "id": "0389b93f6561",
     "kind": "fixture record",
     "text": "The highest total in India v Zimbabwe matches in ODIs (data since 2002) is 294/8 by India (2013).",
@@ -1123,12 +1061,12 @@
     "period_from": "2003-02-19"
    }
   ],
-  "all_count": 5,
+  "all_count": 6,
   "dropped": [
    {
     "kind": "type drought",
     "text": "Virat Kohli has faced 338 balls of spin in a row without being out to it, scoring 353 in ODIs (data since 2002).",
-    "why": "data gap: 5 matches since the data ends"
+    "why": "data gap: 1 match since the data ends"
    }
   ]
  },

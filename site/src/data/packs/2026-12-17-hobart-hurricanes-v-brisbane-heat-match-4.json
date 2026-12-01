@@ -21,7 +21,7 @@
   "slug": "2026-12-17-hobart-hurricanes-v-brisbane-heat-match-4",
   "venue_full": "Bellerive Oval"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in the BBL",
  "squads": {
   "Hobart Hurricanes": {
@@ -98,7 +98,42 @@
    }
   ],
   "last_turning": {
-   "none": "The last meeting is outside the scored matches (2023-26, full-length, full-member)."
+   "id": 1493272,
+   "comp": "BBL",
+   "compKey": "bbl",
+   "date": "2026-01-14",
+   "teams": [
+    "Brisbane Heat",
+    "Hobart Hurricanes"
+   ],
+   "series": "Big Bash League",
+   "matchNo": 35,
+   "venue": "Bellerive Oval, Hobart",
+   "result": "Brisbane Heat won by 3 runs",
+   "indicative": false,
+   "finish": null,
+   "decided": null,
+   "major": true,
+   "audience": true,
+   "kind": "big over",
+   "title": "15 off MG Neser's over",
+   "what": "over 8: 15 runs off MG Neser (1 four, 1 six; Ben McDermott top scorer)",
+   "innings": 2,
+   "over": 8,
+   "ball": "7.1",
+   "ballEnd": "7.6",
+   "batter": "Ben McDermott",
+   "bowler": "MG Neser",
+   "battingTeam": "Hobart Hurricanes",
+   "bowlingTeam": "Brisbane Heat",
+   "situation": "Hobart Hurricanes 62/2, needing 99 off 78 balls",
+   "before": 68,
+   "after": 84,
+   "later": 87,
+   "swing": 16.0,
+   "nextBalls": 12,
+   "phase": "middle",
+   "laterLabel": "12 legal balls later"
   }
  },
  "form": {

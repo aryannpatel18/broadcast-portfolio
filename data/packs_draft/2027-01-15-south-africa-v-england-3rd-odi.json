@@ -20,7 +20,7 @@
   "notes": null,
   "slug": "2027-01-15-south-africa-v-england-3rd-odi"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in ODIs",
  "squads": {
   "South Africa": {
@@ -28,8 +28,8 @@
    "n": 16
   },
   "England": {
-   "source": "players from the last 2 matches: 25 Oct 2026, 29 Oct 2026",
-   "n": 12
+   "source": "players from the last 2 matches: 15 Nov 2026, 18 Nov 2026",
+   "n": 11
   }
  },
  "dataGap": {
@@ -38,19 +38,16 @@
    "covered": 0,
    "pending": 0,
    "last": null,
-   "total": 1,
-   "by": {
-    "test_m": 1
-   }
+   "total": 0,
+   "by": {}
   },
   "England": {
-   "n": 3,
-   "covered": 3,
+   "n": 0,
+   "covered": 0,
    "pending": 0,
-   "last": "2026-11-18",
-   "total": 5,
+   "last": null,
+   "total": 2,
    "by": {
-    "odi_m": 3,
     "t20i_m": 2
    }
   }
@@ -146,21 +143,21 @@
     "opp": "Australia",
     "res": "W",
     "result": "England won by 97 runs",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2026-11-15",
     "opp": "Australia",
     "res": "W",
     "result": "England won by 135 runs",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2026-11-13",
     "opp": "Australia",
     "res": "L",
     "result": "Australia won by 7 wickets",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2026-10-29",
@@ -290,35 +287,35 @@
    "England": {
     "batting": {
      "death": {
-      "rr": 9.24,
+      "rr": 9.15,
       "wkts": 22,
-      "balls": 461
+      "balls": 440
      },
      "middle": {
       "rr": 5.94,
-      "wkts": 44,
-      "balls": 1792
+      "wkts": 49,
+      "balls": 1754
      },
      "powerplay": {
-      "rr": 5.93,
-      "wkts": 8,
+      "rr": 6.04,
+      "wkts": 10,
       "balls": 600
      }
     },
     "bowling": {
      "death": {
-      "rr": 8.46,
-      "wkts": 23,
-      "balls": 369
+      "rr": 7.63,
+      "wkts": 17,
+      "balls": 321
      },
      "middle": {
-      "rr": 6.09,
-      "wkts": 44,
-      "balls": 1717
+      "rr": 5.85,
+      "wkts": 46,
+      "balls": 1618
      },
      "powerplay": {
-      "rr": 5.28,
-      "wkts": 16,
+      "rr": 5.32,
+      "wkts": 22,
       "balls": 600
      }
     },
@@ -354,25 +351,25 @@
   "England": {
    "matches": 10,
    "pace": {
-    "runs": 1815,
-    "balls": 1701,
-    "outs": 40,
-    "sr": 106.7,
-    "avg": 45.38
+    "runs": 1888,
+    "balls": 1687,
+    "outs": 44,
+    "sr": 111.91,
+    "avg": 42.91
    },
    "spin": {
-    "runs": 865,
-    "balls": 909,
-    "outs": 25,
-    "sr": 95.16,
-    "avg": 34.6
+    "runs": 840,
+    "balls": 875,
+    "outs": 23,
+    "sr": 96.0,
+    "avg": 36.52
    },
    "unknown": {
-    "runs": 274,
-    "balls": 254,
-    "outs": 6,
-    "sr": 107.87,
-    "avg": 45.67
+    "runs": 194,
+    "balls": 239,
+    "outs": 11,
+    "sr": 81.17,
+    "avg": 17.64
    }
   }
  },
@@ -385,6 +382,15 @@
    "runs": 56,
    "outs": 1,
    "sr": 80.0
+  },
+  {
+   "batter": "AK Markram",
+   "bowler": "JC Archer",
+   "team": "South Africa",
+   "balls": 51,
+   "runs": 55,
+   "outs": 3,
+   "sr": 107.84
   },
   {
    "batter": "Q de Kock",
@@ -403,6 +409,15 @@
    "runs": 32,
    "outs": 0,
    "sr": 76.19
+  },
+  {
+   "batter": "RD Rickelton",
+   "bowler": "JC Archer",
+   "team": "South Africa",
+   "balls": 42,
+   "runs": 16,
+   "outs": 3,
+   "sr": 38.1
   }
  ],
  "players": {
@@ -701,216 +716,198 @@
     "player": "JE Root",
     "official": null,
     "data_since": "2013",
-    "matches": 188,
-    "runs": 7762,
-    "balls": 8886,
-    "outs": 155,
-    "sr": 87.35,
+    "matches": 191,
+    "runs": 7853,
+    "balls": 9005,
+    "outs": 158,
+    "sr": 87.21,
     "wkts": 31,
-    "balls_bowled": 1752,
+    "balls_bowled": 1776,
     "econ": 5.96,
     "last10": {
      "inns": 10,
-     "runs": 544,
-     "balls": 579
+     "runs": 349,
+     "balls": 381
     }
    },
    {
     "player": "BM Duckett",
     "official": null,
     "data_since": "2016",
-    "matches": 43,
-    "runs": 1936,
-    "balls": 1916,
-    "outs": 42,
-    "sr": 101.04,
+    "matches": 46,
+    "runs": 2087,
+    "balls": 2065,
+    "outs": 45,
+    "sr": 101.07,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 629,
-     "balls": 606
+     "runs": 596,
+     "balls": 574
     }
    },
    {
     "player": "SM Curran",
     "official": null,
     "data_since": "2018",
-    "matches": 47,
-    "runs": 748,
-    "balls": 838,
-    "outs": 31,
-    "sr": 89.26,
-    "wkts": 47,
-    "balls_bowled": 1832,
-    "econ": 6.22,
+    "matches": 50,
+    "runs": 781,
+    "balls": 870,
+    "outs": 34,
+    "sr": 89.77,
+    "wkts": 49,
+    "balls_bowled": 1874,
+    "econ": 6.26,
     "last10": {
      "inns": 10,
-     "runs": 201,
-     "balls": 264
+     "runs": 171,
+     "balls": 207
+    }
+   },
+   {
+    "player": "JC Archer",
+    "official": null,
+    "data_since": "2019",
+    "matches": 43,
+    "runs": 225,
+    "balls": 220,
+    "outs": 14,
+    "sr": 102.27,
+    "wkts": 67,
+    "balls_bowled": 2210,
+    "econ": 5.09,
+    "last10": {
+     "inns": 10,
+     "runs": 102,
+     "balls": 109
     }
    },
    {
     "player": "HC Brook",
     "official": null,
     "data_since": "2023",
-    "matches": 46,
-    "runs": 1691,
-    "balls": 1540,
-    "outs": 42,
-    "sr": 109.81,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
+    "matches": 49,
+    "runs": 1714,
+    "balls": 1578,
+    "outs": 45,
+    "sr": 108.62,
+    "wkts": 1,
+    "balls_bowled": 5,
+    "econ": 8.4,
     "last10": {
      "inns": 10,
-     "runs": 428,
-     "balls": 336
+     "runs": 420,
+     "balls": 343
     }
    },
    {
     "player": "WG Jacks",
     "official": null,
     "data_since": "2023",
-    "matches": 33,
-    "runs": 930,
-    "balls": 886,
-    "outs": 26,
-    "sr": 104.97,
+    "matches": 36,
+    "runs": 1068,
+    "balls": 1021,
+    "outs": 28,
+    "sr": 104.6,
     "wkts": 18,
-    "balls_bowled": 751,
-    "econ": 6.01,
+    "balls_bowled": 787,
+    "econ": 5.95,
     "last10": {
      "inns": 10,
-     "runs": 309,
-     "balls": 291
+     "runs": 389,
+     "balls": 355
     }
    },
    {
     "player": "AAP Atkinson",
     "official": null,
     "data_since": "2023",
-    "matches": 20,
-    "runs": 200,
-    "balls": 173,
-    "outs": 9,
-    "sr": 115.61,
-    "wkts": 25,
-    "balls_bowled": 886,
-    "econ": 6.26,
+    "matches": 23,
+    "runs": 252,
+    "balls": 215,
+    "outs": 10,
+    "sr": 117.21,
+    "wkts": 31,
+    "balls_bowled": 1066,
+    "econ": 5.83,
     "last10": {
      "inns": 10,
-     "runs": 161,
-     "balls": 148
-    }
-   },
-   {
-    "player": "J Overton",
-    "official": null,
-    "data_since": "2024",
-    "matches": 18,
-    "runs": 282,
-    "balls": 266,
-    "outs": 13,
-    "sr": 106.02,
-    "wkts": 21,
-    "balls_bowled": 650,
-    "econ": 5.47,
-    "last10": {
-     "inns": 10,
-     "runs": 233,
-     "balls": 214
-    }
-   },
-   {
-    "player": "LA Dawson",
-    "official": null,
-    "data_since": "2016",
-    "matches": 13,
-    "runs": 138,
-    "balls": 173,
-    "outs": 9,
-    "sr": 79.77,
-    "wkts": 19,
-    "balls_bowled": 684,
-    "econ": 5.17,
-    "last10": {
-     "inns": 9,
-     "runs": 138,
-     "balls": 173
+     "runs": 189,
+     "balls": 165
     }
    },
    {
     "player": "T Banton",
     "official": null,
     "data_since": "2020",
-    "matches": 13,
-    "runs": 566,
-    "balls": 549,
-    "outs": 13,
-    "sr": 103.1,
+    "matches": 16,
+    "runs": 756,
+    "balls": 710,
+    "outs": 16,
+    "sr": 106.48,
     "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
+    "balls_bowled": 12,
+    "econ": 8.0,
     "last10": {
      "inns": 10,
-     "runs": 505,
-     "balls": 470
+     "runs": 584,
+     "balls": 524
     }
    },
    {
-    "player": "JM Cox",
+    "player": "LA Dawson",
     "official": null,
-    "data_since": "2024",
-    "matches": 7,
-    "runs": 165,
-    "balls": 163,
-    "outs": 7,
-    "sr": 101.23,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
+    "data_since": "2016",
+    "matches": 16,
+    "runs": 141,
+    "balls": 182,
+    "outs": 11,
+    "sr": 77.47,
+    "wkts": 24,
+    "balls_bowled": 798,
+    "econ": 5.05,
     "last10": {
-     "inns": 7,
-     "runs": 165,
-     "balls": 163
+     "inns": 10,
+     "runs": 131,
+     "balls": 169
     }
    },
    {
     "player": "S Baker",
     "official": null,
     "data_since": "2025",
-    "matches": 4,
+    "matches": 6,
     "runs": 1,
-    "balls": 3,
+    "balls": 4,
     "outs": 1,
-    "sr": 33.33,
-    "wkts": 6,
-    "balls_bowled": 174,
-    "econ": 8.38,
+    "sr": 25.0,
+    "wkts": 11,
+    "balls_bowled": 282,
+    "econ": 7.09,
     "last10": {
-     "inns": 2,
+     "inns": 3,
      "runs": 1,
-     "balls": 3
+     "balls": 4
     }
    },
    {
-    "player": "HT Crocombe",
+    "player": "JM Cox",
     "official": null,
-    "data_since": "2026",
-    "matches": 2,
-    "runs": 8,
-    "balls": 14,
-    "outs": 1,
-    "sr": 57.14,
-    "wkts": 2,
-    "balls_bowled": 55,
-    "econ": 9.16,
+    "data_since": "2024",
+    "matches": 10,
+    "runs": 246,
+    "balls": 242,
+    "outs": 10,
+    "sr": 101.65,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
     "last10": {
-     "inns": 1,
-     "runs": 8,
-     "balls": 14
+     "inns": 10,
+     "runs": 246,
+     "balls": 242
     }
    }
   ]
@@ -941,18 +938,29 @@
    "JE Root",
    "HC Brook",
    "JM Cox",
-   "SM Curran",
    "WG Jacks",
-   "LA Dawson",
-   "J Overton",
+   "SM Curran",
    "AAP Atkinson",
-   "HT Crocombe",
-   "S Baker"
+   "LA Dawson",
+   "S Baker",
+   "JC Archer"
   ]
  },
  "milestonesDropped": [],
  "facts": {
   "top": [
+   {
+    "id": "8b6179f3683c",
+    "kind": "bowler v batter",
+    "text": "JC Archer has dismissed RD Rickelton 3 times in ODIs (data since 2002), in 42 balls.",
+    "sample": "42 balls",
+    "score": 1.01,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2025-03-01"
+   },
    {
     "id": "2d4ba7dc2199",
     "kind": "fixture record",
@@ -978,7 +986,7 @@
     "period_from": "2003-06-28"
    }
   ],
-  "all_count": 3,
+  "all_count": 4,
   "dropped": []
  },
  "checks": [

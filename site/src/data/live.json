@@ -28,20 +28,30 @@
    "matchNo": 5,
    "venue": "Seddon Park, Hamilton",
    "result": "New Zealand won by 7 wickets",
-   "headline": "Daryl Mitchell v Varun Chakravarthy",
-   "event": false,
+   "indicative": false,
+   "finish": null,
+   "decided": null,
+   "major": true,
+   "audience": true,
+   "kind": "boundary cluster",
+   "title": "2 boundaries off Arshdeep Singh",
+   "what": "over 12: 2 boundaries off Arshdeep Singh, 11 runs (Tim Seifert top scorer)",
    "innings": 2,
-   "ball": "8.3",
-   "batter": "Daryl Mitchell",
-   "bowler": "Varun Chakravarthy",
+   "over": 12,
+   "ball": "11.1",
+   "ballEnd": "11.6",
+   "batter": "Tim Seifert",
+   "bowler": "Arshdeep Singh",
    "battingTeam": "New Zealand",
    "bowlingTeam": "India",
-   "what": "Daryl Mitchell out, caught",
-   "situation": "New Zealand 82/1, needing 110 off 70 balls",
-   "before": 59,
-   "after": 44,
-   "swing": -15.5,
-   "indicative": false
+   "situation": "New Zealand 109/2, needing 83 off 54 balls",
+   "before": 60,
+   "after": 78,
+   "later": 95,
+   "swing": 17.2,
+   "nextBalls": 12,
+   "phase": "middle",
+   "laterLabel": "12 legal balls later"
   },
   "turning_line": {
    "p": [
@@ -283,9 +293,10 @@
     0,
     0
    ],
-   "mark": 179,
    "inn2": 125,
-   "bat1": "India"
+   "bat1": "India",
+   "start": 194,
+   "end": 200
   }
  },
  "overs": [

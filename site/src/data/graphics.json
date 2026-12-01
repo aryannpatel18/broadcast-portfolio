@@ -1,5 +1,5 @@
 {
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "graphics": [
   {
    "id": "matchup-men",
@@ -36,7 +36,7 @@
    },
    "footer": {
     "sample": "43 balls, 7 matches",
-    "coverage": "T20I line: clear; league lines: not checked",
+    "coverage": "T20I line: not checked; league lines: not checked",
     "note": "All T20 = T20Is + IPL, BBL, SA20, CPL, MLC, ILT20. The Hundred left out (100-ball format)."
    },
    "caption": "Mitchell Santner v Sanju Samson: 4 dismissals in 43 balls in all T20 in the data (30 balls in T20Is)."
@@ -911,13 +911,13 @@
    "id": "did-you-know",
    "template": "dyk",
    "title": "Did you know",
-   "fact": "Ravindra Jadeja has dismissed Pat Cummins 9 times in Tests (data since 2001), in 197 balls.",
+   "fact": "Pat Cummins has dismissed Jasprit Bumrah 5 times in Tests (data since 2001), in 49 balls.",
    "fixture": "Border-Gavaskar Trophy, 1st Test",
    "footer": {
-    "sample": "197 balls",
+    "sample": "49 balls",
     "coverage": "not checked · to verify"
    },
-   "caption": "Ravindra Jadeja has dismissed Pat Cummins 9 times in Tests (data since 2001), in 197 balls."
+   "caption": "Pat Cummins has dismissed Jasprit Bumrah 5 times in Tests (data since 2001), in 49 balls."
   },
   {
    "id": "series-leaders",

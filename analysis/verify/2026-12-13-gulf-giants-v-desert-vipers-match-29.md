@@ -1,6 +1,6 @@
 # Verify: Gulf Giants v Desert Vipers, Match 29 (2026-12-13)
 
-Data through 2026-11-02. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2026-12-13-gulf-giants-v-desert-vipers-match-29` in data/published_packs.csv; the pack then shows "verified".
+Data through 2026-11-25. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2026-12-13-gulf-giants-v-desert-vipers-match-29` in data/published_packs.csv; the pack then shows "verified".
 
 ## Milestones (official total + later matches in the data)
 
@@ -8,8 +8,7 @@ Data through 2026-11-02. Tick each line on ESPNcricinfo. When all are done, set 
 
 ## Did you know facts
 
-- [ ] Gulf Giants have not beaten Desert Vipers in the ILT20 (data since 2023) since February 2023: 6 matches without a win. (sample: 10 meetings; coverage not checked: coverage not audited for this competition; period from 2024-01-24) [Cricinfo](https://www.espncricinfo.com/search?q=Gulf+Giants+v+Desert+Vipers)
-- [ ] The highest total in Gulf Giants v Desert Vipers matches in the ILT20 (data since 2023) is 196/5 by Gulf Giants (2023). (sample: 10 meetings; coverage not checked: coverage not audited for this competition; period from 2023-01-22) [Cricinfo](https://www.espncricinfo.com/search?q=Gulf+Giants+v+Desert+Vipers)
-- [ ] The highest individual score in Gulf Giants v Desert Vipers matches in the ILT20 (data since 2023) is 99 off 57 by AD Hales (2023). (sample: 10 meetings; coverage not checked: coverage not audited for this competition; period from 2023-01-22) [Cricinfo](https://www.espncricinfo.com/search?q=Gulf+Giants+v+Desert+Vipers)
-- dropped: AGS Gous averages 52.60 at Dubai International Cricket Stadium (6 innings), against 34.93 in all matches in the data since 2024 (17 innings). (data gap: 2 matches since the data ends)
-- dropped: AGS Gous has faced 56 balls of pace in a row without being out to it, scoring 105 in the ILT20 (data since 2023). (data gap: 2 matches since the data ends)
+- dropped: AGS Gous has faced 86 balls of pace in a row without being out to it, scoring 142 in the ILT20 (data since 2023). (data gap: 2 matches since the data ends)
+- dropped: The highest total in Gulf Giants v Desert Vipers matches in the ILT20 (data since 2023) is 196/5 by Gulf Giants (2023). (data gap: 1 match since the data ends)
+- dropped: The highest individual score in Gulf Giants v Desert Vipers matches in the ILT20 (data since 2023) is 99 off 57 by AD Hales (2023). (data gap: 1 match since the data ends)
+- dropped: The best bowling in Gulf Giants v Desert Vipers matches in the ILT20 (data since 2023) is 4-10 by Khuzaima Tanveer (2025). (data gap: 1 match since the data ends)

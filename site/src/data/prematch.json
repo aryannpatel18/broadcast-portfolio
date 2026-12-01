@@ -70,13 +70,13 @@
    "key": "australia-men",
    "label": "Australia men",
    "pack": {
-    "slug": "2026-11-27-australia-v-england-3rd-t20i",
-    "date": "2026-11-27",
+    "slug": "2026-12-02-australia-v-england-5th-t20i",
+    "date": "2026-12-02",
     "teams": "Australia v England",
-    "match": "3rd T20I",
+    "match": "5th T20I",
     "series": "England tour of Australia",
-    "venue": "The Gabba, Brisbane",
-    "venueFull": "Brisbane Cricket Ground",
+    "venue": "Manuka Oval, Canberra",
+    "venueFull": "Manuka Oval",
     "badge": "auto-checked",
     "competition": "t20i_m",
     "fact": null
@@ -102,7 +102,7 @@
    "id": "form",
    "title": "Form",
    "what": "Each side's last five in this format, newest first.",
-   "example": "Last 5 Tests, newest first: India D D W L L; Australia L L W W L.",
+   "example": "Last 5 Tests, newest first: India D D D W L; Australia L L W W L.",
    "note": "W won, L lost, D drawn."
   },
   {
@@ -123,12 +123,12 @@
    "id": "facts",
    "title": "Unique facts",
    "what": "Rare stats ranked by rarity, each with its sample and a coverage dot.",
-   "example": "Ravindra Jadeja has dismissed Pat Cummins 9 times in Tests (data since 2001), in 197 balls.",
+   "example": "Pat Cummins has dismissed Jasprit Bumrah 5 times in Tests (data since 2001), in 49 balls.",
    "fact": {
-    "text": "Ravindra Jadeja has dismissed Pat Cummins 9 times in Tests (data since 2001), in 197 balls.",
+    "text": "Pat Cummins has dismissed Jasprit Bumrah 5 times in Tests (data since 2001), in 49 balls.",
     "coverage": "unchecked",
     "note": "official match list checked only Oct 2025 to Aug 2026",
-    "sample": "197 balls",
+    "sample": "49 balls",
     "toVerify": true
    }
   },
@@ -136,12 +136,12 @@
    "id": "facts",
    "title": "On-air lines",
    "what": "Every fact is written as a line a commentator can read as it stands; anything not yet checked says so.",
-   "example": "Mitchell Starc has bowled 1041 balls in a row without conceding a six in Tests (data since 2001).",
+   "example": "Ravindra Jadeja has dismissed Pat Cummins 9 times in Tests (data since 2001), in 197 balls.",
    "fact": {
-    "text": "Mitchell Starc has bowled 1041 balls in a row without conceding a six in Tests (data since 2001).",
+    "text": "Ravindra Jadeja has dismissed Pat Cummins 9 times in Tests (data since 2001), in 197 balls.",
     "coverage": "unchecked",
-    "note": "no official match list checked for this team",
-    "sample": "20980 balls bowled",
+    "note": "official match list checked only Oct 2025 to Aug 2026",
+    "sample": "197 balls",
     "toVerify": true
    }
   }
@@ -155,7 +155,7 @@
   "venue": "VCA Stadium, Nagpur",
   "badge": "auto-checked",
   "pdf": "/downloads/2027-01-21-india-v-australia-1st-test.pdf",
-  "dataThrough": "2026-11-02"
+  "dataThrough": "2026-11-25"
  },
  "archive": {
   "id": 1539436,

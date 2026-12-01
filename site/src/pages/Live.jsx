@@ -1,4 +1,5 @@
-﻿import { useEffect, useMemo, useState } from "react";
+﻿import TurningNote from "../components/TurningNote.jsx";
+import { useEffect, useMemo, useState } from "react";
 import Cov from "../components/Cov.jsx";
 import live from "../data/live.json";
 import { fmtDate } from "../lib/format.js";
@@ -118,15 +119,8 @@ export default function Live() {
       <p className="display text-steel mt-1 text-sm">{label} · use ← → keys</p>
 
       {meta.turning && (
-        <div className="mt-8 border-l-[3px] border-live pl-4 py-1 max-w-[65ch]">
-          <div className="display text-[11px] text-steel">The turning point of this match</div>
-          <p className="mt-1 text-[17px]">
-            Ball {meta.turning.ball}, {meta.turning.innings === 1 ? "1st" : "2nd"} innings: {meta.turning.event ? <b>{meta.turning.headline}</b> : <><b>{meta.turning.batter} v {meta.turning.bowler}</b>, {meta.turning.what}</>}.{" "}
-            {meta.turning.battingTeam}'s win chance <span className="num">{meta.turning.before}%</span> to <span className="num text-live">{meta.turning.after}%</span>{" "}
-            ({meta.turning.situation}). <button className="underline" onClick={() => setI(overs.findIndex((o) => o.innings === meta.turning.innings && o.over === Math.floor(parseFloat(meta.turning.ball)) + 1))}>Go to that over</button>
-            {" · "}<a className="underline" href="/analysis/turning-points">All turning points</a>
-          </p>
-        </div>
+        <TurningNote x={meta.turning} heading="The turning point of this match" all={false}
+          extra={<p className="text-[14px] mt-1">{meta.turning.kind ? <><button className="underline" onClick={() => setI(overs.findIndex((o) => o.innings === meta.turning.innings && o.over === meta.turning.over))}>Go to that over</button>{" · "}</> : null}<a className="underline" href="/analysis/turning-points">All turning points</a></p>} />
       )}
 
       {/* Score bug */}

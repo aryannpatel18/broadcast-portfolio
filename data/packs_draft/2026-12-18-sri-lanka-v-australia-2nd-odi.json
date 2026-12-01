@@ -20,7 +20,7 @@
   "notes": null,
   "slug": "2026-12-18-sri-lanka-v-australia-2nd-odi"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in ODIs",
  "squads": {
   "Sri Lanka": {
@@ -38,10 +38,8 @@
    "covered": 0,
    "pending": 0,
    "last": null,
-   "total": 8,
-   "by": {
-    "t20i_w": 8
-   }
+   "total": 0,
+   "by": {}
   },
   "Australia": {
    "n": 0,

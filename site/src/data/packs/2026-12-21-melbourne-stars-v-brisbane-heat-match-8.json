@@ -21,7 +21,7 @@
   "slug": "2026-12-21-melbourne-stars-v-brisbane-heat-match-8",
   "venue_full": "Junction Oval"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in the BBL",
  "squads": {
   "Melbourne Stars": {
@@ -98,7 +98,50 @@
    }
   ],
   "last_turning": {
-   "none": "The last meeting is outside the scored matches (2023-26, full-length, full-member)."
+   "id": 1493257,
+   "comp": "BBL",
+   "compKey": "bbl",
+   "date": "2026-01-02",
+   "teams": [
+    "Melbourne Stars",
+    "Brisbane Heat"
+   ],
+   "series": "Big Bash League",
+   "matchNo": 20,
+   "venue": "The Gabba, Brisbane",
+   "result": "Brisbane Heat won by 4 wickets",
+   "indicative": false,
+   "finish": {
+    "ball": "19.3",
+    "what": "Max Bryant six off Haris Rauf",
+    "battingTeam": "Brisbane Heat",
+    "situation": "Brisbane Heat 189/6, needing 7 off 4 balls",
+    "before": 69,
+    "after": 100,
+    "swing": 30.7
+   },
+   "decided": null,
+   "major": true,
+   "audience": true,
+   "kind": "big over",
+   "title": "22 off O Patterson's over",
+   "what": "over 19: 22 runs off O Patterson (3 fours, 1 six; BD Macdonald top scorer)",
+   "innings": 1,
+   "over": 19,
+   "ball": "18.1",
+   "ballEnd": "18.6",
+   "batter": "BD Macdonald",
+   "bowler": "O Patterson",
+   "battingTeam": "Melbourne Stars",
+   "bowlingTeam": "Brisbane Heat",
+   "situation": "Melbourne Stars 153/6 with 12 balls left",
+   "before": 53,
+   "after": 64,
+   "later": 77,
+   "swing": 10.4,
+   "nextBalls": 6,
+   "phase": "death",
+   "laterLabel": "6 legal balls later"
   }
  },
  "form": {

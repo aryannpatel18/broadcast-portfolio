@@ -1,6 +1,6 @@
 # Verify: Sunrisers Eastern Cape v Pretoria Capitals, Match 1 (2027-01-17)
 
-Data through 2026-11-02. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-01-17-sunrisers-eastern-cape-v-pretoria-capitals-match-1` in data/published_packs.csv; the pack then shows "verified".
+Data through 2026-11-25. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-01-17-sunrisers-eastern-cape-v-pretoria-capitals-match-1` in data/published_packs.csv; the pack then shows "verified".
 
 ## Milestones (official total + later matches in the data)
 

@@ -48,7 +48,7 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 | style="text-align:left" | [[#India in New Zealand|22 October 2026]]
 | style="text-align:left" | {{cr|NZ}}
 | style="text-align:left" | {{cr|IND}}
-| [2] || 1–3 [5] || 2–3 [5]
+| 0–0 [2] || 1–3 [5] || 2–3 [5]
 |-
 | style="text-align:left" | [[#Ireland in Namibia|22 October 2026]]
 | style="text-align:left" | {{cr|NAM}}
@@ -73,7 +73,7 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 | style="text-align:left" | [[#Bangladesh in South Africa|15 November 2026]]
 | style="text-align:left" | {{cr|SA}}
 | style="text-align:left" | {{cr|BAN}}
-| [2] || [3] || [3]
+| 2–0 [2] || [3] || [3]
 |-
 | style="text-align:left" | [[#New Zealand in Australia|9 December 2026]]
 | style="text-align:left" | {{cr|AUS}}
@@ -99,6 +99,11 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 | style="text-align:left" | {{cr|NZ}}
 | style="text-align:left" | {{cr|SL}}
 | [2] || [3] || [3]
+|-
+| style="text-align:left" | [[#Ireland in Pakistan|20 January 2027]]
+| style="text-align:left" | {{cr|PAK}}
+| style="text-align:left" | {{cr|IRE}}
+| {{n/a}} || [3] || {{n/a}}
 |-
 | style="text-align:left" | [[#Australia in India|21 January 2027]]
 | style="text-align:left" | {{cr|IND}}
@@ -175,7 +180,7 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 |- style="text-align:left"
 | style="text-align:left" | [[#2026 Asia Cup Rising Stars|19 November 2026]]
 | style="text-align:left" colspan=4 | {{flagicon|QAT}} [[2026 Asia Cup Rising Stars]]
-| style="text-align:left" | 
+| style="text-align:left" | {{flagdeco|SL}} [[Sri Lanka A cricket team|Sri Lanka A]]
 |-
 | style="text-align:left" | [[#2026 Cricket World Cup Qualifier Play-off|4 December 2026]]
 | style="text-align:left" colspan=4 | {{flagicon|NEP}} [[2026 Cricket World Cup Qualifier Play-off]]
@@ -258,6 +263,10 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 | style="text-align:left" | [[#2026 Women's Emerging Nations Trophy|12 November 2026]]
 | style="text-align:left" colspan=4 | {{flagicon|UAE}} [[2026 Women's Emerging Nations Trophy]]
 | style="text-align:left" | {{crw|SL}}
+|-
+| style="text-align:left" | [[#2026 Under-19 Women's T20 Asia Cup|December 2026]]
+| style="text-align:left" colspan=4 | {{flagicon|UAE}} [[2026 Under-19 Women's T20 Asia Cup]]
+| style="text-align:left" | 
 |-
 |- style="text-align:left"
 | [[#2027 ICC Under-19 Women's T20 World Cup|21 January 2027]]
@@ -700,7 +709,7 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 |-
 | [https://www.cricinfo.com/ci/engine/match/1539442.html Test 2647] || 19–23 November || [[Basin Reserve]], [[Wellington]] || Match drawn
 |-
-| [https://www.cricinfo.com/ci/engine/match/1539443.html Test 2649] || 27 November–1 December || [[Hagley Oval]], [[Christchurch]] ||
+| [https://www.cricinfo.com/ci/engine/match/1539443.html Test 2649] || 27 November–1 December || [[Hagley Oval]], [[Christchurch]] || Match drawn
 |}
 
 ===Ireland in Namibia===
@@ -924,11 +933,11 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 |-
 | [https://www.cricinfo.com/ci/engine/match/1528707.html T20I 4236] || 24 November || [[Carrara Stadium]], [[Gold Coast, Queensland|Gold Coast]] || {{cr|ENG}} by 8 wickets
 |-
-| [https://www.cricinfo.com/ci/engine/match/1528708.html T20I 4237] || 27 November || [[The Gabba]], [[Brisbane]] ||
+| [https://www.cricinfo.com/ci/engine/match/1528708.html T20I 4237] || 27 November || [[The Gabba]], [[Brisbane]] || {{cr|ENG}} by 7 wickets ([[Duckworth-Lewis-Stern method|DLS]])
 |-
-| [https://www.cricinfo.com/ci/engine/match/1528709.html T20I 4238] || 29 November || [[Sydney Cricket Ground]], [[Sydney]] ||
+| [https://www.cricinfo.com/ci/engine/match/1528709.html T20I 4238] || 29 November || [[Sydney Cricket Ground]], [[Sydney]] || {{cr|ENG}} by 7 runs
 |-
-| [https://www.cricinfo.com/ci/engine/match/1528710.html 5th T20I] || 2 December || [[Manuka Oval]], [[Canberra]] ||
+| [https://www.cricinfo.com/ci/engine/match/1528710.html T20I 4239] || 2 December || [[Manuka Oval]], [[Canberra]] ||
 |-
 ! colspan="4"| Only Test
 |-
@@ -954,7 +963,7 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 |-
 | [https://www.cricinfo.com/ci/engine/match/1525662.html Test 2645] || 15–19 November || [[Wanderers Stadium]], [[Johannesburg]] || {{cr|SA}} by 9 wickets 
 |-
-| [https://www.cricinfo.com/ci/engine/match/1525663.html Test 2648] || 23–27 November || [[Centurion Park]], [[Centurion, South Africa|Centurion]] ||
+| [https://www.cricinfo.com/ci/engine/match/1525663.html Test 2648] || 23–27 November || [[Centurion Park]], [[Centurion, South Africa|Centurion]] || {{cr|SA}} by an innings and 219 runs
 |-
 ! colspan="4"| ODI series
 |-
@@ -963,11 +972,11 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 ! Venue
 ! Result
 |-
-| [https://www.cricinfo.com/ci/engine/match/1525664.html 1st ODI] || 1 December || [[Buffalo Park]], [[East London, South Africa|East London]] ||
+| [https://www.cricinfo.com/ci/engine/match/1525664.html ODI 5068] || 1 December || [[Buffalo Park]], [[East London, South Africa|East London]] ||
 |-
-| [https://www.cricinfo.com/ci/engine/match/1525665.html 2nd ODI] || 4 December || [[St George's Park Cricket Ground]], [[Gqeberha]] ||
+| [https://www.cricinfo.com/ci/engine/match/1525665.html ODI 5071] || 4 December || [[St George's Park Cricket Ground]], [[Gqeberha]] ||
 |-
-| [https://www.cricinfo.com/ci/engine/match/1525666.html 3rd ODI] || 7 December || [[Newlands Cricket Ground]], [[Cape Town]] ||
+| [https://www.cricinfo.com/ci/engine/match/1525666.html ODI 5078] || 7 December || [[Newlands Cricket Ground]], [[Cape Town]] ||
 |-
 ! colspan="4"| T20I series
 |-
@@ -976,11 +985,11 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 ! Venue
 ! Result
 |-
-| [https://www.cricinfo.com/ci/engine/match/1525667.html 1st T20I] || 10 December || [[De Beers Diamond Oval]], [[Kimberley, South Africa|Kimberley]] ||
+| [https://www.cricinfo.com/ci/engine/match/1525667.html T20I 4240] || 10 December || [[De Beers Diamond Oval]], [[Kimberley, South Africa|Kimberley]] ||
 |-
-| [https://www.cricinfo.com/ci/engine/match/1525668.html 2nd T20I] || 12 December || [[Willowmoore Park]], [[Benoni, South Africa|Benoni]] ||
+| [https://www.cricinfo.com/ci/engine/match/1525668.html T20I 4242] || 12 December || [[Willowmoore Park]], [[Benoni, South Africa|Benoni]] ||
 |-
-| [https://www.cricinfo.com/ci/engine/match/1525669.html 3rd T20I] || 13 December || [[Centurion Park]], [[Centurion, South Africa|Centurion]] ||
+| [https://www.cricinfo.com/ci/engine/match/1525669.html T20I 4244] || 13 December || [[Centurion Park]], [[Centurion, South Africa|Centurion]] ||
 |}
 
 ===2026 Asia Cup Rising Stars===
@@ -1025,13 +1034,13 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 |- 
 ! colspan="6" |Semi-finals
 |-
-| [https://www.cricinfo.com/ci/engine/match/1562354.html 13th Match] || 26 November || {{flagdeco|IND}} [[India A cricket team|India A]] || {{flagdeco|SL}} [[Sri Lanka A cricket team|Sri Lanka A]] || [[West End Park International Cricket Stadium]], [[Doha]] || 
+| [https://www.cricinfo.com/ci/engine/match/1562354.html 13th Match] || 26 November || {{flagdeco|IND}} [[India A cricket team|India A]] || {{flagdeco|SL}} [[Sri Lanka A cricket team|Sri Lanka A]] || [[West End Park International Cricket Stadium]], [[Doha]] || {{flagdeco|SL}} [[Sri Lanka A cricket team|Sri Lanka A]] by 8 wickets
 |-
-| [https://www.cricinfo.com/ci/engine/match/1562355.html 14th Match] || 27 November || {{flagdeco|BAN}} [[Bangladesh A cricket team|Bangladesh A]] || {{flagdeco|PAK}} [[Pakistan A cricket team|Pakistan Shaheens]] || [[West End Park International Cricket Stadium]], [[Doha]] || 
+| [https://www.cricinfo.com/ci/engine/match/1562355.html 14th Match] || 27 November || {{flagdeco|BAN}} [[Bangladesh A cricket team|Bangladesh A]] || {{flagdeco|PAK}} [[Pakistan A cricket team|Pakistan Shaheens]] || [[West End Park International Cricket Stadium]], [[Doha]] || {{flagdeco|PAK}} [[Pakistan A cricket team|Pakistan Shaheens]] by 5 wickets
 |-
 ! colspan="6" |Final
 |-
-| [https://www.cricinfo.com/ci/engine/match/1562356.html 15th Match] || 29 November || TBD || TBD || [[West End Park International Cricket Stadium]], [[Doha]] || 
+| [https://www.cricinfo.com/ci/engine/match/1562356.html 15th Match] || 29 November || {{flagdeco|PAK}} [[Pakistan A cricket team|Pakistan Shaheens]] || {{flagdeco|SL}} [[Sri Lanka A cricket team|Sri Lanka A]] || [[West End Park International Cricket Stadium]], [[Doha]] || {{flagdeco|SL}} [[Sri Lanka A cricket team|Sri Lanka A]] by 1 wicket
 |}
 
 ==December==
@@ -1118,7 +1127,7 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 ! Venue
 ! Result
 |-
-| [https://www.cricinfo.com/ci/engine/match/1528711.html 1st Test] || 9–13 December || [[Perth Stadium]], [[Perth]] ||
+| [https://www.cricinfo.com/ci/engine/match/1528711.html Test 2650] || 9–13 December || [[Perth Stadium]], [[Perth]] ||
 |-
 | [https://www.cricinfo.com/ci/engine/match/1528712.html 2nd Test] || 17–21 December || [[Adelaide Oval]], [[Adelaide]] ||
 |-
@@ -1139,11 +1148,11 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 ! Venue
 ! Result
 |-
-| 1st WT20I || 8 December || [[Windsor Park (Dominica)|Windsor Park]], [[Dominica]] ||
+| [https://www.cricinfo.com/ci/engine/match/1564608.html 1st WT20I] || 8 December || [[Windsor Park (Dominica)|Windsor Park]], [[Dominica]] ||
 |-
-| 2nd WT20I || 10 December || [[Windsor Park (Dominica)|Windsor Park]], [[Dominica]] ||
+| [https://www.cricinfo.com/ci/engine/match/1564609.html 2nd WT20I] || 10 December || [[Windsor Park (Dominica)|Windsor Park]], [[Dominica]] ||
 |-
-| 3rd WT20I || 12 December || [[Windsor Park (Dominica)|Windsor Park]], [[Dominica]] ||
+| [https://www.cricinfo.com/ci/engine/match/1564610.html 3rd WT20I] || 12 December || [[Windsor Park (Dominica)|Windsor Park]], [[Dominica]] ||
 |-
 ! colspan="4" | {{nowrap|[[2025–2029 ICC Women's Championship]] — WODI series}}
 |-
@@ -1152,11 +1161,11 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 ! Venue
 ! Result
 |-
-| 1st WODI || 15 December || [[Windsor Park (Dominica)|Windsor Park]], [[Dominica]] ||
+| [https://www.cricinfo.com/ci/engine/match/1564611.html 1st WODI] || 15 December || [[Windsor Park (Dominica)|Windsor Park]], [[Dominica]] ||
 |-
-| 2nd WODI || 17 December || [[Windsor Park (Dominica)|Windsor Park]], [[Dominica]] ||
+| [https://www.cricinfo.com/ci/engine/match/1564612.html 2nd WODI] || 17 December || [[Windsor Park (Dominica)|Windsor Park]], [[Dominica]] ||
 |-
-| 3rd WODI || 20 December || [[Windsor Park (Dominica)|Windsor Park]], [[Dominica]] ||
+| [https://www.cricinfo.com/ci/engine/match/1564613.html 3rd WODI] || 20 December || [[Windsor Park (Dominica)|Windsor Park]], [[Dominica]] ||
 |}
 
 ===India women in South Africa===
@@ -1170,7 +1179,7 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 ! Venue
 ! Result
 |-
-| [https://www.cricinfo.com/ci/engine/match/1543896.html Only WTest] || 9–12 December || [[St George's Park Cricket Ground]], [[Gqeberha]] ||
+| [https://www.cricinfo.com/ci/engine/match/1543896.html WTest 154] || 9–12 December || [[St George's Park Cricket Ground]], [[Gqeberha]] ||
 |-
 ! colspan="4"| {{nowrap|[[2025–2029 ICC Women's Championship]] — WODI series}}
 |-
@@ -1212,11 +1221,11 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 ! Venue
 ! Result
 |-
-| [https://www.cricinfo.com/ci/engine/match/1539521.html 1st WT20I] || 10 December || [[Saxton Oval]], [[Nelson, New Zealand|Nelson]] ||
+| [https://www.cricinfo.com/ci/engine/match/1539521.html WT20I 3100] || 10 December || [[Saxton Oval]], [[Nelson, New Zealand|Nelson]] ||
 |-
-| [https://www.cricinfo.com/ci/engine/match/1539522.html 2nd WT20I] || 12 December || [[Saxton Oval]], [[Nelson, New Zealand|Nelson]] ||
+| [https://www.cricinfo.com/ci/engine/match/1539522.html WT20I 3101] || 12 December || [[Saxton Oval]], [[Nelson, New Zealand|Nelson]] ||
 |-
-| [https://www.cricinfo.com/ci/engine/match/1539523.html 3rd WT20I] || 15 December || [[Basin Reserve]], [[Wellington]] ||
+| [https://www.cricinfo.com/ci/engine/match/1539523.html WT20I 3102] || 15 December || [[Basin Reserve]], [[Wellington]] ||
 |-
 ! colspan="4" | WODI series
 |-
@@ -1244,7 +1253,7 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 ! Venue
 ! Result
 |-
-| [https://www.cricinfo.com/ci/engine/match/1529235.html 1st ODI] || 13 December || [[ACA–VDCA Cricket Stadium]], [[Visakhapatnam]] ||
+| [https://www.cricinfo.com/ci/engine/match/1529235.html ODI 5087] || 13 December || [[ACA–VDCA Cricket Stadium]], [[Visakhapatnam]] ||
 |-
 | [https://www.cricinfo.com/ci/engine/match/1529236.html 2nd ODI] || 16 December || [[M. Chinnaswamy Stadium]], [[Bengaluru]] ||
 |-
@@ -1275,11 +1284,11 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 ! Venue
 ! Result
 |-
-| 1st WODI || 15 December || [[Rangiri Dambulla International Stadium]], [[Dambulla]] ||
+| [https://www.cricinfo.com/ci/engine/match/1563431.html WODI 1574] || 15 December || [[Rangiri Dambulla International Stadium]], [[Dambulla]] ||
 |-
-| 2nd WODI || 18 December || [[Rangiri Dambulla International Stadium]], [[Dambulla]] || 
+| [https://www.cricinfo.com/ci/engine/match/1563432.html 2nd WODI] || 18 December || [[Rangiri Dambulla International Stadium]], [[Dambulla]] || 
 |-
-| 3rd WODI || 20 December || [[Rangiri Dambulla International Stadium]], [[Dambulla]] || 
+| [https://www.cricinfo.com/ci/engine/match/1563433.html 3rd WODI] || 20 December || [[Rangiri Dambulla International Stadium]], [[Dambulla]] || 
 |}
 
 ===England in South Africa===
@@ -1312,6 +1321,9 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 |-
 | [https://www.cricinfo.com/ci/engine/match/1525676.html 3rd ODI] || 15 January || [[Mangaung Oval]], [[Bloemfontein]] ||
 |}
+
+===2026 Under-19 Women's T20 Asia Cup===
+{{main|2026 Under-19 Women's T20 Asia Cup}}
 
 ==January==
 ===Zimbabwe  in India===
@@ -1373,6 +1385,24 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 | [https://www.cricinfo.com/ci/engine/match/1539450.html 1st Test] || 4–8 February || [[Bay Oval]], [[Tauranga]] ||
 |-
 | [https://www.cricinfo.com/ci/engine/match/1539451.html 2nd Test] || 12–16 February || [[Seddon Park]], [[Hamilton, New Zealand|Hamilton]] ||
+|}
+
+===Ireland in Pakistan===
+
+{| class="wikitable"
+|+
+! colspan="4"| ODI series
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1564408.html 1st ODI] || 20 January || [[Gaddafi Stadium]], [[Lahore]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1564409.html 2nd ODI] || 22 January || [[Gaddafi Stadium]], [[Lahore]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1564410.html 3rd ODI] || 24 January || [[Gaddafi Stadium]], [[Lahore]] ||
 |}
 
 ===2027 ICC Under-19 Women's T20 World Cup===

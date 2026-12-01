@@ -21,7 +21,7 @@
   "slug": "2026-12-22-sydney-sixers-v-melbourne-renegades-match-9",
   "venue_full": "Sydney Cricket Ground"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in the BBL",
  "squads": {
   "Sydney Sixers": {
@@ -98,7 +98,42 @@
    }
   ],
   "last_turning": {
-   "none": "The last meeting is outside the scored matches (2023-26, full-length, full-member)."
+   "id": 1493255,
+   "comp": "BBL",
+   "compKey": "bbl",
+   "date": "2026-01-01",
+   "teams": [
+    "Melbourne Renegades",
+    "Sydney Sixers"
+   ],
+   "series": "Big Bash League",
+   "matchNo": 18,
+   "venue": "Marvel Stadium, Melbourne",
+   "result": "Sydney Sixers won by 6 wickets",
+   "indicative": false,
+   "finish": null,
+   "decided": null,
+   "major": true,
+   "audience": true,
+   "kind": "big over",
+   "title": "20 off Andrew Tye's over",
+   "what": "over 13: 20 runs off Andrew Tye (3 fours, 1 six; MC Henriques top scorer)",
+   "innings": 2,
+   "over": 13,
+   "ball": "12.1",
+   "ballEnd": "12.6",
+   "batter": "MC Henriques",
+   "bowler": "Andrew Tye",
+   "battingTeam": "Sydney Sixers",
+   "bowlingTeam": "Melbourne Renegades",
+   "situation": "Sydney Sixers 80/2, needing 85 off 48 balls",
+   "before": 35,
+   "after": 69,
+   "later": 65,
+   "swing": 33.1,
+   "nextBalls": 12,
+   "phase": "power surge",
+   "laterLabel": "12 legal balls later"
   }
  },
  "form": {
@@ -632,7 +667,7 @@
     }
    },
    {
-    "player": "Joel Davies",
+    "player": "JD Davies",
     "official": null,
     "data_since": "2023",
     "matches": 21,

@@ -1,6 +1,7 @@
 // Match result page (/matches/:id). Data: /data/matches/<id>.json (scripts/export_matches.py), fetched on open.
 // T20 gets every block; ODI/Test the parts that apply. Win chance only where a calibrated look-up exists (IPL, WPL,
 // full-member T20Is), said on the page. Every number from the JSON.
+import TurningNote from "../components/TurningNote.jsx";
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { useCrumb } from "../components/Crumbs.jsx";
@@ -144,9 +145,8 @@ export default function Match() {
 
       {m.win ? (
         <>
-          <SectionHead id="win" kicker="Win chance" title={m.win.turning ? `Turning point: ball ${m.win.turning.ball}, ${m.win.turning.wicket ? `${m.win.turning.batter} out` : `${m.win.turning.runs} off ${m.win.turning.bowler}`}` : "Win chance"}>
-            {m.win.turning ? `${poss(m.win.turning.battingTeam)} chance went from ${m.win.turning.before}% to ${m.win.turning.after}% (${m.win.turning.batter} v ${m.win.turning.bowler}).` : null}
-          </SectionHead>
+          <SectionHead id="win" kicker="Win chance" title="Win chance" />
+          {m.win.turning ? <TurningNote x={m.win.turning} heading="Turning point" /> : null}
           <div className="mt-4 max-w-[820px]"><WinLine win={m.win} teams={m.teams} first={first} fmt={m.format} /></div>
           <h3 className="display text-sm text-steel mt-6">Top 3 match swingers (wins added)</h3>
           <Table head={["Player", "Team", "Swing (wins)"]} right={[2]} min={360} rows={m.win.swingers.map((s) => [s.name, s.team, `${s.wins > 0 ? "+" : ""}${s.wins.toFixed(2)}`])} />

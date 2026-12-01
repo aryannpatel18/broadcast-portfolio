@@ -20,12 +20,12 @@
   "notes": null,
   "slug": "2027-02-03-sri-lanka-v-england-2nd-t20i"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in T20Is",
  "squads": {
   "Sri Lanka": {
-   "source": "players from the last 2 matches: 20 Sep 2026, 22 Sep 2026",
-   "n": 11
+   "source": "players from the last 2 matches: 23 Nov 2026, 25 Nov 2026",
+   "n": 14
   },
   "England": {
    "source": "players from the last 2 matches: 02 Jul 2026, 05 Jul 2026",
@@ -34,14 +34,12 @@
  },
  "dataGap": {
   "Sri Lanka": {
-   "n": 8,
-   "covered": 7,
-   "pending": 1,
-   "last": "2026-11-25",
-   "total": 8,
-   "by": {
-    "t20i_w": 8
-   }
+   "n": 0,
+   "covered": 0,
+   "pending": 0,
+   "last": null,
+   "total": 0,
+   "by": {}
   },
   "England": {
    "n": 0,
@@ -106,35 +104,35 @@
     "opp": "Ireland",
     "res": "W",
     "result": "Sri Lanka won by 6 wickets",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2026-11-23",
     "opp": "Pakistan",
     "res": "W",
     "result": "Sri Lanka won by 4 runs",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2026-11-22",
     "opp": "Netherlands",
     "res": "W",
     "result": "Sri Lanka won by 9 wickets",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2026-11-20",
     "opp": "Zimbabwe",
     "res": "W",
     "result": "Sri Lanka won by 9 wickets",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2026-11-16",
     "opp": "United Arab Emirates",
     "res": "W",
     "result": "Sri Lanka won by 5 wickets",
-    "supplement": true
+    "supplement": false
    }
   ],
   "England": [
@@ -208,35 +206,35 @@
    "Sri Lanka": {
     "batting": {
      "death": {
-      "rr": 8.22,
-      "wkts": 14,
-      "balls": 205
+      "rr": 9.0,
+      "wkts": 7,
+      "balls": 100
      },
      "middle": {
-      "rr": 6.81,
-      "wkts": 25,
-      "balls": 497
+      "rr": 7.14,
+      "wkts": 22,
+      "balls": 447
      },
      "powerplay": {
-      "rr": 6.95,
-      "wkts": 17,
+      "rr": 6.88,
+      "wkts": 11,
       "balls": 360
      }
     },
     "bowling": {
      "death": {
-      "rr": 7.69,
-      "wkts": 28,
-      "balls": 280
+      "rr": 6.73,
+      "wkts": 32,
+      "balls": 278
      },
      "middle": {
-      "rr": 5.96,
-      "wkts": 19,
+      "rr": 5.7,
+      "wkts": 31,
       "balls": 540
      },
      "powerplay": {
-      "rr": 6.95,
-      "wkts": 16,
+      "rr": 5.5,
+      "wkts": 17,
       "balls": 360
      }
     },
@@ -285,25 +283,25 @@
   "Sri Lanka": {
    "matches": 10,
    "pace": {
-    "runs": 132,
-    "balls": 102,
-    "outs": 7,
-    "sr": 129.41,
-    "avg": 18.86
+    "runs": 79,
+    "balls": 66,
+    "outs": 1,
+    "sr": 119.7,
+    "avg": 79.0
    },
    "spin": {
-    "runs": 398,
-    "balls": 395,
-    "outs": 24,
-    "sr": 100.76,
-    "avg": 16.58
+    "runs": 251,
+    "balls": 233,
+    "outs": 14,
+    "sr": 107.73,
+    "avg": 17.93
    },
    "unknown": {
-    "runs": 685,
-    "balls": 569,
+    "runs": 721,
+    "balls": 613,
     "outs": 21,
-    "sr": 120.39,
-    "avg": 32.62
+    "sr": 117.62,
+    "avg": 34.33
    }
   },
   "England": {
@@ -331,85 +329,39 @@
    }
   }
  },
- "matchups": [
-  {
-   "batter": "DN Wyatt",
-   "bowler": "AC Jayangani",
-   "team": "England",
-   "balls": 34,
-   "runs": 45,
-   "outs": 2,
-   "sr": 132.35
-  }
- ],
+ "matchups": [],
  "players": {
   "Sri Lanka": [
-   {
-    "player": "AC Jayangani",
-    "official": null,
-    "data_since": "2012",
-    "matches": 139,
-    "runs": 3837,
-    "balls": 3198,
-    "outs": 128,
-    "sr": 119.98,
-    "wkts": 80,
-    "balls_bowled": 1648,
-    "econ": 6.68,
-    "last10": {
-     "inns": 10,
-     "runs": 348,
-     "balls": 234
-    }
-   },
    {
     "player": "WK Dilhari",
     "official": null,
     "data_since": "2018",
-    "matches": 95,
-    "runs": 842,
-    "balls": 779,
-    "outs": 55,
-    "sr": 108.09,
-    "wkts": 82,
-    "balls_bowled": 1652,
-    "econ": 6.49,
+    "matches": 103,
+    "runs": 878,
+    "balls": 809,
+    "outs": 57,
+    "sr": 108.53,
+    "wkts": 96,
+    "balls_bowled": 1838,
+    "econ": 6.3,
     "last10": {
      "inns": 10,
-     "runs": 159,
-     "balls": 143
-    }
-   },
-   {
-    "player": "H Madavi",
-    "official": null,
-    "data_since": "2016",
-    "matches": 90,
-    "runs": 1977,
-    "balls": 1942,
-    "outs": 73,
-    "sr": 101.8,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 10,
-     "runs": 187,
-     "balls": 157
+     "runs": 140,
+     "balls": 119
     }
    },
    {
     "player": "BMSM Kumari",
     "official": null,
     "data_since": "2015",
-    "matches": 96,
+    "matches": 104,
     "runs": 105,
     "balls": 179,
     "outs": 22,
     "sr": 58.66,
-    "wkts": 73,
-    "balls_bowled": 1966,
-    "econ": 6.2,
+    "wkts": 82,
+    "balls_bowled": 2150,
+    "econ": 6.01,
     "last10": {
      "inns": 10,
      "runs": 23,
@@ -417,129 +369,219 @@
     }
    },
    {
-    "player": "GWHM Perera",
+    "player": "H Madavi",
     "official": null,
-    "data_since": "2014",
-    "matches": 84,
-    "runs": 1066,
-    "balls": 1209,
-    "outs": 71,
-    "sr": 88.17,
+    "data_since": "2016",
+    "matches": 97,
+    "runs": 2042,
+    "balls": 2008,
+    "outs": 78,
+    "sr": 101.69,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 110,
-     "balls": 113
+     "runs": 107,
+     "balls": 98
+    }
+   },
+   {
+    "player": "NND de Silva",
+    "official": null,
+    "data_since": "2013",
+    "matches": 102,
+    "runs": 1471,
+    "balls": 1421,
+    "outs": 68,
+    "sr": 103.52,
+    "wkts": 16,
+    "balls_bowled": 325,
+    "econ": 6.17,
+    "last10": {
+     "inns": 10,
+     "runs": 168,
+     "balls": 140
+    }
+   },
+   {
+    "player": "RMVD Gunaratne",
+    "official": null,
+    "data_since": "2022",
+    "matches": 67,
+    "runs": 1216,
+    "balls": 1279,
+    "outs": 55,
+    "sr": 95.07,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 353,
+     "balls": 303
+    }
+   },
+   {
+    "player": "GWHM Perera",
+    "official": null,
+    "data_since": "2014",
+    "matches": 89,
+    "runs": 1170,
+    "balls": 1317,
+    "outs": 75,
+    "sr": 88.84,
+    "wkts": 0,
+    "balls_bowled": 12,
+    "econ": 5.5,
+    "last10": {
+     "inns": 10,
+     "runs": 173,
+     "balls": 174
     }
    },
    {
     "player": "I Dulani",
     "official": null,
     "data_since": "2024",
-    "matches": 24,
-    "runs": 520,
-    "balls": 473,
-    "outs": 22,
-    "sr": 109.94,
+    "matches": 30,
+    "runs": 674,
+    "balls": 588,
+    "outs": 27,
+    "sr": 114.63,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 122,
-     "balls": 128
+     "runs": 190,
+     "balls": 161
     }
    },
    {
-    "player": "K Kavindi",
+    "player": "S Sandeepani",
     "official": null,
-    "data_since": "2023",
-    "matches": 22,
-    "runs": 51,
-    "balls": 70,
-    "outs": 3,
-    "sr": 72.86,
-    "wkts": 15,
-    "balls_bowled": 325,
-    "econ": 7.75,
-    "last10": {
-     "inns": 6,
-     "runs": 51,
-     "balls": 70
-    }
-   },
-   {
-    "player": "M Ayodhya",
-    "official": null,
-    "data_since": "2026",
-    "matches": 14,
-    "runs": 4,
-    "balls": 16,
-    "outs": 3,
-    "sr": 25.0,
-    "wkts": 13,
-    "balls_bowled": 287,
-    "econ": 7.67,
-    "last10": {
-     "inns": 4,
-     "runs": 4,
-     "balls": 16
-    }
-   },
-   {
-    "player": "C Praboda",
-    "official": null,
-    "data_since": "2026",
-    "matches": 11,
-    "runs": 0,
+    "data_since": "2020",
+    "matches": 9,
+    "runs": 1,
     "balls": 4,
+    "outs": 2,
+    "sr": 25.0,
+    "wkts": 17,
+    "balls_bowled": 180,
+    "econ": 4.5,
+    "last10": {
+     "inns": 2,
+     "runs": 1,
+     "balls": 4
+    }
+   },
+   {
+    "player": "NM Meepage",
+    "official": null,
+    "data_since": "2025",
+    "matches": 15,
+    "runs": 1,
+    "balls": 2,
     "outs": 0,
-    "sr": 0.0,
-    "wkts": 10,
-    "balls_bowled": 252,
-    "econ": 6.52,
+    "sr": 50.0,
+    "wkts": 15,
+    "balls_bowled": 312,
+    "econ": 6.06,
     "last10": {
      "inns": 1,
+     "runs": 1,
+     "balls": 2
+    }
+   },
+   {
+    "player": "M Madara",
+    "official": null,
+    "data_since": "2025",
+    "matches": 17,
+    "runs": 14,
+    "balls": 28,
+    "outs": 1,
+    "sr": 50.0,
+    "wkts": 13,
+    "balls_bowled": 316,
+    "econ": 7.16,
+    "last10": {
+     "inns": 5,
+     "runs": 14,
+     "balls": 28
+    }
+   },
+   {
+    "player": "AGC Vimukthi",
+    "official": null,
+    "data_since": "2026",
+    "matches": 8,
+    "runs": 0,
+    "balls": 0,
+    "outs": 0,
+    "sr": null,
+    "wkts": 9,
+    "balls_bowled": 172,
+    "econ": 5.86,
+    "last10": {
+     "inns": 0,
      "runs": 0,
-     "balls": 4
+     "balls": 0
     }
    },
    {
     "player": "EMKNH Senavirathna",
     "official": null,
     "data_since": "2022",
-    "matches": 19,
-    "runs": 159,
-    "balls": 144,
-    "outs": 12,
-    "sr": 110.42,
+    "matches": 23,
+    "runs": 213,
+    "balls": 191,
+    "outs": 14,
+    "sr": 111.52,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 98,
-     "balls": 92
+     "runs": 116,
+     "balls": 112
     }
    },
    {
-    "player": "H Karunaratne",
+    "player": "S Kavindi",
     "official": null,
-    "data_since": "2019",
-    "matches": 16,
-    "runs": 157,
-    "balls": 224,
-    "outs": 11,
-    "sr": 70.09,
+    "data_since": "2026",
+    "matches": 9,
+    "runs": 149,
+    "balls": 122,
+    "outs": 8,
+    "sr": 122.13,
     "wkts": 0,
-    "balls_bowled": 54,
-    "econ": 7.22,
+    "balls_bowled": 0,
+    "econ": null,
     "last10": {
-     "inns": 10,
-     "runs": 68,
-     "balls": 90
+     "inns": 9,
+     "runs": 149,
+     "balls": 122
+    }
+   },
+   {
+    "player": "R Sewwandi",
+    "official": null,
+    "data_since": "2025",
+    "matches": 8,
+    "runs": 20,
+    "balls": 20,
+    "outs": 1,
+    "sr": 100.0,
+    "wkts": 2,
+    "balls_bowled": 102,
+    "econ": 8.94,
+    "last10": {
+     "inns": 4,
+     "runs": 20,
+     "balls": 20
     }
    }
   ],
@@ -749,17 +791,20 @@
   "format": "T20I",
   "with_official": 0,
   "missing": [
-   "I Dulani",
-   "AC Jayangani",
-   "GWHM Perera",
+   "RMVD Gunaratne",
+   "S Kavindi",
    "H Madavi",
+   "I Dulani",
+   "GWHM Perera",
+   "NND de Silva",
    "WK Dilhari",
-   "H Karunaratne",
-   "M Ayodhya",
-   "EMKNH Senavirathna",
-   "C Praboda",
+   "R Sewwandi",
+   "S Sandeepani",
    "BMSM Kumari",
-   "K Kavindi",
+   "M Madara",
+   "EMKNH Senavirathna",
+   "NM Meepage",
+   "AGC Vimukthi",
    "AE Jones",
    "DN Wyatt",
    "NR Sciver-Brunt",
@@ -777,6 +822,30 @@
  "facts": {
   "top": [
    {
+    "id": "98ccd6b0b2d6",
+    "kind": "team streak",
+    "text": "Sri Lanka have won their last 8 matches in T20Is (data since 2009).",
+    "sample": "155 matches",
+    "score": 2.41,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-11-12"
+   },
+   {
+    "id": "38ee17a407f0",
+    "kind": "chasing streak",
+    "text": "Sri Lanka have won their last 6 completed chases in T20Is (data since 2009).",
+    "sample": "69 chases",
+    "score": 1.81,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-11-12"
+   },
+   {
     "id": "7617fe7500eb",
     "kind": "toss streak",
     "text": "England have lost the toss in their last 5 matches in T20Is (data since 2009).",
@@ -787,6 +856,18 @@
     "coverage": "unchecked",
     "coverage_note": "coverage not audited for this competition",
     "period_from": "2026-06-20"
+   },
+   {
+    "id": "1a06201e3b50",
+    "kind": "type drought",
+    "text": "NND de Silva has faced 65 balls of pace in a row without being out to it, scoring 73 in T20Is (data since 2009).",
+    "sample": "132 balls v pace (known types only)",
+    "score": 1.38,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2024-08-11"
    },
    {
     "id": "c6b8dfd83599",
@@ -813,14 +894,8 @@
     "period_from": "2014-03-30"
    }
   ],
-  "all_count": 4,
-  "dropped": [
-   {
-    "kind": "team streak",
-    "text": "Sri Lanka have won their last 7 matches in T20Is (data since 2009).",
-    "why": "data gap: 8 matches since the data ends"
-   }
-  ]
+  "all_count": 7,
+  "dropped": []
  },
  "checks": [
   "fixture not official"

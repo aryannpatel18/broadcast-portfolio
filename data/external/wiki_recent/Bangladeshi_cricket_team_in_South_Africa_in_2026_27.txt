@@ -12,14 +12,13 @@
 | team2_captain                = [[Najmul Hossain Shanto]] <small>(Tests)</small>[[Litton Das]] <small>(ODIs)</small> <br />
 
 | no_of_tests                  = 2
-| team1_tests_won              = 
-| team2_tests_won              =
-<!--
+| team1_tests_won              = 2
+| team2_tests_won              = 0
 | team1_tests_most_runs        = [[Marques Ackerman]] (307)
-| team2_tests_most_runs        = 
-| team1_tests_most_wickets     = [[Kagiso Rabada]]
-| team2_tests_most_wickets     = [[Hasan Mahmud (cricketer)|Hasan Mahmud]] (4)-->
-| player_of_test_series        =
+| team2_tests_most_runs        = [[Towhid Hridoy]] (220)
+| team1_tests_most_wickets     = [[Kagiso Rabada]] (12)
+| team2_tests_most_wickets     = [[Hasan Mahmud (cricketer)|Hasan Mahmud]] (4)
+| player_of_test_series        = [[Marques Ackerman]] (SA)
 
 | no_of_ODIs                   = 3
 | team1_ODI_won                = 
@@ -76,7 +75,7 @@ The [[Bangladesh national cricket team|Bangladesh cricket team]] is touring [[So
 * [[Keshav Maharaj]] ([[Captain (cricket)|c]])
 * [[Dewald Brevis]]
 * [[Corbin Bosch]]
-* [[Gerald Coetzee]]
+* <s>[[Gerald Coetzee]]</s>
 * [[Quinton de Kock]]
 * [[Tony de Zorzi]]
 * [[Bjorn Fortuin]]
@@ -88,15 +87,18 @@ The [[Bangladesh national cricket team|Bangladesh cricket team]] is touring [[So
 * [[Lhuan-dre Pretorius]]
 * [[Sinethemba Qeshile]]
 * [[Tristan Stubbs]]
+* [[Tiaan van Vuuren]]
 |
 * [[Bjorn Fortuin]] ([[Captain (cricket)|c]])
+* [[JJ Basson]]
 * [[Dewald Brevis]]
-* [[Gerald Coetzee]]
+* [[Eathan Bosch]]
+* <s>[[Gerald Coetzee]]</s>
 * [[Connor Esterhuizen]]
 * [[Donovan Ferreira]]
 * [[Jordan Hermann]]
 * [[Duan Jansen]]
-* [[Kwena Maphaka]]
+* <s>[[Kwena Maphaka]]</s>
 * [[Nqobani Mokoena]]
 * [[Nqaba Peter]]
 * [[Lhuan-dre Pretorius]]
@@ -113,7 +115,7 @@ The [[Bangladesh national cricket team|Bangladesh cricket team]] is touring [[So
 * [[Mominul Haque]]
 * [[Tanzid Hasan]]
 * [[Ebadot Hossain]]
-* [[Tawhid Hridoy]]
+* [[Towhid Hridoy]]
 * [[Mahfijul Islam]]
 * [[Shoriful Islam]]
 * [[Taijul Islam]]
@@ -122,7 +124,7 @@ The [[Bangladesh national cricket team|Bangladesh cricket team]] is touring [[So
 * [[Mushfiqur Rahim]]
 |
 * [[Litton Das]] ([[Captain (cricket)|c]], [[Wicket-keeper|wk]])
-* [[Tawhid Hridoy]] ([[Captain (cricket)#Vice-captain|vc]])
+* [[Towhid Hridoy]] ([[Captain (cricket)#Vice-captain|vc]])
 * [[Khaled Ahmed]]
 * [[Taskin Ahmed]]
 * [[Jaker Ali]] ([[Wicket-keeper|wk]])
@@ -141,6 +143,8 @@ The [[Bangladesh national cricket team|Bangladesh cricket team]] is touring [[So
 |}
 
 On 20 November, [[Temba Bavuma]] was ruled out of the 2nd Test due to calf injury and was replaced by [[Senuran Muthusamy]].<ref>{{cite web |access-date=20 November 2026 |title=Markram named captain for 2nd Test vs Bangladesh; South Africa announces ODI, T20I squads |url=https://sportstar.thehindu.com/cricket/aiden-markram-captain-2nd-test-bangladesh-vs-south-africa-odi-t20-squads-announced/article71724254.ece/amp/ |work=Sportstar}}</ref>
+
+On 26 November, [[Gerald Coetzee]] and [[Kwena Maphaka]] were ruled out of the ODI & T20I series due to abductor muscle injury and right hamstring injury, respectively.<ref>{{cite web|url=https://www.espn.in/cricket/story/_/id/50602811/sa-vs-ban-gerald-coetzee-kwena-maphaka-white-ball-series-bangladesh |title=Injured Coetzee, Maphaka out of SA's white-ball series against Bangladesh |work=[[ESPN]] |access-date= 26 November 2026}}</ref> Coetzee was replaced by [[Tiaan van Vuuren]] in the ODI squad and both Maphaka and Coetzee were replaced by [[Eathan Bosch]] and [[JJ Basson]] in the T20I squad.<ref>{{cite web|url=https://www.icc-cricket.com/news/proteas-seamers-ruled-out-of-bangladesh-white-ball-fixtures |title=Proteas seamers ruled out of Bangladesh white-ball fixtures |work=[[International Cricket Council]] |access-date= 26 November 2026}}</ref>
 
 ==Test series==
 ===1st Test===
@@ -182,7 +186,7 @@ On 20 November, [[Temba Bavuma]] was ruled out of the 2nd Test due to calf injur
 
 ===2nd Test===
 {{Two-innings cricket match
-| date = 23–27 November 2026
+| date = 23–25 November 2026<ref name="3days" group="n">While five days of play were scheduled for each Test, the second Test reached a result within three days.</ref>
 | team1 = {{cr-rt|BAN}}
 | team2 = {{cr|SA}}
 
@@ -194,23 +198,24 @@ On 20 November, [[Temba Bavuma]] was ruled out of the 2nd Test due to calf injur
 | runs-team2-inns1 = [[Marques Ackerman]] 150 (138)
 | wickets-team2-inns1 = [[Khaled Ahmed]] 2/88 (21 overs)
 
-| score-team1-inns2 = ''109/3 (31 overs)''
-| runs-team1-inns2 = ''[[Mahfijul Islam]] 38 (62)''
-| wickets-team1-inns2 = ''[[Wiaan Mulder]] 2/16 (7 overs)''
+| score-team1-inns2 = 184 (49.4 overs)
+| runs-team1-inns2 = [[Towhid Hridoy]] 41 (33)
+| wickets-team1-inns2 = [[Wiaan Mulder]] 7/31 (11 overs)
 
 | score-team2-inns2 = 
 | runs-team2-inns2 = 
 | wickets-team2-inns2 =
 
-| result = ''Lunch, Day 3''
+| result = South Africa won by an innings and 219 runs
 | report = [http://www.espncricinfo.com/ci/engine/match/1525663.html Scorecard]
 | venue = [[Centurion Park]], [[Centurion, South Africa|Centurion]]
 | umpires = [[Ahsan Raza]] (Pak) and [[Asif Yaqoob]] (Pak)
-| motm = 
+| motm = [[Wiaan Mulder]] (SA)
 | toss = South Africa won the toss and elected to field.
 | rain =
-| notes =
-| WTC Points =
+| notes = [[Wiaan Mulder]] (SA) took his 50th wicket in Tests, and also took his maiden [[five-wicket haul]] in Tests.<ref>{{cite web |access-date=25 November 2026 |title=Seven-star Mulder leads South Africa to 2-0 whitewash |url=https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-2nd-test-1525663/match-report-3 |work=[[Cricinfo]]}}</ref>
+* Wiaan Mulder (SA) became the first player in history to have scored a triple century and taken a seven-wicket haul in test cricket.<ref>{{cite web |access-date=28 November 2026 |title=Mulder scripts Test history with triple ton and 7-wicket haul |url=https://theshillongtimes.com/2026/11/27/mulder-scripts-test-history-with-triple-ton-and-7-wicket-haul/ |work=[[The Shillong Times]]}}</ref>
+| WTC Points = South Africa 12, Bangladesh 0
 }}
 
 ==ODI series==
@@ -230,7 +235,7 @@ On 20 November, [[Temba Bavuma]] was ruled out of the 2nd Test due to calf injur
 | result = 
 | report = [https://www.espncricinfo.com/ci/engine/match/1525664.html Scorecard]
 | venue = [[Buffalo Park]], [[East London, South Africa|East London]]
-| umpires = 
+| umpires = [[Bongani Jele]] (SA) and [[Ahsan Raza]] (Pak)
 | motm = 
 | toss = 
 | rain = 
@@ -253,7 +258,7 @@ On 20 November, [[Temba Bavuma]] was ruled out of the 2nd Test due to calf injur
 | result = 
 | report = [https://www.espncricinfo.com/ci/engine/match/1525665.html Scorecard]
 | venue = [[St George's Park Cricket Ground]], [[Gqeberha]]
-| umpires = 
+| umpires = <!--[[Stephen Harris (umpire)|Stephen Harris]] (SA) and [[Alex Wharf]] (Eng)-->
 | motm = 
 | toss = 
 | rain = 
@@ -355,6 +360,7 @@ On 20 November, [[Temba Bavuma]] was ruled out of the 2nd Test due to calf injur
 
 == Notes ==
 {{notelist}}
+{{Reflist|group="n"}}
 
 == References ==
 {{Reflist}}

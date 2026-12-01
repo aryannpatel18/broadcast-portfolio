@@ -1,25 +1,25 @@
 {
- "dataThrough": "2026-11-02",
- "nMatches": 13769,
- "nPlayers": 11105,
+ "dataThrough": "2026-11-25",
+ "nMatches": 13873,
+ "nPlayers": 11157,
  "competitions": [
   {
    "key": "t20i_m",
    "name": "Men's T20Is",
-   "matches": 3649,
-   "latest": "2026-11-01"
+   "matches": 3657,
+   "latest": "2026-11-24"
   },
   {
    "key": "t20i_w",
    "name": "Women's T20Is",
-   "matches": 2200,
-   "latest": "2026-10-25"
+   "matches": 2250,
+   "latest": "2026-11-25"
   },
   {
    "key": "odi_m",
    "name": "Men's ODIs",
-   "matches": 2617,
-   "latest": "2026-11-02"
+   "matches": 2626,
+   "latest": "2026-11-22"
   },
   {
    "key": "odi_w",
@@ -30,8 +30,8 @@
   {
    "key": "test_m",
    "name": "Men's Tests",
-   "matches": 899,
-   "latest": "2026-10-28"
+   "matches": 905,
+   "latest": "2026-11-23"
   },
   {
    "key": "test_w",
@@ -60,8 +60,8 @@
   {
    "key": "wbbl",
    "name": "WBBL",
-   "matches": 527,
-   "latest": "2026-11-02"
+   "matches": 552,
+   "latest": "2026-11-25"
   },
   {
    "key": "sa20",
@@ -102,82 +102,82 @@
   {
    "key": "ilt20",
    "name": "ILT20",
-   "matches": 134,
-   "latest": "2026-01-04"
+   "matches": 140,
+   "latest": "2026-11-25"
   }
  ],
  "ticker": [
   {
-   "date": "2026-11-02",
-   "comp": "Men's ODIs",
-   "teams": "Oman v Netherlands",
-   "result": "Netherlands won by 7 wickets"
+   "date": "2026-11-25",
+   "comp": "Women's T20Is",
+   "teams": "Malaysia v China",
+   "result": "Malaysia won by 11 runs"
   },
   {
-   "date": "2026-11-02",
+   "date": "2026-11-25",
+   "comp": "Women's T20Is",
+   "teams": "Ireland v Sri Lanka",
+   "result": "Sri Lanka won by 6 wickets"
+  },
+  {
+   "date": "2026-11-25",
+   "comp": "ILT20",
+   "teams": "Dubai Capitals v Desert Vipers",
+   "result": "Dubai Capitals won by 45 runs"
+  },
+  {
+   "date": "2026-11-25",
    "comp": "WBBL",
-   "teams": "Perth Scorchers v Melbourne Stars",
-   "result": "Perth Scorchers won by 15 runs"
+   "teams": "Brisbane Heat v Melbourne Renegades",
+   "result": "Melbourne Renegades won by 3 wickets"
   },
   {
-   "date": "2026-11-01",
-   "comp": "Men's ODIs",
-   "teams": "Ireland v Namibia",
-   "result": "Namibia won by 5 wickets"
+   "date": "2026-11-24",
+   "comp": "Women's T20Is",
+   "teams": "Indonesia v China",
+   "result": "Indonesia won by 91 runs"
   },
   {
-   "date": "2026-11-01",
-   "comp": "WBBL",
-   "teams": "Sydney Sixers v Hobart Hurricanes",
-   "result": "Sydney Sixers won by 87 runs"
+   "date": "2026-11-24",
+   "comp": "ILT20",
+   "teams": "MI Emirates v Gulf Giants",
+   "result": "Gulf Giants won by 6 wickets"
   },
   {
-   "date": "2026-11-01",
-   "comp": "WBBL",
-   "teams": "Brisbane Heat v Sydney Thunder",
-   "result": "Sydney Thunder won by 6 wickets"
-  },
-  {
-   "date": "2026-11-01",
+   "date": "2026-11-24",
    "comp": "Men's T20Is",
-   "teams": "India v New Zealand",
-   "result": "New Zealand won by 7 wickets"
+   "teams": "Australia v England",
+   "result": "England won by 8 wickets"
   },
   {
-   "date": "2026-10-31",
-   "comp": "Men's ODIs",
-   "teams": "Netherlands v United Arab Emirates",
-   "result": "United Arab Emirates won by 5 wickets"
+   "date": "2026-11-23",
+   "comp": "Women's T20Is",
+   "teams": "Malaysia v Indonesia",
+   "result": "Indonesia won by 6 wickets"
   },
   {
-   "date": "2026-10-31",
-   "comp": "Men's ODIs",
+   "date": "2026-11-23",
+   "comp": "Women's T20Is",
+   "teams": "Ireland v Netherlands",
+   "result": "Ireland won by 44 runs"
+  },
+  {
+   "date": "2026-11-23",
+   "comp": "Women's T20Is",
+   "teams": "Scotland v Zimbabwe",
+   "result": "Scotland won by 74 runs"
+  },
+  {
+   "date": "2026-11-23",
+   "comp": "Women's T20Is",
    "teams": "Sri Lanka v Pakistan",
-   "result": "Pakistan won by 3 wickets"
+   "result": "Sri Lanka won by 4 runs"
   },
   {
-   "date": "2026-10-31",
-   "comp": "WBBL",
-   "teams": "Melbourne Renegades v Perth Scorchers",
-   "result": "Perth Scorchers won by 9 wickets"
-  },
-  {
-   "date": "2026-10-31",
-   "comp": "WBBL",
-   "teams": "Adelaide Strikers v Melbourne Stars",
-   "result": "Adelaide Strikers won by 21 runs"
-  },
-  {
-   "date": "2026-10-30",
-   "comp": "Men's ODIs",
-   "teams": "Ireland v Namibia",
-   "result": "Ireland won by 130 runs"
-  },
-  {
-   "date": "2026-10-30",
-   "comp": "WBBL",
-   "teams": "Brisbane Heat v Sydney Sixers",
-   "result": "Sydney Sixers won by 4 wickets"
+   "date": "2026-11-23",
+   "comp": "ILT20",
+   "teams": "Sharjah Warriorz v Desert Vipers",
+   "result": "Desert Vipers won by 6 wickets"
   }
  ]
 }

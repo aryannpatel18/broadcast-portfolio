@@ -20,7 +20,7 @@
   "notes": null,
   "slug": "2026-12-10-south-africa-v-bangladesh-1st-t20i"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in T20Is",
  "squads": {
   "South Africa": {
@@ -38,20 +38,16 @@
    "covered": 0,
    "pending": 0,
    "last": null,
-   "total": 1,
-   "by": {
-    "test_m": 1
-   }
+   "total": 0,
+   "by": {}
   },
   "Bangladesh": {
    "n": 0,
    "covered": 0,
    "pending": 0,
    "last": null,
-   "total": 2,
-   "by": {
-    "test_m": 2
-   }
+   "total": 0,
+   "by": {}
   }
  },
  "h2h": {

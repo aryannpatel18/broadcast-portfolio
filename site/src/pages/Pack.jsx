@@ -2,6 +2,7 @@ import DataGap, { GapLine } from "../components/DataGap.jsx";
 import ContactCta from "../components/ContactCta.jsx";
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
+import TurningNote from "../components/TurningNote.jsx";
 import { useCrumb } from "../components/Crumbs.jsx";
 import { fmtDate, fmtRange } from "../lib/format.js";
 import { Fact, InfoButton, InfoPanel, Legend, Note, useInfo } from "../components/Dot.jsx";
@@ -171,20 +172,10 @@ function PackBody({ p }) {
           <span className="text-steel text-lg ml-3">{p.h2h.matches} matches{p.h2h.other ? `, ${p.h2h.other} other` : ""}</span>
         </p>
         <Table cols={[{ k: "date", label: "Date", f: (r) => fmtDate(r.date) }, { k: "venue", label: "Venue" }, { k: "result", label: "Result", f: (r) => (r.date >= "2025-01-01" && r.match_id ? <Link className="underline" to={`/matches/${r.match_id}`}>{r.result}</Link> : r.result) }]} rows={p.h2h.last5} />
-        {p.h2h.last_turning && (
-          <div className="mt-6 border-l-[3px] border-live pl-4 py-1 break-inside-avoid max-w-[65ch]">
-            <div className="display text-[11px] text-steel">Last meeting's turning point{p.h2h.last_turning.date ? ` · ${fmtDate(p.h2h.last_turning.date)}` : ""}</div>
-            {p.h2h.last_turning.none ? (
-              <p className="text-sm text-steel mt-1">{p.h2h.last_turning.none}</p>
-            ) : (
-              <p className="mt-1 text-[17px]">
-                Ball {p.h2h.last_turning.ball}, {p.h2h.last_turning.innings === 1 ? "1st" : "2nd"} innings: {p.h2h.last_turning.event ? <b>{p.h2h.last_turning.headline}</b> : <><b>{p.h2h.last_turning.batter} v {p.h2h.last_turning.bowler}</b>, {p.h2h.last_turning.what}</>}.{" "}
-                {p.h2h.last_turning.battingTeam}'s win chance <span className="num">{p.h2h.last_turning.before}%</span> to <span className="num text-live">{p.h2h.last_turning.after}%</span>{" "}
-                ({p.h2h.last_turning.situation}). {p.h2h.last_turning.result}. <Link className="underline no-print" to="/analysis/turning-points">All turning points</Link>
-              </p>
-            )}
-          </div>
-        )}
+        {p.h2h.last_turning && (p.h2h.last_turning.none
+          ? <p className="mt-6 text-sm text-steel">Last meeting's turning point: {p.h2h.last_turning.none}</p>
+          : <TurningNote x={p.h2h.last_turning} heading={`Last meeting's turning point${p.h2h.last_turning.date ? ` · ${fmtDate(p.h2h.last_turning.date)}` : ""}`}
+              extra={<p className="text-[15px] mt-1">{p.h2h.last_turning.result}.</p>} />)}
       </Section>
 
       <Section id="form" title="Form" note="Last 5 in this format, newest first">

@@ -21,7 +21,7 @@
   "slug": "2026-12-20-perth-scorchers-v-hobart-hurricanes-match-7",
   "venue_full": "Perth Stadium"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in the BBL",
  "squads": {
   "Perth Scorchers": {
@@ -98,7 +98,42 @@
    }
   ],
   "last_turning": {
-   "none": "The last meeting is outside the scored matches (2023-26, full-length, full-member)."
+   "id": 1493256,
+   "comp": "BBL",
+   "compKey": "bbl",
+   "date": "2026-01-01",
+   "teams": [
+    "Perth Scorchers",
+    "Hobart Hurricanes"
+   ],
+   "series": "Big Bash League",
+   "matchNo": 19,
+   "venue": "Bellerive Oval, Hobart",
+   "result": "Perth Scorchers won by 40 runs",
+   "indicative": false,
+   "finish": null,
+   "decided": null,
+   "major": true,
+   "audience": true,
+   "kind": "big over",
+   "title": "26 off Chris Jordan's over",
+   "what": "over 12: 26 runs off Chris Jordan (4 fours, 1 six; Aaron Hardie top scorer)",
+   "innings": 1,
+   "over": 12,
+   "ball": "11.1",
+   "ballEnd": "11.6",
+   "batter": "Aaron Hardie",
+   "bowler": "Chris Jordan",
+   "battingTeam": "Perth Scorchers",
+   "bowlingTeam": "Hobart Hurricanes",
+   "situation": "Perth Scorchers 92/2 with 54 balls left",
+   "before": 62,
+   "after": 76,
+   "later": 78,
+   "swing": 13.8,
+   "nextBalls": 12,
+   "phase": "power surge",
+   "laterLabel": "12 legal balls later"
   }
  },
  "form": {

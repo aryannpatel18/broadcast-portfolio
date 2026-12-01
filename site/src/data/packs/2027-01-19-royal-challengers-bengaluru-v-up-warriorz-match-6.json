@@ -21,7 +21,7 @@
   "slug": "2027-01-19-royal-challengers-bengaluru-v-up-warriorz-match-6",
   "venue_full": "Kotambi Stadium, Vadodara"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in the WPL",
  "squads": {
   "Royal Challengers Bengaluru": {
@@ -110,20 +110,30 @@
    "matchNo": 18,
    "venue": "Kotambi Stadium, Vadodara",
    "result": "Royal Challengers Bengaluru won by 8 wickets",
-   "headline": "Simran Shaikh v Nadine De Klerk",
-   "event": false,
-   "innings": 1,
-   "ball": "19.5",
-   "batter": "Simran Shaikh",
-   "bowler": "Nadine De Klerk",
-   "battingTeam": "UP Warriorz",
-   "bowlingTeam": "Royal Challengers Bengaluru",
-   "what": "Simran Shaikh out, caught",
-   "situation": "UP Warriorz 143/7 with 2 balls left",
-   "before": 54,
-   "after": 39,
-   "swing": -15.0,
-   "indicative": true
+   "indicative": true,
+   "finish": null,
+   "decided": null,
+   "major": true,
+   "audience": true,
+   "kind": "big over",
+   "title": "20 off Kranti Goud's over",
+   "what": "over 3: 20 runs off Kranti Goud (5 fours, 0 sixes; Grace Harris top scorer)",
+   "innings": 2,
+   "over": 3,
+   "ball": "2.1",
+   "ballEnd": "2.6",
+   "batter": "Grace Harris",
+   "bowler": "Kranti Goud",
+   "battingTeam": "Royal Challengers Bengaluru",
+   "bowlingTeam": "UP Warriorz",
+   "situation": "Royal Challengers Bengaluru 18/0, needing 126 off 108 balls",
+   "before": 68,
+   "after": 84,
+   "later": 92,
+   "swing": 15.8,
+   "nextBalls": 12,
+   "phase": "powerplay",
+   "laterLabel": "12 legal balls later"
   }
  },
  "form": {
@@ -500,7 +510,7 @@
     }
    },
    {
-    "player": "Nadine De Klerk",
+    "player": "Nadine de Klerk",
     "official": null,
     "data_since": "2024",
     "matches": 10,

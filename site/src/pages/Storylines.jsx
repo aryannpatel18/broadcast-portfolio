@@ -35,7 +35,7 @@ function Graphic({ s, lines }) {
   }
   if (k === "captains_call") return <CaptainsCall x={cap.lead} />;
   if (k === "turning") {
-    const x = turning.matches.filter((m) => m.date.startsWith("2026")).sort((a, b) => Math.abs(b.swing) - Math.abs(a.swing))[0];
+    const x = turning.matches.find((m) => m.id === turning.lead[0]);
     return lines ? <TurningPoint x={x} line={lines[String(x.id)]} /> : null;
   }
   if (s.g && s.g.lines) return <Matchup g={s.g} />;

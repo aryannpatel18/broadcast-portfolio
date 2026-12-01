@@ -1,6 +1,6 @@
 # Verify: Royal Challengers Bengaluru v Delhi Capitals, Match 15 (2027-01-29)
 
-Data through 2026-11-02. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-01-29-royal-challengers-bengaluru-v-delhi-capitals-match-15` in data/published_packs.csv; the pack then shows "verified".
+Data through 2026-11-25. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-01-29-royal-challengers-bengaluru-v-delhi-capitals-match-15` in data/published_packs.csv; the pack then shows "verified".
 
 ## Milestones (official total + later matches in the data)
 

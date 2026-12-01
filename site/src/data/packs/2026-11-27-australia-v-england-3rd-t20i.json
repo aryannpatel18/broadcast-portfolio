@@ -104,7 +104,42 @@
    }
   ],
   "last_turning": {
-   "none": "The last meeting is outside the scored matches (2023-26, full-length, full-member)."
+   "id": 1528707,
+   "comp": "Men's T20I",
+   "compKey": "t20i_m_full",
+   "date": "2026-11-24",
+   "teams": [
+    "Australia",
+    "England"
+   ],
+   "series": "England tour of Australia",
+   "matchNo": 2,
+   "venue": "People First Stadium, Carrara",
+   "result": "England won by 8 wickets",
+   "indicative": false,
+   "finish": null,
+   "decided": null,
+   "major": true,
+   "audience": true,
+   "kind": "big over",
+   "title": "26 off Nikhil Chaudhary's over",
+   "what": "over 5: 26 runs off Nikhil Chaudhary (2 fours, 3 sixes; AHT Donald top scorer)",
+   "innings": 2,
+   "over": 5,
+   "ball": "4.1",
+   "ballEnd": "4.6",
+   "batter": "AHT Donald",
+   "bowler": "Nikhil Chaudhary",
+   "battingTeam": "England",
+   "bowlingTeam": "Australia",
+   "situation": "England 42/0, needing 143 off 96 balls",
+   "before": 58,
+   "after": 84,
+   "later": 92,
+   "swing": 26.3,
+   "nextBalls": 12,
+   "phase": "powerplay",
+   "laterLabel": "12 legal balls later"
   }
  },
  "form": {

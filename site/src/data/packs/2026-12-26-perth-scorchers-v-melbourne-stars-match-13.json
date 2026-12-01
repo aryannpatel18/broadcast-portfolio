@@ -21,7 +21,7 @@
   "slug": "2026-12-26-perth-scorchers-v-melbourne-stars-match-13",
   "venue_full": "Perth Stadium"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in the BBL",
  "squads": {
   "Perth Scorchers": {
@@ -98,7 +98,42 @@
    }
   ],
   "last_turning": {
-   "none": "The last meeting is outside the scored matches (2023-26, full-length, full-member)."
+   "id": 1493276,
+   "comp": "BBL",
+   "compKey": "bbl",
+   "date": "2026-01-17",
+   "teams": [
+    "Melbourne Stars",
+    "Perth Scorchers"
+   ],
+   "series": "Big Bash League",
+   "matchNo": 39,
+   "venue": "Perth Stadium",
+   "result": "Perth Scorchers won by 6 wickets",
+   "indicative": false,
+   "finish": null,
+   "decided": null,
+   "major": true,
+   "audience": true,
+   "kind": "tight over",
+   "title": "Jhye Richardson's maiden",
+   "what": "over 17: Jhye Richardson gave 0 runs and took 2 wickets",
+   "innings": 1,
+   "over": 17,
+   "ball": "16.1",
+   "ballEnd": "16.6",
+   "batter": "Glenn Maxwell",
+   "bowler": "Jhye Richardson",
+   "battingTeam": "Melbourne Stars",
+   "bowlingTeam": "Perth Scorchers",
+   "situation": "Melbourne Stars 117/7 with 24 balls left",
+   "before": 28,
+   "after": 17,
+   "later": 14,
+   "swing": -10.9,
+   "nextBalls": 8,
+   "phase": "power surge",
+   "laterLabel": "8 legal balls later"
   }
  },
  "form": {

@@ -21,37 +21,37 @@
   "slug": "2026-12-14-abu-dhabi-knight-riders-v-dubai-capitals-match-30",
   "venue_full": "Sheikh Zayed Stadium"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in the ILT20",
  "squads": {
   "Abu Dhabi Knight Riders": {
-   "source": "players from the last 2 matches: 01 Jan 2026, 02 Jan 2026",
-   "n": 13
+   "source": "players from the last 2 matches: 02 Jan 2026, 22 Nov 2026",
+   "n": 20
   },
   "Dubai Capitals": {
-   "source": "players from the last 2 matches: 27 Dec 2025, 01 Jan 2026",
-   "n": 15
+   "source": "players from the last 2 matches: 22 Nov 2026, 25 Nov 2026",
+   "n": 14
   }
  },
  "dataGap": {
   "Abu Dhabi Knight Riders": {
-   "n": 1,
-   "covered": 1,
+   "n": 3,
+   "covered": 3,
    "pending": 0,
-   "last": "2026-11-22",
-   "total": 1,
+   "last": "2026-11-30",
+   "total": 3,
    "by": {
-    "ilt20": 1
+    "ilt20": 3
    }
   },
   "Dubai Capitals": {
-   "n": 1,
-   "covered": 1,
+   "n": 2,
+   "covered": 2,
    "pending": 0,
-   "last": "2026-11-22",
-   "total": 1,
+   "last": "2026-11-28",
+   "total": 2,
    "by": {
-    "ilt20": 1
+    "ilt20": 2
    }
   }
  },
@@ -61,7 +61,7 @@
    "Abu Dhabi Knight Riders": 3,
    "Dubai Capitals": 8
   },
-  "supplement": 1,
+  "supplement": 0,
   "other": 0,
   "since": "2023-01-13",
   "last5": [
@@ -70,7 +70,7 @@
     "match_id": 1557445,
     "venue": "Dubai International Stadium",
     "result": "Abu Dhabi Knight Riders won by 55 runs",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2026-01-01",
@@ -108,11 +108,32 @@
  "form": {
   "Abu Dhabi Knight Riders": [
    {
+    "date": "2026-11-30",
+    "opp": "MI Emirates",
+    "res": "L",
+    "result": "MI Emirates won by 4 wickets",
+    "supplement": true
+   },
+   {
+    "date": "2026-11-29",
+    "opp": "Sharjah Warriorz",
+    "res": "W",
+    "result": "Abu Dhabi Knight Riders won by 3 runs",
+    "supplement": true
+   },
+   {
+    "date": "2026-11-26",
+    "opp": "MI Emirates",
+    "res": "L",
+    "result": "MI Emirates won by 36 runs",
+    "supplement": true
+   },
+   {
     "date": "2026-11-22",
     "opp": "Dubai Capitals",
     "res": "W",
     "result": "Abu Dhabi Knight Riders won by 55 runs",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2026-01-02",
@@ -120,70 +141,49 @@
     "res": "L",
     "result": "MI Emirates won by 7 wickets",
     "supplement": false
-   },
-   {
-    "date": "2026-01-01",
-    "opp": "Dubai Capitals",
-    "res": "W",
-    "result": "Abu Dhabi Knight Riders won by 50 runs",
-    "supplement": false
-   },
-   {
-    "date": "2025-12-28",
-    "opp": "Gulf Giants",
-    "res": "W",
-    "result": "Abu Dhabi Knight Riders won by 32 runs",
-    "supplement": false
-   },
-   {
-    "date": "2025-12-22",
-    "opp": "Sharjah Warriorz",
-    "res": "L",
-    "result": "Sharjah Warriorz won by 4 wickets",
-    "supplement": false
    }
   ],
   "Dubai Capitals": [
+   {
+    "date": "2026-11-28",
+    "opp": "Gulf Giants",
+    "res": "W",
+    "result": "Dubai Capitals won by 6 wickets",
+    "supplement": true
+   },
+   {
+    "date": "2026-11-27",
+    "opp": "Sharjah Warriorz",
+    "res": "L",
+    "result": "Sharjah Warriorz won by 7 wickets",
+    "supplement": true
+   },
+   {
+    "date": "2026-11-25",
+    "opp": "Desert Vipers",
+    "res": "W",
+    "result": "Dubai Capitals won by 45 runs",
+    "supplement": false
+   },
    {
     "date": "2026-11-22",
     "opp": "Abu Dhabi Knight Riders",
     "res": "L",
     "result": "Abu Dhabi Knight Riders won by 55 runs",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2026-01-01",
     "opp": "Abu Dhabi Knight Riders",
     "res": "L",
     "result": "Abu Dhabi Knight Riders won by 50 runs",
-    "supplement": false
-   },
-   {
-    "date": "2025-12-27",
-    "opp": "MI Emirates",
-    "res": "L",
-    "result": "MI Emirates won by 8 wickets",
-    "supplement": false
-   },
-   {
-    "date": "2025-12-24",
-    "opp": "Sharjah Warriorz",
-    "res": "W",
-    "result": "Dubai Capitals won by 6 wickets",
-    "supplement": false
-   },
-   {
-    "date": "2025-12-21",
-    "opp": "Gulf Giants",
-    "res": "W",
-    "result": "Dubai Capitals won by 6 wickets",
     "supplement": false
    }
   ]
  },
  "series": {
   "played": 1,
-  "supplement": 1,
+  "supplement": 0,
   "wins": {
    "Abu Dhabi Knight Riders": 1,
    "Dubai Capitals": 0
@@ -194,8 +194,46 @@
     "result": "Abu Dhabi Knight Riders won by 55 runs"
    }
   ],
-  "top_bat": [],
-  "top_bowl": []
+  "top_bat": [
+   {
+    "player": "Finn Allen",
+    "team": "Abu Dhabi Knight Riders",
+    "runs": 74,
+    "balls": 38
+   },
+   {
+    "player": "ADS Fletcher",
+    "team": "Abu Dhabi Knight Riders",
+    "runs": 55,
+    "balls": 49
+   },
+   {
+    "player": "Marcus Stoinis",
+    "team": "Dubai Capitals",
+    "runs": 47,
+    "balls": 32
+   }
+  ],
+  "top_bowl": [
+   {
+    "player": "Usman Tariq",
+    "team": "Abu Dhabi Knight Riders",
+    "wkts": 4,
+    "runs": 27
+   },
+   {
+    "player": "Muhammad Rohid",
+    "team": "Abu Dhabi Knight Riders",
+    "wkts": 3,
+    "runs": 11
+   },
+   {
+    "player": "Karim Janat",
+    "team": "Dubai Capitals",
+    "wkts": 2,
+    "runs": 8
+   }
+  ]
  },
  "captains": [
   {
@@ -265,35 +303,35 @@
    "Abu Dhabi Knight Riders": {
     "batting": {
      "death": {
-      "rr": 9.02,
-      "wkts": 25,
-      "balls": 266
+      "rr": 8.95,
+      "wkts": 28,
+      "balls": 293
      },
      "middle": {
-      "rr": 7.14,
-      "wkts": 27,
+      "rr": 7.33,
+      "wkts": 24,
       "balls": 540
      },
      "powerplay": {
-      "rr": 7.67,
-      "wkts": 19,
+      "rr": 7.83,
+      "wkts": 15,
       "balls": 360
      }
     },
     "bowling": {
      "death": {
-      "rr": 10.45,
+      "rr": 9.85,
       "wkts": 19,
-      "balls": 225
+      "balls": 212
      },
      "middle": {
-      "rr": 8.05,
-      "wkts": 20,
+      "rr": 7.87,
+      "wkts": 24,
       "balls": 533
      },
      "powerplay": {
-      "rr": 7.37,
-      "wkts": 18,
+      "rr": 7.13,
+      "wkts": 20,
       "balls": 360
      }
     },
@@ -302,35 +340,35 @@
    "Dubai Capitals": {
     "batting": {
      "death": {
-      "rr": 10.46,
-      "wkts": 16,
-      "balls": 269
+      "rr": 10.08,
+      "wkts": 18,
+      "balls": 256
      },
      "middle": {
-      "rr": 7.5,
-      "wkts": 27,
+      "rr": 7.38,
+      "wkts": 30,
       "balls": 540
      },
      "powerplay": {
-      "rr": 6.73,
-      "wkts": 18,
+      "rr": 6.4,
+      "wkts": 20,
       "balls": 360
      }
     },
     "bowling": {
      "death": {
-      "rr": 8.32,
-      "wkts": 24,
-      "balls": 225
+      "rr": 7.93,
+      "wkts": 28,
+      "balls": 246
      },
      "middle": {
-      "rr": 7.31,
-      "wkts": 34,
+      "rr": 7.52,
+      "wkts": 33,
       "balls": 540
      },
      "powerplay": {
-      "rr": 8.0,
-      "wkts": 16,
+      "rr": 7.83,
+      "wkts": 13,
       "balls": 360
      }
     },
@@ -342,62 +380,53 @@
   "Abu Dhabi Knight Riders": {
    "matches": 10,
    "pace": {
-    "runs": 431,
-    "balls": 334,
+    "runs": 480,
+    "balls": 359,
     "outs": 20,
-    "sr": 129.04,
-    "avg": 21.55
+    "sr": 133.7,
+    "avg": 24.0
    },
    "spin": {
-    "runs": 228,
+    "runs": 256,
     "balls": 222,
     "outs": 17,
-    "sr": 102.7,
-    "avg": 13.41
+    "sr": 115.32,
+    "avg": 15.06
    },
    "unknown": {
-    "runs": 756,
-    "balls": 614,
-    "outs": 30,
-    "sr": 123.13,
-    "avg": 25.2
+    "runs": 747,
+    "balls": 617,
+    "outs": 26,
+    "sr": 121.07,
+    "avg": 28.73
    }
   },
   "Dubai Capitals": {
    "matches": 10,
    "pace": {
-    "runs": 490,
-    "balls": 353,
-    "outs": 23,
-    "sr": 138.81,
-    "avg": 21.3
+    "runs": 376,
+    "balls": 292,
+    "outs": 20,
+    "sr": 128.77,
+    "avg": 18.8
    },
    "spin": {
-    "runs": 462,
+    "runs": 438,
     "balls": 420,
-    "outs": 19,
-    "sr": 110.0,
-    "avg": 24.32
+    "outs": 22,
+    "sr": 104.29,
+    "avg": 19.91
    },
    "unknown": {
-    "runs": 515,
-    "balls": 403,
-    "outs": 16,
-    "sr": 127.79,
-    "avg": 32.19
+    "runs": 572,
+    "balls": 451,
+    "outs": 22,
+    "sr": 126.83,
+    "avg": 26.0
    }
   }
  },
  "matchups": [
-  {
-   "batter": "JM Cox",
-   "bowler": "Sunil Narine",
-   "team": "Gulf Giants",
-   "balls": 40,
-   "runs": 43,
-   "outs": 0,
-   "sr": 107.5
-  },
   {
    "batter": "Rovman Powell",
    "bowler": "Sunil Narine",
@@ -406,6 +435,24 @@
    "runs": 38,
    "outs": 1,
    "sr": 97.44
+  },
+  {
+   "batter": "ADS Fletcher",
+   "bowler": "Haider Ali",
+   "team": "MI Emirates",
+   "balls": 33,
+   "runs": 39,
+   "outs": 1,
+   "sr": 118.18
+  },
+  {
+   "batter": "Sam Billings",
+   "bowler": "Sunil Narine",
+   "team": "Desert Vipers",
+   "balls": 30,
+   "runs": 31,
+   "outs": 2,
+   "sr": 103.33
   }
  ],
  "players": {
@@ -432,17 +479,17 @@
     "player": "Jason Holder",
     "official": null,
     "data_since": "2024",
-    "matches": 29,
-    "runs": 321,
-    "balls": 194,
-    "outs": 16,
-    "sr": 165.46,
-    "wkts": 40,
-    "balls_bowled": 619,
-    "econ": 7.98,
+    "matches": 30,
+    "runs": 326,
+    "balls": 198,
+    "outs": 17,
+    "sr": 164.65,
+    "wkts": 41,
+    "balls_bowled": 637,
+    "econ": 7.95,
     "last10": {
      "inns": 10,
-     "runs": 92,
+     "runs": 95,
      "balls": 61
     }
    },
@@ -450,36 +497,72 @@
     "player": "Andre Russell",
     "official": null,
     "data_since": "2023",
-    "matches": 38,
-    "runs": 675,
-    "balls": 405,
-    "outs": 23,
-    "sr": 166.67,
-    "wkts": 23,
-    "balls_bowled": 454,
-    "econ": 10.2,
+    "matches": 39,
+    "runs": 690,
+    "balls": 420,
+    "outs": 24,
+    "sr": 164.29,
+    "wkts": 24,
+    "balls_bowled": 460,
+    "econ": 10.19,
     "last10": {
      "inns": 10,
-     "runs": 157,
-     "balls": 109
+     "runs": 161,
+     "balls": 120
     }
    },
    {
     "player": "Sunil Narine",
     "official": null,
     "data_since": "2023",
-    "matches": 41,
-    "runs": 190,
-    "balls": 177,
+    "matches": 42,
+    "runs": 192,
+    "balls": 179,
     "outs": 20,
-    "sr": 107.34,
-    "wkts": 29,
-    "balls_bowled": 942,
-    "econ": 6.29,
+    "sr": 107.26,
+    "wkts": 30,
+    "balls_bowled": 966,
+    "econ": 6.2,
     "last10": {
      "inns": 10,
      "runs": 77,
-     "balls": 66
+     "balls": 65
+    }
+   },
+   {
+    "player": "ADS Fletcher",
+    "official": null,
+    "data_since": "2023",
+    "matches": 31,
+    "runs": 796,
+    "balls": 673,
+    "outs": 27,
+    "sr": 118.28,
+    "wkts": 1,
+    "balls_bowled": 6,
+    "econ": 20.0,
+    "last10": {
+     "inns": 10,
+     "runs": 233,
+     "balls": 211
+    }
+   },
+   {
+    "player": "Gulbadin Naib",
+    "official": null,
+    "data_since": "2025",
+    "matches": 17,
+    "runs": 428,
+    "balls": 293,
+    "outs": 14,
+    "sr": 146.08,
+    "wkts": 12,
+    "balls_bowled": 157,
+    "econ": 8.83,
+    "last10": {
+     "inns": 10,
+     "runs": 218,
+     "balls": 154
     }
    },
    {
@@ -498,6 +581,24 @@
      "inns": 10,
      "runs": 219,
      "balls": 186
+    }
+   },
+   {
+    "player": "Muhammad Rohid",
+    "official": null,
+    "data_since": "2024",
+    "matches": 19,
+    "runs": 3,
+    "balls": 4,
+    "outs": 1,
+    "sr": 75.0,
+    "wkts": 25,
+    "balls_bowled": 287,
+    "econ": 7.48,
+    "last10": {
+     "inns": 1,
+     "runs": 3,
+     "balls": 4
     }
    },
    {
@@ -555,57 +656,75 @@
     }
    },
    {
-    "player": "Philip Salt",
+    "player": "Moeen Ali",
     "official": null,
-    "data_since": "2024",
-    "matches": 15,
-    "runs": 386,
-    "balls": 282,
-    "outs": 13,
-    "sr": 136.88,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
+    "data_since": "2023",
+    "matches": 18,
+    "runs": 346,
+    "balls": 297,
+    "outs": 18,
+    "sr": 116.5,
+    "wkts": 3,
+    "balls_bowled": 120,
+    "econ": 8.25,
     "last10": {
      "inns": 10,
-     "runs": 255,
-     "balls": 199
+     "runs": 253,
+     "balls": 213
     }
    },
    {
     "player": "Liam Livingstone",
     "official": null,
     "data_since": "2024",
-    "matches": 14,
-    "runs": 258,
-    "balls": 181,
-    "outs": 12,
-    "sr": 142.54,
+    "matches": 16,
+    "runs": 260,
+    "balls": 187,
+    "outs": 14,
+    "sr": 139.04,
     "wkts": 4,
-    "balls_bowled": 84,
-    "econ": 7.71,
+    "balls_bowled": 90,
+    "econ": 7.53,
     "last10": {
      "inns": 10,
-     "runs": 140,
-     "balls": 119
+     "runs": 124,
+     "balls": 104
     }
    },
    {
     "player": "BJ McMullen",
     "official": null,
     "data_since": "2025",
-    "matches": 11,
-    "runs": 223,
-    "balls": 190,
-    "outs": 9,
-    "sr": 117.37,
+    "matches": 13,
+    "runs": 227,
+    "balls": 203,
+    "outs": 11,
+    "sr": 111.82,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 165,
-     "balls": 148
+     "runs": 131,
+     "balls": 128
+    }
+   },
+   {
+    "player": "Usman Tariq",
+    "official": null,
+    "data_since": "2025",
+    "matches": 3,
+    "runs": 0,
+    "balls": 0,
+    "outs": 0,
+    "sr": null,
+    "wkts": 9,
+    "balls_bowled": 72,
+    "econ": 6.67,
+    "last10": {
+     "inns": 0,
+     "runs": 0,
+     "balls": 0
     }
    },
    {
@@ -627,6 +746,42 @@
     }
    },
    {
+    "player": "Arab Gul",
+    "official": null,
+    "data_since": "2025",
+    "matches": 8,
+    "runs": 5,
+    "balls": 2,
+    "outs": 0,
+    "sr": 250.0,
+    "wkts": 6,
+    "balls_bowled": 132,
+    "econ": 6.86,
+    "last10": {
+     "inns": 1,
+     "runs": 5,
+     "balls": 2
+    }
+   },
+   {
+    "player": "Finn Allen",
+    "official": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 74,
+    "balls": 38,
+    "outs": 1,
+    "sr": 194.74,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 1,
+     "runs": 74,
+     "balls": 38
+    }
+   },
+   {
     "player": "UBT Chand",
     "official": null,
     "data_since": "2025",
@@ -643,277 +798,277 @@
      "runs": 44,
      "balls": 40
     }
+   },
+   {
+    "player": "MW Tromp",
+    "official": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 1,
+    "balls": 1,
+    "outs": 0,
+    "sr": 100.0,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 1,
+     "runs": 1,
+     "balls": 1
+    }
    }
   ],
   "Dubai Capitals": [
    {
-    "player": "Waqar Salamkheil",
-    "official": null,
-    "data_since": "2024",
-    "matches": 32,
-    "runs": 0,
-    "balls": 0,
-    "outs": 0,
-    "sr": null,
-    "wkts": 41,
-    "balls_bowled": 661,
-    "econ": 7.67,
-    "last10": {
-     "inns": 0,
-     "runs": 0,
-     "balls": 0
-    }
-   },
-   {
     "player": "Rovman Powell",
     "official": null,
     "data_since": "2023",
-    "matches": 38,
-    "runs": 900,
-    "balls": 614,
-    "outs": 26,
-    "sr": 146.58,
+    "matches": 39,
+    "runs": 928,
+    "balls": 626,
+    "outs": 27,
+    "sr": 148.24,
     "wkts": 5,
     "balls_bowled": 66,
     "econ": 9.55,
     "last10": {
      "inns": 10,
-     "runs": 230,
-     "balls": 153
+     "runs": 258,
+     "balls": 163
     }
    },
    {
-    "player": "David Willey",
+    "player": "Aayan Afzal Khan",
     "official": null,
-    "data_since": "2024",
-    "matches": 32,
-    "runs": 192,
-    "balls": 186,
-    "outs": 13,
-    "sr": 103.23,
+    "data_since": "2023",
+    "matches": 26,
+    "runs": 94,
+    "balls": 101,
+    "outs": 7,
+    "sr": 93.07,
     "wkts": 24,
-    "balls_bowled": 666,
-    "econ": 7.59,
+    "balls_bowled": 335,
+    "econ": 6.59,
     "last10": {
      "inns": 10,
-     "runs": 102,
-     "balls": 109
+     "runs": 79,
+     "balls": 82
     }
    },
    {
-    "player": "JM Cox",
+    "player": "Sam Billings",
     "official": null,
-    "data_since": "2024",
-    "matches": 33,
-    "runs": 722,
-    "balls": 607,
-    "outs": 30,
-    "sr": 118.95,
+    "data_since": "2023",
+    "matches": 27,
+    "runs": 693,
+    "balls": 550,
+    "outs": 23,
+    "sr": 126.0,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 319,
-     "balls": 247
+     "runs": 251,
+     "balls": 183
     }
    },
    {
-    "player": "Gulbadin Naib",
+    "player": "MDE Holden",
     "official": null,
-    "data_since": "2025",
-    "matches": 16,
-    "runs": 419,
-    "balls": 286,
-    "outs": 13,
-    "sr": 146.5,
-    "wkts": 12,
-    "balls_bowled": 157,
-    "econ": 8.83,
+    "data_since": "2024",
+    "matches": 22,
+    "runs": 682,
+    "balls": 525,
+    "outs": 19,
+    "sr": 129.9,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 289,
-     "balls": 194
+     "runs": 353,
+     "balls": 273
     }
    },
    {
-    "player": "Mohammad Nabi",
+    "player": "Dushmantha Chameera",
+    "official": null,
+    "data_since": "2024",
+    "matches": 18,
+    "runs": 1,
+    "balls": 7,
+    "outs": 2,
+    "sr": 14.29,
+    "wkts": 27,
+    "balls_bowled": 394,
+    "econ": 7.98,
+    "last10": {
+     "inns": 2,
+     "runs": 1,
+     "balls": 7
+    }
+   },
+   {
+    "player": "Noor Ahmad",
     "official": null,
     "data_since": "2023",
-    "matches": 19,
-    "runs": 255,
-    "balls": 209,
-    "outs": 10,
-    "sr": 122.01,
-    "wkts": 15,
-    "balls_bowled": 309,
-    "econ": 6.91,
+    "matches": 16,
+    "runs": 64,
+    "balls": 61,
+    "outs": 3,
+    "sr": 104.92,
+    "wkts": 21,
+    "balls_bowled": 360,
+    "econ": 7.4,
     "last10": {
-     "inns": 10,
-     "runs": 179,
-     "balls": 149
+     "inns": 7,
+     "runs": 64,
+     "balls": 61
     }
    },
    {
     "player": "Haider Ali",
     "official": null,
     "data_since": "2024",
-    "matches": 28,
-    "runs": 15,
-    "balls": 21,
+    "matches": 29,
+    "runs": 22,
+    "balls": 29,
     "outs": 3,
-    "sr": 71.43,
+    "sr": 75.86,
     "wkts": 19,
-    "balls_bowled": 474,
-    "econ": 6.24,
+    "balls_bowled": 480,
+    "econ": 6.39,
     "last10": {
-     "inns": 7,
-     "runs": 15,
-     "balls": 21
+     "inns": 8,
+     "runs": 22,
+     "balls": 29
     }
    },
    {
-    "player": "Muhammad Jawadullah",
-    "official": null,
-    "data_since": "2023",
-    "matches": 26,
-    "runs": 3,
-    "balls": 10,
-    "outs": 2,
-    "sr": 30.0,
-    "wkts": 19,
-    "balls_bowled": 369,
-    "econ": 8.52,
-    "last10": {
-     "inns": 4,
-     "runs": 3,
-     "balls": 10
-    }
-   },
-   {
-    "player": "Shayan Jahangir",
+    "player": "Mustafizur Rahman",
     "official": null,
     "data_since": "2025",
-    "matches": 11,
-    "runs": 310,
-    "balls": 237,
-    "outs": 11,
-    "sr": 130.8,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 10,
-     "runs": 291,
-     "balls": 222
-    }
-   },
-   {
-    "player": "JL du Plooy",
-    "official": null,
-    "data_since": "2024",
-    "matches": 11,
-    "runs": 197,
-    "balls": 164,
-    "outs": 10,
-    "sr": 120.12,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 10,
-     "runs": 180,
-     "balls": 152
-    }
-   },
-   {
-    "player": "Sediqullah Atal",
-    "official": null,
-    "data_since": "2025",
-    "matches": 7,
-    "runs": 148,
-    "balls": 126,
-    "outs": 7,
-    "sr": 117.46,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 7,
-     "runs": 148,
-     "balls": 126
-    }
-   },
-   {
-    "player": "JDS Neesham",
-    "official": null,
-    "data_since": "2025",
-    "matches": 5,
-    "runs": 56,
-    "balls": 43,
-    "outs": 3,
-    "sr": 130.23,
-    "wkts": 1,
-    "balls_bowled": 12,
-    "econ": 14.5,
-    "last10": {
-     "inns": 4,
-     "runs": 56,
-     "balls": 43
-    }
-   },
-   {
-    "player": "SW Currie",
-    "official": null,
-    "data_since": "2025",
-    "matches": 2,
-    "runs": 20,
-    "balls": 22,
+    "matches": 10,
+    "runs": 1,
+    "balls": 2,
     "outs": 1,
-    "sr": 90.91,
-    "wkts": 2,
-    "balls_bowled": 36,
-    "econ": 8.67,
-    "last10": {
-     "inns": 2,
-     "runs": 20,
-     "balls": 22
-    }
-   },
-   {
-    "player": "TE Albert",
-    "official": null,
-    "data_since": "2025",
-    "matches": 3,
-    "runs": 21,
-    "balls": 19,
-    "outs": 3,
-    "sr": 110.53,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 3,
-     "runs": 21,
-     "balls": 19
-    }
-   },
-   {
-    "player": "N Bidaisee",
-    "official": null,
-    "data_since": "2026",
-    "matches": 1,
-    "runs": 7,
-    "balls": 10,
-    "outs": 1,
-    "sr": 70.0,
-    "wkts": 0,
-    "balls_bowled": 12,
-    "econ": 10.5,
+    "sr": 50.0,
+    "wkts": 17,
+    "balls_bowled": 214,
+    "econ": 7.91,
     "last10": {
      "inns": 1,
-     "runs": 7,
-     "balls": 10
+     "runs": 1,
+     "balls": 2
+    }
+   },
+   {
+    "player": "Marcus Stoinis",
+    "official": null,
+    "data_since": "2023",
+    "matches": 6,
+    "runs": 123,
+    "balls": 115,
+    "outs": 6,
+    "sr": 106.96,
+    "wkts": 2,
+    "balls_bowled": 78,
+    "econ": 6.54,
+    "last10": {
+     "inns": 6,
+     "runs": 123,
+     "balls": 115
+    }
+   },
+   {
+    "player": "Karim Janat",
+    "official": null,
+    "data_since": "2024",
+    "matches": 9,
+    "runs": 80,
+    "balls": 68,
+    "outs": 9,
+    "sr": 117.65,
+    "wkts": 3,
+    "balls_bowled": 60,
+    "econ": 9.3,
+    "last10": {
+     "inns": 9,
+     "runs": 80,
+     "balls": 68
+    }
+   },
+   {
+    "player": "Hassan Khan",
+    "official": null,
+    "data_since": "2026",
+    "matches": 2,
+    "runs": 6,
+    "balls": 5,
+    "outs": 1,
+    "sr": 120.0,
+    "wkts": 2,
+    "balls_bowled": 36,
+    "econ": 4.83,
+    "last10": {
+     "inns": 1,
+     "runs": 6,
+     "balls": 5
+    }
+   },
+   {
+    "player": "TJ Moores",
+    "official": null,
+    "data_since": "2025",
+    "matches": 4,
+    "runs": 43,
+    "balls": 37,
+    "outs": 2,
+    "sr": 116.22,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 4,
+     "runs": 43,
+     "balls": 37
+    }
+   },
+   {
+    "player": "Faf du Plessis",
+    "official": null,
+    "data_since": "2026",
+    "matches": 2,
+    "runs": 26,
+    "balls": 36,
+    "outs": 2,
+    "sr": 72.22,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 2,
+     "runs": 26,
+     "balls": 36
+    }
+   },
+   {
+    "player": "Masood Gurbaz",
+    "official": null,
+    "data_since": "2026",
+    "matches": 2,
+    "runs": 2,
+    "balls": 4,
+    "outs": 2,
+    "sr": 50.0,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 2,
+     "runs": 2,
+     "balls": 4
     }
    }
   ]
@@ -925,43 +1080,48 @@
  },
  "milestonesDropped": [],
  "facts": {
-  "top": [],
-  "all_count": 0,
+  "top": [
+   {
+    "id": "d7a35502fd8b",
+    "kind": "fixture record",
+    "text": "The highest total in Abu Dhabi Knight Riders v Dubai Capitals matches in the ILT20 (data since 2023) is 217/4 by Dubai Capitals (2025).",
+    "sample": "11 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-13"
+   },
+   {
+    "id": "dd5d011d4b78",
+    "kind": "fixture record",
+    "text": "The highest individual score in Abu Dhabi Knight Riders v Dubai Capitals matches in the ILT20 (data since 2023) is 99 off 54 by Shayan Jahangir (2025).",
+    "sample": "11 meetings",
+    "score": 1.0,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-01-13"
+   }
+  ],
+  "all_count": 3,
   "dropped": [
    {
     "kind": "player at venue",
-    "text": "Rovman Powell averages 73.33 at Zayed Stadium, Abu Dhabi (7 innings), against 34.62 in all matches in the data since 2023 (38 innings).",
-    "why": "data gap: 1 match since the data ends"
+    "text": "Rovman Powell averages 73.33 at Zayed Stadium, Abu Dhabi (7 innings), against 34.37 in all matches in the data since 2023 (39 innings).",
+    "why": "data gap: 2 matches since the data ends"
    },
    {
     "kind": "six drought",
-    "text": "Andre Russell has bowled 90 balls in a row without conceding a six in the ILT20 (data since 2023).",
-    "why": "data gap: 1 match since the data ends"
+    "text": "Sunil Narine has bowled 75 balls in a row without conceding a six in the ILT20 (data since 2023).",
+    "why": "data gap: 3 matches since the data ends"
    },
    {
     "kind": "six drought",
-    "text": "Jason Holder has bowled 125 balls in a row without conceding a six in the ILT20 (data since 2023).",
-    "why": "data gap: 1 match since the data ends"
-   },
-   {
-    "kind": "type drought",
-    "text": "JM Cox has faced 107 balls of spin in a row without being out to it, scoring 115 in the ILT20 (data since 2023).",
-    "why": "data gap: 1 match since the data ends"
-   },
-   {
-    "kind": "fixture record",
-    "text": "The highest total in Abu Dhabi Knight Riders v Dubai Capitals matches in the ILT20 (data since 2023) is 217/4 by Dubai Capitals (2025).",
-    "why": "data gap: 1 match since the data ends"
-   },
-   {
-    "kind": "fixture record",
-    "text": "The highest individual score in Abu Dhabi Knight Riders v Dubai Capitals matches in the ILT20 (data since 2023) is 99 off 54 by Shayan Jahangir (2025).",
-    "why": "data gap: 1 match since the data ends"
-   },
-   {
-    "kind": "fixture record",
-    "text": "The best bowling in Abu Dhabi Knight Riders v Dubai Capitals matches in the ILT20 (data since 2023) is 4-17 by SC Kuggeleijn (2024).",
-    "why": "data gap: 1 match since the data ends"
+    "text": "Andre Russell has bowled 96 balls in a row without conceding a six in the ILT20 (data since 2023).",
+    "why": "data gap: 3 matches since the data ends"
    }
   ]
  },

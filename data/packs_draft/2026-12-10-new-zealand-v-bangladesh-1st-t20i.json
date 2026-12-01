@@ -20,7 +20,7 @@
   "notes": null,
   "slug": "2026-12-10-new-zealand-v-bangladesh-1st-t20i"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in T20Is",
  "squads": {
   "New Zealand": {
@@ -28,8 +28,8 @@
    "n": 11
   },
   "Bangladesh": {
-   "source": "players from the last 2 matches: 20 Sep 2026, 22 Sep 2026",
-   "n": 12
+   "source": "players from the last 2 matches: 16 Nov 2026, 18 Nov 2026",
+   "n": 11
   }
  },
  "dataGap": {
@@ -42,14 +42,12 @@
    "by": {}
   },
   "Bangladesh": {
-   "n": 4,
-   "covered": 4,
+   "n": 0,
+   "covered": 0,
    "pending": 0,
-   "last": "2026-11-18",
-   "total": 4,
-   "by": {
-    "t20i_w": 4
-   }
+   "last": null,
+   "total": 0,
+   "by": {}
   }
  },
  "h2h": {
@@ -143,28 +141,28 @@
     "opp": "Thailand",
     "res": "W",
     "result": "Bangladesh won by 3 runs",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2026-11-16",
     "opp": "Netherlands",
     "res": "L",
     "result": "Netherlands won by 5 wickets",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2026-11-13",
     "opp": "Zimbabwe",
     "res": "W",
     "result": "Bangladesh won by 9 wickets",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2026-11-12",
     "opp": "Pakistan",
     "res": "L",
     "result": "Pakistan won by 8 wickets",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2026-09-22",
@@ -285,35 +283,35 @@
    "Bangladesh": {
     "batting": {
      "death": {
-      "rr": 7.23,
-      "wkts": 30,
-      "balls": 274
+      "rr": 6.97,
+      "wkts": 29,
+      "balls": 259
      },
      "middle": {
-      "rr": 5.39,
-      "wkts": 24,
+      "rr": 6.02,
+      "wkts": 26,
       "balls": 540
      },
      "powerplay": {
-      "rr": 4.8,
-      "wkts": 20,
+      "rr": 5.13,
+      "wkts": 16,
       "balls": 360
      }
     },
     "bowling": {
      "death": {
-      "rr": 7.34,
-      "wkts": 19,
-      "balls": 228
+      "rr": 8.01,
+      "wkts": 20,
+      "balls": 254
      },
      "middle": {
-      "rr": 5.4,
-      "wkts": 32,
-      "balls": 507
+      "rr": 5.59,
+      "wkts": 29,
+      "balls": 540
      },
      "powerplay": {
-      "rr": 7.18,
-      "wkts": 12,
+      "rr": 6.53,
+      "wkts": 13,
       "balls": 360
      }
     },
@@ -349,25 +347,25 @@
   "Bangladesh": {
    "matches": 10,
    "pace": {
-    "runs": 213,
-    "balls": 216,
-    "outs": 9,
-    "sr": 98.61,
-    "avg": 23.67
+    "runs": 87,
+    "balls": 78,
+    "outs": 3,
+    "sr": 111.54,
+    "avg": 29.0
    },
    "spin": {
-    "runs": 258,
-    "balls": 348,
-    "outs": 22,
-    "sr": 74.14,
-    "avg": 11.73
+    "runs": 152,
+    "balls": 214,
+    "outs": 17,
+    "sr": 71.03,
+    "avg": 8.94
    },
    "unknown": {
-    "runs": 571,
-    "balls": 614,
-    "outs": 40,
-    "sr": 93.0,
-    "avg": 14.28
+    "runs": 854,
+    "balls": 868,
+    "outs": 47,
+    "sr": 98.39,
+    "avg": 18.17
    }
   }
  },
@@ -575,143 +573,107 @@
   ],
   "Bangladesh": [
    {
-    "player": "Nahida Akter",
-    "official": null,
-    "data_since": "2015",
-    "matches": 103,
-    "runs": 171,
-    "balls": 239,
-    "outs": 23,
-    "sr": 71.55,
-    "wkts": 123,
-    "balls_bowled": 2146,
-    "econ": 6.02,
-    "last10": {
-     "inns": 10,
-     "runs": 37,
-     "balls": 54
-    }
-   },
-   {
     "player": "Nigar Sultana",
     "official": null,
     "data_since": "2015",
-    "matches": 116,
-    "runs": 2574,
-    "balls": 2707,
-    "outs": 91,
-    "sr": 95.09,
+    "matches": 119,
+    "runs": 2666,
+    "balls": 2785,
+    "outs": 94,
+    "sr": 95.73,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 217,
-     "balls": 236
+     "runs": 214,
+     "balls": 202
     }
    },
    {
     "player": "Ritu Moni",
     "official": null,
     "data_since": "2012",
-    "matches": 82,
-    "runs": 500,
-    "balls": 630,
-    "outs": 51,
-    "sr": 79.37,
-    "wkts": 49,
-    "balls_bowled": 957,
-    "econ": 6.0,
+    "matches": 86,
+    "runs": 514,
+    "balls": 642,
+    "outs": 54,
+    "sr": 80.06,
+    "wkts": 52,
+    "balls_bowled": 1035,
+    "econ": 6.01,
     "last10": {
      "inns": 10,
-     "runs": 63,
-     "balls": 78
+     "runs": 50,
+     "balls": 71
     }
    },
    {
     "player": "Rabeya Khan",
     "official": null,
     "data_since": "2019",
-    "matches": 58,
-    "runs": 152,
-    "balls": 208,
-    "outs": 19,
-    "sr": 73.08,
-    "wkts": 57,
-    "balls_bowled": 1168,
-    "econ": 5.6,
+    "matches": 62,
+    "runs": 163,
+    "balls": 227,
+    "outs": 21,
+    "sr": 71.81,
+    "wkts": 62,
+    "balls_bowled": 1264,
+    "econ": 5.64,
     "last10": {
      "inns": 10,
-     "runs": 25,
-     "balls": 30
+     "runs": 33,
+     "balls": 45
     }
    },
    {
     "player": "Shorna Akter",
     "official": null,
     "data_since": "2023",
-    "matches": 58,
-    "runs": 674,
-    "balls": 650,
-    "outs": 42,
-    "sr": 103.69,
-    "wkts": 25,
-    "balls_bowled": 459,
-    "econ": 7.14,
+    "matches": 62,
+    "runs": 728,
+    "balls": 694,
+    "outs": 43,
+    "sr": 104.9,
+    "wkts": 26,
+    "balls_bowled": 495,
+    "econ": 7.07,
     "last10": {
      "inns": 10,
-     "runs": 129,
-     "balls": 107
+     "runs": 131,
+     "balls": 116
     }
    },
    {
     "player": "S Mostary",
     "official": null,
     "data_since": "2020",
-    "matches": 65,
-    "runs": 1160,
-    "balls": 1220,
-    "outs": 59,
-    "sr": 95.08,
-    "wkts": 2,
-    "balls_bowled": 48,
-    "econ": 9.12,
+    "matches": 68,
+    "runs": 1200,
+    "balls": 1262,
+    "outs": 62,
+    "sr": 95.09,
+    "wkts": 3,
+    "balls_bowled": 50,
+    "econ": 9.24,
     "last10": {
      "inns": 10,
-     "runs": 191,
-     "balls": 226
-    }
-   },
-   {
-    "player": "Marufa Akter",
-    "official": null,
-    "data_since": "2022",
-    "matches": 51,
-    "runs": 18,
-    "balls": 41,
-    "outs": 7,
-    "sr": 43.9,
-    "wkts": 45,
-    "balls_bowled": 967,
-    "econ": 6.58,
-    "last10": {
-     "inns": 10,
-     "runs": 14,
-     "balls": 35
+     "runs": 183,
+     "balls": 216
     }
    },
    {
     "player": "Sanjida Akter Meghla",
     "official": null,
     "data_since": "2022",
-    "matches": 32,
+    "matches": 35,
     "runs": 2,
     "balls": 11,
     "outs": 2,
     "sr": 18.18,
-    "wkts": 34,
-    "balls_bowled": 665,
-    "econ": 5.53,
+    "wkts": 37,
+    "balls_bowled": 737,
+    "econ": 5.62,
     "last10": {
      "inns": 4,
      "runs": 2,
@@ -722,72 +684,90 @@
     "player": "Dilara Akter",
     "official": null,
     "data_since": "2022",
-    "matches": 47,
-    "runs": 752,
-    "balls": 677,
-    "outs": 47,
-    "sr": 111.08,
+    "matches": 51,
+    "runs": 882,
+    "balls": 790,
+    "outs": 50,
+    "sr": 111.65,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 148,
-     "balls": 158
+     "runs": 243,
+     "balls": 230
     }
    },
    {
     "player": "Sharmin Akhter",
     "official": null,
     "data_since": "2014",
-    "matches": 38,
-    "runs": 730,
-    "balls": 850,
-    "outs": 34,
-    "sr": 85.88,
+    "matches": 42,
+    "runs": 780,
+    "balls": 928,
+    "outs": 37,
+    "sr": 84.05,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 171,
-     "balls": 191
+     "runs": 177,
+     "balls": 217
     }
    },
    {
-    "player": "Sultana Khatun",
+    "player": "S Rani",
     "official": null,
     "data_since": "2023",
-    "matches": 25,
-    "runs": 58,
-    "balls": 74,
-    "outs": 7,
-    "sr": 78.38,
-    "wkts": 22,
-    "balls_bowled": 479,
-    "econ": 6.69,
-    "last10": {
-     "inns": 10,
-     "runs": 42,
-     "balls": 60
-    }
-   },
-   {
-    "player": "Juairiya Ferdous",
-    "official": null,
-    "data_since": "2026",
-    "matches": 25,
-    "runs": 384,
-    "balls": 357,
-    "outs": 25,
-    "sr": 107.56,
+    "matches": 13,
+    "runs": 184,
+    "balls": 216,
+    "outs": 13,
+    "sr": 85.19,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 104,
-     "balls": 117
+     "runs": 147,
+     "balls": 174
+    }
+   },
+   {
+    "player": "Jannatul Ferdus",
+    "official": null,
+    "data_since": "2024",
+    "matches": 5,
+    "runs": 4,
+    "balls": 8,
+    "outs": 2,
+    "sr": 50.0,
+    "wkts": 4,
+    "balls_bowled": 112,
+    "econ": 7.98,
+    "last10": {
+     "inns": 4,
+     "runs": 4,
+     "balls": 8
+    }
+   },
+   {
+    "player": "Disha Biswas",
+    "official": null,
+    "data_since": "2026",
+    "matches": 4,
+    "runs": 6,
+    "balls": 3,
+    "outs": 0,
+    "sr": 200.0,
+    "wkts": 2,
+    "balls_bowled": 71,
+    "econ": 6.0,
+    "last10": {
+     "inns": 2,
+     "runs": 6,
+     "balls": 3
     }
    }
   ]
@@ -809,17 +789,16 @@
    "NH Patel",
    "BG Illing",
    "Dilara Akter",
-   "Juairiya Ferdous",
-   "S Mostary",
+   "S Rani",
+   "Sharmin Akhter",
    "Nigar Sultana",
    "Shorna Akter",
-   "Sharmin Akhter",
-   "Nahida Akter",
+   "S Mostary",
+   "Ritu Moni",
    "Rabeya Khan",
-   "Sultana Khatun",
-   "Marufa Akter",
-   "Sanjida Akter Meghla",
-   "Ritu Moni"
+   "Jannatul Ferdus",
+   "Disha Biswas",
+   "Sanjida Akter Meghla"
   ]
  },
  "milestonesDropped": [],

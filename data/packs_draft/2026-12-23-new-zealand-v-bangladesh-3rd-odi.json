@@ -20,7 +20,7 @@
   "notes": null,
   "slug": "2026-12-23-new-zealand-v-bangladesh-3rd-odi"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in ODIs",
  "squads": {
   "New Zealand": {
@@ -46,10 +46,8 @@
    "covered": 0,
    "pending": 0,
    "last": null,
-   "total": 4,
-   "by": {
-    "t20i_w": 4
-   }
+   "total": 0,
+   "by": {}
   }
  },
  "h2h": {

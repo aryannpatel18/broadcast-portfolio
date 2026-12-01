@@ -21,7 +21,7 @@
   "slug": "2027-01-20-gujarat-giants-v-mumbai-indians-match-7",
   "venue_full": "Kotambi Stadium, Vadodara"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in the WPL",
  "squads": {
   "Gujarat Giants": {
@@ -110,20 +110,22 @@
    "matchNo": 19,
    "venue": "Kotambi Stadium, Vadodara",
    "result": "Gujarat Giants won by 11 runs",
-   "headline": "Sophie Devine v Nat Sciver-Brunt",
-   "event": false,
-   "innings": 1,
-   "ball": "10.1",
-   "batter": "Sophie Devine",
-   "bowler": "Nat Sciver-Brunt",
-   "battingTeam": "Gujarat Giants",
-   "bowlingTeam": "Mumbai Indians",
-   "what": "Sophie Devine out, caught",
-   "situation": "Gujarat Giants 71/2 with 60 balls left",
-   "before": 59,
-   "after": 47,
-   "swing": -12.1,
-   "indicative": true
+   "indicative": true,
+   "finish": null,
+   "decided": {
+    "innings": 2,
+    "ball": "16.7",
+    "battingTeam": "Mumbai Indians",
+    "score": "126/5",
+    "chanceBat1": 92,
+    "leaderIsBat1": false,
+    "line": "Decided by ball 16.7 of the second innings (Mumbai Indians 126/5): from there the win chance never came back inside 10-90%."
+   },
+   "major": true,
+   "audience": true,
+   "kind": null,
+   "title": "No turning point",
+   "swing": 0
   }
  },
  "form": {

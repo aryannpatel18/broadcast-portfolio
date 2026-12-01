@@ -21,7 +21,7 @@
   "slug": "2026-12-09-australia-v-new-zealand-1st-test",
   "venue_full": "Perth Stadium"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in Tests",
  "squads": {
   "Australia": {
@@ -29,8 +29,8 @@
    "n": 15
   },
   "New Zealand": {
-   "source": "players from the last 2 matches: 17 Jun 2026, 25 Jun 2026",
-   "n": 15
+   "source": "players from the last 2 matches: 25 Jun 2026, 19 Nov 2026",
+   "n": 16
   }
  },
  "dataGap": {
@@ -39,9 +39,8 @@
    "covered": 0,
    "pending": 0,
    "last": null,
-   "total": 5,
+   "total": 2,
    "by": {
-    "odi_m": 3,
     "t20i_m": 2
    }
   },
@@ -49,11 +48,11 @@
    "n": 1,
    "covered": 1,
    "pending": 0,
-   "last": "2026-11-23",
-   "total": 6,
+   "last": "2026-12-01",
+   "total": 2,
    "by": {
     "test_m": 1,
-    "odi_m": 5
+    "odi_m": 1
    }
   }
  },
@@ -147,11 +146,18 @@
   ],
   "New Zealand": [
    {
-    "date": "2026-11-19",
+    "date": "2026-11-27",
     "opp": "India",
     "res": "D",
     "result": "Match drawn",
     "supplement": true
+   },
+   {
+    "date": "2026-11-19",
+    "opp": "India",
+    "res": "D",
+    "result": "Match drawn",
+    "supplement": false
    },
    {
     "date": "2026-06-25",
@@ -172,13 +178,6 @@
     "opp": "England",
     "res": "L",
     "result": "England won by 115 runs",
-    "supplement": false
-   },
-   {
-    "date": "2026-05-27",
-    "opp": "Ireland",
-    "res": "W",
-    "result": "New Zealand won by an innings and 79 runs",
     "supplement": false
    }
   ]
@@ -301,25 +300,25 @@
   "New Zealand": {
    "matches": 10,
    "pace": {
-    "runs": 2158,
-    "balls": 3888,
-    "outs": 70,
-    "sr": 55.5,
-    "avg": 30.83
+    "runs": 2270,
+    "balls": 4362,
+    "outs": 75,
+    "sr": 52.04,
+    "avg": 30.27
    },
    "spin": {
-    "runs": 1062,
-    "balls": 1570,
-    "outs": 19,
-    "sr": 67.64,
-    "avg": 55.89
+    "runs": 912,
+    "balls": 1593,
+    "outs": 14,
+    "sr": 57.25,
+    "avg": 65.14
    },
    "unknown": {
-    "runs": 2304,
-    "balls": 3481,
-    "outs": 48,
-    "sr": 66.19,
-    "avg": 48.0
+    "runs": 2157,
+    "balls": 3240,
+    "outs": 43,
+    "sr": 66.57,
+    "avg": 50.16
    }
   }
  },
@@ -903,54 +902,54 @@
     "player": "TWM Latham",
     "official": null,
     "data_since": "2014",
-    "matches": 95,
+    "matches": 96,
     "runs": 6450,
-    "balls": 13390,
-    "outs": 165,
-    "sr": 48.17,
+    "balls": 13394,
+    "outs": 167,
+    "sr": 48.16,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 787,
-     "balls": 1401
+     "runs": 739,
+     "balls": 1344
     }
    },
    {
     "player": "Matt Henry",
     "official": null,
     "data_since": "2015",
-    "matches": 35,
-    "runs": 676,
-    "balls": 895,
-    "outs": 43,
-    "sr": 75.53,
-    "wkts": 152,
-    "balls_bowled": 7642,
-    "econ": 3.11,
+    "matches": 36,
+    "runs": 677,
+    "balls": 904,
+    "outs": 44,
+    "sr": 74.89,
+    "wkts": 153,
+    "balls_bowled": 7840,
+    "econ": 3.1,
     "last10": {
      "inns": 10,
-     "runs": 121,
-     "balls": 191
+     "runs": 77,
+     "balls": 161
     }
    },
    {
     "player": "HM Nicholls",
     "official": null,
     "data_since": "2016",
-    "matches": 59,
-    "runs": 3358,
-    "balls": 6542,
-    "outs": 85,
-    "sr": 51.33,
+    "matches": 60,
+    "runs": 3564,
+    "balls": 6936,
+    "outs": 86,
+    "sr": 51.38,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 702,
-     "balls": 1119
+     "runs": 897,
+     "balls": 1486
     }
    },
    {
@@ -972,111 +971,111 @@
     }
    },
    {
-    "player": "Kyle Jamieson",
-    "official": null,
-    "data_since": "2020",
-    "matches": 21,
-    "runs": 523,
-    "balls": 872,
-    "outs": 25,
-    "sr": 59.98,
-    "wkts": 90,
-    "balls_bowled": 3948,
-    "econ": 2.77,
-    "last10": {
-     "inns": 10,
-     "runs": 216,
-     "balls": 342
-    }
-   },
-   {
     "player": "Devon Conway",
     "official": null,
     "data_since": "2021",
-    "matches": 36,
-    "runs": 2761,
-    "balls": 5091,
-    "outs": 65,
-    "sr": 54.23,
+    "matches": 37,
+    "runs": 2830,
+    "balls": 5269,
+    "outs": 67,
+    "sr": 53.71,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 936,
-     "balls": 1559
+     "runs": 994,
+     "balls": 1705
+    }
+   },
+   {
+    "player": "Kyle Jamieson",
+    "official": null,
+    "data_since": "2020",
+    "matches": 22,
+    "runs": 534,
+    "balls": 893,
+    "outs": 26,
+    "sr": 59.8,
+    "wkts": 91,
+    "balls_bowled": 4134,
+    "econ": 2.77,
+    "last10": {
+     "inns": 10,
+     "runs": 223,
+     "balls": 356
     }
    },
    {
     "player": "Daryl Mitchell",
     "official": null,
     "data_since": "2019",
-    "matches": 38,
-    "runs": 2411,
-    "balls": 4542,
-    "outs": 56,
-    "sr": 53.08,
+    "matches": 39,
+    "runs": 2461,
+    "balls": 4736,
+    "outs": 57,
+    "sr": 51.96,
     "wkts": 4,
-    "balls_bowled": 805,
-    "econ": 3.06,
+    "balls_bowled": 841,
+    "econ": 3.2,
     "last10": {
      "inns": 10,
-     "runs": 567,
-     "balls": 1097
+     "runs": 514,
+     "balls": 1077
     }
    },
    {
     "player": "TA Blundell",
     "official": null,
     "data_since": "2017",
-    "matches": 47,
-    "runs": 2482,
-    "balls": 4612,
-    "outs": 72,
-    "sr": 53.82,
+    "matches": 48,
+    "runs": 2502,
+    "balls": 4688,
+    "outs": 74,
+    "sr": 53.37,
     "wkts": 0,
     "balls_bowled": 18,
     "econ": 4.33,
     "last10": {
      "inns": 10,
-     "runs": 557,
-     "balls": 838
+     "runs": 560,
+     "balls": 881
     }
    },
    {
     "player": "Rachin Ravindra",
     "official": null,
     "data_since": "2021",
-    "matches": 24,
-    "runs": 1865,
-    "balls": 2901,
-    "outs": 39,
-    "sr": 64.29,
-    "wkts": 11,
-    "balls_bowled": 1050,
-    "econ": 3.01,
+    "matches": 25,
+    "runs": 1917,
+    "balls": 3080,
+    "outs": 41,
+    "sr": 62.24,
+    "wkts": 13,
+    "balls_bowled": 1110,
+    "econ": 3.09,
     "last10": {
      "inns": 10,
-     "runs": 870,
-     "balls": 1134
+     "runs": 860,
+     "balls": 1198
     }
    },
    {
     "player": "Glenn Phillips",
     "official": null,
     "data_since": "2020",
-    "matches": 19,
-    "runs": 956,
-    "balls": 1317,
-    "outs": 27,
-    "sr": 72.59,
-    "wkts": 33,
-    "balls_bowled": 1722,
-    "econ": 3.57,
+    "matches": 20,
+    "runs": 1100,
+    "balls": 1659,
+    "outs": 28,
+    "sr": 66.31,
+    "wkts": 36,
+    "balls_bowled": 1866,
+    "econ": 3.79,
     "last10": {
      "inns": 10,
-     "runs": 459,
-     "balls": 650
+     "runs": 589,
+     "balls": 974
     }
    },
    {
@@ -1101,18 +1100,36 @@
     "player": "Nathan Smith",
     "official": null,
     "data_since": "2024",
-    "matches": 8,
-    "runs": 210,
-    "balls": 399,
-    "outs": 13,
-    "sr": 52.63,
-    "wkts": 34,
-    "balls_bowled": 1254,
-    "econ": 4.11,
+    "matches": 9,
+    "runs": 224,
+    "balls": 443,
+    "outs": 14,
+    "sr": 50.56,
+    "wkts": 35,
+    "balls_bowled": 1428,
+    "econ": 3.96,
     "last10": {
-     "inns": 8,
-     "runs": 210,
-     "balls": 399
+     "inns": 9,
+     "runs": 224,
+     "balls": 443
+    }
+   },
+   {
+    "player": "Jacob Duffy",
+    "official": null,
+    "data_since": "2025",
+    "matches": 5,
+    "runs": 82,
+    "balls": 116,
+    "outs": 5,
+    "sr": 70.69,
+    "wkts": 26,
+    "balls_bowled": 1228,
+    "econ": 2.97,
+    "last10": {
+     "inns": 5,
+     "runs": 82,
+     "balls": 116
     }
    },
    {
@@ -1188,21 +1205,22 @@
   "format": "Test",
   "with_official": 15,
   "missing": [
+   "ZGF Foulkes",
    "TWM Latham",
    "Devon Conway",
    "HM Nicholls",
    "Rachin Ravindra",
+   "W O'Rourke",
    "Daryl Mitchell",
    "TA Blundell",
-   "Glenn Phillips",
+   "Mitchell Santner",
    "Nathan Smith",
+   "BM Tickner",
+   "BV Sears",
+   "Glenn Phillips",
    "Kyle Jamieson",
    "Matt Henry",
-   "W O'Rourke",
-   "ZGF Foulkes",
-   "Mitchell Santner",
-   "BM Tickner",
-   "BV Sears"
+   "Jacob Duffy"
   ]
  },
  "milestonesDropped": [],
@@ -1309,12 +1327,7 @@
   "dropped": [
    {
     "kind": "six drought",
-    "text": "Matt Henry has bowled 925 balls in a row without conceding a six in Tests (data since 2001).",
-    "why": "data gap: 1 match since the data ends"
-   },
-   {
-    "kind": "type drought",
-    "text": "Daryl Mitchell has faced 201 balls of pace in a row without being out to it, scoring 84 in Tests (data since 2001).",
+    "text": "Matt Henry has bowled 1123 balls in a row without conceding a six in Tests (data since 2001).",
     "why": "data gap: 1 match since the data ends"
    },
    {

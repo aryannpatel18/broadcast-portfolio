@@ -2961,8 +2961,8 @@
   "venue": "Zayed Stadium, Abu Dhabi",
   "venueFull": "Sheikh Zayed Stadium",
   "city": "Abu Dhabi",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557455
  },
  {
   "slug": "2026-11-29-abu-dhabi-knight-riders-v-sharjah-warriorz-match-11",
@@ -2979,8 +2979,8 @@
   "venue": "Zayed Stadium, Abu Dhabi",
   "venueFull": "Sheikh Zayed Stadium",
   "city": "Abu Dhabi",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557453
  },
  {
   "slug": "2026-11-29-desert-vipers-v-gulf-giants-match-12",
@@ -2997,8 +2997,8 @@
   "venue": "Dubai International Stadium",
   "venueFull": "Dubai International Cricket Stadium",
   "city": "Dubai",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557454
  },
  {
   "slug": "2026-11-29-australia-v-england-4th-t20i",
@@ -3015,8 +3015,8 @@
   "venue": "SCG, Sydney",
   "venueFull": "Sydney Cricket Ground",
   "city": "Sydney",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1528709
  },
  {
   "slug": "2026-11-28-mi-emirates-v-desert-vipers-match-9",
@@ -3033,7 +3033,7 @@
   "venue": "Zayed Stadium, Abu Dhabi",
   "venueFull": "Sheikh Zayed Stadium",
   "city": "Abu Dhabi",
-  "state": "upcoming",
+  "state": "awaiting",
   "resultId": null
  },
  {
@@ -3051,8 +3051,8 @@
   "venue": "Dubai International Stadium",
   "venueFull": "Dubai International Cricket Stadium",
   "city": "Dubai",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557452
  },
  {
   "slug": "2026-11-27-sharjah-warriorz-v-dubai-capitals-match-8",
@@ -3069,8 +3069,8 @@
   "venue": "Sharjah Stadium",
   "venueFull": "Sharjah Cricket Stadium",
   "city": "Sharjah",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557450
  },
  {
   "slug": "2026-11-27-australia-v-england-3rd-t20i",
@@ -3087,8 +3087,8 @@
   "venue": "The Gabba, Brisbane",
   "venueFull": "Brisbane Cricket Ground",
   "city": "Brisbane",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1528708
  },
  {
   "slug": "2026-11-27-new-zealand-v-india-2nd-test",
@@ -3125,8 +3125,8 @@
   "venue": "Zayed Stadium, Abu Dhabi",
   "venueFull": "Sheikh Zayed Stadium",
   "city": "Abu Dhabi",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557449
  },
  {
   "slug": "2026-11-25-dubai-capitals-v-desert-vipers-match-6",
@@ -3143,8 +3143,8 @@
   "venue": "Dubai International Stadium",
   "venueFull": "Dubai International Cricket Stadium",
   "city": "Dubai",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557448
  },
  {
   "slug": "2026-11-24-gulf-giants-v-mi-emirates-match-5",
@@ -3163,8 +3163,8 @@
   "venue": "Dubai International Stadium",
   "venueFull": "Dubai International Cricket Stadium",
   "city": "Dubai",
-  "state": "awaiting",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557447
  },
  {
   "slug": "2026-11-24-australia-v-england-2nd-t20i",
@@ -3212,8 +3212,8 @@
   "published": false,
   "endDate": "2026-11-27",
   "competition": "test_m",
-  "state": "upcoming",
-  "resultId": null,
+  "state": "result",
+  "resultId": 1525663,
   "venue": "SuperSport Park, Centurion",
   "venueFull": "SuperSport Park",
   "city": "Centurion"

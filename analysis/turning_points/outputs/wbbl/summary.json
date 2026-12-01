@@ -1,0 +1,36 @@
+{
+ "method": {
+  "MIN_N": 25,
+  "WINDOW_YEARS": 5,
+  "SCORE_FROM": "2023-01-01"
+ },
+ "comps": {
+  "wbbl": {
+   "label": "WBBL",
+   "history": [
+    "wbbl"
+   ],
+   "team_bucket": {
+    "not_credited_wickets_wins": -4.0,
+    "not_credited_wickets_n": 142,
+    "byes_legbyes_penalty_wins": 9.37,
+    "per_match_not_credited_wickets": 0.036
+   },
+   "history_matches": 493,
+   "scored_matches": 152,
+   "left_out_thin": 1,
+   "matches_in_tables": 151,
+   "balls": 36167,
+   "brier": 0.1773,
+   "brier_coin_flip": 0.2483,
+   "dots_raising_chance_pct": 2.5,
+   "max_abs_swing_1st_inns": 0.307,
+   "p99_abs_swing_1st_inns": 0.09,
+   "p99_abs_swing_2nd_inns": 0.138,
+   "median_abs_swing_six": 0.041,
+   "p95_abs_swing_six_1st_inns": 0.098,
+   "median_past_matches_per_lookup": 329.57296211477774,
+   "seconds": 32
+  }
+ }
+}

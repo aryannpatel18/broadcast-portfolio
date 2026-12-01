@@ -21,16 +21,16 @@
   "slug": "2026-12-02-australia-v-england-5th-t20i",
   "venue_full": "Manuka Oval"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in T20Is",
  "squads": {
   "Australia": {
-   "source": "players from the last 2 matches: 19 Jun 2026, 21 Jun 2026",
+   "source": "players from the last 2 matches: 21 Nov 2026, 24 Nov 2026",
    "n": 11
   },
   "England": {
-   "source": "players from the last 2 matches: 17 Sep 2026, 19 Sep 2026",
-   "n": 11
+   "source": "players from the last 2 matches: 21 Nov 2026, 24 Nov 2026",
+   "n": 12
   }
  },
  "dataGap": {
@@ -38,10 +38,9 @@
    "n": 2,
    "covered": 2,
    "pending": 0,
-   "last": "2026-11-24",
-   "total": 5,
+   "last": "2026-11-29",
+   "total": 2,
    "by": {
-    "odi_m": 3,
     "t20i_m": 2
    }
   },
@@ -49,57 +48,56 @@
    "n": 2,
    "covered": 2,
    "pending": 0,
-   "last": "2026-11-24",
-   "total": 5,
+   "last": "2026-11-29",
+   "total": 2,
    "by": {
-    "odi_m": 3,
     "t20i_m": 2
    }
   }
  },
  "h2h": {
-  "matches": 28,
+  "matches": 30,
   "wins": {
    "Australia": 13,
-   "England": 13
+   "England": 15
   },
   "supplement": 2,
   "other": 2,
   "since": "2005-06-13",
   "last5": [
    {
+    "date": "2026-11-29",
+    "match_id": 1528709,
+    "venue": "SCG, Sydney",
+    "result": "England won by 7 runs",
+    "supplement": true
+   },
+   {
+    "date": "2026-11-27",
+    "match_id": 1528708,
+    "venue": "The Gabba",
+    "result": "England won by 7 wickets",
+    "supplement": true
+   },
+   {
     "date": "2026-11-24",
     "match_id": 1528707,
-    "venue": "Carrara Stadium",
+    "venue": "People First Stadium, Carrara",
     "result": "England won by 8 wickets",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2026-11-21",
     "match_id": 1528706,
     "venue": "MCG, Melbourne",
     "result": "Australia won by 3 wickets",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2024-09-13",
     "match_id": 1385698,
     "venue": "Sophia Gardens, Cardiff",
     "result": "England won by 3 wickets",
-    "supplement": false
-   },
-   {
-    "date": "2024-09-11",
-    "match_id": 1385697,
-    "venue": "The Rose Bowl, Southampton",
-    "result": "Australia won by 28 runs",
-    "supplement": false
-   },
-   {
-    "date": "2024-06-08",
-    "match_id": 1415717,
-    "venue": "Kensington Oval",
-    "result": "Australia won by 36 runs",
     "supplement": false
    }
   ],
@@ -110,18 +108,32 @@
  "form": {
   "Australia": [
    {
+    "date": "2026-11-29",
+    "opp": "England",
+    "res": "L",
+    "result": "England won by 7 runs",
+    "supplement": true
+   },
+   {
+    "date": "2026-11-27",
+    "opp": "England",
+    "res": "L",
+    "result": "England won by 7 wickets",
+    "supplement": true
+   },
+   {
     "date": "2026-11-24",
     "opp": "England",
     "res": "L",
     "result": "England won by 8 wickets",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2026-11-21",
     "opp": "England",
     "res": "W",
     "result": "Australia won by 3 wickets",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2026-06-21",
@@ -129,36 +141,36 @@
     "res": "W",
     "result": "Australia won by 7 wickets",
     "supplement": false
-   },
-   {
-    "date": "2026-06-19",
-    "opp": "Bangladesh",
-    "res": "W",
-    "result": "Australia won by 7 runs",
-    "supplement": false
-   },
-   {
-    "date": "2026-06-17",
-    "opp": "Bangladesh",
-    "res": "W",
-    "result": "Australia won by 4 wickets",
-    "supplement": false
    }
   ],
   "England": [
+   {
+    "date": "2026-11-29",
+    "opp": "Australia",
+    "res": "W",
+    "result": "England won by 7 runs",
+    "supplement": true
+   },
+   {
+    "date": "2026-11-27",
+    "opp": "Australia",
+    "res": "W",
+    "result": "England won by 7 wickets",
+    "supplement": true
+   },
    {
     "date": "2026-11-24",
     "opp": "Australia",
     "res": "W",
     "result": "England won by 8 wickets",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2026-11-21",
     "opp": "Australia",
     "res": "L",
     "result": "Australia won by 3 wickets",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2026-09-19",
@@ -166,29 +178,15 @@
     "res": "W",
     "result": "England won by 8 wickets",
     "supplement": false
-   },
-   {
-    "date": "2026-09-17",
-    "opp": "Sri Lanka",
-    "res": "W",
-    "result": "England won by 6 wickets",
-    "supplement": false
-   },
-   {
-    "date": "2026-09-15",
-    "opp": "Sri Lanka",
-    "res": "W",
-    "result": "England won by 119 runs",
-    "supplement": false
    }
   ]
  },
  "series": {
-  "played": 2,
+  "played": 4,
   "supplement": 2,
   "wins": {
    "Australia": 1,
-   "England": 1
+   "England": 3
   },
   "games": [
    {
@@ -198,6 +196,14 @@
    {
     "date": "2026-11-24",
     "result": "England won by 8 wickets"
+   },
+   {
+    "date": "2026-11-27",
+    "result": "England won by 7 wickets"
+   },
+   {
+    "date": "2026-11-29",
+    "result": "England won by 7 runs"
    }
   ],
   "top_bat": [],
@@ -206,7 +212,7 @@
  "captains": [
   {
    "team": "Australia",
-   "captain": "Mitch Marsh",
+   "captain": "Mitchell Marsh",
    "source": "https://en.wikipedia.org/wiki/Australia_national_cricket_team",
    "record": null,
    "note": "appointment date not in captains.csv, so no record as captain"
@@ -275,35 +281,35 @@
    "Australia": {
     "batting": {
      "death": {
-      "rr": 7.65,
-      "wkts": 19,
-      "balls": 182
+      "rr": 9.13,
+      "wkts": 24,
+      "balls": 207
      },
      "middle": {
-      "rr": 7.93,
-      "wkts": 29,
+      "rr": 8.33,
+      "wkts": 20,
       "balls": 484
      },
      "powerplay": {
-      "rr": 8.93,
-      "wkts": 20,
+      "rr": 9.03,
+      "wkts": 21,
       "balls": 360
      }
     },
     "bowling": {
      "death": {
-      "rr": 9.54,
-      "wkts": 20,
-      "balls": 241
+      "rr": 9.38,
+      "wkts": 19,
+      "balls": 211
      },
      "middle": {
-      "rr": 7.41,
+      "rr": 7.98,
       "wkts": 27,
-      "balls": 540
+      "balls": 529
      },
      "powerplay": {
-      "rr": 8.73,
-      "wkts": 19,
+      "rr": 9.15,
+      "wkts": 18,
       "balls": 360
      }
     },
@@ -312,35 +318,35 @@
    "England": {
     "batting": {
      "death": {
-      "rr": 12.95,
-      "wkts": 12,
-      "balls": 171
+      "rr": 11.88,
+      "wkts": 13,
+      "balls": 144
      },
      "middle": {
-      "rr": 11.05,
+      "rr": 11.54,
       "wkts": 13,
-      "balls": 430
+      "balls": 419
      },
      "powerplay": {
-      "rr": 10.74,
-      "wkts": 15,
+      "rr": 11.44,
+      "wkts": 12,
       "balls": 324
      }
     },
     "bowling": {
      "death": {
-      "rr": 8.66,
+      "rr": 8.95,
       "wkts": 32,
-      "balls": 257
+      "balls": 256
      },
      "middle": {
-      "rr": 8.24,
-      "wkts": 29,
+      "rr": 7.8,
+      "wkts": 25,
       "balls": 520
      },
      "powerplay": {
-      "rr": 9.08,
-      "wkts": 21,
+      "rr": 8.92,
+      "wkts": 26,
       "balls": 360
      }
     },
@@ -352,18 +358,18 @@
   "Australia": {
    "matches": 10,
    "pace": {
-    "runs": 371,
-    "balls": 286,
-    "outs": 17,
-    "sr": 129.72,
-    "avg": 21.82
+    "runs": 503,
+    "balls": 353,
+    "outs": 25,
+    "sr": 142.49,
+    "avg": 20.12
    },
    "spin": {
-    "runs": 700,
-    "balls": 574,
-    "outs": 39,
-    "sr": 121.95,
-    "avg": 17.95
+    "runs": 688,
+    "balls": 532,
+    "outs": 28,
+    "sr": 129.32,
+    "avg": 24.57
    },
    "unknown": {
     "runs": 294,
@@ -376,37 +382,37 @@
   "England": {
    "matches": 10,
    "pace": {
-    "runs": 902,
-    "balls": 534,
+    "runs": 901,
+    "balls": 525,
     "outs": 22,
-    "sr": 168.91,
-    "avg": 41.0
+    "sr": 171.62,
+    "avg": 40.95
    },
    "spin": {
-    "runs": 683,
-    "balls": 375,
-    "outs": 12,
-    "sr": 182.13,
-    "avg": 56.92
+    "runs": 547,
+    "balls": 285,
+    "outs": 7,
+    "sr": 191.93,
+    "avg": 78.14
    },
    "unknown": {
-    "runs": 51,
-    "balls": 24,
-    "outs": 2,
-    "sr": 212.5,
-    "avg": 25.5
+    "runs": 161,
+    "balls": 85,
+    "outs": 5,
+    "sr": 189.41,
+    "avg": 32.2
    }
   }
  },
  "matchups": [
   {
-   "batter": "Jos Buttler",
-   "bowler": "Adam Zampa",
-   "team": "England",
-   "balls": 33,
-   "runs": 59,
-   "outs": 1,
-   "sr": 178.79
+   "batter": "Mitch Marsh",
+   "bowler": "Adil Rashid",
+   "team": "Australia",
+   "balls": 32,
+   "runs": 39,
+   "outs": 2,
+   "sr": 121.88
   }
  ],
  "players": {
@@ -415,198 +421,198 @@
     "player": "Adam Zampa",
     "official": null,
     "data_since": "2016",
-    "matches": 113,
-    "runs": 70,
-    "balls": 90,
+    "matches": 115,
+    "runs": 71,
+    "balls": 91,
     "outs": 16,
-    "sr": 77.78,
-    "wkts": 149,
-    "balls_bowled": 2491,
-    "econ": 7.38,
+    "sr": 78.02,
+    "wkts": 150,
+    "balls_bowled": 2533,
+    "econ": 7.46,
     "last10": {
      "inns": 10,
-     "runs": 17,
-     "balls": 26
+     "runs": 13,
+     "balls": 24
     }
    },
    {
     "player": "Mitch Marsh",
     "official": null,
     "data_since": "2011",
-    "matches": 82,
-    "runs": 2256,
-    "balls": 1589,
-    "outs": 67,
-    "sr": 141.98,
+    "matches": 84,
+    "runs": 2308,
+    "balls": 1630,
+    "outs": 69,
+    "sr": 141.6,
     "wkts": 17,
     "balls_bowled": 300,
     "econ": 7.74,
     "last10": {
      "inns": 10,
-     "runs": 317,
-     "balls": 202
+     "runs": 312,
+     "balls": 203
     }
    },
    {
     "player": "Tim David",
     "official": null,
     "data_since": "2019",
-    "matches": 62,
-    "runs": 1677,
-    "balls": 993,
-    "outs": 47,
-    "sr": 168.88,
+    "matches": 64,
+    "runs": 1703,
+    "balls": 1011,
+    "outs": 49,
+    "sr": 168.45,
     "wkts": 5,
     "balls_bowled": 164,
     "econ": 9.33,
     "last10": {
      "inns": 10,
-     "runs": 196,
-     "balls": 118
+     "runs": 198,
+     "balls": 119
     }
    },
    {
-    "player": "Nathan Ellis",
-    "official": null,
-    "data_since": "2021",
-    "matches": 39,
-    "runs": 39,
-    "balls": 61,
-    "outs": 5,
-    "sr": 63.93,
-    "wkts": 58,
-    "balls_bowled": 819,
-    "econ": 7.68,
-    "last10": {
-     "inns": 10,
-     "runs": 38,
-     "balls": 54
-    }
-   },
-   {
-    "player": "Josh Inglis",
+    "player": "Ben Dwarshuis",
     "official": null,
     "data_since": "2022",
-    "matches": 46,
-    "runs": 1033,
-    "balls": 654,
-    "outs": 39,
-    "sr": 157.95,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 10,
-     "runs": 135,
-     "balls": 100
-    }
-   },
-   {
-    "player": "Aaron Hardie",
-    "official": null,
-    "data_since": "2023",
-    "matches": 16,
-    "runs": 180,
-    "balls": 142,
+    "matches": 17,
+    "runs": 82,
+    "balls": 85,
     "outs": 8,
-    "sr": 126.76,
-    "wkts": 15,
-    "balls_bowled": 271,
-    "econ": 8.63,
+    "sr": 96.47,
+    "wkts": 24,
+    "balls_bowled": 366,
+    "econ": 9.48,
     "last10": {
      "inns": 10,
-     "runs": 157,
-     "balls": 128
+     "runs": 81,
+     "balls": 80
     }
    },
    {
-    "player": "Spencer Johnson",
+    "player": "Riley Meredith",
     "official": null,
-    "data_since": "2023",
-    "matches": 11,
-    "runs": 0,
-    "balls": 1,
-    "outs": 1,
-    "sr": 0.0,
-    "wkts": 17,
-    "balls_bowled": 208,
-    "econ": 8.48,
-    "last10": {
-     "inns": 1,
-     "runs": 0,
-     "balls": 1
-    }
-   },
-   {
-    "player": "Matt Renshaw",
-    "official": null,
-    "data_since": "2026",
+    "data_since": "2021",
     "matches": 8,
-    "runs": 233,
-    "balls": 185,
-    "outs": 6,
-    "sr": 125.95,
-    "wkts": 3,
-    "balls_bowled": 36,
-    "econ": 7.17,
-    "last10": {
-     "inns": 8,
-     "runs": 233,
-     "balls": 185
-    }
-   },
-   {
-    "player": "Cooper Connolly",
-    "official": null,
-    "data_since": "2024",
-    "matches": 13,
-    "runs": 91,
-    "balls": 74,
-    "outs": 9,
-    "sr": 122.97,
-    "wkts": 3,
-    "balls_bowled": 150,
-    "econ": 9.24,
-    "last10": {
-     "inns": 10,
-     "runs": 91,
-     "balls": 74
-    }
-   },
-   {
-    "player": "Joel Davies",
-    "official": null,
-    "data_since": "2026",
-    "matches": 3,
-    "runs": 20,
-    "balls": 14,
+    "runs": 0,
+    "balls": 0,
     "outs": 0,
-    "sr": 142.86,
-    "wkts": 4,
-    "balls_bowled": 48,
-    "econ": 7.25,
+    "sr": null,
+    "wkts": 11,
+    "balls_bowled": 179,
+    "econ": 9.69,
     "last10": {
-     "inns": 2,
-     "runs": 20,
-     "balls": 14
+     "inns": 0,
+     "runs": 0,
+     "balls": 0
     }
    },
    {
     "player": "Nikhil Chaudhary",
     "official": null,
     "data_since": "2026",
-    "matches": 3,
-    "runs": 26,
-    "balls": 19,
+    "matches": 5,
+    "runs": 137,
+    "balls": 92,
+    "outs": 4,
+    "sr": 148.91,
+    "wkts": 4,
+    "balls_bowled": 73,
+    "econ": 8.3,
+    "last10": {
+     "inns": 4,
+     "runs": 137,
+     "balls": 92
+    }
+   },
+   {
+    "player": "JD Davies",
+    "official": null,
+    "data_since": "2026",
+    "matches": 5,
+    "runs": 60,
+    "balls": 41,
     "outs": 2,
-    "sr": 136.84,
+    "sr": 146.34,
+    "wkts": 5,
+    "balls_bowled": 78,
+    "econ": 9.15,
+    "last10": {
+     "inns": 4,
+     "runs": 60,
+     "balls": 41
+    }
+   },
+   {
+    "player": "Jake Fraser-McGurk",
+    "official": null,
+    "data_since": "2024",
+    "matches": 10,
+    "runs": 143,
+    "balls": 102,
+    "outs": 10,
+    "sr": 140.2,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 143,
+     "balls": 102
+    }
+   },
+   {
+    "player": "Jack Edwards",
+    "official": null,
+    "data_since": "2026",
+    "matches": 3,
+    "runs": 48,
+    "balls": 25,
+    "outs": 2,
+    "sr": 192.0,
     "wkts": 2,
     "balls_bowled": 42,
-    "econ": 6.86,
+    "econ": 12.14,
+    "last10": {
+     "inns": 3,
+     "runs": 48,
+     "balls": 25
+    }
+   },
+   {
+    "player": "SB Harper",
+    "official": null,
+    "data_since": "2026",
+    "matches": 2,
+    "runs": 35,
+    "balls": 18,
+    "outs": 2,
+    "sr": 194.44,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
     "last10": {
      "inns": 2,
-     "runs": 26,
-     "balls": 19
+     "runs": 35,
+     "balls": 18
+    }
+   },
+   {
+    "player": "L Shaw",
+    "official": null,
+    "data_since": "2026",
+    "matches": 2,
+    "runs": 15,
+    "balls": 20,
+    "outs": 2,
+    "sr": 75.0,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 2,
+     "runs": 15,
+     "balls": 20
     }
    }
   ],
@@ -615,158 +621,194 @@
     "player": "Adil Rashid",
     "official": null,
     "data_since": "2009",
-    "matches": 144,
+    "matches": 146,
     "runs": 163,
-    "balls": 182,
+    "balls": 183,
     "outs": 22,
-    "sr": 89.56,
-    "wkts": 169,
-    "balls_bowled": 3136,
-    "econ": 7.57,
+    "sr": 89.07,
+    "wkts": 171,
+    "balls_bowled": 3184,
+    "econ": 7.56,
     "last10": {
      "inns": 10,
-     "runs": 60,
-     "balls": 61
+     "runs": 53,
+     "balls": 52
     }
    },
    {
-    "player": "Jos Buttler",
+    "player": "Sam Curran",
     "official": null,
-    "data_since": "2011",
-    "matches": 147,
-    "runs": 4345,
-    "balls": 2885,
-    "outs": 123,
-    "sr": 150.61,
+    "data_since": "2019",
+    "matches": 79,
+    "runs": 765,
+    "balls": 593,
+    "outs": 36,
+    "sr": 129.01,
+    "wkts": 71,
+    "balls_bowled": 1384,
+    "econ": 8.76,
+    "last10": {
+     "inns": 10,
+     "runs": 234,
+     "balls": 180
+    }
+   },
+   {
+    "player": "Philip Salt",
+    "official": null,
+    "data_since": "2022",
+    "matches": 62,
+    "runs": 1910,
+    "balls": 1162,
+    "outs": 55,
+    "sr": 164.37,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 374,
-     "balls": 210
-    }
-   },
-   {
-    "player": "Jofra Archer",
-    "official": null,
-    "data_since": "2019",
-    "matches": 51,
-    "runs": 129,
-    "balls": 86,
-    "outs": 11,
-    "sr": 150.0,
-    "wkts": 68,
-    "balls_bowled": 1126,
-    "econ": 8.33,
-    "last10": {
-     "inns": 10,
-     "runs": 48,
-     "balls": 28
+     "runs": 262,
+     "balls": 175
     }
    },
    {
     "player": "Harry Brook",
     "official": null,
     "data_since": "2022",
-    "matches": 61,
-    "runs": 1695,
-    "balls": 1026,
-    "outs": 46,
-    "sr": 165.2,
+    "matches": 63,
+    "runs": 1770,
+    "balls": 1063,
+    "outs": 47,
+    "sr": 166.51,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 532,
-     "balls": 266
+     "runs": 481,
+     "balls": 228
     }
    },
    {
     "player": "Will Jacks",
     "official": null,
     "data_since": "2022",
-    "matches": 45,
-    "runs": 684,
-    "balls": 463,
-    "outs": 31,
-    "sr": 147.73,
-    "wkts": 22,
-    "balls_bowled": 348,
-    "econ": 8.59,
+    "matches": 46,
+    "runs": 687,
+    "balls": 466,
+    "outs": 32,
+    "sr": 147.42,
+    "wkts": 24,
+    "balls_bowled": 364,
+    "econ": 8.69,
     "last10": {
      "inns": 10,
-     "runs": 223,
-     "balls": 132
+     "runs": 173,
+     "balls": 113
     }
    },
    {
     "player": "Liam Dawson",
     "official": null,
     "data_since": "2016",
-    "matches": 37,
-    "runs": 79,
-    "balls": 69,
-    "outs": 7,
-    "sr": 114.49,
-    "wkts": 40,
-    "balls_bowled": 697,
-    "econ": 7.82,
+    "matches": 39,
+    "runs": 96,
+    "balls": 83,
+    "outs": 8,
+    "sr": 115.66,
+    "wkts": 41,
+    "balls_bowled": 745,
+    "econ": 7.83,
     "last10": {
-     "inns": 9,
-     "runs": 79,
-     "balls": 69
+     "inns": 10,
+     "runs": 96,
+     "balls": 83
     }
    },
    {
     "player": "Jamie Overton",
     "official": null,
     "data_since": "2024",
-    "matches": 25,
-    "runs": 88,
-    "balls": 84,
-    "outs": 10,
-    "sr": 104.76,
-    "wkts": 31,
-    "balls_bowled": 413,
-    "econ": 7.77,
+    "matches": 27,
+    "runs": 90,
+    "balls": 88,
+    "outs": 11,
+    "sr": 102.27,
+    "wkts": 33,
+    "balls_bowled": 443,
+    "econ": 8.22,
     "last10": {
      "inns": 10,
-     "runs": 58,
-     "balls": 56
+     "runs": 60,
+     "balls": 59
     }
    },
    {
     "player": "T Banton",
     "official": null,
     "data_since": "2019",
-    "matches": 37,
-    "runs": 797,
-    "balls": 530,
-    "outs": 30,
-    "sr": 150.38,
+    "matches": 39,
+    "runs": 862,
+    "balls": 560,
+    "outs": 31,
+    "sr": 153.93,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 252,
-     "balls": 171
+     "runs": 224,
+     "balls": 139
     }
    },
    {
-    "player": "S Baker",
+    "player": "AHT Donald",
     "official": null,
-    "data_since": "2025",
-    "matches": 4,
+    "data_since": "2026",
+    "matches": 5,
+    "runs": 141,
+    "balls": 63,
+    "outs": 5,
+    "sr": 223.81,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 5,
+     "runs": 141,
+     "balls": 63
+    }
+   },
+   {
+    "player": "JM Cox",
+    "official": null,
+    "data_since": "2024",
+    "matches": 6,
+    "runs": 127,
+    "balls": 94,
+    "outs": 6,
+    "sr": 135.11,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 6,
+     "runs": 127,
+     "balls": 94
+    }
+   },
+   {
+    "player": "HT Crocombe",
+    "official": null,
+    "data_since": "2026",
+    "matches": 2,
     "runs": 0,
     "balls": 0,
     "outs": 0,
     "sr": null,
-    "wkts": 6,
-    "balls_bowled": 95,
-    "econ": 6.06,
+    "wkts": 3,
+    "balls_bowled": 32,
+    "econ": 11.25,
     "last10": {
      "inns": 0,
      "runs": 0,
@@ -774,39 +816,21 @@
     }
    },
    {
-    "player": "JM Cox",
-    "official": null,
-    "data_since": "2024",
-    "matches": 5,
-    "runs": 100,
-    "balls": 74,
-    "outs": 5,
-    "sr": 135.14,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 5,
-     "runs": 100,
-     "balls": 74
-    }
-   },
-   {
-    "player": "AHT Donald",
+    "player": "JM Coles",
     "official": null,
     "data_since": "2026",
-    "matches": 3,
-    "runs": 46,
-    "balls": 24,
-    "outs": 3,
-    "sr": 191.67,
+    "matches": 1,
+    "runs": 0,
+    "balls": 0,
+    "outs": 0,
+    "sr": null,
     "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
+    "balls_bowled": 18,
+    "econ": 9.33,
     "last10": {
-     "inns": 3,
-     "runs": 46,
-     "balls": 24
+     "inns": 0,
+     "runs": 0,
+     "balls": 0
     }
    }
   ]
@@ -816,28 +840,29 @@
   "format": "T20I",
   "with_official": 0,
   "missing": [
-   "Josh Inglis",
    "Mitch Marsh",
-   "Cooper Connolly",
-   "Matt Renshaw",
-   "Tim David",
+   "Jake Fraser-McGurk",
+   "SB Harper",
    "Nikhil Chaudhary",
-   "Joel Davies",
-   "Aaron Hardie",
-   "Nathan Ellis",
+   "Tim David",
+   "L Shaw",
+   "JD Davies",
+   "Jack Edwards",
+   "Ben Dwarshuis",
+   "Riley Meredith",
    "Adam Zampa",
-   "Spencer Johnson",
-   "Jos Buttler",
+   "Philip Salt",
    "AHT Donald",
    "Harry Brook",
    "T Banton",
-   "JM Cox",
+   "Sam Curran",
    "Will Jacks",
-   "Jamie Overton",
+   "JM Cox",
    "Liam Dawson",
-   "Jofra Archer",
+   "Jamie Overton",
    "Adil Rashid",
-   "S Baker"
+   "HT Crocombe",
+   "JM Coles"
   ]
  },
  "milestonesDropped": [],
@@ -846,13 +871,13 @@
   "all_count": 0,
   "dropped": [
    {
-    "kind": "type drought",
-    "text": "Harry Brook has faced 98 balls of pace in a row without being out to it, scoring 183 in T20Is (data since 2005).",
+    "kind": "chasing streak",
+    "text": "England have won their last 5 completed chases in T20Is (data since 2005).",
     "why": "data gap: 2 matches since the data ends"
    },
    {
     "kind": "type drought",
-    "text": "Matt Renshaw has faced 64 balls of spin in a row without being out to it, scoring 101 in T20Is (data since 2005).",
+    "text": "Harry Brook has faced 123 balls of pace in a row without being out to it, scoring 242 in T20Is (data since 2005).",
     "why": "data gap: 2 matches since the data ends"
    },
    {

@@ -21,7 +21,7 @@
   "slug": "2026-12-24-india-v-sri-lanka-2nd-t20i",
   "venue_full": "Barabati Stadium"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in T20Is",
  "squads": {
   "India": {
@@ -39,10 +39,10 @@
    "covered": 0,
    "pending": 0,
    "last": null,
-   "total": 6,
+   "total": 2,
    "by": {
     "test_m": 1,
-    "odi_m": 5
+    "odi_m": 1
    }
   },
   "Sri Lanka": {
@@ -50,10 +50,8 @@
    "covered": 0,
    "pending": 0,
    "last": null,
-   "total": 2,
-   "by": {
-    "test_m": 2
-   }
+   "total": 0,
+   "by": {}
   }
  },
  "h2h": {
@@ -115,20 +113,30 @@
    "matchNo": null,
    "venue": "Korogi Sports Park",
    "result": "India won by 124 runs",
-   "headline": "Shreyas Iyer v W Sahan",
-   "event": false,
-   "innings": 1,
-   "ball": "9.4",
-   "batter": "Shreyas Iyer",
-   "bowler": "W Sahan",
-   "battingTeam": "India",
-   "bowlingTeam": "Sri Lanka",
-   "what": "Shreyas Iyer out, bowled",
-   "situation": "India 87/3 with 63 balls left",
-   "before": 64,
-   "after": 52,
-   "swing": -12.4,
-   "indicative": false
+   "indicative": false,
+   "finish": null,
+   "decided": null,
+   "major": true,
+   "audience": true,
+   "kind": "tight over",
+   "title": "Jasprit Bumrah's 1-run over",
+   "what": "over 1: Jasprit Bumrah gave 1 run and took 2 wickets",
+   "innings": 2,
+   "over": 1,
+   "ball": "0.1",
+   "ballEnd": "0.6",
+   "batter": "MNK Fernando",
+   "bowler": "Jasprit Bumrah",
+   "battingTeam": "Sri Lanka",
+   "bowlingTeam": "India",
+   "situation": "Sri Lanka 0/0, needing 170 off 120 balls",
+   "before": 47,
+   "after": 32,
+   "later": 24,
+   "swing": -14.7,
+   "nextBalls": 12,
+   "phase": "powerplay",
+   "laterLabel": "12 legal balls later"
   }
  },
  "form": {

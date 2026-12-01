@@ -1,5 +1,5 @@
 {
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "hero": {
   "key": "bgt",
   "title": "Border-Gavaskar Trophy",
@@ -66,6 +66,13 @@
   },
   "facts": [
    {
+    "text": "Pat Cummins has dismissed Jasprit Bumrah 5 times in Tests (data since 2001), in 49 balls.",
+    "sample": "49 balls",
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
+    "to_verify": true
+   },
+   {
     "text": "Ravindra Jadeja has dismissed Pat Cummins 9 times in Tests (data since 2001), in 197 balls.",
     "sample": "197 balls",
     "coverage": "unchecked",
@@ -75,13 +82,6 @@
    {
     "text": "Mitchell Starc has bowled 1041 balls in a row without conceding a six in Tests (data since 2001).",
     "sample": "20980 balls bowled",
-    "coverage": "unchecked",
-    "coverage_note": "no official match list checked for this team",
-    "to_verify": true
-   },
-   {
-    "text": "Marnus Labuschagne needs 8 runs for 5,000 Test runs.",
-    "sample": "4,992 now: official total to 2026-10-01 (https://en.wikipedia.org/wiki/Marnus_Labuschagne) + 3 later matches in the data",
     "coverage": "unchecked",
     "coverage_note": "no official match list checked for this team",
     "to_verify": true
@@ -131,7 +131,7 @@
     "Sydney Sixers",
     "Sydney Thunder"
    ],
-   "star": "Chris Jordan v Marcus Stoinis",
+   "star": "Chris Jordan v Glenn Maxwell",
    "cards": 14
   },
   {
@@ -186,8 +186,8 @@
     "Royal Challengers Bengaluru",
     "UP Warriorz"
    ],
-   "star": "Ashleigh Gardner v Harmanpreet Kaur",
-   "cards": 10
+   "star": "Deepti Sharma v Beth Mooney",
+   "cards": 11
   }
  ],
  "next": [

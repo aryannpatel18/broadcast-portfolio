@@ -72,6 +72,16 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   `turning_lines.json`; biggest ball per match (IPL, WPL, full-member T20Is, 2023-26); `TurningPoint` graphic;
   adds `h2h.last_turning` to packs (T20 only) and `meta.turning` to live.json. Names: `analysis/names/add_wiki_names.py`
   (Wikipedia team T20I lists, unique initial+surname match); 14 still unsure (listed there).
+- **TURNING POINTS v3 (Aryan, 1 Dec 2026):** `analysis/turning_points/moments.py` (+ `wbbl_lookup.py`) -> `site/scripts/turning_common.py`
+  (all text) -> `export_turning.py` (turning.json = featured rows only; every match in `public/data/turning/index.json` + one win line
+  per match `public/data/turning/<id>.json`). Moment = wicket / 15+ over / tight over <=4 / 2+ boundaries in an over, either innings,
+  batting side 25-75% before, not the 1st innings' last over nor the chase's last 2 overs. Ranked by its OWN swing (just before v just
+  after), 10+ pts, and must last (12 legal balls later no more than half given back); both numbers shown. "The finish" = biggest ball
+  of the chase's last 2 overs when 10-90% entering them (own box, never the turning point); no moment = "decided early" (first ball
+  after which the chance stays outside 10-90%). Major = IPL, WPL (indicative), BBL, WBBL, T20Is between full members; associate
+  T20Is under "All matches". Lead = biggest of 2026 for India/Australia/England men, IPL, WPL, BBL; ranked top 10 below; tabs per
+  competition; per-phase leaders (BBL Power Surge = own phase from bbl_powerplays.csv; WBBL surge not in the data -> middle).
+  BBL look-up = analysis/bbl_preview/swingers.py; WBBL look-up built the same way (calibration in findings.md).
 - **Captain's Call (/captains-call, 21 Nov 2026):** `analysis/captains_call/` analysis.py (options per over from the
   XI, league-relative phase records + batter v bowler/type + bowler v batting hand, shrunk; expected over -> win chance via
   the Match Swingers look-up; last over valued properly) -> calls.py -> write_findings.py. Site: `scripts/export_captains.py`

@@ -1,6 +1,6 @@
 # Verify: Durban's Super Giants v Pretoria Capitals, Match 7 (2027-01-23)
 
-Data through 2026-11-02. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-01-23-durban-s-super-giants-v-pretoria-capitals-match-7` in data/published_packs.csv; the pack then shows "verified".
+Data through 2026-11-25. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-01-23-durban-s-super-giants-v-pretoria-capitals-match-7` in data/published_packs.csv; the pack then shows "verified".
 
 ## Milestones (official total + later matches in the data)
 

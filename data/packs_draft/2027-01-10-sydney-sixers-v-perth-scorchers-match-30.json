@@ -20,7 +20,7 @@
   "notes": null,
   "slug": "2027-01-10-sydney-sixers-v-perth-scorchers-match-30"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in the BBL",
  "squads": {
   "Sydney Sixers": {
@@ -628,7 +628,7 @@
     }
    },
    {
-    "player": "JA Davies",
+    "player": "JD Davies",
     "official": null,
     "data_since": "2023",
     "matches": 21,

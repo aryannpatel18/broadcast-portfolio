@@ -21,7 +21,7 @@
   "slug": "2026-12-24-melbourne-renegades-v-hobart-hurricanes-match-11",
   "venue_full": "Junction Oval"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in the BBL",
  "squads": {
   "Melbourne Renegades": {
@@ -98,7 +98,50 @@
    }
   ],
   "last_turning": {
-   "none": "The last meeting is outside the scored matches (2023-26, full-length, full-member)."
+   "id": 1493252,
+   "comp": "BBL",
+   "compKey": "bbl",
+   "date": "2025-12-29",
+   "teams": [
+    "Melbourne Renegades",
+    "Hobart Hurricanes"
+   ],
+   "series": "Big Bash League",
+   "matchNo": 15,
+   "venue": "Bellerive Oval, Hobart",
+   "result": "Hobart Hurricanes won by 4 wickets",
+   "indicative": false,
+   "finish": {
+    "ball": "18.5",
+    "what": "Matthew Wade six off GS Sandhu",
+    "battingTeam": "Hobart Hurricanes",
+    "situation": "Hobart Hurricanes 153/6, needing 10 off 8 balls",
+    "before": 82,
+    "after": 98,
+    "swing": 15.2
+   },
+   "decided": null,
+   "major": true,
+   "audience": true,
+   "kind": "big over",
+   "title": "15 off GS Sandhu's over",
+   "what": "over 4: 15 runs off GS Sandhu (1 four, 1 six; TP Ward top scorer)",
+   "innings": 2,
+   "over": 4,
+   "ball": "3.1",
+   "ballEnd": "3.7",
+   "batter": "TP Ward",
+   "bowler": "GS Sandhu",
+   "battingTeam": "Hobart Hurricanes",
+   "bowlingTeam": "Melbourne Renegades",
+   "situation": "Hobart Hurricanes 14/0, needing 149 off 102 balls",
+   "before": 43,
+   "after": 57,
+   "later": 55,
+   "swing": 13.9,
+   "nextBalls": 12,
+   "phase": "powerplay",
+   "laterLabel": "12 legal balls later"
   }
  },
  "form": {

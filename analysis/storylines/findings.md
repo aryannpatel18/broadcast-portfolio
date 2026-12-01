@@ -1,6 +1,6 @@
 # Stat Storylines: shortlist (for Aryan's review)
 
-Data through 2026-11-02. Every number is read from the site's generated JSON by `analysis.py`, so it is the same number as on the source page.
+Data through 2026-11-25. Every number is read from the site's generated JSON by `analysis.py`, so it is the same number as on the source page.
 Ranking: surprise + relevance to upcoming fixtures (BBL|16, WPL 2027, India home season) + strength of evidence, each scored 1-3.
 Surprise and relevance are my editorial calls (reason given); evidence follows the coverage tag: clear = 3, labelled model, may be incomplete or not checked = 2, unchecked/to verify = 1.
 
@@ -10,12 +10,12 @@ Surprise and relevance are my editorial calls (reason given); evidence follows t
 | 2 | WPL v IPL: the gap is 2.24 an over in the powerplay, 0.58 at the death | 3 | 3 | 2 | **8** | not checked |
 | 3 | Tilak Varma is 60 away from 2,000 T20I runs **(new)** | 1 | 3 | 3 | **7** | clear |
 | 4 | The Power Surge: 7.8 to 11.2 runs an over, and wickets more than double | 2 | 3 | 2 | **7** | not checked |
-| 5 | Washington Sundar: 54th for wickets, 11th for winning matches | 3 | 2 | 2 | **7** | may be incomplete |
-| 6 | Jadeja has Cummins' number: 9 Test dismissals | 2 | 3 | 1 | **6** | unchecked, to verify |
+| 5 | Washington Sundar: 55th for wickets, 11th for winning matches | 3 | 2 | 2 | **7** | may be incomplete |
+| 6 | Jadeja has Cummins' number: 5 Test dismissals | 2 | 3 | 1 | **6** | unchecked, to verify |
 | 7 | Siraj v Kusal Mendis: 4 dismissals, 23 runs **(new)** | 2 | 3 | 1 | **6** | unchecked, to verify |
 | 8 | IPL spinners get the easier death overs: required rate 10.0 v 13.5 | 2 | 1 | 2 | **5** | not checked |
 | 9 | Over 16, 51 needed off 30: the data's call was Jasprit Bumrah, not AM Ghazanfar | 2 | 1 | 2 | **5** | labelled model |
-| 10 | The ball of 2026: Last-ball run out: Kuldeep Yadav short; Gujarat Titans win by 1 run | 2 | 1 | 2 | **5** | labelled model |
+| 10 | The turning point of 2026: 24 off Kuldeep Yadav's over | 2 | 1 | 2 | **5** | labelled model |
 | 11 | Jadeja v Steve Smith: 8 dismissals in 806 Test balls **(new)** | 2 | 3 | 1 | **6** | unchecked, to verify |
 
 ## 1. Delhi Capitals: 4 finals, no title
@@ -62,27 +62,27 @@ Surprise and relevance are my editorial calls (reason given); evidence follows t
 - **Source page:** `/competitions/bbl` · **Graphic:** PowerSurgeCard (Export PNG)
 - **Scores:** surprise 2 (the wicket cost is the less-known half), relevance 3 (BBL|16 (Dec-Jan)), evidence 2
 
-## 5. Washington Sundar: 54th for wickets, 11th for winning matches
+## 5. Washington Sundar: 55th for wickets, 11th for winning matches
 
-**On air (under 30 s):** "Washington Sundar doesn't top the wickets charts: he's 54th of 89 bowlers in Men's T20Is since 2023. But measure what his overs did to India's chances of winning and he jumps to 11th. He bowls the overs that hold a game."
+**On air (under 30 s):** "Washington Sundar doesn't top the wickets charts: he's 55th of 90 bowlers in Men's T20Is since 2023. But measure what his overs did to India's chances of winning and he jumps to 11th. He bowls the overs that hold a game."
 
-- **Key numbers:** swing +1.00 wins ± 0.79 (role-adjusted, clearly positive); 25 wickets; 21 matches; rank 11 v 54 of 89
-- **Sample:** 21 matches, 89 bowlers ranked, full members Men's T20Is 2023-26
+- **Key numbers:** swing +1.01 wins ± 0.79 (role-adjusted, clearly positive); 25 wickets; 21 matches; rank 11 v 55 of 90
+- **Sample:** 21 matches, 90 bowlers ranked, full members Men's T20Is 2023-26
 - **Coverage:** `may be incomplete`: T20Is: Cricsheet withholds Afghanistan matches
 - **Why it matters (producer):** India's home T20Is v Sri Lanka start 22 Dec: a reason to watch his overs, not his wickets column.
 - **Source page:** `/analysis/swingers` · **Graphic:** SwingerCard (Match Swingers) (Export PNG)
-- **Scores:** surprise 3 (43-place gap between wickets rank and swing rank), relevance 2 (India T20Is v Sri Lanka (Dec)), evidence 2
+- **Scores:** surprise 3 (44-place gap between wickets rank and swing rank), relevance 2 (India T20Is v Sri Lanka (Dec)), evidence 2
 
-## 6. Jadeja has Cummins' number: 9 Test dismissals
+## 6. Jadeja has Cummins' number: 5 Test dismissals
 
-**On air (under 30 s):** "Ravindra Jadeja has dismissed Pat Cummins 9 times in Tests, in 197 balls. That's a wicket roughly every 21 balls. When Cummins walks out in Nagpur, expect Jadeja to be on."
+**On air (under 30 s):** "Pat Cummins has dismissed Jasprit Bumrah 5 times in Tests, in 49 balls. That's a wicket roughly every 9 balls. When Cummins walks out in Nagpur, expect Jadeja to be on."
 
-- **Key numbers:** Ravindra Jadeja has dismissed Pat Cummins 9 times in Tests (data since 2001), in 197 balls.
-- **Sample:** 197 balls since 2017
+- **Key numbers:** Pat Cummins has dismissed Jasprit Bumrah 5 times in Tests (data since 2001), in 49 balls.
+- **Sample:** 49 balls since 2018
 - **Coverage:** `unchecked, to verify`: official match list checked only Oct 2025 to Aug 2026; check every dismissal on the scorecards before air
 - **Why it matters (producer):** Border-Gavaskar 1st Test, Nagpur, 21 Jan 2027: the matchup to cut to when Cummins bats.
 - **Source page:** `/matches/upcoming/2027-01-21-india-v-australia-1st-test` · **Graphic:** Matchup (Export PNG)
-- **Scores:** surprise 2 (9 dismissals of one batter by one spinner), relevance 3 (India v Australia Tests (Jan)), evidence 1
+- **Scores:** surprise 2 (5 dismissals of one batter by one spinner), relevance 3 (India v Australia Tests (Jan)), evidence 1
 
 ## 7. Siraj v Kusal Mendis: 4 dismissals, 23 runs (new)
 
@@ -118,16 +118,16 @@ Surprise and relevance are my editorial calls (reason given); evidence follows t
 - **Source page:** `/analysis/captains-call` · **Graphic:** CaptainsCall (Export PNG)
 - **Scores:** surprise 2 (captain picked a bowler outside his usual role), relevance 1 (IPL 2026, not upcoming), evidence 2
 
-## 10. The ball of 2026: Last-ball run out: Kuldeep Yadav short; Gujarat Titans win by 1 run
+## 10. The turning point of 2026: 24 off Kuldeep Yadav's over
 
-**On air (under 30 s):** "Delhi Capitals 209/7, needing 2 off 1 ball in match 14 of the IPL. Win chance before the ball: 61%. After it: 0%. The biggest single swing of the year in our data."
+**On air (under 30 s):** "India v West Indies, Men's T20I: West Indies 199/4, needing 51 off 24 balls. Then over 17: 24 runs off Kuldeep Yadav (1 four, 3 sixes; Shai Hope top scorer). Win chance before: 33%. After it: 76%, and 100% 9 balls later. The biggest swing of the year in our data."
 
-- **Key numbers:** win chance 61% -> 0% (-61.2 pts)
-- **Sample:** biggest of 255 2026 matches scored (IPL, WPL, full-member T20Is)
-- **Coverage:** `labelled model`: win chance = look-up of past matches; ball itself from the scorecard
+- **Key numbers:** win chance 33% -> 76% (+43.9 pts; 100% 9 legal balls later)
+- **Sample:** biggest of 11 2026 matches scored (IPL, full-member T20Is; WPL indicative, left out)
+- **Coverage:** `labelled model`: win chance = look-up of past matches; the moment itself from the scorecard
 - **Why it matters (producer):** End-of-year package piece; re-usable as a 'remember this' cold open.
 - **Source page:** `/analysis/turning-points` · **Graphic:** TurningPoint (Export PNG)
-- **Scores:** surprise 2 (ball 19.6, 61% to 0%), relevance 1 (2026 review, no upcoming fixture), evidence 2
+- **Scores:** surprise 2 (big over, 33% to 76%), relevance 1 (2026 review, no upcoming fixture), evidence 2
 
 ## 11. Jadeja v Steve Smith: 8 dismissals in 806 Test balls (new)
 

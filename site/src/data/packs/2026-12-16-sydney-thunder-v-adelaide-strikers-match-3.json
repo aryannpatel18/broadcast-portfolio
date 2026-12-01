@@ -21,7 +21,7 @@
   "slug": "2026-12-16-sydney-thunder-v-adelaide-strikers-match-3",
   "venue_full": "Manuka Oval"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in the BBL",
  "squads": {
   "Sydney Thunder": {
@@ -98,7 +98,50 @@
    }
   ],
   "last_turning": {
-   "none": "The last meeting is outside the scored matches (2023-26, full-length, full-member)."
+   "id": 1493262,
+   "comp": "BBL",
+   "compKey": "bbl",
+   "date": "2026-01-06",
+   "teams": [
+    "Adelaide Strikers",
+    "Sydney Thunder"
+   ],
+   "series": "Big Bash League",
+   "matchNo": 25,
+   "venue": "Adelaide Oval",
+   "result": "Adelaide Strikers won by 6 runs",
+   "indicative": false,
+   "finish": {
+    "ball": "18.4",
+    "what": "David Willey six off Jamie Overton",
+    "battingTeam": "Sydney Thunder",
+    "situation": "Sydney Thunder 147/6, needing 19 off 9 balls",
+    "before": 46,
+    "after": 70,
+    "swing": 24.0
+   },
+   "decided": null,
+   "major": true,
+   "audience": true,
+   "kind": "tight over",
+   "title": "Jamie Overton's 3-run over",
+   "what": "over 16: Jamie Overton gave 3 runs and took 1 wicket",
+   "innings": 2,
+   "over": 16,
+   "ball": "15.1",
+   "ballEnd": "15.6",
+   "batter": "David Warner",
+   "bowler": "Jamie Overton",
+   "battingTeam": "Sydney Thunder",
+   "bowlingTeam": "Adelaide Strikers",
+   "situation": "Sydney Thunder 119/3, needing 47 off 30 balls",
+   "before": 70,
+   "after": 49,
+   "later": 51,
+   "swing": -21.2,
+   "nextBalls": 12,
+   "phase": "middle",
+   "laterLabel": "12 legal balls later"
   }
  },
  "form": {

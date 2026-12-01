@@ -1,6 +1,6 @@
 # Verify: Joburg Super Kings v MI Cape Town, Match 25 (2027-02-10)
 
-Data through 2026-11-02. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-02-10-joburg-super-kings-v-mi-cape-town-match-25` in data/published_packs.csv; the pack then shows "verified".
+Data through 2026-11-25. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-02-10-joburg-super-kings-v-mi-cape-town-match-25` in data/published_packs.csv; the pack then shows "verified".
 
 ## Milestones (official total + later matches in the data)
 

@@ -1,107 +1,7 @@
 {
- "through": "2026-11-02",
+ "through": "2026-11-25",
  "by": {
-  "odi_m": {
-   "New Zealand": {
-    "n": 5,
-    "covered": 5,
-    "pending": 0,
-    "last": "2026-11-15"
-   },
-   "India": {
-    "n": 5,
-    "covered": 5,
-    "pending": 0,
-    "last": "2026-11-15"
-   },
-   "United Arab Emirates": {
-    "n": 1,
-    "covered": 1,
-    "pending": 0,
-    "last": "2026-11-04"
-   },
-   "Oman": {
-    "n": 1,
-    "covered": 1,
-    "pending": 0,
-    "last": "2026-11-04"
-   },
-   "England": {
-    "n": 3,
-    "covered": 3,
-    "pending": 0,
-    "last": "2026-11-18"
-   },
-   "Australia": {
-    "n": 3,
-    "covered": 3,
-    "pending": 0,
-    "last": "2026-11-18"
-   }
-  },
-  "wbbl": {
-   "Hobart Hurricanes": {
-    "n": 6,
-    "covered": 6,
-    "pending": 0,
-    "last": "2026-11-21"
-   },
-   "Melbourne Renegades": {
-    "n": 6,
-    "covered": 6,
-    "pending": 0,
-    "last": "2026-11-22"
-   },
-   "Brisbane Heat": {
-    "n": 6,
-    "covered": 6,
-    "pending": 0,
-    "last": "2026-11-22"
-   },
-   "Adelaide Strikers": {
-    "n": 7,
-    "covered": 7,
-    "pending": 0,
-    "last": "2026-11-22"
-   },
-   "Perth Scorchers": {
-    "n": 6,
-    "covered": 6,
-    "pending": 0,
-    "last": "2026-11-21"
-   },
-   "Sydney Thunder": {
-    "n": 6,
-    "covered": 6,
-    "pending": 0,
-    "last": "2026-11-21"
-   },
-   "Sydney Sixers": {
-    "n": 6,
-    "covered": 6,
-    "pending": 0,
-    "last": "2026-11-21"
-   },
-   "Melbourne Stars": {
-    "n": 5,
-    "covered": 5,
-    "pending": 0,
-    "last": "2026-11-22"
-   }
-  },
   "test_m": {
-   "West Indies": {
-    "n": 1,
-    "covered": 1,
-    "pending": 0,
-    "last": "2026-11-09"
-   },
-   "Bangladesh": {
-    "n": 2,
-    "covered": 2,
-    "pending": 0,
-    "last": "2026-11-19"
-   },
    "Zimbabwe": {
     "n": 2,
     "covered": 2,
@@ -114,188 +14,166 @@
     "pending": 0,
     "last": "2026-11-17"
    },
-   "Pakistan": {
-    "n": 2,
-    "covered": 2,
-    "pending": 0,
-    "last": "2026-11-20"
-   },
-   "Sri Lanka": {
-    "n": 2,
-    "covered": 2,
-    "pending": 0,
-    "last": "2026-11-20"
-   },
-   "South Africa": {
-    "n": 1,
-    "covered": 1,
-    "pending": 0,
-    "last": "2026-11-19"
-   },
    "New Zealand": {
     "n": 1,
     "covered": 1,
     "pending": 0,
-    "last": "2026-11-23"
+    "last": "2026-12-01"
    },
    "India": {
     "n": 1,
     "covered": 1,
     "pending": 0,
-    "last": "2026-11-23"
+    "last": "2026-12-01"
    }
   },
-  "t20i_w": {
-   "Ireland": {
-    "n": 8,
-    "covered": 8,
+  "odi_m": {
+   "New Zealand": {
+    "n": 1,
+    "covered": 1,
     "pending": 0,
-    "last": "2026-11-25"
+    "last": "2026-11-10"
    },
-   "Sri Lanka": {
-    "n": 8,
-    "covered": 7,
-    "pending": 1,
-    "last": "2026-11-25"
-   },
-   "Papua New Guinea": {
-    "n": 4,
-    "covered": 4,
+   "India": {
+    "n": 1,
+    "covered": 1,
     "pending": 0,
-    "last": "2026-11-18"
-   },
-   "Scotland": {
-    "n": 7,
-    "covered": 6,
-    "pending": 1,
-    "last": "2026-11-23"
-   },
-   "Bangladesh": {
-    "n": 4,
-    "covered": 4,
-    "pending": 0,
-    "last": "2026-11-18"
-   },
-   "Pakistan": {
-    "n": 7,
-    "covered": 7,
-    "pending": 0,
-    "last": "2026-11-23"
-   },
-   "Thailand": {
-    "n": 4,
-    "covered": 4,
-    "pending": 0,
-    "last": "2026-11-18"
-   },
-   "Netherlands": {
-    "n": 7,
-    "covered": 6,
-    "pending": 1,
-    "last": "2026-11-23"
-   },
-   "United Arab Emirates": {
-    "n": 4,
-    "covered": 4,
-    "pending": 0,
-    "last": "2026-11-18"
-   },
-   "Zimbabwe": {
-    "n": 7,
-    "covered": 6,
-    "pending": 1,
-    "last": "2026-11-23"
+    "last": "2026-11-10"
    }
   },
-  "t20i_m": {
-   "England": {
+  "wbbl": {
+   "Sydney Thunder": {
     "n": 2,
     "covered": 2,
     "pending": 0,
-    "last": "2026-11-24"
+    "last": "2026-11-28"
    },
-   "Australia": {
+   "Adelaide Strikers": {
     "n": 2,
     "covered": 2,
     "pending": 0,
-    "last": "2026-11-24"
+    "last": "2026-11-29"
+   },
+   "Melbourne Stars": {
+    "n": 2,
+    "covered": 2,
+    "pending": 0,
+    "last": "2026-11-28"
+   },
+   "Sydney Sixers": {
+    "n": 2,
+    "covered": 2,
+    "pending": 0,
+    "last": "2026-11-28"
+   },
+   "Perth Scorchers": {
+    "n": 2,
+    "covered": 2,
+    "pending": 0,
+    "last": "2026-11-29"
+   },
+   "Hobart Hurricanes": {
+    "n": 2,
+    "covered": 2,
+    "pending": 0,
+    "last": "2026-11-29"
+   },
+   "Melbourne Renegades": {
+    "n": 1,
+    "covered": 1,
+    "pending": 0,
+    "last": "2026-11-28"
+   },
+   "Brisbane Heat": {
+    "n": 1,
+    "covered": 1,
+    "pending": 0,
+    "last": "2026-11-29"
    }
   },
   "ilt20": {
    "MI Emirates": {
-    "n": 2,
-    "covered": 1,
-    "pending": 1,
-    "last": "2026-11-24"
-   },
-   "Desert Vipers": {
     "n": 3,
     "covered": 2,
     "pending": 1,
-    "last": "2026-11-25"
+    "last": "2026-11-30"
    },
-   "Gulf Giants": {
+   "Abu Dhabi Knight Riders": {
+    "n": 3,
+    "covered": 3,
+    "pending": 0,
+    "last": "2026-11-30"
+   },
+   "Dubai Capitals": {
     "n": 2,
-    "covered": 1,
-    "pending": 1,
-    "last": "2026-11-24"
+    "covered": 2,
+    "pending": 0,
+    "last": "2026-11-28"
    },
    "Sharjah Warriorz": {
     "n": 2,
     "covered": 2,
     "pending": 0,
-    "last": "2026-11-23"
+    "last": "2026-11-29"
    },
-   "Abu Dhabi Knight Riders": {
-    "n": 1,
-    "covered": 1,
+   "Gulf Giants": {
+    "n": 2,
+    "covered": 2,
     "pending": 0,
-    "last": "2026-11-22"
+    "last": "2026-11-29"
    },
-   "Dubai Capitals": {
+   "Desert Vipers": {
     "n": 2,
     "covered": 1,
     "pending": 1,
-    "last": "2026-11-25"
+    "last": "2026-11-29"
+   }
+  },
+  "t20i_m": {
+   "Australia": {
+    "n": 2,
+    "covered": 2,
+    "pending": 0,
+    "last": "2026-11-29"
+   },
+   "England": {
+    "n": 2,
+    "covered": 2,
+    "pending": 0,
+    "last": "2026-11-29"
    }
   }
  },
  "comps": {
-  "odi_m": {
-   "n": 9,
-   "covered": 9,
+  "test_m": {
+   "n": 3,
+   "covered": 3,
    "pending": 0,
-   "last": "2026-11-18"
+   "last": "2026-12-01"
+  },
+  "odi_m": {
+   "n": 1,
+   "covered": 1,
+   "pending": 0,
+   "last": "2026-11-10"
   },
   "wbbl": {
-   "n": 24,
-   "covered": 24,
-   "pending": 0,
-   "last": "2026-11-22"
-  },
-  "test_m": {
    "n": 7,
    "covered": 7,
    "pending": 0,
-   "last": "2026-11-23"
+   "last": "2026-11-29"
   },
-  "t20i_w": {
-   "n": 30,
-   "covered": 28,
-   "pending": 2,
-   "last": "2026-11-25"
+  "ilt20": {
+   "n": 7,
+   "covered": 6,
+   "pending": 1,
+   "last": "2026-11-30"
   },
   "t20i_m": {
    "n": 2,
    "covered": 2,
    "pending": 0,
-   "last": "2026-11-24"
-  },
-  "ilt20": {
-   "n": 6,
-   "covered": 4,
-   "pending": 2,
-   "last": "2026-11-25"
+   "last": "2026-11-29"
   }
  }
 }

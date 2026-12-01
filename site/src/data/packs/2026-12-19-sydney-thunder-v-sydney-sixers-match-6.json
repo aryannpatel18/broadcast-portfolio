@@ -21,7 +21,7 @@
   "slug": "2026-12-19-sydney-thunder-v-sydney-sixers-match-6",
   "venue_full": "Sydney Showground Stadium"
  },
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-11-25",
  "scope": "in the BBL",
  "squads": {
   "Sydney Thunder": {
@@ -98,7 +98,42 @@
    }
   ],
   "last_turning": {
-   "none": "The last meeting is outside the scored matches (2023-26, full-length, full-member)."
+   "id": 1493274,
+   "comp": "BBL",
+   "compKey": "bbl",
+   "date": "2026-01-16",
+   "teams": [
+    "Sydney Thunder",
+    "Sydney Sixers"
+   ],
+   "series": "Big Bash League",
+   "matchNo": 37,
+   "venue": "SCG, Sydney",
+   "result": "Sydney Sixers won by 5 wickets",
+   "indicative": false,
+   "finish": null,
+   "decided": null,
+   "major": true,
+   "audience": true,
+   "kind": "boundary cluster",
+   "title": "2 boundaries off WA Agar",
+   "what": "over 9: 2 boundaries off WA Agar, 14 runs (Steve Smith top scorer)",
+   "innings": 2,
+   "over": 9,
+   "ball": "8.1",
+   "ballEnd": "8.7",
+   "batter": "Steve Smith",
+   "bowler": "WA Agar",
+   "battingTeam": "Sydney Sixers",
+   "bowlingTeam": "Sydney Thunder",
+   "situation": "Sydney Sixers 82/0, needing 108 off 72 balls",
+   "before": 60,
+   "after": 78,
+   "later": 75,
+   "swing": 18.2,
+   "nextBalls": 12,
+   "phase": "middle",
+   "laterLabel": "12 legal balls later"
   }
  },
  "form": {
@@ -923,7 +958,7 @@
     }
    },
    {
-    "player": "Joel Davies",
+    "player": "JD Davies",
     "official": null,
     "data_since": "2023",
     "matches": 21,
