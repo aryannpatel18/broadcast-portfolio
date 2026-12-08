@@ -321,7 +321,7 @@
  },
  "matchups": [
   {
-   "batter": "TWM Latham",
+   "batter": "Tom Latham",
    "bowler": "Josh Hazlewood",
    "team": "New Zealand",
    "balls": 306,
@@ -330,7 +330,7 @@
    "sr": 39.22
   },
   {
-   "batter": "TWM Latham",
+   "batter": "Tom Latham",
    "bowler": "Mitchell Starc",
    "team": "New Zealand",
    "balls": 266,
@@ -339,7 +339,7 @@
    "sr": 45.49
   },
   {
-   "batter": "TWM Latham",
+   "batter": "Tom Latham",
    "bowler": "Nathan Lyon",
    "team": "New Zealand",
    "balls": 225,
@@ -348,7 +348,7 @@
    "sr": 42.22
   },
   {
-   "batter": "TWM Latham",
+   "batter": "Tom Latham",
    "bowler": "Pat Cummins",
    "team": "New Zealand",
    "balls": 160,
@@ -375,7 +375,7 @@
    "sr": 67.14
   },
   {
-   "batter": "TA Blundell",
+   "batter": "Tom Blundell",
    "bowler": "Pat Cummins",
    "team": "New Zealand",
    "balls": 127,
@@ -384,7 +384,7 @@
    "sr": 47.24
   },
   {
-   "batter": "TA Blundell",
+   "batter": "Tom Blundell",
    "bowler": "Nathan Lyon",
    "team": "New Zealand",
    "balls": 112,
@@ -402,7 +402,7 @@
    "sr": 47.96
   },
   {
-   "batter": "TA Blundell",
+   "batter": "Tom Blundell",
    "bowler": "Mitchell Starc",
    "team": "New Zealand",
    "balls": 90,
@@ -420,7 +420,7 @@
    "sr": 32.93
   },
   {
-   "batter": "HM Nicholls",
+   "batter": "Henry Nicholls",
    "bowler": "Nathan Lyon",
    "team": "New Zealand",
    "balls": 82,
@@ -896,7 +896,7 @@
   ],
   "New Zealand": [
    {
-    "player": "TWM Latham",
+    "player": "Tom Latham",
     "official": null,
     "data_since": "2014",
     "matches": 97,
@@ -932,7 +932,7 @@
     }
    },
    {
-    "player": "HM Nicholls",
+    "player": "Henry Nicholls",
     "official": null,
     "data_since": "2016",
     "matches": 61,
@@ -1004,7 +1004,7 @@
     }
    },
    {
-    "player": "TA Blundell",
+    "player": "Tom Blundell",
     "official": null,
     "data_since": "2017",
     "matches": 49,
@@ -1112,12 +1112,12 @@
   "format": "Test",
   "with_official": 15,
   "missing": [
-   "TWM Latham",
+   "Tom Latham",
    "Devon Conway",
-   "HM Nicholls",
+   "Henry Nicholls",
    "Rachin Ravindra",
    "Daryl Mitchell",
-   "TA Blundell",
+   "Tom Blundell",
    "Glenn Phillips",
    "Nathan Smith",
    "Kyle Jamieson",
@@ -1231,5 +1231,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

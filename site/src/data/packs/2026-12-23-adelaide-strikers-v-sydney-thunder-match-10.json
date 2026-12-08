@@ -549,7 +549,7 @@
     }
    },
    {
-    "player": "L Scott",
+    "player": "Liam Scott",
     "official": null,
     "data_since": "2020",
     "matches": 18,
@@ -567,7 +567,7 @@
     }
    },
    {
-    "player": "BA Stokes",
+    "player": "Ben Stokes",
     "official": null,
     "data_since": "2015",
     "matches": 4,
@@ -677,7 +677,7 @@
     }
    },
    {
-    "player": "WA Agar",
+    "player": "Wes Agar",
     "official": null,
     "data_since": "2017",
     "matches": 69,
@@ -695,7 +695,7 @@
     }
    },
    {
-    "player": "CT Bancroft",
+    "player": "Cameron Bancroft",
     "official": null,
     "data_since": "2015",
     "matches": 80,
@@ -767,7 +767,7 @@
     }
    },
    {
-    "player": "M Gilkes",
+    "player": "Matthew Gilkes",
     "official": null,
     "data_since": "2019",
     "matches": 60,
@@ -803,7 +803,7 @@
     }
    },
    {
-    "player": "LH Ferguson",
+    "player": "Lockie Ferguson",
     "official": null,
     "data_since": "2024",
     "matches": 6,
@@ -857,7 +857,7 @@
    {
     "id": "1111af954a9f",
     "kind": "type drought",
-    "text": "CT Bancroft has faced 62 balls of pace in a row without being out to it, scoring 82 in the BBL (data since 2011).",
+    "text": "Cameron Bancroft has faced 62 balls of pace in a row without being out to it, scoring 82 in the BBL (data since 2011).",
     "sample": "251 balls v pace (known types only)",
     "score": 1.6,
     "scope": "in Cricsheet data",
@@ -893,7 +893,7 @@
    {
     "id": "04cdfa937d5e",
     "kind": "fixture record",
-    "text": "The highest individual score in Adelaide Strikers v Sydney Thunder matches in the BBL (data since 2011) is 104 off 59 by UT Khawaja (2016).",
+    "text": "The highest individual score in Adelaide Strikers v Sydney Thunder matches in the BBL (data since 2011) is 104 off 59 by Usman Khawaja (2016).",
     "sample": "25 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
@@ -909,5 +909,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

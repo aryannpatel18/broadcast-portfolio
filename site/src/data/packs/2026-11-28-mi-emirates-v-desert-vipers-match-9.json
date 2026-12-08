@@ -408,7 +408,7 @@
    "sr": 102.78
   },
   {
-   "batter": "T Banton",
+   "batter": "Tom Banton",
    "bowler": "David Payne",
    "team": "MI Emirates",
    "balls": 34,
@@ -417,7 +417,7 @@
    "sr": 144.12
   },
   {
-   "batter": "T Banton",
+   "batter": "Tom Banton",
    "bowler": "Sam Curran",
    "team": "Dubai Capitals",
    "balls": 34,
@@ -465,7 +465,7 @@
     }
    },
    {
-    "player": "T Banton",
+    "player": "Tom Banton",
     "official": null,
     "data_since": "2023",
     "matches": 35,
@@ -501,7 +501,7 @@
     }
    },
    {
-    "player": "ADS Fletcher",
+    "player": "Andre Fletcher",
     "official": null,
     "data_since": "2023",
     "matches": 30,
@@ -665,7 +665,7 @@
     }
    },
    {
-    "player": "DW Lawrence",
+    "player": "Dan Lawrence",
     "official": null,
     "data_since": "2023",
     "matches": 28,
@@ -845,7 +845,7 @@
     }
    },
    {
-    "player": "TC Bruce",
+    "player": "Tom Bruce",
     "official": null,
     "data_since": "2025",
     "matches": 4,
@@ -941,5 +941,5 @@
  "held": false,
  "badge": "auto-checked",
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

@@ -116,14 +116,14 @@
    "major": true,
    "audience": true,
    "kind": "boundary cluster",
-   "title": "2 boundaries off WA Agar",
-   "what": "over 9: 2 boundaries off WA Agar, 14 runs (Steve Smith top scorer)",
+   "title": "2 boundaries off Wes Agar",
+   "what": "over 9: 2 boundaries off Wes Agar, 14 runs (Steve Smith top scorer)",
    "innings": 2,
    "over": 9,
    "ball": "8.1",
    "ballEnd": "8.7",
    "batter": "Steve Smith",
-   "bowler": "WA Agar",
+   "bowler": "Wes Agar",
    "battingTeam": "Sydney Sixers",
    "bowlingTeam": "Sydney Thunder",
    "situation": "Sydney Sixers 82/0, needing 108 off 72 balls",
@@ -440,7 +440,7 @@
    "sr": 125.81
   },
   {
-   "batter": "CT Bancroft",
+   "batter": "Cameron Bancroft",
    "bowler": "Ben Dwarshuis",
    "team": "Perth Scorchers",
    "balls": 52,
@@ -449,7 +449,7 @@
    "sr": 107.69
   },
   {
-   "batter": "JC Silk",
+   "batter": "Jordan Silk",
    "bowler": "Chris Green",
    "team": "Sydney Sixers",
    "balls": 47,
@@ -458,7 +458,7 @@
    "sr": 102.13
   },
   {
-   "batter": "CT Bancroft",
+   "batter": "Cameron Bancroft",
    "bowler": "Sean Abbott",
    "team": "Perth Scorchers",
    "balls": 42,
@@ -494,7 +494,7 @@
    "sr": 197.06
   },
   {
-   "batter": "JC Silk",
+   "batter": "Jordan Silk",
    "bowler": "Daniel Sams",
    "team": "Sydney Sixers",
    "balls": 33,
@@ -560,7 +560,7 @@
     }
    },
    {
-    "player": "WA Agar",
+    "player": "Wes Agar",
     "official": null,
     "data_since": "2017",
     "matches": 69,
@@ -578,7 +578,7 @@
     }
    },
    {
-    "player": "CT Bancroft",
+    "player": "Cameron Bancroft",
     "official": null,
     "data_since": "2015",
     "matches": 80,
@@ -650,7 +650,7 @@
     }
    },
    {
-    "player": "M Gilkes",
+    "player": "Matthew Gilkes",
     "official": null,
     "data_since": "2019",
     "matches": 60,
@@ -686,7 +686,7 @@
     }
    },
    {
-    "player": "LH Ferguson",
+    "player": "Lockie Ferguson",
     "official": null,
     "data_since": "2024",
     "matches": 6,
@@ -760,7 +760,7 @@
     }
    },
    {
-    "player": "JC Silk",
+    "player": "Jordan Silk",
     "official": null,
     "data_since": "2013",
     "matches": 113,
@@ -796,7 +796,7 @@
     }
    },
    {
-    "player": "JD Davies",
+    "player": "Joel Davies",
     "official": null,
     "data_since": "2023",
     "matches": 21,
@@ -856,7 +856,7 @@
    {
     "id": "0756a7791c91",
     "kind": "type drought",
-    "text": "CT Bancroft has faced 62 balls of pace in a row without being out to it, scoring 82 in the BBL (data since 2011).",
+    "text": "Cameron Bancroft has faced 62 balls of pace in a row without being out to it, scoring 82 in the BBL (data since 2011).",
     "sample": "251 balls v pace (known types only)",
     "score": 1.6,
     "scope": "in Cricsheet data",
@@ -868,7 +868,7 @@
    {
     "id": "2e1ac1aea199",
     "kind": "player at venue",
-    "text": "JC Silk averages 59.00 at Showground Stadium, Sydney (5 innings), against 30.75 in all matches in the data since 2013 (112 innings).",
+    "text": "Jordan Silk averages 59.00 at Showground Stadium, Sydney (5 innings), against 30.75 in all matches in the data since 2013 (112 innings).",
     "sample": "5 innings here",
     "score": 1.42,
     "scope": "in Cricsheet data",
@@ -920,5 +920,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

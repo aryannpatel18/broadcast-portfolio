@@ -917,7 +917,7 @@
    {
     "id": "0eaeedfa12ed",
     "kind": "fixture record",
-    "text": "The highest individual score in Delhi Capitals v UP Warriorz matches in the WPL (data since 2023) is 90 off 50 by TM McGrath (2023).",
+    "text": "The highest individual score in Delhi Capitals v UP Warriorz matches in the WPL (data since 2023) is 90 off 50 by Tahlia McGrath (2023).",
     "sample": "8 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
@@ -933,5 +933,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

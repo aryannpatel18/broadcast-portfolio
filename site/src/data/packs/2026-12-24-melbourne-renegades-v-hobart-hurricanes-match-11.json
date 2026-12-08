@@ -113,7 +113,7 @@
    "indicative": false,
    "finish": {
     "ball": "18.5",
-    "what": "Matthew Wade six off GS Sandhu",
+    "what": "Matthew Wade six off Gurinder Sandhu",
     "battingTeam": "Hobart Hurricanes",
     "situation": "Hobart Hurricanes 153/6, needing 10 off 8 balls",
     "before": 82,
@@ -124,14 +124,14 @@
    "major": true,
    "audience": true,
    "kind": "big over",
-   "title": "15 off GS Sandhu's over",
-   "what": "over 4: 15 runs off GS Sandhu (1 four, 1 six; TP Ward top scorer)",
+   "title": "15 off Gurinder Sandhu's over",
+   "what": "over 4: 15 runs off Gurinder Sandhu (1 four, 1 six; TP Ward top scorer)",
    "innings": 2,
    "over": 4,
    "ball": "3.1",
    "ballEnd": "3.7",
    "batter": "TP Ward",
-   "bowler": "GS Sandhu",
+   "bowler": "Gurinder Sandhu",
    "battingTeam": "Hobart Hurricanes",
    "bowlingTeam": "Melbourne Renegades",
    "situation": "Hobart Hurricanes 14/0, needing 149 off 102 balls",
@@ -435,7 +435,7 @@
  },
  "matchups": [
   {
-   "batter": "J Weatherald",
+   "batter": "Jake Weatherald",
    "bowler": "Tom Rogers",
    "team": "Adelaide Strikers",
    "balls": 35,
@@ -444,7 +444,7 @@
    "sr": 85.71
   },
   {
-   "batter": "J Weatherald",
+   "batter": "Jake Weatherald",
    "bowler": "Jason Behrendorff",
    "team": "Adelaide Strikers",
    "balls": 35,
@@ -471,7 +471,7 @@
    "sr": 130.0
   },
   {
-   "batter": "J Weatherald",
+   "batter": "Jake Weatherald",
    "bowler": "Ben Manenti",
    "team": "Adelaide Strikers",
    "balls": 30,
@@ -537,7 +537,7 @@
     }
    },
    {
-    "player": "B Doggett",
+    "player": "Brendan Doggett",
     "official": null,
     "data_since": "2017",
     "matches": 51,
@@ -555,7 +555,7 @@
     }
    },
    {
-    "player": "CP Jewell",
+    "player": "Caleb Jewell",
     "official": null,
     "data_since": "2019",
     "matches": 59,
@@ -773,7 +773,7 @@
     }
    },
    {
-    "player": "J Weatherald",
+    "player": "Jake Weatherald",
     "official": null,
     "data_since": "2016",
     "matches": 92,
@@ -809,7 +809,7 @@
     }
    },
    {
-    "player": "B Stanlake",
+    "player": "Billy Stanlake",
     "official": null,
     "data_since": "2015",
     "matches": 64,
@@ -915,5 +915,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

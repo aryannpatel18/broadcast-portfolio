@@ -1,9 +1,9 @@
 # Turning points v3: findings
 
-- Matches scored: 3912 (1257 major); with a turning point: 3246; decided early: 666.
+- Matches scored: 3912 (1257 major); with a turning point: 3238; decided early: 674.
 - Matches with a 'finish' box: 771.
-- Turning point by kind: tight over 1499, big over 1030, boundary cluster 456, wicket 261.
-- By innings: 1 1644, 2 1602; by phase: middle 1386, powerplay 1274, death 553, power surge 33.
+- Turning point by kind: tight over 1498, big over 1029, boundary cluster 457, wicket 254.
+- By innings: 1 1634, 2 1604; by phase: middle 1384, powerplay 1281, death 540, power surge 33.
 
 ## Top 10 of 2026, major cricket (IPL, WPL indicative, full-member T20Is)
 

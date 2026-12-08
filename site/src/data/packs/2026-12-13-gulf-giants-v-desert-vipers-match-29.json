@@ -192,7 +192,7 @@
   ],
   "top_bat": [
    {
-    "player": "JM Clarke",
+    "player": "Joe Clarke",
     "team": "Desert Vipers",
     "runs": 34,
     "balls": 31
@@ -462,7 +462,7 @@
     }
    },
    {
-    "player": "AS Joseph",
+    "player": "Alzarri Joseph",
     "official": null,
     "data_since": "2025",
     "matches": 18,
@@ -480,7 +480,7 @@
     }
    },
    {
-    "player": "D Wiese",
+    "player": "David Wiese",
     "official": null,
     "data_since": "2023",
     "matches": 18,
@@ -788,7 +788,7 @@
     }
    },
    {
-    "player": "JM Clarke",
+    "player": "Joe Clarke",
     "official": null,
     "data_since": "2023",
     "matches": 28,
@@ -974,7 +974,7 @@
    {
     "id": "5017933df946",
     "kind": "fixture record",
-    "text": "The highest individual score in Gulf Giants v Desert Vipers matches in the ILT20 (data since 2023) is 99 off 57 by AD Hales (2023).",
+    "text": "The highest individual score in Gulf Giants v Desert Vipers matches in the ILT20 (data since 2023) is 99 off 57 by Alex Hales (2023).",
     "sample": "11 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
@@ -990,5 +990,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

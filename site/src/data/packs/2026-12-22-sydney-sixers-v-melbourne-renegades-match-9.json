@@ -117,12 +117,12 @@
    "audience": true,
    "kind": "big over",
    "title": "20 off Andrew Tye's over",
-   "what": "over 13: 20 runs off Andrew Tye (3 fours, 1 six; MC Henriques top scorer)",
+   "what": "over 13: 20 runs off Andrew Tye (3 fours, 1 six; Moises Henriques top scorer)",
    "innings": 2,
    "over": 13,
    "ball": "12.1",
    "ballEnd": "12.6",
-   "batter": "MC Henriques",
+   "batter": "Moises Henriques",
    "bowler": "Andrew Tye",
    "battingTeam": "Sydney Sixers",
    "bowlingTeam": "Melbourne Renegades",
@@ -439,7 +439,7 @@
    "sr": 92.86
   },
   {
-   "batter": "JC Silk",
+   "batter": "Jordan Silk",
    "bowler": "Jason Behrendorff",
    "team": "Sydney Sixers",
    "balls": 38,
@@ -523,7 +523,7 @@
     }
    },
    {
-    "player": "JC Silk",
+    "player": "Jordan Silk",
     "official": null,
     "data_since": "2013",
     "matches": 113,
@@ -559,7 +559,7 @@
     }
    },
    {
-    "player": "JD Davies",
+    "player": "Joel Davies",
     "official": null,
     "data_since": "2023",
     "matches": 21,
@@ -651,7 +651,7 @@
     }
    },
    {
-    "player": "B Doggett",
+    "player": "Brendan Doggett",
     "official": null,
     "data_since": "2017",
     "matches": 51,
@@ -669,7 +669,7 @@
     }
    },
    {
-    "player": "CP Jewell",
+    "player": "Caleb Jewell",
     "official": null,
     "data_since": "2019",
     "matches": 59,
@@ -855,7 +855,7 @@
    {
     "id": "e64643a3664e",
     "kind": "fixture record",
-    "text": "The highest individual score in Sydney Sixers v Melbourne Renegades matches in the BBL (data since 2011) is 109 off 68 by AJ Finch (2020).",
+    "text": "The highest individual score in Sydney Sixers v Melbourne Renegades matches in the BBL (data since 2011) is 109 off 68 by Aaron Finch (2020).",
     "sample": "19 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
@@ -871,5 +871,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

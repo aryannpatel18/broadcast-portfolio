@@ -379,7 +379,7 @@
  "players": {
   "Abu Dhabi Knight Riders": [
    {
-    "player": "AD Hales",
+    "player": "Alex Hales",
     "official": null,
     "data_since": "2023",
     "matches": 46,
@@ -451,7 +451,7 @@
     }
    },
    {
-    "player": "ADS Fletcher",
+    "player": "Andre Fletcher",
     "official": null,
     "data_since": "2023",
     "matches": 31,
@@ -523,7 +523,7 @@
     }
    },
    {
-    "player": "OP Stone",
+    "player": "Olly Stone",
     "official": null,
     "data_since": "2024",
     "matches": 20,
@@ -703,7 +703,7 @@
     }
    },
    {
-    "player": "UBT Chand",
+    "player": "Unmukt Chand",
     "official": null,
     "data_since": "2025",
     "matches": 4,
@@ -831,7 +831,7 @@
     }
    },
    {
-    "player": "JM Clarke",
+    "player": "Joe Clarke",
     "official": null,
     "data_since": "2023",
     "matches": 23,
@@ -1035,7 +1035,7 @@
    {
     "id": "e6c37454c219",
     "kind": "fixture record",
-    "text": "The highest individual score in Abu Dhabi Knight Riders v Desert Vipers matches in the ILT20 (data since 2023) is 110 off 59 by AD Hales (2023).",
+    "text": "The highest individual score in Abu Dhabi Knight Riders v Desert Vipers matches in the ILT20 (data since 2023) is 110 off 59 by Alex Hales (2023).",
     "sample": "8 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
@@ -1068,5 +1068,5 @@
  "held": false,
  "badge": "auto-checked",
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

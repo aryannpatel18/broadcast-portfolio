@@ -534,7 +534,7 @@
     }
    },
    {
-    "player": "MDKJ Perera",
+    "player": "Kusal Perera",
     "official": null,
     "data_since": "2024",
     "matches": 28,
@@ -788,7 +788,7 @@
     }
    },
    {
-    "player": "MR Adair",
+    "player": "Mark Adair",
     "official": null,
     "data_since": "2025",
     "matches": 19,
@@ -1044,5 +1044,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

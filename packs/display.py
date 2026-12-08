@@ -25,6 +25,10 @@ def _maps():
     reg = pd.read_parquet(DATA / "processed" / "players.parquet")
     shared = set(reg.name[reg.name.duplicated(keep=False)])
     names = {p: f for p, f in zip(n.player, n.show) if p != f and p not in shared}
+    # Everyone else: the full name from the Cricsheet register (data/external/cricsheet_register_names.csv), keyed by player id.
+    for sc, f in register_full(reg).items():
+        if sc not in names and sc not in shared and sc != f:
+            names[sc] = f
     g = pd.read_csv(DATA / "grounds.csv").fillna("")
     grounds = {}
     for r in g.itertuples():
@@ -32,6 +36,25 @@ def _maps():
             if r.short_name:
                 grounds[v] = r.short_name
     return names, grounds
+
+
+def _looks_full(x):
+    t = x.split()
+    return len(t) >= 2 and any(c.islower() for c in t[0]) and len(t[0]) > 1
+
+
+def register_full(reg=None):
+    """Scorecard name -> full name, from the register's other names for the same player id (longest full-looking one)."""
+    reg = reg if reg is not None else pd.read_parquet(DATA / "processed" / "players.parquet")
+    r = pd.read_csv(DATA / "external" / "cricsheet_register_names.csv", dtype=str).dropna()
+    r = r[r.name.map(_looks_full)]
+    best = r.assign(n=r.name.str.len()).sort_values("n").groupby("identifier").name.last()
+    out = {}
+    for pid, sc in zip(reg.player_id, reg.name):
+        f = best.get(pid)
+        if isinstance(f, str) and f != sc and not _looks_full(sc):
+            out[sc] = f
+    return out
 
 
 def _pattern(keys):

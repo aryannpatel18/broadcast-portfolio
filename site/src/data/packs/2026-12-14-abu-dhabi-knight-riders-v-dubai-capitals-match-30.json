@@ -198,7 +198,7 @@
     "balls": 38
    },
    {
-    "player": "ADS Fletcher",
+    "player": "Andre Fletcher",
     "team": "Abu Dhabi Knight Riders",
     "runs": 55,
     "balls": 49
@@ -499,7 +499,7 @@
     }
    },
    {
-    "player": "ADS Fletcher",
+    "player": "Andre Fletcher",
     "official": null,
     "data_since": "2023",
     "matches": 37,
@@ -807,7 +807,7 @@
     }
    },
    {
-    "player": "MR Adair",
+    "player": "Mark Adair",
     "official": null,
     "data_since": "2025",
     "matches": 19,
@@ -1063,5 +1063,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

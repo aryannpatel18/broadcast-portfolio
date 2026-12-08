@@ -375,7 +375,7 @@
  "players": {
   "Joburg Super Kings": [
    {
-    "player": "PWA Mulder",
+    "player": "Wiaan Mulder",
     "official": null,
     "data_since": "2023",
     "matches": 39,
@@ -429,7 +429,7 @@
     }
    },
    {
-    "player": "DJ Worrall",
+    "player": "Daniel Worrall",
     "official": null,
     "data_since": "2024",
     "matches": 14,
@@ -465,7 +465,7 @@
     }
    },
    {
-    "player": "P Subrayen",
+    "player": "Prenelan Subrayen",
     "official": null,
     "data_since": "2023",
     "matches": 15,
@@ -501,7 +501,7 @@
     }
    },
    {
-    "player": "JM Vince",
+    "player": "James Vince",
     "official": null,
     "data_since": "2026",
     "matches": 7,
@@ -609,7 +609,7 @@
     }
    },
    {
-    "player": "R Moonsamy",
+    "player": "Rivaldo Moonsamy",
     "official": null,
     "data_since": "2026",
     "matches": 3,
@@ -683,7 +683,7 @@
     }
    },
    {
-    "player": "MP Breetzke",
+    "player": "Matthew Breetzke",
     "official": null,
     "data_since": "2023",
     "matches": 34,
@@ -701,7 +701,7 @@
     }
    },
    {
-    "player": "J Hermann",
+    "player": "Jordan Hermann",
     "official": null,
     "data_since": "2023",
     "matches": 39,
@@ -737,7 +737,7 @@
     }
    },
    {
-    "player": "S Muthusamy",
+    "player": "Senuran Muthusamy",
     "official": null,
     "data_since": "2023",
     "matches": 31,
@@ -773,7 +773,7 @@
     }
    },
    {
-    "player": "L Sipamla",
+    "player": "Lutho Sipamla",
     "official": null,
     "data_since": "2025",
     "matches": 12,
@@ -839,7 +839,7 @@
    {
     "id": "a7f53841e125",
     "kind": "six drought",
-    "text": "DJ Worrall has bowled 67 balls in a row without conceding a six in the SA20 (data since 2023).",
+    "text": "Daniel Worrall has bowled 67 balls in a row without conceding a six in the SA20 (data since 2023).",
     "sample": "324 balls bowled",
     "score": 1.72,
     "scope": "in Cricsheet data",
@@ -903,5 +903,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

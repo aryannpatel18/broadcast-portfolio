@@ -213,7 +213,7 @@ h1.display, h2.display, .head { font-family: var(--font-head); font-weight: 800;
 /* Scroll strip (components/stats.jsx Strip): whole cards, a peek of the next, snap; arrows from md up */
 .strip { display: grid; grid-auto-flow: column; grid-auto-columns: 85%; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory;
   scroll-padding-inline: 0; padding-bottom: 8px; -webkit-overflow-scrolling: touch; }
-.strip > * { scroll-snap-align: start; min-width: 0; }
+.strip > * { scroll-snap-align: start; min-width: 0; position: relative; }   /* keeps absolutely placed children (sr-only labels) inside the scroller */
 @media (min-width: 768px) {
   .strip { gap: 24px; }
   .strip:not(.strip-always) { grid-auto-flow: row; grid-auto-columns: auto; overflow: visible; }
@@ -230,9 +230,16 @@ h1.display, h2.display, .head { font-family: var(--font-head); font-weight: 800;
 .bleed { width: 100vw; position: relative; left: 50%; margin-left: -50vw; }
 
 /* Contact band + sticky button */
-.contact-fab { position: fixed; right: 14px; bottom: 14px; z-index: 40; box-shadow: 0 0 0 1px rgba(0,0,0,.08); }
-@media (min-width: 768px) { .contact-fab { display: none; } }
-@media print { .contact-fab, .contact-band { display: none !important; } }
+/* Contact pill + popup (components/ContactBand.jsx), every page; the footer leaves room so it never covers content */
+.contact-pill { position: fixed; right: 16px; bottom: 16px; z-index: 50; border-radius: 999px; padding: 12px 20px;
+  box-shadow: 0 6px 20px rgb(0 0 0 / 0.22); }
+@media (min-width: 768px) { .contact-pill { right: 24px; bottom: 24px; } }
+.contact-pop { position: fixed; right: 16px; bottom: 76px; z-index: 51; width: min(360px, calc(100vw - 32px));
+  background: var(--panel); color: var(--panel-ink); border: 1px solid var(--hair); border-top: 3px solid var(--live);
+  box-shadow: 0 16px 40px rgb(0 0 0 / 0.25); padding: 20px; }
+@media (min-width: 768px) { .contact-pop { right: 24px; bottom: 84px; } }
+.pill-room { padding-bottom: 88px; }
+@media print { .contact-pill, .contact-pop { display: none !important; } .pill-room { padding-bottom: 0; } }
 
 /* /type-test light panel, whatever the theme */
 .tt-light { background: #f7f7f5; color: #111318; --studio: #f7f7f5; --ink: #111318; --panel: #fff; --panel-ink: #111318; --live: #c8102e; --on-live: #fff; --steel: #5e6470; --rule: #d9dad6; --hair: #e4e4e0; --acc: #2459d6; --acc-2: #7b8496; --track: #ecedea; }
@@ -262,3 +269,30 @@ p { max-width: 65ch; }
 /* Big numbers scale down to fit their card: the card is a size container, the number is capped at a share of its width */
 .fit { container-type: inline-size; min-width: 0; }
 .fit .big { font-size: min(var(--big, 60px), 30cqi); }
+
+/* ---- Matchup face-off card (components/MatchupCard.jsx) */
+.mu-card { background: var(--panel); color: var(--panel-ink); border: 1px solid var(--hair); overflow: hidden;
+  transition: transform 160ms ease, box-shadow 160ms ease; cursor: pointer; }
+.mu-card:hover, .mu-card:focus-visible { transform: translateY(-3px); box-shadow: 0 10px 28px rgb(0 0 0 / 0.16); }
+.mu-card:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; }
+:root[data-theme="dark"] .mu-card:hover, :root[data-theme="dark"] .mu-card:focus-visible { box-shadow: 0 10px 28px rgb(0 0 0 / 0.55); }
+@media (prefers-reduced-motion: reduce) { .mu-card, .mu-card:hover { transition: none; transform: none; } }
+.mono-badge { width: 40px; height: 40px; border-radius: 999px; border: 2px solid; display: inline-flex; align-items: center; justify-content: center;
+  font-family: "Anton", "Inter Tight", sans-serif; font-size: 16px; letter-spacing: 0.02em; }
+.mu-v { display: flex; align-items: center; justify-content: center; width: 32px; background: #0b0d12; color: #fff;
+  font-family: "Anton", sans-serif; font-size: 18px; }
+.mu-chip { display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 10px; }
+.chip-bowl { background: var(--live); color: var(--on-live); }
+.chip-bat { background: var(--acc); color: #fff; }
+:root[data-theme="dark"] .chip-bat { color: #05070d; }
+.chip-even { background: var(--track); color: var(--panel-ink); }
+.mu-fmt { font-size: 12px; font-weight: 800; letter-spacing: 0.08em; padding: 2px 8px; border: 1px solid var(--rule); }
+.mu-modal { width: min(760px, calc(100vw - 32px)); max-height: calc(100dvh - 48px); padding: 0; border: 0; background: transparent; color: var(--ink); overflow: auto; }
+.mu-modal::backdrop { background: rgb(3 5 10 / 0.6); }
+.mu-x { width: 40px; height: 40px; font-size: 28px; line-height: 1; z-index: 1;
+  background: var(--panel); color: var(--panel-ink); border: 1px solid var(--hair); }
+.mu-x:hover { color: var(--live); }
+.showcase-track { transition: transform 380ms cubic-bezier(.2,.7,.2,1); }
+@media (prefers-reduced-motion: reduce) { .showcase-track { transition: none; } }
+.proof-strip { display: flex; flex-wrap: wrap; gap: 4px 24px; font-size: 14px; color: var(--ink); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 8px 0; }
+.showcase { max-width: min(100%, calc((100svh - 240px) * 16 / 9)); margin-inline: auto; }

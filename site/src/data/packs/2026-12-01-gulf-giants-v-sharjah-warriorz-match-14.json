@@ -216,7 +216,7 @@
   ],
   "top_bowl": [
    {
-    "player": "D Wiese",
+    "player": "David Wiese",
     "team": "Gulf Giants",
     "wkts": 2,
     "runs": 16
@@ -428,7 +428,7 @@
  },
  "matchups": [
   {
-   "batter": "JM Vince",
+   "batter": "James Vince",
    "bowler": "Akeal Hosein",
    "team": "Gulf Giants",
    "balls": 34,
@@ -458,7 +458,7 @@
     }
    },
    {
-    "player": "D Wiese",
+    "player": "David Wiese",
     "official": null,
     "data_since": "2023",
     "matches": 13,
@@ -530,7 +530,7 @@
     }
    },
    {
-    "player": "AS Joseph",
+    "player": "Alzarri Joseph",
     "official": null,
     "data_since": "2025",
     "matches": 12,
@@ -712,7 +712,7 @@
     }
    },
    {
-    "player": "JM Vince",
+    "player": "James Vince",
     "official": null,
     "data_since": "2023",
     "matches": 44,
@@ -802,7 +802,7 @@
     }
    },
    {
-    "player": "RJ Gleeson",
+    "player": "Richard Gleeson",
     "official": null,
     "data_since": "2023",
     "matches": 11,
@@ -910,7 +910,7 @@
     }
    },
    {
-    "player": "GF Linde",
+    "player": "George Linde",
     "official": null,
     "data_since": "2026",
     "matches": 1,
@@ -969,5 +969,5 @@
  "held": false,
  "badge": "auto-checked",
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

@@ -439,7 +439,7 @@
     }
    },
    {
-    "player": "E Bosch",
+    "player": "Eathan Bosch",
     "official": null,
     "data_since": "2023",
     "matches": 34,
@@ -529,7 +529,7 @@
     }
    },
    {
-    "player": "SR Harmer",
+    "player": "Simon Harmer",
     "official": null,
     "data_since": "2023",
     "matches": 25,
@@ -565,7 +565,7 @@
     }
    },
    {
-    "player": "KS Williamson",
+    "player": "Kane Williamson",
     "official": null,
     "data_since": "2025",
     "matches": 13,
@@ -583,7 +583,7 @@
     }
    },
    {
-    "player": "DG Bedingham",
+    "player": "David Bedingham",
     "official": null,
     "data_since": "2025",
     "matches": 14,
@@ -601,7 +601,7 @@
     }
    },
    {
-    "player": "KT Maphaka",
+    "player": "Kwena Maphaka",
     "official": null,
     "data_since": "2025",
     "matches": 15,
@@ -619,7 +619,7 @@
     }
    },
    {
-    "player": "D Wiese",
+    "player": "David Wiese",
     "official": null,
     "data_since": "2024",
     "matches": 12,
@@ -747,7 +747,7 @@
     }
    },
    {
-    "player": "B Parsons",
+    "player": "Bryce Parsons",
     "official": null,
     "data_since": "2025",
     "matches": 10,
@@ -765,7 +765,7 @@
     }
    },
    {
-    "player": "C Esterhuizen",
+    "player": "Connor Esterhuizen",
     "official": null,
     "data_since": "2024",
     "matches": 20,
@@ -931,5 +931,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

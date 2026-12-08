@@ -3528,7 +3528,7 @@
         "rank": 77
        },
        {
-        "name": "LH Ferguson",
+        "name": "Lockie Ferguson",
         "team": "Royal Challengers Bengaluru",
         "role": "mostly middle",
         "matches": 17,
@@ -4953,7 +4953,7 @@
         "rank": 34
        },
        {
-        "name": "TM McGrath",
+        "name": "Tahlia McGrath",
         "team": "UP Warriorz",
         "role": "mostly middle",
         "matches": 11,
@@ -5854,7 +5854,7 @@
         "rank": 8
        },
        {
-        "name": "HC Knight",
+        "name": "Heather Knight",
         "team": "England",
         "role": "middle order",
         "matches": 42,
@@ -7514,7 +7514,7 @@
         "rank": 3
        },
        {
-        "name": "H Ishimwe",
+        "name": "Ishimwe Henriette",
         "team": "Rwanda",
         "role": "mostly middle",
         "matches": 66,
@@ -8482,5 +8482,5 @@
   "statName": "wickets"
  },
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

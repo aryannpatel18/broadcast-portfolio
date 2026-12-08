@@ -878,7 +878,7 @@
      }
     },
     {
-     "name": "MC Henriques",
+     "name": "Moises Henriques",
      "teamThen": "Sydney Sixers",
      "bbl16": "not in a current squad",
      "role": "middle order",
@@ -894,7 +894,7 @@
      }
     },
     {
-     "name": "CA Lynn",
+     "name": "Chris Lynn",
      "teamThen": "Adelaide Strikers",
      "bbl16": "not in a current squad",
      "role": "top order",
@@ -1130,7 +1130,7 @@
      }
     },
     {
-     "name": "JD Davies",
+     "name": "Joel Davies",
      "teamThen": "Sydney Sixers",
      "bbl16": "Sydney Sixers",
      "role": "finisher",
@@ -1361,7 +1361,7 @@
      }
     },
     {
-     "name": "JD Davies",
+     "name": "Joel Davies",
      "teamThen": "Sydney Sixers",
      "bbl16": "Sydney Sixers",
      "role": "mostly middle",
@@ -1377,7 +1377,7 @@
      }
     },
     {
-     "name": "JS Paris",
+     "name": "Joel Paris",
      "teamThen": "Perth Scorchers",
      "bbl16": "Perth Scorchers",
      "role": "mostly powerplay",
@@ -3951,7 +3951,7 @@
    },
    {
     "pid": "0ebb3444",
-    "name": "L Scott",
+    "name": "Liam Scott",
     "kind": "bat",
     "basis": "swing",
     "adj": 0.33,
@@ -4335,7 +4335,7 @@
    },
    {
     "pid": "b08e58e2",
-    "name": "LR Morris",
+    "name": "Lance Morris",
     "kind": "bowl",
     "basis": "swing",
     "adj": 0.54,
@@ -4702,5 +4702,5 @@
   "York Park, Launceston, Launceston"
  ],
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

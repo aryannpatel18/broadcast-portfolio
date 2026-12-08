@@ -14,6 +14,9 @@ Swingers) + data/processed deliveries (what happened on each ball). Scope: IPL, 
    moment's own end value if nothing follows) minus the chance before it. Batting side's view. Ranked by size; it must be 10+ points to count.
 5. The finish: the biggest single ball in the chase's last 2 overs, when the match was still open (10-90%) entering them.
    Shown in its own box, never called the turning point.
+7. THIN LOOK-UP (Aryan, 8 Dec 2026): first-innings moments are not scored when they start 8+ wickets down (few past
+   matches reach that state, e.g. SRH 125/8 read 61% -> 0% with 24 balls left), or when either end reads under 2% or over
+   98% (a side batting first with balls left is never settled).
 6. No qualifying moment: "decided early" at the first ball after which the batting-first side's chance stays outside 10-90%.
 Writes outputs/moments.csv (every qualifying moment), outputs/matches.csv (one row per match), findings.md.
 """
@@ -108,6 +111,8 @@ for (comp, mid), gm in X.groupby(["comp", "match_id"], sort=False):
             r0, r1 = g.iloc[a], g.iloc[b]
             if r1.over > last_ok or not (LO <= r0.pb0 <= HI):
                 continue
+            if inn == 1 and (int(r0.team_wkts_before) >= 8 or min(r0.pb0, r1.pb1) < 0.02 or max(r0.pb0, r1.pb1) > 0.98):
+                continue                                  # rule 7: thin look-up
             swing = r1.pb1 - r0.pb0                       # the moment's OWN swing: just before -> just after
             if abs(swing) < MIN:
                 continue

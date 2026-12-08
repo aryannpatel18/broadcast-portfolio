@@ -587,7 +587,7 @@
     }
    },
    {
-    "player": "JDS Neesham",
+    "player": "James Neesham",
     "official": null,
     "data_since": "2025",
     "matches": 5,
@@ -679,7 +679,7 @@
     }
    },
    {
-    "player": "DW Lawrence",
+    "player": "Dan Lawrence",
     "official": null,
     "data_since": "2023",
     "matches": 28,
@@ -859,7 +859,7 @@
     }
    },
    {
-    "player": "TC Bruce",
+    "player": "Tom Bruce",
     "official": null,
     "data_since": "2025",
     "matches": 4,
@@ -970,5 +970,5 @@
  "held": false,
  "badge": "auto-checked",
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

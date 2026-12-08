@@ -551,3 +551,76 @@ export function PhaseGapCard({ x }) {
     </>
   );
 }
+
+/* Head-to-head face-off (Home showcase): bowler and batter in team colours (role colours when the data has none), monograms,
+   the dismissals or runs as the one big number, mirrored bars against the batter's record v everyone else, the on-air verdict.
+   g = one matchup from public/data/matchups.json. */
+export function FaceOff({ g }) {
+  const L = g.line || Object.values(g.lines || {})[0] || {};
+  const bat = g.h2h?.edge === "batter";
+  const rows = (g.h2h?.compare || []).filter((r) => r.a != null && r.b != null).slice(0, 3);
+  const ini = (n) => n.split(/\s+/).filter(Boolean).map((t, i, a) => (i === 0 || i === a.length - 1 ? t[0] : "")).join("").toUpperCase();
+  const side = (name, role, team, col, right) => (
+    <div className="flex items-center gap-8 px-[56px]" style={{ flex: 1, height: 200, background: col || (right ? "#2459D6" : "#C8102E"), flexDirection: right ? "row-reverse" : "row", textAlign: right ? "right" : "left" }}>
+      <div className="flex items-center justify-center shrink-0" style={{ width: 130, height: 130, borderRadius: 999, border: "6px solid #fff", fontFamily: "Anton", fontSize: 58 }}>{ini(name)}</div>
+      <div>
+        <div className="display text-[30px] tracking-wider" style={{ opacity: 0.85 }}>{role}{team ? ` · ${team}` : ""}</div>
+        <div className="font-extrabold text-[64px] leading-[1.02] uppercase">{name}</div>
+      </div>
+    </div>
+  );
+  return (
+    <>
+      <div className="absolute left-[72px] top-[56px] display text-[34px] tracking-wider" style={{ color: LIVE }}>Head to head · {g.format} · since {L.since}</div>
+      <div className="absolute left-[72px] right-[72px] top-[120px] flex items-stretch">
+        {side(g.bowler, "Bowler", g.teams?.[0], g.colors?.[0], false)}
+        <div className="flex items-center justify-center" style={{ width: 120, background: "#05070d", fontFamily: "Anton", fontSize: 72 }}>V</div>
+        {side(g.batter, "Batter", g.teams?.[1], g.colors?.[1], true)}
+      </div>
+      <div className="absolute left-[72px] top-[380px] w-[620px] flex flex-col items-start">
+        <Strap>{bat ? "Batter on top" : g.h2h?.edge === "bowler" ? "Bowler on top" : "Even contest"}</Strap>
+        <div className="flex items-baseline gap-6 mt-6"><span className="leading-none" style={{ fontFamily: "Anton", fontSize: 240, color: LIVE }}>{bat ? L.runs : L.outs}</span>
+          <span style={{ fontFamily: "Anton", fontSize: 80 }}>{bat ? "RUNS" : L.outs === 1 ? "OUT" : "OUTS"}</span></div>
+        <div className="text-[34px]" style={{ color: STEEL }}>{bat ? `off ${L.balls} balls · ${L.outs} out` : `in ${L.balls} balls · strike rate ${Math.round(L.sr)}`}</div>
+      </div>
+      <div className="absolute left-[760px] right-[72px] top-[420px]">
+        <div className="grid grid-cols-2 text-[26px] mb-4" style={{ color: STEEL }}><span>v {g.bowler.split(" ").slice(-1)[0]}</span><span className="text-right">v everyone else</span></div>
+        {rows.map((r) => {
+          const mx = Math.max(r.a, r.b) || 1;
+          return (
+            <div key={r.label} className="grid items-center gap-4 mb-6" style={{ gridTemplateColumns: "110px 1fr 220px 1fr 110px" }}>
+              <span className="num text-[38px] text-right">{r.a}{r.unit}</span>
+              <span className="flex justify-end h-[34px]"><span style={{ width: `${(r.a / mx) * 100}%`, background: LIVE }} /></span>
+              <span className="text-[26px] text-center font-semibold leading-tight">{r.label}</span>
+              <span className="flex h-[34px]"><span style={{ width: `${(r.b / mx) * 100}%`, background: "#5b6b8f" }} /></span>
+              <span className="num text-[38px]">{r.b}{r.unit}</span>
+            </div>);
+        })}
+      </div>
+      <div className="absolute left-[72px] right-[72px] top-[850px] text-[36px] leading-snug" style={{ color: INK }}>{g.h2h?.verdict}</div>
+    </>
+  );
+}
+
+/* Notes-pack preview (Home showcase): the fixture, head to head, the ground's record in the data, three top facts.
+   x = stories.json showcase entry of kind "pack" (from the published pack JSON). */
+export function PackPreview({ x }) {
+  const [a, b] = x.teams;
+  return (
+    <>
+      <StageTitle kicker={`Notes pack · ${x.series} · ${x.match}`} title={<>{a} <span style={{ color: STEEL }}>v</span> {b}</>}
+        sub={`${x.venue}${x.city && !String(x.venue).includes(x.city) ? `, ${x.city}` : ""} · ${fmtDate(x.date)}`} />
+      <div className="absolute left-[72px] right-[72px] top-[400px] flex gap-6">
+        {x.h2h ? <Panel style={{ padding: "28px 40px", width: 520 }}>
+          <div className="display text-[28px]" style={{ color: STEEL }}>Head to head · {x.h2h.matches} matches since {x.h2h.since?.slice(0, 4)}</div>
+          <div className="flex gap-12 mt-3">{[a, b].map((t) => <div key={t}><div className="num leading-none text-[110px]" style={{ color: t === a ? LIVE : INK }}>{x.h2h.wins?.[t] ?? 0}</div>
+            <div className="display text-[24px] mt-1" style={{ color: STEEL }}>{t} wins</div></div>)}</div>
+        </Panel> : null}
+        <Panel style={{ padding: "28px 40px", flex: 1 }}>
+          <div className="display text-[28px]" style={{ color: LIVE }}>Top facts</div>
+          {x.facts.map((f, i) => <div key={i} className="text-[30px] leading-snug mt-4">{f.text}{f.check ? <span style={{ color: LIVE }}> · check before air</span> : null}</div>)}
+        </Panel>
+      </div>
+    </>
+  );
+}

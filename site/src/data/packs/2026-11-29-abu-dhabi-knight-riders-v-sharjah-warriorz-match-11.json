@@ -379,8 +379,8 @@
    "sr": 66.67
   },
   {
-   "batter": "AD Hales",
-   "bowler": "TG Southee",
+   "batter": "Alex Hales",
+   "bowler": "Tim Southee",
    "team": "Desert Vipers",
    "balls": 30,
    "runs": 59,
@@ -391,7 +391,7 @@
  "players": {
   "Abu Dhabi Knight Riders": [
    {
-    "player": "AD Hales",
+    "player": "Alex Hales",
     "official": null,
     "data_since": "2023",
     "matches": 46,
@@ -481,7 +481,7 @@
     }
    },
    {
-    "player": "OP Stone",
+    "player": "Olly Stone",
     "official": null,
     "data_since": "2024",
     "matches": 20,
@@ -607,7 +607,7 @@
     }
    },
    {
-    "player": "UBT Chand",
+    "player": "Unmukt Chand",
     "official": null,
     "data_since": "2025",
     "matches": 4,
@@ -717,7 +717,7 @@
     }
    },
    {
-    "player": "TG Southee",
+    "player": "Tim Southee",
     "official": null,
     "data_since": "2025",
     "matches": 16,
@@ -861,7 +861,7 @@
     }
    },
    {
-    "player": "R Ngarava",
+    "player": "Richard Ngarava",
     "official": null,
     "data_since": "2024",
     "matches": 2,
@@ -967,5 +967,5 @@
  "held": false,
  "badge": "auto-checked",
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

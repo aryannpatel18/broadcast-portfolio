@@ -116,14 +116,14 @@
    "major": true,
    "audience": true,
    "kind": "big over",
-   "title": "15 off MG Neser's over",
-   "what": "over 8: 15 runs off MG Neser (1 four, 1 six; Ben McDermott top scorer)",
+   "title": "15 off Michael Neser's over",
+   "what": "over 8: 15 runs off Michael Neser (1 four, 1 six; Ben McDermott top scorer)",
    "innings": 2,
    "over": 8,
    "ball": "7.1",
    "ballEnd": "7.6",
    "batter": "Ben McDermott",
-   "bowler": "MG Neser",
+   "bowler": "Michael Neser",
    "battingTeam": "Hobart Hurricanes",
    "bowlingTeam": "Brisbane Heat",
    "situation": "Hobart Hurricanes 62/2, needing 99 off 78 balls",
@@ -448,8 +448,8 @@
    "sr": 130.0
   },
   {
-   "batter": "J Weatherald",
-   "bowler": "JD Wildermuth",
+   "batter": "Jake Weatherald",
+   "bowler": "Jack Wildermuth",
    "team": "Adelaide Strikers",
    "balls": 34,
    "runs": 69,
@@ -457,8 +457,8 @@
    "sr": 202.94
   },
   {
-   "batter": "UT Khawaja",
-   "bowler": "B Stanlake",
+   "batter": "Usman Khawaja",
+   "bowler": "Billy Stanlake",
    "team": "Sydney Thunder",
    "balls": 33,
    "runs": 40,
@@ -466,7 +466,7 @@
    "sr": 121.21
   },
   {
-   "batter": "UT Khawaja",
+   "batter": "Usman Khawaja",
    "bowler": "Riley Meredith",
    "team": "Sydney Thunder",
    "balls": 32,
@@ -485,7 +485,7 @@
   },
   {
    "batter": "Ben McDermott",
-   "bowler": "JD Wildermuth",
+   "bowler": "Jack Wildermuth",
    "team": "Hobart Hurricanes",
    "balls": 30,
    "runs": 32,
@@ -586,7 +586,7 @@
     }
    },
    {
-    "player": "J Weatherald",
+    "player": "Jake Weatherald",
     "official": null,
     "data_since": "2016",
     "matches": 92,
@@ -622,7 +622,7 @@
     }
    },
    {
-    "player": "B Stanlake",
+    "player": "Billy Stanlake",
     "official": null,
     "data_since": "2015",
     "matches": 64,
@@ -678,7 +678,7 @@
   ],
   "Brisbane Heat": [
    {
-    "player": "MG Neser",
+    "player": "Michael Neser",
     "official": null,
     "data_since": "2011",
     "matches": 100,
@@ -750,7 +750,7 @@
     }
    },
    {
-    "player": "UT Khawaja",
+    "player": "Usman Khawaja",
     "official": null,
     "data_since": "2011",
     "matches": 71,
@@ -786,7 +786,7 @@
     }
    },
    {
-    "player": "JD Wildermuth",
+    "player": "Jack Wildermuth",
     "official": null,
     "data_since": "2016",
     "matches": 62,
@@ -876,7 +876,7 @@
     }
    },
    {
-    "player": "NA McSweeney",
+    "player": "Nathan McSweeney",
     "official": null,
     "data_since": "2020",
     "matches": 32,
@@ -912,7 +912,7 @@
     }
    },
    {
-    "player": "RT Robinson",
+    "player": "Tim Robinson",
     "official": null,
     "data_since": null,
     "matches": 0,
@@ -954,7 +954,7 @@
    {
     "id": "d589f661504c",
     "kind": "fixture record",
-    "text": "The highest individual score in Hobart Hurricanes v Brisbane Heat matches in the BBL (data since 2011) is 122 off 69 by DJM Short (2018).",
+    "text": "The highest individual score in Hobart Hurricanes v Brisbane Heat matches in the BBL (data since 2011) is 122 off 69 by D'Arcy Short (2018).",
     "sample": "23 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
@@ -970,5 +970,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

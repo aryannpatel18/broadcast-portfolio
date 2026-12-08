@@ -373,7 +373,7 @@
  },
  "matchups": [
   {
-   "batter": "HE van der Dussen",
+   "batter": "Rassie van der Dussen",
    "bowler": "Nandre Burger",
    "team": "MI Cape Town",
    "balls": 31,
@@ -412,7 +412,7 @@
     }
    },
    {
-    "player": "GF Linde",
+    "player": "George Linde",
     "official": null,
     "data_since": "2023",
     "matches": 38,
@@ -430,7 +430,7 @@
     }
    },
    {
-    "player": "HE van der Dussen",
+    "player": "Rassie van der Dussen",
     "official": null,
     "data_since": "2023",
     "matches": 40,
@@ -466,7 +466,7 @@
     }
    },
    {
-    "player": "RR Hendricks",
+    "player": "Reeza Hendricks",
     "official": null,
     "data_since": "2023",
     "matches": 34,
@@ -556,7 +556,7 @@
     }
    },
    {
-    "player": "JF Smith",
+    "player": "Jason Smith",
     "official": null,
     "data_since": "2025",
     "matches": 11,
@@ -574,7 +574,7 @@
     }
    },
    {
-    "player": "DL Piedt",
+    "player": "Dane Piedt",
     "official": null,
     "data_since": "2025",
     "matches": 4,
@@ -594,7 +594,7 @@
   ],
   "Joburg Super Kings": [
    {
-    "player": "PWA Mulder",
+    "player": "Wiaan Mulder",
     "official": null,
     "data_since": "2023",
     "matches": 39,
@@ -648,7 +648,7 @@
     }
    },
    {
-    "player": "DJ Worrall",
+    "player": "Daniel Worrall",
     "official": null,
     "data_since": "2024",
     "matches": 14,
@@ -684,7 +684,7 @@
     }
    },
    {
-    "player": "P Subrayen",
+    "player": "Prenelan Subrayen",
     "official": null,
     "data_since": "2023",
     "matches": 15,
@@ -720,7 +720,7 @@
     }
    },
    {
-    "player": "JM Vince",
+    "player": "James Vince",
     "official": null,
     "data_since": "2026",
     "matches": 7,
@@ -828,7 +828,7 @@
     }
    },
    {
-    "player": "R Moonsamy",
+    "player": "Rivaldo Moonsamy",
     "official": null,
     "data_since": "2026",
     "matches": 3,
@@ -858,7 +858,7 @@
    {
     "id": "88b182161c96",
     "kind": "six drought",
-    "text": "DJ Worrall has bowled 67 balls in a row without conceding a six in the SA20 (data since 2023).",
+    "text": "Daniel Worrall has bowled 67 balls in a row without conceding a six in the SA20 (data since 2023).",
     "sample": "324 balls bowled",
     "score": 1.72,
     "scope": "in Cricsheet data",
@@ -910,5 +910,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

@@ -735,7 +735,7 @@
     }
    },
    {
-    "player": "BRM Taylor",
+    "player": "Brendan Taylor",
     "official": null,
     "data_since": "2004",
     "matches": 166,
@@ -753,7 +753,7 @@
     }
    },
    {
-    "player": "CR Ervine",
+    "player": "Craig Ervine",
     "official": null,
     "data_since": "2010",
     "matches": 102,
@@ -771,7 +771,7 @@
     }
    },
    {
-    "player": "AG Cremer",
+    "player": "Graeme Cremer",
     "official": null,
     "data_since": "2009",
     "matches": 68,
@@ -843,7 +843,7 @@
     }
    },
    {
-    "player": "WP Masakadza",
+    "player": "Wellington Masakadza",
     "official": null,
     "data_since": "2015",
     "matches": 36,
@@ -983,17 +983,17 @@
    "Brian Bennett",
    "BJ Curran",
    "I Kaia",
-   "BRM Taylor",
-   "CR Ervine",
+   "Brendan Taylor",
+   "Craig Ervine",
    "Sikandar Raza",
    "Wessly Madhevere",
    "B Evans",
-   "AG Cremer",
+   "Graeme Cremer",
    "E Masuku",
    "Blessing Muzarabani",
    "TE Tsiga",
    "NT Nyamhuri",
-   "WP Masakadza"
+   "Wellington Masakadza"
   ]
  },
  "milestonesDropped": [],
@@ -1050,7 +1050,7 @@
    {
     "id": "6a93b45a04f8",
     "kind": "fixture record",
-    "text": "The highest individual score in India v Zimbabwe matches in ODIs (data since 2002) is 138 off 110 by BRM Taylor (2015).",
+    "text": "The highest individual score in India v Zimbabwe matches in ODIs (data since 2002) is 138 off 110 by Brendan Taylor (2015).",
     "sample": "22 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
@@ -1072,5 +1072,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

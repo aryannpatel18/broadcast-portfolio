@@ -255,7 +255,7 @@
  "captains": [
   {
    "team": "Australia",
-   "captain": "Mitchell Marsh",
+   "captain": "Mitch Marsh",
    "source": "https://en.wikipedia.org/wiki/Australia_national_cricket_team",
    "record": null,
    "note": "appointment date not in captains.csv, so no record as captain"
@@ -569,7 +569,7 @@
     }
    },
    {
-    "player": "JD Davies",
+    "player": "Joel Davies",
     "official": null,
     "data_since": "2026",
     "matches": 5,
@@ -623,7 +623,7 @@
     }
    },
    {
-    "player": "SB Harper",
+    "player": "Sam Harper",
     "official": null,
     "data_since": "2026",
     "matches": 2,
@@ -787,7 +787,7 @@
     }
    },
    {
-    "player": "T Banton",
+    "player": "Tom Banton",
     "official": null,
     "data_since": "2019",
     "matches": 39,
@@ -885,11 +885,11 @@
   "missing": [
    "Mitch Marsh",
    "Jake Fraser-McGurk",
-   "SB Harper",
+   "Sam Harper",
    "Nikhil Chaudhary",
    "Tim David",
    "L Shaw",
-   "JD Davies",
+   "Joel Davies",
    "Jack Edwards",
    "Ben Dwarshuis",
    "Riley Meredith",
@@ -897,7 +897,7 @@
    "Philip Salt",
    "AHT Donald",
    "Harry Brook",
-   "T Banton",
+   "Tom Banton",
    "Sam Curran",
    "Will Jacks",
    "JM Cox",
@@ -930,7 +930,7 @@
    },
    {
     "kind": "fixture record",
-    "text": "The highest individual score in Australia v England matches in T20Is (data since 2005) is 156 off 63 by AJ Finch (2013).",
+    "text": "The highest individual score in Australia v England matches in T20Is (data since 2005) is 156 off 63 by Aaron Finch (2013).",
     "why": "data gap: 2 matches since the data ends"
    },
    {
@@ -944,5 +944,5 @@
  "held": false,
  "badge": "auto-checked",
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

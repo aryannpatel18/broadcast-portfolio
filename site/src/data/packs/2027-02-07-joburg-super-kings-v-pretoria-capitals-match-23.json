@@ -375,7 +375,7 @@
  "players": {
   "Joburg Super Kings": [
    {
-    "player": "PWA Mulder",
+    "player": "Wiaan Mulder",
     "official": null,
     "data_since": "2023",
     "matches": 39,
@@ -429,7 +429,7 @@
     }
    },
    {
-    "player": "DJ Worrall",
+    "player": "Daniel Worrall",
     "official": null,
     "data_since": "2024",
     "matches": 14,
@@ -465,7 +465,7 @@
     }
    },
    {
-    "player": "P Subrayen",
+    "player": "Prenelan Subrayen",
     "official": null,
     "data_since": "2023",
     "matches": 15,
@@ -501,7 +501,7 @@
     }
    },
    {
-    "player": "JM Vince",
+    "player": "James Vince",
     "official": null,
     "data_since": "2026",
     "matches": 7,
@@ -609,7 +609,7 @@
     }
    },
    {
-    "player": "R Moonsamy",
+    "player": "Rivaldo Moonsamy",
     "official": null,
     "data_since": "2026",
     "matches": 3,
@@ -719,7 +719,7 @@
     }
    },
    {
-    "player": "B Parsons",
+    "player": "Bryce Parsons",
     "official": null,
     "data_since": "2025",
     "matches": 10,
@@ -737,7 +737,7 @@
     }
    },
    {
-    "player": "C Esterhuizen",
+    "player": "Connor Esterhuizen",
     "official": null,
     "data_since": "2024",
     "matches": 20,
@@ -891,5 +891,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

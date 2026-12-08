@@ -374,7 +374,7 @@
  "matchups": [
   {
    "batter": "Jos Buttler",
-   "bowler": "GF Linde",
+   "bowler": "George Linde",
    "team": "Paarl Royals",
    "balls": 43,
    "runs": 54,
@@ -383,7 +383,7 @@
   },
   {
    "batter": "Ryan Rickelton",
-   "bowler": "E Bosch",
+   "bowler": "Eathan Bosch",
    "team": "MI Cape Town",
    "balls": 41,
    "runs": 76,
@@ -392,7 +392,7 @@
   },
   {
    "batter": "Aiden Markram",
-   "bowler": "GF Linde",
+   "bowler": "George Linde",
    "team": "Sunrisers Eastern Cape",
    "balls": 34,
    "runs": 34,
@@ -439,7 +439,7 @@
     }
    },
    {
-    "player": "E Bosch",
+    "player": "Eathan Bosch",
     "official": null,
     "data_since": "2023",
     "matches": 34,
@@ -529,7 +529,7 @@
     }
    },
    {
-    "player": "SR Harmer",
+    "player": "Simon Harmer",
     "official": null,
     "data_since": "2023",
     "matches": 25,
@@ -565,7 +565,7 @@
     }
    },
    {
-    "player": "KS Williamson",
+    "player": "Kane Williamson",
     "official": null,
     "data_since": "2025",
     "matches": 13,
@@ -583,7 +583,7 @@
     }
    },
    {
-    "player": "DG Bedingham",
+    "player": "David Bedingham",
     "official": null,
     "data_since": "2025",
     "matches": 14,
@@ -601,7 +601,7 @@
     }
    },
    {
-    "player": "KT Maphaka",
+    "player": "Kwena Maphaka",
     "official": null,
     "data_since": "2025",
     "matches": 15,
@@ -619,7 +619,7 @@
     }
    },
    {
-    "player": "D Wiese",
+    "player": "David Wiese",
     "official": null,
     "data_since": "2024",
     "matches": 12,
@@ -675,7 +675,7 @@
     }
    },
    {
-    "player": "GF Linde",
+    "player": "George Linde",
     "official": null,
     "data_since": "2023",
     "matches": 38,
@@ -693,7 +693,7 @@
     }
    },
    {
-    "player": "HE van der Dussen",
+    "player": "Rassie van der Dussen",
     "official": null,
     "data_since": "2023",
     "matches": 40,
@@ -729,7 +729,7 @@
     }
    },
    {
-    "player": "RR Hendricks",
+    "player": "Reeza Hendricks",
     "official": null,
     "data_since": "2023",
     "matches": 34,
@@ -819,7 +819,7 @@
     }
    },
    {
-    "player": "JF Smith",
+    "player": "Jason Smith",
     "official": null,
     "data_since": "2025",
     "matches": 11,
@@ -837,7 +837,7 @@
     }
    },
    {
-    "player": "DL Piedt",
+    "player": "Dane Piedt",
     "official": null,
     "data_since": "2025",
     "matches": 4,
@@ -907,5 +907,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

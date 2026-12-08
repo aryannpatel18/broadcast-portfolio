@@ -446,7 +446,7 @@
     }
    },
    {
-    "player": "B Doggett",
+    "player": "Brendan Doggett",
     "official": null,
     "data_since": "2017",
     "matches": 51,
@@ -464,7 +464,7 @@
     }
    },
    {
-    "player": "CP Jewell",
+    "player": "Caleb Jewell",
     "official": null,
     "data_since": "2019",
     "matches": 59,
@@ -700,7 +700,7 @@
     }
    },
    {
-    "player": "JS Paris",
+    "player": "Joel Paris",
     "official": null,
     "data_since": "2015",
     "matches": 51,
@@ -718,7 +718,7 @@
     }
    },
    {
-    "player": "LR Morris",
+    "player": "Lance Morris",
     "official": null,
     "data_since": "2020",
     "matches": 35,
@@ -754,7 +754,7 @@
     }
    },
    {
-    "player": "Z Crawley",
+    "player": "Zak Crawley",
     "official": null,
     "data_since": "2023",
     "matches": 14,
@@ -836,5 +836,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

@@ -1,6 +1,7 @@
 // "Studio Sheet" data components (redesign, 8 Dec 2026): one table, stat cards, comparison bars on a shared scale,
 // an on-air lower third, a win-chance line and the story arc used on Home and the analysis pages.
 // Nothing here holds a number: every value comes in through props from generated JSON.
+import MatchupCard, { MatchupModal } from "./MatchupCard.jsx";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 
@@ -396,27 +397,6 @@ export function H2HCard({ m, className = "" }) {
   );
 }
 
-/* Compact H2H for lists: names, format, the four numbers and the verdict; opens the full card when clicked. */
-export function H2HMini({ g, open, onToggle }) {
-  const L = g.line || Object.values(g.lines || {})[0] || {};
-  return (
-    <div className={`card ${g.h2h?.edge === "bowler" ? "card-key" : "card-data"} h-full flex flex-col`}>
-      <button type="button" onClick={onToggle} aria-expanded={open} className="text-left card-pad flex-1 flex flex-col">
-        <span className="label">{g.format || ""}{g.teams?.length ? `${g.format ? " · " : ""}${g.teams[0]} v ${g.teams[1]}` : ""}</span>
-        <span className="font-extrabold text-[18px] leading-tight mt-2">{g.bowler} <span className="text-steel font-semibold">v</span> {g.batter}</span>
-        <span className="grid grid-cols-4 gap-2 mt-4 num">
-          <span><b className="block text-[22px] leading-none">{L.outs}</b><span className="text-[12px] text-steel font-normal">wkts</span></span>
-          <span><b className="block text-[22px] leading-none">{L.balls}</b><span className="text-[12px] text-steel font-normal">balls</span></span>
-          <span><b className="block text-[22px] leading-none">{L.runs}</b><span className="text-[12px] text-steel font-normal">runs</span></span>
-          <span><b className="block text-[22px] leading-none">{Math.round(L.sr)}</b><span className="text-[12px] text-steel font-normal">SR</span></span>
-        </span>
-        <span className="text-[15px] mt-4 leading-snug">{g.h2h?.verdict}</span>
-        <span className="text-[13px] font-semibold underline underline-offset-4 mt-auto pt-4">{open ? "Hide the full card" : "Open the full card"}</span>
-      </button>
-    </div>
-  );
-}
-
 /* Series matchup (series.json, export_series.py) -> H2HCard props. */
 export function h2hProps(g) {
   if (!g) return null;
@@ -426,35 +406,24 @@ export function h2hProps(g) {
     verdict: h.verdict, sample: g.sample || h.sample, format: g.format, bowlerShort: g.bowler?.split(" ").slice(-1)[0], batterShort: g.batter?.split(" ").slice(-1)[0] };
 }
 
-/* "Best matchups": the biggest rivalries either way, as compact rows; tap one to open its H2H card. */
-export function BestMatchups({ best, className = "", stacked = false }) {
+/* "Best matchups" (series sets on Graphics): the biggest rivalries either way as face-off cards; a click opens the full H2H card. */
+export function BestMatchups({ best, className = "" }) {
   const [open, setOpen] = useState(null);
   if (!best || (!best.bowler?.length && !best.batter?.length)) return null;
   const card = (x) => (typeof x === "string" ? best.cards?.[x] : x);   // series.json legs hold ids + cards; stories.json holds cards
-  const row = (x) => {
-    const g = card(x);
-    if (!g) return null;
-    const L = Object.values(g.lines || {})[0] || {};
-    const id = g.id ?? `${g.bowler}-${g.batter}-${g.format ?? ""}`;
-    const on = open === id;
-    return (
-      <li key={id} className="border-t border-hair">
-        <button type="button" onClick={() => setOpen(on ? null : id)} aria-expanded={on}
-          className="w-full text-left py-3 grid grid-cols-[1fr_auto] gap-3 items-baseline hover:text-live">
-          <span className="font-bold text-[15px] leading-snug">{g.bowler} <span className="text-steel font-normal">v</span> {g.batter}</span>
-          <span className="num text-[15px] whitespace-nowrap">{L.outs} out · SR {Math.round(L.sr)} · {L.balls} b</span>
-        </button>
-        {on ? <H2HCard m={h2hProps(g)} className="mb-4" /> : null}
-      </li>);
-  };
   return (
-    <div className={`grid ${stacked ? "" : "md:grid-cols-2"} gap-x-8 gap-y-6 ${className}`}>
+    <div className={className}>
       {[["Bowler on top", best.bowler], ["Batter on top", best.batter]].map(([t, list]) => (
-        <div key={t}>
+        <div key={t} className="mt-6 first:mt-0">
           <h3 className="label !text-[color:var(--ink)]">{t}</h3>
-          {list?.length ? <ul className="mt-1">{list.map(row)}</ul> : <p className="text-[15px] text-steel mt-2">No pair clears the bar yet.</p>}
+          {list?.length ? (
+            <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 mt-4">
+              {list.map(card).filter(Boolean).map((g) => (
+                <li key={g.id ?? `${g.bowler}-${g.batter}-${g.format ?? ""}`} className="min-w-0"><MatchupCard g={g} onOpen={() => setOpen(g)} /></li>))}
+            </ul>) : <p className="text-[15px] text-steel mt-2">No pair clears the bar yet.</p>}
         </div>))}
-      <p className={`${stacked ? "" : "md:col-span-2"} text-[12px] text-steel`}>Approved star players only, {best.min}+ balls faced in the pair. Bowler on top = dismisses the batter at least a quarter more often than other bowlers do, or holds the strike rate 15% below the batter's record against everyone else; batter on top = strike rate 15% above that record with few dismissals.</p>
+      <p className="text-[12px] text-steel mt-6">Approved star players only, {best.min}+ balls faced in the pair. Bowler on top = dismisses the batter at least a quarter more often than other bowlers do, or holds the strike rate 15% below the batter's record against everyone else; batter on top = strike rate 15% above that record with few dismissals.</p>
+      <MatchupModal g={open} onClose={() => setOpen(null)} />
     </div>
   );
 }

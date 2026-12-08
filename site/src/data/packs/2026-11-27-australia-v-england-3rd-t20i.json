@@ -773,7 +773,7 @@
     }
    },
    {
-    "player": "T Banton",
+    "player": "Tom Banton",
     "official": null,
     "data_since": "2019",
     "matches": 37,
@@ -865,7 +865,7 @@
    "Jos Buttler",
    "AHT Donald",
    "Harry Brook",
-   "T Banton",
+   "Tom Banton",
    "JM Cox",
    "Will Jacks",
    "Jamie Overton",
@@ -897,7 +897,7 @@
    },
    {
     "kind": "fixture record",
-    "text": "The highest individual score in Australia v England matches in T20Is (data since 2005) is 156 off 63 by AJ Finch (2013).",
+    "text": "The highest individual score in Australia v England matches in T20Is (data since 2005) is 156 off 63 by Aaron Finch (2013).",
     "why": "data gap: 2 matches since the data ends"
    },
    {
@@ -911,5 +911,5 @@
  "held": false,
  "badge": "auto-checked",
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

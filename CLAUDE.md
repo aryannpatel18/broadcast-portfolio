@@ -185,6 +185,13 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   `public/data/matchups.json` -> `/analysis/matchups` + Home tabs (Ind-Aus, Ind-Eng, Ind-Pak, Ashes, IPL, WPL, BBL; min balls
   T20 30 / ODI 40 / Test 60; current top-7 batters and full-workload bowlers; honest "short" note under 4). Home = intro + 3 proof
   stats + featured H2H, matchups, big moments (12 max, marquee, capped per competition), 3 stories, upcoming packs, contact.
+- **Showcase + face-off cards + contact pill (9 Dec 2026):** Home hero = `components/Showcase.jsx` carousel of 4 studio graphics
+  (stories.json `showcase`: FaceOff H2H, TurningPoint moment, SwingerCard, PackPreview of the BBL opener), small name line, one-line
+  proof strip. Matchup lists use `components/MatchupCard.jsx` (face-off card + `MatchupModal` with the full H2HCard). Contact band
+  removed: `ContactBand.jsx` = floating pill + popup on every page. Matchups use matches since 2022. Big moments are titled by the
+  player who MADE them (batter for runs, bowler for a wicket/tight over), marquee makers only. Full names: `packs/display.py`
+  adds Cricsheet register full names (data/external/cricsheet_register_names.csv) for initials-only scorecard names.
+  TURNING POINTS rule 7 (moments.py): first-innings moments starting 8+ down, or reading <2% / >98%, are not scored (thin look-up).
 - **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
   Graphics package, Storylines, WPL, About/Contact.
 

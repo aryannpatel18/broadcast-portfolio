@@ -204,7 +204,7 @@
     "balls": 49
    },
    {
-    "player": "MDKJ Perera",
+    "player": "Kusal Perera",
     "team": "MI Emirates",
     "runs": 63,
     "balls": 47
@@ -433,7 +433,7 @@
    "sr": 120.0
   },
   {
-   "batter": "JM Vince",
+   "batter": "James Vince",
    "bowler": "Fazalhaq Farooqi",
    "team": "Gulf Giants",
    "balls": 40,
@@ -481,7 +481,7 @@
     }
    },
    {
-    "player": "JM Vince",
+    "player": "James Vince",
     "official": null,
     "data_since": "2023",
     "matches": 48,
@@ -517,7 +517,7 @@
     }
    },
    {
-    "player": "T Banton",
+    "player": "Tom Banton",
     "official": null,
     "data_since": "2023",
     "matches": 37,
@@ -807,7 +807,7 @@
     }
    },
    {
-    "player": "MDKJ Perera",
+    "player": "Kusal Perera",
     "official": null,
     "data_since": "2024",
     "matches": 28,
@@ -1005,7 +1005,7 @@
    {
     "id": "6e70db656da8",
     "kind": "player at venue",
-    "text": "T Banton averages 65.75 at Sharjah Stadium (6 innings), against 33.24 in all matches in the data since 2023 (37 innings).",
+    "text": "Tom Banton averages 65.75 at Sharjah Stadium (6 innings), against 33.24 in all matches in the data since 2023 (37 innings).",
     "sample": "6 innings here",
     "score": 1.48,
     "scope": "in Cricsheet data",
@@ -1029,7 +1029,7 @@
    {
     "id": "b314be70a362",
     "kind": "fixture record",
-    "text": "The highest individual score in Sharjah Warriorz v MI Emirates matches in the ILT20 (data since 2023) is 102 off 55 by T Banton (2025).",
+    "text": "The highest individual score in Sharjah Warriorz v MI Emirates matches in the ILT20 (data since 2023) is 102 off 55 by Tom Banton (2025).",
     "sample": "6 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
@@ -1045,5 +1045,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

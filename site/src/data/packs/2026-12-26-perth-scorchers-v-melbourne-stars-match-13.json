@@ -448,7 +448,7 @@
    "sr": 114.71
   },
   {
-   "batter": "HWR Cartwright",
+   "batter": "Hilton Cartwright",
    "bowler": "Jhye Richardson",
    "team": "Melbourne Stars",
    "balls": 30,
@@ -568,7 +568,7 @@
     }
    },
    {
-    "player": "JS Paris",
+    "player": "Joel Paris",
     "official": null,
     "data_since": "2015",
     "matches": 51,
@@ -586,7 +586,7 @@
     }
    },
    {
-    "player": "LR Morris",
+    "player": "Lance Morris",
     "official": null,
     "data_since": "2020",
     "matches": 35,
@@ -622,7 +622,7 @@
     }
    },
    {
-    "player": "Z Crawley",
+    "player": "Zak Crawley",
     "official": null,
     "data_since": "2023",
     "matches": 14,
@@ -696,7 +696,7 @@
     }
    },
    {
-    "player": "MT Steketee",
+    "player": "Mark Steketee",
     "official": null,
     "data_since": "2014",
     "matches": 77,
@@ -732,7 +732,7 @@
     }
    },
    {
-    "player": "HWR Cartwright",
+    "player": "Hilton Cartwright",
     "official": null,
     "data_since": "2012",
     "matches": 104,
@@ -768,7 +768,7 @@
     }
    },
    {
-    "player": "SB Harper",
+    "player": "Sam Harper",
     "official": null,
     "data_since": "2017",
     "matches": 97,
@@ -804,7 +804,7 @@
     }
    },
    {
-    "player": "LC Hatcher",
+    "player": "Liam Hatcher",
     "official": null,
     "data_since": "2020",
     "matches": 24,
@@ -906,7 +906,7 @@
    {
     "id": "afab50118e2d",
     "kind": "fixture record",
-    "text": "The highest individual score in Perth Scorchers v Melbourne Stars matches in the BBL (data since 2011) is 103 off 64 by PSP Handscomb (2015).",
+    "text": "The highest individual score in Perth Scorchers v Melbourne Stars matches in the BBL (data since 2011) is 103 off 64 by Peter Handscomb (2015).",
     "sample": "24 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
@@ -922,5 +922,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

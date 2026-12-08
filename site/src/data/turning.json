@@ -3,8 +3,8 @@
  "count": 3912,
  "method": "A turning point is a moment with time left (a wicket, a 15+ run over, a tight over of 4 or fewer, or 2+ boundaries in an over), in either innings, that came while the match was open (batting side 25-75%). It is ranked by its own swing: the batting side's win chance just before the moment v just after it (the wicket ball, or the whole over), 10 points or more. It must last: 12 legal balls later the chance may have given back no more than half of that swing. The last over of the first innings and the last 2 overs of the chase are left out: what happens there is the finish, shown separately.",
  "majorCount": 1257,
- "turningCount": 3246,
- "decidedCount": 666,
+ "turningCount": 3238,
+ "decidedCount": 674,
  "finishCount": 771,
  "lead": [
   1529231
@@ -92,7 +92,7 @@
    "indicative": false,
    "finish": {
     "ball": "18.1",
-    "what": "G Prestwidge caught, bowled by L Mills",
+    "what": "Georgia Prestwidge caught, bowled by L Mills",
     "battingTeam": "Melbourne Stars",
     "situation": "Melbourne Stars 109/9, needing 16 off 12 balls",
     "before": 15,
@@ -103,14 +103,14 @@
    "major": true,
    "audience": false,
    "kind": "tight over",
-   "title": "A King's maiden",
-   "what": "over 18: A King gave 0 runs and took 2 wickets",
+   "title": "Alana King's maiden",
+   "what": "over 18: Alana King gave 0 runs and took 2 wickets",
    "innings": 2,
    "over": 18,
    "ball": "17.1",
    "ballEnd": "17.6",
    "batter": "Kim Garth",
-   "bowler": "A King",
+   "bowler": "Alana King",
    "battingTeam": "Melbourne Stars",
    "bowlingTeam": "Perth Scorchers",
    "situation": "Melbourne Stars 109/7, needing 16 off 18 balls",
@@ -462,12 +462,12 @@
    "audience": true,
    "kind": "big over",
    "title": "20 off Andrew Tye's over",
-   "what": "over 13: 20 runs off Andrew Tye (3 fours, 1 six; MC Henriques top scorer)",
+   "what": "over 13: 20 runs off Andrew Tye (3 fours, 1 six; Moises Henriques top scorer)",
    "innings": 2,
    "over": 13,
    "ball": "12.1",
    "ballEnd": "12.6",
-   "batter": "MC Henriques",
+   "batter": "Moises Henriques",
    "bowler": "Andrew Tye",
    "battingTeam": "Sydney Sixers",
    "bowlingTeam": "Melbourne Renegades",
@@ -482,5 +482,5 @@
   }
  ],
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

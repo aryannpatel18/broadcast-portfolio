@@ -373,8 +373,8 @@
  },
  "matchups": [
   {
-   "batter": "MP Breetzke",
-   "bowler": "BC Fortuin",
+   "batter": "Matthew Breetzke",
+   "bowler": "Bjorn Fortuin",
    "team": "Durban's Super Giants",
    "balls": 53,
    "runs": 40,
@@ -382,8 +382,8 @@
    "sr": 75.47
   },
   {
-   "batter": "J Hermann",
-   "bowler": "BC Fortuin",
+   "batter": "Jordan Hermann",
+   "bowler": "Bjorn Fortuin",
    "team": "Sunrisers Eastern Cape",
    "balls": 43,
    "runs": 36,
@@ -392,7 +392,7 @@
   },
   {
    "batter": "Quinton de Kock",
-   "bowler": "BC Fortuin",
+   "bowler": "Bjorn Fortuin",
    "team": "Durban's Super Giants",
    "balls": 40,
    "runs": 58,
@@ -400,7 +400,7 @@
    "sr": 145.0
   },
   {
-   "batter": "RA Herman",
+   "batter": "Rubin Hermann",
    "bowler": "Marco Jansen",
    "team": "Paarl Royals",
    "balls": 39,
@@ -409,7 +409,7 @@
    "sr": 92.31
   },
   {
-   "batter": "LG Pretorius",
+   "batter": "Lhuan-dre Pretorius",
    "bowler": "Marco Jansen",
    "team": "Paarl Royals",
    "balls": 34,
@@ -421,7 +421,7 @@
  "players": {
   "Paarl Royals": [
    {
-    "player": "OEG Baartman",
+    "player": "Ottniel Baartman",
     "official": null,
     "data_since": "2023",
     "matches": 33,
@@ -439,7 +439,7 @@
     }
    },
    {
-    "player": "BC Fortuin",
+    "player": "Bjorn Fortuin",
     "official": null,
     "data_since": "2023",
     "matches": 44,
@@ -457,7 +457,7 @@
     }
    },
    {
-    "player": "GC Viljoen",
+    "player": "Hardus Viljoen",
     "official": null,
     "data_since": "2023",
     "matches": 21,
@@ -475,7 +475,7 @@
     }
    },
    {
-    "player": "LG Pretorius",
+    "player": "Lhuan-dre Pretorius",
     "official": null,
     "data_since": "2025",
     "matches": 23,
@@ -493,7 +493,7 @@
     }
    },
    {
-    "player": "K Verreynne",
+    "player": "Kyle Verreynne",
     "official": null,
     "data_since": "2023",
     "matches": 26,
@@ -511,7 +511,7 @@
     }
    },
    {
-    "player": "RA Herman",
+    "player": "Rubin Hermann",
     "official": null,
     "data_since": "2025",
     "matches": 19,
@@ -547,7 +547,7 @@
     }
    },
    {
-    "player": "N Mokoena",
+    "player": "Nqobani Mokoena",
     "official": null,
     "data_since": "2025",
     "matches": 9,
@@ -565,7 +565,7 @@
     }
    },
    {
-    "player": "DW Lawrence",
+    "player": "Dan Lawrence",
     "official": null,
     "data_since": "2026",
     "matches": 7,
@@ -693,7 +693,7 @@
     }
    },
    {
-    "player": "MP Breetzke",
+    "player": "Matthew Breetzke",
     "official": null,
     "data_since": "2023",
     "matches": 34,
@@ -711,7 +711,7 @@
     }
    },
    {
-    "player": "J Hermann",
+    "player": "Jordan Hermann",
     "official": null,
     "data_since": "2023",
     "matches": 39,
@@ -747,7 +747,7 @@
     }
    },
    {
-    "player": "S Muthusamy",
+    "player": "Senuran Muthusamy",
     "official": null,
     "data_since": "2023",
     "matches": 31,
@@ -783,7 +783,7 @@
     }
    },
    {
-    "player": "L Sipamla",
+    "player": "Lutho Sipamla",
     "official": null,
     "data_since": "2025",
     "matches": 12,
@@ -873,7 +873,7 @@
    {
     "id": "e51937d73c31",
     "kind": "player at venue",
-    "text": "LG Pretorius averages 44.44 at Boland Park, Paarl (10 innings), against 28.23 in all matches in the data since 2025 (23 innings).",
+    "text": "Lhuan-dre Pretorius averages 44.44 at Boland Park, Paarl (10 innings), against 28.23 in all matches in the data since 2025 (23 innings).",
     "sample": "10 innings here",
     "score": 1.07,
     "scope": "in Cricsheet data",
@@ -897,7 +897,7 @@
    {
     "id": "461e2b0bf511",
     "kind": "fixture record",
-    "text": "The highest individual score in Paarl Royals v Sunrisers Eastern Cape matches in the SA20 (data since 2023) is 97 off 51 by LG Pretorius (2025).",
+    "text": "The highest individual score in Paarl Royals v Sunrisers Eastern Cape matches in the SA20 (data since 2023) is 97 off 51 by Lhuan-dre Pretorius (2025).",
     "sample": "10 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
@@ -913,5 +913,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

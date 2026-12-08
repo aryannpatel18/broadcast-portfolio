@@ -373,8 +373,8 @@
  },
  "matchups": [
   {
-   "batter": "HE van der Dussen",
-   "bowler": "BC Fortuin",
+   "batter": "Rassie van der Dussen",
+   "bowler": "Bjorn Fortuin",
    "team": "MI Cape Town",
    "balls": 65,
    "runs": 66,
@@ -383,7 +383,7 @@
   },
   {
    "batter": "Ryan Rickelton",
-   "bowler": "BC Fortuin",
+   "bowler": "Bjorn Fortuin",
    "team": "MI Cape Town",
    "balls": 54,
    "runs": 89,
@@ -391,8 +391,8 @@
    "sr": 164.81
   },
   {
-   "batter": "RR Hendricks",
-   "bowler": "BC Fortuin",
+   "batter": "Reeza Hendricks",
+   "bowler": "Bjorn Fortuin",
    "team": "Joburg Super Kings",
    "balls": 49,
    "runs": 46,
@@ -400,7 +400,7 @@
    "sr": 93.88
   },
   {
-   "batter": "LG Pretorius",
+   "batter": "Lhuan-dre Pretorius",
    "bowler": "Trent Boult",
    "team": "Paarl Royals",
    "balls": 31,
@@ -409,7 +409,7 @@
    "sr": 167.74
   },
   {
-   "batter": "LG Pretorius",
+   "batter": "Lhuan-dre Pretorius",
    "bowler": "Kagiso Rabada",
    "team": "Paarl Royals",
    "balls": 31,
@@ -439,7 +439,7 @@
     }
    },
    {
-    "player": "GF Linde",
+    "player": "George Linde",
     "official": null,
     "data_since": "2023",
     "matches": 38,
@@ -457,7 +457,7 @@
     }
    },
    {
-    "player": "HE van der Dussen",
+    "player": "Rassie van der Dussen",
     "official": null,
     "data_since": "2023",
     "matches": 40,
@@ -493,7 +493,7 @@
     }
    },
    {
-    "player": "RR Hendricks",
+    "player": "Reeza Hendricks",
     "official": null,
     "data_since": "2023",
     "matches": 34,
@@ -583,7 +583,7 @@
     }
    },
    {
-    "player": "JF Smith",
+    "player": "Jason Smith",
     "official": null,
     "data_since": "2025",
     "matches": 11,
@@ -601,7 +601,7 @@
     }
    },
    {
-    "player": "DL Piedt",
+    "player": "Dane Piedt",
     "official": null,
     "data_since": "2025",
     "matches": 4,
@@ -621,7 +621,7 @@
   ],
   "Paarl Royals": [
    {
-    "player": "OEG Baartman",
+    "player": "Ottniel Baartman",
     "official": null,
     "data_since": "2023",
     "matches": 33,
@@ -639,7 +639,7 @@
     }
    },
    {
-    "player": "BC Fortuin",
+    "player": "Bjorn Fortuin",
     "official": null,
     "data_since": "2023",
     "matches": 44,
@@ -657,7 +657,7 @@
     }
    },
    {
-    "player": "GC Viljoen",
+    "player": "Hardus Viljoen",
     "official": null,
     "data_since": "2023",
     "matches": 21,
@@ -675,7 +675,7 @@
     }
    },
    {
-    "player": "LG Pretorius",
+    "player": "Lhuan-dre Pretorius",
     "official": null,
     "data_since": "2025",
     "matches": 23,
@@ -693,7 +693,7 @@
     }
    },
    {
-    "player": "K Verreynne",
+    "player": "Kyle Verreynne",
     "official": null,
     "data_since": "2023",
     "matches": 26,
@@ -711,7 +711,7 @@
     }
    },
    {
-    "player": "RA Herman",
+    "player": "Rubin Hermann",
     "official": null,
     "data_since": "2025",
     "matches": 19,
@@ -747,7 +747,7 @@
     }
    },
    {
-    "player": "N Mokoena",
+    "player": "Nqobani Mokoena",
     "official": null,
     "data_since": "2025",
     "matches": 9,
@@ -765,7 +765,7 @@
     }
    },
    {
-    "player": "DW Lawrence",
+    "player": "Dan Lawrence",
     "official": null,
     "data_since": "2026",
     "matches": 7,
@@ -873,7 +873,7 @@
    {
     "id": "11fb0486a9e9",
     "kind": "fixture record",
-    "text": "The highest individual score in MI Cape Town v Paarl Royals matches in the SA20 (data since 2023) is 98 off 65 by LG Pretorius (2026).",
+    "text": "The highest individual score in MI Cape Town v Paarl Royals matches in the SA20 (data since 2023) is 98 off 65 by Lhuan-dre Pretorius (2026).",
     "sample": "9 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
@@ -889,5 +889,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

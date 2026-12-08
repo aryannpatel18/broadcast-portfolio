@@ -24,7 +24,7 @@ ROOT = SITE.parent
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from packs.data import deliveries, matches, slugify  # noqa: E402
-from packs.display import full_name  # noqa: E402
+from packs.display import text as display_text  # noqa: E402
 from packs.recent import gap  # noqa: E402
 from packs.sections import MATCHUP_MIN  # noqa: E402
 from h2h_common import pair  # noqa: E402
@@ -33,6 +33,7 @@ OUT = SITE / "public" / "data" / "matchups.json"
 M = matches()
 END = M.date.max()
 CURRENT = "2023-01-01"
+SINCE = "2022-01-01"
 MQ = pd.read_csv(ROOT / "data" / "marquee_players.csv", dtype=str)
 MARQUEE = set(MQ.player_id)
 TC = pd.read_csv(ROOT / "data" / "team_colours.csv")
@@ -55,7 +56,7 @@ _d = {}
 def balls(c):
     if c not in _d:
         x = deliveries(c)
-        _d[c] = x[~x.is_super_over]
+        _d[c] = x[~x.is_super_over & (x.date >= SINCE)]   # matchups use 2022 on only, so every pair is current
     return _d[c]
 
 
@@ -64,7 +65,7 @@ _names = dict(zip(MQ.player_id, MQ.name))      # marquee names as written in the
 
 def nm(pid, raw):
     if pid not in _names:
-        _names[pid] = full_name(raw)
+        _names[pid] = display_text(raw)
     return _names[pid]
 
 
@@ -116,7 +117,7 @@ def cards_for(tab):
             out.append({"id": f"{tab['key']}-{c}-{slugify(wn, bn)}", "tab": tab["key"], "comp": c, "format": lab,
                         "bowler": wn, "batter": bn, "teams": [bowl_team, bat_team],
                         "colors": [COL.get((c, bowl_team)), COL.get((c, bat_team))], "marquee": mq,
-                        **p, "sample": f"{p['line']['balls']} balls in {p['line']['matches']} {lab} matches since {p['line']['since']}. "
+                        **p, "sample": f"{p['line']['balls']} balls in {p['line']['matches']} {lab if lab.endswith('s') else lab + ' matches'} since {p['line']['since']}. "
                                       f"'Everyone else' = the batter's other {p['h2h']['restBalls']:,} balls in {lab}.",
                         "_p": (bt, bw)})
     return out, sorted(set(held))
@@ -150,5 +151,5 @@ for t in TABS:
           f"marquee in {sum(g['marquee'] > 0 for g in bw + bt)}; held {len(held)}")
 
 OUT.parent.mkdir(parents=True, exist_ok=True)
-OUT.write_text(json.dumps({"dataThrough": f"{END:%Y-%m-%d}", "current": CURRENT[:4], "tabs": tabs}, ensure_ascii=False, indent=1), encoding="utf-8")
+OUT.write_text(json.dumps({"dataThrough": f"{END:%Y-%m-%d}", "current": CURRENT[:4], "since": SINCE[:4], "tabs": tabs}, ensure_ascii=False, indent=1), encoding="utf-8")
 print("matchups.json:", sum(len(t["bowler"]) + len(t["batter"]) for t in tabs), "cards")

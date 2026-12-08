@@ -222,7 +222,7 @@
     "runs": 9
    },
    {
-    "player": "D Wiese",
+    "player": "David Wiese",
     "team": "Gulf Giants",
     "wkts": 3,
     "runs": 19
@@ -556,7 +556,7 @@
     }
    },
    {
-    "player": "MDKJ Perera",
+    "player": "Kusal Perera",
     "official": null,
     "data_since": "2024",
     "matches": 22,
@@ -684,7 +684,7 @@
     }
    },
    {
-    "player": "D Wiese",
+    "player": "David Wiese",
     "official": null,
     "data_since": "2023",
     "matches": 13,
@@ -756,7 +756,7 @@
     }
    },
    {
-    "player": "AS Joseph",
+    "player": "Alzarri Joseph",
     "official": null,
     "data_since": "2025",
     "matches": 12,
@@ -942,7 +942,7 @@
    {
     "id": "7626603e0bac",
     "kind": "fixture record",
-    "text": "The highest individual score in MI Emirates v Gulf Giants matches in the ILT20 (data since 2023) is 86 off 50 by JM Vince (2025).",
+    "text": "The highest individual score in MI Emirates v Gulf Giants matches in the ILT20 (data since 2023) is 86 off 50 by James Vince (2025).",
     "sample": "10 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
@@ -959,5 +959,5 @@
  "held": false,
  "badge": "auto-checked",
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

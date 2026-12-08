@@ -377,7 +377,7 @@
  },
  "matchups": [
   {
-   "batter": "T Banton",
+   "batter": "Tom Banton",
    "bowler": "Sunil Narine",
    "team": "Dubai Capitals",
    "balls": 47,
@@ -386,7 +386,7 @@
    "sr": 93.62
   },
   {
-   "batter": "AD Hales",
+   "batter": "Alex Hales",
    "bowler": "Fazalhaq Farooqi",
    "team": "Desert Vipers",
    "balls": 40,
@@ -452,7 +452,7 @@
     }
    },
    {
-    "player": "T Banton",
+    "player": "Tom Banton",
     "official": null,
     "data_since": "2023",
     "matches": 35,
@@ -488,7 +488,7 @@
     }
    },
    {
-    "player": "ADS Fletcher",
+    "player": "Andre Fletcher",
     "official": null,
     "data_since": "2023",
     "matches": 30,
@@ -634,7 +634,7 @@
   ],
   "Abu Dhabi Knight Riders": [
    {
-    "player": "AD Hales",
+    "player": "Alex Hales",
     "official": null,
     "data_since": "2023",
     "matches": 46,
@@ -724,7 +724,7 @@
     }
    },
    {
-    "player": "OP Stone",
+    "player": "Olly Stone",
     "official": null,
     "data_since": "2024",
     "matches": 20,
@@ -850,7 +850,7 @@
     }
    },
    {
-    "player": "UBT Chand",
+    "player": "Unmukt Chand",
     "official": null,
     "data_since": "2025",
     "matches": 4,
@@ -880,7 +880,7 @@
    {
     "id": "e125a8caadaf",
     "kind": "never out",
-    "text": "Sunil Narine has never dismissed T Banton in the ILT20 (data since 2023): 44 runs off 47 balls.",
+    "text": "Sunil Narine has never dismissed Tom Banton in the ILT20 (data since 2023): 44 runs off 47 balls.",
     "sample": "47 balls",
     "score": 1.07,
     "scope": "in Cricsheet data",
@@ -937,5 +937,5 @@
  "held": false,
  "badge": "auto-checked",
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

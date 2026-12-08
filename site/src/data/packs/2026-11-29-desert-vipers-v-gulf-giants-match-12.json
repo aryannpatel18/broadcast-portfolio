@@ -397,7 +397,7 @@
     }
    },
    {
-    "player": "DW Lawrence",
+    "player": "Dan Lawrence",
     "official": null,
     "data_since": "2023",
     "matches": 28,
@@ -577,7 +577,7 @@
     }
    },
    {
-    "player": "TC Bruce",
+    "player": "Tom Bruce",
     "official": null,
     "data_since": "2025",
     "matches": 4,
@@ -633,7 +633,7 @@
   ],
   "Gulf Giants": [
    {
-    "player": "JM Vince",
+    "player": "James Vince",
     "official": null,
     "data_since": "2023",
     "matches": 42,
@@ -705,7 +705,7 @@
     }
    },
    {
-    "player": "MR Adair",
+    "player": "Mark Adair",
     "official": null,
     "data_since": "2025",
     "matches": 17,
@@ -975,7 +975,7 @@
    {
     "id": "9c6ef6abb52b",
     "kind": "fixture record",
-    "text": "The highest individual score in Desert Vipers v Gulf Giants matches in the ILT20 (data since 2023) is 99 off 57 by AD Hales (2023).",
+    "text": "The highest individual score in Desert Vipers v Gulf Giants matches in the ILT20 (data since 2023) is 99 off 57 by Alex Hales (2023).",
     "sample": "10 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
@@ -1003,5 +1003,5 @@
  "held": false,
  "badge": "auto-checked",
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

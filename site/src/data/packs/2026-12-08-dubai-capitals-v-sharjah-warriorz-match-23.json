@@ -224,7 +224,7 @@
     "runs": 19
    },
    {
-    "player": "RJ Gleeson",
+    "player": "Richard Gleeson",
     "team": "Sharjah Warriorz",
     "wkts": 2,
     "runs": 23
@@ -516,7 +516,7 @@
     }
    },
    {
-    "player": "MR Adair",
+    "player": "Mark Adair",
     "official": null,
     "data_since": "2025",
     "matches": 19,
@@ -716,7 +716,7 @@
     }
    },
    {
-    "player": "JM Vince",
+    "player": "James Vince",
     "official": null,
     "data_since": "2023",
     "matches": 48,
@@ -752,7 +752,7 @@
     }
    },
    {
-    "player": "T Banton",
+    "player": "Tom Banton",
     "official": null,
     "data_since": "2023",
     "matches": 37,
@@ -972,5 +972,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

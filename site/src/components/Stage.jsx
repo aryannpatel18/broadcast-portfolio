@@ -20,7 +20,7 @@ export function Footer({ dataThrough, footer }) {
   );
 }
 
-export default function Stage({ id, dataThrough, footer, children, filename, bare = false }) {
+export default function Stage({ id, dataThrough, footer, children, filename, bare = false, tools = true }) {
   const outer = useRef(null);
   const inner = useRef(null);
   const [scale, setScale] = useState(0.3);
@@ -66,7 +66,7 @@ export default function Stage({ id, dataThrough, footer, children, filename, bar
         </div>
       </div>
       </div>
-      {!bare && <div className="flex items-center gap-3 mt-2 no-print">
+      {!bare && tools && <div className="flex items-center gap-3 mt-2 no-print">
         <button onClick={exportPng} disabled={busy}
           className="btn btn-line !py-1.5 !px-3 !text-[12px] disabled:opacity-50">
           {busy ? "Exporting…" : "Export PNG (1920×1080)"}

@@ -117,12 +117,12 @@
    "audience": true,
    "kind": "boundary cluster",
    "title": "2 boundaries off Marnus Labuschagne",
-   "what": "over 8: 2 boundaries off Marnus Labuschagne, 13 runs (MC Henriques top scorer)",
+   "what": "over 8: 2 boundaries off Marnus Labuschagne, 13 runs (Moises Henriques top scorer)",
    "innings": 2,
    "over": 8,
    "ball": "7.1",
    "ballEnd": "7.6",
-   "batter": "MC Henriques",
+   "batter": "Moises Henriques",
    "bowler": "Marnus Labuschagne",
    "battingTeam": "Sydney Sixers",
    "bowlingTeam": "Brisbane Heat",
@@ -431,7 +431,7 @@
  "matchups": [
   {
    "batter": "Josh Philippe",
-   "bowler": "MG Neser",
+   "bowler": "Michael Neser",
    "team": "Sydney Sixers",
    "balls": 56,
    "runs": 80,
@@ -448,7 +448,7 @@
    "sr": 154.17
   },
   {
-   "batter": "NA McSweeney",
+   "batter": "Nathan McSweeney",
    "bowler": "Ben Dwarshuis",
    "team": "Melbourne Renegades",
    "balls": 44,
@@ -550,7 +550,7 @@
     }
    },
    {
-    "player": "JC Silk",
+    "player": "Jordan Silk",
     "official": null,
     "data_since": "2013",
     "matches": 113,
@@ -586,7 +586,7 @@
     }
    },
    {
-    "player": "JD Davies",
+    "player": "Joel Davies",
     "official": null,
     "data_since": "2023",
     "matches": 21,
@@ -624,7 +624,7 @@
   ],
   "Brisbane Heat": [
    {
-    "player": "MG Neser",
+    "player": "Michael Neser",
     "official": null,
     "data_since": "2011",
     "matches": 100,
@@ -696,7 +696,7 @@
     }
    },
    {
-    "player": "UT Khawaja",
+    "player": "Usman Khawaja",
     "official": null,
     "data_since": "2011",
     "matches": 71,
@@ -732,7 +732,7 @@
     }
    },
    {
-    "player": "JD Wildermuth",
+    "player": "Jack Wildermuth",
     "official": null,
     "data_since": "2016",
     "matches": 62,
@@ -822,7 +822,7 @@
     }
    },
    {
-    "player": "NA McSweeney",
+    "player": "Nathan McSweeney",
     "official": null,
     "data_since": "2020",
     "matches": 32,
@@ -858,7 +858,7 @@
     }
    },
    {
-    "player": "RT Robinson",
+    "player": "Tim Robinson",
     "official": null,
     "data_since": null,
     "matches": 0,
@@ -912,7 +912,7 @@
    {
     "id": "e5a7ecff11c4",
     "kind": "fixture record",
-    "text": "The highest individual score in Sydney Sixers v Brisbane Heat matches in the BBL (data since 2011) is 94 off 35 by CA Lynn (2019).",
+    "text": "The highest individual score in Sydney Sixers v Brisbane Heat matches in the BBL (data since 2011) is 94 off 35 by Chris Lynn (2019).",
     "sample": "25 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
@@ -928,5 +928,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

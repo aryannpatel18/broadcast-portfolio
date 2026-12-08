@@ -218,7 +218,7 @@
     "runs": 35
    },
    {
-    "player": "TS Mills",
+    "player": "Tymal Mills",
     "team": "Dubai Capitals",
     "wkts": 2,
     "runs": 40
@@ -516,7 +516,7 @@
     }
    },
    {
-    "player": "MR Adair",
+    "player": "Mark Adair",
     "official": null,
     "data_since": "2025",
     "matches": 19,
@@ -734,7 +734,7 @@
     }
    },
    {
-    "player": "AS Joseph",
+    "player": "Alzarri Joseph",
     "official": null,
     "data_since": "2025",
     "matches": 18,
@@ -752,7 +752,7 @@
     }
    },
    {
-    "player": "D Wiese",
+    "player": "David Wiese",
     "official": null,
     "data_since": "2023",
     "matches": 18,
@@ -1010,7 +1010,7 @@
    {
     "id": "2f1ac72d23be",
     "kind": "fixture record",
-    "text": "The highest individual score in Dubai Capitals v Gulf Giants matches in the ILT20 (data since 2023) is 83 off 56 by JM Vince (2023).",
+    "text": "The highest individual score in Dubai Capitals v Gulf Giants matches in the ILT20 (data since 2023) is 83 off 56 by James Vince (2023).",
     "sample": "10 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
@@ -1026,5 +1026,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

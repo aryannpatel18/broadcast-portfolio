@@ -373,7 +373,7 @@
  },
  "matchups": [
   {
-   "batter": "J Hermann",
+   "batter": "Jordan Hermann",
    "bowler": "Keshav Maharaj",
    "team": "Sunrisers Eastern Cape",
    "balls": 46,
@@ -409,7 +409,7 @@
    "sr": 77.78
   },
   {
-   "batter": "J Hermann",
+   "batter": "Jordan Hermann",
    "bowler": "Lungi Ngidi",
    "team": "Sunrisers Eastern Cape",
    "balls": 35,
@@ -529,7 +529,7 @@
     }
    },
    {
-    "player": "B Parsons",
+    "player": "Bryce Parsons",
     "official": null,
     "data_since": "2025",
     "matches": 10,
@@ -547,7 +547,7 @@
     }
    },
    {
-    "player": "C Esterhuizen",
+    "player": "Connor Esterhuizen",
     "official": null,
     "data_since": "2024",
     "matches": 20,
@@ -693,7 +693,7 @@
     }
    },
    {
-    "player": "MP Breetzke",
+    "player": "Matthew Breetzke",
     "official": null,
     "data_since": "2023",
     "matches": 34,
@@ -711,7 +711,7 @@
     }
    },
    {
-    "player": "J Hermann",
+    "player": "Jordan Hermann",
     "official": null,
     "data_since": "2023",
     "matches": 39,
@@ -747,7 +747,7 @@
     }
    },
    {
-    "player": "S Muthusamy",
+    "player": "Senuran Muthusamy",
     "official": null,
     "data_since": "2023",
     "matches": 31,
@@ -783,7 +783,7 @@
     }
    },
    {
-    "player": "L Sipamla",
+    "player": "Lutho Sipamla",
     "official": null,
     "data_since": "2025",
     "matches": 12,
@@ -913,5 +913,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

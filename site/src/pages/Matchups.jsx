@@ -8,7 +8,7 @@ export default function Matchups() {
     <div className="wrap page">
       <div className="eyebrow">Matchups</div>
       <h1 className="page-title">Who has the edge, bowler or batter?</h1>
-      <p className="page-intro">The rivalries commentators come back to: each one set against the batter&rsquo;s record against everyone else, with the balls behind it.{n ? ` ${n} matchups across ${d.tabs.length} rivalries and leagues.` : ""}</p>
+      <p className="page-intro">The rivalries commentators come back to: each one set against the batter&rsquo;s record against everyone else, with the balls behind it.{n ? ` ${n} matchups across ${d.tabs.length} rivalries and leagues, from matches since ${d.since}.` : ""}</p>
       <MatchupTabs data={d} className="mt-12" />
     </div>
   );

@@ -375,7 +375,7 @@
  "players": {
   "Joburg Super Kings": [
    {
-    "player": "PWA Mulder",
+    "player": "Wiaan Mulder",
     "official": null,
     "data_since": "2023",
     "matches": 39,
@@ -429,7 +429,7 @@
     }
    },
    {
-    "player": "DJ Worrall",
+    "player": "Daniel Worrall",
     "official": null,
     "data_since": "2024",
     "matches": 14,
@@ -465,7 +465,7 @@
     }
    },
    {
-    "player": "P Subrayen",
+    "player": "Prenelan Subrayen",
     "official": null,
     "data_since": "2023",
     "matches": 15,
@@ -501,7 +501,7 @@
     }
    },
    {
-    "player": "JM Vince",
+    "player": "James Vince",
     "official": null,
     "data_since": "2026",
     "matches": 7,
@@ -609,7 +609,7 @@
     }
    },
    {
-    "player": "R Moonsamy",
+    "player": "Rivaldo Moonsamy",
     "official": null,
     "data_since": "2026",
     "matches": 3,
@@ -629,7 +629,7 @@
   ],
   "Paarl Royals": [
    {
-    "player": "OEG Baartman",
+    "player": "Ottniel Baartman",
     "official": null,
     "data_since": "2023",
     "matches": 33,
@@ -647,7 +647,7 @@
     }
    },
    {
-    "player": "BC Fortuin",
+    "player": "Bjorn Fortuin",
     "official": null,
     "data_since": "2023",
     "matches": 44,
@@ -665,7 +665,7 @@
     }
    },
    {
-    "player": "GC Viljoen",
+    "player": "Hardus Viljoen",
     "official": null,
     "data_since": "2023",
     "matches": 21,
@@ -683,7 +683,7 @@
     }
    },
    {
-    "player": "LG Pretorius",
+    "player": "Lhuan-dre Pretorius",
     "official": null,
     "data_since": "2025",
     "matches": 23,
@@ -701,7 +701,7 @@
     }
    },
    {
-    "player": "K Verreynne",
+    "player": "Kyle Verreynne",
     "official": null,
     "data_since": "2023",
     "matches": 26,
@@ -719,7 +719,7 @@
     }
    },
    {
-    "player": "RA Herman",
+    "player": "Rubin Hermann",
     "official": null,
     "data_since": "2025",
     "matches": 19,
@@ -755,7 +755,7 @@
     }
    },
    {
-    "player": "N Mokoena",
+    "player": "Nqobani Mokoena",
     "official": null,
     "data_since": "2025",
     "matches": 9,
@@ -773,7 +773,7 @@
     }
    },
    {
-    "player": "DW Lawrence",
+    "player": "Dan Lawrence",
     "official": null,
     "data_since": "2026",
     "matches": 7,
@@ -857,7 +857,7 @@
    {
     "id": "a8481bda6c25",
     "kind": "six drought",
-    "text": "DJ Worrall has bowled 67 balls in a row without conceding a six in the SA20 (data since 2023).",
+    "text": "Daniel Worrall has bowled 67 balls in a row without conceding a six in the SA20 (data since 2023).",
     "sample": "324 balls bowled",
     "score": 1.72,
     "scope": "in Cricsheet data",
@@ -897,5 +897,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

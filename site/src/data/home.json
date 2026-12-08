@@ -51,14 +51,15 @@
       "b": 105.6
      }
     ],
-    "verdict": "Even contest: 322 runs off 806 balls, 8 dismissals.",
-    "edge": "even",
+    "verdict": "Ravindra Jadeja keeps Steve Smith quiet: strike rate 40 in this matchup, 54 against everyone else.",
+    "edge": "bowler",
     "restBalls": 19633,
+    "strength": 1.36,
     "colors": [
      null,
      null
     ],
-    "sample": "806 balls in 14 matches, Test, since 2013. 'Everyone else' = his other 19633 balls in the same competitions."
+    "sample": "806 balls in 14 matches, Test, since 2013. 'Everyone else' = the batter's other 19,633 balls in the same competitions."
    },
    "template": "star",
    "title": "Ravindra Jadeja v Steve Smith",
@@ -288,5 +289,5 @@
   }
  ],
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

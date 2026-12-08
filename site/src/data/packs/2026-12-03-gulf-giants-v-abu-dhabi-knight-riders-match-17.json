@@ -377,7 +377,7 @@
  },
  "matchups": [
   {
-   "batter": "AD Hales",
+   "batter": "Alex Hales",
    "bowler": "Akeal Hosein",
    "team": "Desert Vipers",
    "balls": 41,
@@ -407,7 +407,7 @@
     }
    },
    {
-    "player": "D Wiese",
+    "player": "David Wiese",
     "official": null,
     "data_since": "2023",
     "matches": 13,
@@ -479,7 +479,7 @@
     }
    },
    {
-    "player": "AS Joseph",
+    "player": "Alzarri Joseph",
     "official": null,
     "data_since": "2025",
     "matches": 12,
@@ -643,7 +643,7 @@
   ],
   "Abu Dhabi Knight Riders": [
    {
-    "player": "AD Hales",
+    "player": "Alex Hales",
     "official": null,
     "data_since": "2023",
     "matches": 46,
@@ -715,7 +715,7 @@
     }
    },
    {
-    "player": "ADS Fletcher",
+    "player": "Andre Fletcher",
     "official": null,
     "data_since": "2023",
     "matches": 31,
@@ -787,7 +787,7 @@
     }
    },
    {
-    "player": "OP Stone",
+    "player": "Olly Stone",
     "official": null,
     "data_since": "2024",
     "matches": 20,
@@ -967,7 +967,7 @@
     }
    },
    {
-    "player": "UBT Chand",
+    "player": "Unmukt Chand",
     "official": null,
     "data_since": "2025",
     "matches": 4,
@@ -1060,5 +1060,5 @@
  "held": false,
  "badge": "auto-checked",
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

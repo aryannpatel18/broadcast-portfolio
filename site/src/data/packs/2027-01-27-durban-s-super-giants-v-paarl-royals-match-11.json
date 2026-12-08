@@ -374,7 +374,7 @@
  "matchups": [
   {
    "batter": "Aiden Markram",
-   "bowler": "BC Fortuin",
+   "bowler": "Bjorn Fortuin",
    "team": "Sunrisers Eastern Cape",
    "balls": 48,
    "runs": 52,
@@ -421,7 +421,7 @@
     }
    },
    {
-    "player": "E Bosch",
+    "player": "Eathan Bosch",
     "official": null,
     "data_since": "2023",
     "matches": 34,
@@ -511,7 +511,7 @@
     }
    },
    {
-    "player": "SR Harmer",
+    "player": "Simon Harmer",
     "official": null,
     "data_since": "2023",
     "matches": 25,
@@ -547,7 +547,7 @@
     }
    },
    {
-    "player": "KS Williamson",
+    "player": "Kane Williamson",
     "official": null,
     "data_since": "2025",
     "matches": 13,
@@ -565,7 +565,7 @@
     }
    },
    {
-    "player": "DG Bedingham",
+    "player": "David Bedingham",
     "official": null,
     "data_since": "2025",
     "matches": 14,
@@ -583,7 +583,7 @@
     }
    },
    {
-    "player": "KT Maphaka",
+    "player": "Kwena Maphaka",
     "official": null,
     "data_since": "2025",
     "matches": 15,
@@ -601,7 +601,7 @@
     }
    },
    {
-    "player": "D Wiese",
+    "player": "David Wiese",
     "official": null,
     "data_since": "2024",
     "matches": 12,
@@ -639,7 +639,7 @@
   ],
   "Paarl Royals": [
    {
-    "player": "OEG Baartman",
+    "player": "Ottniel Baartman",
     "official": null,
     "data_since": "2023",
     "matches": 33,
@@ -657,7 +657,7 @@
     }
    },
    {
-    "player": "BC Fortuin",
+    "player": "Bjorn Fortuin",
     "official": null,
     "data_since": "2023",
     "matches": 44,
@@ -675,7 +675,7 @@
     }
    },
    {
-    "player": "GC Viljoen",
+    "player": "Hardus Viljoen",
     "official": null,
     "data_since": "2023",
     "matches": 21,
@@ -693,7 +693,7 @@
     }
    },
    {
-    "player": "LG Pretorius",
+    "player": "Lhuan-dre Pretorius",
     "official": null,
     "data_since": "2025",
     "matches": 23,
@@ -711,7 +711,7 @@
     }
    },
    {
-    "player": "K Verreynne",
+    "player": "Kyle Verreynne",
     "official": null,
     "data_since": "2023",
     "matches": 26,
@@ -729,7 +729,7 @@
     }
    },
    {
-    "player": "RA Herman",
+    "player": "Rubin Hermann",
     "official": null,
     "data_since": "2025",
     "matches": 19,
@@ -765,7 +765,7 @@
     }
    },
    {
-    "player": "N Mokoena",
+    "player": "Nqobani Mokoena",
     "official": null,
     "data_since": "2025",
     "matches": 9,
@@ -783,7 +783,7 @@
     }
    },
    {
-    "player": "DW Lawrence",
+    "player": "Dan Lawrence",
     "official": null,
     "data_since": "2026",
     "matches": 7,
@@ -895,5 +895,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

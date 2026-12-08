@@ -475,7 +475,7 @@
    "sr": 171.88
   },
   {
-   "batter": "J Weatherald",
+   "batter": "Jake Weatherald",
    "bowler": "Jhye Richardson",
    "team": "Adelaide Strikers",
    "balls": 30,
@@ -595,7 +595,7 @@
     }
    },
    {
-    "player": "JS Paris",
+    "player": "Joel Paris",
     "official": null,
     "data_since": "2015",
     "matches": 51,
@@ -613,7 +613,7 @@
     }
    },
    {
-    "player": "LR Morris",
+    "player": "Lance Morris",
     "official": null,
     "data_since": "2020",
     "matches": 35,
@@ -649,7 +649,7 @@
     }
    },
    {
-    "player": "Z Crawley",
+    "player": "Zak Crawley",
     "official": null,
     "data_since": "2023",
     "matches": 14,
@@ -759,7 +759,7 @@
     }
    },
    {
-    "player": "J Weatherald",
+    "player": "Jake Weatherald",
     "official": null,
     "data_since": "2016",
     "matches": 92,
@@ -795,7 +795,7 @@
     }
    },
    {
-    "player": "B Stanlake",
+    "player": "Billy Stanlake",
     "official": null,
     "data_since": "2015",
     "matches": 64,
@@ -885,7 +885,7 @@
    {
     "id": "ab1979304fcd",
     "kind": "fixture record",
-    "text": "The highest individual score in Perth Scorchers v Hobart Hurricanes matches in the BBL (data since 2011) is 103 off 70 by DJM Short (2020).",
+    "text": "The highest individual score in Perth Scorchers v Hobart Hurricanes matches in the BBL (data since 2011) is 103 off 70 by D'Arcy Short (2020).",
     "sample": "22 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
@@ -901,5 +901,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

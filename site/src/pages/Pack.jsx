@@ -6,6 +6,7 @@ import { useCrumb } from "../components/Crumbs.jsx";
 import { fmtDate, fmtRange } from "../lib/format.js";
 import { Fact, InfoButton, InfoPanel, Note, useInfo } from "../components/Dot.jsx";
 import { noUrl } from "../lib/facts.js";
+import MatchupCard, { MatchupModal } from "../components/MatchupCard.jsx";
 import { FactCard, H2HCard, LowerThird, StatCard, StatTable, Strip, bigNumberOf } from "../components/stats.jsx";
 import { headlineOf } from "../lib/facts.js";
 
@@ -215,7 +216,7 @@ function PackBody({ p }) {
       <Section id="matchups" title="Key matchups" note="Opposing squads, all matches in this format in the data. Balls faced exclude wides; outs credited to the bowler.">
         <GapLine comp={fx.competition} teams={[t1, t2]} kind="balls" />
         {p.matchups.length ? (<>
-          <H2HCard className="mb-6" m={{ bowler: p.matchups[0].bowler, batter: p.matchups[0].batter, line: p.matchups[0], sample: `${p.matchups[0].balls} balls faced in ${fx.format}s in the data. The pair with the most balls between these squads.` }} />
+          <PackMatchup p={p} fx={fx} />
           <Table cols={[{ k: "batter", label: "Batter" }, { k: "bowler", label: "v Bowler" }, { k: "balls", label: "Balls", num: true },
             { k: "runs", label: "Runs", num: true }, { k: "outs", label: "Outs", num: true }, { k: "sr", label: "SR", num: true }]} rows={p.matchups} />
         </>) : <p className="text-steel">No pairs above the minimum balls.</p>}
@@ -255,5 +256,19 @@ function PackBody({ p }) {
         </Section>
       ))}
     </article>
+  );
+}
+
+// The pair with the most balls between these squads, as a face-off card; the full card opens in a modal.
+function PackMatchup({ p, fx }) {
+  const [open, setOpen] = useState(null);
+  const m = p.matchups[0];
+  const g = { bowler: m.bowler, batter: m.batter, line: m, format: fx.format, chip: "Most balls between these squads",
+    note: `${m.balls} balls faced in ${fx.format}s in the data.`, sample: `${m.balls} balls faced in ${fx.format}s in the data. The pair with the most balls between these squads.` };
+  return (
+    <div className="mb-6 max-w-[420px]">
+      <MatchupCard g={g} onOpen={() => setOpen(g)} />
+      <MatchupModal g={open} onClose={() => setOpen(null)} />
+    </div>
   );
 }

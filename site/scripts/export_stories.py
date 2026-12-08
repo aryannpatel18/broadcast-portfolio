@@ -166,10 +166,12 @@ def mini(m):
 
 
 def star_of(m):
-    """The marquee player in the moment: the batter for an over that went for runs, the bowler for a wicket or a tight over."""
-    first = m["batter"] if m["kind"] in ("big over", "boundary cluster") else m["bowler"]
-    other = m["bowler"] if first == m["batter"] else m["batter"]
-    return first if first in MQN else other if other in MQN else None
+    """The player who MADE the moment: the batter for an over that went for runs, the bowler for a wicket or a tight over.
+    Only a marquee maker counts (a marquee player who conceded never titles a card). Run outs have no maker."""
+    if m["kind"] == "wicket" and "run out" in (m.get("what") or ""):
+        return None
+    maker = m["batter"] if m["kind"] in ("big over", "boundary cluster") else m["bowler"]
+    return maker if maker in MQN else None
 
 
 cands = []
@@ -219,7 +221,15 @@ turning_home = {**turning_story, "match": turning_card(tm_home),
 home_star = moments[0]["player"] if moments else tm_home["batter"]
 turning_home["title"] = f"{home_star}: {tm_home['title']}"
 captains_home = {**captains_story, "title": f"{C['call']}: the data's pick for over {C['over']}, {C['teams'][0]} v {C['teams'][1]}"}
-moments = moments[1:]          # the first is the Home story's example; the strip shows the rest
+# ---- Home showcase carousel (4 on-air graphics): marquee head to head, big moment + win line, Match Swinger, BBL opener notes pack
+def full_line(mid):
+    w = json.loads((PUB / f"{mid}.json").read_text(encoding="utf-8"))
+    return {k: w.get(k) for k in ("p", "inn2", "bat1", "start", "end", "finish", "decided")}
+
+
+show_moment = moments[1] if len(moments) > 1 else None
+sw_pick = next((r[2] for r in mq_rows if r[2]["name"] != swingers_home["lead"]["name"]), None)
+moments = moments[2:] if show_moment else moments[1:]   # [0] = Home turning story, [1] = carousel, the strip shows the rest
 
 # ---- Home hero: who I am + proof stats from the data + a featured on-air graphic (a marquee head to head)
 META = J("meta.json")
@@ -233,7 +243,27 @@ intro = {"line": "I turn ball-by-ball data into pre-match notes, on-air graphics
                    {"value": f"{players_n:,}", "label": "player profiles", "sample": "batted or bowled since 2023"}],
          "featured": feat}
 
-out = {"dataThrough": SW["dataThrough"], "hero": hero, "intro": intro, "moments": moments, "home": [swingers_home, captains_home, turning_home], "stories": [swingers_story, captains_story, turning_story],
+showcase = []
+if feat:
+    showcase.append({"kind": "h2h", "label": f"Head to head · {feat['format']}", "g": feat})
+if show_moment:
+    x = next(m for m in IDX if m["id"] == show_moment["id"])
+    showcase.append({"kind": "moment", "label": f"Big moment · {show_moment['tag']}", "player": show_moment["player"], "x": x, "line": full_line(x["id"])})
+if sw_pick:
+    comp_l = f"{sw_pick['compLabel']}{', ' + sw_pick['view'].lower() if sw_pick['view'] else ''}"
+    showcase.append({"kind": "swinger", "label": "Match Swingers", "x": sw_pick, "comp": comp_l, "period": sw_pick["period"]})
+BBL1 = next((f for f in sorted((DATA / "packs").glob("*.json")) if json.loads(f.read_text(encoding="utf-8"))["fixture"].get("competition") == "bbl"
+             and json.loads(f.read_text(encoding="utf-8"))["fixture"].get("match_no") == "Match 1"), None)
+if BBL1:
+    P = json.loads(BBL1.read_text(encoding="utf-8"))
+    F = P["fixture"]
+    facts = [f for f in P["facts"]["top"] if f.get("coverage") == "clear" and not f.get("to_verify")] or P["facts"]["top"]
+    showcase.append({"kind": "pack", "label": "Notes pack preview", "slug": P["slug"], "teams": [F["team1"], F["team2"]], "date": F["date"],
+                     "match": F["match_no"], "series": F["series"], "venue": F.get("venue"), "city": F.get("city"),
+                     "h2h": P.get("h2h"), "venueStats": {k: P["venue"].get(k) for k in ("matches", "first")} if P.get("venue") else None,
+                     "facts": [{"text": f["text"], "sample": f.get("sample"), "check": bool(f.get("to_verify")) or f.get("coverage") != "clear"} for f in facts[:3]]})
+
+out = {"dataThrough": SW["dataThrough"], "hero": hero, "intro": intro, "showcase": showcase, "moments": moments, "home": [swingers_home, captains_home, turning_home], "stories": [swingers_story, captains_story, turning_story],
        "arcs": {"turning": turning_story,
                 "swingers": swingers_story, "captains": captains_story, "storylines": storylines_arc}}
 (DATA / "stories.json").write_text(json.dumps(out, ensure_ascii=False, indent=1, allow_nan=False), encoding="utf-8")

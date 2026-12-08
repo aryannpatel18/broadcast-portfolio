@@ -444,7 +444,7 @@
    "sr": 139.58
   },
   {
-   "batter": "SB Harper",
+   "batter": "Sam Harper",
    "bowler": "Xavier Bartlett",
    "team": "Melbourne Renegades",
    "balls": 45,
@@ -489,7 +489,7 @@
    "sr": 150.0
   },
   {
-   "batter": "HWR Cartwright",
+   "batter": "Hilton Cartwright",
    "bowler": "Matthew Kuhnemann",
    "team": "Melbourne Stars",
    "balls": 30,
@@ -499,7 +499,7 @@
   },
   {
    "batter": "Marcus Stoinis",
-   "bowler": "MG Neser",
+   "bowler": "Michael Neser",
    "team": "Melbourne Stars",
    "balls": 30,
    "runs": 44,
@@ -564,7 +564,7 @@
     }
    },
    {
-    "player": "MT Steketee",
+    "player": "Mark Steketee",
     "official": null,
     "data_since": "2014",
     "matches": 77,
@@ -600,7 +600,7 @@
     }
    },
    {
-    "player": "HWR Cartwright",
+    "player": "Hilton Cartwright",
     "official": null,
     "data_since": "2012",
     "matches": 104,
@@ -636,7 +636,7 @@
     }
    },
    {
-    "player": "SB Harper",
+    "player": "Sam Harper",
     "official": null,
     "data_since": "2017",
     "matches": 97,
@@ -672,7 +672,7 @@
     }
    },
    {
-    "player": "LC Hatcher",
+    "player": "Liam Hatcher",
     "official": null,
     "data_since": "2020",
     "matches": 24,
@@ -728,7 +728,7 @@
   ],
   "Brisbane Heat": [
    {
-    "player": "MG Neser",
+    "player": "Michael Neser",
     "official": null,
     "data_since": "2011",
     "matches": 100,
@@ -800,7 +800,7 @@
     }
    },
    {
-    "player": "UT Khawaja",
+    "player": "Usman Khawaja",
     "official": null,
     "data_since": "2011",
     "matches": 71,
@@ -836,7 +836,7 @@
     }
    },
    {
-    "player": "JD Wildermuth",
+    "player": "Jack Wildermuth",
     "official": null,
     "data_since": "2016",
     "matches": 62,
@@ -926,7 +926,7 @@
     }
    },
    {
-    "player": "NA McSweeney",
+    "player": "Nathan McSweeney",
     "official": null,
     "data_since": "2020",
     "matches": 32,
@@ -962,7 +962,7 @@
     }
    },
    {
-    "player": "RT Robinson",
+    "player": "Tim Robinson",
     "official": null,
     "data_since": null,
     "matches": 0,
@@ -1020,5 +1020,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

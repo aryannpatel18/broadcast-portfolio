@@ -481,7 +481,7 @@
     }
    },
    {
-    "player": "TG Southee",
+    "player": "Tim Southee",
     "official": null,
     "data_since": "2025",
     "matches": 16,
@@ -625,7 +625,7 @@
     }
    },
    {
-    "player": "R Ngarava",
+    "player": "Richard Ngarava",
     "official": null,
     "data_since": "2024",
     "matches": 2,
@@ -879,7 +879,7 @@
     }
    },
    {
-    "player": "JDS Neesham",
+    "player": "James Neesham",
     "official": null,
     "data_since": "2025",
     "matches": 5,
@@ -998,5 +998,5 @@
  "held": false,
  "badge": "auto-checked",
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

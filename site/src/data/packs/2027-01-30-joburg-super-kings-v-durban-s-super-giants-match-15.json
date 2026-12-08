@@ -373,8 +373,8 @@
  },
  "matchups": [
   {
-   "batter": "PWA Mulder",
-   "bowler": "SR Harmer",
+   "batter": "Wiaan Mulder",
+   "bowler": "Simon Harmer",
    "team": "Durban's Super Giants",
    "balls": 44,
    "runs": 44,
@@ -385,7 +385,7 @@
  "players": {
   "Joburg Super Kings": [
    {
-    "player": "PWA Mulder",
+    "player": "Wiaan Mulder",
     "official": null,
     "data_since": "2023",
     "matches": 39,
@@ -439,7 +439,7 @@
     }
    },
    {
-    "player": "DJ Worrall",
+    "player": "Daniel Worrall",
     "official": null,
     "data_since": "2024",
     "matches": 14,
@@ -475,7 +475,7 @@
     }
    },
    {
-    "player": "P Subrayen",
+    "player": "Prenelan Subrayen",
     "official": null,
     "data_since": "2023",
     "matches": 15,
@@ -511,7 +511,7 @@
     }
    },
    {
-    "player": "JM Vince",
+    "player": "James Vince",
     "official": null,
     "data_since": "2026",
     "matches": 7,
@@ -619,7 +619,7 @@
     }
    },
    {
-    "player": "R Moonsamy",
+    "player": "Rivaldo Moonsamy",
     "official": null,
     "data_since": "2026",
     "matches": 3,
@@ -675,7 +675,7 @@
     }
    },
    {
-    "player": "E Bosch",
+    "player": "Eathan Bosch",
     "official": null,
     "data_since": "2023",
     "matches": 34,
@@ -765,7 +765,7 @@
     }
    },
    {
-    "player": "SR Harmer",
+    "player": "Simon Harmer",
     "official": null,
     "data_since": "2023",
     "matches": 25,
@@ -801,7 +801,7 @@
     }
    },
    {
-    "player": "KS Williamson",
+    "player": "Kane Williamson",
     "official": null,
     "data_since": "2025",
     "matches": 13,
@@ -819,7 +819,7 @@
     }
    },
    {
-    "player": "DG Bedingham",
+    "player": "David Bedingham",
     "official": null,
     "data_since": "2025",
     "matches": 14,
@@ -837,7 +837,7 @@
     }
    },
    {
-    "player": "KT Maphaka",
+    "player": "Kwena Maphaka",
     "official": null,
     "data_since": "2025",
     "matches": 15,
@@ -855,7 +855,7 @@
     }
    },
    {
-    "player": "D Wiese",
+    "player": "David Wiese",
     "official": null,
     "data_since": "2024",
     "matches": 12,
@@ -903,7 +903,7 @@
    {
     "id": "f8a0cd31ffb9",
     "kind": "six drought",
-    "text": "DJ Worrall has bowled 67 balls in a row without conceding a six in the SA20 (data since 2023).",
+    "text": "Daniel Worrall has bowled 67 balls in a row without conceding a six in the SA20 (data since 2023).",
     "sample": "324 balls bowled",
     "score": 1.72,
     "scope": "in Cricsheet data",
@@ -955,5 +955,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

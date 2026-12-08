@@ -377,7 +377,7 @@
  },
  "matchups": [
   {
-   "batter": "JM Vince",
+   "batter": "James Vince",
    "bowler": "Haider Ali",
    "team": "Gulf Giants",
    "balls": 45,
@@ -386,7 +386,7 @@
    "sr": 88.89
   },
   {
-   "batter": "JM Vince",
+   "batter": "James Vince",
    "bowler": "Waqar Salamkheil",
    "team": "Gulf Giants",
    "balls": 42,
@@ -395,7 +395,7 @@
    "sr": 130.95
   },
   {
-   "batter": "JM Vince",
+   "batter": "James Vince",
    "bowler": "David Willey",
    "team": "Gulf Giants",
    "balls": 40,
@@ -407,7 +407,7 @@
  "players": {
   "Gulf Giants": [
    {
-    "player": "JM Vince",
+    "player": "James Vince",
     "official": null,
     "data_since": "2023",
     "matches": 42,
@@ -479,7 +479,7 @@
     }
    },
    {
-    "player": "MR Adair",
+    "player": "Mark Adair",
     "official": null,
     "data_since": "2025",
     "matches": 17,
@@ -913,7 +913,7 @@
     }
    },
    {
-    "player": "JDS Neesham",
+    "player": "James Neesham",
     "official": null,
     "data_since": "2025",
     "matches": 5,
@@ -1009,7 +1009,7 @@
    {
     "id": "b99937bc3604",
     "kind": "fixture record",
-    "text": "The highest individual score in Gulf Giants v Dubai Capitals matches in the ILT20 (data since 2023) is 83 off 56 by JM Vince (2023).",
+    "text": "The highest individual score in Gulf Giants v Dubai Capitals matches in the ILT20 (data since 2023) is 83 off 56 by James Vince (2023).",
     "sample": "9 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
@@ -1032,5 +1032,5 @@
  "held": false,
  "badge": "auto-checked",
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

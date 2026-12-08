@@ -373,7 +373,7 @@
  },
  "matchups": [
   {
-   "batter": "RR Hendricks",
+   "batter": "Reeza Hendricks",
    "bowler": "Keshav Maharaj",
    "team": "Joburg Super Kings",
    "balls": 52,
@@ -382,7 +382,7 @@
    "sr": 84.62
   },
   {
-   "batter": "HE van der Dussen",
+   "batter": "Rassie van der Dussen",
    "bowler": "Lungi Ngidi",
    "team": "MI Cape Town",
    "balls": 39,
@@ -391,7 +391,7 @@
    "sr": 138.46
   },
   {
-   "batter": "RR Hendricks",
+   "batter": "Reeza Hendricks",
    "bowler": "Lungi Ngidi",
    "team": "Joburg Super Kings",
    "balls": 37,
@@ -400,7 +400,7 @@
    "sr": 156.76
   },
   {
-   "batter": "HE van der Dussen",
+   "batter": "Rassie van der Dussen",
    "bowler": "Keshav Maharaj",
    "team": "MI Cape Town",
    "balls": 33,
@@ -502,7 +502,7 @@
     }
    },
    {
-    "player": "B Parsons",
+    "player": "Bryce Parsons",
     "official": null,
     "data_since": "2025",
     "matches": 10,
@@ -520,7 +520,7 @@
     }
    },
    {
-    "player": "C Esterhuizen",
+    "player": "Connor Esterhuizen",
     "official": null,
     "data_since": "2024",
     "matches": 20,
@@ -630,7 +630,7 @@
     }
    },
    {
-    "player": "GF Linde",
+    "player": "George Linde",
     "official": null,
     "data_since": "2023",
     "matches": 38,
@@ -648,7 +648,7 @@
     }
    },
    {
-    "player": "HE van der Dussen",
+    "player": "Rassie van der Dussen",
     "official": null,
     "data_since": "2023",
     "matches": 40,
@@ -684,7 +684,7 @@
     }
    },
    {
-    "player": "RR Hendricks",
+    "player": "Reeza Hendricks",
     "official": null,
     "data_since": "2023",
     "matches": 34,
@@ -774,7 +774,7 @@
     }
    },
    {
-    "player": "JF Smith",
+    "player": "Jason Smith",
     "official": null,
     "data_since": "2025",
     "matches": 11,
@@ -792,7 +792,7 @@
     }
    },
    {
-    "player": "DL Piedt",
+    "player": "Dane Piedt",
     "official": null,
     "data_since": "2025",
     "matches": 4,
@@ -834,7 +834,7 @@
    {
     "id": "c3f06bdeed26",
     "kind": "player at venue",
-    "text": "RR Hendricks averages 84.00 at SuperSport Park, Centurion (5 innings), against 31.14 in all matches in the data since 2023 (34 innings).",
+    "text": "Reeza Hendricks averages 84.00 at SuperSport Park, Centurion (5 innings), against 31.14 in all matches in the data since 2023 (34 innings).",
     "sample": "5 innings here",
     "score": 2.2,
     "scope": "in Cricsheet data",
@@ -870,7 +870,7 @@
    {
     "id": "0a2b93cc679e",
     "kind": "fixture record",
-    "text": "The highest individual score in Pretoria Capitals v MI Cape Town matches in the SA20 (data since 2023) is 116 off 52 by K Verreynne (2024).",
+    "text": "The highest individual score in Pretoria Capitals v MI Cape Town matches in the SA20 (data since 2023) is 116 off 52 by Kyle Verreynne (2024).",
     "sample": "8 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
@@ -886,5 +886,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }

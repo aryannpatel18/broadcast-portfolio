@@ -374,7 +374,7 @@
  },
  "matchups": [
   {
-   "batter": "HE van der Dussen",
+   "batter": "Rassie van der Dussen",
    "bowler": "Marco Jansen",
    "team": "MI Cape Town",
    "balls": 43,
@@ -383,8 +383,8 @@
    "sr": 113.95
   },
   {
-   "batter": "MP Breetzke",
-   "bowler": "GF Linde",
+   "batter": "Matthew Breetzke",
+   "bowler": "George Linde",
    "team": "Durban's Super Giants",
    "balls": 39,
    "runs": 29,
@@ -392,7 +392,7 @@
    "sr": 74.36
   },
   {
-   "batter": "RR Hendricks",
+   "batter": "Reeza Hendricks",
    "bowler": "Anrich Nortje",
    "team": "Joburg Super Kings",
    "balls": 37,
@@ -401,7 +401,7 @@
    "sr": 124.32
   },
   {
-   "batter": "MP Breetzke",
+   "batter": "Matthew Breetzke",
    "bowler": "Kagiso Rabada",
    "team": "Durban's Super Giants",
    "balls": 36,
@@ -410,8 +410,8 @@
    "sr": 75.0
   },
   {
-   "batter": "RR Hendricks",
-   "bowler": "S Muthusamy",
+   "batter": "Reeza Hendricks",
+   "bowler": "Senuran Muthusamy",
    "team": "MI Cape Town",
    "balls": 33,
    "runs": 46,
@@ -485,7 +485,7 @@
     }
    },
    {
-    "player": "MP Breetzke",
+    "player": "Matthew Breetzke",
     "official": null,
     "data_since": "2023",
     "matches": 34,
@@ -503,7 +503,7 @@
     }
    },
    {
-    "player": "J Hermann",
+    "player": "Jordan Hermann",
     "official": null,
     "data_since": "2023",
     "matches": 39,
@@ -539,7 +539,7 @@
     }
    },
    {
-    "player": "S Muthusamy",
+    "player": "Senuran Muthusamy",
     "official": null,
     "data_since": "2023",
     "matches": 31,
@@ -575,7 +575,7 @@
     }
    },
    {
-    "player": "L Sipamla",
+    "player": "Lutho Sipamla",
     "official": null,
     "data_since": "2025",
     "matches": 12,
@@ -649,7 +649,7 @@
     }
    },
    {
-    "player": "GF Linde",
+    "player": "George Linde",
     "official": null,
     "data_since": "2023",
     "matches": 38,
@@ -667,7 +667,7 @@
     }
    },
    {
-    "player": "HE van der Dussen",
+    "player": "Rassie van der Dussen",
     "official": null,
     "data_since": "2023",
     "matches": 40,
@@ -703,7 +703,7 @@
     }
    },
    {
-    "player": "RR Hendricks",
+    "player": "Reeza Hendricks",
     "official": null,
     "data_since": "2023",
     "matches": 34,
@@ -793,7 +793,7 @@
     }
    },
    {
-    "player": "JF Smith",
+    "player": "Jason Smith",
     "official": null,
     "data_since": "2025",
     "matches": 11,
@@ -811,7 +811,7 @@
     }
    },
    {
-    "player": "DL Piedt",
+    "player": "Dane Piedt",
     "official": null,
     "data_since": "2025",
     "matches": 4,
@@ -841,7 +841,7 @@
    {
     "id": "57e327ff35a3",
     "kind": "player at venue",
-    "text": "GF Linde averages 76.50 at St George's Park, Gqeberha (5 innings), against 20.57 in all matches in the data since 2023 (28 innings).",
+    "text": "George Linde averages 76.50 at St George's Park, Gqeberha (5 innings), against 20.57 in all matches in the data since 2023 (28 innings).",
     "sample": "5 innings here",
     "score": 2.5,
     "scope": "in Cricsheet data",
@@ -901,7 +901,7 @@
    {
     "id": "8e53426e5833",
     "kind": "fixture record",
-    "text": "The highest individual score in Sunrisers Eastern Cape v MI Cape Town matches in the SA20 (data since 2023) is 106 off 62 by J Hermann (2024).",
+    "text": "The highest individual score in Sunrisers Eastern Cape v MI Cape Town matches in the SA20 (data since 2023) is 106 off 62 by Jordan Hermann (2024).",
     "sample": "9 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
@@ -917,5 +917,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "e27ad537de"
+ "_known": "477088220b"
 }
