@@ -157,7 +157,7 @@ export function HubTemplate({ h, slots = {}, hero }) {
         <Hero kicker={`${h.title} · ${h.kicker}`} title={`${h.title}, by the numbers`}
           sub={nxt ? `${h.fixtures.length} confirmed fixture${h.fixtures.length === 1 ? "" : "s"} ahead; the next is ${nxt.team1} v ${nxt.team2}.` : "No confirmed fixture yet: results, players and records below."}
           match1={nxt || { date: h.dataThrough, matchNo: "No fixture", team1: "–", team2: "–", venue: "" }} colours={colours}
-          story={h.headline ? { kicker: h.headline.kicker, big: "", line: h.headline.text, sample: `${h.headline.sample} · ${{ clear: "coverage clear", gap: "may be incomplete", unchecked: "coverage not checked" }[h.headline.coverage]}` }
+          story={h.headline ? { kicker: h.headline.kicker, big: "", line: h.headline.text, sample: `${h.headline.sample}${h.headline.coverage === "gap" ? " · may be incomplete" : ""}` }
             : { kicker: "Latest result", big: "", line: h.results[0] ? `${h.results[0].teams.join(" v ")}: ${h.results[0].result}` : "–", sample: h.results[0] ? fmtDate(h.results[0].date) : "" }}
           links={[{ label: "Teams", to: "#teams" }, { label: "Players", to: "#players" }, { label: "Fixtures", to: "#fixtures" }, { label: "Results", to: "#results" }]} />
       )}

@@ -11,7 +11,6 @@
     "series": "Sri Lanka tour of India",
     "venue": "ACA-VDCA Stadium, Visakhapatnam",
     "venueFull": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium",
-    "badge": "auto-checked",
     "competition": "odi_m",
     "fact": {
      "text": "Dunith Wellalage needs 1 wicket for 50 ODI wickets.",
@@ -33,7 +32,6 @@
     "series": "BBL|16",
     "venue": "Chepauk, Chennai",
     "venueFull": "MA Chidambaram Stadium",
-    "badge": "auto-checked",
     "competition": "bbl",
     "fact": {
      "text": "Perth Scorchers have won their last 5 matches in the BBL (data since 2011).",
@@ -55,7 +53,6 @@
     "series": "TATA WPL 2027",
     "venue": "Kotambi Stadium, Vadodara",
     "venueFull": "Kotambi Stadium, Vadodara",
-    "badge": "auto-checked",
     "competition": "wpl",
     "fact": {
      "text": "Shabnim Ismail has bowled 219 balls in a row without conceding a six in the WPL (data since 2023).",
@@ -77,7 +74,6 @@
     "series": "New Zealand tour of Australia",
     "venue": "Perth Stadium",
     "venueFull": "Perth Stadium",
-    "badge": "auto-checked",
     "competition": "test_m",
     "fact": {
      "text": "New Zealand have not beaten Australia in Tests (data since 2001) since December 2011: 10 matches without a win.",
@@ -159,7 +155,6 @@
   "match": "1st Test",
   "date": "2027-01-21",
   "venue": "VCA Stadium, Nagpur",
-  "badge": "auto-checked",
   "pdf": "/downloads/2027-01-21-india-v-australia-1st-test.pdf",
   "dataThrough": "2026-12-07"
  },

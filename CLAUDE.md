@@ -166,6 +166,9 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   balls; leagues = all T20, one gender, no Hundred; gap guard hides form cards / matchups (listed under "Held back");
   "limited availability" (in Australia's latest Test squad, matched by player id) never in a team lead or the star matchup.
   12-column grids use gap-x-3 on mobile (11 x 32px is wider than a phone).
+- **Studio Sheet redesign (8 Dec 2026, Aryan approved a 6-pass plan).** Pass 1 done: no "checked automatically" / "verified by
+  hand" labels anywhere (pack `badge` field removed from make_packs + export_prematch); `Dot` renders ONLY the amber "Check before
+  air" flag (ok/no render nothing); no "How to read" legend. The 24-hour pitch appears on Contact and in About's call-to-action only.
 - **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
   Graphics package, Storylines, WPL, About/Contact.
 

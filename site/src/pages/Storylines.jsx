@@ -13,7 +13,7 @@ import Stage from "../components/Stage.jsx";
 import { CaptainsCall, DidYouKnow, Matchup, Milestones, PhaseGapCard, PowerSurgeCard, SwingerCard, TeamCard, TurningPoint } from "../components/graphics.jsx";
 import { fmtDate } from "../lib/format.js";
 import { plainFact } from "../lib/facts.js";
-import { Caveat, Dot, Legend } from "../components/Dot.jsx";
+import { Caveat, Dot } from "../components/Dot.jsx";
 
 const AUD = data.audiences;
 const COV = { clear: ["cov-clear", "clear"], "may be incomplete": ["cov-gap", "may be incomplete"], "not checked": ["cov-unchecked", "not checked"],
@@ -46,13 +46,13 @@ function Graphic({ s, lines }) {
 
 function Card({ s, lines }) {
   const tv = s.verify && !s.verify.verified;
-  const cov = tv ? COV["unchecked, to verify"] : s.verify?.verified ? ["cov-clear", "verified by Aryan"] : COV[s.coverage];
+  const cov = tv ? COV["unchecked, to verify"] : COV[s.coverage];
   const fname = `storyline-${s.rank}-${s.key.replace(/_/g, "-")}`;
   return (
     <article className="grid grid-cols-12 gap-x-4 md:gap-x-6 gap-y-5 pt-6 mt-12 border-t-4 border-double border-rule" id={s.key}>
       <div className="col-span-12 lg:col-span-5">
         <div className="display text-sm text-live">
-          #{s.rank} · {AUD[s.audience]}{s.new ? " · new" : ""} <Dot k={tv ? "warn" : s.verify?.verified ? "ok" : cov[0] === "cov-clear" ? "ok" : cov[0] === "cov-gap" ? "warn" : "no"} why={cov[1]} />
+          #{s.rank} · {AUD[s.audience]}{s.new ? " · new" : ""} <Dot k={tv || cov[0] === "cov-gap" ? "warn" : "ok"} why={cov[1]} />
         </div>
         <h2 className="head text-2xl md:text-3xl mt-2">{s.headline}</h2>
         <div className="data-panel cut p-4 mt-4">
@@ -88,16 +88,14 @@ export default function Storylines() {
   useEffect(() => { import("../data/turning_lines.json").then((m) => setLines(m.default)); }, []);
   const list = data.stories.filter((s) => !sel || s.audience === sel);
   const n = (a) => data.stories.filter((s) => s.audience === a).length;
-  const tv = data.stories.filter((s) => s.verify && !s.verify.verified).length;
   const set = (a) => setQ(a ? { for: a } : {}, { replace: true });
 
   return (
     <div className="mx-auto max-w-[1200px] px-4 pt-10 pb-16">
       <div className="display text-sm text-live">Stat Storylines</div>
       <h1 className="head text-[2.6rem] md:text-[4rem] mt-2 anim-rise">{data.stories.length} stories ready for air</h1>
-      <p className="mt-4 text-lg max-w-[65ch]">Each with a headline, a line to read on air, its numbers and an exportable graphic.</p>
-      <Legend className="mt-3" />
-      <Caveat className="mt-2">Ranked by surprise, relevance to the BBL, the WPL and India's home season, and strength of evidence. Data through {fmtDate(data.dataThrough)}.{tv ? ` ${tv} stories show an amber dot until every dismissal is checked on the scorecard.` : ""}</Caveat>
+      <p className="mt-4 text-lg max-w-[65ch]">Each story has a headline, a line to read on air, the numbers behind it and a graphic you can export.</p>
+      <Caveat className="mt-2">Ranked by surprise, relevance to the BBL, the WPL and India's home season, and strength of evidence. Data through {fmtDate(data.dataThrough)}.</Caveat>
       <div className="flex flex-wrap gap-2 mt-6" role="group" aria-label="Filter by audience">
         <button onClick={() => set(null)} aria-pressed={!sel}
           className={`display text-xs px-3 py-2 border ${!sel ? "bg-panel text-panel-ink border-acc" : "border-rule"}`}>All ({data.stories.length})</button>

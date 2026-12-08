@@ -10,7 +10,7 @@ export default function Contact() {
   return (
     <section className="mx-auto max-w-[1200px] px-4 pt-10 pb-20">
       <div className="display text-sm text-live">Contact</div>
-      <h1 className="head text-[2.4rem] md:text-[4rem] leading-[1.05] mt-2 anim-rise">Send me a fixture</h1>
+      <h1 className="head text-[2.4rem] md:text-[4rem] leading-[1.05] mt-2 anim-rise">Ask for a notes pack</h1>
       <p className="mt-4 text-lg max-w-2xl">{PITCH}</p>
       <div className="data-panel cut p-5 sm:p-6 mt-8 max-w-[640px]">
         <div className="display text-[12px]" style={{ color: "var(--acc)" }}>Email</div>
@@ -21,7 +21,7 @@ export default function Contact() {
           <span role="status" aria-live="polite" className="sr-only">{copied ? "Email address copied" : ""}</span>
         </div>
       </div>
-      <p className="mt-6 text-[14px] text-steel max-w-2xl">Include the fixture (teams, date, format) and what it's for.</p>
+      <p className="mt-6 text-[14px] text-steel max-w-2xl">Give the teams, date and format, and say where the notes will be used.</p>
     </section>
   );
 }

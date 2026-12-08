@@ -223,7 +223,6 @@ export default function Wpl() {
           rows={data.season.rows.map((r) => [<span className="display text-xs">{r.item}</span>, r.value,
             <span className={r.status.startsWith("official") ? "" : "text-steel"}>{r.status}</span>,
             r.url ? <a className="underline" href={r.url} target="_blank" rel="noreferrer">wplt20.com</a> : "–"])} />
-        <Caveat className="mt-1">Notes packs publish automatically once every automated check passes ("Checked automatically"); hand-checked packs say "Verified by hand".</Caveat>
       </More>
 <Stats /></>,
         method: (

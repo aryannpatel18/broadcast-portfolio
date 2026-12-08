@@ -1,14 +1,20 @@
-// Coverage dot, (i) details toggle, a fact line that uses both, inline (i) notes and the per-page "How to read" legend.
+// "Check before air" flag, (i) details toggle, a fact line that uses both, and inline (i) notes.
 // docs/declutter-brief.md sections 2-3. Details print open.
 import { useId, useState } from "react";
 import { DOT, dotOf, noUrl, splitFact } from "../lib/facts.js";
 
+// Only facts that need a look before air get a mark (Aryan, 8 Dec 2026): a small amber flag with a tooltip.
+// "ok" and "no" render nothing.
 export function Dot({ k, why }) {
-  const d = DOT[k];
+  if (k !== "warn") return null;
+  const d = DOT.warn;
   const tip = why ? `${d.label}: ${why}` : d.label;
   return (
     <span className="dot-wrap relative inline-flex align-middle ml-1.5" tabIndex={0} aria-label={tip}>
-      <span aria-hidden="true" className="inline-block w-2 h-2 rounded-full" style={{ background: d.color }} />
+      <svg aria-hidden="true" width="11" height="10" viewBox="0 0 11 10" style={{ color: d.color }}>
+        <path d="M5.5 0.6 10.6 9.4H0.4Z" fill="currentColor" />
+        <path d="M5.5 3.6v2.8M5.5 7.4v0.6" stroke="var(--studio)" strokeWidth="1.2" strokeLinecap="round" />
+      </svg>
       <span role="tooltip" className="dot-tip">{tip}</span>
     </span>
   );
@@ -63,22 +69,12 @@ export function Fact({ f, className = "", textClass = "", extra = null }) {
   const tv = f.to_verify ?? f.toVerify;
   const k = dotOf(f.coverage, tv);
   const why = noUrl(f.coverage_note ?? f.note);
-  const bits = [scope && `Period: ${scope}`, f.sample && `Sample: ${noUrl(f.sample)}`, `${DOT[k].label}${why ? `: ${why}` : ""}`, tv && "To verify before air", extra].filter(Boolean);
+  const bits = [scope && `Period: ${scope}`, f.sample && `Sample: ${noUrl(f.sample)}`, k === "warn" && `${DOT.warn.label}${why ? `: ${why}` : ""}`, extra].filter(Boolean);
   return (
     <div className={className}>
       <p className={textClass}><FactText text={f.text} /><Dot k={k} why={why} /><InfoButton open={info.open} onClick={info.toggle} controls={info.id} /></p>
       <InfoPanel info={info}>{bits.join(" · ")}.</InfoPanel>
     </div>
-  );
-}
-
-export function Legend({ className = "" }) {
-  return (
-    <p className={`text-[13px] text-steel flex flex-wrap items-center gap-x-4 gap-y-1 ${className}`}>
-      <span className="display text-[11px]">How to read</span>
-      {Object.entries(DOT).map(([k, d]) => <span key={k} className="inline-flex items-center gap-1.5"><span aria-hidden="true" className="w-2 h-2 rounded-full inline-block" style={{ background: d.color }} />{d.label}</span>)}
-      <span className="inline-flex items-center gap-1.5"><span aria-hidden="true" className="inline-grid place-items-center w-[16px] h-[16px] rounded-full border border-current text-[10px] font-serif italic">i</span>period, sample and method</span>
-    </p>
   );
 }
 

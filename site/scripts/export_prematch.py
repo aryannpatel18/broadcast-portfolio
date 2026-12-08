@@ -56,7 +56,7 @@ for key, label, test in GROUPS:
     p = load(hit["slug"])
     fx = p["fixture"]
     nxt.append({"key": key, "label": label, "pack": {"slug": hit["slug"], "date": fx["date"], "teams": f"{fx['team1']} v {fx['team2']}",
-                "match": fx["match_no"], "series": fx["series"], "venue": fx["venue"], "venueFull": fx.get("venue_full") or fx["venue"], "badge": p["badge"], "competition": fx["competition"], "fact": best_fact(p)}})
+                "match": fx["match_no"], "series": fx["series"], "venue": fx["venue"], "venueFull": fx.get("venue_full") or fx["venue"], "competition": fx["competition"], "fact": best_fact(p)}})
 
 # Anatomy of the sample pack
 p = load(SAMPLE)
@@ -96,7 +96,7 @@ anatomy = [
      "example": air["text"], "fact": fact_out(air)},
 ]
 sample = {"slug": SAMPLE, "teams": f"{t1} v {t2}", "series": fx["series"], "match": fx["match_no"], "date": fx["date"], "venue": fx["venue"],
-          "badge": p["badge"], "pdf": f"/downloads/{SAMPLE}.pdf", "dataThrough": p["dataThrough"]}
+          "pdf": f"/downloads/{SAMPLE}.pdf", "dataThrough": p["dataThrough"]}
 
 # Archived sample: NZ v India 5th T20I
 n = json.loads((ROOT / "analysis" / "pre_match" / "outputs" / "notes.json").read_text(encoding="utf-8"))

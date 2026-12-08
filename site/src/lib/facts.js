@@ -2,8 +2,8 @@
 // and short headlines. The pack JSON is unchanged; this only decides how a fact is shown on screen. Every number
 // shown is taken from the generated fact text itself (pattern-matched), never typed.
 
-// green "Checked" = coverage clear and not marked to verify; amber "Check before air" = may be incomplete, or clear
-// but to verify; grey "Not checked" = coverage not checked.
+// "warn" = may be incomplete, or clear but to verify: the only state shown on screen ("Check before air" flag).
+// "ok" (clear) and "no" (coverage not audited) show nothing (Aryan, 8 Dec 2026).
 export const DOT = {
   ok: { label: "Checked", color: "var(--dot-ok)" },
   warn: { label: "Check before air", color: "var(--dot-warn)" },

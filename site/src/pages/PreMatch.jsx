@@ -6,7 +6,7 @@ import d from "../data/prematch.json";
 import meta from "../data/meta.json";
 import { fixtureState, fmtDate } from "../lib/format.js";
 import DataGap from "../components/DataGap.jsx";
-import { Fact, InfoButton, InfoPanel, Legend, Note, useInfo } from "../components/Dot.jsx";
+import { Fact, InfoButton, InfoPanel, Note, useInfo } from "../components/Dot.jsx";
 
 function H2({ id, kicker, title, children }) {
   return (
@@ -39,8 +39,7 @@ export default function PreMatch() {
     <article className="mx-auto max-w-[1200px] px-4 pt-8 pb-16">
       <div className="display text-sm text-live">Pre-match notes</div>
       <h1 className="head text-[2.3rem] md:text-[3.8rem] leading-[1.05] mt-2 anim-rise max-w-[980px]">A commentator's pack for every fixture</h1>
-      <p className="mt-4 text-lg max-w-[65ch]">Head to head, venue, form, matchups, milestones and the rare facts worth saying on air, rebuilt on every refresh. <Link to="/matches/upcoming" className="underline whitespace-nowrap">All packs</Link></p>
-      <Legend className="mt-5" />
+      <p className="mt-4 text-lg max-w-[65ch]">Milestones, matchups and records for the commentary box, rebuilt each time the data refreshes. <Link to="/matches/upcoming" className="underline whitespace-nowrap">All packs</Link></p>
 
       <H2 id="next" kicker="Next up" title="The next pack for each audience" />
       <ul className="grid grid-cols-12 gap-x-3 md:gap-x-8 gap-y-10 mt-6">
@@ -93,8 +92,8 @@ export default function PreMatch() {
         <h2 className="display text-[13px] text-steel">Method</h2>
         <ul className="text-[14px] text-steel mt-2 space-y-1.5 list-disc pl-5">
           <li>Each pack is built from Cricsheet ball-by-ball data through {fmtDate(meta.dataThrough)} and rebuilt on every refresh.</li>
-          <li>A pack is published once its fixture is official and every automated check passes ("Checked automatically"). "Verified by hand" means every line was ticked against ESPNcricinfo.</li>
-          <li>Each fact's dot comes from the coverage audit: green when the matches behind it are all accounted for, amber when matches may be missing or the line still needs a check before air, grey when the coverage hasn't been audited.</li>
+          <li>A pack is published once its fixture is official.</li>
+          <li>A fact flagged "Check before air" rests on matches that may be missing from the data, or still needs a look at the scorecard.</li>
           <li>The PDF is printed from the pack page at every site build (data through {fmtDate(s.dataThrough)}).</li>
         </ul>
       </section>

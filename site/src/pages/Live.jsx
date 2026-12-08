@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 import Cov from "../components/Cov.jsx";
 import live from "../data/live.json";
 import { fmtDate } from "../lib/format.js";
-import { Caveat, Legend } from "../components/Dot.jsx";
+import { Caveat } from "../components/Dot.jsx";
 
 const { meta, overs } = live;
 const W = 640, H = 330, PAD = { l: 48, r: 12, t: 30, b: 50 };
@@ -104,7 +104,6 @@ export default function Live() {
       <p className="display text-live text-sm">Live notes · {meta.event} · {meta.match_no}th T20I · {fmtDate(meta.date)}</p>
       <h1 className="head text-[2.6rem] md:text-[4rem] mt-1">{t1} v {t2}, over by over</h1>
       <p className="mt-3 max-w-[65ch] text-lg">The note a stats producer would feed commentary at each over.</p>
-      <Legend className="mt-3" />
       <Caveat className="mt-2">{meta.venue}. Every number uses only matches before this one and the balls bowled so far: nothing from later. History used: {meta.history_matches_used.toLocaleString("en-IN")} T20Is to {fmtDate(meta.history_through)}. Data through {fmtDate(meta.data_through)}.</Caveat>
 
       {/* Scrubber */}

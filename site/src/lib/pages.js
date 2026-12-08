@@ -28,7 +28,7 @@ export const PAGES = [
   { path: "/search", title: "Search", nav: false, blurb: "Players, teams, matches and competitions." },
   { path: "/analysis", title: "All analysis", group: "analysis", nav: false, blurb: "Models and stories built from ball-by-ball data." },
   { path: "/analysis/swingers", title: "Match Swingers", group: "analysis", parent: "/analysis", blurb: "How many wins each batter and bowler swung, against players in the same role." },
-  { path: "/analysis/turning-points", title: "Turning Points", group: "analysis", parent: "/analysis", blurb: "The moment with time left that changed where each match was heading, and stayed changed." },
+  { path: "/analysis/turning-points", title: "Turning Points", group: "analysis", parent: "/analysis", blurb: "The moment in each match that moved the win chance most, and held." },
   { path: "/analysis/captains-call", title: "Captain's Call", group: "analysis", parent: "/analysis", blurb: "Before every over, the bowler the data favoured v the captain's choice." },
   { path: "/analysis/storylines", title: "Stat Storylines", group: "analysis", parent: "/analysis", blurb: "On-air stories for the BBL, the WPL and India's home season, each with a graphic." },
   { path: "/graphics", title: "Graphics package", group: "graphics", blurb: "On-air templates filled with real data, each in a 16:9 frame." },

@@ -9,7 +9,7 @@ import Stage from "../components/Stage.jsx";
 import DataGap from "../components/DataGap.jsx";
 import { useCountdown } from "../components/hub.jsx";
 import { TEMPLATES } from "../components/graphics.jsx";
-import { CovDot, Fact, InfoButton, InfoPanel, Legend, useInfo } from "../components/Dot.jsx";
+import { CovDot, Fact, InfoButton, InfoPanel, useInfo } from "../components/Dot.jsx";
 
 function Bar({ label, v, max, n, color = "var(--acc)" }) {
   return (
@@ -60,7 +60,6 @@ function Hero({ s }) {
         </div>
       </div>
       {s.kind === "national" ? <DataGap teams={[n.team1, n.team2]} comp={n.competition} className="mt-6" /> : null}
-      <Legend className="mt-4" />
     </section>
   );
 }
@@ -114,7 +113,7 @@ export default function Home() {
         <div className="rule2 mb-4" />
         <div className="display text-sm text-live">Live notes sample · {sample.label} · {fmtDate(sample.date)}</div>
         <h2 className="head text-3xl md:text-5xl mt-2">{sample.result}</h2>
-        <p className="mt-4 text-lg leading-relaxed max-w-[65ch]">The match replayed over by over: one on-air line per over, the worm against par and the chase look-up.</p>
+        <p className="mt-4 text-lg leading-relaxed max-w-[65ch]">One on-air line for every over of the sample match, with the worm against par and the chase look-up.</p>
         <div className="grid grid-cols-2 gap-6 mt-6 border-t border-rule pt-4">
           <div>
             <div className="num text-[4rem] md:text-[5.5rem] leading-none text-live">{ts.runs}</div>

@@ -5,7 +5,7 @@ import { useParams, Link } from "react-router-dom";
 import TurningNote from "../components/TurningNote.jsx";
 import { useCrumb } from "../components/Crumbs.jsx";
 import { fmtDate, fmtRange } from "../lib/format.js";
-import { Fact, InfoButton, InfoPanel, Legend, Note, useInfo } from "../components/Dot.jsx";
+import { Fact, InfoButton, InfoPanel, Note, useInfo } from "../components/Dot.jsx";
 import { noUrl } from "../lib/facts.js";
 
 const loaders = import.meta.glob(["../data/packs/*.json", "!../data/packs/index.json"]);
@@ -49,7 +49,6 @@ function DidYouKnow({ facts }) {
     <section id="facts" className="mt-12 dyk scroll-mt-20" aria-label="Did you know">
       <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
         <span className="bg-live text-white display text-lg px-3 py-1.5">Did you know</span>
-        <Legend className="pb-1" />
       </div>
       <ol className="data-panel cut divide-y divide-white/10">
         {facts.map((f, i) => (
@@ -153,13 +152,12 @@ function PackBody({ p }) {
         {fx.venue} · <span className="num whitespace-nowrap">{fmtRange(fx.date, fx.end_date)}</span>
         {fx.venue_full && fx.venue_full !== fx.venue ? <Note label="Full ground name">{fx.venue_full}, {fx.city}.</Note> : null}
       </p>
-      <p className="text-[16px] mt-2 max-w-[65ch]">
-        {p.verified ? "Verified by hand against ESPNcricinfo." : "Checked automatically; not yet verified by hand."}
+      <p className="text-[14px] text-steel mt-2 max-w-[65ch]">
+        Data through <span className="whitespace-nowrap">{fmtDate(p.dataThrough)}</span>
         <InfoButton open={head.open} onClick={head.toggle} controls={head.id} label="About this pack" />
       </p>
       <InfoPanel info={head}>
-        Notes from data through {fmtDate(p.dataThrough)}. Squads: {t1} {p.squads[t1].source}; {t2} {p.squads[t2].source}.
-        {p.verified ? "" : " Every automated check passed (official fixture, sourced ground, coverage on every fact, milestones from official totals)."}
+        Squads: {t1} {p.squads[t1].source}; {t2} {p.squads[t2].source}.
       </InfoPanel>
 
       <DataGap teams={[t1, t2]} comp={fx.competition} className="mt-5" />

@@ -6,7 +6,7 @@ import sets from "../data/series.json";
 import Stage from "../components/Stage.jsx";
 import DataGap, { LeagueGap } from "../components/DataGap.jsx";
 import { TEMPLATES } from "../components/graphics.jsx";
-import { Caveat, CovDot, Legend, Note } from "../components/Dot.jsx";
+import { Caveat, CovDot, Note } from "../components/Dot.jsx";
 import { fmtDate, fmtRange } from "../lib/format.js";
 
 const setOf = (l) => [...l.matchups, ...l.forms, l.opener, l.milestones].filter(Boolean);
@@ -84,7 +84,6 @@ export default function Graphics() {
       <div className="display text-sm text-live">Graphics</div>
       <h1 className="head text-[2.4rem] md:text-[3.8rem] leading-[1.05] mt-2 anim-rise">Graphics for the next big series</h1>
       <p className="mt-3 text-lg max-w-[65ch]">Star matchups, form and milestones for every upcoming series; each exports as a 1920×1080 PNG.</p>
-      <Legend className="mt-4" />
       {sets.series.length ? (
         <>
           <div className="flex gap-2 mt-6 overflow-x-auto -mx-4 px-4 pb-1 [scrollbar-width:none]" role="tablist" aria-label="Series">

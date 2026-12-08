@@ -91,7 +91,7 @@ function BasicMatch({ m }) {
         {[["Leading batter, each innings", m.batters], ["Leading bowler, each innings", m.bowlers]].map(([t, l]) => (
           <div key={t}><h3 className="display text-[12px] text-steel">{t}</h3><ul className="mt-2">{l.map((x, i) => <li key={i} className="border-t border-rule py-1.5 text-[15px]">{x}</li>)}</ul></div>))}
       </div> : null}
-      <Caveat className="mt-6">The source prints the leading batter and bowler of each innings only. Read on {fmtDate(m.retrieved)}; the result was checked against the innings totals{/_[mw]$/.test(m.comp) && m.comp !== "hundred_m" ? " and, for internationals, a second page" : ""}.</Caveat>
+      <p className="mt-6 text-[12px] text-steel max-w-[65ch]">Method: the source lists only the leading batter and bowler of each innings. Read on {fmtDate(m.retrieved)}; the result matches the innings totals{/_[mw]$/.test(m.comp) && m.comp !== "hundred_m" ? " and, for internationals, a second page" : ""}.</p>
     </article>
   );
 }

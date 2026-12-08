@@ -45,7 +45,7 @@ export default function Upcoming() {
     <section className="mx-auto max-w-[1200px] px-4 pt-8 pb-16">
       <div className="display text-sm text-live">Upcoming</div>
       <h1 className="head text-[2.6rem] md:text-[4rem] mt-2 anim-rise">{tab ? tab[1] : "Notes packs for every fixture"}</h1>
-      <p className="mt-3 text-lg max-w-[65ch]">Head to head, form, venue, matchups and the facts worth saying on air, for every confirmed fixture.</p>
+      <p className="mt-3 text-lg max-w-[65ch]">Every confirmed fixture gets a notes pack covering head to head, form, venue and matchups, plus the facts worth saying on air.</p>
 
       <div className="flex gap-2 mt-6 overflow-x-auto -mx-4 px-4 pb-1 [scrollbar-width:none]" role="tablist" aria-label="Tournaments">
         {[[null, "All"], ...tabs.map(([k, l]) => [k, l])].map(([k, l]) => {
@@ -54,9 +54,8 @@ export default function Upcoming() {
             className={`display text-xs px-3 py-2 border whitespace-nowrap ${on ? "bg-panel text-panel-ink border-acc" : "border-rule hover:text-live"}`}>{l}</button>;
         })}
       </div>
-      <Caveat className="mt-4" label="How packs are checked">
-        Built from data through {fmtDate(meta.dataThrough)} and rebuilt on every refresh. A pack is published when its fixture is official
-        and every automated check passes ("Checked automatically"); "Verified by hand" means every line was ticked against ESPNcricinfo.
+      <Caveat className="mt-4" label="About these packs">
+        Built from data through {fmtDate(meta.dataThrough)} and rebuilt on every refresh. A pack is published once its fixture is official.
         {provisional ? ` ${provisional} provisional fixtures have packs built and appear once confirmed.` : ""}
         {awaiting ? ` ${awaiting} played ${awaiting === 1 ? "fixture is" : "fixtures are"} awaiting data and move to Results once Cricsheet adds them.` : ""}
       </Caveat>

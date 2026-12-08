@@ -138,7 +138,6 @@ def build(fx):
     pack["checks"] = auto_checks(fx, pack)
     pack["held"] = fx.slug in held()
     pack["published"] = not pack["checks"] and not pack["held"]
-    pack["badge"] = "verified" if pack["verified"] else "auto-checked" if pack["published"] else None
     return pack
 
 
@@ -161,7 +160,7 @@ def main():
         if p["published"]:
             write_verify(p)
         built.append({"slug": fx.slug, "date": fx.date, "series": fx.series, "teams": f"{fx.team1} v {fx.team2}",
-                      "match": fx.match_no, "status": fx.status, "published": p["published"], "badge": p["badge"],
+                      "match": fx.match_no, "status": fx.status, "published": p["published"],
                       "competition": fx.competition, "why": p["checks"] or (["held"] if p["held"] else [])})
         print(f"  {fx.slug}: {len(p['facts']['top'])} facts ({p['facts']['all_count']} passed, {len(p['facts']['dropped'])} dropped)")
     idx = OUT / "index.json"
@@ -184,7 +183,7 @@ def main():
         if x["published"] and x["date"] < date.today().isoformat() and x["date"] >= "2026-11-03" and old_pack.exists():
             if "dataGap" not in json.loads(old_pack.read_text(encoding="utf-8")):
                 old_pack.replace(DRAFTS / old_pack.name)
-                x["published"], x["badge"], x["why"] = False, None, ["built before the data gap guard"]
+                x["published"], x["why"] = False, ["built before the data gap guard"]
         x["state"], x["resultId"] = state(x["competition"], x["date"], end, *x["teams"].split(" v ", 1))
     idx.write_text(json.dumps(sorted(keep.values(), key=lambda x: x["date"], reverse=True), indent=1), encoding="utf-8")
     print(f"packs built: {len(built)}")

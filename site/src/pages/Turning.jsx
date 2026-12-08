@@ -86,7 +86,7 @@ export default function Turning() {
     <div className="mx-auto max-w-[1200px] px-4 pt-10">
       <div className="display text-sm text-live">Turning points</div>
       <h1 className="head text-[2.6rem] md:text-[4rem] mt-2 anim-rise">The moment that turned it</h1>
-      <p className="mt-4 text-lg max-w-[65ch]">For every match, the moment with time left that changed where it was heading, and stayed changed. A last-over finish decides a match; it doesn't turn it, so it gets its own box.</p>
+      <p className="mt-4 text-lg max-w-[65ch]">For every match, the moment with time left that moved the win chance most and held: twelve legal balls later, no more than half of the swing had been given back. Finishes in the chase's last two overs are shown in a separate box.</p>
       <Caveat className="mt-2">{data.count} matches since {data.since} ({data.majorCount} major: IPL, WPL, BBL, WBBL and T20Is between full members; the rest are T20Is involving associates). {data.decidedCount} had no turning point (decided early); {data.finishCount} had a finish worth its own box. Win chance is a look-up of how often sides in the same spot won before.</Caveat>
 
       {/* Lead: biggest of 2026 for the biggest audiences */}
