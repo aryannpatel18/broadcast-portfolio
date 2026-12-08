@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && node scripts/pack_pdf.mjs",
+    "build": "vite build && node scripts/pack_pdf.mjs && node scripts/sitemap.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
     "data": "node scripts/data.mjs",

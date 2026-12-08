@@ -1,3 +1,5 @@
+import { useEffect } from "react";
+import { SITE_URL } from "../lib/contact.js";
 import { Outlet, useLocation } from "react-router-dom";
 import NavV2 from "./NavV2.jsx";
 import Crumbs, { CrumbProvider } from "./Crumbs.jsx";
@@ -25,7 +27,19 @@ function Ticker() {
 }
 
 export default function Layout() {
-  const home = useLocation().pathname === "/";
+  const { pathname } = useLocation();
+  const home = pathname === "/";
+  useEffect(() => {   // canonical + og:url follow the page (no query strings, no trailing slash except the root)
+    const url = SITE_URL + (pathname === "/" ? "/" : pathname.replace(/\/+$/, ""));
+    document.querySelector('link[rel="canonical"]')?.setAttribute("href", url);
+    document.querySelector('meta[property="og:url"]')?.setAttribute("content", url);
+  }, [pathname]);
+  useEffect(() => {   // printing the pack PDF (scripts/pack_pdf.mjs, ?pdf): relative links resolve to the live site, not the build server
+    if (!new URLSearchParams(window.location.search).has("pdf") || document.querySelector("base")) return;
+    const b = document.createElement("base");
+    b.href = SITE_URL + "/";
+    document.head.prepend(b);
+  }, []);
   return (
     <div className="min-h-screen flex flex-col">
       <a href="#main" className="sr-only focus:not-sr-only">Skip to content</a>
