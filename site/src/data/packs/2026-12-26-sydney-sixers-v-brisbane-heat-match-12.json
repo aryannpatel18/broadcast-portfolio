@@ -25,12 +25,12 @@
  "scope": "in the BBL",
  "squads": {
   "Sydney Sixers": {
-   "source": "players from the last 2 matches: 23 Jan 2026, 25 Jan 2026",
-   "n": 11
+   "source": "official BBL|16 squad (cricket.com.au)",
+   "n": 7
   },
   "Brisbane Heat": {
-   "source": "players from the last 2 matches: 14 Jan 2026, 18 Jan 2026",
-   "n": 11
+   "source": "official BBL|16 squad (cricket.com.au)",
+   "n": 14
   }
  },
  "dataGap": {
@@ -439,15 +439,6 @@
    "sr": 142.86
   },
   {
-   "batter": "MC Henriques",
-   "bowler": "Matthew Kuhnemann",
-   "team": "Sydney Sixers",
-   "balls": 55,
-   "runs": 58,
-   "outs": 2,
-   "sr": 105.45
-  },
-  {
    "batter": "Jimmy Peirson",
    "bowler": "Ben Dwarshuis",
    "team": "Brisbane Heat",
@@ -455,15 +446,6 @@
    "runs": 74,
    "outs": 3,
    "sr": 154.17
-  },
-  {
-   "batter": "DP Hughes",
-   "bowler": "MG Neser",
-   "team": "Sydney Sixers",
-   "balls": 45,
-   "runs": 60,
-   "outs": 1,
-   "sr": 133.33
   },
   {
    "batter": "NA McSweeney",
@@ -550,24 +532,6 @@
     }
    },
    {
-    "player": "MC Henriques",
-    "official": null,
-    "data_since": "2011",
-    "matches": 144,
-    "runs": 3322,
-    "balls": 2580,
-    "outs": 118,
-    "sr": 128.76,
-    "wkts": 21,
-    "balls_bowled": 560,
-    "econ": 8.03,
-    "last10": {
-     "inns": 10,
-     "runs": 156,
-     "balls": 135
-    }
-   },
-   {
     "player": "Josh Philippe",
     "official": null,
     "data_since": "2017",
@@ -586,93 +550,39 @@
     }
    },
    {
-    "player": "DP Hughes",
+    "player": "JC Silk",
     "official": null,
-    "data_since": "2012",
-    "matches": 105,
-    "runs": 2493,
-    "balls": 2038,
-    "outs": 91,
-    "sr": 122.33,
+    "data_since": "2013",
+    "matches": 113,
+    "runs": 2429,
+    "balls": 1949,
+    "outs": 79,
+    "sr": 124.63,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 204,
-     "balls": 164
+     "runs": 193,
+     "balls": 163
     }
    },
    {
-    "player": "Jack Edwards",
+    "player": "Chris Jordan",
     "official": null,
-    "data_since": "2018",
-    "matches": 57,
-    "runs": 696,
-    "balls": 579,
-    "outs": 45,
-    "sr": 120.21,
-    "wkts": 38,
-    "balls_bowled": 662,
-    "econ": 7.93,
+    "data_since": "2016",
+    "matches": 64,
+    "runs": 340,
+    "balls": 282,
+    "outs": 28,
+    "sr": 120.57,
+    "wkts": 59,
+    "balls_bowled": 1274,
+    "econ": 8.76,
     "last10": {
      "inns": 10,
-     "runs": 133,
-     "balls": 79
-    }
-   },
-   {
-    "player": "Steve Smith",
-    "official": null,
-    "data_since": "2011",
-    "matches": 38,
-    "runs": 1485,
-    "balls": 979,
-    "outs": 31,
-    "sr": 151.69,
-    "wkts": 6,
-    "balls_bowled": 108,
-    "econ": 8.06,
-    "last10": {
-     "inns": 10,
-     "runs": 533,
-     "balls": 316
-    }
-   },
-   {
-    "player": "Mitchell Starc",
-    "official": null,
-    "data_since": "2011",
-    "matches": 15,
-    "runs": 15,
-    "balls": 17,
-    "outs": 1,
-    "sr": 88.24,
-    "wkts": 30,
-    "balls_bowled": 345,
-    "econ": 7.95,
-    "last10": {
-     "inns": 7,
-     "runs": 15,
-     "balls": 17
-    }
-   },
-   {
-    "player": "Ben Manenti",
-    "official": null,
-    "data_since": "2018",
-    "matches": 40,
-    "runs": 120,
-    "balls": 127,
-    "outs": 13,
-    "sr": 94.49,
-    "wkts": 22,
-    "balls_bowled": 597,
-    "econ": 7.32,
-    "last10": {
-     "inns": 10,
-     "runs": 80,
-     "balls": 77
+     "runs": 56,
+     "balls": 60
     }
    },
    {
@@ -694,21 +604,21 @@
     }
    },
    {
-    "player": "L Shaw",
+    "player": "Tim Seifert",
     "official": null,
     "data_since": "2024",
-    "matches": 11,
-    "runs": 196,
-    "balls": 136,
-    "outs": 8,
-    "sr": 144.12,
+    "matches": 20,
+    "runs": 485,
+    "balls": 355,
+    "outs": 19,
+    "sr": 136.62,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 188,
-     "balls": 129
+     "runs": 285,
+     "balls": 192
     }
    }
   ],
@@ -747,6 +657,24 @@
      "inns": 10,
      "runs": 324,
      "balls": 211
+    }
+   },
+   {
+    "player": "Tom Curran",
+    "official": null,
+    "data_since": "2018",
+    "matches": 51,
+    "runs": 501,
+    "balls": 345,
+    "outs": 25,
+    "sr": 145.22,
+    "wkts": 72,
+    "balls_bowled": 1076,
+    "econ": 8.28,
+    "last10": {
+     "inns": 10,
+     "runs": 105,
+     "balls": 76
     }
    },
    {
@@ -858,6 +786,24 @@
     }
    },
    {
+    "player": "Spencer Johnson",
+    "official": null,
+    "data_since": "2023",
+    "matches": 28,
+    "runs": 48,
+    "balls": 38,
+    "outs": 6,
+    "sr": 126.32,
+    "wkts": 41,
+    "balls_bowled": 626,
+    "econ": 7.55,
+    "last10": {
+     "inns": 8,
+     "runs": 48,
+     "balls": 38
+    }
+   },
+   {
     "player": "Marnus Labuschagne",
     "official": null,
     "data_since": "2017",
@@ -894,21 +840,39 @@
     }
    },
    {
-    "player": "Zaman Khan",
+    "player": "Bevon Jacobs",
     "official": null,
-    "data_since": "2023",
-    "matches": 7,
-    "runs": 7,
-    "balls": 4,
+    "data_since": null,
+    "matches": 0,
+    "runs": 0,
+    "balls": 0,
     "outs": 0,
-    "sr": 175.0,
-    "wkts": 10,
-    "balls_bowled": 152,
-    "econ": 8.41,
+    "sr": null,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
     "last10": {
-     "inns": 2,
-     "runs": 7,
-     "balls": 4
+     "inns": 0,
+     "runs": 0,
+     "balls": 0
+    }
+   },
+   {
+    "player": "RT Robinson",
+    "official": null,
+    "data_since": null,
+    "matches": 0,
+    "runs": 0,
+    "balls": 0,
+    "outs": 0,
+    "sr": null,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 0,
+     "runs": 0,
+     "balls": 0
     }
    }
   ]
@@ -921,18 +885,6 @@
  "milestonesDropped": [],
  "facts": {
   "top": [
-   {
-    "id": "0d937129b739",
-    "kind": "six drought",
-    "text": "Ben Manenti has bowled 138 balls in a row without conceding a six in the BBL (data since 2011).",
-    "sample": "597 balls bowled",
-    "score": 2.8,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "coverage not audited for this competition",
-    "period_from": "2023-01-20"
-   },
    {
     "id": "429dfece42a2",
     "kind": "bowler v batter",
@@ -970,12 +922,11 @@
     "period_from": "2011-12-16"
    }
   ],
-  "all_count": 5,
+  "all_count": 4,
   "dropped": []
  },
  "checks": [],
  "held": false,
- "badge": "auto-checked",
  "_display": true,
  "_known": "e27ad537de"
 }

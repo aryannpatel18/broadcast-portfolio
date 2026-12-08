@@ -122,8 +122,64 @@ storylines_arc = {
     "onAir": "Each story below has a line written to be read out, the numbers behind it and a 16:9 graphic you can export.",
 }
 
-out = {"dataThrough": SW["dataThrough"], "hero": hero, "stories": [swingers_story, captains_story, turning_story],
+# ---- Big moments: turning points from high-profile matches, tagged only with what the data says (no stage column, so
+# nothing is called a final). Tier: World Cup proper (not a qualifier) > the big four playing each other > IPL/WPL with
+# an approved star player in the moment. Since 2024, swing 15+ points, one per match, at most 10.
+import csv
+PUB = DATA.parents[1] / "public" / "data" / "turning"
+ROOT = DATA.parents[2]
+BIG4 = {"India", "Australia", "England", "Pakistan"}
+STARS = {r["player"] for r in csv.DictReader(open(ROOT / "data" / "star_players.csv", encoding="utf-8")) if r["approved"] == "yes"}
+STARS |= {r["scorecard"] for r in csv.DictReader(open(ROOT / "data" / "star_players.csv", encoding="utf-8")) if r["approved"] == "yes"}
+IDX = json.loads((PUB / "index.json").read_text(encoding="utf-8"))["matches"]
+
+
+def tier(m):
+    sr = m["series"] or ""
+    if "World Cup" in sr and "Qualifier" not in sr and "Region" not in sr:
+        return 0, "World Cup"
+    if set(m["teams"]) <= BIG4 and m["compKey"] in ("t20i_m", "t20i_w"):
+        return 1, f"{m['teams'][0]} v {m['teams'][1]}"
+    if m["compKey"] in ("ipl", "wpl") and (m["batter"] in STARS or m["bowler"] in STARS):
+        return 2, m["comp"]
+    return None, None
+
+
+def mini(m):
+    f = PUB / f"{m['id']}.json"
+    if not f.exists():
+        return None
+    w = json.loads(f.read_text(encoding="utf-8"))
+    p = w["p"] if m["battingTeam"] == w["bat1"] else [100 - v for v in w["p"]]
+    step = max(1, len(p) // 60)
+    return {"p": p[::step], "mark": w["start"] // step, "markEnd": w["end"] // step}
+
+
+moments = []
+for m in sorted(IDX, key=lambda m: -abs(m["swing"] or 0)):
+    if not m["kind"] or not m["major"] or m["date"] < "2024-01-01" or abs(m["swing"]) < 15 or m["id"] == lead["id"]:
+        continue
+    t, tag = tier(m)
+    if t is None or not (ml := mini(m)):
+        continue
+    moments.append({"id": m["id"], "tag": tag, "tier": t, "title": m["title"], "player": m["batter"] if m["kind"] in ("big over", "boundary cluster") else m["bowler"],
+                    "batter": m["batter"], "bowler": m["bowler"], "battingTeam": m["battingTeam"], "teams": m["teams"], "comp": m["comp"],
+                    "date": m["date"], "series": m["series"], "situation": m["situation"], "before": m["before"], "after": m["after"],
+                    "swing": m["swing"], "result": m["result"], "line": ml})
+moments = sorted(moments, key=lambda x: (x["tier"], -abs(x["swing"])))[:10]
+
+# ---- H2H for Home: the priority-1 series' star matchup + its best rivalries either way (series.json, export_series.py)
+SE = J("series.json")["series"]
+h2h = None
+if SE:
+    s0 = SE[0]
+    leg = s0["legs"][0] if s0["legs"] else {}
+    b = leg.get("best", {})
+    h2h = {"series": s0["title"], "key": s0["key"], "next": s0["next"], "star": s0.get("starGraphic"),
+           "best": {"min": b.get("min"), "bowler": [b["cards"][i] for i in b.get("bowler", [])], "batter": [b["cards"][i] for i in b.get("batter", [])]}}
+
+out = {"dataThrough": SW["dataThrough"], "hero": hero, "moments": moments, "h2h": h2h, "stories": [swingers_story, captains_story, turning_story],
        "arcs": {"turning": turning_story,
                 "swingers": swingers_story, "captains": captains_story, "storylines": storylines_arc}}
 (DATA / "stories.json").write_text(json.dumps(out, ensure_ascii=False, indent=1, allow_nan=False), encoding="utf-8")
-print("stories.json: hero", lead["id"], "| stories", [s["key"] for s in out["stories"]], "| turning story match", top["id"])
+print("stories.json: hero", lead["id"], "| moments", len(moments), "| h2h", bool(h2h), "| stories", [s["key"] for s in out["stories"]], "| turning story match", top["id"])

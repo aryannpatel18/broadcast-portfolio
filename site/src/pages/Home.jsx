@@ -9,11 +9,10 @@ import S from "../data/stories.json";
 import { fixtureState, fmtDate, fmtRange } from "../lib/format.js";
 import Stage from "../components/Stage.jsx";
 import DataGap from "../components/DataGap.jsx";
-import ContactCta from "../components/ContactCta.jsx";
 import { useCountdown } from "../components/hub.jsx";
 import { TEMPLATES } from "../components/graphics.jsx";
 import { CovDot, Fact, InfoButton, InfoPanel, useInfo } from "../components/Dot.jsx";
-import { CompareBars, LowerThird, StatCard, WinLine, sideLine, useWinLine } from "../components/stats.jsx";
+import { BestMatchups, CompareBars, H2HCard, LowerThird, MomentCard, Reveal, StatCard, Strip, WinLine, h2hProps, sideLine, useWinLine } from "../components/stats.jsx";
 import { STORY } from "../components/arcs.jsx";
 
 function Hero() {
@@ -26,18 +25,22 @@ function Hero() {
       <div className="grid grid-cols-12 gap-x-6 gap-y-6 mt-8">
         <div className="col-span-12 lg:col-span-7">
           <LowerThird kicker={`${h.series} · ${h.result}`} name={h.title} line={h.situation} value={h.big} valueLabel="pts" />
-          <div className="card p-4 mt-4">
-            {line ? <WinLine {...sideLine(line, h.battingTeam, h.teams)} split={line.inn2} mark={line.start} markEnd={line.end} />
-              : <div className="aspect-[16/5] bg-track" aria-hidden="true" />}
-          </div>
         </div>
-        <div className="col-span-12 lg:col-span-5 grid grid-cols-2 gap-3 content-start">
-          <StatCard value={`${h.before}%`} label={`${h.battingTeam} before the over`} />
+        <div className="col-span-12 lg:col-span-5 grid grid-cols-3 gap-3 content-start">
+          <StatCard value={`${h.before}%`} label={`${h.battingTeam} before`} />
           <StatCard value={`${h.after}%`} label="after it" accent />
-          <StatCard value={`${h.later}%`} label={h.laterLabel} size="sm" className="col-span-2"
-            sample={h.sample} />
+          <StatCard value={`${h.later}%`} label={h.laterLabel} />
         </div>
       </div>
+      {/* Large single-chart section: the hero's win line, full width */}
+      <figure className="card p-4 md:p-6 mt-6">
+        <figcaption className="flex flex-wrap justify-between gap-x-6 gap-y-1 mb-3">
+          <span className="font-bold text-[16px]">{h.battingTeam}&rsquo;s win chance, ball by ball</span>
+          <span className="text-[12px] text-steel max-w-[60ch]">{h.sample}</span>
+        </figcaption>
+        {line ? <WinLine {...sideLine(line, h.battingTeam, h.teams)} split={line.inn2} mark={line.start} markEnd={line.end} height={340} />
+          : <div className="h-[340px] bg-track" aria-hidden="true" />}
+      </figure>
     </section>
   );
 }
@@ -133,17 +136,53 @@ function SectionTitle({ kicker, title, id, children }) {
   );
 }
 
+function Moments() {
+  if (!S.moments?.length) return null;
+  return (
+    <section className="mt-14 md:mt-20" aria-labelledby="moments-h">
+      <SectionTitle kicker="Turning Points" title="Big moments" id="moments-h">
+        <Link to="/analysis/turning-points" className="btn btn-line">All turning points</Link>
+      </SectionTitle>
+      <p className="text-[15px] text-steel mt-3 max-w-[65ch]">World Cup matches, the big four against each other, and star players in the IPL and WPL, since 2024. Each line is the batting side&rsquo;s win chance through the match; the shaded band is the moment.</p>
+      <Strip always className="mt-8">{S.moments.map((m) => <MomentCard key={m.id} m={m} />)}</Strip>
+    </section>
+  );
+}
+
+function HeadToHead() {
+  const h = S.h2h;
+  if (!h?.star && !h?.best?.bowler?.length && !h?.best?.batter?.length) return null;
+  return (
+    <section className="onair-band bleed mt-16 md:mt-24" aria-labelledby="h2h-h">
+      <div className="mx-auto max-w-[1200px] px-4 py-10 md:py-14">
+        <div className="label !text-live">Head to head · {h.series}</div>
+        <h2 id="h2h-h" className="head text-[1.9rem] md:text-[2.6rem] mt-1">Next up: {h.next.team1} v {h.next.team2}</h2>
+        <div className="grid grid-cols-12 gap-x-8 gap-y-8 mt-8">
+          {h.star ? <Reveal className="col-span-12 lg:col-span-7"><H2HCard m={h2hProps(h.star)} /></Reveal> : null}
+          <div className={`col-span-12 ${h.star ? "lg:col-span-5" : ""}`}>
+            <h3 className="font-extrabold text-[20px]">Best matchups in the series</h3>
+            <BestMatchups best={h.best} className="mt-3" stacked />
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export default function Home() {
   const next = home.next.filter((p) => fixtureState(p) === "upcoming");
   return (
     <div className="mx-auto max-w-[1200px] px-4 mt-8 md:mt-12 pb-4">
       <Hero />
+      <Moments />
 
       <nav aria-label="Stories on this page" className="mt-12 flex flex-wrap gap-2">
         {S.stories.map((s, i) => <a key={s.key} href={`#story-${s.key}`} className="btn btn-line !text-[12px]"><span className="num text-steel">0{i + 1}</span> {s.kicker}</a>)}
       </nav>
 
-      {S.stories.map((s) => { const C = STORY[s.key]; return <div key={s.key} className="mt-12 md:mt-20 border-t border-rule pt-8"><C s={s} /></div>; })}
+      <HeadToHead />
+
+      {S.stories.map((s) => { const C = STORY[s.key]; return <Reveal key={s.key} className="mt-12 md:mt-20 border-t border-rule pt-8"><C s={s} /></Reveal>; })}
 
       <section className="mt-16 md:mt-24" aria-labelledby="deliver">
         <SectionTitle kicker="What I can deliver" title="Notes, graphics and live lines for your next match" id="deliver">
@@ -179,7 +218,6 @@ export default function Home() {
         <div className="mt-14 border-t border-hair pt-8"><LiveSample /></div>
       </section>
 
-      <ContactCta className="mt-16" pitch />
     </div>
   );
 }

@@ -34,6 +34,7 @@ const Hub = lazy(() => import("./pages/Hub.jsx"));
 const Section = lazy(() => import("./pages/Section.jsx"));
 const About = lazy(() => import("./pages/About.jsx"));
 const Contact = lazy(() => import("./pages/Contact.jsx"));
+const TypeTest = lazy(() => import("./pages/TypeTest.jsx"));
 const NotFound = lazy(() => import("./pages/NotFound.jsx"));
 const PreMatch = lazy(() => import("./pages/PreMatch.jsx"));
 
@@ -77,6 +78,7 @@ createRoot(document.getElementById("root")).render(
             <Route path="/matches/pre-match" element={<S><PreMatch /></S>} />
             <Route path="/about" element={<S><About /></S>} />
             <Route path="/contact" element={<S><Contact /></S>} />
+            <Route path="/type-test" element={<S><TypeTest /></S>} />
             {Object.entries(REDIRECTS).map(([from, to]) => <Route key={from} path={from} element={<Redirect to={to} />} />)}
             <Route path="/packs/:slug" element={<PackRedirect />} />
             <Route path="*" element={<S><NotFound /></S>} />

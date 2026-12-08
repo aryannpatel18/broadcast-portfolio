@@ -18,7 +18,7 @@ const sgn = (v) => `${v > 0 ? "+" : v < 0 ? "−" : ""}${Math.abs(v).toFixed(1)}
 const ord = (n) => n + (["th", "st", "nd", "rd"][(n % 100 > 10 && n % 100 < 14) ? 0 : n % 10] || "th");
 const label = (m) => `${m.teams[0]} v ${m.teams[1]}`;
 
-function Verdict({ v }) { return <span className={`display text-[11px] ${v === "data's call" ? "text-live" : "text-steel"}`}>{VLAB[v]}</span>; }
+function Verdict({ v }) { return <span className={`display text-[12px] ${v === "data's call" ? "text-live" : "text-steel"}`}>{VLAB[v]}</span>; }
 
 function Card({ x, m }) {
   return (
@@ -132,10 +132,10 @@ export default function Captains() {
             <div className="flex flex-wrap gap-2 mt-3">
               {[1, 2].map((i) => (
                 <button key={i} onClick={() => setInn(i)} aria-pressed={inn === i}
-                  className={`display text-[11px] px-2.5 py-1.5 border ${inn === i ? "bg-live border-transparent" : "border-rule hover:text-live"}`}>{i === 1 ? "1st innings" : "2nd innings"}</button>
+                  className={`display text-[12px] px-2.5 py-1.5 border ${inn === i ? "bg-live border-transparent" : "border-rule hover:text-live"}`}>{i === 1 ? "1st innings" : "2nd innings"}</button>
               ))}
               <button onClick={() => setOnlyCalls(!onlyCalls)} aria-pressed={onlyCalls}
-                className={`display text-[11px] px-2.5 py-1.5 border ${onlyCalls ? "bg-live border-transparent" : "border-rule hover:text-live"}`}>Only clear calls</button>
+                className={`display text-[12px] px-2.5 py-1.5 border ${onlyCalls ? "bg-live border-transparent" : "border-rule hover:text-live"}`}>Only clear calls</button>
             </div>
             {!match ? <p className="mt-4 text-steel">Loading…</p> : (
               <ol className="mt-3 border-t border-rule">

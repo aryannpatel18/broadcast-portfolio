@@ -130,7 +130,7 @@ export default function Turning() {
           <ul className="mt-3 grid gap-3">
             {phases.map(([ph, x]) => (
               <li key={ph} className="border-t border-rule pt-2">
-                <div className="display text-[11px] text-steel">{ph}</div>
+                <div className="display text-[12px] text-steel">{ph}</div>
                 <ul><Row x={x} onPick={setSel} /></ul>
               </li>))}
             {!phases.length && <li className="text-steel">None in 2026 yet.</li>}

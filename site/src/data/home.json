@@ -27,6 +27,39 @@
   "cards": 14,
   "graphic": {
    "id": "bgt-test-mu-ravindra-jadeja-steve-smith",
+   "h2h": {
+    "how": {
+     "bowled": 4,
+     "caught": 3,
+     "lbw": 1
+    },
+    "compare": [
+     {
+      "label": "Strike rate",
+      "a": 40.0,
+      "b": 54.4
+     },
+     {
+      "label": "Dot balls",
+      "a": 76.6,
+      "b": 71.5,
+      "unit": "%"
+     },
+     {
+      "label": "Balls per dismissal",
+      "a": 100.8,
+      "b": 105.6
+     }
+    ],
+    "verdict": "Even contest: 322 runs off 806 balls, 8 dismissals.",
+    "edge": "even",
+    "restBalls": 19633,
+    "colors": [
+     null,
+     null
+    ],
+    "sample": "806 balls in 14 matches, Test, since 2013. 'Everyone else' = his other 19633 balls in the same competitions."
+   },
    "template": "star",
    "title": "Ravindra Jadeja v Steve Smith",
    "bowler": "Ravindra Jadeja",
@@ -131,7 +164,7 @@
     "Sydney Sixers",
     "Sydney Thunder"
    ],
-   "star": "Chris Jordan v Marcus Stoinis",
+   "star": null,
    "cards": 15
   },
   {
@@ -186,7 +219,7 @@
     "Royal Challengers Bengaluru",
     "UP Warriorz"
    ],
-   "star": "Marizanne Kapp v Hayley Matthews",
+   "star": null,
    "cards": 12
   }
  ],

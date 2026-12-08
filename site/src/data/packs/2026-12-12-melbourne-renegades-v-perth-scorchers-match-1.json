@@ -25,12 +25,12 @@
  "scope": "in the BBL",
  "squads": {
   "Melbourne Renegades": {
-   "source": "players from the last 2 matches: 15 Jan 2026, 17 Jan 2026",
-   "n": 14
+   "source": "official BBL|16 squad (cricket.com.au)",
+   "n": 11
   },
   "Perth Scorchers": {
-   "source": "players from the last 2 matches: 20 Jan 2026, 25 Jan 2026",
-   "n": 11
+   "source": "official BBL|16 squad (cricket.com.au)",
+   "n": 10
   }
  },
  "dataGap": {
@@ -381,24 +381,6 @@
  "matchups": [
   {
    "batter": "Aaron Hardie",
-   "bowler": "Adam Zampa",
-   "team": "Perth Scorchers",
-   "balls": 34,
-   "runs": 55,
-   "outs": 1,
-   "sr": 161.76
-  },
-  {
-   "batter": "Ashton Turner",
-   "bowler": "Adam Zampa",
-   "team": "Perth Scorchers",
-   "balls": 32,
-   "runs": 55,
-   "outs": 1,
-   "sr": 171.88
-  },
-  {
-   "batter": "Aaron Hardie",
    "bowler": "Will Sutherland",
    "team": "Perth Scorchers",
    "balls": 31,
@@ -410,39 +392,39 @@
  "players": {
   "Melbourne Renegades": [
    {
-    "player": "Adam Zampa",
+    "player": "Jason Behrendorff",
     "official": null,
     "data_since": "2012",
-    "matches": 116,
-    "runs": 178,
-    "balls": 194,
-    "outs": 24,
-    "sr": 91.75,
-    "wkts": 130,
-    "balls_bowled": 2575,
-    "econ": 7.31,
+    "matches": 112,
+    "runs": 111,
+    "balls": 106,
+    "outs": 9,
+    "sr": 104.72,
+    "wkts": 145,
+    "balls_bowled": 2437,
+    "econ": 7.12,
     "last10": {
      "inns": 10,
-     "runs": 26,
-     "balls": 31
+     "runs": 33,
+     "balls": 35
     }
    },
    {
-    "player": "GS Sandhu",
+    "player": "Tom Rogers",
     "official": null,
-    "data_since": "2012",
-    "matches": 81,
-    "runs": 157,
-    "balls": 153,
-    "outs": 13,
-    "sr": 102.61,
-    "wkts": 92,
-    "balls_bowled": 1573,
-    "econ": 8.27,
+    "data_since": "2017",
+    "matches": 59,
+    "runs": 260,
+    "balls": 225,
+    "outs": 14,
+    "sr": 115.56,
+    "wkts": 76,
+    "balls_bowled": 1282,
+    "econ": 8.39,
     "last10": {
      "inns": 10,
-     "runs": 64,
-     "balls": 56
+     "runs": 110,
+     "balls": 85
     }
    },
    {
@@ -536,129 +518,75 @@
     }
    },
    {
-    "player": "Tim Seifert",
+    "player": "Ben Manenti",
     "official": null,
-    "data_since": "2024",
-    "matches": 20,
-    "runs": 485,
-    "balls": 355,
-    "outs": 19,
-    "sr": 136.62,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
+    "data_since": "2018",
+    "matches": 40,
+    "runs": 120,
+    "balls": 127,
+    "outs": 13,
+    "sr": 94.49,
+    "wkts": 22,
+    "balls_bowled": 597,
+    "econ": 7.32,
     "last10": {
      "inns": 10,
-     "runs": 285,
-     "balls": 192
+     "runs": 80,
+     "balls": 77
     }
    },
    {
-    "player": "Hassan Khan",
+    "player": "Ollie Peake",
     "official": null,
-    "data_since": "2024",
-    "matches": 11,
-    "runs": 179,
+    "data_since": "2025",
+    "matches": 7,
+    "runs": 184,
     "balls": 134,
-    "outs": 10,
-    "sr": 133.58,
-    "wkts": 6,
-    "balls_bowled": 176,
-    "econ": 8.32,
-    "last10": {
-     "inns": 10,
-     "runs": 173,
-     "balls": 130
-    }
-   },
-   {
-    "player": "Mohammad Rizwan",
-    "official": null,
-    "data_since": "2025",
-    "matches": 10,
-    "runs": 187,
-    "balls": 182,
-    "outs": 10,
-    "sr": 102.75,
+    "outs": 6,
+    "sr": 137.31,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
-     "inns": 10,
-     "runs": 187,
-     "balls": 182
+     "inns": 7,
+     "runs": 184,
+     "balls": 134
     }
    },
    {
-    "player": "C Stow",
+    "player": "Jonny Bairstow",
     "official": null,
-    "data_since": "2025",
-    "matches": 6,
-    "runs": 1,
-    "balls": 2,
+    "data_since": null,
+    "matches": 0,
+    "runs": 0,
+    "balls": 0,
     "outs": 0,
-    "sr": 50.0,
-    "wkts": 6,
-    "balls_bowled": 119,
-    "econ": 7.36,
-    "last10": {
-     "inns": 1,
-     "runs": 1,
-     "balls": 2
-    }
-   },
-   {
-    "player": "SM Elliott",
-    "official": null,
-    "data_since": "2021",
-    "matches": 6,
-    "runs": 23,
-    "balls": 32,
-    "outs": 4,
-    "sr": 71.88,
-    "wkts": 5,
-    "balls_bowled": 95,
-    "econ": 7.96,
-    "last10": {
-     "inns": 5,
-     "runs": 23,
-     "balls": 32
-    }
-   },
-   {
-    "player": "HT Dixon",
-    "official": null,
-    "data_since": "2025",
-    "matches": 4,
-    "runs": 26,
-    "balls": 24,
-    "outs": 4,
-    "sr": 108.33,
+    "sr": null,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
-     "inns": 4,
-     "runs": 26,
-     "balls": 24
+     "inns": 0,
+     "runs": 0,
+     "balls": 0
     }
    },
    {
-    "player": "MW Archer",
+    "player": "Michael Bracewell",
     "official": null,
-    "data_since": "2026",
-    "matches": 1,
-    "runs": 2,
-    "balls": 9,
-    "outs": 1,
-    "sr": 22.22,
+    "data_since": null,
+    "matches": 0,
+    "runs": 0,
+    "balls": 0,
+    "outs": 0,
+    "sr": null,
     "wkts": 0,
-    "balls_bowled": 12,
-    "econ": 7.5,
+    "balls_bowled": 0,
+    "econ": null,
     "last10": {
-     "inns": 1,
-     "runs": 2,
-     "balls": 9
+     "inns": 0,
+     "runs": 0,
+     "balls": 0
     }
    }
   ],
@@ -718,6 +646,24 @@
     }
    },
    {
+    "player": "Ashton Agar",
+    "official": null,
+    "data_since": "2013",
+    "matches": 96,
+    "runs": 792,
+    "balls": 675,
+    "outs": 47,
+    "sr": 117.33,
+    "wkts": 73,
+    "balls_bowled": 1896,
+    "econ": 7.35,
+    "last10": {
+     "inns": 10,
+     "runs": 92,
+     "balls": 78
+    }
+   },
+   {
     "player": "Aaron Hardie",
     "official": null,
     "data_since": "2019",
@@ -733,24 +679,6 @@
      "inns": 10,
      "runs": 303,
      "balls": 213
-    }
-   },
-   {
-    "player": "Josh Inglis",
-    "official": null,
-    "data_since": "2017",
-    "matches": 77,
-    "runs": 1887,
-    "balls": 1356,
-    "outs": 65,
-    "sr": 139.16,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 10,
-     "runs": 175,
-     "balls": 148
     }
    },
    {
@@ -772,75 +700,39 @@
     }
    },
    {
-    "player": "David Payne",
+    "player": "JS Paris",
     "official": null,
-    "data_since": "2023",
-    "matches": 22,
-    "runs": 41,
-    "balls": 24,
+    "data_since": "2015",
+    "matches": 51,
+    "runs": 102,
+    "balls": 104,
+    "outs": 14,
+    "sr": 98.08,
+    "wkts": 49,
+    "balls_bowled": 993,
+    "econ": 8.61,
+    "last10": {
+     "inns": 10,
+     "runs": 40,
+     "balls": 45
+    }
+   },
+   {
+    "player": "LR Morris",
+    "official": null,
+    "data_since": "2020",
+    "matches": 35,
+    "runs": 3,
+    "balls": 11,
     "outs": 3,
-    "sr": 170.83,
-    "wkts": 33,
-    "balls_bowled": 472,
-    "econ": 7.96,
+    "sr": 27.27,
+    "wkts": 40,
+    "balls_bowled": 665,
+    "econ": 8.28,
     "last10": {
-     "inns": 6,
-     "runs": 41,
-     "balls": 24
-    }
-   },
-   {
-    "player": "LJ Evans",
-    "official": null,
-    "data_since": "2021",
-    "matches": 33,
-    "runs": 850,
-    "balls": 542,
-    "outs": 26,
-    "sr": 156.83,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 10,
-     "runs": 125,
-     "balls": 81
-    }
-   },
-   {
-    "player": "Finn Allen",
-    "official": null,
-    "data_since": "2024",
-    "matches": 21,
-    "runs": 647,
-    "balls": 351,
-    "outs": 21,
-    "sr": 184.33,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 10,
-     "runs": 450,
-     "balls": 245
-    }
-   },
-   {
-    "player": "BL Couch",
-    "official": null,
-    "data_since": "2021",
-    "matches": 26,
-    "runs": 29,
-    "balls": 39,
-    "outs": 3,
-    "sr": 74.36,
-    "wkts": 24,
-    "balls_bowled": 441,
-    "econ": 9.02,
-    "last10": {
-     "inns": 10,
-     "runs": 29,
-     "balls": 39
+     "inns": 4,
+     "runs": 3,
+     "balls": 11
     }
    },
    {
@@ -859,6 +751,24 @@
      "inns": 1,
      "runs": 2,
      "balls": 6
+    }
+   },
+   {
+    "player": "Z Crawley",
+    "official": null,
+    "data_since": "2023",
+    "matches": 14,
+    "runs": 340,
+    "balls": 300,
+    "outs": 12,
+    "sr": 113.33,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 231,
+     "balls": 221
     }
    }
   ]
@@ -925,7 +835,6 @@
  },
  "checks": [],
  "held": false,
- "badge": "auto-checked",
  "_display": true,
  "_known": "e27ad537de"
 }

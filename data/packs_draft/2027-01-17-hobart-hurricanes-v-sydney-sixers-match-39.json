@@ -24,12 +24,12 @@
  "scope": "in the BBL",
  "squads": {
   "Hobart Hurricanes": {
-   "source": "players from the last 2 matches: 21 Jan 2026, 23 Jan 2026",
-   "n": 11
+   "source": "official BBL|16 squad (cricket.com.au)",
+   "n": 10
   },
   "Sydney Sixers": {
-   "source": "players from the last 2 matches: 23 Jan 2026, 25 Jan 2026",
-   "n": 11
+   "source": "official BBL|16 squad (cricket.com.au)",
+   "n": 7
   }
  },
  "dataGap": {
@@ -391,13 +391,49 @@
  },
  "matchups": [
   {
-   "batter": "DP Hughes",
-   "bowler": "B Stanlake",
+   "batter": "JC Silk",
+   "bowler": "A Zampa",
    "team": "Sydney Sixers",
-   "balls": 41,
-   "runs": 66,
+   "balls": 46,
+   "runs": 37,
+   "outs": 1,
+   "sr": 80.43
+  },
+  {
+   "batter": "JR Philippe",
+   "bowler": "A Zampa",
+   "team": "Sydney Sixers",
+   "balls": 42,
+   "runs": 53,
+   "outs": 2,
+   "sr": 126.19
+  },
+  {
+   "batter": "JC Silk",
+   "bowler": "NT Ellis",
+   "team": "Sydney Sixers",
+   "balls": 39,
+   "runs": 60,
    "outs": 3,
-   "sr": 160.98
+   "sr": 153.85
+  },
+  {
+   "batter": "BJ Webster",
+   "bowler": "CJ Jordan",
+   "team": "Hobart Hurricanes",
+   "balls": 38,
+   "runs": 56,
+   "outs": 0,
+   "sr": 147.37
+  },
+  {
+   "batter": "J Weatherald",
+   "bowler": "BJ Dwarshuis",
+   "team": "Adelaide Strikers",
+   "balls": 37,
+   "runs": 24,
+   "outs": 3,
+   "sr": 64.86
   },
   {
    "batter": "JR Philippe",
@@ -407,15 +443,6 @@
    "runs": 46,
    "outs": 1,
    "sr": 124.32
-  },
-  {
-   "batter": "MS Wade",
-   "bowler": "SA Abbott",
-   "team": "Melbourne Renegades",
-   "balls": 35,
-   "runs": 52,
-   "outs": 3,
-   "sr": 148.57
   },
   {
    "batter": "BR McDermott",
@@ -434,19 +461,28 @@
    "runs": 30,
    "outs": 2,
    "sr": 100.0
-  },
-  {
-   "batter": "BJ Webster",
-   "bowler": "J Edwards",
-   "team": "Melbourne Stars",
-   "balls": 30,
-   "runs": 40,
-   "outs": 0,
-   "sr": 133.33
   }
  ],
  "players": {
   "Hobart Hurricanes": [
+   {
+    "player": "A Zampa",
+    "official": null,
+    "data_since": "2012",
+    "matches": 116,
+    "runs": 178,
+    "balls": 194,
+    "outs": 24,
+    "sr": 91.75,
+    "wkts": 130,
+    "balls_bowled": 2575,
+    "econ": 7.31,
+    "last10": {
+     "inns": 10,
+     "runs": 26,
+     "balls": 31
+    }
+   },
    {
     "player": "BR McDermott",
     "official": null,
@@ -484,21 +520,21 @@
     }
    },
    {
-    "player": "MS Wade",
+    "player": "NT Ellis",
     "official": null,
-    "data_since": "2011",
-    "matches": 112,
-    "runs": 2946,
-    "balls": 2077,
-    "outs": 98,
-    "sr": 141.84,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
+    "data_since": "2019",
+    "matches": 80,
+    "runs": 375,
+    "balls": 292,
+    "outs": 27,
+    "sr": 128.42,
+    "wkts": 100,
+    "balls_bowled": 1766,
+    "econ": 8.29,
     "last10": {
      "inns": 10,
-     "runs": 193,
-     "balls": 108
+     "runs": 124,
+     "balls": 93
     }
    },
    {
@@ -520,21 +556,39 @@
     }
    },
    {
-    "player": "CJ Jordan",
+    "player": "J Weatherald",
     "official": null,
     "data_since": "2016",
-    "matches": 64,
-    "runs": 340,
-    "balls": 282,
-    "outs": 28,
-    "sr": 120.57,
-    "wkts": 59,
-    "balls_bowled": 1274,
-    "econ": 8.76,
+    "matches": 92,
+    "runs": 2176,
+    "balls": 1658,
+    "outs": 85,
+    "sr": 131.24,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 56,
-     "balls": 60
+     "runs": 266,
+     "balls": 167
+    }
+   },
+   {
+    "player": "TH David",
+    "official": null,
+    "data_since": "2018",
+    "matches": 74,
+    "runs": 1424,
+    "balls": 914,
+    "outs": 49,
+    "sr": 155.8,
+    "wkts": 4,
+    "balls_bowled": 274,
+    "econ": 8.34,
+    "last10": {
+     "inns": 10,
+     "runs": 315,
+     "balls": 192
     }
    },
    {
@@ -574,75 +628,21 @@
     }
    },
    {
-    "player": "Nikhil Chaudhary",
+    "player": "SD Hope",
     "official": null,
-    "data_since": "2023",
-    "matches": 30,
-    "runs": 693,
-    "balls": 488,
-    "outs": 26,
-    "sr": 142.01,
-    "wkts": 9,
-    "balls_bowled": 294,
-    "econ": 7.12,
-    "last10": {
-     "inns": 10,
-     "runs": 266,
-     "balls": 169
-    }
-   },
-   {
-    "player": "Rishad Hossain",
-    "official": null,
-    "data_since": "2025",
-    "matches": 11,
-    "runs": 27,
-    "balls": 20,
-    "outs": 2,
-    "sr": 135.0,
-    "wkts": 15,
-    "balls_bowled": 240,
-    "econ": 7.83,
-    "last10": {
-     "inns": 4,
-     "runs": 27,
-     "balls": 20
-    }
-   },
-   {
-    "player": "W Prestwidge",
-    "official": null,
-    "data_since": "2022",
-    "matches": 8,
-    "runs": 46,
-    "balls": 44,
+    "data_since": "2024",
+    "matches": 5,
+    "runs": 103,
+    "balls": 89,
     "outs": 5,
-    "sr": 104.55,
-    "wkts": 8,
-    "balls_bowled": 117,
-    "econ": 10.0,
-    "last10": {
-     "inns": 6,
-     "runs": 46,
-     "balls": 44
-    }
-   },
-   {
-    "player": "TP Ward",
-    "official": null,
-    "data_since": "2025",
-    "matches": 9,
-    "runs": 200,
-    "balls": 147,
-    "outs": 9,
-    "sr": 136.05,
+    "sr": 115.73,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
-     "inns": 9,
-     "runs": 200,
-     "balls": 147
+     "inns": 5,
+     "runs": 103,
+     "balls": 89
     }
    }
   ],
@@ -684,24 +684,6 @@
     }
    },
    {
-    "player": "MC Henriques",
-    "official": null,
-    "data_since": "2011",
-    "matches": 144,
-    "runs": 3322,
-    "balls": 2580,
-    "outs": 118,
-    "sr": 128.76,
-    "wkts": 21,
-    "balls_bowled": 560,
-    "econ": 8.03,
-    "last10": {
-     "inns": 10,
-     "runs": 156,
-     "balls": 135
-    }
-   },
-   {
     "player": "JR Philippe",
     "official": null,
     "data_since": "2017",
@@ -720,93 +702,39 @@
     }
    },
    {
-    "player": "DP Hughes",
+    "player": "JC Silk",
     "official": null,
-    "data_since": "2012",
-    "matches": 105,
-    "runs": 2493,
-    "balls": 2038,
-    "outs": 91,
-    "sr": 122.33,
+    "data_since": "2013",
+    "matches": 113,
+    "runs": 2429,
+    "balls": 1949,
+    "outs": 79,
+    "sr": 124.63,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 204,
-     "balls": 164
+     "runs": 193,
+     "balls": 163
     }
    },
    {
-    "player": "J Edwards",
+    "player": "CJ Jordan",
     "official": null,
-    "data_since": "2018",
-    "matches": 57,
-    "runs": 696,
-    "balls": 579,
-    "outs": 45,
-    "sr": 120.21,
-    "wkts": 38,
-    "balls_bowled": 662,
-    "econ": 7.93,
+    "data_since": "2016",
+    "matches": 64,
+    "runs": 340,
+    "balls": 282,
+    "outs": 28,
+    "sr": 120.57,
+    "wkts": 59,
+    "balls_bowled": 1274,
+    "econ": 8.76,
     "last10": {
      "inns": 10,
-     "runs": 133,
-     "balls": 79
-    }
-   },
-   {
-    "player": "SPD Smith",
-    "official": null,
-    "data_since": "2011",
-    "matches": 38,
-    "runs": 1485,
-    "balls": 979,
-    "outs": 31,
-    "sr": 151.69,
-    "wkts": 6,
-    "balls_bowled": 108,
-    "econ": 8.06,
-    "last10": {
-     "inns": 10,
-     "runs": 533,
-     "balls": 316
-    }
-   },
-   {
-    "player": "MA Starc",
-    "official": null,
-    "data_since": "2011",
-    "matches": 15,
-    "runs": 15,
-    "balls": 17,
-    "outs": 1,
-    "sr": 88.24,
-    "wkts": 30,
-    "balls_bowled": 345,
-    "econ": 7.95,
-    "last10": {
-     "inns": 7,
-     "runs": 15,
-     "balls": 17
-    }
-   },
-   {
-    "player": "BAD Manenti",
-    "official": null,
-    "data_since": "2018",
-    "matches": 40,
-    "runs": 120,
-    "balls": 127,
-    "outs": 13,
-    "sr": 94.49,
-    "wkts": 22,
-    "balls_bowled": 597,
-    "econ": 7.32,
-    "last10": {
-     "inns": 10,
-     "runs": 80,
-     "balls": 77
+     "runs": 56,
+     "balls": 60
     }
    },
    {
@@ -828,21 +756,21 @@
     }
    },
    {
-    "player": "L Shaw",
+    "player": "TL Seifert",
     "official": null,
     "data_since": "2024",
-    "matches": 11,
-    "runs": 196,
-    "balls": 136,
-    "outs": 8,
-    "sr": 144.12,
+    "matches": 20,
+    "runs": 485,
+    "balls": 355,
+    "outs": 19,
+    "sr": 136.62,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 188,
-     "balls": 129
+     "runs": 285,
+     "balls": 192
     }
    }
   ]
@@ -855,18 +783,6 @@
  "milestonesDropped": [],
  "facts": {
   "top": [
-   {
-    "id": "3bbf57dbfa7e",
-    "kind": "six drought",
-    "text": "BAD Manenti has bowled 138 balls in a row without conceding a six in the BBL (data since 2011).",
-    "sample": "597 balls bowled",
-    "score": 2.8,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "coverage not audited for this competition",
-    "period_from": "2023-01-20"
-   },
    {
     "id": "804718047bd1",
     "kind": "fixture record",
@@ -892,12 +808,11 @@
     "period_from": "2011-12-21"
    }
   ],
-  "all_count": 4,
+  "all_count": 3,
   "dropped": []
  },
  "checks": [
   "fixture not official"
  ],
- "held": false,
- "badge": null
+ "held": false
 }

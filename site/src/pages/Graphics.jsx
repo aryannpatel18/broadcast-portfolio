@@ -6,7 +6,9 @@ import sets from "../data/series.json";
 import Stage from "../components/Stage.jsx";
 import DataGap, { LeagueGap } from "../components/DataGap.jsx";
 import { TEMPLATES } from "../components/graphics.jsx";
-import { Caveat, CovDot, Note } from "../components/Dot.jsx";
+import { Caveat, CovDot, Fact, Note } from "../components/Dot.jsx";
+import { BestMatchups, FactCard, H2HCard, Strip, bigNumberOf, h2hProps } from "../components/stats.jsx";
+import { headlineOf, noUrl } from "../lib/facts.js";
 import { fmtDate, fmtRange } from "../lib/format.js";
 
 const setOf = (l) => [...l.matchups, ...l.forms, l.opener, l.milestones].filter(Boolean);
@@ -47,8 +49,21 @@ function SeriesSet({ s }) {
           {s.held.length ? <>{s.held.join("; ")}. </> : null}
           {s.heldMatchups ? `${s.heldMatchups} matchup${s.heldMatchups === 1 ? "" : "s"} hidden because the two players' teams may have met since the data ends.` : ""}
         </Caveat>) : null}
+      {s.starGraphic || s.facts.length ? (
+        <div className="mt-10">
+          <h3 className="display text-[14px] text-live border-b border-rule pb-1">Next match: {s.next.team1} v {s.next.team2}</h3>
+          {s.starGraphic ? <H2HCard className="mt-5" m={h2hProps(s.starGraphic)} /> : null}
+          {s.facts.length ? (
+            <Strip className="mt-10">
+              {s.facts.map((f) => (
+                <FactCard key={f.text} big={bigNumberOf(f.text)} headline={headlineOf(f.text)} sample={f.sample ? noUrl(f.sample) : null}>
+                  <Fact f={f} textClass="text-[15px] leading-snug" />
+                </FactCard>))}
+            </Strip>) : null}
+        </div>) : null}
       {s.legs.map((l) => (
         <div key={l.comp}>
+          {l.best ? <div className="mt-12"><h3 className="display text-[14px] text-live border-b border-rule pb-1">Best matchups{s.legs.length > 1 ? ` · ${l.label}` : ""}</h3><BestMatchups best={l.best} className="mt-4" /></div> : null}
           {s.legs.length > 1 ? <h3 className="display text-2xl mt-14 border-t-2 border-ink pt-3">{l.label}</h3> : null}
           <Group title="Star matchups" note="Approved star players only; balls faced exclude wides, dismissals credited to the bowler. Ranked by balls; at most two cards a player.">
             {l.matchups.length ? l.matchups.map((g, i) => <Card key={g.id} g={g} through={sets.dataThrough} wide={i === 0} />)

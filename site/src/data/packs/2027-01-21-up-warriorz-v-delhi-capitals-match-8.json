@@ -25,12 +25,12 @@
  "scope": "in the WPL",
  "squads": {
   "UP Warriorz": {
-   "source": "players from the last 2 matches: 29 Jan 2026, 01 Feb 2026",
-   "n": 14
+   "source": "official WPL 2027 squad (wplt20.com)",
+   "n": 15
   },
   "Delhi Capitals": {
-   "source": "players from the last 2 matches: 03 Feb 2026, 05 Feb 2026",
-   "n": 11
+   "source": "official WPL 2027 squad (wplt20.com)",
+   "n": 12
   }
  },
  "dataGap": {
@@ -426,6 +426,15 @@
    "sr": 183.87
   },
   {
+   "batter": "Grace Harris",
+   "bowler": "Marizanne Kapp",
+   "team": "UP Warriorz",
+   "balls": 30,
+   "runs": 23,
+   "outs": 3,
+   "sr": 76.67
+  },
+  {
    "batter": "Laura Wolvaardt",
    "bowler": "Sophie Ecclestone",
    "team": "Gujarat Giants",
@@ -492,6 +501,24 @@
     }
    },
    {
+    "player": "Grace Harris",
+    "official": null,
+    "data_since": "2023",
+    "matches": 31,
+    "runs": 818,
+    "balls": 547,
+    "outs": 27,
+    "sr": 149.54,
+    "wkts": 15,
+    "balls_bowled": 296,
+    "econ": 7.89,
+    "last10": {
+     "inns": 10,
+     "runs": 276,
+     "balls": 155
+    }
+   },
+   {
     "player": "Shikha Pandey",
     "official": null,
     "data_since": "2023",
@@ -546,39 +573,57 @@
     }
    },
    {
-    "player": "Deandra Dottin",
+    "player": "S Rana",
     "official": null,
-    "data_since": "2025",
-    "matches": 11,
-    "runs": 199,
-    "balls": 147,
-    "outs": 8,
-    "sr": 135.37,
-    "wkts": 11,
-    "balls_bowled": 232,
-    "econ": 9.28,
+    "data_since": "2023",
+    "matches": 27,
+    "runs": 136,
+    "balls": 104,
+    "outs": 11,
+    "sr": 130.77,
+    "wkts": 13,
+    "balls_bowled": 385,
+    "econ": 9.32,
     "last10": {
      "inns": 10,
-     "runs": 174,
-     "balls": 134
+     "runs": 122,
+     "balls": 89
     }
    },
    {
-    "player": "Shweta Sehrawat",
+    "player": "Phoebe Litchfield",
     "official": null,
-    "data_since": "2023",
-    "matches": 26,
-    "runs": 307,
-    "balls": 298,
-    "outs": 25,
-    "sr": 103.02,
+    "data_since": "2024",
+    "matches": 20,
+    "runs": 442,
+    "balls": 331,
+    "outs": 19,
+    "sr": 133.53,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 101,
-     "balls": 95
+     "runs": 304,
+     "balls": 200
+    }
+   },
+   {
+    "player": "Sophie Molineux",
+    "official": null,
+    "data_since": "2024",
+    "matches": 10,
+    "runs": 78,
+    "balls": 84,
+    "outs": 6,
+    "sr": 92.86,
+    "wkts": 12,
+    "balls_bowled": 228,
+    "econ": 7.32,
+    "last10": {
+     "inns": 7,
+     "runs": 78,
+     "balls": 84
     }
    },
    {
@@ -600,21 +645,21 @@
     }
    },
    {
-    "player": "Chloe Tryon",
+    "player": "Kathryn Bryce",
     "official": null,
-    "data_since": "2026",
-    "matches": 5,
-    "runs": 85,
-    "balls": 56,
-    "outs": 3,
-    "sr": 151.79,
-    "wkts": 2,
-    "balls_bowled": 66,
-    "econ": 10.55,
+    "data_since": "2024",
+    "matches": 8,
+    "runs": 83,
+    "balls": 85,
+    "outs": 4,
+    "sr": 97.65,
+    "wkts": 4,
+    "balls_bowled": 126,
+    "econ": 8.67,
     "last10": {
-     "inns": 5,
-     "runs": 85,
-     "balls": 56
+     "inns": 8,
+     "runs": 83,
+     "balls": 85
     }
    },
    {
@@ -636,24 +681,6 @@
     }
    },
    {
-    "player": "CR Knott",
-    "official": null,
-    "data_since": "2026",
-    "matches": 1,
-    "runs": 12,
-    "balls": 12,
-    "outs": 1,
-    "sr": 100.0,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 1,
-     "runs": 12,
-     "balls": 12
-    }
-   },
-   {
     "player": "Shipra Giri",
     "official": null,
     "data_since": "2026",
@@ -672,21 +699,21 @@
     }
    },
    {
-    "player": "AE Jones",
+    "player": "Sahana Pawar",
     "official": null,
-    "data_since": "2026",
+    "data_since": "2023",
     "matches": 1,
-    "runs": 1,
-    "balls": 2,
+    "runs": 0,
+    "balls": 1,
     "outs": 1,
-    "sr": 50.0,
+    "sr": 0.0,
     "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
+    "balls_bowled": 6,
+    "econ": 11.0,
     "last10": {
      "inns": 1,
-     "runs": 1,
-     "balls": 2
+     "runs": 0,
+     "balls": 1
     }
    }
   ],
@@ -728,24 +755,6 @@
     }
    },
    {
-    "player": "Jemimah Rodrigues",
-    "official": null,
-    "data_since": "2023",
-    "matches": 34,
-    "runs": 771,
-    "balls": 549,
-    "outs": 26,
-    "sr": 140.44,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 10,
-     "runs": 264,
-     "balls": 186
-    }
-   },
-   {
     "player": "Chinelle Henry",
     "official": null,
     "data_since": "2025",
@@ -761,6 +770,24 @@
      "inns": 10,
      "runs": 176,
      "balls": 114
+    }
+   },
+   {
+    "player": "Jemimah Rodrigues",
+    "official": null,
+    "data_since": "2023",
+    "matches": 34,
+    "runs": 771,
+    "balls": 549,
+    "outs": 26,
+    "sr": 140.44,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 264,
+     "balls": 186
     }
    },
    {
@@ -782,6 +809,24 @@
     }
    },
    {
+    "player": "Annabel Sutherland",
+    "official": null,
+    "data_since": "2023",
+    "matches": 17,
+    "runs": 150,
+    "balls": 137,
+    "outs": 12,
+    "sr": 109.49,
+    "wkts": 13,
+    "balls_bowled": 366,
+    "econ": 8.59,
+    "last10": {
+     "inns": 10,
+     "runs": 122,
+     "balls": 101
+    }
+   },
+   {
     "player": "N Sree Charani",
     "official": null,
     "data_since": "2025",
@@ -800,21 +845,21 @@
     }
    },
    {
-    "player": "S Rana",
+    "player": "Kiran Navgire",
     "official": null,
     "data_since": "2023",
-    "matches": 27,
-    "runs": 136,
-    "balls": 104,
-    "outs": 11,
-    "sr": 130.77,
-    "wkts": 13,
-    "balls_bowled": 385,
-    "econ": 9.32,
+    "matches": 30,
+    "runs": 435,
+    "balls": 323,
+    "outs": 30,
+    "sr": 134.67,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 122,
-     "balls": 89
+     "runs": 63,
+     "balls": 46
     }
    },
    {
@@ -854,24 +899,6 @@
     }
    },
    {
-    "player": "Lizelle Lee",
-    "official": null,
-    "data_since": "2026",
-    "matches": 10,
-    "runs": 320,
-    "balls": 230,
-    "outs": 10,
-    "sr": 139.13,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 10,
-     "runs": 320,
-     "balls": 230
-    }
-   },
-   {
     "player": "Niki Prasad",
     "official": null,
     "data_since": "2025",
@@ -887,6 +914,24 @@
      "inns": 7,
      "runs": 153,
      "balls": 128
+    }
+   },
+   {
+    "player": "LK Hamilton",
+    "official": null,
+    "data_since": "2026",
+    "matches": 2,
+    "runs": 36,
+    "balls": 19,
+    "outs": 1,
+    "sr": 189.47,
+    "wkts": 0,
+    "balls_bowled": 44,
+    "econ": 9.95,
+    "last10": {
+     "inns": 1,
+     "runs": 36,
+     "balls": 19
     }
    }
   ]
@@ -941,7 +986,6 @@
  },
  "checks": [],
  "held": false,
- "badge": "auto-checked",
  "_display": true,
  "_known": "e27ad537de"
 }

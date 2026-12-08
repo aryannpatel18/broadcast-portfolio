@@ -7,7 +7,6 @@
   "match": "5th Test",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "test_m",
   "why": [
    "fixture not official"
@@ -27,7 +26,6 @@
   "match": "4th Test",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "test_m",
   "why": [
    "fixture not official",
@@ -48,7 +46,6 @@
   "match": "Match 30",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -66,7 +63,6 @@
   "match": "Match 28",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -84,7 +80,6 @@
   "match": "Match 29",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -102,7 +97,6 @@
   "match": "Match 27",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -120,7 +114,6 @@
   "match": "Match 26",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -138,7 +131,6 @@
   "match": "3rd Test",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "test_m",
   "why": [],
   "endDate": "2027-02-15",
@@ -156,7 +148,6 @@
   "match": "Match 25",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -174,7 +165,6 @@
   "match": "Match 24",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -192,7 +182,6 @@
   "match": "Match 23",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -210,7 +199,6 @@
   "match": "Match 21",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -228,7 +216,6 @@
   "match": "Match 22",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -246,7 +233,6 @@
   "match": "Match 20",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -264,7 +250,6 @@
   "match": "3rd T20I",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "t20i_w",
   "why": [
    "fixture not official"
@@ -284,7 +269,6 @@
   "match": "Match 19",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -302,7 +286,6 @@
   "match": "Match 18",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -320,7 +303,6 @@
   "match": "2nd T20I",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "t20i_w",
   "why": [
    "fixture not official"
@@ -340,7 +322,6 @@
   "match": "Match 20",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "wpl",
   "why": [],
   "endDate": null,
@@ -358,7 +339,6 @@
   "match": "Match 17",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -376,7 +356,6 @@
   "match": "Match 19",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "wpl",
   "why": [],
   "endDate": null,
@@ -394,7 +373,6 @@
   "match": "1st T20I",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "t20i_w",
   "why": [
    "fixture not official"
@@ -414,7 +392,6 @@
   "match": "Match 18",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "wpl",
   "why": [],
   "endDate": null,
@@ -432,7 +409,6 @@
   "match": "Match 16",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -450,7 +426,6 @@
   "match": "Match 17",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "wpl",
   "why": [],
   "endDate": null,
@@ -468,7 +443,6 @@
   "match": "Match 14",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -486,7 +460,6 @@
   "match": "Match 15",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -504,7 +477,6 @@
   "match": "Match 16",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "wpl",
   "why": [],
   "endDate": null,
@@ -522,7 +494,6 @@
   "match": "Match 13",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -540,7 +511,6 @@
   "match": "2nd Test",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "test_m",
   "why": [],
   "endDate": "2027-02-02",
@@ -558,7 +528,6 @@
   "match": "Match 15",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "wpl",
   "why": [],
   "endDate": null,
@@ -576,7 +545,6 @@
   "match": "Match 12",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -594,7 +562,6 @@
   "match": "Match 14",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "wpl",
   "why": [],
   "endDate": null,
@@ -612,7 +579,6 @@
   "match": "Match 11",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -630,7 +596,6 @@
   "match": "Match 13",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "wpl",
   "why": [],
   "endDate": null,
@@ -648,7 +613,6 @@
   "match": "Match 10",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -666,7 +630,6 @@
   "match": "Match 12",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "wpl",
   "why": [],
   "endDate": null,
@@ -684,7 +647,6 @@
   "match": "Match 9",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -702,7 +664,6 @@
   "match": "Match 11",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "wpl",
   "why": [],
   "endDate": null,
@@ -720,7 +681,6 @@
   "match": "Match 7",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -738,7 +698,6 @@
   "match": "Match 8",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -756,7 +715,6 @@
   "match": "Match 10",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "wpl",
   "why": [],
   "endDate": null,
@@ -774,7 +732,6 @@
   "match": "Match 6",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -792,7 +749,6 @@
   "match": "Match 9",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "wpl",
   "why": [],
   "endDate": null,
@@ -810,7 +766,6 @@
   "match": "Match 5",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -828,7 +783,6 @@
   "match": "1st Test",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "test_m",
   "why": [],
   "endDate": "2027-01-25",
@@ -846,7 +800,6 @@
   "match": "Match 8",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "wpl",
   "why": [],
   "endDate": null,
@@ -864,7 +817,6 @@
   "match": "Match 4",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -882,7 +834,6 @@
   "match": "Match 7",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "wpl",
   "why": [],
   "endDate": null,
@@ -900,7 +851,6 @@
   "match": "Match 3",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -918,7 +868,6 @@
   "match": "Match 6",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "wpl",
   "why": [],
   "endDate": null,
@@ -936,7 +885,6 @@
   "match": "Match 2",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -954,7 +902,6 @@
   "match": "Match 5",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "wpl",
   "why": [],
   "endDate": null,
@@ -972,7 +919,6 @@
   "match": "Match 39",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -992,7 +938,6 @@
   "match": "Match 40",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1012,7 +957,6 @@
   "match": "Match 1",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "sa20",
   "why": [],
   "endDate": null,
@@ -1030,7 +974,6 @@
   "match": "Match 4",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "wpl",
   "why": [],
   "endDate": null,
@@ -1048,7 +991,6 @@
   "match": "Match 37",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1068,7 +1010,6 @@
   "match": "Match 38",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1088,7 +1029,6 @@
   "match": "Match 3",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "wpl",
   "why": [],
   "endDate": null,
@@ -1106,7 +1046,6 @@
   "match": "Match 36",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1126,7 +1065,6 @@
   "match": "3rd ODI",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "odi_m",
   "why": [
    "fixture not official"
@@ -1146,7 +1084,6 @@
   "match": "Match 2",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "wpl",
   "why": [],
   "endDate": null,
@@ -1164,7 +1101,6 @@
   "match": "Match 35",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1184,7 +1120,6 @@
   "match": "Match 1",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "wpl",
   "why": [],
   "endDate": null,
@@ -1202,7 +1137,6 @@
   "match": "Match 34",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1222,7 +1156,6 @@
   "match": "2nd ODI",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "odi_m",
   "why": [
    "fixture not official"
@@ -1242,7 +1175,6 @@
   "match": "Match 33",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1262,7 +1194,6 @@
   "match": "Match 32",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1282,7 +1213,6 @@
   "match": "Match 30",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1302,7 +1232,6 @@
   "match": "Match 31",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1322,7 +1251,6 @@
   "match": "1st ODI",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "odi_m",
   "why": [
    "fixture not official"
@@ -1342,7 +1270,6 @@
   "match": "Match 29",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1362,7 +1289,6 @@
   "match": "3rd ODI",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "odi_m",
   "why": [],
   "endDate": null,
@@ -1380,7 +1306,6 @@
   "match": "Match 28",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1400,7 +1325,6 @@
   "match": "Match 27",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1420,7 +1344,6 @@
   "match": "Match 26",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1440,7 +1363,6 @@
   "match": "2nd ODI",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "odi_m",
   "why": [],
   "endDate": null,
@@ -1458,7 +1380,6 @@
   "match": "Match 25",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1478,7 +1399,6 @@
   "match": "Match 23",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1498,7 +1418,6 @@
   "match": "Match 24",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1518,7 +1437,6 @@
   "match": "4th Test",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "test_m",
   "why": [],
   "endDate": "2027-01-08",
@@ -1536,7 +1454,6 @@
   "match": "Match 22",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1556,7 +1473,6 @@
   "match": "1st ODI",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "odi_m",
   "why": [],
   "endDate": null,
@@ -1574,7 +1490,6 @@
   "match": "3rd Test",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "test_m",
   "why": [
    "fixture not official"
@@ -1594,7 +1509,6 @@
   "match": "Match 21",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1614,7 +1528,6 @@
   "match": "Match 19",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1634,7 +1547,6 @@
   "match": "Match 20",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1654,7 +1566,6 @@
   "match": "Match 18",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1674,7 +1585,6 @@
   "match": "Match 17",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1694,7 +1604,6 @@
   "match": "3rd T20I",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "t20i_w",
   "why": [
    "fixture not official"
@@ -1714,7 +1623,6 @@
   "match": "Match 16",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1734,7 +1642,6 @@
   "match": "2nd T20I",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "t20i_w",
   "why": [
    "fixture not official"
@@ -1754,7 +1661,6 @@
   "match": "Match 15",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1774,7 +1680,6 @@
   "match": "Match 14",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "bbl",
   "why": [
    "fixture not official"
@@ -1794,7 +1699,6 @@
   "match": "3rd T20I",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "t20i_m",
   "why": [],
   "endDate": null,
@@ -1812,7 +1716,6 @@
   "match": "Match 12",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "bbl",
   "why": [],
   "endDate": null,
@@ -1830,7 +1733,6 @@
   "match": "Match 13",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "bbl",
   "why": [],
   "endDate": null,
@@ -1848,7 +1750,6 @@
   "match": "1st T20I",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "t20i_w",
   "why": [
    "fixture not official"
@@ -1868,7 +1769,6 @@
   "match": "3rd Test",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "test_m",
   "why": [],
   "endDate": "2026-12-30",
@@ -1886,7 +1786,6 @@
   "match": "2nd Test",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "test_m",
   "why": [
    "fixture not official"
@@ -1906,7 +1805,6 @@
   "match": "Match 11",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "bbl",
   "why": [],
   "endDate": null,
@@ -1924,7 +1822,6 @@
   "match": "2nd T20I",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "t20i_m",
   "why": [],
   "endDate": null,
@@ -1942,7 +1839,6 @@
   "match": "Match 10",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "bbl",
   "why": [],
   "endDate": null,
@@ -1960,7 +1856,6 @@
   "match": "3rd ODI",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "odi_w",
   "why": [
    "fixture not official"
@@ -1980,7 +1875,6 @@
   "match": "Match 9",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "bbl",
   "why": [],
   "endDate": null,
@@ -1998,7 +1892,6 @@
   "match": "3rd ODI",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "odi_w",
   "why": [
    "fixture not official"
@@ -2018,7 +1911,6 @@
   "match": "1st T20I",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "t20i_m",
   "why": [],
   "endDate": null,
@@ -2036,7 +1928,6 @@
   "match": "Match 8",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "bbl",
   "why": [],
   "endDate": null,
@@ -2054,7 +1945,6 @@
   "match": "2nd ODI",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "odi_w",
   "why": [
    "fixture not official"
@@ -2074,7 +1964,6 @@
   "match": "Match 7",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "bbl",
   "why": [],
   "endDate": null,
@@ -2092,7 +1981,6 @@
   "match": "3rd ODI",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "odi_w",
   "why": [
    "fixture not official"
@@ -2112,7 +2000,6 @@
   "match": "Match 6",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "bbl",
   "why": [],
   "endDate": null,
@@ -2130,7 +2017,6 @@
   "match": "3rd ODI",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "odi_m",
   "why": [],
   "endDate": null,
@@ -2148,7 +2034,6 @@
   "match": "2nd ODI",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "odi_w",
   "why": [
    "fixture not official"
@@ -2168,7 +2053,6 @@
   "match": "Match 5",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "bbl",
   "why": [],
   "endDate": null,
@@ -2186,7 +2070,6 @@
   "match": "2nd ODI",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "odi_w",
   "why": [
    "fixture not official"
@@ -2206,7 +2089,6 @@
   "match": "1st ODI",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "odi_w",
   "why": [
    "fixture not official"
@@ -2226,7 +2108,6 @@
   "match": "Match 4",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "bbl",
   "why": [],
   "endDate": null,
@@ -2244,7 +2125,6 @@
   "match": "2nd Test",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "test_m",
   "why": [],
   "endDate": "2026-12-21",
@@ -2262,7 +2142,6 @@
   "match": "1st Test",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "test_m",
   "why": [
    "fixture not official"
@@ -2282,7 +2161,6 @@
   "match": "Match 3",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "bbl",
   "why": [],
   "endDate": null,
@@ -2300,7 +2178,6 @@
   "match": "2nd ODI",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "odi_m",
   "why": [],
   "endDate": null,
@@ -2318,7 +2195,6 @@
   "match": "1st ODI",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "odi_w",
   "why": [
    "fixture not official"
@@ -2338,7 +2214,6 @@
   "match": "Match 2",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "bbl",
   "why": [],
   "endDate": null,
@@ -2356,7 +2231,6 @@
   "match": "1st ODI",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "odi_w",
   "why": [
    "fixture not official"
@@ -2376,7 +2250,6 @@
   "match": "3rd T20I",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "t20i_w",
   "why": [
    "fixture not official"
@@ -2396,7 +2269,6 @@
   "match": "Match 30",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "ilt20",
   "why": [],
   "endDate": null,
@@ -2414,7 +2286,6 @@
   "match": "1st ODI",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "odi_m",
   "why": [],
   "endDate": null,
@@ -2432,7 +2303,6 @@
   "match": "Match 28",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "ilt20",
   "why": [],
   "endDate": null,
@@ -2450,7 +2320,6 @@
   "match": "Match 29",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "ilt20",
   "why": [],
   "endDate": null,
@@ -2468,7 +2337,6 @@
   "match": "3rd T20I",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "t20i_m",
   "why": [
    "fixture not official"
@@ -2488,7 +2356,6 @@
   "match": "Match 1",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "bbl",
   "why": [],
   "endDate": null,
@@ -2506,7 +2373,6 @@
   "match": "Match 27",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "ilt20",
   "why": [],
   "endDate": null,
@@ -2524,7 +2390,6 @@
   "match": "2nd T20I",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "t20i_m",
   "why": [
    "fixture not official"
@@ -2544,7 +2409,6 @@
   "match": "2nd T20I",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "t20i_w",
   "why": [
    "fixture not official"
@@ -2564,7 +2428,6 @@
   "match": "Match 26",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "ilt20",
   "why": [],
   "endDate": null,
@@ -2582,7 +2445,6 @@
   "match": "Match 25",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "ilt20",
   "why": [],
   "endDate": null,
@@ -2600,7 +2462,6 @@
   "match": "1st T20I",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "t20i_m",
   "why": [
    "fixture not official"
@@ -2620,7 +2481,6 @@
   "match": "1st T20I",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "t20i_w",
   "why": [
    "fixture not official"
@@ -2640,7 +2500,6 @@
   "match": "Match 24",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "ilt20",
   "why": [],
   "endDate": null,
@@ -2658,7 +2517,6 @@
   "match": "1st Test",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "test_m",
   "why": [],
   "endDate": "2026-12-13",
@@ -2676,7 +2534,6 @@
   "match": "Only Test",
   "status": "provisional",
   "published": false,
-  "badge": null,
   "competition": "test_w",
   "why": [
    "fixture not official"
@@ -2696,7 +2553,6 @@
   "match": "Match 23",
   "status": "official",
   "published": true,
-  "badge": "auto-checked",
   "competition": "ilt20",
   "why": [],
   "endDate": null,

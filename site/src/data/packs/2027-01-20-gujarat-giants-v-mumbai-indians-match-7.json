@@ -25,12 +25,12 @@
  "scope": "in the WPL",
  "squads": {
   "Gujarat Giants": {
-   "source": "players from the last 2 matches: 30 Jan 2026, 03 Feb 2026",
-   "n": 11
+   "source": "official WPL 2027 squad (wplt20.com)",
+   "n": 16
   },
   "Mumbai Indians": {
-   "source": "players from the last 2 matches: 26 Jan 2026, 30 Jan 2026",
-   "n": 11
+   "source": "official WPL 2027 squad (wplt20.com)",
+   "n": 14
   }
  },
  "dataGap": {
@@ -619,6 +619,24 @@
     }
    },
    {
+    "player": "Kim Garth",
+    "official": null,
+    "data_since": "2023",
+    "matches": 15,
+    "runs": 71,
+    "balls": 79,
+    "outs": 3,
+    "sr": 89.87,
+    "wkts": 19,
+    "balls_bowled": 324,
+    "econ": 8.06,
+    "last10": {
+     "inns": 8,
+     "runs": 71,
+     "balls": 79
+    }
+   },
+   {
     "player": "Renuka Singh",
     "official": null,
     "data_since": "2023",
@@ -634,6 +652,24 @@
      "inns": 9,
      "runs": 19,
      "balls": 30
+    }
+   },
+   {
+    "player": "Yastika Bhatia",
+    "official": null,
+    "data_since": "2023",
+    "matches": 28,
+    "runs": 506,
+    "balls": 446,
+    "outs": 27,
+    "sr": 113.45,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 88,
+     "balls": 87
     }
    },
    {
@@ -688,6 +724,60 @@
      "inns": 7,
      "runs": 177,
      "balls": 137
+    }
+   },
+   {
+    "player": "Gunalan Kamalini",
+    "official": null,
+    "data_since": "2025",
+    "matches": 10,
+    "runs": 107,
+    "balls": 102,
+    "outs": 7,
+    "sr": 104.9,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 107,
+     "balls": 102
+    }
+   },
+   {
+    "player": "Jintimani Kalita",
+    "official": null,
+    "data_since": "2023",
+    "matches": 9,
+    "runs": 6,
+    "balls": 8,
+    "outs": 2,
+    "sr": 75.0,
+    "wkts": 1,
+    "balls_bowled": 42,
+    "econ": 8.29,
+    "last10": {
+     "inns": 4,
+     "runs": 6,
+     "balls": 8
+    }
+   },
+   {
+    "player": "Happy Kumari",
+    "official": null,
+    "data_since": "2026",
+    "matches": 2,
+    "runs": 0,
+    "balls": 0,
+    "outs": 0,
+    "sr": null,
+    "wkts": 0,
+    "balls_bowled": 6,
+    "econ": 10.0,
+    "last10": {
+     "inns": 0,
+     "runs": 0,
+     "balls": 0
     }
    }
   ],
@@ -801,6 +891,24 @@
     }
    },
    {
+    "player": "Nicola Carey",
+    "official": null,
+    "data_since": "2026",
+    "matches": 6,
+    "runs": 149,
+    "balls": 105,
+    "outs": 4,
+    "sr": 141.9,
+    "wkts": 7,
+    "balls_bowled": 120,
+    "econ": 8.9,
+    "last10": {
+     "inns": 6,
+     "runs": 149,
+     "balls": 105
+    }
+   },
+   {
     "player": "S Sajana",
     "official": null,
     "data_since": "2024",
@@ -816,6 +924,42 @@
      "inns": 10,
      "runs": 127,
      "balls": 93
+    }
+   },
+   {
+    "player": "Shweta Sehrawat",
+    "official": null,
+    "data_since": "2023",
+    "matches": 26,
+    "runs": 307,
+    "balls": 298,
+    "outs": 25,
+    "sr": 103.02,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 101,
+     "balls": 95
+    }
+   },
+   {
+    "player": "Tara Norris",
+    "official": null,
+    "data_since": "2023",
+    "matches": 5,
+    "runs": 0,
+    "balls": 1,
+    "outs": 1,
+    "sr": 0.0,
+    "wkts": 7,
+    "balls_bowled": 66,
+    "econ": 8.09,
+    "last10": {
+     "inns": 1,
+     "runs": 0,
+     "balls": 1
     }
    },
    {
@@ -837,24 +981,6 @@
     }
    },
    {
-    "player": "PN Khemnar",
-    "official": null,
-    "data_since": "2023",
-    "matches": 9,
-    "runs": 103,
-    "balls": 98,
-    "outs": 7,
-    "sr": 105.1,
-    "wkts": 0,
-    "balls_bowled": 6,
-    "econ": 7.0,
-    "last10": {
-     "inns": 9,
-     "runs": 103,
-     "balls": 98
-    }
-   },
-   {
     "player": "Vaishnavi Sharma",
     "official": null,
     "data_since": "2026",
@@ -870,6 +996,24 @@
      "inns": 0,
      "runs": 0,
      "balls": 0
+    }
+   },
+   {
+    "player": "Disha Kasat",
+    "official": null,
+    "data_since": "2023",
+    "matches": 5,
+    "runs": 11,
+    "balls": 25,
+    "outs": 5,
+    "sr": 44.0,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 4,
+     "runs": 11,
+     "balls": 25
     }
    },
    {
@@ -966,7 +1110,6 @@
  },
  "checks": [],
  "held": false,
- "badge": "auto-checked",
  "_display": true,
  "_known": "e27ad537de"
 }

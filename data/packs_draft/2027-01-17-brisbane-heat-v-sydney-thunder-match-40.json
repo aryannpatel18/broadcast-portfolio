@@ -24,12 +24,12 @@
  "scope": "in the BBL",
  "squads": {
   "Brisbane Heat": {
-   "source": "players from the last 2 matches: 14 Jan 2026, 18 Jan 2026",
-   "n": 11
+   "source": "official BBL|16 squad (cricket.com.au)",
+   "n": 14
   },
   "Sydney Thunder": {
-   "source": "players from the last 2 matches: 12 Jan 2026, 16 Jan 2026",
-   "n": 15
+   "source": "official BBL|16 squad (cricket.com.au)",
+   "n": 11
   }
  },
  "dataGap": {
@@ -475,6 +475,24 @@
     }
    },
    {
+    "player": "TK Curran",
+    "official": null,
+    "data_since": "2018",
+    "matches": 51,
+    "runs": 501,
+    "balls": 345,
+    "outs": 25,
+    "sr": 145.22,
+    "wkts": 72,
+    "balls_bowled": 1076,
+    "econ": 8.28,
+    "last10": {
+     "inns": 10,
+     "runs": 105,
+     "balls": 76
+    }
+   },
+   {
     "player": "XC Bartlett",
     "official": null,
     "data_since": "2020",
@@ -583,6 +601,24 @@
     }
    },
    {
+    "player": "SH Johnson",
+    "official": null,
+    "data_since": "2023",
+    "matches": 28,
+    "runs": 48,
+    "balls": 38,
+    "outs": 6,
+    "sr": 126.32,
+    "wkts": 41,
+    "balls_bowled": 626,
+    "econ": 7.55,
+    "last10": {
+     "inns": 8,
+     "runs": 48,
+     "balls": 38
+    }
+   },
+   {
     "player": "M Labuschagne",
     "official": null,
     "data_since": "2017",
@@ -619,21 +655,39 @@
     }
    },
    {
-    "player": "Zaman Khan",
+    "player": "BJ Jacobs",
     "official": null,
-    "data_since": "2023",
-    "matches": 7,
-    "runs": 7,
-    "balls": 4,
+    "data_since": null,
+    "matches": 0,
+    "runs": 0,
+    "balls": 0,
     "outs": 0,
-    "sr": 175.0,
-    "wkts": 10,
-    "balls_bowled": 152,
-    "econ": 8.41,
+    "sr": null,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
     "last10": {
-     "inns": 2,
-     "runs": 7,
-     "balls": 4
+     "inns": 0,
+     "runs": 0,
+     "balls": 0
+    }
+   },
+   {
+    "player": "RT Robinson",
+    "official": null,
+    "data_since": null,
+    "matches": 0,
+    "runs": 0,
+    "balls": 0,
+    "outs": 0,
+    "sr": null,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 0,
+     "runs": 0,
+     "balls": 0
     }
    }
   ],
@@ -729,24 +783,6 @@
     }
    },
    {
-    "player": "N McAndrew",
-    "official": null,
-    "data_since": "2016",
-    "matches": 74,
-    "runs": 324,
-    "balls": 215,
-    "outs": 24,
-    "sr": 150.7,
-    "wkts": 68,
-    "balls_bowled": 1367,
-    "econ": 9.02,
-    "last10": {
-     "inns": 10,
-     "runs": 64,
-     "balls": 39
-    }
-   },
-   {
     "player": "SW Billings",
     "official": null,
     "data_since": "2016",
@@ -819,93 +855,39 @@
     }
    },
    {
-    "player": "DJ Willey",
+    "player": "TA Boult",
     "official": null,
-    "data_since": "2015",
-    "matches": 29,
-    "runs": 237,
-    "balls": 214,
-    "outs": 17,
-    "sr": 110.75,
-    "wkts": 28,
-    "balls_bowled": 552,
-    "econ": 7.82,
+    "data_since": "2022",
+    "matches": 8,
+    "runs": 35,
+    "balls": 31,
+    "outs": 1,
+    "sr": 112.9,
+    "wkts": 8,
+    "balls_bowled": 186,
+    "econ": 8.03,
     "last10": {
-     "inns": 10,
-     "runs": 120,
-     "balls": 124
+     "inns": 4,
+     "runs": 35,
+     "balls": 31
     }
    },
    {
-    "player": "TD Andrews",
-    "official": null,
-    "data_since": "2016",
-    "matches": 18,
-    "runs": 98,
-    "balls": 65,
-    "outs": 4,
-    "sr": 150.77,
-    "wkts": 13,
-    "balls_bowled": 330,
-    "econ": 7.82,
-    "last10": {
-     "inns": 8,
-     "runs": 98,
-     "balls": 65
-    }
-   },
-   {
-    "player": "S Konstas",
+    "player": "LH Ferguson",
     "official": null,
     "data_since": "2024",
-    "matches": 14,
-    "runs": 273,
-    "balls": 232,
-    "outs": 14,
-    "sr": 117.67,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 10,
-     "runs": 160,
-     "balls": 151
-    }
-   },
-   {
-    "player": "R Hadley",
-    "official": null,
-    "data_since": "2025",
-    "matches": 4,
-    "runs": 1,
-    "balls": 2,
-    "outs": 1,
-    "sr": 50.0,
-    "wkts": 2,
-    "balls_bowled": 68,
-    "econ": 12.79,
-    "last10": {
-     "inns": 1,
-     "runs": 1,
-     "balls": 2
-    }
-   },
-   {
-    "player": "AP O'Connor",
-    "official": null,
-    "data_since": "2026",
-    "matches": 1,
-    "runs": 0,
-    "balls": 0,
+    "matches": 6,
+    "runs": 9,
+    "balls": 12,
     "outs": 0,
-    "sr": null,
-    "wkts": 1,
-    "balls_bowled": 12,
-    "econ": 8.5,
+    "sr": 75.0,
+    "wkts": 8,
+    "balls_bowled": 144,
+    "econ": 7.17,
     "last10": {
-     "inns": 0,
-     "runs": 0,
-     "balls": 0
+     "inns": 3,
+     "runs": 9,
+     "balls": 12
     }
    }
   ]
@@ -985,6 +967,5 @@
  "checks": [
   "fixture not official"
  ],
- "held": false,
- "badge": null
+ "held": false
 }

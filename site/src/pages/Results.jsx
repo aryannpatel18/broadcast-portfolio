@@ -26,15 +26,15 @@ export default function Results() {
       <h1 className="head text-[2.4rem] md:text-[3.6rem] mt-2 anim-rise">Results</h1>
       <p className="mt-3 text-lg max-w-[65ch]">A page for every match from 2025: leagues, full members, and associate teams when they play a full member.</p>
       <div className="flex flex-wrap gap-3 mt-6 items-end">
-        <label className="display text-[11px]">Competition<br />
+        <label className="display text-[12px]">Competition<br />
           <select className="mt-1 border border-rule bg-studio px-2 py-1.5 text-[14px] font-sans" value={comp} onChange={(e) => set("comp", e.target.value)}>
             <option value="">All</option>{comps.map(([k, l]) => <option key={k} value={k}>{l}</option>)}
           </select></label>
-        <label className="display text-[11px]">Season<br />
+        <label className="display text-[12px]">Season<br />
           <select className="mt-1 border border-rule bg-studio px-2 py-1.5 text-[14px]" value={season} onChange={(e) => set("season", e.target.value)}>
             <option value="">All</option>{seasons.map((s) => <option key={s} value={s}>{s}</option>)}
           </select></label>
-        <label className="display text-[11px]">Team<br />
+        <label className="display text-[12px]">Team<br />
           <input className="mt-1 border border-rule bg-studio px-2 py-1.5 text-[14px] w-[200px]" value={team} placeholder="e.g. India" onChange={(e) => set("team", e.target.value)} /></label>
         <span className="text-[13px] text-steel ml-auto">{all ? `${list.length.toLocaleString("en-IN")} matches` : "Loading…"}</span>
       </div>
@@ -43,7 +43,7 @@ export default function Results() {
           <li key={m.id} className="border-t border-rule">
             <Link to={`/matches/${m.id}`} className="grid grid-cols-12 gap-x-3 gap-y-1 py-2.5 items-baseline group">
               <span className="col-span-4 sm:col-span-2 num text-[14px]">{fmtDate(m.date)}</span>
-              <span className="col-span-8 sm:col-span-2 display text-[11px] text-steel">{m.compLabel}</span>
+              <span className="col-span-8 sm:col-span-2 display text-[12px] text-steel">{m.compLabel}</span>
               <span className="col-span-12 sm:col-span-4 display text-[13px] group-hover:text-live">{m.teams.join(" v ")}</span>
               <span className="col-span-12 sm:col-span-4 text-[14px]">{m.result}{m.basic ? <span className="block text-[12px] text-steel">Scorecard summary; ball-by-ball data pending</span> : null}</span>
             </Link>

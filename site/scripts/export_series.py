@@ -23,6 +23,7 @@ from packs.data import coverage, deliveries, matches, player_names, slugify  # n
 from packs.display import full_name, short_ground  # noqa: E402
 from packs.recent import gap  # noqa: E402
 from packs.sections import MATCHUP_MIN  # noqa: E402
+from packs.current_squads import current_squads  # noqa: E402
 
 DATA = SITE / "src" / "data"
 M = matches()
@@ -133,7 +134,33 @@ def matchups(stars, comps, fmt, key, national):
         since = int(g.date.min().year)
         plural = {"Test": "Tests", "ODI": "ODIs", "T20I": "T20Is"}.get(fmt, "T20s")
         lab = plural if national else "All T20 in the data"
-        out.append({"id": f"{key}-mu-{slugify(wn, bn)}", "template": "star", "title": f"{wn} v {bn}", "bowler": wn, "batter": bn,
+        # H2H extras: how the bowler gets him out, and the batter against every other bowler in the same competitions and period
+        how = g[(g.is_bowler_wicket > 0) & (g.player_dismissed_id == b)].wicket_type.value_counts().to_dict()
+        rest = d[(d.batter_id == b) & (d.bowler_id != w)]
+        rn = int(rest.ball_faced.sum())
+        ro = int(((rest.is_bowler_wicket > 0) & (rest.player_dismissed_id == b)).sum())
+        rr = int(rest.batter_runs.sum())
+        dots = round(100 * int(((g.batter_runs == 0) & g.ball_faced).sum()) / n, 1)
+        sr = round(100 * runs / n, 1)
+        compare = []
+        if rn >= 60:
+            compare = [{"label": "Strike rate", "a": sr, "b": round(100 * rr / rn, 1)},
+                       {"label": "Dot balls", "a": dots, "b": round(100 * int(((rest.batter_runs == 0) & rest.ball_faced).sum()) / rn, 1), "unit": "%"}]
+            if outs and ro:
+                compare.append({"label": "Balls per dismissal", "a": round(n / outs, 1), "b": round(rn / ro, 1)})
+        bsr = round(100 * rr / rn, 1) if rn else None
+        if outs and ro and n / outs < 0.75 * (rn / ro):
+            verdict, edge = f"{wn} has the edge: a wicket every {n / outs:.0f} balls, against every {rn / ro:.0f} for {bn} against everyone else.", "bowler"
+        elif bsr and sr > 1.15 * bsr and outs <= 1:
+            verdict, edge = f"{bn} has the edge: strike rate {sr:.0f} against {wn}, {bsr:.0f} against everyone else.", "batter"
+        else:
+            verdict, edge = f"Even contest: {runs} runs off {n} balls, {outs} dismissal{'s' if outs != 1 else ''}.", "even"
+        comp0 = comps[0] if len(comps) == 1 else None
+        out.append({"id": f"{key}-mu-{slugify(wn, bn)}",
+                    "h2h": {"how": how, "compare": compare, "verdict": verdict, "edge": edge, "restBalls": rn,
+                            "colors": [COL.get((comp0, rw.team)), COL.get((comp0, rb.team))],
+                            "sample": f"{n} balls in {g.match_id.nunique()} matches, {'/'.join(cs)}, since {since}. "
+                                      f"'Everyone else' = his other {rn} balls in the same competitions."}, "template": "star", "title": f"{wn} v {bn}", "bowler": wn, "batter": bn,
                     "teams": [rw.team, rb.team], "flag": bool(rb.note.startswith("limited") or rw.note.startswith("limited")),
                     "lines": {lab: {"balls": n, "runs": runs, "outs": outs, "sr": round(100 * runs / n, 2),
                                     "dots": round(100 * int(((g.batter_runs == 0) & g.ball_faced).sum()) / n, 1), "since": since, "comps": cs,
@@ -154,6 +181,21 @@ def matchups(stars, comps, fmt, key, national):
             for p in g["_p"]:
                 use[p] = use.get(p, 0) + 1
     return pick, sorted(held)
+
+
+def best_of(mus, fmt):
+    """Biggest rivalries either way among the approved stars: bowler-dominates = fewest balls per dismissal against his
+    record v everyone else; batter-dominates = biggest strike-rate gain with at most one dismissal. Same minimum balls."""
+    def ratio(g, lab):
+        c = {r["label"]: r for r in g["h2h"]["compare"]}
+        r = c.get(lab)
+        return r["a"] / r["b"] if r and r["b"] else None
+    ok = [g for g in mus if not g["flag"]]
+    bw = sorted([g for g in ok if g["h2h"]["edge"] == "bowler"], key=lambda g: ratio(g, "Balls per dismissal"))
+    bt = sorted([g for g in ok if g["h2h"]["edge"] == "batter"], key=lambda g: -ratio(g, "Strike rate"))
+    pick = lambda g: g["id"]
+    return {"min": MATCHUP_MIN[fmt], "bowler": [pick(g) for g in bw[:3]], "batter": [pick(g) for g in bt[:3]],
+            "cards": {g["id"]: g for g in bw[:3] + bt[:3]}}
 
 
 def form(r, comps, fmt, key, national):
@@ -216,6 +258,13 @@ def build(f):
         return None
     key, legs, held = f.key, [], []
     league = f.kind == "league"
+    # Only players in the current official squad (leagues with a squad file). Approved stars outside it are dropped.
+    sq, _ = current_squads(ahead.iloc[0].competition, f.fixture_series)
+    if sq:
+        inside = {pid for ids in sq.values() for pid in ids}
+        out_of = stars[~stars.player_id.isin(inside)]
+        held += [f"{name(r)} ({r.team}): not in the current squad" for r in out_of.itertuples()]
+        stars = stars[stars.player_id.isin(inside)]
     for comp in dict.fromkeys(ahead.competition):
         nf = ahead[ahead.competition == comp].iloc[0]
         gender = nf.gender
@@ -257,15 +306,21 @@ def build(f):
             facts = [x for x in p["facts"]["top"] if any(q in x["text"] for q in keys)]
         mf = [g["fact"] for g in mus if not g["flag"]]
         legs.append({"comp": comp, "label": f.title if league else f"{fmt}s", "format": fmt, "nextDate": nf.date, "team1": nf.team1, "team2": nf.team2,
-                     "matchups": mus[:6], "forms": forms, "opener": op, "milestones": msg, "facts": (facts, mf)})
+                     "matchups": mus[:6], "best": best_of(mus, "T20" if fmt in ("T20", "T20I") else fmt), "forms": forms, "opener": op, "milestones": msg, "facts": (facts, mf)})
     nf = ahead.iloc[0]
     whole = ALLFX[ALLFX.series == f.fixture_series]
     left = whole[[(e or d) >= TODAY for d, e in zip(whole.date, whole.end_date)]]
-    star = next((g for leg in legs for g in leg["matchups"] if not g["flag"]), None)
+    # The star matchup and star facts sit beside the NEXT fixture, so both players must be in those two squads
+    # (fix, 8 Dec 2026: the BBL showed a Sixers v Stars pair for Renegades v Scorchers).
+    pair = {nf.team1, nf.team2}
+    star = next((g for leg in legs for g in leg["matchups"] if not g["flag"] and set(g["teams"]) <= pair), None)
+    fx_names = {name(r) for r in stars.itertuples() if r.team in pair} | {r.scorecard for r in stars.itertuples() if r.team in pair}
     cards, seen = [], set()
-    # 3 star facts: the star matchup's own line is the graphic, so it isn't repeated; pack facts (gap-guarded) first
-    for leg in legs:
-        for x in [*leg["facts"][0], *leg["facts"][1]]:
+    # 3 star facts: the next fixture's leg only; the star matchup's own line is the graphic, so it isn't repeated
+    for leg in legs[:1]:
+        pf = [x for x in leg["facts"][0] if any(q in x["text"] for q in fx_names)]
+        mf = [g["fact"] for g in leg["matchups"] if not g["flag"] and set(g["teams"]) <= pair]
+        for x in [*pf, *mf]:
             t = x["text"]
             if t in seen or (star and t == star["fact"]["text"]) or (star and star["bowler"] in t and star["batter"] in t):
                 continue
@@ -273,8 +328,8 @@ def build(f):
             cards.append({k: x.get(k) for k in ("text", "sample", "coverage", "coverage_note", "to_verify")})
     for leg in legs:
         leg.pop("facts")
-        for g in leg["matchups"]:
-            g.pop("_n"), g.pop("_p")
+        for g in [*leg["matchups"], *leg["best"]["cards"].values()]:
+            g.pop("_n", None), g.pop("_p", None)
     return {"key": key, "fixtureSeries": f.fixture_series, "title": f.title, "kind": f.kind, "priority": int(f.priority), "gender": nf.gender, "comp": nf.competition, "start": whole.date.min(),
             "end": max((e or d) for d, e in zip(whole.date, whole.end_date)), "matches": int(len(left)), "confirmed": int(len(ahead)), "played": int(len(whole) - len(left)),
             "next": {"date": nf.date, "team1": nf.team1, "team2": nf.team2, "match": nf.match_no, "venue": short_ground(nf.venue), "slug": nf.slug,

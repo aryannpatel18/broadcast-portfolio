@@ -90,7 +90,7 @@ export function CompareBars({ rows, max, signed = false, unit = "", title, legen
           const w = Math.min(100, (Math.abs(r.v) / m) * 100);
           return (
             <li key={r.label} className="grid grid-cols-[minmax(88px,34%)_1fr] items-center gap-3" title={`${r.label}: ${r.text}${unit}`}>
-              <span className={`text-[13px] leading-tight ${r.key ? "font-bold" : ""}`}>{r.label}{r.note ? <span className="block text-[11px] text-steel font-normal">{r.note}</span> : null}</span>
+              <span className={`text-[13px] leading-tight ${r.key ? "font-bold" : ""}`}>{r.label}{r.note ? <span className="block text-[12px] text-steel font-normal">{r.note}</span> : null}</span>
               <span className={`relative h-6 ${signed ? "grid grid-cols-2" : "block"}`}>
                 {signed ? (<>
                   <span className="relative block h-6 border-r border-hair">{r.v < 0 ? <span className="bar absolute right-0 top-1 h-4 rounded-l-[3px] origin-right" style={{ width: `${w}%`, background: r.key ? "var(--live)" : "var(--acc-2)" }} /> : null}</span>
@@ -159,11 +159,26 @@ export function LowerThird({ kicker, name, line, value, valueLabel, stripe = "va
 /* ---------------------------------------------------------------- WinLine
    Win chance after every ball (0-100) for one side. mark = ball index of the moment; split = index where innings 2 starts.
    Crosshair + tooltip on hover (dataviz: line charts ship a hover layer). */
+// The SVG is drawn at its real pixel width (measured), so axis text stays 12px on a phone.
+function useWidth(fallback = 640) {
+  const box = useRef(null);
+  const [w, setW] = useState(fallback);
+  useLayoutEffect(() => {
+    const el = box.current;
+    if (!el || typeof ResizeObserver === "undefined") return;
+    const ro = new ResizeObserver(([e]) => setW(Math.max(200, Math.round(e.contentRect.width))));
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+  return [box, w];
+}
+
 export function WinLine({ p, mark, markEnd, split, team, height = 200, className = "", label }) {
   const [hov, setHov] = useState(null);
   const ref = useRef(null);
+  const [box, W] = useWidth();
   if (!p?.length) return null;
-  const W = 640, H = height, L = 36, R = 8, T = 10, B = 22;
+  const H = height, L = 40, R = 8, T = 10, B = 24;
   const x = (i) => L + (i / (p.length - 1)) * (W - L - R);
   const y = (v) => T + (1 - v / 100) * (H - T - B);
   const d = p.map((v, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join("");
@@ -174,17 +189,17 @@ export function WinLine({ p, mark, markEnd, split, team, height = 200, className
   };
   return (
     <figure className={className}>
-      <div className="relative">
-        <svg ref={ref} viewBox={`0 0 ${W} ${H}`} className="w-full h-auto block" role="img" aria-label={label || `${team} win chance after every ball`}
+      <div className="relative" ref={box}>
+        <svg ref={ref} viewBox={`0 0 ${W} ${H}`} width={W} height={H} className="w-full h-auto block" role="img" aria-label={label || `${team} win chance after every ball`}
           onPointerMove={onMove} onPointerLeave={() => setHov(null)}>
           {[0, 50, 100].map((v) => <g key={v}><line x1={L} x2={W - R} y1={y(v)} y2={y(v)} stroke="var(--hair)" strokeWidth="1" />
-            <text x={L - 6} y={y(v) + 4} textAnchor="end" fontSize="11" fill="var(--steel)">{v}%</text></g>)}
+            <text x={L - 6} y={y(v) + 4} textAnchor="end" fontSize="12" fill="var(--steel)">{v}%</text></g>)}
           {split ? <line x1={x(split)} x2={x(split)} y1={T} y2={H - B} stroke="var(--steel)" strokeDasharray="3 3" strokeWidth="1" /> : null}
           {mark != null ? <rect x={x(mark)} width={Math.max(3, x(markEnd ?? mark) - x(mark))} y={T} height={H - T - B} fill="var(--live)" opacity="0.14" /> : null}
           <path d={d} fill="none" stroke="var(--acc)" strokeWidth="2" strokeLinejoin="round" />
           {mark != null ? <circle cx={x(markEnd ?? mark)} cy={y(p[markEnd ?? mark])} r="4.5" fill="var(--live)" stroke="var(--panel)" strokeWidth="2" /> : null}
-          {split ? <><text x={(L + x(split)) / 2} y={H - 6} textAnchor="middle" fontSize="11" fill="var(--steel)">1st innings</text>
-            <text x={(x(split) + W - R) / 2} y={H - 6} textAnchor="middle" fontSize="11" fill="var(--steel)">2nd innings</text></> : null}
+          {split ? <><text x={(L + x(split)) / 2} y={H - 6} textAnchor="middle" fontSize="12" fill="var(--steel)">1st innings</text>
+            <text x={(x(split) + W - R) / 2} y={H - 6} textAnchor="middle" fontSize="12" fill="var(--steel)">2nd innings</text></> : null}
           {hov != null ? <><line x1={x(hov)} x2={x(hov)} y1={T} y2={H - B} stroke="var(--ink)" strokeWidth="1" opacity="0.4" />
             <circle cx={x(hov)} cy={y(p[hov])} r="4" fill="var(--acc)" stroke="var(--panel)" strokeWidth="2" /></> : null}
         </svg>
@@ -238,5 +253,187 @@ export function StoryArc({ kicker, title, question, chart, moment, onAir, to, li
         </div>
       </div>
     </section>
+  );
+}
+
+/* ---------------------------------------------------------------- Reveal
+   Subtle entrance: fades/rises once when scrolled into view. Off under reduced motion or ?static (CSS). */
+export function Reveal({ as: Tag = "div", className = "", children, ...rest }) {
+  const ref = useRef(null);
+  const [on, setOn] = useState(false);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || typeof IntersectionObserver === "undefined") { setOn(true); return; }
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { setOn(true); io.disconnect(); } }, { rootMargin: "0px 0px -8% 0px" });
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+  return <Tag ref={ref} className={`reveal ${on ? "in" : ""} ${className}`} {...rest}>{children}</Tag>;
+}
+
+/* ---------------------------------------------------------------- MiniLine
+   Sparkline of a win-chance line (0-100), the moment shaded. No axes: the card states the numbers. */
+export function MiniLine({ p, mark, markEnd, height = 56, className = "" }) {
+  if (!p?.length) return null;
+  const W = 240, H = height;
+  const x = (i) => (i / (p.length - 1)) * W;
+  const y = (v) => 3 + (1 - v / 100) * (H - 6);
+  const d = p.map((v, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join("");
+  return (
+    <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" className={`w-full block ${className}`} style={{ height }} aria-hidden="true">
+      <line x1="0" x2={W} y1={y(50)} y2={y(50)} stroke="var(--hair)" strokeDasharray="2 3" />
+      {mark != null ? <rect x={x(mark)} width={Math.max(3, x(markEnd ?? mark) - x(mark))} y="0" height={H} fill="var(--live)" opacity="0.18" /> : null}
+      <path d={d} fill="none" stroke="var(--acc)" strokeWidth="2" vectorEffect="non-scaling-stroke" />
+      {mark != null ? <circle cx={x(markEnd ?? mark)} cy={y(p[markEnd ?? mark])} r="3.5" fill="var(--live)" /> : null}
+    </svg>
+  );
+}
+
+/* ---------------------------------------------------------------- FactCard
+   One big number pulled from the fact's own text, the fact in one line, names, sample small, flag only where needed. */
+const YEAR = /^(19|20)\d\d$/;
+export function bigNumberOf(text) {
+  const m = (text || "").replace(/\(data since \d{4}\)|since \d{4}/g, "").match(/\d[\d,]*(\.\d+)?%?/g) || [];
+  return m.find((n) => !YEAR.test(n.replace(/,/g, ""))) ?? null;
+}
+export function FactCard({ big, headline, children, sample, flag, className = "" }) {
+  return (
+    <article className={`card card-key p-5 flex flex-col ${className}`}>
+      {big ? <div className="big text-[64px] md:text-[72px] text-live">{big}</div> : null}
+      <h3 className="font-extrabold text-[19px] leading-tight mt-2">{headline}{flag}</h3>
+      {children ? <div className="text-[15px] mt-2 text-steel leading-snug">{children}</div> : null}
+      {sample ? <div className="text-[12px] text-steel mt-auto pt-3">{sample}</div> : null}
+    </article>
+  );
+}
+
+/* Swipe strip on phones (scroll-snap), grid of `cols` from md up. A visible "Swipe" cue + edge fade when it overflows. */
+export function Strip({ children, cols = 3, className = "", label = "Swipe", always = false }) {
+  const g = { 2: "md:grid-cols-2", 3: "md:grid-cols-3", 4: "md:grid-cols-4" }[cols];
+  return (
+    <div className={`strip-wrap relative ${className}`}>
+      <div className={`label strip-cue ${always ? "" : "md:hidden"}`} aria-hidden="true">{label} <span className="num">→</span></div>
+      <div className={`strip ${always ? "strip-always" : `md:grid ${g} md:overflow-visible`} gap-3`} tabIndex={0} role="region" aria-label="Cards (scroll sideways)">{children}</div>
+    </div>
+  );
+}
+
+/* ---------------------------------------------------------------- H2HCard
+   Broadcast-style head to head: bowler and batter facing each other (team stripe, name, role), the key numbers in the
+   middle, mirrored bars "v this bowler" against the batter's record against everyone else in the same competitions and
+   period, the dismissal breakdown when the data has it, and a one-line on-air verdict. Every value comes from props. */
+export function H2HCard({ m, className = "" }) {
+  const L = m.line;
+  const side = (who, role, team, color, right) => (
+    <div className={`flex items-stretch gap-3 ${right ? "flex-row-reverse text-right" : ""}`}>
+      <span className="w-1.5 shrink-0" style={{ background: color || "var(--acc-2)" }} aria-hidden="true" />
+      <div className="min-w-0">
+        <div className="label">{role}{team ? ` · ${team}` : ""}</div>
+        <div className="font-extrabold uppercase text-[20px] md:text-[26px] leading-[1.05] mt-0.5">{who}</div>
+      </div>
+    </div>
+  );
+  const rows = (m.compare || []).filter((r) => r.a != null && r.b != null);
+  return (
+    <article className={`card card-key p-4 md:p-6 ${className}`}>
+      <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-3">
+        {side(m.bowler, "Bowler", m.teams?.[0], m.colors?.[0], false)}
+        <span className="label !text-[color:var(--ink)] text-center">v</span>
+        {side(m.batter, "Batter", m.teams?.[1], m.colors?.[1], true)}
+      </div>
+      <div className="grid grid-cols-4 gap-2 mt-5 text-center">
+        {[["wickets", L.outs, true], ["balls", L.balls], ["runs", L.runs], ["strike rate", L.sr?.toFixed ? L.sr.toFixed(1) : L.sr]].map(([l, v, k]) => (
+          <div key={l} className={`py-3 ${k ? "bg-[color:var(--live)] text-[color:var(--on-live)]" : "bg-track"}`}>
+            <div className="big text-[34px] md:text-[48px]">{v}</div>
+            <div className={`label !text-[color:inherit] ${k ? "" : "opacity-80"}`}>{l}</div>
+          </div>))}
+      </div>
+      {rows.length ? (
+        <div className="mt-5">
+          <div className="grid grid-cols-2 gap-3 text-[12px] text-steel mb-1.5"><span>v {m.bowlerShort || "this bowler"}</span><span className="text-right">v everyone else</span></div>
+          <ul className="space-y-2">
+            {rows.map((r) => {
+              const mx = Math.max(r.a, r.b) || 1;
+              return (
+                <li key={r.label} className="grid grid-cols-[2.75rem_1fr_5.5rem_1fr_2.75rem] sm:grid-cols-[3.25rem_1fr_7.5rem_1fr_3.25rem] items-center gap-2" title={`${r.label}: ${r.a}${r.unit || ""} v this bowler, ${r.b}${r.unit || ""} v everyone else`}>
+                  <span className="num text-[13px] text-right">{r.a}{r.unit}</span>
+                  <span className="h-4 flex justify-end"><span className="bar origin-right h-4 rounded-l-[3px]" style={{ width: `${(r.a / mx) * 100}%`, background: "var(--live)" }} /></span>
+                  <span className="text-[12px] font-semibold text-center leading-tight">{r.label}</span>
+                  <span className="h-4 flex"><span className="bar origin-left h-4 rounded-r-[3px]" style={{ width: `${(r.b / mx) * 100}%`, background: "var(--acc-2)" }} /></span>
+                  <span className="num text-[13px]">{r.b}{r.unit}</span>
+                </li>);
+            })}
+          </ul>
+        </div>) : null}
+      {m.how && Object.keys(m.how).length ? (
+        <div className="mt-5">
+          <div className="label mb-1.5">How he gets out to {m.bowlerShort || "him"}</div>
+          <div className="flex h-6 overflow-hidden gap-[2px]" role="img" aria-label={Object.entries(m.how).map(([k, v]) => `${k} ${v}`).join(", ")}>
+            {Object.entries(m.how).map(([k, v], i) => <span key={k} className="h-full" style={{ flex: v, background: i === 0 ? "var(--live)" : i === 1 ? "var(--acc)" : "var(--acc-2)" }} title={`${k}: ${v}`} />)}
+          </div>
+          <div className="flex flex-wrap gap-x-4 gap-y-1 mt-1.5 text-[13px]">{Object.entries(m.how).map(([k, v]) => <span key={k}><span className="num">{v}</span> {k}</span>)}</div>
+        </div>) : null}
+      {m.verdict ? <p className="mt-5 border-t border-hair pt-3 text-[15px]"><span className="label !text-live mr-2">On air</span>{m.verdict}</p> : null}
+      {m.sample ? <p className="text-[12px] text-steel mt-2">{m.sample}</p> : null}
+    </article>
+  );
+}
+
+/* Series matchup (series.json, export_series.py) -> H2HCard props. */
+export function h2hProps(g) {
+  if (!g) return null;
+  const line = Object.values(g.lines || {})[0] || {};
+  const h = g.h2h || {};
+  return { bowler: g.bowler, batter: g.batter, teams: g.teams, colors: h.colors || [], line, compare: h.compare, how: h.how,
+    verdict: h.verdict, sample: h.sample, bowlerShort: g.bowler?.split(" ").slice(-1)[0] };
+}
+
+/* "Best matchups": the biggest rivalries either way, as compact rows; tap one to open its H2H card. */
+export function BestMatchups({ best, className = "", stacked = false }) {
+  const [open, setOpen] = useState(null);
+  if (!best || (!best.bowler?.length && !best.batter?.length)) return null;
+  const card = (x) => (typeof x === "string" ? best.cards?.[x] : x);   // series.json legs hold ids + cards; stories.json holds cards
+  const row = (x) => {
+    const g = card(x);
+    if (!g) return null;
+    const L = Object.values(g.lines || {})[0] || {};
+    const on = open === g.id;
+    return (
+      <li key={g.id} className="border-t border-hair">
+        <button type="button" onClick={() => setOpen(on ? null : g.id)} aria-expanded={on}
+          className="w-full text-left py-2.5 grid grid-cols-[1fr_auto] gap-3 items-baseline hover:text-live">
+          <span className="font-bold text-[15px] leading-snug">{g.bowler} <span className="text-steel font-normal">v</span> {g.batter}</span>
+          <span className="num text-[15px] whitespace-nowrap">{L.outs} out · SR {Math.round(L.sr)} · {L.balls} b</span>
+        </button>
+        {on ? <H2HCard m={h2hProps(g)} className="mb-4" /> : null}
+      </li>);
+  };
+  return (
+    <div className={`grid ${stacked ? "" : "md:grid-cols-2"} gap-x-8 gap-y-6 ${className}`}>
+      {[["Bowler on top", best.bowler], ["Batter on top", best.batter]].map(([t, list]) => (
+        <div key={t}>
+          <h3 className="label !text-[color:var(--ink)]">{t}</h3>
+          {list?.length ? <ul className="mt-1">{list.map(row)}</ul> : <p className="text-[15px] text-steel mt-2">No pair clears the bar yet.</p>}
+        </div>))}
+      <p className={`${stacked ? "" : "md:col-span-2"} text-[12px] text-steel`}>Approved star players only, {best.min}+ balls faced in the pair. Bowler on top = needs at least a quarter fewer balls per dismissal than the batter's record against everyone else; batter on top = strike rate 15% above his record against everyone else, at most one dismissal.</p>
+    </div>
+  );
+}
+
+/* Big moment card: player, match, before -> after win chance, mini win line. */
+export function MomentCard({ m }) {
+  return (
+    <article className="card p-4 flex flex-col h-full">
+      <div className="label !text-live">{m.tag} · {m.date?.slice(0, 4)}</div>
+      <h3 className="font-extrabold text-[18px] leading-tight mt-1.5">{m.title}</h3>
+      <div className="text-[13px] text-steel mt-1">{m.teams[0]} v {m.teams[1]} · {m.comp}</div>
+      <MiniLine p={m.line.p} mark={m.line.mark} markEnd={m.line.markEnd} className="mt-3" />
+      <div className="flex items-baseline gap-2 mt-2">
+        <span className="big text-[30px] text-steel">{m.before}%</span><span className="text-steel" aria-hidden="true">→</span>
+        <span className="big text-[30px] text-live">{m.after}%</span>
+      </div>
+      <div className="text-[13px] mt-1">{m.battingTeam}&rsquo;s win chance · {m.situation}</div>
+      <div className="text-[12px] text-steel mt-auto pt-2">{m.result}</div>
+    </article>
   );
 }

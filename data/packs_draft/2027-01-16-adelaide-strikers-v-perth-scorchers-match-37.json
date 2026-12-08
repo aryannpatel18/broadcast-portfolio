@@ -24,12 +24,12 @@
  "scope": "in the BBL",
  "squads": {
   "Adelaide Strikers": {
-   "source": "players from the last 2 matches: 13 Jan 2026, 17 Jan 2026",
-   "n": 13
+   "source": "official BBL|16 squad (cricket.com.au)",
+   "n": 8
   },
   "Perth Scorchers": {
-   "source": "players from the last 2 matches: 20 Jan 2026, 25 Jan 2026",
-   "n": 11
+   "source": "official BBL|16 squad (cricket.com.au)",
+   "n": 10
   }
  },
  "dataGap": {
@@ -391,13 +391,13 @@
  },
  "matchups": [
   {
-   "batter": "CA Lynn",
-   "bowler": "JA Richardson",
-   "team": "Brisbane Heat",
-   "balls": 63,
-   "runs": 97,
+   "batter": "MW Short",
+   "bowler": "AC Agar",
+   "team": "Adelaide Strikers",
+   "balls": 50,
+   "runs": 63,
    "outs": 1,
-   "sr": 153.97
+   "sr": 126.0
   },
   {
    "batter": "MW Short",
@@ -416,55 +416,10 @@
    "runs": 58,
    "outs": 3,
    "sr": 128.89
-  },
-  {
-   "batter": "JP Inglis",
-   "bowler": "CJ Boyce",
-   "team": "Perth Scorchers",
-   "balls": 39,
-   "runs": 64,
-   "outs": 1,
-   "sr": 164.1
-  },
-  {
-   "batter": "AJ Turner",
-   "bowler": "CJ Boyce",
-   "team": "Perth Scorchers",
-   "balls": 35,
-   "runs": 69,
-   "outs": 0,
-   "sr": 197.14
-  },
-  {
-   "batter": "AM Hardie",
-   "bowler": "CJ Boyce",
-   "team": "Perth Scorchers",
-   "balls": 32,
-   "runs": 42,
-   "outs": 1,
-   "sr": 131.25
   }
  ],
  "players": {
   "Adelaide Strikers": [
-   {
-    "player": "CA Lynn",
-    "official": null,
-    "data_since": "2011",
-    "matches": 133,
-    "runs": 4088,
-    "balls": 2735,
-    "outs": 116,
-    "sr": 149.47,
-    "wkts": 3,
-    "balls_bowled": 48,
-    "econ": 6.5,
-    "last10": {
-     "inns": 10,
-     "runs": 178,
-     "balls": 132
-    }
-   },
    {
     "player": "MW Short",
     "official": null,
@@ -484,21 +439,21 @@
     }
    },
    {
-    "player": "CJ Boyce",
+    "player": "N McAndrew",
     "official": null,
-    "data_since": "2012",
-    "matches": 104,
-    "runs": 370,
-    "balls": 315,
-    "outs": 32,
-    "sr": 117.46,
-    "wkts": 111,
-    "balls_bowled": 2199,
-    "econ": 7.54,
+    "data_since": "2016",
+    "matches": 74,
+    "runs": 324,
+    "balls": 215,
+    "outs": 24,
+    "sr": 150.7,
+    "wkts": 68,
+    "balls_bowled": 1367,
+    "econ": 9.02,
     "last10": {
      "inns": 10,
-     "runs": 94,
-     "balls": 83
+     "runs": 64,
+     "balls": 39
     }
    },
    {
@@ -538,60 +493,6 @@
     }
    },
    {
-    "player": "J Overton",
-    "official": null,
-    "data_since": "2023",
-    "matches": 28,
-    "runs": 366,
-    "balls": 262,
-    "outs": 12,
-    "sr": 139.69,
-    "wkts": 39,
-    "balls_bowled": 576,
-    "econ": 8.36,
-    "last10": {
-     "inns": 10,
-     "runs": 125,
-     "balls": 97
-    }
-   },
-   {
-    "player": "HTRY Thornton",
-    "official": null,
-    "data_since": "2017",
-    "matches": 35,
-    "runs": 56,
-    "balls": 61,
-    "outs": 4,
-    "sr": 91.8,
-    "wkts": 51,
-    "balls_bowled": 712,
-    "econ": 8.68,
-    "last10": {
-     "inns": 9,
-     "runs": 56,
-     "balls": 61
-    }
-   },
-   {
-    "player": "JJS Sangha",
-    "official": null,
-    "data_since": "2018",
-    "matches": 38,
-    "runs": 882,
-    "balls": 743,
-    "outs": 32,
-    "sr": 118.71,
-    "wkts": 5,
-    "balls_bowled": 89,
-    "econ": 8.7,
-    "last10": {
-     "inns": 10,
-     "runs": 187,
-     "balls": 155
-    }
-   },
-   {
     "player": "L Scott",
     "official": null,
     "data_since": "2020",
@@ -610,75 +511,57 @@
     }
    },
    {
-    "player": "Hasan Ali",
+    "player": "BA Stokes",
     "official": null,
-    "data_since": "2025",
-    "matches": 8,
-    "runs": 26,
-    "balls": 19,
-    "outs": 2,
-    "sr": 136.84,
-    "wkts": 9,
-    "balls_bowled": 174,
-    "econ": 8.0,
-    "last10": {
-     "inns": 6,
-     "runs": 26,
-     "balls": 19
-    }
-   },
-   {
-    "player": "T Shamsi",
-    "official": null,
-    "data_since": "2026",
+    "data_since": "2015",
     "matches": 4,
-    "runs": 16,
-    "balls": 31,
+    "runs": 128,
+    "balls": 82,
+    "outs": 4,
+    "sr": 156.1,
+    "wkts": 3,
+    "balls_bowled": 30,
+    "econ": 12.2,
+    "last10": {
+     "inns": 4,
+     "runs": 128,
+     "balls": 82
+    }
+   },
+   {
+    "player": "MS Chapman",
+    "official": null,
+    "data_since": null,
+    "matches": 0,
+    "runs": 0,
+    "balls": 0,
     "outs": 0,
-    "sr": 51.61,
-    "wkts": 8,
-    "balls_bowled": 89,
-    "econ": 5.66,
-    "last10": {
-     "inns": 3,
-     "runs": 16,
-     "balls": 31
-    }
-   },
-   {
-    "player": "J Wadia",
-    "official": null,
-    "data_since": "2025",
-    "matches": 7,
-    "runs": 52,
-    "balls": 38,
-    "outs": 6,
-    "sr": 136.84,
-    "wkts": 2,
-    "balls_bowled": 72,
-    "econ": 7.58,
-    "last10": {
-     "inns": 6,
-     "runs": 52,
-     "balls": 38
-    }
-   },
-   {
-    "player": "HJ Manenti",
-    "official": null,
-    "data_since": "2025",
-    "matches": 8,
-    "runs": 58,
-    "balls": 61,
-    "outs": 7,
-    "sr": 95.08,
+    "sr": null,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
-     "inns": 8,
-     "runs": 58,
-     "balls": 61
+     "inns": 0,
+     "runs": 0,
+     "balls": 0
+    }
+   },
+   {
+    "player": "3c46f5f5",
+    "official": null,
+    "data_since": null,
+    "matches": 0,
+    "runs": 0,
+    "balls": 0,
+    "outs": 0,
+    "sr": null,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 0,
+     "runs": 0,
+     "balls": 0
     }
    }
   ],
@@ -738,6 +621,24 @@
     }
    },
    {
+    "player": "AC Agar",
+    "official": null,
+    "data_since": "2013",
+    "matches": 96,
+    "runs": 792,
+    "balls": 675,
+    "outs": 47,
+    "sr": 117.33,
+    "wkts": 73,
+    "balls_bowled": 1896,
+    "econ": 7.35,
+    "last10": {
+     "inns": 10,
+     "runs": 92,
+     "balls": 78
+    }
+   },
+   {
     "player": "AM Hardie",
     "official": null,
     "data_since": "2019",
@@ -753,24 +654,6 @@
      "inns": 10,
      "runs": 303,
      "balls": 213
-    }
-   },
-   {
-    "player": "JP Inglis",
-    "official": null,
-    "data_since": "2017",
-    "matches": 77,
-    "runs": 1887,
-    "balls": 1356,
-    "outs": 65,
-    "sr": 139.16,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 10,
-     "runs": 175,
-     "balls": 148
     }
    },
    {
@@ -792,75 +675,39 @@
     }
    },
    {
-    "player": "DA Payne",
+    "player": "JS Paris",
     "official": null,
-    "data_since": "2023",
-    "matches": 22,
-    "runs": 41,
-    "balls": 24,
+    "data_since": "2015",
+    "matches": 51,
+    "runs": 102,
+    "balls": 104,
+    "outs": 14,
+    "sr": 98.08,
+    "wkts": 49,
+    "balls_bowled": 993,
+    "econ": 8.61,
+    "last10": {
+     "inns": 10,
+     "runs": 40,
+     "balls": 45
+    }
+   },
+   {
+    "player": "LR Morris",
+    "official": null,
+    "data_since": "2020",
+    "matches": 35,
+    "runs": 3,
+    "balls": 11,
     "outs": 3,
-    "sr": 170.83,
-    "wkts": 33,
-    "balls_bowled": 472,
-    "econ": 7.96,
+    "sr": 27.27,
+    "wkts": 40,
+    "balls_bowled": 665,
+    "econ": 8.28,
     "last10": {
-     "inns": 6,
-     "runs": 41,
-     "balls": 24
-    }
-   },
-   {
-    "player": "LJ Evans",
-    "official": null,
-    "data_since": "2021",
-    "matches": 33,
-    "runs": 850,
-    "balls": 542,
-    "outs": 26,
-    "sr": 156.83,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 10,
-     "runs": 125,
-     "balls": 81
-    }
-   },
-   {
-    "player": "FH Allen",
-    "official": null,
-    "data_since": "2024",
-    "matches": 21,
-    "runs": 647,
-    "balls": 351,
-    "outs": 21,
-    "sr": 184.33,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 10,
-     "runs": 450,
-     "balls": 245
-    }
-   },
-   {
-    "player": "BL Couch",
-    "official": null,
-    "data_since": "2021",
-    "matches": 26,
-    "runs": 29,
-    "balls": 39,
-    "outs": 3,
-    "sr": 74.36,
-    "wkts": 24,
-    "balls_bowled": 441,
-    "econ": 9.02,
-    "last10": {
-     "inns": 10,
-     "runs": 29,
-     "balls": 39
+     "inns": 4,
+     "runs": 3,
+     "balls": 11
     }
    },
    {
@@ -880,6 +727,24 @@
      "runs": 2,
      "balls": 6
     }
+   },
+   {
+    "player": "Z Crawley",
+    "official": null,
+    "data_since": "2023",
+    "matches": 14,
+    "runs": 340,
+    "balls": 300,
+    "outs": 12,
+    "sr": 113.33,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 231,
+     "balls": 221
+    }
    }
   ]
  },
@@ -891,6 +756,18 @@
  "milestonesDropped": [],
  "facts": {
   "top": [
+   {
+    "id": "7d215e7d7a72",
+    "kind": "player at venue",
+    "text": "N McAndrew averages 50.00 at Adelaide Oval (5 innings), against 13.50 in all matches in the data since 2018 (43 innings).",
+    "sample": "5 innings here",
+    "score": 2.5,
+    "scope": "in Cricsheet data",
+    "to_verify": false,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2018-12-24"
+   },
    {
     "id": "2bf554cc17b6",
     "kind": "player at venue",
@@ -914,18 +791,6 @@
     "coverage": "unchecked",
     "coverage_note": "coverage not audited for this competition",
     "period_from": "2026-01-11"
-   },
-   {
-    "id": "f230f9865406",
-    "kind": "player at venue",
-    "text": "JP Inglis averages 46.67 at Adelaide Oval (8 innings), against 29.03 in all matches in the data since 2017 (77 innings).",
-    "sample": "8 innings here",
-    "score": 1.11,
-    "scope": "in Cricsheet data",
-    "to_verify": false,
-    "coverage": "unchecked",
-    "coverage_note": "coverage not audited for this competition",
-    "period_from": "2017-12-26"
    },
    {
     "id": "6c6bfbf9360f",
@@ -958,6 +823,5 @@
  "checks": [
   "fixture not official"
  ],
- "held": false,
- "badge": null
+ "held": false
 }

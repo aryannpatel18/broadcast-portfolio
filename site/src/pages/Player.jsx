@@ -75,7 +75,7 @@ export default function Player() {
         <div className="data-panel cut p-4 mt-4 max-w-[760px]">
           <div className="display text-[12px]" style={{ color: "var(--acc)" }}>Official career totals (career_totals.csv)</div>
           <ul className="text-[14px] mt-2 space-y-1">{p.official.map((o) => <li key={o.format}>{o.format}: {o.matches} matches{o.runs != null ? `, ${o.runs.toLocaleString("en-IN")} runs` : ""}{o.wickets != null ? `, ${o.wickets} wickets` : ""} · as of {fmtDate(o.asOf)} · <a className="underline" href={o.source} target="_blank" rel="noreferrer">source</a></li>)}</ul>
-          <div className="text-[11px] opacity-75 mt-2">The official figure is the career total; the table above counts only matches in the data.</div>
+          <div className="text-[12px] opacity-75 mt-2">The official figure is the career total; the table above counts only matches in the data.</div>
         </div>) : null}
 
       <SectionHead id="form" kicker="Recent form" title="Last 10 innings and spells" />

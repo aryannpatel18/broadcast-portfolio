@@ -1,5 +1,4 @@
 import DataGap, { GapLine } from "../components/DataGap.jsx";
-import ContactCta from "../components/ContactCta.jsx";
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import TurningNote from "../components/TurningNote.jsx";
@@ -7,7 +6,7 @@ import { useCrumb } from "../components/Crumbs.jsx";
 import { fmtDate, fmtRange } from "../lib/format.js";
 import { Fact, InfoButton, InfoPanel, Note, useInfo } from "../components/Dot.jsx";
 import { noUrl } from "../lib/facts.js";
-import { LowerThird, StatCard, StatTable } from "../components/stats.jsx";
+import { FactCard, H2HCard, LowerThird, StatCard, StatTable, Strip, bigNumberOf } from "../components/stats.jsx";
 import { headlineOf } from "../lib/facts.js";
 
 const loaders = import.meta.glob(["../data/packs/*.json", "!../data/packs/index.json"]);
@@ -45,14 +44,13 @@ function DidYouKnow({ facts }) {
         <span className="bg-live text-white display text-lg px-3 py-1.5">Did you know</span>
       </div>
       <LowerThird className="mt-3" kicker="Headline fact" name={headlineOf(facts[0].text)} line={facts[0].sample ? noUrl(facts[0].sample) : null} />
-      <ol className="data-panel mt-3 divide-y divide-hair">
-        {facts.map((f, i) => (
-          <li key={f.id} className="px-4 py-4 flex gap-4">
-            <span className="big text-3xl text-live leading-none w-6 shrink-0">{i + 1}</span>
-            <Fact f={f} className="max-w-[65ch] [&_.text-steel]:!text-[color:inherit] [&_.text-steel]:opacity-70" textClass="text-[17px] font-medium leading-snug" />
-          </li>
+      <Strip className="mt-8">
+        {facts.slice(1).map((f) => (
+          <FactCard key={f.id} big={bigNumberOf(f.text)} headline={headlineOf(f.text)} sample={f.sample ? noUrl(f.sample) : null}>
+            <Fact f={f} textClass="text-[15px] leading-snug" />
+          </FactCard>
         ))}
-      </ol>
+      </Strip>
     </section>
   );
 }
@@ -216,10 +214,11 @@ function PackBody({ p }) {
 
       <Section id="matchups" title="Key matchups" note="Opposing squads, all matches in this format in the data. Balls faced exclude wides; outs credited to the bowler.">
         <GapLine comp={fx.competition} teams={[t1, t2]} kind="balls" />
-        {p.matchups.length ? (
+        {p.matchups.length ? (<>
+          <H2HCard className="mb-6" m={{ bowler: p.matchups[0].bowler, batter: p.matchups[0].batter, line: p.matchups[0], sample: `${p.matchups[0].balls} balls faced in ${fx.format}s in the data. The pair with the most balls between these squads.` }} />
           <Table cols={[{ k: "batter", label: "Batter" }, { k: "bowler", label: "v Bowler" }, { k: "balls", label: "Balls", num: true },
             { k: "runs", label: "Runs", num: true }, { k: "outs", label: "Outs", num: true }, { k: "sr", label: "SR", num: true }]} rows={p.matchups} />
-        ) : <p className="text-steel">No pairs above the minimum balls.</p>}
+        </>) : <p className="text-steel">No pairs above the minimum balls.</p>}
       </Section>
 
       <Section id="milestones" title="Milestones within reach" note={`From official career totals (Wikipedia infobox, source per player) plus later matches in the data. To verify before air.${p.officialCoverage?.missing?.length ? ` No official totals yet for: ${p.officialCoverage.missing.join(", ")}.` : ""}${p.officialCoverage?.note ? ` ${p.officialCoverage.note}.` : ""}`}>
@@ -255,7 +254,6 @@ function PackBody({ p }) {
           ]} rows={p.players[t]} stack min={900} />
         </Section>
       ))}
-      <ContactCta className="mt-12" />
     </article>
   );
 }

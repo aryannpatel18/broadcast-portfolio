@@ -125,7 +125,7 @@ export function Results({ h }) {
         {h.results.map((r) => (
           <li key={r.id} className="border-t border-rule py-2.5 grid grid-cols-12 gap-x-3 gap-y-1 items-baseline">
             <span className="col-span-4 sm:col-span-2 num text-[14px]">{fmtDate(r.date)}</span>
-            <span className="col-span-8 sm:col-span-2 display text-[11px] text-steel">{r.comp}</span>
+            <span className="col-span-8 sm:col-span-2 display text-[12px] text-steel">{r.comp}</span>
             <Link to={`/matches/${r.id}`} className="col-span-12 sm:col-span-4 display text-[13px] underline decoration-rule hover:text-live">{r.teams.join(" v ")}</Link>
             <span className="col-span-12 sm:col-span-4 text-[14px]">{r.result}</span>
           </li>))}

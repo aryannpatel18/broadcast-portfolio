@@ -21,7 +21,7 @@ export function Stripe({ c, w = 6, className = "" }) {
 }
 
 export function TeamChip({ team, c }) {
-  return <span className="inline-flex items-stretch gap-1.5 display text-[11px] leading-none"><Stripe c={c} w={4} /><span className="py-0.5">{team}</span></span>;
+  return <span className="inline-flex items-stretch gap-1.5 display text-[12px] leading-none"><Stripe c={c} w={4} /><span className="py-0.5">{team}</span></span>;
 }
 
 export function Btn({ on, onClick, children, ...rest }) {
@@ -81,7 +81,7 @@ export function Hero({ kicker, title, sub, match1, colours, story, links }) {
           <div className="display text-xs" style={{ color: "var(--acc)" }}>Countdown · {match1.matchNo} · {fmtDate(match1.date)}</div>
           <div className="flex gap-6 mt-3">
             {cd?.started ? <span className="head text-3xl">Under way</span> : [["days", cd?.days], ["hours", cd?.hours]].map(([l, v]) => (
-              <div key={l}><div className="big text-[3.4rem] leading-none">{v == null ? "–" : v}</div><div className="display text-[11px] opacity-75 mt-1">{l}</div></div>))}
+              <div key={l}><div className="big text-[3.4rem] leading-none">{v == null ? "–" : v}</div><div className="display text-[12px] opacity-75 mt-1">{l}</div></div>))}
           </div>
           <div className="mt-4 flex flex-col gap-1.5 text-[15px]">
             <TeamChip team={match1.team1} c={colours[match1.team1]} /><TeamChip team={match1.team2} c={colours[match1.team2]} />
@@ -140,7 +140,7 @@ export function PhaseBars({ phases, league, labels }) {
     <div className="space-y-3">
       {labels.map(([k, l]) => (
         <div key={k}>
-          <div className="display text-[11px] text-steel flex justify-between"><span>{l}</span><span>league {league[k]?.toFixed(2)}</span></div>
+          <div className="display text-[12px] text-steel flex justify-between"><span>{l}</span><span>league {league[k]?.toFixed(2)}</span></div>
           {[["Scored", phases[k].bat, phases[k].batBalls], ["Conceded", phases[k].bowl, phases[k].bowlBalls]].map(([n, v, b]) => (
             <div key={n} className="flex items-center gap-2 mt-1 text-[13px]">
               <span className="w-[68px] shrink-0">{n}</span>
@@ -149,10 +149,10 @@ export function PhaseBars({ phases, league, labels }) {
                 <div className="absolute inset-y-[-3px] w-[2px] bg-live" style={{ left: `${(league[k] / max) * 100}%` }} title="league rate" />
               </div>
               <span className="num w-[44px] text-right">{v?.toFixed(2) ?? "–"}</span>
-              <span className="text-steel text-[11px] w-[64px] text-right">{b} balls</span>
+              <span className="text-steel text-[12px] w-[64px] text-right">{b} balls</span>
             </div>))}
         </div>))}
-      <div className="text-[11px] text-steel">Runs an over. Coloured mark = league rate.</div>
+      <div className="text-[12px] text-steel">Runs an over. Coloured mark = league rate.</div>
     </div>
   );
 }
@@ -171,9 +171,9 @@ export function PlayerCard({ name, team, c, role, nums, verdict, pid }) {
       <Stripe c={c} w={5} />
       <div className="p-3 flex-1 min-w-0">
         <div className="head text-[19px] leading-tight">{pid ? <Link className="hover:text-live" to={`/players/${pid}`}>{name}</Link> : name}</div>
-        <div className="display text-[11px] text-steel mt-0.5 truncate">{team} · {role}</div>
+        <div className="display text-[12px] text-steel mt-0.5 truncate">{team} · {role}</div>
         <div className="grid grid-cols-3 gap-2 mt-3">
-          {nums.map(([v, l]) => <div key={l}><div className="num text-[18px] leading-none">{v}</div><div className="display text-[10px] text-steel mt-1">{l}</div></div>)}
+          {nums.map(([v, l]) => <div key={l}><div className="num text-[18px] leading-none">{v}</div><div className="display text-[12px] text-steel mt-1">{l}</div></div>)}
         </div>
         {verdict ? <div className={`text-[13px] mt-3 ${verdict.startsWith("clearly positive") ? "text-live" : "text-steel"}`}>{verdict[0].toUpperCase() + verdict.slice(1)}</div> : null}
       </div>
@@ -213,11 +213,11 @@ export function VenueCard({ v, tag, extra }) {
       <div className="display text-[12px] text-live">{v.label}</div>
       <div className="head text-[20px] leading-tight mt-1">{v.venue}</div>
       <dl className="grid grid-cols-2 gap-x-4 gap-y-2 mt-3 text-[13px]">
-        <div><dt className="text-steel display text-[10px]">Matches</dt><dd className="num text-[18px]">{v.matches}</dd></div>
-        <div><dt className="text-steel display text-[10px]">Par (avg 1st inns)</dt><dd className="num text-[18px]">{f1(v.par)}</dd></div>
-        <div><dt className="text-steel display text-[10px]">Bat first won</dt><dd className="num text-[18px]">{v.batFirstWon} of {v.results}</dd></div>
-        <div><dt className="text-steel display text-[10px]">Chasing won</dt><dd className="num text-[18px]">{v.chaseWon} of {v.results}</dd></div>
-        <div className="col-span-2"><dt className="text-steel display text-[10px]">Spin share of balls</dt>
+        <div><dt className="text-steel display text-[12px]">Matches</dt><dd className="num text-[18px]">{v.matches}</dd></div>
+        <div><dt className="text-steel display text-[12px]">Par (avg 1st inns)</dt><dd className="num text-[18px]">{f1(v.par)}</dd></div>
+        <div><dt className="text-steel display text-[12px]">Bat first won</dt><dd className="num text-[18px]">{v.batFirstWon} of {v.results}</dd></div>
+        <div><dt className="text-steel display text-[12px]">Chasing won</dt><dd className="num text-[18px]">{v.chaseWon} of {v.results}</dd></div>
+        <div className="col-span-2"><dt className="text-steel display text-[12px]">Spin share of balls</dt>
           <dd>{v.spinPct == null ? <span className="text-steel">Not in the data yet<Dot k="no" why="bowler types not in the data yet" /></span>
             : <><span className="num text-[18px]">{f1(v.spinPct)}%</span>{v.typeKnownPct < TYPE_MIN ? <Dot k="warn" why={`bowler type known for only ${f1(v.typeKnownPct)}% of balls`} /> : null}
               <Note label="Bowler types">Counts only balls whose bowler type is known: {f1(v.typeKnownPct)}% here. Under {TYPE_MIN}% known, the share may be incomplete.</Note></>}</dd></div>

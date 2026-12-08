@@ -24,12 +24,12 @@
  "scope": "in the BBL",
  "squads": {
   "Sydney Thunder": {
-   "source": "players from the last 2 matches: 12 Jan 2026, 16 Jan 2026",
-   "n": 15
+   "source": "official BBL|16 squad (cricket.com.au)",
+   "n": 11
   },
   "Melbourne Stars": {
-   "source": "players from the last 2 matches: 17 Jan 2026, 21 Jan 2026",
-   "n": 11
+   "source": "official BBL|16 squad (cricket.com.au)",
+   "n": 12
   }
  },
  "dataGap": {
@@ -400,15 +400,6 @@
    "sr": 116.33
   },
   {
-   "batter": "MP Stoinis",
-   "bowler": "N McAndrew",
-   "team": "Melbourne Stars",
-   "balls": 47,
-   "runs": 47,
-   "outs": 0,
-   "sr": 100.0
-  },
-  {
    "batter": "CT Bancroft",
    "bowler": "MJ Swepson",
    "team": "Perth Scorchers",
@@ -427,15 +418,6 @@
    "sr": 140.48
   },
   {
-   "batter": "HWR Cartwright",
-   "bowler": "CJ Green",
-   "team": "Perth Scorchers",
-   "balls": 41,
-   "runs": 62,
-   "outs": 1,
-   "sr": 151.22
-  },
-  {
    "batter": "GJ Maxwell",
    "bowler": "T Sangha",
    "team": "Melbourne Stars",
@@ -443,6 +425,15 @@
    "runs": 51,
    "outs": 3,
    "sr": 124.39
+  },
+  {
+   "batter": "HWR Cartwright",
+   "bowler": "CJ Green",
+   "team": "Perth Scorchers",
+   "balls": 41,
+   "runs": 62,
+   "outs": 1,
+   "sr": 151.22
   },
   {
    "batter": "MP Stoinis",
@@ -574,24 +565,6 @@
     }
    },
    {
-    "player": "N McAndrew",
-    "official": null,
-    "data_since": "2016",
-    "matches": 74,
-    "runs": 324,
-    "balls": 215,
-    "outs": 24,
-    "sr": 150.7,
-    "wkts": 68,
-    "balls_bowled": 1367,
-    "econ": 9.02,
-    "last10": {
-     "inns": 10,
-     "runs": 64,
-     "balls": 39
-    }
-   },
-   {
     "player": "SW Billings",
     "official": null,
     "data_since": "2016",
@@ -664,93 +637,39 @@
     }
    },
    {
-    "player": "DJ Willey",
+    "player": "TA Boult",
     "official": null,
-    "data_since": "2015",
-    "matches": 29,
-    "runs": 237,
-    "balls": 214,
-    "outs": 17,
-    "sr": 110.75,
-    "wkts": 28,
-    "balls_bowled": 552,
-    "econ": 7.82,
+    "data_since": "2022",
+    "matches": 8,
+    "runs": 35,
+    "balls": 31,
+    "outs": 1,
+    "sr": 112.9,
+    "wkts": 8,
+    "balls_bowled": 186,
+    "econ": 8.03,
     "last10": {
-     "inns": 10,
-     "runs": 120,
-     "balls": 124
+     "inns": 4,
+     "runs": 35,
+     "balls": 31
     }
    },
    {
-    "player": "TD Andrews",
-    "official": null,
-    "data_since": "2016",
-    "matches": 18,
-    "runs": 98,
-    "balls": 65,
-    "outs": 4,
-    "sr": 150.77,
-    "wkts": 13,
-    "balls_bowled": 330,
-    "econ": 7.82,
-    "last10": {
-     "inns": 8,
-     "runs": 98,
-     "balls": 65
-    }
-   },
-   {
-    "player": "S Konstas",
+    "player": "LH Ferguson",
     "official": null,
     "data_since": "2024",
-    "matches": 14,
-    "runs": 273,
-    "balls": 232,
-    "outs": 14,
-    "sr": 117.67,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 10,
-     "runs": 160,
-     "balls": 151
-    }
-   },
-   {
-    "player": "R Hadley",
-    "official": null,
-    "data_since": "2025",
-    "matches": 4,
-    "runs": 1,
-    "balls": 2,
-    "outs": 1,
-    "sr": 50.0,
-    "wkts": 2,
-    "balls_bowled": 68,
-    "econ": 12.79,
-    "last10": {
-     "inns": 1,
-     "runs": 1,
-     "balls": 2
-    }
-   },
-   {
-    "player": "AP O'Connor",
-    "official": null,
-    "data_since": "2026",
-    "matches": 1,
-    "runs": 0,
-    "balls": 0,
+    "matches": 6,
+    "runs": 9,
+    "balls": 12,
     "outs": 0,
-    "sr": null,
-    "wkts": 1,
-    "balls_bowled": 12,
-    "econ": 8.5,
+    "sr": 75.0,
+    "wkts": 8,
+    "balls_bowled": 144,
+    "econ": 7.17,
     "last10": {
-     "inns": 0,
-     "runs": 0,
-     "balls": 0
+     "inns": 3,
+     "runs": 9,
+     "balls": 12
     }
    }
   ],
@@ -810,21 +729,39 @@
     }
    },
    {
-    "player": "TK Curran",
+    "player": "MT Steketee",
     "official": null,
-    "data_since": "2018",
-    "matches": 51,
-    "runs": 501,
-    "balls": 345,
-    "outs": 25,
-    "sr": 145.22,
-    "wkts": 72,
-    "balls_bowled": 1076,
-    "econ": 8.28,
+    "data_since": "2014",
+    "matches": 77,
+    "runs": 199,
+    "balls": 196,
+    "outs": 27,
+    "sr": 101.53,
+    "wkts": 104,
+    "balls_bowled": 1608,
+    "econ": 8.94,
     "last10": {
      "inns": 10,
-     "runs": 105,
-     "balls": 76
+     "runs": 40,
+     "balls": 36
+    }
+   },
+   {
+    "player": "TS Rogers",
+    "official": null,
+    "data_since": "2017",
+    "matches": 59,
+    "runs": 260,
+    "balls": 225,
+    "outs": 14,
+    "sr": 115.56,
+    "wkts": 76,
+    "balls_bowled": 1282,
+    "econ": 8.39,
+    "last10": {
+     "inns": 10,
+     "runs": 110,
+     "balls": 85
     }
    },
    {
@@ -882,75 +819,75 @@
     }
    },
    {
-    "player": "Haris Rauf",
+    "player": "J Overton",
     "official": null,
-    "data_since": "2019",
-    "matches": 33,
-    "runs": 21,
-    "balls": 29,
-    "outs": 5,
-    "sr": 72.41,
-    "wkts": 56,
-    "balls_bowled": 699,
-    "econ": 7.92,
+    "data_since": "2023",
+    "matches": 28,
+    "runs": 366,
+    "balls": 262,
+    "outs": 12,
+    "sr": 139.69,
+    "wkts": 39,
+    "balls_bowled": 576,
+    "econ": 8.36,
     "last10": {
-     "inns": 7,
-     "runs": 21,
-     "balls": 29
+     "inns": 10,
+     "runs": 125,
+     "balls": 97
     }
    },
    {
-    "player": "JM Clarke",
+    "player": "LC Hatcher",
     "official": null,
     "data_since": "2020",
-    "matches": 43,
-    "runs": 1121,
-    "balls": 833,
-    "outs": 41,
-    "sr": 134.57,
+    "matches": 24,
+    "runs": 46,
+    "balls": 47,
+    "outs": 6,
+    "sr": 97.87,
+    "wkts": 27,
+    "balls_bowled": 509,
+    "econ": 8.69,
+    "last10": {
+     "inns": 9,
+     "runs": 46,
+     "balls": 47
+    }
+   },
+   {
+    "player": "FH Allen",
+    "official": null,
+    "data_since": "2024",
+    "matches": 21,
+    "runs": 647,
+    "balls": 351,
+    "outs": 21,
+    "sr": 184.33,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 226,
-     "balls": 180
+     "runs": 450,
+     "balls": 245
     }
    },
    {
-    "player": "TF Rogers",
+    "player": "T Murphy",
     "official": null,
     "data_since": "2022",
-    "matches": 42,
-    "runs": 767,
-    "balls": 631,
-    "outs": 39,
-    "sr": 121.55,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
+    "matches": 29,
+    "runs": 30,
+    "balls": 35,
+    "outs": 0,
+    "sr": 85.71,
+    "wkts": 21,
+    "balls_bowled": 414,
+    "econ": 6.74,
     "last10": {
-     "inns": 10,
-     "runs": 188,
-     "balls": 154
-    }
-   },
-   {
-    "player": "C Kellaway",
-    "official": null,
-    "data_since": "2022",
-    "matches": 18,
-    "runs": 255,
-    "balls": 207,
-    "outs": 14,
-    "sr": 123.19,
-    "wkts": 0,
-    "balls_bowled": 24,
-    "econ": 9.0,
-    "last10": {
-     "inns": 10,
-     "runs": 185,
-     "balls": 152
+     "inns": 4,
+     "runs": 30,
+     "balls": 35
     }
    }
   ]
@@ -1024,18 +961,6 @@
     "period_from": "2018-12-21"
    },
    {
-    "id": "ef1a8126f021",
-    "kind": "never out",
-    "text": "N McAndrew has never dismissed MP Stoinis in the BBL (data since 2011): 47 runs off 47 balls.",
-    "sample": "47 balls",
-    "score": 1.08,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "coverage not audited for this competition",
-    "period_from": "2020-01-02"
-   },
-   {
     "id": "83f3f0e45b92",
     "kind": "fixture record",
     "text": "The highest total in Sydney Thunder v Melbourne Stars matches in the BBL (data since 2011) is 219/7 by Sydney Thunder (2020).",
@@ -1060,12 +985,11 @@
     "period_from": "2011-12-17"
    }
   ],
-  "all_count": 9,
+  "all_count": 8,
   "dropped": []
  },
  "checks": [
   "fixture not official"
  ],
- "held": false,
- "badge": null
+ "held": false
 }

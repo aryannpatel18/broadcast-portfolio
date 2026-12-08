@@ -25,12 +25,12 @@
  "scope": "in the WPL",
  "squads": {
   "Royal Challengers Bengaluru": {
-   "source": "players from the last 2 matches: 29 Jan 2026, 05 Feb 2026",
-   "n": 11
+   "source": "official WPL 2027 squad (wplt20.com)",
+   "n": 15
   },
   "Mumbai Indians": {
-   "source": "players from the last 2 matches: 26 Jan 2026, 30 Jan 2026",
-   "n": 11
+   "source": "official WPL 2027 squad (wplt20.com)",
+   "n": 14
   }
  },
  "dataGap": {
@@ -400,6 +400,15 @@
  },
  "matchups": [
   {
+   "batter": "Ellyse Perry",
+   "bowler": "Amelia Kerr",
+   "team": "Royal Challengers Bengaluru",
+   "balls": 50,
+   "runs": 69,
+   "outs": 0,
+   "sr": 138.0
+  },
+  {
    "batter": "Richa Ghosh",
    "bowler": "Shabnim Ismail",
    "team": "Royal Challengers Bengaluru",
@@ -407,6 +416,15 @@
    "runs": 42,
    "outs": 0,
    "sr": 85.71
+  },
+  {
+   "batter": "Ellyse Perry",
+   "bowler": "Hayley Matthews",
+   "team": "Royal Challengers Bengaluru",
+   "balls": 45,
+   "runs": 48,
+   "outs": 0,
+   "sr": 106.67
   },
   {
    "batter": "Richa Ghosh",
@@ -418,6 +436,15 @@
    "sr": 147.62
   },
   {
+   "batter": "Ellyse Perry",
+   "bowler": "Nat Sciver-Brunt",
+   "team": "Royal Challengers Bengaluru",
+   "balls": 42,
+   "runs": 48,
+   "outs": 1,
+   "sr": 114.29
+  },
+  {
    "batter": "Smriti Mandhana",
    "bowler": "Shabnim Ismail",
    "team": "Royal Challengers Bengaluru",
@@ -427,13 +454,13 @@
    "sr": 139.47
   },
   {
-   "batter": "Grace Harris",
+   "batter": "Smriti Mandhana",
    "bowler": "Nat Sciver-Brunt",
-   "team": "UP Warriorz",
-   "balls": 36,
-   "runs": 53,
+   "team": "Royal Challengers Bengaluru",
+   "balls": 35,
+   "runs": 39,
    "outs": 2,
-   "sr": 147.22
+   "sr": 111.43
   },
   {
    "batter": "Smriti Mandhana",
@@ -443,35 +470,44 @@
    "runs": 31,
    "outs": 2,
    "sr": 88.57
-  },
-  {
-   "batter": "Smriti Mandhana",
-   "bowler": "Nat Sciver-Brunt",
-   "team": "Royal Challengers Bengaluru",
-   "balls": 35,
-   "runs": 39,
-   "outs": 2,
-   "sr": 111.43
   }
  ],
  "players": {
   "Royal Challengers Bengaluru": [
    {
-    "player": "Grace Harris",
+    "player": "Ellyse Perry",
     "official": null,
     "data_since": "2023",
-    "matches": 31,
-    "runs": 818,
-    "balls": 547,
-    "outs": 27,
-    "sr": 149.54,
-    "wkts": 15,
-    "balls_bowled": 296,
-    "econ": 7.89,
+    "matches": 25,
+    "runs": 972,
+    "balls": 731,
+    "outs": 15,
+    "sr": 132.97,
+    "wkts": 14,
+    "balls_bowled": 314,
+    "econ": 8.25,
     "last10": {
      "inns": 10,
-     "runs": 276,
-     "balls": 155
+     "runs": 473,
+     "balls": 337
+    }
+   },
+   {
+    "player": "Jess Jonassen",
+    "official": null,
+    "data_since": "2023",
+    "matches": 24,
+    "runs": 295,
+    "balls": 213,
+    "outs": 12,
+    "sr": 138.5,
+    "wkts": 33,
+    "balls_bowled": 531,
+    "econ": 7.74,
+    "last10": {
+     "inns": 10,
+     "runs": 169,
+     "balls": 126
     }
    },
    {
@@ -653,6 +689,60 @@
      "runs": 23,
      "balls": 24
     }
+   },
+   {
+    "player": "Chloe Tryon",
+    "official": null,
+    "data_since": "2026",
+    "matches": 5,
+    "runs": 85,
+    "balls": 56,
+    "outs": 3,
+    "sr": 151.79,
+    "wkts": 2,
+    "balls_bowled": 66,
+    "econ": 10.55,
+    "last10": {
+     "inns": 5,
+     "runs": 85,
+     "balls": 56
+    }
+   },
+   {
+    "player": "Vrinda Dinesh",
+    "official": null,
+    "data_since": "2024",
+    "matches": 9,
+    "runs": 102,
+    "balls": 118,
+    "outs": 9,
+    "sr": 86.44,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 9,
+     "runs": 102,
+     "balls": 118
+    }
+   },
+   {
+    "player": "Prema Rawat",
+    "official": null,
+    "data_since": "2025",
+    "matches": 4,
+    "runs": 8,
+    "balls": 4,
+    "outs": 0,
+    "sr": 200.0,
+    "wkts": 3,
+    "balls_bowled": 36,
+    "econ": 10.17,
+    "last10": {
+     "inns": 1,
+     "runs": 8,
+     "balls": 4
+    }
    }
   ],
   "Mumbai Indians": [
@@ -765,6 +855,24 @@
     }
    },
    {
+    "player": "Nicola Carey",
+    "official": null,
+    "data_since": "2026",
+    "matches": 6,
+    "runs": 149,
+    "balls": 105,
+    "outs": 4,
+    "sr": 141.9,
+    "wkts": 7,
+    "balls_bowled": 120,
+    "econ": 8.9,
+    "last10": {
+     "inns": 6,
+     "runs": 149,
+     "balls": 105
+    }
+   },
+   {
     "player": "S Sajana",
     "official": null,
     "data_since": "2024",
@@ -780,6 +888,42 @@
      "inns": 10,
      "runs": 127,
      "balls": 93
+    }
+   },
+   {
+    "player": "Shweta Sehrawat",
+    "official": null,
+    "data_since": "2023",
+    "matches": 26,
+    "runs": 307,
+    "balls": 298,
+    "outs": 25,
+    "sr": 103.02,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 101,
+     "balls": 95
+    }
+   },
+   {
+    "player": "Tara Norris",
+    "official": null,
+    "data_since": "2023",
+    "matches": 5,
+    "runs": 0,
+    "balls": 1,
+    "outs": 1,
+    "sr": 0.0,
+    "wkts": 7,
+    "balls_bowled": 66,
+    "econ": 8.09,
+    "last10": {
+     "inns": 1,
+     "runs": 0,
+     "balls": 1
     }
    },
    {
@@ -801,24 +945,6 @@
     }
    },
    {
-    "player": "PN Khemnar",
-    "official": null,
-    "data_since": "2023",
-    "matches": 9,
-    "runs": 103,
-    "balls": 98,
-    "outs": 7,
-    "sr": 105.1,
-    "wkts": 0,
-    "balls_bowled": 6,
-    "econ": 7.0,
-    "last10": {
-     "inns": 9,
-     "runs": 103,
-     "balls": 98
-    }
-   },
-   {
     "player": "Vaishnavi Sharma",
     "official": null,
     "data_since": "2026",
@@ -834,6 +960,24 @@
      "inns": 0,
      "runs": 0,
      "balls": 0
+    }
+   },
+   {
+    "player": "Disha Kasat",
+    "official": null,
+    "data_since": "2023",
+    "matches": 5,
+    "runs": 11,
+    "balls": 25,
+    "outs": 5,
+    "sr": 44.0,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 4,
+     "runs": 11,
+     "balls": 25
     }
    },
    {
@@ -913,6 +1057,18 @@
     "period_from": "2023-03-05"
    },
    {
+    "id": "a3c6636db655",
+    "kind": "never out",
+    "text": "Amelia Kerr has never dismissed Ellyse Perry in the WPL (data since 2023): 69 runs off 50 balls.",
+    "sample": "50 balls",
+    "score": 1.11,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2023-03-06"
+   },
+   {
     "id": "644f4755712b",
     "kind": "never out",
     "text": "Shabnim Ismail has never dismissed Richa Ghosh in the WPL (data since 2023): 42 runs off 49 balls.",
@@ -949,12 +1105,11 @@
     "period_from": "2023-03-06"
    }
   ],
-  "all_count": 8,
+  "all_count": 9,
   "dropped": []
  },
  "checks": [],
  "held": false,
- "badge": "auto-checked",
  "_display": true,
  "_known": "e27ad537de"
 }

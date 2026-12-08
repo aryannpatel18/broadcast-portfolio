@@ -49,7 +49,7 @@ export default function Crumbs() {
   if (!exact && tail) items.push({ path: null, title: tail });
   return (
     <nav aria-label="Breadcrumb" className="w-full mx-auto max-w-[1200px] px-4 pt-3">
-      <ol className="flex flex-wrap items-center gap-x-1.5 display text-[11px] text-steel">
+      <ol className="flex flex-wrap items-center gap-x-1.5 display text-[12px] text-steel">
         {items.map((c, i) => {
           const last = i === items.length - 1;
           return (

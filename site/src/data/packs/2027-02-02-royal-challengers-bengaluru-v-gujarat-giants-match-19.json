@@ -25,12 +25,12 @@
  "scope": "in the WPL",
  "squads": {
   "Royal Challengers Bengaluru": {
-   "source": "players from the last 2 matches: 29 Jan 2026, 05 Feb 2026",
-   "n": 11
+   "source": "official WPL 2027 squad (wplt20.com)",
+   "n": 15
   },
   "Gujarat Giants": {
-   "source": "players from the last 2 matches: 30 Jan 2026, 03 Feb 2026",
-   "n": 11
+   "source": "official WPL 2027 squad (wplt20.com)",
+   "n": 16
   }
  },
  "dataGap": {
@@ -378,21 +378,39 @@
  "players": {
   "Royal Challengers Bengaluru": [
    {
-    "player": "Grace Harris",
+    "player": "Ellyse Perry",
     "official": null,
     "data_since": "2023",
-    "matches": 31,
-    "runs": 818,
-    "balls": 547,
-    "outs": 27,
-    "sr": 149.54,
-    "wkts": 15,
-    "balls_bowled": 296,
-    "econ": 7.89,
+    "matches": 25,
+    "runs": 972,
+    "balls": 731,
+    "outs": 15,
+    "sr": 132.97,
+    "wkts": 14,
+    "balls_bowled": 314,
+    "econ": 8.25,
     "last10": {
      "inns": 10,
-     "runs": 276,
-     "balls": 155
+     "runs": 473,
+     "balls": 337
+    }
+   },
+   {
+    "player": "Jess Jonassen",
+    "official": null,
+    "data_since": "2023",
+    "matches": 24,
+    "runs": 295,
+    "balls": 213,
+    "outs": 12,
+    "sr": 138.5,
+    "wkts": 33,
+    "balls_bowled": 531,
+    "econ": 7.74,
+    "last10": {
+     "inns": 10,
+     "runs": 169,
+     "balls": 126
     }
    },
    {
@@ -574,6 +592,60 @@
      "runs": 23,
      "balls": 24
     }
+   },
+   {
+    "player": "Chloe Tryon",
+    "official": null,
+    "data_since": "2026",
+    "matches": 5,
+    "runs": 85,
+    "balls": 56,
+    "outs": 3,
+    "sr": 151.79,
+    "wkts": 2,
+    "balls_bowled": 66,
+    "econ": 10.55,
+    "last10": {
+     "inns": 5,
+     "runs": 85,
+     "balls": 56
+    }
+   },
+   {
+    "player": "Vrinda Dinesh",
+    "official": null,
+    "data_since": "2024",
+    "matches": 9,
+    "runs": 102,
+    "balls": 118,
+    "outs": 9,
+    "sr": 86.44,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 9,
+     "runs": 102,
+     "balls": 118
+    }
+   },
+   {
+    "player": "Prema Rawat",
+    "official": null,
+    "data_since": "2025",
+    "matches": 4,
+    "runs": 8,
+    "balls": 4,
+    "outs": 0,
+    "sr": 200.0,
+    "wkts": 3,
+    "balls_bowled": 36,
+    "econ": 10.17,
+    "last10": {
+     "inns": 1,
+     "runs": 8,
+     "balls": 4
+    }
    }
   ],
   "Gujarat Giants": [
@@ -704,6 +776,24 @@
     }
    },
    {
+    "player": "Kim Garth",
+    "official": null,
+    "data_since": "2023",
+    "matches": 15,
+    "runs": 71,
+    "balls": 79,
+    "outs": 3,
+    "sr": 89.87,
+    "wkts": 19,
+    "balls_bowled": 324,
+    "econ": 8.06,
+    "last10": {
+     "inns": 8,
+     "runs": 71,
+     "balls": 79
+    }
+   },
+   {
     "player": "Renuka Singh",
     "official": null,
     "data_since": "2023",
@@ -719,6 +809,24 @@
      "inns": 9,
      "runs": 19,
      "balls": 30
+    }
+   },
+   {
+    "player": "Yastika Bhatia",
+    "official": null,
+    "data_since": "2023",
+    "matches": 28,
+    "runs": 506,
+    "balls": 446,
+    "outs": 27,
+    "sr": 113.45,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 88,
+     "balls": 87
     }
    },
    {
@@ -773,6 +881,60 @@
      "inns": 7,
      "runs": 177,
      "balls": 137
+    }
+   },
+   {
+    "player": "Gunalan Kamalini",
+    "official": null,
+    "data_since": "2025",
+    "matches": 10,
+    "runs": 107,
+    "balls": 102,
+    "outs": 7,
+    "sr": 104.9,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 107,
+     "balls": 102
+    }
+   },
+   {
+    "player": "Jintimani Kalita",
+    "official": null,
+    "data_since": "2023",
+    "matches": 9,
+    "runs": 6,
+    "balls": 8,
+    "outs": 2,
+    "sr": 75.0,
+    "wkts": 1,
+    "balls_bowled": 42,
+    "econ": 8.29,
+    "last10": {
+     "inns": 4,
+     "runs": 6,
+     "balls": 8
+    }
+   },
+   {
+    "player": "Happy Kumari",
+    "official": null,
+    "data_since": "2026",
+    "matches": 2,
+    "runs": 0,
+    "balls": 0,
+    "outs": 0,
+    "sr": null,
+    "wkts": 0,
+    "balls_bowled": 6,
+    "econ": 10.0,
+    "last10": {
+     "inns": 0,
+     "runs": 0,
+     "balls": 0
     }
    }
   ]
@@ -839,7 +1001,6 @@
  },
  "checks": [],
  "held": false,
- "badge": "auto-checked",
  "_display": true,
  "_known": "e27ad537de"
 }

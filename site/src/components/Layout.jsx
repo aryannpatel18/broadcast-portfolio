@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { SITE_URL } from "../lib/contact.js";
 import { Outlet, useLocation } from "react-router-dom";
 import NavV2 from "./NavV2.jsx";
+import ContactBand, { ContactFab } from "./ContactBand.jsx";
 import Crumbs, { CrumbProvider } from "./Crumbs.jsx";
 import meta from "../data/meta.json";
 import { fmtDate } from "../lib/format.js";
@@ -12,11 +13,11 @@ function Ticker() {
   const items = [...meta.ticker, ...meta.ticker];
   return (
     <div className="flex items-center gap-3 py-2 border-b border-rule overflow-hidden" aria-label="Latest matches in the data">
-      <span className="shrink-0 bg-live display text-[11px] px-2 py-0.5">Latest</span>
+      <span className="shrink-0 bg-live display text-[12px] px-2 py-0.5">Latest</span>
       <div className="overflow-hidden flex-1">
         <ul className="ticker-track flex w-max">
           {items.map((t, i) => (
-            <li key={i} className="whitespace-nowrap pr-8 display text-[11px] font-medium" aria-hidden={i >= meta.ticker.length}>
+            <li key={i} className="whitespace-nowrap pr-8 display text-[12px] font-medium" aria-hidden={i >= meta.ticker.length}>
               <span className="text-live">{t.comp}</span> {t.teams}, {t.result}
             </li>
           ))}
@@ -60,6 +61,7 @@ export default function Layout() {
           <Outlet />
         </main>
       </CrumbProvider>
+      {pathname.startsWith("/contact") ? null : <><ContactBand /><ContactFab /></>}
       <footer className="mx-auto w-full max-w-[1200px] px-4 mt-12 pb-8">
         <div className="rule2" />
         <div className="py-4 text-sm text-steel flex flex-wrap gap-x-6 gap-y-1">

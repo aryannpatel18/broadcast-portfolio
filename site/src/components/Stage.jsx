@@ -12,7 +12,7 @@ export function Footer({ dataThrough, footer }) {
       style={{ background: "#03050a", color: "#8b93a7" }}>
       <div className="flex items-center gap-5">
         <span className="display text-[24px] tracking-wider whitespace-nowrap" style={{ color: "#E8B04B" }}>{footer.source || "Cricsheet ball-by-ball"}</span>
-        <span className="flex-1 min-w-0" style={{ fontSize: `${footer.sample}${footer.coverage}`.length > 110 ? 18 : 22 }}>data through {fmtDate(dataThrough)} · {footer.sample} · coverage: {footer.coverage}</span>
+        <span className="flex-1 min-w-0" style={{ fontSize: `${footer.sample}`.length > 110 ? 18 : 22 }}>data through {fmtDate(dataThrough)} · {footer.sample}</span>
         <span className="display text-[24px] tracking-wider whitespace-nowrap" style={{ color: "#F5F3EE" }}>Aryan Patel</span>
       </div>
       {footer.note && <div className="whitespace-nowrap text-[20px] mt-1">{footer.note}</div>}

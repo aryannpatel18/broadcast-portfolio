@@ -61,8 +61,8 @@ function Card({ s, lines }) {
           <p className="mt-2 text-[16px] leading-relaxed">"{s.onair}"</p>
         </div>
         <dl className="mt-5 text-[15px] space-y-3 max-w-[65ch]">
-          <div><dt className="display text-[11px] text-steel">Key numbers</dt><dd className="num text-[14px]">{plainFact(s.numbers)}</dd></div>
-          <div><dt className="display text-[11px] text-steel">Why it matters</dt><dd>{s.why}</dd></div>
+          <div><dt className="display text-[12px] text-steel">Key numbers</dt><dd className="num text-[14px]">{plainFact(s.numbers)}</dd></div>
+          <div><dt className="display text-[12px] text-steel">Why it matters</dt><dd>{s.why}</dd></div>
         </dl>
         <Caveat className="mt-3" label="Sample and coverage">
           Sample: {s.sample}. Coverage: {s.cov_note}{s.verify ? `; scorecards ticked ${s.verify.ticked} of ${s.verify.lines}` : ""}.

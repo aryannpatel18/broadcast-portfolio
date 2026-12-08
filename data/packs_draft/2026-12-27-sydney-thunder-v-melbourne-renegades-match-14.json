@@ -24,12 +24,12 @@
  "scope": "in the BBL",
  "squads": {
   "Sydney Thunder": {
-   "source": "players from the last 2 matches: 12 Jan 2026, 16 Jan 2026",
-   "n": 15
+   "source": "official BBL|16 squad (cricket.com.au)",
+   "n": 11
   },
   "Melbourne Renegades": {
-   "source": "players from the last 2 matches: 15 Jan 2026, 17 Jan 2026",
-   "n": 14
+   "source": "official BBL|16 squad (cricket.com.au)",
+   "n": 11
   }
  },
  "dataGap": {
@@ -390,35 +390,7 @@
    }
   }
  },
- "matchups": [
-  {
-   "batter": "NJ Maddinson",
-   "bowler": "GS Sandhu",
-   "team": "Sydney Sixers",
-   "balls": 36,
-   "runs": 53,
-   "outs": 0,
-   "sr": 147.22
-  },
-  {
-   "batter": "M Gilkes",
-   "bowler": "A Zampa",
-   "team": "Sydney Thunder",
-   "balls": 32,
-   "runs": 32,
-   "outs": 0,
-   "sr": 100.0
-  },
-  {
-   "batter": "NJ Maddinson",
-   "bowler": "A Zampa",
-   "team": "Sydney Sixers",
-   "balls": 30,
-   "runs": 41,
-   "outs": 1,
-   "sr": 136.67
-  }
- ],
+ "matchups": [],
  "players": {
   "Sydney Thunder": [
    {
@@ -512,24 +484,6 @@
     }
    },
    {
-    "player": "N McAndrew",
-    "official": null,
-    "data_since": "2016",
-    "matches": 74,
-    "runs": 324,
-    "balls": 215,
-    "outs": 24,
-    "sr": 150.7,
-    "wkts": 68,
-    "balls_bowled": 1367,
-    "econ": 9.02,
-    "last10": {
-     "inns": 10,
-     "runs": 64,
-     "balls": 39
-    }
-   },
-   {
     "player": "SW Billings",
     "official": null,
     "data_since": "2016",
@@ -602,131 +556,77 @@
     }
    },
    {
-    "player": "DJ Willey",
+    "player": "TA Boult",
     "official": null,
-    "data_since": "2015",
-    "matches": 29,
-    "runs": 237,
-    "balls": 214,
-    "outs": 17,
-    "sr": 110.75,
-    "wkts": 28,
-    "balls_bowled": 552,
-    "econ": 7.82,
+    "data_since": "2022",
+    "matches": 8,
+    "runs": 35,
+    "balls": 31,
+    "outs": 1,
+    "sr": 112.9,
+    "wkts": 8,
+    "balls_bowled": 186,
+    "econ": 8.03,
     "last10": {
-     "inns": 10,
-     "runs": 120,
-     "balls": 124
+     "inns": 4,
+     "runs": 35,
+     "balls": 31
     }
    },
    {
-    "player": "TD Andrews",
-    "official": null,
-    "data_since": "2016",
-    "matches": 18,
-    "runs": 98,
-    "balls": 65,
-    "outs": 4,
-    "sr": 150.77,
-    "wkts": 13,
-    "balls_bowled": 330,
-    "econ": 7.82,
-    "last10": {
-     "inns": 8,
-     "runs": 98,
-     "balls": 65
-    }
-   },
-   {
-    "player": "S Konstas",
+    "player": "LH Ferguson",
     "official": null,
     "data_since": "2024",
-    "matches": 14,
-    "runs": 273,
-    "balls": 232,
-    "outs": 14,
-    "sr": 117.67,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 10,
-     "runs": 160,
-     "balls": 151
-    }
-   },
-   {
-    "player": "R Hadley",
-    "official": null,
-    "data_since": "2025",
-    "matches": 4,
-    "runs": 1,
-    "balls": 2,
-    "outs": 1,
-    "sr": 50.0,
-    "wkts": 2,
-    "balls_bowled": 68,
-    "econ": 12.79,
-    "last10": {
-     "inns": 1,
-     "runs": 1,
-     "balls": 2
-    }
-   },
-   {
-    "player": "AP O'Connor",
-    "official": null,
-    "data_since": "2026",
-    "matches": 1,
-    "runs": 0,
-    "balls": 0,
+    "matches": 6,
+    "runs": 9,
+    "balls": 12,
     "outs": 0,
-    "sr": null,
-    "wkts": 1,
-    "balls_bowled": 12,
-    "econ": 8.5,
+    "sr": 75.0,
+    "wkts": 8,
+    "balls_bowled": 144,
+    "econ": 7.17,
     "last10": {
-     "inns": 0,
-     "runs": 0,
-     "balls": 0
+     "inns": 3,
+     "runs": 9,
+     "balls": 12
     }
    }
   ],
   "Melbourne Renegades": [
    {
-    "player": "A Zampa",
+    "player": "JP Behrendorff",
     "official": null,
     "data_since": "2012",
-    "matches": 116,
-    "runs": 178,
-    "balls": 194,
-    "outs": 24,
-    "sr": 91.75,
-    "wkts": 130,
-    "balls_bowled": 2575,
-    "econ": 7.31,
+    "matches": 112,
+    "runs": 111,
+    "balls": 106,
+    "outs": 9,
+    "sr": 104.72,
+    "wkts": 145,
+    "balls_bowled": 2437,
+    "econ": 7.12,
     "last10": {
      "inns": 10,
-     "runs": 26,
-     "balls": 31
+     "runs": 33,
+     "balls": 35
     }
    },
    {
-    "player": "GS Sandhu",
+    "player": "TS Rogers",
     "official": null,
-    "data_since": "2012",
-    "matches": 81,
-    "runs": 157,
-    "balls": 153,
-    "outs": 13,
-    "sr": 102.61,
-    "wkts": 92,
-    "balls_bowled": 1573,
-    "econ": 8.27,
+    "data_since": "2017",
+    "matches": 59,
+    "runs": 260,
+    "balls": 225,
+    "outs": 14,
+    "sr": 115.56,
+    "wkts": 76,
+    "balls_bowled": 1282,
+    "econ": 8.39,
     "last10": {
      "inns": 10,
-     "runs": 64,
-     "balls": 56
+     "runs": 110,
+     "balls": 85
     }
    },
    {
@@ -820,129 +720,75 @@
     }
    },
    {
-    "player": "TL Seifert",
+    "player": "BAD Manenti",
     "official": null,
-    "data_since": "2024",
-    "matches": 20,
-    "runs": 485,
-    "balls": 355,
-    "outs": 19,
-    "sr": 136.62,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
+    "data_since": "2018",
+    "matches": 40,
+    "runs": 120,
+    "balls": 127,
+    "outs": 13,
+    "sr": 94.49,
+    "wkts": 22,
+    "balls_bowled": 597,
+    "econ": 7.32,
     "last10": {
      "inns": 10,
-     "runs": 285,
-     "balls": 192
+     "runs": 80,
+     "balls": 77
     }
    },
    {
-    "player": "Hassan Khan",
+    "player": "OJ Peake",
     "official": null,
-    "data_since": "2024",
-    "matches": 11,
-    "runs": 179,
+    "data_since": "2025",
+    "matches": 7,
+    "runs": 184,
     "balls": 134,
-    "outs": 10,
-    "sr": 133.58,
-    "wkts": 6,
-    "balls_bowled": 176,
-    "econ": 8.32,
-    "last10": {
-     "inns": 10,
-     "runs": 173,
-     "balls": 130
-    }
-   },
-   {
-    "player": "Mohammad Rizwan",
-    "official": null,
-    "data_since": "2025",
-    "matches": 10,
-    "runs": 187,
-    "balls": 182,
-    "outs": 10,
-    "sr": 102.75,
+    "outs": 6,
+    "sr": 137.31,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
-     "inns": 10,
-     "runs": 187,
-     "balls": 182
+     "inns": 7,
+     "runs": 184,
+     "balls": 134
     }
    },
    {
-    "player": "C Stow",
+    "player": "JM Bairstow",
     "official": null,
-    "data_since": "2025",
-    "matches": 6,
-    "runs": 1,
-    "balls": 2,
+    "data_since": null,
+    "matches": 0,
+    "runs": 0,
+    "balls": 0,
     "outs": 0,
-    "sr": 50.0,
-    "wkts": 6,
-    "balls_bowled": 119,
-    "econ": 7.36,
-    "last10": {
-     "inns": 1,
-     "runs": 1,
-     "balls": 2
-    }
-   },
-   {
-    "player": "SM Elliott",
-    "official": null,
-    "data_since": "2021",
-    "matches": 6,
-    "runs": 23,
-    "balls": 32,
-    "outs": 4,
-    "sr": 71.88,
-    "wkts": 5,
-    "balls_bowled": 95,
-    "econ": 7.96,
-    "last10": {
-     "inns": 5,
-     "runs": 23,
-     "balls": 32
-    }
-   },
-   {
-    "player": "HT Dixon",
-    "official": null,
-    "data_since": "2025",
-    "matches": 4,
-    "runs": 26,
-    "balls": 24,
-    "outs": 4,
-    "sr": 108.33,
+    "sr": null,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
-     "inns": 4,
-     "runs": 26,
-     "balls": 24
+     "inns": 0,
+     "runs": 0,
+     "balls": 0
     }
    },
    {
-    "player": "MW Archer",
+    "player": "MG Bracewell",
     "official": null,
-    "data_since": "2026",
-    "matches": 1,
-    "runs": 2,
-    "balls": 9,
-    "outs": 1,
-    "sr": 22.22,
+    "data_since": null,
+    "matches": 0,
+    "runs": 0,
+    "balls": 0,
+    "outs": 0,
+    "sr": null,
     "wkts": 0,
-    "balls_bowled": 12,
-    "econ": 7.5,
+    "balls_bowled": 0,
+    "econ": null,
     "last10": {
-     "inns": 1,
-     "runs": 2,
-     "balls": 9
+     "inns": 0,
+     "runs": 0,
+     "balls": 0
     }
    }
   ]
@@ -1022,6 +868,5 @@
  "checks": [
   "fixture not official"
  ],
- "held": false,
- "badge": null
+ "held": false
 }

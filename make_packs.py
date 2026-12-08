@@ -18,6 +18,7 @@ from packs import sections as S
 from packs.data import DATA, deliveries, grounds, matches, slugify
 from packs.facts import Facts
 from packs.recent import team_gaps
+from packs.current_squads import current_squads
 
 OUT = Path(__file__).resolve().parent / "site" / "src" / "data" / "packs"
 DRAFTS = DATA / "packs_draft"
@@ -116,7 +117,13 @@ def build(fx):
     m_all = matches()
     m = m_all[m_all.comp == fx.competition].sort_values(["date", "match_id"])
     d = deliveries(fx.competition)
-    sq, sq_src = S.squads(fx, m, load_override(fx.slug))
+    # Squads: data/squads/<slug>.csv if present, else the season's official squad file (BBL|16, WPL 2027: packs/current_squads.py),
+    # else each team's last 2 matches. Star matchups and facts may only use players in the two actual squads (Aryan, 8 Dec 2026).
+    ov, ov_label = load_override(fx.slug), "squad file"
+    if ov is None:
+        ov, ov_label = current_squads(fx.competition, fx.series)
+    sq, sq_src = S.squads(fx, m, ov)
+    sq_src = {t: (ov_label if v == "squad file" else v) for t, v in sq_src.items()}
     venues = grounds().get(fx.venue, [])
     S.DROPPED_MILESTONES.clear()
     ms = S.milestones(fx, d, sq)

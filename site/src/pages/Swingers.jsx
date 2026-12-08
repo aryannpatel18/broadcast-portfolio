@@ -14,7 +14,7 @@ const sgn = (v, d = 2) => `${v >= 0 ? "+" : "−"}${Math.abs(v).toFixed(d)}`;
 const VCLASS = { "clearly positive": "cov-clear", "clearly negative": "cov-gap", "within margin": "cov-unchecked" };
 
 function Verdict({ v }) {
-  return <span className={`display text-[11px] ${v === "clearly positive" ? "text-live" : "text-steel"}`}>{v}</span>;
+  return <span className={`display text-[12px] ${v === "clearly positive" ? "text-live" : "text-steel"}`}>{v}</span>;
 }
 
 function Toggle({ options, value, onChange, label }) {
@@ -22,7 +22,7 @@ function Toggle({ options, value, onChange, label }) {
     <div role="group" aria-label={label} className="flex flex-wrap gap-1">
       {options.map(([k, lab]) => (
         <button key={k} onClick={() => onChange(k)} aria-pressed={value === k}
-          className={`display text-[11px] px-2.5 py-1.5 border ${value === k ? "bg-live border-transparent" : "border-rule hover:text-live"}`}>
+          className={`display text-[12px] px-2.5 py-1.5 border ${value === k ? "bg-live border-transparent" : "border-rule hover:text-live"}`}>
           {lab}
         </button>
       ))}
@@ -39,15 +39,15 @@ function Calibration({ c }) {
       {[0, 25, 50, 75, 100].map((v) => (
         <g key={v}>
           <line x1={x(0)} x2={x(100)} y1={y(v)} y2={y(v)} stroke="var(--rule-soft)" />
-          <text x={P - 6} y={y(v) + 4} textAnchor="end" fontSize="10" fill="var(--steel)">{v}%</text>
-          <text x={x(v)} y={H - P + 16} textAnchor="middle" fontSize="10" fill="var(--steel)">{v}%</text>
+          <text x={P - 6} y={y(v) + 4} textAnchor="end" fontSize="12" fill="var(--steel)">{v}%</text>
+          <text x={x(v)} y={H - P + 16} textAnchor="middle" fontSize="12" fill="var(--steel)">{v}%</text>
         </g>
       ))}
       <line x1={x(0)} y1={y(0)} x2={x(100)} y2={y(100)} stroke="var(--steel)" strokeDasharray="3 4" />
       <polyline fill="none" stroke="var(--live)" strokeWidth="2.5" points={c.calibration.map((b) => `${x(b.said)},${y(b.won)}`).join(" ")} />
       {c.calibration.map((b) => <circle key={b.bin} cx={x(b.said)} cy={y(b.won)} r="4" fill="var(--live)"><title>{`Said ${b.said}%, won ${b.won}% (${b.matches} matches)`}</title></circle>)}
-      <text x={x(50)} y={H - 4} textAnchor="middle" fontSize="11" fill="var(--steel)">look-up said</text>
-      <text x={10} y={y(50)} textAnchor="middle" fontSize="11" fill="var(--steel)" transform={`rotate(-90 10 ${y(50)})`}>sides won</text>
+      <text x={x(50)} y={H - 4} textAnchor="middle" fontSize="12" fill="var(--steel)">look-up said</text>
+      <text x={10} y={y(50)} textAnchor="middle" fontSize="12" fill="var(--steel)" transform={`rotate(-90 10 ${y(50)})`}>sides won</text>
     </svg>
   );
 }
@@ -114,13 +114,13 @@ export default function Swingers() {
           <div className="data-panel cut p-5">
             <div className="display text-xs opacity-70">{L.name} · {L.team} · {L.matches} matches</div>
             <div className="grid grid-cols-2 gap-4 mt-4">
-              <div><div className="big text-5xl text-live leading-none">{sgn(L.adj)}</div><div className="display text-[10px] opacity-60 mt-1">role-adjusted wins</div><div className="text-[11px] opacity-50">± {L.adjMargin.toFixed(2)} (95%)</div></div>
-              <div><div className="big text-5xl leading-none">{sgn(L.perMatch, 3)}</div><div className="display text-[10px] opacity-60 mt-1">per match</div></div>
+              <div><div className="big text-5xl text-live leading-none">{sgn(L.adj)}</div><div className="display text-[12px] opacity-60 mt-1">role-adjusted wins</div><div className="text-[12px] opacity-50">± {L.adjMargin.toFixed(2)} (95%)</div></div>
+              <div><div className="big text-5xl leading-none">{sgn(L.perMatch, 3)}</div><div className="display text-[12px] opacity-60 mt-1">per match</div></div>
             </div>
             <div className="mt-5 grid gap-2">
               {[["Swing rank", L.rank], [`${L.statName[0].toUpperCase()}${L.statName.slice(1)} rank`, L.statRank]].map(([k, v]) => (
                 <div key={k} className="grid grid-cols-[110px_1fr_70px] items-center gap-3">
-                  <span className="display text-[11px] opacity-70">{k}</span>
+                  <span className="display text-[12px] opacity-70">{k}</span>
                   <div className="h-3 bg-track"><div className="bar h-3 origin-left" style={{ width: `${100 * (1 - (v - 1) / L.n)}%`, background: "var(--acc)" }} /></div>
                   <span className="num text-sm text-right">{v} of {L.n}</span>
                 </div>

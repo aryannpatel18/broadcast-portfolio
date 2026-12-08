@@ -29,7 +29,7 @@ export function CovDot({ c, note, toVerify = false }) {
 export function InfoButton({ open, onClick, controls, label = "Details" }) {
   return (
     <button type="button" onClick={onClick} aria-expanded={open} aria-controls={controls} title={label}
-      className="info-btn no-print ml-1.5 align-middle inline-grid place-items-center w-[18px] h-[18px] rounded-full border border-current text-[11px] leading-none text-steel hover:text-ink">
+      className="info-btn no-print ml-1.5 align-middle inline-grid place-items-center w-[18px] h-[18px] rounded-full border border-current text-[12px] leading-none text-steel hover:text-ink">
       <span aria-hidden="true" className="font-serif italic">i</span><span className="sr-only">{open ? "Hide" : "Show"} {label.toLowerCase()}</span>
     </button>
   );
@@ -84,7 +84,7 @@ export function Caveat({ children, label = "About these numbers", className = ""
   if (!children) return null;
   return (
     <div className={`text-[12px] text-steel ${className}`}>
-      <span className="display text-[10px] align-middle">{label}</span><InfoButton open={info.open} onClick={info.toggle} controls={info.id} label={typeof label === "string" ? label : "About these numbers"} />
+      <span className="display text-[12px] align-middle">{label}</span><InfoButton open={info.open} onClick={info.toggle} controls={info.id} label={typeof label === "string" ? label : "About these numbers"} />
       <InfoPanel info={info} className="!text-[13px]">{children}</InfoPanel>
     </div>
   );

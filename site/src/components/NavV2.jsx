@@ -35,11 +35,11 @@ function Panel({ g, open, setOpen, current }) {
       <button ref={btn} aria-expanded={isOpen} aria-controls={`mega-${g.id}`} className={cls}
         onClick={() => setOpen(isOpen ? null : g.id)}
         onKeyDown={(e) => { if (["Enter", " ", "ArrowDown"].includes(e.key)) { e.preventDefault(); if (panel.current) panel.current.dataset.kb = "1"; setOpen(g.id); } }}>
-        {g.label}<span aria-hidden="true" className="text-[9px]">▼</span>
+        {g.label}<span aria-hidden="true" className="text-[12px]">▼</span>
       </button>
       <div id={`mega-${g.id}`} ref={panel} hidden={!isOpen} className="absolute left-0 right-0 top-full z-50 bg-studio border-y border-rule">
         <div className="mx-auto max-w-[1200px] px-4 py-5">
-          <div className="display text-[11px] text-live mb-3">{g.label}</div>
+          <div className="display text-[12px] text-live mb-3">{g.label}</div>
           <ul className="grid grid-cols-2 lg:grid-cols-4 gap-3">
             {list.map((p) => (
               <li key={p.path}>

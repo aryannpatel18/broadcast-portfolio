@@ -25,12 +25,12 @@
  "scope": "in the WPL",
  "squads": {
   "Gujarat Giants": {
-   "source": "players from the last 2 matches: 30 Jan 2026, 03 Feb 2026",
-   "n": 11
+   "source": "official WPL 2027 squad (wplt20.com)",
+   "n": 16
   },
   "Delhi Capitals": {
-   "source": "players from the last 2 matches: 03 Feb 2026, 05 Feb 2026",
-   "n": 11
+   "source": "official WPL 2027 squad (wplt20.com)",
+   "n": 12
   }
  },
  "dataGap": {
@@ -426,6 +426,15 @@
    "sr": 115.22
   },
   {
+   "batter": "Yastika Bhatia",
+   "bowler": "Marizanne Kapp",
+   "team": "Mumbai Indians",
+   "balls": 39,
+   "runs": 42,
+   "outs": 3,
+   "sr": 107.69
+  },
+  {
    "batter": "Sophie Devine",
    "bowler": "Marizanne Kapp",
    "team": "Royal Challengers Bengaluru",
@@ -582,6 +591,24 @@
     }
    },
    {
+    "player": "Kim Garth",
+    "official": null,
+    "data_since": "2023",
+    "matches": 15,
+    "runs": 71,
+    "balls": 79,
+    "outs": 3,
+    "sr": 89.87,
+    "wkts": 19,
+    "balls_bowled": 324,
+    "econ": 8.06,
+    "last10": {
+     "inns": 8,
+     "runs": 71,
+     "balls": 79
+    }
+   },
+   {
     "player": "Renuka Singh",
     "official": null,
     "data_since": "2023",
@@ -597,6 +624,24 @@
      "inns": 9,
      "runs": 19,
      "balls": 30
+    }
+   },
+   {
+    "player": "Yastika Bhatia",
+    "official": null,
+    "data_since": "2023",
+    "matches": 28,
+    "runs": 506,
+    "balls": 446,
+    "outs": 27,
+    "sr": 113.45,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 88,
+     "balls": 87
     }
    },
    {
@@ -652,6 +697,60 @@
      "runs": 177,
      "balls": 137
     }
+   },
+   {
+    "player": "Gunalan Kamalini",
+    "official": null,
+    "data_since": "2025",
+    "matches": 10,
+    "runs": 107,
+    "balls": 102,
+    "outs": 7,
+    "sr": 104.9,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 107,
+     "balls": 102
+    }
+   },
+   {
+    "player": "Jintimani Kalita",
+    "official": null,
+    "data_since": "2023",
+    "matches": 9,
+    "runs": 6,
+    "balls": 8,
+    "outs": 2,
+    "sr": 75.0,
+    "wkts": 1,
+    "balls_bowled": 42,
+    "econ": 8.29,
+    "last10": {
+     "inns": 4,
+     "runs": 6,
+     "balls": 8
+    }
+   },
+   {
+    "player": "Happy Kumari",
+    "official": null,
+    "data_since": "2026",
+    "matches": 2,
+    "runs": 0,
+    "balls": 0,
+    "outs": 0,
+    "sr": null,
+    "wkts": 0,
+    "balls_bowled": 6,
+    "econ": 10.0,
+    "last10": {
+     "inns": 0,
+     "runs": 0,
+     "balls": 0
+    }
    }
   ],
   "Delhi Capitals": [
@@ -692,24 +791,6 @@
     }
    },
    {
-    "player": "Jemimah Rodrigues",
-    "official": null,
-    "data_since": "2023",
-    "matches": 34,
-    "runs": 771,
-    "balls": 549,
-    "outs": 26,
-    "sr": 140.44,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 10,
-     "runs": 264,
-     "balls": 186
-    }
-   },
-   {
     "player": "Chinelle Henry",
     "official": null,
     "data_since": "2025",
@@ -725,6 +806,24 @@
      "inns": 10,
      "runs": 176,
      "balls": 114
+    }
+   },
+   {
+    "player": "Jemimah Rodrigues",
+    "official": null,
+    "data_since": "2023",
+    "matches": 34,
+    "runs": 771,
+    "balls": 549,
+    "outs": 26,
+    "sr": 140.44,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 264,
+     "balls": 186
     }
    },
    {
@@ -746,6 +845,24 @@
     }
    },
    {
+    "player": "Annabel Sutherland",
+    "official": null,
+    "data_since": "2023",
+    "matches": 17,
+    "runs": 150,
+    "balls": 137,
+    "outs": 12,
+    "sr": 109.49,
+    "wkts": 13,
+    "balls_bowled": 366,
+    "econ": 8.59,
+    "last10": {
+     "inns": 10,
+     "runs": 122,
+     "balls": 101
+    }
+   },
+   {
     "player": "N Sree Charani",
     "official": null,
     "data_since": "2025",
@@ -764,21 +881,21 @@
     }
    },
    {
-    "player": "S Rana",
+    "player": "Kiran Navgire",
     "official": null,
     "data_since": "2023",
-    "matches": 27,
-    "runs": 136,
-    "balls": 104,
-    "outs": 11,
-    "sr": 130.77,
-    "wkts": 13,
-    "balls_bowled": 385,
-    "econ": 9.32,
+    "matches": 30,
+    "runs": 435,
+    "balls": 323,
+    "outs": 30,
+    "sr": 134.67,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 122,
-     "balls": 89
+     "runs": 63,
+     "balls": 46
     }
    },
    {
@@ -818,24 +935,6 @@
     }
    },
    {
-    "player": "Lizelle Lee",
-    "official": null,
-    "data_since": "2026",
-    "matches": 10,
-    "runs": 320,
-    "balls": 230,
-    "outs": 10,
-    "sr": 139.13,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 10,
-     "runs": 320,
-     "balls": 230
-    }
-   },
-   {
     "player": "Niki Prasad",
     "official": null,
     "data_since": "2025",
@@ -851,6 +950,24 @@
      "inns": 7,
      "runs": 153,
      "balls": 128
+    }
+   },
+   {
+    "player": "LK Hamilton",
+    "official": null,
+    "data_since": "2026",
+    "matches": 2,
+    "runs": 36,
+    "balls": 19,
+    "outs": 1,
+    "sr": 189.47,
+    "wkts": 0,
+    "balls_bowled": 44,
+    "econ": 9.95,
+    "last10": {
+     "inns": 1,
+     "runs": 36,
+     "balls": 19
     }
    }
   ]
@@ -905,7 +1022,6 @@
  },
  "checks": [],
  "held": false,
- "badge": "auto-checked",
  "_display": true,
  "_known": "e27ad537de"
 }

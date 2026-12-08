@@ -24,12 +24,12 @@
  "scope": "in the BBL",
  "squads": {
   "Melbourne Renegades": {
-   "source": "players from the last 2 matches: 15 Jan 2026, 17 Jan 2026",
-   "n": 14
+   "source": "official BBL|16 squad (cricket.com.au)",
+   "n": 11
   },
   "Brisbane Heat": {
-   "source": "players from the last 2 matches: 14 Jan 2026, 18 Jan 2026",
-   "n": 11
+   "source": "official BBL|16 squad (cricket.com.au)",
+   "n": 14
   }
  },
  "dataGap": {
@@ -388,22 +388,31 @@
  },
  "matchups": [
   {
-   "batter": "MT Renshaw",
-   "bowler": "A Zampa",
+   "batter": "JJ Peirson",
+   "bowler": "JP Behrendorff",
    "team": "Brisbane Heat",
    "balls": 48,
-   "runs": 49,
+   "runs": 53,
    "outs": 2,
-   "sr": 102.08
+   "sr": 110.42
   },
   {
-   "batter": "JJ Peirson",
-   "bowler": "A Zampa",
+   "batter": "M Bryant",
+   "bowler": "JP Behrendorff",
    "team": "Brisbane Heat",
-   "balls": 40,
-   "runs": 52,
-   "outs": 0,
-   "sr": 130.0
+   "balls": 46,
+   "runs": 46,
+   "outs": 5,
+   "sr": 100.0
+  },
+  {
+   "batter": "MT Renshaw",
+   "bowler": "TS Rogers",
+   "team": "Adelaide Strikers",
+   "balls": 34,
+   "runs": 42,
+   "outs": 2,
+   "sr": 123.53
   },
   {
    "batter": "MT Renshaw",
@@ -413,6 +422,15 @@
    "runs": 63,
    "outs": 0,
    "sr": 190.91
+  },
+  {
+   "batter": "UT Khawaja",
+   "bowler": "JP Behrendorff",
+   "team": "Sydney Thunder",
+   "balls": 32,
+   "runs": 47,
+   "outs": 1,
+   "sr": 146.88
   },
   {
    "batter": "CP Jewell",
@@ -427,39 +445,39 @@
  "players": {
   "Melbourne Renegades": [
    {
-    "player": "A Zampa",
+    "player": "JP Behrendorff",
     "official": null,
     "data_since": "2012",
-    "matches": 116,
-    "runs": 178,
-    "balls": 194,
-    "outs": 24,
-    "sr": 91.75,
-    "wkts": 130,
-    "balls_bowled": 2575,
-    "econ": 7.31,
+    "matches": 112,
+    "runs": 111,
+    "balls": 106,
+    "outs": 9,
+    "sr": 104.72,
+    "wkts": 145,
+    "balls_bowled": 2437,
+    "econ": 7.12,
     "last10": {
      "inns": 10,
-     "runs": 26,
-     "balls": 31
+     "runs": 33,
+     "balls": 35
     }
    },
    {
-    "player": "GS Sandhu",
+    "player": "TS Rogers",
     "official": null,
-    "data_since": "2012",
-    "matches": 81,
-    "runs": 157,
-    "balls": 153,
-    "outs": 13,
-    "sr": 102.61,
-    "wkts": 92,
-    "balls_bowled": 1573,
-    "econ": 8.27,
+    "data_since": "2017",
+    "matches": 59,
+    "runs": 260,
+    "balls": 225,
+    "outs": 14,
+    "sr": 115.56,
+    "wkts": 76,
+    "balls_bowled": 1282,
+    "econ": 8.39,
     "last10": {
      "inns": 10,
-     "runs": 64,
-     "balls": 56
+     "runs": 110,
+     "balls": 85
     }
    },
    {
@@ -553,129 +571,75 @@
     }
    },
    {
-    "player": "TL Seifert",
+    "player": "BAD Manenti",
     "official": null,
-    "data_since": "2024",
-    "matches": 20,
-    "runs": 485,
-    "balls": 355,
-    "outs": 19,
-    "sr": 136.62,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
+    "data_since": "2018",
+    "matches": 40,
+    "runs": 120,
+    "balls": 127,
+    "outs": 13,
+    "sr": 94.49,
+    "wkts": 22,
+    "balls_bowled": 597,
+    "econ": 7.32,
     "last10": {
      "inns": 10,
-     "runs": 285,
-     "balls": 192
+     "runs": 80,
+     "balls": 77
     }
    },
    {
-    "player": "Hassan Khan",
+    "player": "OJ Peake",
     "official": null,
-    "data_since": "2024",
-    "matches": 11,
-    "runs": 179,
+    "data_since": "2025",
+    "matches": 7,
+    "runs": 184,
     "balls": 134,
-    "outs": 10,
-    "sr": 133.58,
-    "wkts": 6,
-    "balls_bowled": 176,
-    "econ": 8.32,
-    "last10": {
-     "inns": 10,
-     "runs": 173,
-     "balls": 130
-    }
-   },
-   {
-    "player": "Mohammad Rizwan",
-    "official": null,
-    "data_since": "2025",
-    "matches": 10,
-    "runs": 187,
-    "balls": 182,
-    "outs": 10,
-    "sr": 102.75,
+    "outs": 6,
+    "sr": 137.31,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
-     "inns": 10,
-     "runs": 187,
-     "balls": 182
+     "inns": 7,
+     "runs": 184,
+     "balls": 134
     }
    },
    {
-    "player": "C Stow",
+    "player": "JM Bairstow",
     "official": null,
-    "data_since": "2025",
-    "matches": 6,
-    "runs": 1,
-    "balls": 2,
+    "data_since": null,
+    "matches": 0,
+    "runs": 0,
+    "balls": 0,
     "outs": 0,
-    "sr": 50.0,
-    "wkts": 6,
-    "balls_bowled": 119,
-    "econ": 7.36,
-    "last10": {
-     "inns": 1,
-     "runs": 1,
-     "balls": 2
-    }
-   },
-   {
-    "player": "SM Elliott",
-    "official": null,
-    "data_since": "2021",
-    "matches": 6,
-    "runs": 23,
-    "balls": 32,
-    "outs": 4,
-    "sr": 71.88,
-    "wkts": 5,
-    "balls_bowled": 95,
-    "econ": 7.96,
-    "last10": {
-     "inns": 5,
-     "runs": 23,
-     "balls": 32
-    }
-   },
-   {
-    "player": "HT Dixon",
-    "official": null,
-    "data_since": "2025",
-    "matches": 4,
-    "runs": 26,
-    "balls": 24,
-    "outs": 4,
-    "sr": 108.33,
+    "sr": null,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
-     "inns": 4,
-     "runs": 26,
-     "balls": 24
+     "inns": 0,
+     "runs": 0,
+     "balls": 0
     }
    },
    {
-    "player": "MW Archer",
+    "player": "MG Bracewell",
     "official": null,
-    "data_since": "2026",
-    "matches": 1,
-    "runs": 2,
-    "balls": 9,
-    "outs": 1,
-    "sr": 22.22,
+    "data_since": null,
+    "matches": 0,
+    "runs": 0,
+    "balls": 0,
+    "outs": 0,
+    "sr": null,
     "wkts": 0,
-    "balls_bowled": 12,
-    "econ": 7.5,
+    "balls_bowled": 0,
+    "econ": null,
     "last10": {
-     "inns": 1,
-     "runs": 2,
-     "balls": 9
+     "inns": 0,
+     "runs": 0,
+     "balls": 0
     }
    }
   ],
@@ -714,6 +678,24 @@
      "inns": 10,
      "runs": 324,
      "balls": 211
+    }
+   },
+   {
+    "player": "TK Curran",
+    "official": null,
+    "data_since": "2018",
+    "matches": 51,
+    "runs": 501,
+    "balls": 345,
+    "outs": 25,
+    "sr": 145.22,
+    "wkts": 72,
+    "balls_bowled": 1076,
+    "econ": 8.28,
+    "last10": {
+     "inns": 10,
+     "runs": 105,
+     "balls": 76
     }
    },
    {
@@ -825,6 +807,24 @@
     }
    },
    {
+    "player": "SH Johnson",
+    "official": null,
+    "data_since": "2023",
+    "matches": 28,
+    "runs": 48,
+    "balls": 38,
+    "outs": 6,
+    "sr": 126.32,
+    "wkts": 41,
+    "balls_bowled": 626,
+    "econ": 7.55,
+    "last10": {
+     "inns": 8,
+     "runs": 48,
+     "balls": 38
+    }
+   },
+   {
     "player": "M Labuschagne",
     "official": null,
     "data_since": "2017",
@@ -861,21 +861,39 @@
     }
    },
    {
-    "player": "Zaman Khan",
+    "player": "BJ Jacobs",
     "official": null,
-    "data_since": "2023",
-    "matches": 7,
-    "runs": 7,
-    "balls": 4,
+    "data_since": null,
+    "matches": 0,
+    "runs": 0,
+    "balls": 0,
     "outs": 0,
-    "sr": 175.0,
-    "wkts": 10,
-    "balls_bowled": 152,
-    "econ": 8.41,
+    "sr": null,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
     "last10": {
-     "inns": 2,
-     "runs": 7,
-     "balls": 4
+     "inns": 0,
+     "runs": 0,
+     "balls": 0
+    }
+   },
+   {
+    "player": "RT Robinson",
+    "official": null,
+    "data_since": null,
+    "matches": 0,
+    "runs": 0,
+    "balls": 0,
+    "outs": 0,
+    "sr": null,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 0,
+     "runs": 0,
+     "balls": 0
     }
    }
   ]
@@ -899,6 +917,18 @@
     "coverage": "unchecked",
     "coverage_note": "coverage not audited for this competition",
     "period_from": "2026-01-01"
+   },
+   {
+    "id": "5d9477c72cda",
+    "kind": "bowler v batter",
+    "text": "JP Behrendorff has dismissed M Bryant 5 times in the BBL (data since 2011), in 46 balls.",
+    "sample": "46 balls",
+    "score": 1.04,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2019-01-05"
    },
    {
     "id": "19102dc95ea3",
@@ -925,12 +955,11 @@
     "period_from": "2012-01-12"
    }
   ],
-  "all_count": 4,
+  "all_count": 5,
   "dropped": []
  },
  "checks": [
   "fixture not official"
  ],
- "held": false,
- "badge": null
+ "held": false
 }
