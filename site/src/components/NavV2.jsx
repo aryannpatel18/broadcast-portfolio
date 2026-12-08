@@ -27,7 +27,7 @@ function Panel({ g, open, setOpen, current }) {
     else if (e.key === "ArrowDown") { e.preventDefault(); l[Math.min(i + 1, l.length - 1)]?.focus(); }
     else if (e.key === "ArrowUp") { e.preventDefault(); i <= 0 ? btn.current?.focus() : l[i - 1].focus(); }
   };
-  const cls = `display text-[13px] px-3 h-full inline-flex items-center gap-1.5 border-b-[3px] ${current ? "border-live" : "border-transparent"} hover:text-live`;
+  const cls = `display text-[13px] px-3 h-full inline-flex items-center gap-2 border-b-[3px] ${current ? "border-live" : "border-transparent"} hover:text-live`;
   if (list.length <= 1) return <li className="flex"><Link to={list[0]?.path || g.path} className={cls}>{g.label}</Link></li>;
   return (
     // The item fills the bar's height (no gap above the panel) and closing waits a moment, so the pointer can reach the panel.
@@ -38,7 +38,7 @@ function Panel({ g, open, setOpen, current }) {
         {g.label}<span aria-hidden="true" className="text-[12px]">▼</span>
       </button>
       <div id={`mega-${g.id}`} ref={panel} hidden={!isOpen} className="absolute left-0 right-0 top-full z-50 bg-studio border-y border-rule">
-        <div className="mx-auto max-w-[1200px] px-4 py-5">
+        <div className="wrap py-5">
           <div className="display text-[12px] text-live mb-3">{g.label}</div>
           <ul className="grid grid-cols-2 lg:grid-cols-4 gap-3">
             {list.map((p) => (
@@ -72,10 +72,10 @@ function MobileMenu({ onClose }) {
     return () => { document.body.style.overflow = prev; document.removeEventListener("keydown", key); };
   }, []);
   return (
-    <div ref={ref} role="dialog" aria-modal="true" aria-label="Site menu" className="fixed inset-0 z-[60] bg-studio text-ink overflow-y-auto px-4 pb-10">
+    <div ref={ref} role="dialog" aria-modal="true" aria-label="Site menu" className="fixed inset-0 z-[60] bg-studio text-ink overflow-y-auto px-4 pb-12">
       <div className="flex items-center justify-between py-4 border-b border-rule">
         <span className="head text-2xl">Aryan Patel</span>
-        <button onClick={onClose} className="display text-[13px] border border-current px-3 py-1.5">Close</button>
+        <button onClick={onClose} className="display text-[13px] border border-current px-3 py-2">Close</button>
       </div>
       <div className="mt-4"><SearchBox wide onDone={onClose} /></div>
       {GROUPS.filter((g) => items(g).length).map((g) => (
@@ -136,7 +136,7 @@ export default function NavV2() {
   const cur = groupOf(pathname);
   return (
     <nav data-nav2 aria-label="Main" className="sticky top-0 z-40 bg-studio border-b border-rule">
-      <div className="relative mx-auto max-w-[1200px] px-4 h-12 flex items-center gap-4">
+      <div className="relative wrap h-12 flex items-center gap-4">
         {pathname === "/" ? null : <Link to="/" className="head text-[1.35rem] leading-none whitespace-nowrap shrink-0">Aryan Patel</Link>}
         <ul className="hidden lg:flex flex-1 justify-center items-stretch self-stretch gap-1">
           {GROUPS.filter((g) => items(g).length).map((g) => <Panel key={g.id} g={g} open={open} setOpen={setOpen} current={cur === g.id} />)}
@@ -144,8 +144,8 @@ export default function NavV2() {
         <div className="ml-auto lg:ml-0 flex items-center gap-1 shrink-0">
           <button className={ICON} aria-label="Search" aria-expanded={find} aria-controls="site-search" title="Search ( / )" onClick={() => setFind(!find)}><SearchIcon /></button>
           <ThemeToggle />
-          <Link to="/contact" className="hidden sm:inline-block display text-[13px] bg-live text-[var(--on-live)] px-4 py-1.5 ml-2">Contact</Link>
-          <button className="lg:hidden display text-[13px] py-2.5 pl-3 inline-flex items-center gap-2" aria-haspopup="dialog" aria-expanded={menu} onClick={() => setMenu(true)}>
+          <Link to="/contact" className="hidden sm:inline-block display text-[13px] bg-live text-[var(--on-live)] px-4 py-2 ml-2">Contact</Link>
+          <button className="lg:hidden display text-[13px] py-3 pl-3 inline-flex items-center gap-2" aria-haspopup="dialog" aria-expanded={menu} onClick={() => setMenu(true)}>
             <span aria-hidden="true" className="inline-block w-4 border-t-2 border-b-2 border-current h-2.5 relative"><span className="absolute left-0 right-0 top-[2px] border-t-2 border-current" /></span>
             Menu
           </button>

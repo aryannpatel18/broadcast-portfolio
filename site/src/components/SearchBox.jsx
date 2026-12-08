@@ -28,7 +28,7 @@ export default function SearchBox({ autoFocus = false, onDone, wide = false, hot
         <input id={wide ? "q-wide" : "q"} ref={ref} value={q} onFocus={() => { load(); setOpen(true); }} onChange={(e) => { setQ(e.target.value); setOpen(true); }}
           onKeyDown={(e) => { if (e.key === "Escape") { setOpen(false); ref.current?.blur(); } }}
           placeholder={hotkey ? "Search  ( / )" : "Search players, teams, matches"} autoComplete="off"
-          className="w-full border border-rule bg-studio px-2.5 py-1.5 text-[14px] placeholder:text-steel" />
+          className="w-full border border-rule bg-studio px-3 py-2 text-[14px] placeholder:text-steel" />
       </form>
       {open && q.trim() && (
         <div className="absolute right-0 top-full mt-1 z-[70] w-[min(92vw,420px)] bg-studio border border-rule shadow-none max-h-[70vh] overflow-y-auto">
@@ -36,7 +36,7 @@ export default function SearchBox({ autoFocus = false, onDone, wide = false, hot
             <div key={g} className="py-1">
               <div className="display text-[12px] text-live px-3 pt-2">{g}</div>
               {l.map((x) => (
-                <Link key={x.t + (x.id || x.k || x.n)} to={hrefOf(x)} onClick={done} className="block px-3 py-1.5 hover:bg-[var(--rule-soft)] focus:bg-[var(--rule-soft)] focus:outline-none">
+                <Link key={x.t + (x.id || x.k || x.n)} to={hrefOf(x)} onClick={done} className="block px-3 py-2 hover:bg-[var(--rule-soft)] focus:bg-[var(--rule-soft)] focus:outline-none">
                   <span className="text-[14px]">{labelOf(x)}</span><span className="block text-[12px] text-steel">{subOf(x)}</span>
                 </Link>))}
             </div>))}

@@ -75,9 +75,9 @@ function WinLine({ win, teams, first, fmt }) {
 // Scorecard-only page (data/recent_results.csv) until Cricsheet's ball-by-ball data replaces it.
 function BasicMatch({ m }) {
   return (
-    <article className="mx-auto max-w-[1200px] px-4 pt-6 pb-16">
-      <div className="display text-sm text-live">{m.compLabel} · {m.endDate ? fmtRange(m.date, m.endDate) : fmtDate(m.date)} · {m.venue}</div>
-      <h1 className="head text-[2.2rem] md:text-[3.4rem] leading-[1.05] mt-2 anim-rise">{m.result}</h1>
+    <article className="wrap page">
+      <div className="eyebrow">{m.compLabel} · {m.endDate ? fmtRange(m.date, m.endDate) : fmtDate(m.date)} · {m.venue}</div>
+      <h1 className="page-title anim-rise">{m.result}</h1>
       <p className="mt-3 text-[16px] max-w-[65ch]">{m.teams.join(" v ")}{m.event ? `, ${m.event}` : ""}.{m.toss ? <Note label="Toss">{m.toss}</Note> : null}</p>
       <p role="note" className="mt-4 border-l-[4px] pl-3 py-1 text-[14px]" style={{ borderColor: "var(--dot-warn)" }}>Scorecard summary; ball-by-ball data pending.<Dot k="warn" why="from a published scorecard, not Cricsheet" /></p>
       <p className="mt-3 text-[13px] text-steel">
@@ -86,11 +86,11 @@ function BasicMatch({ m }) {
       </p>
       <SectionHead id="scorecard" kicker="Scorecard summary" title="Innings" />
       {m.basicInnings.length ? <ul className="mt-4 max-w-[760px]">{m.basicInnings.map((x, i) => (
-        <li key={i} className="border-t border-rule py-2.5 flex justify-between gap-4"><span className="display text-[14px]">{x.team}</span><span className="num text-[18px] whitespace-nowrap">{x.score}</span></li>))}</ul>
+        <li key={i} className="border-t border-rule py-3 flex justify-between gap-4"><span className="display text-[14px]">{x.team}</span><span className="num text-[18px] whitespace-nowrap">{x.score}</span></li>))}</ul>
         : <p className="mt-4 text-steel">No innings total published.</p>}
       {m.batters.length ? <div className="grid sm:grid-cols-2 gap-8 mt-8 max-w-[760px]">
         {[["Leading batter, each innings", m.batters], ["Leading bowler, each innings", m.bowlers]].map(([t, l]) => (
-          <div key={t}><h3 className="display text-[12px] text-steel">{t}</h3><ul className="mt-2">{l.map((x, i) => <li key={i} className="border-t border-rule py-1.5 text-[15px]">{x}</li>)}</ul></div>))}
+          <div key={t}><h3 className="display text-[12px] text-steel">{t}</h3><ul className="mt-2">{l.map((x, i) => <li key={i} className="border-t border-rule py-2 text-[15px]">{x}</li>)}</ul></div>))}
       </div> : null}
       <p className="mt-6 text-[12px] text-steel max-w-[65ch]">Method: the source lists only the leading batter and bowler of each innings. Read on {fmtDate(m.retrieved)}; the result matches the innings totals{/_[mw]$/.test(m.comp) && m.comp !== "hundred_m" ? " and, for internationals, a second page" : ""}.</p>
     </article>
@@ -107,14 +107,14 @@ export default function Match() {
     return () => { live = false; };
   }, [id]);
   useCrumb(m ? `${m.teams.join(" v ")}, ${fmtDate(m.date)}` : null);
-  if (err) return <section className="mx-auto max-w-[1200px] px-4 pt-12"><p>No result page for this match (pages cover 2025 on: leagues, full members, and associates v a full member). <Link className="underline" to="/matches/results">All results</Link></p></section>;
-  if (!m) return <div className="mx-auto max-w-[1200px] px-4 pt-12 display text-sm text-steel" role="status">Loading…</div>;
+  if (err) return <section className="wrap page"><p>No result page for this match (pages cover 2025 on: leagues, full members, and associates v a full member). <Link className="underline" to="/matches/results">All results</Link></p></section>;
+  if (!m) return <div className="wrap page display text-sm text-steel" role="status">Loading…</div>;
   if (m.basic) return <BasicMatch m={m} />;
   const first = m.innings[0]?.team;
   return (
-    <article className="mx-auto max-w-[1200px] px-4 pt-6 pb-16">
-      <div className="display text-sm text-live">{m.compLabel} · {fmtDate(m.date)} · {m.venue}</div>
-      <h1 className="head text-[2.2rem] md:text-[3.4rem] leading-[1.05] mt-2 anim-rise">{m.result}</h1>
+    <article className="wrap page">
+      <div className="eyebrow">{m.compLabel} · {fmtDate(m.date)} · {m.venue}</div>
+      <h1 className="page-title anim-rise">{m.result}</h1>
       <p className="mt-3 text-[16px] max-w-[65ch]">{m.teams.join(" v ")}, {m.event}{m.matchNo ? `, match ${m.matchNo}` : ""}.{m.pom ? ` Player of the match: ${m.pom}.` : ""}{m.toss ? <Note label="Toss">{m.toss}</Note> : null}</p>
       <p className="mt-2 text-[13px] text-steel">
         {m.pack ? <><Link className="underline font-semibold text-ink" to={`/matches/upcoming/${m.pack}`}>What the notes said before the match</Link> · </> : null}
@@ -124,9 +124,9 @@ export default function Match() {
       </p>
 
       <SectionHead id="scorecard" kicker="Scorecard summary" title="Top batters and bowlers, each innings" />
-      <div className="grid grid-cols-12 gap-x-3 md:gap-x-8 gap-y-10 mt-6">
+      <div className="grid grid-cols-12 gap-x-3 md:gap-x-8 gap-y-12 mt-6">
         {m.innings.map((inn, i) => (
-          <div key={i} className="col-span-12 md:col-span-6 card card-data p-4">
+          <div key={i} className="col-span-12 md:col-span-6 card card-pad card-data">
             <div className="flex justify-between items-baseline gap-3">
               <span className="label !text-[color:var(--panel-ink)]">{inn.team}{m.innings.length > 2 ? ` · innings ${i + 1}` : ""}</span>
               <span><span className="big text-[34px]">{inn.runs}/{inn.wkts}</span> <span className="num text-[13px] text-steel">({inn.overs} ov)</span></span>

@@ -54,19 +54,19 @@ export default function Captains() {
   const leadOver = { ...L };
 
   return (
-    <div className="mx-auto max-w-[1200px] px-4 pt-10">
-      <div className="display text-sm text-live">Captain's Call</div>
-      <h1 className="head text-[2.6rem] md:text-[4rem] mt-2 anim-rise">Who should bowl the next over?</h1>
-      <p className="mt-4 text-lg max-w-[65ch]">Before every over, the bowler the data would pick, set against the captain's choice. <b>{NOTE}</b></p>
+    <div className="wrap page">
+      <div className="eyebrow">Captain's Call</div>
+      <h1 className="page-title anim-rise">Who should bowl the next over?</h1>
+      <p className="page-intro">Before every over, the bowler the data would pick, set against the captain's choice. <b>{NOTE}</b></p>
       <Caveat className="mt-2">{Object.values(data.comps).reduce((a, c) => a + c.overs, 0).toLocaleString("en-IN")} overs since {data.since}, IPL and men's T20Is between full members. Each available bowler's record in that phase, against those two batters, is turned into the expected change in win chance; the data's call is shown only when it is clearly ahead of the captain's choice.</Caveat>
-      <div className="mt-10"><AnalysisArc k="captains" /></div>
-      <h2 id="detail" className="label !text-[color:var(--ink)] mt-14 border-t border-rule pt-4">The detail</h2>
+      <div className="mt-12"><AnalysisArc k="captains" /></div>
+      <h2 id="detail" className="label !text-[color:var(--ink)] mt-12 border-t border-rule pt-4">The detail</h2>
 
       {/* Lead: the biggest clear call of 2026 */}
-      <section className="grid grid-cols-12 gap-x-4 md:gap-x-6 gap-y-6 mt-10">
+      <section className="grid grid-cols-12 gap-x-4 md:gap-x-6 gap-y-6 mt-12">
         <div className="col-span-12 lg:col-span-5">
           <div className="rule2 mb-4" />
-          <div className="display text-sm text-live">Biggest clear call of 2026 · {L.comp} · {fmtDate(L.date)}</div>
+          <div className="eyebrow">Biggest clear call of 2026 · {L.comp} · {fmtDate(L.date)}</div>
           <h2 className="head text-3xl md:text-5xl mt-2">{L.bowl} gave the {L.over === 20 ? "last" : ord(L.over)} over to {L.actual}; the data favoured {L.call}</h2>
           <p className="mt-4 text-lg leading-relaxed">
             {L.bat} {L.score}{L.need != null ? `, needing ${L.need} off ${L.balls}` : `, ${L.balls} balls left`}. Expected change in
@@ -76,7 +76,7 @@ export default function Captains() {
           <p className="text-sm text-steel mt-2">Why: {L.reason}</p>
           <p className="text-sm text-steel mt-2">{NOTE} Why a captain might choose otherwise is a question for him, not a finding.</p>
         </div>
-        <div className="col-span-12 lg:col-span-7 lg:pt-[23px]">
+        <div className="col-span-12 lg:col-span-7 lg:pt-6">
           <Card x={{ ...L }} m={{ ...L }} />
         </div>
       </section>
@@ -86,7 +86,7 @@ export default function Captains() {
         const g = (c, k) => data.bias.find((b) => b.comp === c && b.group === k);
         const ip = g("IPL", "spinner"), ipp = g("IPL", "pace regular"), ts = g("Men's T20I", "spinner"), tp = g("Men's T20I", "pace regular");
         return (
-          <section className="mt-10 data-panel cut p-5">
+          <section className="mt-12 data-panel cut p-5">
             <div className="display text-xs opacity-70">Storyline · who bowls the death overs, 2023-26</div>
             <p className="head text-2xl md:text-3xl mt-2">
               In IPL chases, spinners bowl death overs at a median required rate of {ip.rrr.toFixed(1)}, pace regulars at {ipp.rrr.toFixed(1)}:
@@ -132,15 +132,15 @@ export default function Captains() {
             <div className="flex flex-wrap gap-2 mt-3">
               {[1, 2].map((i) => (
                 <button key={i} onClick={() => setInn(i)} aria-pressed={inn === i}
-                  className={`display text-[12px] px-2.5 py-1.5 border ${inn === i ? "bg-live border-transparent" : "border-rule hover:text-live"}`}>{i === 1 ? "1st innings" : "2nd innings"}</button>
+                  className={`display text-[12px] px-3 py-2 border ${inn === i ? "bg-live border-transparent" : "border-rule hover:text-live"}`}>{i === 1 ? "1st innings" : "2nd innings"}</button>
               ))}
               <button onClick={() => setOnlyCalls(!onlyCalls)} aria-pressed={onlyCalls}
-                className={`display text-[12px] px-2.5 py-1.5 border ${onlyCalls ? "bg-live border-transparent" : "border-rule hover:text-live"}`}>Only clear calls</button>
+                className={`display text-[12px] px-3 py-2 border ${onlyCalls ? "bg-live border-transparent" : "border-rule hover:text-live"}`}>Only clear calls</button>
             </div>
             {!match ? <p className="mt-4 text-steel">Loading…</p> : (
               <ol className="mt-3 border-t border-rule">
                 {overs.map((o) => (
-                  <li key={`${o.inn}-${o.over}`} className="border-b border-rule py-2.5">
+                  <li key={`${o.inn}-${o.over}`} className="border-b border-rule py-3">
                     <button className="w-full text-left" onClick={() => setPick(pick === o.over ? null : o.over)} aria-expanded={pick === o.over}>
                       <div className="grid grid-cols-[48px_1fr] md:grid-cols-[48px_1fr_180px] gap-x-3 gap-y-1 items-baseline">
                         <span className="num text-lg">{o.over}</span>
@@ -154,7 +154,7 @@ export default function Captains() {
                       </div>
                     </button>
                     {pick === o.over && (
-                      <div className="mt-3 ml-0 md:ml-[60px]">
+                      <div className="mt-3 ml-0 md:ml-16">
                         <p className="text-[15px]">{o.verdict === "close call" ? "Close call: either choice is reasonable. " : ""}{o.reason}</p>
                         <StatTable className="mt-2 max-w-[560px]" dense caption={`Options for over ${o.over}`}
                           cols={[{ h: "Option" }, { h: "Expected (pts)", num: true }]}

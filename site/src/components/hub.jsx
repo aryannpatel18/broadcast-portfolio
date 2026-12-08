@@ -21,7 +21,7 @@ export function Stripe({ c, w = 6, className = "" }) {
 }
 
 export function TeamChip({ team, c }) {
-  return <span className="inline-flex items-stretch gap-1.5 display text-[12px] leading-none"><Stripe c={c} w={4} /><span className="py-0.5">{team}</span></span>;
+  return <span className="inline-flex items-stretch gap-2 display text-[12px] leading-none"><Stripe c={c} w={4} /><span className="py-1">{team}</span></span>;
 }
 
 export function Btn({ on, onClick, children, ...rest }) {
@@ -65,9 +65,9 @@ export function Hero({ kicker, title, sub, match1, colours, story, links }) {
   return (
     <section id="overview" className="grid grid-cols-12 gap-x-4 md:gap-x-6 gap-y-6 pt-8 scroll-mt-28">
       <div className="col-span-12 lg:col-span-7">
-        <div className="display text-sm text-live">{kicker}</div>
-        <h1 className="head text-[2.4rem] md:text-[3.6rem] leading-[1.05] mt-2 anim-rise">{title}</h1>
-        <p className="mt-3 text-lg max-w-[65ch]">{sub}</p>
+        <div className="eyebrow">{kicker}</div>
+        <h1 className="page-title anim-rise">{title}</h1>
+        <p className="page-intro">{sub}</p>
         <div className="border-l-[3px] border-live pl-4 mt-8 max-w-[65ch]">
           <div className="display text-xs text-live">{story.kicker}</div>
           <div className="mt-2 flex items-baseline gap-3 flex-wrap">
@@ -83,7 +83,7 @@ export function Hero({ kicker, title, sub, match1, colours, story, links }) {
             {cd?.started ? <span className="head text-3xl">Under way</span> : [["days", cd?.days], ["hours", cd?.hours]].map(([l, v]) => (
               <div key={l}><div className="big text-[3.4rem] leading-none">{v == null ? "–" : v}</div><div className="display text-[12px] opacity-75 mt-1">{l}</div></div>))}
           </div>
-          <div className="mt-4 flex flex-col gap-1.5 text-[15px]">
+          <div className="mt-4 flex flex-col gap-2 text-[15px]">
             <TeamChip team={match1.team1} c={colours[match1.team1]} /><TeamChip team={match1.team2} c={colours[match1.team2]} />
           </div>
           <div className="text-sm mt-2 opacity-80">{match1.venue}</div>
@@ -111,7 +111,7 @@ export function SubNav({ sections = SECTIONS }) {
     return () => io.disconnect();
   }, []);
   return (
-    <div className="sticky top-[49px] z-30 bg-studio border-b border-rule mt-10 -mx-4 px-4">
+    <div className="sticky top-[49px] z-30 bg-studio border-b border-rule mt-12 -mx-5 px-5 md:-mx-8 md:px-8">
       <ul className="flex gap-1 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" aria-label="On this page">
         {sections.map(([id, l]) => (
           <li key={id}>
@@ -127,7 +127,7 @@ export function SectionHead({ id, kicker, title, children }) {
   return (
     <div id={id} className="scroll-mt-28 pt-16 md:pt-24">
       <div className="rule2 mb-4" />
-      <div className="display text-sm text-live">{kicker}</div>
+      <div className="eyebrow">{kicker}</div>
       <h2 className="head text-3xl md:text-4xl mt-1">{title}</h2>
       {children ? <p className="mt-2 max-w-[65ch] text-[16px]">{children}</p> : null}
     </div>
@@ -171,7 +171,7 @@ export function PlayerCard({ name, team, c, role, nums, verdict, pid }) {
       <Stripe c={c} w={5} />
       <div className="p-3 flex-1 min-w-0">
         <div className="head text-[19px] leading-tight">{pid ? <Link className="hover:text-live" to={`/players/${pid}`}>{name}</Link> : name}</div>
-        <div className="display text-[12px] text-steel mt-0.5 truncate">{team} · {role}</div>
+        <div className="display text-[12px] text-steel mt-1 truncate">{team} · {role}</div>
         <div className="grid grid-cols-3 gap-2 mt-3">
           {nums.map(([v, l]) => <div key={l}><div className="num text-[18px] leading-none">{v}</div><div className="display text-[12px] text-steel mt-1">{l}</div></div>)}
         </div>
@@ -195,7 +195,7 @@ export function KeyPlayers({ list, c }) {
 export function GraphicToggle({ id, filename, footer, children }) {
   const [open, setOpen] = useState(false);
   return (
-    <div className="mt-5">
+    <div className="mt-6">
       <Btn on={open} onClick={() => setOpen(!open)} aria-expanded={open}>{open ? "Hide graphic" : "Graphic / Export PNG"}</Btn>
       {open && <div className="mt-4 max-w-[760px]"><Stage id={id} dataThrough={footer.dataThrough} filename={filename} footer={footer}>{children}</Stage></div>}
     </div>
@@ -253,7 +253,7 @@ export function Method({ children }) {
     <div id="method" className="scroll-mt-28 pt-16 md:pt-24">
       <div className="rule2 mb-4" />
       <details>
-        <summary className="cursor-pointer select-none"><span className="display text-sm text-live">Method</span>
+        <summary className="cursor-pointer select-none"><span className="eyebrow">Method</span>
           <span className="head text-2xl md:text-3xl ml-3">Rules, sources and coverage</span></summary>
         <div className="mt-3">{children}</div>
       </details>

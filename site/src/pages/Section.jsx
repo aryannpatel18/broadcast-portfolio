@@ -7,11 +7,11 @@ export default function Section({ group, path }) {
   const self = byPath[path];
   const list = inGroup(group).filter((p) => p.path !== path && !p.soon);
   return (
-    <section className="mx-auto max-w-[1200px] px-4 pt-8 pb-16">
-      <div className="display text-sm text-live">{g.label}</div>
-      <h1 className="head text-[2.4rem] md:text-[3.6rem] mt-2 anim-rise">{self.title}</h1>
-      <p className="mt-3 text-lg max-w-[65ch]">{self.blurb}</p>
-      <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-10 mt-10">
+    <section className="wrap page">
+      <div className="eyebrow">{g.label}</div>
+      <h1 className="page-title anim-rise">{self.title}</h1>
+      <p className="page-intro">{self.blurb}</p>
+      <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12 mt-12">
         {list.map((p) => (
           <li key={p.path}>
             <Link to={p.path} className="group block border-t-2 border-ink pt-3 h-full">

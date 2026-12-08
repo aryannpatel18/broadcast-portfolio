@@ -13,7 +13,7 @@ function Ticker() {
   const items = [...meta.ticker, ...meta.ticker];
   return (
     <div className="flex items-center gap-3 py-2 border-b border-rule overflow-hidden" aria-label="Latest matches in the data">
-      <span className="shrink-0 bg-live display text-[12px] px-2 py-0.5">Latest</span>
+      <span className="shrink-0 bg-live display text-[12px] px-2 py-1">Latest</span>
       <div className="overflow-hidden flex-1">
         <ul className="ticker-track flex w-max">
           {items.map((t, i) => (
@@ -47,7 +47,7 @@ export default function Layout() {
       {/* Declutter (docs/declutter-brief.md 1): slim bar everywhere; the masthead and ticker only on Home. */}
       <NavV2 />
       {home && (
-        <header className="mx-auto w-full max-w-[1200px] px-4 pt-6 md:pt-8">
+        <header className="wrap page md:pt-8">
           <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 pb-3">
             <span className="font-extrabold tracking-[-0.03em] text-[1.6rem] md:text-[2rem] leading-none">Aryan Patel</span>
             <span className="label">Broadcast stats &amp; graphics · former Baroda U-14 cricketer · data through <span className="num">{fmtDate(meta.dataThrough)}</span></span>
@@ -62,7 +62,7 @@ export default function Layout() {
         </main>
       </CrumbProvider>
       {pathname.startsWith("/contact") ? null : <><ContactBand /><ContactFab /></>}
-      <footer className="mx-auto w-full max-w-[1200px] px-4 mt-12 pb-8">
+      <footer className="wrap mt-12 pb-8">
         <div className="rule2" />
         <div className="py-4 text-sm text-steel flex flex-wrap gap-x-6 gap-y-1">
           <span>Data: <a className="underline" href="https://cricsheet.org">Cricsheet</a> ball-by-ball, through <span className="num">{fmtDate(meta.dataThrough)}</span>.</span>

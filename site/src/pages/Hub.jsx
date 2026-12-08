@@ -35,7 +35,7 @@ function LeagueTeams({ h }) {
       <div className="flex flex-wrap gap-2 mt-4" role="group" aria-label="Team">
         {h.teams.map((t) => (
           <button key={t.team} aria-pressed={t.team === team} onClick={() => setTeam(t.team)}
-            className={`flex items-stretch gap-2 border px-2.5 py-1.5 display text-[12px] ${t.team === team ? "border-acc bg-panel text-panel-ink" : "border-rule"}`}>
+            className={`flex items-stretch gap-2 border px-3 py-2 display text-[12px] ${t.team === team ? "border-acc bg-panel text-panel-ink" : "border-rule"}`}>
             <Stripe c={h.colours[t.team]} w={4} />{t.team}
           </button>))}
       </div>
@@ -44,7 +44,7 @@ function LeagueTeams({ h }) {
         <div className="flex-1 pl-4 md:pl-6 min-w-0">
           <h3 className="head text-2xl md:text-3xl">{T.team}</h3>
           <p className="mt-1 text-[16px]">{h.lastSeason}: won <span className="num">{T.won}</span> of {T.played}{T.nr ? ` (${T.nr} no result)` : ""}{T.champion ? ", champions" : ""}. Titles in the data: {T.titles.length ? T.titles.join(", ") : "none"}.</p>
-          <div className="grid grid-cols-12 gap-x-3 md:gap-x-6 gap-y-6 mt-5">
+          <div className="grid grid-cols-12 gap-x-3 md:gap-x-6 gap-y-6 mt-6">
             <div className="col-span-12 md:col-span-5">
               <div className="display text-[12px] text-steel">Phase numbers v league · {h.lastSeason}</div>
               <div className="mt-3"><PhaseBars phases={T.phases} league={h.leagueRpo} labels={h.phases} /></div>
@@ -96,7 +96,7 @@ function Players({ h, fmt }) {
         Runs and strike rate, or wickets and economy{src.swing ? ", with role-adjusted swing where Match Swingers covers the player" : ""}.
       </SectionHead>
       <div className="flex flex-wrap gap-2 mt-4">{[["bat", "Batters"], ["bowl", "Bowlers"]].map(([k, l]) => <Btn key={k} on={tab === k} onClick={() => setTab(k)}>{l}</Btn>)}</div>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-10 mt-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12 mt-6">
         {list.map((x) => <PlayerCard key={x.name} pid={x.pid} name={x.name} team={x.team} c={h.colours[x.team]} role={x.swing?.role || (tab === "bat" ? "batter" : "bowler")}
           nums={cardNums(tab, x.nums, x.swing ? [sgn(x.swing.adj), `swing ± ${f2(x.swing.margin)}`] : [x.nums?.m ?? "–", "matches"])} verdict={x.swing?.verdict} />)}
       </div>
@@ -123,7 +123,7 @@ export function Results({ h }) {
       <SectionHead id="results" kicker="Results" title="Latest results">The most recent matches in the data (through {fmtDate(h.dataThrough)}). <Link className="underline" to={`/matches/results?comp=${h.comps.length === 1 ? h.comps[0] : ""}${h.team ? `&team=${h.team}` : ""}`}>All results →</Link></SectionHead>
       <ul className="mt-4">
         {h.results.map((r) => (
-          <li key={r.id} className="border-t border-rule py-2.5 grid grid-cols-12 gap-x-3 gap-y-1 items-baseline">
+          <li key={r.id} className="border-t border-rule py-3 grid grid-cols-12 gap-x-3 gap-y-1 items-baseline">
             <span className="col-span-4 sm:col-span-2 num text-[14px]">{fmtDate(r.date)}</span>
             <span className="col-span-8 sm:col-span-2 display text-[12px] text-steel">{r.comp}</span>
             <Link to={`/matches/${r.id}`} className="col-span-12 sm:col-span-4 display text-[13px] underline decoration-rule hover:text-live">{r.teams.join(" v ")}</Link>
@@ -152,7 +152,7 @@ export function HubTemplate({ h, slots = {}, hero }) {
   const nxt = h.fixtures[0];
   const colours = h.colours || {};
   return (
-    <div className="mx-auto max-w-[1200px] px-4 pb-16">
+    <div className="wrap pb-16">
       {hero || (
         <Hero kicker={`${h.title} · ${h.kicker}`} title={`${h.title}, by the numbers`}
           sub={nxt ? `${h.fixtures.length} confirmed fixture${h.fixtures.length === 1 ? "" : "s"} ahead; the next is ${nxt.team1} v ${nxt.team2}.` : "No confirmed fixture yet: results, players and records below."}
@@ -182,7 +182,7 @@ export default function Hub() {
   const { key } = useParams();
   const [h, err] = useHub(key);
   useCrumb(h?.title || null);
-  if (err) return <section className="mx-auto max-w-[1200px] px-4 pt-12"><p>No hub for "{key}". <Link className="underline" to="/competitions">All competitions</Link></p></section>;
-  if (!h) return <div className="mx-auto max-w-[1200px] px-4 pt-12 display text-sm text-steel" role="status">Loading…</div>;
+  if (err) return <section className="wrap page"><p>No hub for "{key}". <Link className="underline" to="/competitions">All competitions</Link></p></section>;
+  if (!h) return <div className="wrap page display text-sm text-steel" role="status">Loading…</div>;
   return <HubTemplate h={h} />;
 }

@@ -37,7 +37,7 @@ export default function DataGap({ teams, comp, className = "" }) {
   const lines = teams.map((t) => gapText(comp, t)).filter(Boolean);
   if (!lines.length) return null;
   return (
-    <div role="note" className={`border-l-[4px] pl-3 py-1.5 text-[14px] max-w-[65ch] ${className}`} style={{ borderColor: "var(--dot-warn)" }}>
+    <div role="note" className={`border-l-[4px] pl-3 py-2 text-[14px] max-w-[65ch] ${className}`} style={{ borderColor: "var(--dot-warn)" }}>
       <span className="display text-[12px] mr-2">Data gap</span>
       {lines.join("; ")} since our data ends ({fmtDate(gap.through)}).<Dot k="warn" why="ball-by-ball data is behind" />
       <Note label="What the gap means">Cricsheet hasn't published ball-by-ball data for these matches. Results come from published scorecards where we have them; phases, matchups and swing stop at {fmtDate(gap.through)}. Milestones and facts the missing matches could change are hidden.</Note>
@@ -49,7 +49,7 @@ export function LeagueGap({ comp, className = "" }) {
   const g = gap.comps[comp];
   if (!g?.n) return null;
   return (
-    <div role="note" className={`border-l-[4px] pl-3 py-1.5 text-[14px] max-w-[65ch] ${className}`} style={{ borderColor: "var(--dot-warn)" }}>
+    <div role="note" className={`border-l-[4px] pl-3 py-2 text-[14px] max-w-[65ch] ${className}`} style={{ borderColor: "var(--dot-warn)" }}>
       <span className="display text-[12px] mr-2">Data gap</span>
       {plural(g.n, "match")} played since our data ends ({fmtDate(gap.through)}). Results may be listed; player and phase numbers don't include them.
     </div>

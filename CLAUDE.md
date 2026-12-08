@@ -178,6 +178,13 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   `components/arcs.jsx` (story blocks). Data: `scripts/export_stories.py` -> `stories.json` (in data.mjs after export_storylines):
   Home hero = Turning Points lead; stories = Swingers lead, Captain's Call lead, Turning Points #1 of the top 10; analysis pages
   (Swingers, Turning, Captains, Storylines) open with The question / What the data shows / The moment / Use it on air.
+- **Layout system + Home rebuild + Matchups (8 Dec 2026):** `.wrap` (1200 content, 20/32px sides), `.page`, `.sec` (56/96px),
+  `.card-pad`, `.eyebrow`/`.page-title`/`.page-intro`, `.fit .big` (numbers scale to their card), `Strip` with arrows.
+  `data/marquee_players.csv` (41 curated names -> ids) drives big moments, matchups and Home examples first.
+  `site/scripts/h2h_common.py` = ONE verdict rule for every H2H (series + matchups). `export_matchups.py` ->
+  `public/data/matchups.json` -> `/analysis/matchups` + Home tabs (Ind-Aus, Ind-Eng, Ind-Pak, Ashes, IPL, WPL, BBL; min balls
+  T20 30 / ODI 40 / Test 60; current top-7 batters and full-workload bowlers; honest "short" note under 4). Home = intro + 3 proof
+  stats + featured H2H, matchups, big moments (12 max, marquee, capped per competition), 3 stories, upcoming packs, contact.
 - **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
   Graphics package, Storylines, WPL, About/Contact.
 

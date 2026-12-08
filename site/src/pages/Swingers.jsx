@@ -22,7 +22,7 @@ function Toggle({ options, value, onChange, label }) {
     <div role="group" aria-label={label} className="flex flex-wrap gap-1">
       {options.map(([k, lab]) => (
         <button key={k} onClick={() => onChange(k)} aria-pressed={value === k}
-          className={`display text-[12px] px-2.5 py-1.5 border ${value === k ? "bg-live border-transparent" : "border-rule hover:text-live"}`}>
+          className={`display text-[12px] px-3 py-2 border ${value === k ? "bg-live border-transparent" : "border-rule hover:text-live"}`}>
           {lab}
         </button>
       ))}
@@ -55,7 +55,7 @@ function Calibration({ c }) {
 function Table({ rows, role, title }) {
   const stat = role === "bat" ? "Runs" : "Wkts";
   return (
-    <div>
+    <div className="min-w-0">
       <h3 className="label !text-[color:var(--ink)] mb-2">{title}</h3>
       <StatTable min={680} caption={title}
         cols={[{ h: "Player" }, { h: "#", num: true }, { h: "Role" }, { h: "M", num: true }, { h: "Role-adjusted (wins)", num: true }, { h: "±", num: true }, { h: "Raw", num: true }, { h: stat, num: true }, { h: `${stat} rank`, num: true }, { h: "Verdict" }]}
@@ -83,19 +83,19 @@ export default function Swingers() {
   const better = L.rank < L.statRank;
 
   return (
-    <div className="mx-auto max-w-[1200px] px-4 pt-10">
-      <div className="display text-sm text-live">Match Swingers</div>
-      <h1 className="head text-[2.6rem] md:text-[4rem] mt-2 anim-rise">Who moves the match</h1>
-      <p className="mt-4 text-lg max-w-[65ch]">How many wins each batter or bowler swung, compared with players doing the same job.</p>
+    <div className="wrap page">
+      <div className="eyebrow">Match Swingers</div>
+      <h1 className="page-title anim-rise">Who moves the match</h1>
+      <p className="page-intro">How many wins each batter or bowler swung, compared with players doing the same job.</p>
       <Caveat className="mt-2">Every ball changes each side's chance of winning; a player's swing adds up the change they caused. Seasons {data.since}–{data.dataThrough.slice(0, 4)}, data through {fmtDate(data.dataThrough)}.</Caveat>
-      <div className="mt-10"><AnalysisArc k="swingers" /></div>
-      <h2 id="detail" className="label !text-[color:var(--ink)] mt-14 border-t border-rule pt-4">The detail</h2>
+      <div className="mt-12"><AnalysisArc k="swingers" /></div>
+      <h2 id="detail" className="label !text-[color:var(--ink)] mt-12 border-t border-rule pt-4">The detail</h2>
 
       {/* Lead story */}
-      <div className="grid grid-cols-12 gap-x-4 md:gap-x-6 gap-y-8 mt-10">
+      <div className="grid grid-cols-12 gap-x-4 md:gap-x-6 gap-y-8 mt-12">
         <section className="col-span-12 lg:col-span-7">
           <div className="rule2 mb-4" />
-          <div className="display text-sm text-live">Biggest positive gap · {leadComp.label}{leadComp.view ? ` (${leadComp.view.toLowerCase()})` : ""} · {L.roleKind === "bat" ? "batters" : "bowlers"}</div>
+          <div className="eyebrow">Biggest positive gap · {leadComp.label}{leadComp.view ? ` (${leadComp.view.toLowerCase()})` : ""} · {L.roleKind === "bat" ? "batters" : "bowlers"}</div>
           <h2 className="head text-3xl md:text-5xl mt-2">
             {L.name} is {ord(L.statRank)} on {L.statName} but {ord(L.rank)} of {L.n} on match swing
           </h2>
@@ -117,7 +117,7 @@ export default function Swingers() {
               <div><div className="big text-5xl text-live leading-none">{sgn(L.adj)}</div><div className="display text-[12px] opacity-60 mt-1">role-adjusted wins</div><div className="text-[12px] opacity-50">± {L.adjMargin.toFixed(2)} (95%)</div></div>
               <div><div className="big text-5xl leading-none">{sgn(L.perMatch, 3)}</div><div className="display text-[12px] opacity-60 mt-1">per match</div></div>
             </div>
-            <div className="mt-5 grid gap-2">
+            <div className="mt-6 grid gap-2">
               {[["Swing rank", L.rank], [`${L.statName[0].toUpperCase()}${L.statName.slice(1)} rank`, L.statRank]].map(([k, v]) => (
                 <div key={k} className="grid grid-cols-[110px_1fr_70px] items-center gap-3">
                   <span className="display text-[12px] opacity-70">{k}</span>

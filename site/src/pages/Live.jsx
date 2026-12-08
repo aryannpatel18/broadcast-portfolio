@@ -59,11 +59,11 @@ function Worm({ upto }) {
         {cur.innings === 2 && <path d={path(inn(2))} fill="none" stroke="var(--live)" strokeWidth="3" />}
         <circle cx={x(cur.over)} cy={y(cur.runs)} r="5" fill={cur.innings === 2 ? "var(--live)" : "var(--ink)"} />
       </svg>
-      <figcaption className="flex flex-wrap gap-x-5 gap-y-1 text-sm text-steel">
-        <span><span className="inline-block w-5 border-t-2 border-ink align-middle mr-1.5" />{t1}</span>
-        {cur.innings === 2 && <span><span className="inline-block w-5 border-t-[3px] border-live align-middle mr-1.5" />{t2}</span>}
-        <span><span className="inline-block w-5 border-t-2 border-dashed border-steel align-middle mr-1.5" />Par ({cur.innings === 1 ? "1st" : "2nd"} innings, full members)</span>
-        <span><span className="inline-block w-5 border-t-2 border-dotted border-steel align-middle mr-1.5" />Par at this ground</span>
+      <figcaption className="flex flex-wrap gap-x-6 gap-y-1 text-sm text-steel">
+        <span><span className="inline-block w-5 border-t-2 border-ink align-middle mr-2" />{t1}</span>
+        {cur.innings === 2 && <span><span className="inline-block w-5 border-t-[3px] border-live align-middle mr-2" />{t2}</span>}
+        <span><span className="inline-block w-5 border-t-2 border-dashed border-steel align-middle mr-2" />Par ({cur.innings === 1 ? "1st" : "2nd"} innings, full members)</span>
+        <span><span className="inline-block w-5 border-t-2 border-dotted border-steel align-middle mr-2" />Par at this ground</span>
       </figcaption>
     </figure>
   );
@@ -100,19 +100,19 @@ export default function Live() {
   const [t1, t2] = meta.teams;
 
   return (
-    <section className="mx-auto max-w-[1200px] px-4 pt-10">
-      <p className="display text-live text-sm">Live notes · {meta.event} · {meta.match_no}th T20I · {fmtDate(meta.date)}</p>
-      <h1 className="head text-[2.6rem] md:text-[4rem] mt-1">{t1} v {t2}, over by over</h1>
+    <section className="wrap page">
+      <p className="eyebrow">Live notes · {meta.event} · {meta.match_no}th T20I · {fmtDate(meta.date)}</p>
+      <h1 className="page-title">{t1} v {t2}, over by over</h1>
       <p className="mt-3 max-w-[65ch] text-lg">The note a stats producer would feed commentary at each over.</p>
       <Caveat className="mt-2">{meta.venue}. Every number uses only matches before this one and the balls bowled so far: nothing from later. History used: {meta.history_matches_used.toLocaleString("en-IN")} T20Is to {fmtDate(meta.history_through)}. Data through {fmtDate(meta.data_through)}.</Caveat>
 
       {/* Scrubber */}
       <div className="mt-8 flex items-center gap-3">
-        <button className="display border border-rule px-3 py-1.5 hover:text-live disabled:opacity-30" disabled={i === 0}
+        <button className="display border border-rule px-3 py-2 hover:text-live disabled:opacity-30" disabled={i === 0}
           onClick={() => setI(i - 1)} aria-label="Previous over">◀</button>
         <input type="range" min={0} max={overs.length - 1} value={i} onChange={(e) => setI(Number(e.target.value))}
           className="flex-1 accent-[var(--live)]" aria-label="Over" aria-valuetext={label} />
-        <button className="display border border-rule px-3 py-1.5 hover:text-live disabled:opacity-30" disabled={i === overs.length - 1}
+        <button className="display border border-rule px-3 py-2 hover:text-live disabled:opacity-30" disabled={i === overs.length - 1}
           onClick={() => setI(i + 1)} aria-label="Next over">▶</button>
       </div>
       <p className="display text-steel mt-1 text-sm">{label} · use ← → keys</p>
@@ -125,7 +125,7 @@ export default function Live() {
       {/* Score bug */}
       <div className="mt-4 flex flex-wrap items-stretch" aria-live="polite">
         <span className="bg-live text-white display text-2xl px-4 py-2">{o.team}</span>
-        <span className="bg-panel text-panel-ink num text-3xl px-4 py-1.5">{o.score}</span>
+        <span className="bg-panel text-panel-ink num text-3xl px-4 py-2">{o.score}</span>
         <span className="bg-panel text-panel-ink display text-xl px-4 py-2 border-l border-[color:var(--rule)]">{o.over} ov</span>
         <span className="bg-panel text-panel-ink display text-xl px-4 py-2 border-l border-[color:var(--rule)]">RR {o.run_rate}</span>
         {o.innings === 2 && o.required > 0 && (
@@ -138,8 +138,8 @@ export default function Live() {
       {/* Lower third: this over's note */}
       <div className="mt-3 anim-rise" key={i}>
         <div className="flex items-stretch">
-          <span className="bg-live text-white display text-sm px-3 py-1.5 tracking-wider">Stats note</span>
-          <span className="bg-panel text-panel-ink display text-sm px-3 py-1.5 opacity-80">after over {o.over}</span>
+          <span className="bg-live text-white display text-sm px-3 py-2 tracking-wider">Stats note</span>
+          <span className="bg-panel text-panel-ink display text-sm px-3 py-2 opacity-80">after over {o.over}</span>
         </div>
         <div className="data-panel cut px-4 py-3">
           <p className="text-xl sm:text-2xl font-semibold leading-snug">{o.note.text}</p>
@@ -149,7 +149,7 @@ export default function Live() {
         </div>
       </div>
 
-      <div className="grid lg:grid-cols-3 gap-8 mt-10">
+      <div className="grid lg:grid-cols-3 gap-8 mt-12">
         <div className="lg:col-span-2">
           <h2 className="display text-2xl border-b border-rule pb-1">Worm v par</h2>
           <Worm upto={i} />
@@ -165,7 +165,7 @@ export default function Live() {
         </div>
       </div>
 
-      <div className="mt-10">
+      <div className="mt-12">
         <h2 className="display text-2xl border-b border-rule pb-1">Chase look-up</h2>
         {o.innings === 2 && o.chase?.line ? (
           <p className="display text-2xl mt-3">{o.chase.line}</p>

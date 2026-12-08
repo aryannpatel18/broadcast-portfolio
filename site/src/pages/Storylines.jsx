@@ -50,9 +50,9 @@ function Card({ s, lines }) {
   const cov = tv ? COV["unchecked, to verify"] : COV[s.coverage];
   const fname = `storyline-${s.rank}-${s.key.replace(/_/g, "-")}`;
   return (
-    <article className="grid grid-cols-12 gap-x-4 md:gap-x-6 gap-y-5 pt-6 mt-12 border-t border-rule" id={s.key}>
+    <article className="grid grid-cols-12 gap-x-4 md:gap-x-6 gap-y-6 pt-6 mt-12 border-t border-rule" id={s.key}>
       <div className="col-span-12 lg:col-span-5">
-        <div className="display text-sm text-live">
+        <div className="eyebrow">
           #{s.rank} · {AUD[s.audience]}{s.new ? " · new" : ""} <Dot k={tv || cov[0] === "cov-gap" ? "warn" : "ok"} why={cov[1]} />
         </div>
         <h2 className="head text-2xl md:text-3xl mt-2">{s.headline}</h2>
@@ -60,7 +60,7 @@ function Card({ s, lines }) {
           <div className="display text-xs" style={{ color: "var(--acc)" }}>On air · under 30 seconds</div>
           <p className="mt-2 text-[16px] leading-relaxed">"{s.onair}"</p>
         </div>
-        <dl className="mt-5 text-[15px] space-y-3 max-w-[65ch]">
+        <dl className="mt-6 text-[15px] space-y-3 max-w-[65ch]">
           <div><dt className="display text-[12px] text-steel">Key numbers</dt><dd className="num text-[14px]">{plainFact(s.numbers)}</dd></div>
           <div><dt className="display text-[12px] text-steel">Why it matters</dt><dd>{s.why}</dd></div>
         </dl>
@@ -71,7 +71,7 @@ function Card({ s, lines }) {
         </Caveat>
         <Link className="underline font-semibold mt-3 inline-block" to={s.page}>Source page: {s.page} →</Link>
       </div>
-      <div className="col-span-12 lg:col-span-7 lg:pt-[23px]">
+      <div className="col-span-12 lg:col-span-7 lg:pt-6">
         <Stage id={`story-${s.key}`} dataThrough={meta.dataThrough} filename={fname}
           footer={{ source: "Cricsheet ball-by-ball", sample: s.sample, coverage: cov[1] }}>
           <Graphic s={s} lines={lines} />
@@ -92,13 +92,13 @@ export default function Storylines() {
   const set = (a) => setQ(a ? { for: a } : {}, { replace: true });
 
   return (
-    <div className="mx-auto max-w-[1200px] px-4 pt-10 pb-16">
-      <div className="display text-sm text-live">Stat Storylines</div>
-      <h1 className="head text-[2.6rem] md:text-[4rem] mt-2 anim-rise">{data.stories.length} stories ready for air</h1>
-      <p className="mt-4 text-lg max-w-[65ch]">Each story has a headline, a line to read on air, the numbers behind it and a graphic you can export.</p>
+    <div className="wrap page">
+      <div className="eyebrow">Stat Storylines</div>
+      <h1 className="page-title anim-rise">{data.stories.length} stories ready for air</h1>
+      <p className="page-intro">Each story has a headline, a line to read on air, the numbers behind it and a graphic you can export.</p>
       <Caveat className="mt-2">Ranked by surprise, relevance to the BBL, the WPL and India's home season, and strength of evidence. Data through {fmtDate(data.dataThrough)}.</Caveat>
-      <div className="mt-10"><AnalysisArc k="storylines" /></div>
-      <h2 id="detail" className="label !text-[color:var(--ink)] mt-14 border-t border-rule pt-4">The detail</h2>
+      <div className="mt-12"><AnalysisArc k="storylines" /></div>
+      <h2 id="detail" className="label !text-[color:var(--ink)] mt-12 border-t border-rule pt-4">The detail</h2>
       <div className="flex flex-wrap gap-2 mt-6" role="group" aria-label="Filter by audience">
         <button onClick={() => set(null)} aria-pressed={!sel}
           className={`display text-xs px-3 py-2 border ${!sel ? "bg-panel text-panel-ink border-acc" : "border-rule"}`}>All ({data.stories.length})</button>
@@ -111,7 +111,7 @@ export default function Storylines() {
         {list.map((s) => <li key={s.key} className="py-1 break-inside-avoid"><a className="underline" href={`#${s.key}`}>#{s.rank} {s.headline}</a></li>)}
       </ol>
       {list.map((s) => <Card key={s.key} s={s} lines={lines} />)}
-      <p className="text-sm text-steel mt-14">
+      <p className="text-sm text-steel mt-12">
         Source: Cricsheet ball-by-ball, data through {fmtDate(data.dataThrough)}, via the pages linked on each story. Spoken lines round
         numbers; the graphic carries the exact figure. Milestones use the official total at its date and disappear once passed.
       </p>

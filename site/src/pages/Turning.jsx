@@ -84,19 +84,19 @@ export default function Turning() {
   const setTab = (k) => { setSp(k === "major" ? {} : { for: k }, { replace: true }); setShown(25); setSel(null); };
 
   return (
-    <div className="mx-auto max-w-[1200px] px-4 pt-10">
-      <div className="display text-sm text-live">Turning points</div>
-      <h1 className="head text-[2.6rem] md:text-[4rem] mt-2 anim-rise">The moment that turned it</h1>
-      <p className="mt-4 text-lg max-w-[65ch]">For every match, the moment with time left that moved the win chance most and held: twelve legal balls later, no more than half of the swing had been given back. Finishes in the chase's last two overs are shown in a separate box.</p>
+    <div className="wrap page">
+      <div className="eyebrow">Turning points</div>
+      <h1 className="page-title anim-rise">The moment that turned it</h1>
+      <p className="page-intro">For every match, the moment with time left that moved the win chance most and held: twelve legal balls later, no more than half of the swing had been given back. Finishes in the chase's last two overs are shown in a separate box.</p>
       <Caveat className="mt-2">{data.count} matches since {data.since} ({data.majorCount} major: IPL, WPL, BBL, WBBL and T20Is between full members; the rest are T20Is involving associates). {data.decidedCount} had no turning point (decided early); {data.finishCount} had a finish worth its own box. Win chance is a look-up of how often sides in the same spot won before.</Caveat>
-      <div className="mt-10"><AnalysisArc k="turning" /></div>
-      <h2 id="detail" className="label !text-[color:var(--ink)] mt-14 border-t border-rule pt-4">The detail</h2>
+      <div className="mt-12"><AnalysisArc k="turning" /></div>
+      <h2 id="detail" className="label !text-[color:var(--ink)] mt-12 border-t border-rule pt-4">The detail</h2>
 
       {/* Lead: biggest of 2026 for the biggest audiences */}
-      <section className="grid grid-cols-12 gap-x-4 md:gap-x-6 gap-y-6 mt-10">
+      <section className="grid grid-cols-12 gap-x-4 md:gap-x-6 gap-y-6 mt-12">
         <div className="col-span-12 lg:col-span-5">
           <div className="rule2 mb-4" />
-          <div className="display text-sm text-live">Turning point of 2026 · {lead.comp} · {fmtDate(lead.date)}{lead.indicative ? " · indicative" : ""}</div>
+          <div className="eyebrow">Turning point of 2026 · {lead.comp} · {fmtDate(lead.date)}{lead.indicative ? " · indicative" : ""}</div>
           <h2 className="head text-3xl md:text-5xl mt-2">{lead.title}: {poss(lead.battingTeam)} chance {lead.before}% to {lead.after}%</h2>
           <p className="mt-4 text-lg leading-relaxed">
             {label(lead)}{lead.series ? `, ${lead.series}` : ""}{lead.matchNo ? ` (match ${lead.matchNo})` : ""}, {lead.venue}. {lead.innings === 1 ? "First" : "Second"} innings ({lead.phase}),{" "}
@@ -105,14 +105,14 @@ export default function Turning() {
           <Caveat className="mt-2">The biggest of 2026 in India's, Australia's and England's men's matches, the IPL, WPL and BBL. The ranked top 10 of all major cricket is below.</Caveat>
           <FinishLine f={lead.finish} className="mt-4" />
         </div>
-        <div className="col-span-12 lg:col-span-7 lg:pt-[23px]"><Graphic x={lead} /></div>
+        <div className="col-span-12 lg:col-span-7 lg:pt-6"><Graphic x={lead} /></div>
       </section>
 
       {/* Tabs */}
       <nav className="mt-12 flex flex-wrap gap-2" aria-label="Competition">
         {TABS.map(([k, t]) => (
           <button key={k} onClick={() => setTab(k)} aria-pressed={tab === k}
-            className={`display text-[12px] px-3 py-1.5 border ${tab === k ? "bg-panel text-panel-ink border-acc" : "border-rule hover:text-live"}`}>{t}</button>
+            className={`display text-[12px] px-3 py-2 border ${tab === k ? "bg-panel text-panel-ink border-acc" : "border-rule hover:text-live"}`}>{t}</button>
         ))}
       </nav>
 

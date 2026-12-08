@@ -24,6 +24,8 @@ from packs.display import full_name, short_ground  # noqa: E402
 from packs.recent import gap  # noqa: E402
 from packs.sections import MATCHUP_MIN  # noqa: E402
 from packs.current_squads import current_squads  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from h2h_common import pair  # noqa: E402
 
 DATA = SITE / "src" / "data"
 M = matches()
@@ -134,33 +136,15 @@ def matchups(stars, comps, fmt, key, national):
         since = int(g.date.min().year)
         plural = {"Test": "Tests", "ODI": "ODIs", "T20I": "T20Is"}.get(fmt, "T20s")
         lab = plural if national else "All T20 in the data"
-        # H2H extras: how the bowler gets him out, and the batter against every other bowler in the same competitions and period
-        how = g[(g.is_bowler_wicket > 0) & (g.player_dismissed_id == b)].wicket_type.value_counts().to_dict()
-        rest = d[(d.batter_id == b) & (d.bowler_id != w)]
-        rn = int(rest.ball_faced.sum())
-        ro = int(((rest.is_bowler_wicket > 0) & (rest.player_dismissed_id == b)).sum())
-        rr = int(rest.batter_runs.sum())
-        dots = round(100 * int(((g.batter_runs == 0) & g.ball_faced).sum()) / n, 1)
-        sr = round(100 * runs / n, 1)
-        compare = []
-        if rn >= 60:
-            compare = [{"label": "Strike rate", "a": sr, "b": round(100 * rr / rn, 1)},
-                       {"label": "Dot balls", "a": dots, "b": round(100 * int(((rest.batter_runs == 0) & rest.ball_faced).sum()) / rn, 1), "unit": "%"}]
-            if outs and ro:
-                compare.append({"label": "Balls per dismissal", "a": round(n / outs, 1), "b": round(rn / ro, 1)})
-        bsr = round(100 * rr / rn, 1) if rn else None
-        if outs and ro and n / outs < 0.75 * (rn / ro):
-            verdict, edge = f"{wn} has the edge: a wicket every {n / outs:.0f} balls, against every {rn / ro:.0f} for {bn} against everyone else.", "bowler"
-        elif bsr and sr > 1.15 * bsr and outs <= 1:
-            verdict, edge = f"{bn} has the edge: strike rate {sr:.0f} against {wn}, {bsr:.0f} against everyone else.", "batter"
-        else:
-            verdict, edge = f"Even contest: {runs} runs off {n} balls, {outs} dismissal{'s' if outs != 1 else ''}.", "even"
+        # H2H: shared maths and verdict wording (h2h_common.py), the batter against everyone else in the same competitions
+        hp = pair(d, b, w, bn, wn)
+        hh, rn = hp["h2h"], hp["h2h"]["restBalls"]
         comp0 = comps[0] if len(comps) == 1 else None
         out.append({"id": f"{key}-mu-{slugify(wn, bn)}",
-                    "h2h": {"how": how, "compare": compare, "verdict": verdict, "edge": edge, "restBalls": rn,
+                    "h2h": {**hh,
                             "colors": [COL.get((comp0, rw.team)), COL.get((comp0, rb.team))],
                             "sample": f"{n} balls in {g.match_id.nunique()} matches, {'/'.join(cs)}, since {since}. "
-                                      f"'Everyone else' = his other {rn} balls in the same competitions."}, "template": "star", "title": f"{wn} v {bn}", "bowler": wn, "batter": bn,
+                                      f"'Everyone else' = the batter's other {rn:,} balls in the same competitions."}, "template": "star", "title": f"{wn} v {bn}", "bowler": wn, "batter": bn,
                     "teams": [rw.team, rb.team], "flag": bool(rb.note.startswith("limited") or rw.note.startswith("limited")),
                     "lines": {lab: {"balls": n, "runs": runs, "outs": outs, "sr": round(100 * runs / n, 2),
                                     "dots": round(100 * int(((g.batter_runs == 0) & g.ball_faced).sum()) / n, 1), "since": since, "comps": cs,
@@ -184,17 +168,11 @@ def matchups(stars, comps, fmt, key, national):
 
 
 def best_of(mus, fmt):
-    """Biggest rivalries either way among the approved stars: bowler-dominates = fewest balls per dismissal against his
-    record v everyone else; batter-dominates = biggest strike-rate gain with at most one dismissal. Same minimum balls."""
-    def ratio(g, lab):
-        c = {r["label"]: r for r in g["h2h"]["compare"]}
-        r = c.get(lab)
-        return r["a"] / r["b"] if r and r["b"] else None
+    """Biggest rivalries either way among the approved stars, ranked by the strength of the edge (h2h_common.py)."""
     ok = [g for g in mus if not g["flag"]]
-    bw = sorted([g for g in ok if g["h2h"]["edge"] == "bowler"], key=lambda g: ratio(g, "Balls per dismissal"))
-    bt = sorted([g for g in ok if g["h2h"]["edge"] == "batter"], key=lambda g: -ratio(g, "Strike rate"))
-    pick = lambda g: g["id"]
-    return {"min": MATCHUP_MIN[fmt], "bowler": [pick(g) for g in bw[:3]], "batter": [pick(g) for g in bt[:3]],
+    bw = sorted([g for g in ok if g["h2h"]["edge"] == "bowler"], key=lambda g: -g["h2h"]["strength"])
+    bt = sorted([g for g in ok if g["h2h"]["edge"] == "batter"], key=lambda g: -g["h2h"]["strength"])
+    return {"min": MATCHUP_MIN[fmt], "bowler": [g["id"] for g in bw[:3]], "batter": [g["id"] for g in bt[:3]],
             "cards": {g["id"]: g for g in bw[:3] + bt[:3]}}
 
 

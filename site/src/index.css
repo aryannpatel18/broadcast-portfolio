@@ -210,13 +210,20 @@ h1.display, h2.display, .head { font-family: var(--font-head); font-weight: 800;
 .static .reveal { opacity: 1; transform: none; transition: none; }
 @media print { .reveal { opacity: 1 !important; transform: none !important; } }
 
-/* Swipe strip: horizontal scroll-snap row on phones (always, with .strip-always) */
-.strip { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(78%, 1fr); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; -webkit-overflow-scrolling: touch; }
-.strip > * { scroll-snap-align: start; }
-.strip-always { grid-auto-columns: minmax(280px, 320px); }
-@media (min-width: 768px) { .strip:not(.strip-always) { grid-auto-flow: row; grid-auto-columns: auto; overflow: visible; } }
-.strip:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; }
-.strip-cue { position: absolute; top: -22px; right: 0; }
+/* Scroll strip (components/stats.jsx Strip): whole cards, a peek of the next, snap; arrows from md up */
+.strip { display: grid; grid-auto-flow: column; grid-auto-columns: 85%; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory;
+  scroll-padding-inline: 0; padding-bottom: 8px; -webkit-overflow-scrolling: touch; }
+.strip > * { scroll-snap-align: start; min-width: 0; }
+@media (min-width: 768px) {
+  .strip { gap: 24px; }
+  .strip:not(.strip-always) { grid-auto-flow: row; grid-auto-columns: auto; overflow: visible; }
+  .strip-always { grid-auto-columns: calc((100% - 72px) / 3.25); }
+}
+@media (min-width: 768px) and (max-width: 1023px) { .strip-always { grid-auto-columns: calc((100% - 24px) / 2.2); } }
+.strip:focus-visible { outline: 2px solid var(--acc); outline-offset: 4px; }
+.strip-btn { width: 40px; height: 40px; display: inline-grid; place-items: center; border: 1px solid var(--rule); color: var(--ink); font-size: 18px; font-weight: 700; }
+.strip-btn:hover:not(:disabled) { border-color: var(--ink); }
+.strip-btn:disabled { opacity: .35; cursor: default; }
 
 /* Full-width on-air band: always dark (studio), whatever the theme */
 .onair-band { background: #07090f; color: #f2f2ee; --panel: #10141f; --panel-ink: #f2f2ee; --hair: #222838; --rule: #2a3247; --steel: #9aa3b5; --track: #1a2030; --live: #e8b04b; --on-live: #07090f; --acc: #4c8dff; --acc-2: #76819b; --ink: #f2f2ee; --studio: #07090f; }
@@ -234,3 +241,24 @@ html, body { overflow-x: clip; }
 .onair-band, .tt-light { --color-studio: var(--studio); --color-panel: var(--panel); --color-ink: var(--ink); --color-panel-ink: var(--panel-ink); --color-live: var(--live); --color-steel: var(--steel); --color-rule: var(--rule); --color-hair: var(--hair); --color-acc: var(--acc); --color-track: var(--track); color: var(--ink); }
 /* In dark mode the page is already studio-black: lift the on-air bands so they still read as bands */
 :root[data-theme="dark"] .onair-band { background: #0e1220; --panel: #161b2b; --track: #20273a; border-top: 1px solid #222838; border-bottom: 1px solid #222838; }
+
+/* ===== Layout system (all pages) =====
+   One container: 1200px of content, 32px sides on desktop, 20px on phones. Spacing scale: 4 8 12 16 24 32 48 64 96.
+   Sections 96px apart on desktop, 56px on phones (.sec). Cards pad 24px / 20px (.card-pad). Paragraphs max 65ch. */
+.wrap { width: 100%; max-width: 1264px; margin-inline: auto; padding-inline: 20px; }
+@media (min-width: 768px) { .wrap { padding-inline: 32px; } }
+.page { padding-top: 32px; }
+@media (min-width: 768px) { .page { padding-top: 48px; } }
+.sec { margin-top: 56px; }
+@media (min-width: 768px) { .sec { margin-top: 96px; } }
+.card-pad { padding: 20px; }
+@media (min-width: 768px) { .card-pad { padding: 24px; } }
+.eyebrow { font-family: var(--font-display); font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--live); }
+.page-title { font-family: var(--font-head); font-weight: 800; letter-spacing: -0.025em; line-height: 1.04; margin-top: 8px;
+  font-size: clamp(2.25rem, 1.5rem + 2.6vw, 3.75rem); max-width: 24ch; text-wrap: balance; }
+.page-intro { margin-top: 16px; font-size: 18px; line-height: 1.55; max-width: 65ch; }
+.sec-title { font-family: var(--font-head); font-weight: 800; letter-spacing: -0.02em; line-height: 1.06; font-size: clamp(1.75rem, 1.3rem + 1.5vw, 2.5rem); text-wrap: balance; }
+p { max-width: 65ch; }
+/* Big numbers scale down to fit their card: the card is a size container, the number is capped at a share of its width */
+.fit { container-type: inline-size; min-width: 0; }
+.fit .big { font-size: min(var(--big, 60px), 30cqi); }

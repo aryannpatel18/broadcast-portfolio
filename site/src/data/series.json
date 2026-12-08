@@ -67,14 +67,15 @@
        "b": 105.6
       }
      ],
-     "verdict": "Even contest: 322 runs off 806 balls, 8 dismissals.",
-     "edge": "even",
+     "verdict": "Ravindra Jadeja keeps Steve Smith quiet: strike rate 40 in this matchup, 54 against everyone else.",
+     "edge": "bowler",
      "restBalls": 19633,
+     "strength": 1.36,
      "colors": [
       null,
       null
      ],
-     "sample": "806 balls in 14 matches, Test, since 2013. 'Everyone else' = his other 19633 balls in the same competitions."
+     "sample": "806 balls in 14 matches, Test, since 2013. 'Everyone else' = the batter's other 19,633 balls in the same competitions."
     },
     "template": "star",
     "title": "Ravindra Jadeja v Steve Smith",
@@ -171,14 +172,15 @@
           "b": 105.6
          }
         ],
-        "verdict": "Even contest: 322 runs off 806 balls, 8 dismissals.",
-        "edge": "even",
+        "verdict": "Ravindra Jadeja keeps Steve Smith quiet: strike rate 40 in this matchup, 54 against everyone else.",
+        "edge": "bowler",
         "restBalls": 19633,
+        "strength": 1.36,
         "colors": [
          null,
          null
         ],
-        "sample": "806 balls in 14 matches, Test, since 2013. 'Everyone else' = his other 19633 balls in the same competitions."
+        "sample": "806 balls in 14 matches, Test, since 2013. 'Everyone else' = the batter's other 19,633 balls in the same competitions."
        },
        "template": "star",
        "title": "Ravindra Jadeja v Steve Smith",
@@ -243,14 +245,15 @@
           "b": 69.8
          }
         ],
-        "verdict": "Even contest: 214 runs off 431 balls, 7 dismissals.",
+        "verdict": "Even contest: 214 runs off 431 balls, 7 dismissals, strike rate 50 against 56 against everyone else.",
         "edge": "even",
         "restBalls": 7054,
+        "strength": 0.0,
         "colors": [
          null,
          null
         ],
-        "sample": "431 balls in 17 matches, Test, since 2013. 'Everyone else' = his other 7054 balls in the same competitions."
+        "sample": "431 balls in 17 matches, Test, since 2013. 'Everyone else' = the batter's other 7,054 balls in the same competitions."
        },
        "template": "star",
        "title": "Nathan Lyon v Ravindra Jadeja",
@@ -314,14 +317,15 @@
           "b": 60.9
          }
         ],
-        "verdict": "Even contest: 258 runs off 404 balls, 6 dismissals.",
-        "edge": "even",
+        "verdict": "Nathan Lyon keeps Rishabh Pant quiet: strike rate 64 in this matchup, 75 against everyone else.",
+        "edge": "bowler",
         "restBalls": 4690,
+        "strength": 1.18,
         "colors": [
          null,
          null
         ],
-        "sample": "404 balls in 10 matches, Test, since 2018. 'Everyone else' = his other 4690 balls in the same competitions."
+        "sample": "404 balls in 10 matches, Test, since 2018. 'Everyone else' = the batter's other 4,690 balls in the same competitions."
        },
        "template": "star",
        "title": "Nathan Lyon v Rishabh Pant",
@@ -385,14 +389,15 @@
           "b": 85.9
          }
         ],
-        "verdict": "Even contest: 189 runs off 388 balls, 4 dismissals.",
+        "verdict": "Even contest: 189 runs off 388 balls, 4 dismissals, strike rate 49 against 52 against everyone else.",
         "edge": "even",
         "restBalls": 8934,
+        "strength": 0.0,
         "colors": [
          null,
          null
         ],
-        "sample": "388 balls in 11 matches, Test, since 2020. 'Everyone else' = his other 8934 balls in the same competitions."
+        "sample": "388 balls in 11 matches, Test, since 2020. 'Everyone else' = the batter's other 8,934 balls in the same competitions."
        },
        "template": "star",
        "title": "Mohammed Siraj v Marnus Labuschagne",
@@ -457,14 +462,15 @@
           "b": 74.6
          }
         ],
-        "verdict": "Even contest: 194 runs off 348 balls, 6 dismissals.",
+        "verdict": "Even contest: 194 runs off 348 balls, 6 dismissals, strike rate 56 against 51 against everyone else.",
         "edge": "even",
         "restBalls": 8208,
+        "strength": 0.0,
         "colors": [
          null,
          null
         ],
-        "sample": "348 balls in 11 matches, Test, since 2015. 'Everyone else' = his other 8208 balls in the same competitions."
+        "sample": "348 balls in 11 matches, Test, since 2015. 'Everyone else' = the batter's other 8,208 balls in the same competitions."
        },
        "template": "star",
        "title": "Mitchell Starc v KL Rahul",
@@ -528,14 +534,15 @@
           "b": 74.0
          }
         ],
-        "verdict": "Even contest: 165 runs off 340 balls, 5 dismissals.",
+        "verdict": "Even contest: 165 runs off 340 balls, 5 dismissals, strike rate 48 against 51 against everyone else.",
         "edge": "even",
         "restBalls": 8216,
+        "strength": 0.0,
         "colors": [
          null,
          null
         ],
-        "sample": "340 balls in 10 matches, Test, since 2017. 'Everyone else' = his other 8216 balls in the same competitions."
+        "sample": "340 balls in 10 matches, Test, since 2017. 'Everyone else' = the batter's other 8,216 balls in the same competitions."
        },
        "template": "star",
        "title": "Pat Cummins v KL Rahul",
@@ -579,7 +586,8 @@
       "min": 60,
       "bowler": [
        "bgt-test-mu-jasprit-bumrah-travis-head",
-       "bgt-test-mu-mohammed-siraj-steve-smith"
+       "bgt-test-mu-mohammed-siraj-steve-smith",
+       "bgt-test-mu-ravindra-jadeja-steve-smith"
       ],
       "batter": [],
       "cards": {
@@ -608,14 +616,15 @@
            "b": 63.4
           }
          ],
-         "verdict": "Jasprit Bumrah has the edge: a wicket every 37 balls, against every 63 for Travis Head against everyone else.",
+         "verdict": "Jasprit Bumrah has the edge: a dismissal every 37 balls against Travis Head; other bowlers need 63.",
          "edge": "bowler",
          "restBalls": 6783,
+         "strength": 1.729,
          "colors": [
           null,
           null
          ],
-         "sample": "220 balls in 9 matches, Test, since 2018. 'Everyone else' = his other 6783 balls in the same competitions."
+         "sample": "220 balls in 9 matches, Test, since 2018. 'Everyone else' = the batter's other 6,783 balls in the same competitions."
         },
         "template": "star",
         "title": "Jasprit Bumrah v Travis Head",
@@ -678,14 +687,15 @@
            "b": 105.9
           }
          ],
-         "verdict": "Mohammed Siraj has the edge: a wicket every 78 balls, against every 106 for Steve Smith against everyone else.",
+         "verdict": "Mohammed Siraj has the edge: a dismissal every 78 balls against Steve Smith; other bowlers need 106.",
          "edge": "bowler",
          "restBalls": 20129,
+         "strength": 1.367,
          "colors": [
           null,
           null
          ],
-         "sample": "310 balls in 11 matches, Test, since 2020. 'Everyone else' = his other 20129 balls in the same competitions."
+         "sample": "310 balls in 11 matches, Test, since 2020. 'Everyone else' = the batter's other 20,129 balls in the same competitions."
         },
         "template": "star",
         "title": "Mohammed Siraj v Steve Smith",
@@ -721,6 +731,79 @@
         "covNote": "official match list checked only Oct 2025 to Aug 2026",
         "footer": {
          "sample": "310 balls, 11 matches",
+         "coverage": "not checked"
+        }
+       },
+       "bgt-test-mu-ravindra-jadeja-steve-smith": {
+        "id": "bgt-test-mu-ravindra-jadeja-steve-smith",
+        "h2h": {
+         "how": {
+          "bowled": 4,
+          "caught": 3,
+          "lbw": 1
+         },
+         "compare": [
+          {
+           "label": "Strike rate",
+           "a": 40.0,
+           "b": 54.4
+          },
+          {
+           "label": "Dot balls",
+           "a": 76.6,
+           "b": 71.5,
+           "unit": "%"
+          },
+          {
+           "label": "Balls per dismissal",
+           "a": 100.8,
+           "b": 105.6
+          }
+         ],
+         "verdict": "Ravindra Jadeja keeps Steve Smith quiet: strike rate 40 in this matchup, 54 against everyone else.",
+         "edge": "bowler",
+         "restBalls": 19633,
+         "strength": 1.36,
+         "colors": [
+          null,
+          null
+         ],
+         "sample": "806 balls in 14 matches, Test, since 2013. 'Everyone else' = the batter's other 19,633 balls in the same competitions."
+        },
+        "template": "star",
+        "title": "Ravindra Jadeja v Steve Smith",
+        "bowler": "Ravindra Jadeja",
+        "batter": "Steve Smith",
+        "teams": [
+         "India",
+         "Australia"
+        ],
+        "flag": false,
+        "lines": {
+         "Tests": {
+          "balls": 806,
+          "runs": 322,
+          "outs": 8,
+          "sr": 39.95,
+          "dots": 76.6,
+          "since": 2013,
+          "comps": [
+           "Test"
+          ],
+          "matches": 14
+         }
+        },
+        "fact": {
+         "text": "Ravindra Jadeja has dismissed Steve Smith 8 times in Tests (data since 2001), in 806 balls.",
+         "sample": "806 balls, 14 matches",
+         "coverage": "unchecked",
+         "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
+         "to_verify": false
+        },
+        "cov": "unchecked",
+        "covNote": "official match list checked only Oct 2025 to Aug 2026",
+        "footer": {
+         "sample": "806 balls, 14 matches",
          "coverage": "not checked"
         }
        }
@@ -1310,14 +1393,15 @@
        "b": 44.2
       }
      ],
-     "verdict": "Mohammed Siraj has the edge: a wicket every 16 balls, against every 44 for Kusal Mendis against everyone else.",
+     "verdict": "Mohammed Siraj has the edge: a dismissal every 16 balls against Kusal Mendis; other bowlers need 44.",
      "edge": "bowler",
      "restBalls": 5393,
+     "strength": 2.763,
      "colors": [
       null,
       null
      ],
-     "sample": "64 balls in 9 matches, ODI, since 2023. 'Everyone else' = his other 5393 balls in the same competitions."
+     "sample": "64 balls in 9 matches, ODI, since 2023. 'Everyone else' = the batter's other 5,393 balls in the same competitions."
     },
     "template": "star",
     "title": "Mohammed Siraj v Kusal Mendis",
@@ -1372,8 +1456,8 @@
      "to_verify": true
     },
     {
-     "text": "Mohammed Siraj has dismissed Kusal Mendis 4 times in ODIs (data since 2002), in 64 balls.",
-     "sample": "64 balls",
+     "text": "The highest individual score in India v Sri Lanka matches in ODIs (data since 2002) is 264 off 173 by Rohit Sharma (2014).",
+     "sample": "90 meetings",
      "coverage": "unchecked",
      "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
      "to_verify": true
@@ -1413,14 +1497,15 @@
           "b": 44.2
          }
         ],
-        "verdict": "Mohammed Siraj has the edge: a wicket every 16 balls, against every 44 for Kusal Mendis against everyone else.",
+        "verdict": "Mohammed Siraj has the edge: a dismissal every 16 balls against Kusal Mendis; other bowlers need 44.",
         "edge": "bowler",
         "restBalls": 5393,
+        "strength": 2.763,
         "colors": [
          null,
          null
         ],
-        "sample": "64 balls in 9 matches, ODI, since 2023. 'Everyone else' = his other 5393 balls in the same competitions."
+        "sample": "64 balls in 9 matches, ODI, since 2023. 'Everyone else' = the batter's other 5,393 balls in the same competitions."
        },
        "template": "star",
        "title": "Mohammed Siraj v Kusal Mendis",
@@ -1484,14 +1569,15 @@
           "b": 36.7
          }
         ],
-        "verdict": "Mohammed Siraj has the edge: a wicket every 14 balls, against every 37 for Avishka Fernando against everyone else.",
+        "verdict": "Mohammed Siraj has the edge: a dismissal every 14 balls against Avishka Fernando; other bowlers need 37.",
         "edge": "bowler",
         "restBalls": 1762,
+        "strength": 2.622,
         "colors": [
          null,
          null
         ],
-        "sample": "56 balls in 6 matches, ODI, since 2023. 'Everyone else' = his other 1762 balls in the same competitions."
+        "sample": "56 balls in 6 matches, ODI, since 2023. 'Everyone else' = the batter's other 1,762 balls in the same competitions."
        },
        "template": "star",
        "title": "Mohammed Siraj v Avishka Fernando",
@@ -1555,14 +1641,15 @@
           "b": 61.1
          }
         ],
-        "verdict": "Dunith Wellalage has the edge: a wicket every 26 balls, against every 61 for Shubman Gill against everyone else.",
+        "verdict": "Dunith Wellalage has the edge: a dismissal every 26 balls against Shubman Gill; other bowlers need 61.",
         "edge": "bowler",
         "restBalls": 3422,
+        "strength": 2.306,
         "colors": [
          null,
          null
         ],
-        "sample": "53 balls in 5 matches, ODI, since 2023. 'Everyone else' = his other 3422 balls in the same competitions."
+        "sample": "53 balls in 5 matches, ODI, since 2023. 'Everyone else' = the batter's other 3,422 balls in the same competitions."
        },
        "template": "star",
        "title": "Dunith Wellalage v Shubman Gill",
@@ -1625,14 +1712,15 @@
           "b": 43.3
          }
         ],
-        "verdict": "Even contest: 30 runs off 49 balls, 1 dismissal.",
-        "edge": "even",
+        "verdict": "Axar Patel keeps Kusal Mendis quiet: strike rate 61 in this matchup, 88 against everyone else.",
+        "edge": "bowler",
         "restBalls": 5408,
+        "strength": 1.444,
         "colors": [
          null,
          null
         ],
-        "sample": "49 balls in 5 matches, ODI, since 2017. 'Everyone else' = his other 5408 balls in the same competitions."
+        "sample": "49 balls in 5 matches, ODI, since 2017. 'Everyone else' = the batter's other 5,408 balls in the same competitions."
        },
        "template": "star",
        "title": "Axar Patel v Kusal Mendis",
@@ -1695,14 +1783,15 @@
           "b": 22.8
          }
         ],
-        "verdict": "Even contest: 38 runs off 49 balls, 1 dismissal.",
+        "verdict": "Even contest: 38 runs off 49 balls, 1 dismissal, strike rate 78 against 86 against everyone else.",
         "edge": "even",
         "restBalls": 501,
+        "strength": 0.0,
         "colors": [
          null,
          null
         ],
-        "sample": "49 balls in 5 matches, ODI, since 2023. 'Everyone else' = his other 501 balls in the same competitions."
+        "sample": "49 balls in 5 matches, ODI, since 2023. 'Everyone else' = the batter's other 501 balls in the same competitions."
        },
        "template": "star",
        "title": "Kuldeep Yadav v Dunith Wellalage",
@@ -1758,14 +1847,15 @@
           "unit": "%"
          }
         ],
-        "verdict": "Even contest: 22 runs off 45 balls, 0 dismissals.",
+        "verdict": "Even contest: 22 runs off 45 balls, 0 dismissals, strike rate 49 against 90 against everyone else.",
         "edge": "even",
         "restBalls": 1773,
+        "strength": 0.0,
         "colors": [
          null,
          null
         ],
-        "sample": "45 balls in 2 matches, ODI, since 2024. 'Everyone else' = his other 1773 balls in the same competitions."
+        "sample": "45 balls in 2 matches, ODI, since 2024. 'Everyone else' = the batter's other 1,773 balls in the same competitions."
        },
        "template": "star",
        "title": "Axar Patel v Avishka Fernando",
@@ -1841,14 +1931,15 @@
            "b": 44.2
           }
          ],
-         "verdict": "Mohammed Siraj has the edge: a wicket every 16 balls, against every 44 for Kusal Mendis against everyone else.",
+         "verdict": "Mohammed Siraj has the edge: a dismissal every 16 balls against Kusal Mendis; other bowlers need 44.",
          "edge": "bowler",
          "restBalls": 5393,
+         "strength": 2.763,
          "colors": [
           null,
           null
          ],
-         "sample": "64 balls in 9 matches, ODI, since 2023. 'Everyone else' = his other 5393 balls in the same competitions."
+         "sample": "64 balls in 9 matches, ODI, since 2023. 'Everyone else' = the batter's other 5,393 balls in the same competitions."
         },
         "template": "star",
         "title": "Mohammed Siraj v Kusal Mendis",
@@ -1912,14 +2003,15 @@
            "b": 36.7
           }
          ],
-         "verdict": "Mohammed Siraj has the edge: a wicket every 14 balls, against every 37 for Avishka Fernando against everyone else.",
+         "verdict": "Mohammed Siraj has the edge: a dismissal every 14 balls against Avishka Fernando; other bowlers need 37.",
          "edge": "bowler",
          "restBalls": 1762,
+         "strength": 2.622,
          "colors": [
           null,
           null
          ],
-         "sample": "56 balls in 6 matches, ODI, since 2023. 'Everyone else' = his other 1762 balls in the same competitions."
+         "sample": "56 balls in 6 matches, ODI, since 2023. 'Everyone else' = the batter's other 1,762 balls in the same competitions."
         },
         "template": "star",
         "title": "Mohammed Siraj v Avishka Fernando",
@@ -1983,14 +2075,15 @@
            "b": 61.1
           }
          ],
-         "verdict": "Dunith Wellalage has the edge: a wicket every 26 balls, against every 61 for Shubman Gill against everyone else.",
+         "verdict": "Dunith Wellalage has the edge: a dismissal every 26 balls against Shubman Gill; other bowlers need 61.",
          "edge": "bowler",
          "restBalls": 3422,
+         "strength": 2.306,
          "colors": [
           null,
           null
          ],
-         "sample": "53 balls in 5 matches, ODI, since 2023. 'Everyone else' = his other 3422 balls in the same competitions."
+         "sample": "53 balls in 5 matches, ODI, since 2023. 'Everyone else' = the batter's other 3,422 balls in the same competitions."
         },
         "template": "star",
         "title": "Dunith Wellalage v Shubman Gill",
@@ -2046,14 +2139,15 @@
            "unit": "%"
           }
          ],
-         "verdict": "Rohit Sharma has the edge: strike rate 109 against Dushmantha Chameera, 93 against everyone else.",
+         "verdict": "Rohit Sharma has the edge: strike rate 109 against Dushmantha Chameera, 93 against everyone else, and 0 dismissals in 44 balls.",
          "edge": "batter",
          "restBalls": 12677,
+         "strength": 1.178,
          "colors": [
           null,
           null
          ],
-         "sample": "44 balls in 2 matches, ODI, since 2017. 'Everyone else' = his other 12677 balls in the same competitions."
+         "sample": "44 balls in 2 matches, ODI, since 2017. 'Everyone else' = the batter's other 12,677 balls in the same competitions."
         },
         "template": "star",
         "title": "Dushmantha Chameera v Rohit Sharma",
@@ -2982,14 +3076,15 @@
           "b": 22.2
          }
         ],
-        "verdict": "Even contest: 212 runs off 93 balls, 2 dismissals.",
-        "edge": "even",
+        "verdict": "Marcus Stoinis has the edge: strike rate 228 against Chris Jordan, 137 against everyone else, out every 46 balls against 22.",
+        "edge": "batter",
         "restBalls": 5402,
+        "strength": 1.662,
         "colors": [
          null,
          null
         ],
-        "sample": "93 balls in 14 matches, T20I/IPL/BBL/ILT20, since 2016. 'Everyone else' = his other 5402 balls in the same competitions."
+        "sample": "93 balls in 14 matches, T20I/IPL/BBL/ILT20, since 2016. 'Everyone else' = the batter's other 5,402 balls in the same competitions."
        },
        "template": "star",
        "title": "Chris Jordan v Marcus Stoinis",
@@ -3057,14 +3152,15 @@
           "b": 18.7
          }
         ],
-        "verdict": "Even contest: 149 runs off 84 balls, 4 dismissals.",
+        "verdict": "Even contest: 149 runs off 84 balls, 4 dismissals, strike rate 177 against 155 against everyone else.",
         "edge": "even",
         "restBalls": 5859,
+        "strength": 0.0,
         "colors": [
          null,
          null
         ],
-        "sample": "84 balls in 12 matches, T20I/IPL/BBL, since 2018. 'Everyone else' = his other 5859 balls in the same competitions."
+        "sample": "84 balls in 12 matches, T20I/IPL/BBL, since 2018. 'Everyone else' = the batter's other 5,859 balls in the same competitions."
        },
        "template": "star",
        "title": "Chris Jordan v Glenn Maxwell",
@@ -3131,14 +3227,15 @@
           "b": 26.4
          }
         ],
-        "verdict": "Even contest: 97 runs off 82 balls, 3 dismissals.",
+        "verdict": "Even contest: 97 runs off 82 balls, 3 dismissals, strike rate 118 against 132 against everyone else.",
         "edge": "even",
         "restBalls": 4166,
+        "strength": 0.0,
         "colors": [
          null,
          null
         ],
-        "sample": "82 balls in 15 matches, CPL, since 2018. 'Everyone else' = his other 4166 balls in the same competitions."
+        "sample": "82 balls in 15 matches, CPL, since 2018. 'Everyone else' = the batter's other 4,166 balls in the same competitions."
        },
        "template": "star",
        "title": "Chris Green v Shai Hope",
@@ -3202,14 +3299,15 @@
           "b": 18.7
          }
         ],
-        "verdict": "Even contest: 162 runs off 80 balls, 4 dismissals.",
+        "verdict": "Even contest: 162 runs off 80 balls, 4 dismissals, strike rate 202 against 155 against everyone else.",
         "edge": "even",
         "restBalls": 5863,
+        "strength": 0.0,
         "colors": [
          null,
          null
         ],
-        "sample": "80 balls in 13 matches, BBL, since 2015. 'Everyone else' = his other 5863 balls in the same competitions."
+        "sample": "80 balls in 13 matches, BBL, since 2015. 'Everyone else' = the batter's other 5,863 balls in the same competitions."
        },
        "template": "star",
        "title": "Ben Dwarshuis v Glenn Maxwell",
@@ -3274,14 +3372,15 @@
           "b": 19.5
          }
         ],
-        "verdict": "Even contest: 86 runs off 72 balls, 3 dismissals.",
+        "verdict": "Even contest: 86 runs off 72 balls, 3 dismissals, strike rate 119 against 134 against everyone else.",
         "edge": "even",
         "restBalls": 2179,
+        "strength": 0.0,
         "colors": [
          null,
          null
         ],
-        "sample": "72 balls in 11 matches, IPL/BBL, since 2017. 'Everyone else' = his other 2179 balls in the same competitions."
+        "sample": "72 balls in 11 matches, IPL/BBL, since 2017. 'Everyone else' = the batter's other 2,179 balls in the same competitions."
        },
        "template": "star",
        "title": "Daniel Sams v Josh Philippe",
@@ -3346,14 +3445,15 @@
           "b": 19.7
          }
         ],
-        "verdict": "Even contest: 122 runs off 72 balls, 4 dismissals.",
+        "verdict": "Even contest: 122 runs off 72 balls, 4 dismissals, strike rate 169 against 141 against everyone else.",
         "edge": "even",
         "restBalls": 1789,
+        "strength": 0.0,
         "colors": [
          null,
          null
         ],
-        "sample": "72 balls in 15 matches, BBL, since 2014. 'Everyone else' = his other 1789 balls in the same competitions."
+        "sample": "72 balls in 15 matches, BBL, since 2014. 'Everyone else' = the batter's other 1,789 balls in the same competitions."
        },
        "template": "star",
        "title": "Sean Abbott v Ashton Turner",
@@ -3402,9 +3502,9 @@
        "bbl-mu-adam-zampa-sam-billings"
       ],
       "batter": [
+       "bbl-mu-chris-jordan-marcus-stoinis",
        "bbl-mu-mitch-owen-matt-short",
-       "bbl-mu-lloyd-pope-ben-mcdermott",
-       "bbl-mu-nathan-ellis-david-warner"
+       "bbl-mu-lloyd-pope-ben-mcdermott"
       ],
       "cards": {
        "bbl-mu-jason-behrendorff-josh-philippe": {
@@ -3432,14 +3532,15 @@
            "b": 20.1
           }
          ],
-         "verdict": "Jason Behrendorff has the edge: a wicket every 9 balls, against every 20 for Josh Philippe against everyone else.",
+         "verdict": "Jason Behrendorff has the edge: a dismissal every 9 balls against Josh Philippe; other bowlers need 20.",
          "edge": "bowler",
          "restBalls": 2195,
+         "strength": 2.158,
          "colors": [
           null,
           null
          ],
-         "sample": "56 balls in 10 matches, BBL, since 2021. 'Everyone else' = his other 2195 balls in the same competitions."
+         "sample": "56 balls in 10 matches, BBL, since 2021. 'Everyone else' = the batter's other 2,195 balls in the same competitions."
         },
         "template": "star",
         "title": "Jason Behrendorff v Josh Philippe",
@@ -3504,14 +3605,15 @@
            "b": 24.9
           }
          ],
-         "verdict": "Peter Siddle has the edge: a wicket every 14 balls, against every 25 for Ben McDermott against everyone else.",
+         "verdict": "Peter Siddle has the edge: a dismissal every 14 balls against Ben McDermott; other bowlers need 25.",
          "edge": "bowler",
          "restBalls": 2759,
+         "strength": 1.819,
          "colors": [
           null,
           null
          ],
-         "sample": "41 balls in 9 matches, BBL, since 2018. 'Everyone else' = his other 2759 balls in the same competitions."
+         "sample": "41 balls in 9 matches, BBL, since 2018. 'Everyone else' = the batter's other 2,759 balls in the same competitions."
         },
         "template": "star",
         "title": "Peter Siddle v Ben McDermott",
@@ -3576,14 +3678,15 @@
            "b": 19.4
           }
          ],
-         "verdict": "Adam Zampa has the edge: a wicket every 12 balls, against every 19 for Sam Billings against everyone else.",
+         "verdict": "Adam Zampa has the edge: a dismissal every 12 balls against Sam Billings; other bowlers need 19.",
          "edge": "bowler",
          "restBalls": 2605,
+         "strength": 1.587,
          "colors": [
           null,
           null
          ],
-         "sample": "49 balls in 9 matches, T20I/IPL/BBL/ILT20, since 2017. 'Everyone else' = his other 2605 balls in the same competitions."
+         "sample": "49 balls in 9 matches, T20I/IPL/BBL/ILT20, since 2017. 'Everyone else' = the batter's other 2,605 balls in the same competitions."
         },
         "template": "star",
         "title": "Adam Zampa v Sam Billings",
@@ -3626,6 +3729,81 @@
          "note": "All T20 = T20I, IPL, BBL, ILT20. The Hundred left out (100-ball format)."
         }
        },
+       "bbl-mu-chris-jordan-marcus-stoinis": {
+        "id": "bbl-mu-chris-jordan-marcus-stoinis",
+        "h2h": {
+         "how": {
+          "caught": 2
+         },
+         "compare": [
+          {
+           "label": "Strike rate",
+           "a": 228.0,
+           "b": 137.2
+          },
+          {
+           "label": "Dot balls",
+           "a": 20.4,
+           "b": 36.2,
+           "unit": "%"
+          },
+          {
+           "label": "Balls per dismissal",
+           "a": 46.5,
+           "b": 22.2
+          }
+         ],
+         "verdict": "Marcus Stoinis has the edge: strike rate 228 against Chris Jordan, 137 against everyone else, out every 46 balls against 22.",
+         "edge": "batter",
+         "restBalls": 5402,
+         "strength": 1.662,
+         "colors": [
+          null,
+          null
+         ],
+         "sample": "93 balls in 14 matches, T20I/IPL/BBL/ILT20, since 2016. 'Everyone else' = the batter's other 5,402 balls in the same competitions."
+        },
+        "template": "star",
+        "title": "Chris Jordan v Marcus Stoinis",
+        "bowler": "Chris Jordan",
+        "batter": "Marcus Stoinis",
+        "teams": [
+         "Sydney Sixers",
+         "Melbourne Stars"
+        ],
+        "flag": false,
+        "lines": {
+         "All T20 in the data": {
+          "balls": 93,
+          "runs": 212,
+          "outs": 2,
+          "sr": 227.96,
+          "dots": 20.4,
+          "since": 2016,
+          "comps": [
+           "T20I",
+           "IPL",
+           "BBL",
+           "ILT20"
+          ],
+          "matches": 14
+         }
+        },
+        "fact": {
+         "text": "Chris Jordan has dismissed Marcus Stoinis 2 times in all T20 (data since 2005), in 93 balls.",
+         "sample": "93 balls, 14 matches",
+         "coverage": "unchecked",
+         "coverage_note": "league matches not audited",
+         "to_verify": false
+        },
+        "cov": "unchecked",
+        "covNote": "league matches not audited",
+        "footer": {
+         "sample": "93 balls, 14 matches",
+         "coverage": "not checked",
+         "note": "All T20 = T20I, IPL, BBL, ILT20. The Hundred left out (100-ball format)."
+        }
+       },
        "bbl-mu-mitch-owen-matt-short": {
         "id": "bbl-mu-mitch-owen-matt-short",
         "h2h": {
@@ -3650,14 +3828,15 @@
            "b": 21.6
           }
          ],
-         "verdict": "Matt Short has the edge: strike rate 226 against Mitch Owen, 143 against everyone else.",
+         "verdict": "Matt Short has the edge: strike rate 226 against Mitch Owen, 143 against everyone else, and 1 dismissal in 55 balls.",
          "edge": "batter",
          "restBalls": 2888,
+         "strength": 1.577,
          "colors": [
           null,
           null
          ],
-         "sample": "55 balls in 7 matches, BBL/MLC, since 2022. 'Everyone else' = his other 2888 balls in the same competitions."
+         "sample": "55 balls in 7 matches, BBL/MLC, since 2022. 'Everyone else' = the batter's other 2,888 balls in the same competitions."
         },
         "template": "star",
         "title": "Mitch Owen v Matt Short",
@@ -3722,14 +3901,15 @@
            "b": 24.4
           }
          ],
-         "verdict": "Ben McDermott has the edge: strike rate 202 against Lloyd Pope, 133 against everyone else.",
+         "verdict": "Ben McDermott has the edge: strike rate 202 against Lloyd Pope, 133 against everyone else, and 1 dismissal in 44 balls.",
          "edge": "batter",
          "restBalls": 2756,
+         "strength": 1.526,
          "colors": [
           null,
           null
          ],
-         "sample": "44 balls in 6 matches, BBL, since 2019. 'Everyone else' = his other 2756 balls in the same competitions."
+         "sample": "44 balls in 6 matches, BBL, since 2019. 'Everyone else' = the batter's other 2,756 balls in the same competitions."
         },
         "template": "star",
         "title": "Lloyd Pope v Ben McDermott",
@@ -3767,78 +3947,6 @@
          "sample": "44 balls, 6 matches",
          "coverage": "not checked",
          "note": "All T20 = BBL. The Hundred left out (100-ball format)."
-        }
-       },
-       "bbl-mu-nathan-ellis-david-warner": {
-        "id": "bbl-mu-nathan-ellis-david-warner",
-        "h2h": {
-         "how": {
-          "caught": 1
-         },
-         "compare": [
-          {
-           "label": "Strike rate",
-           "a": 189.5,
-           "b": 139.4
-          },
-          {
-           "label": "Dot balls",
-           "a": 22.8,
-           "b": 36.9,
-           "unit": "%"
-          },
-          {
-           "label": "Balls per dismissal",
-           "a": 57.0,
-           "b": 28.6
-          }
-         ],
-         "verdict": "David Warner has the edge: strike rate 190 against Nathan Ellis, 139 against everyone else.",
-         "edge": "batter",
-         "restBalls": 8172,
-         "colors": [
-          null,
-          null
-         ],
-         "sample": "57 balls in 6 matches, IPL/BBL, since 2022. 'Everyone else' = his other 8172 balls in the same competitions."
-        },
-        "template": "star",
-        "title": "Nathan Ellis v David Warner",
-        "bowler": "Nathan Ellis",
-        "batter": "David Warner",
-        "teams": [
-         "Hobart Hurricanes",
-         "Sydney Thunder"
-        ],
-        "flag": false,
-        "lines": {
-         "All T20 in the data": {
-          "balls": 57,
-          "runs": 108,
-          "outs": 1,
-          "sr": 189.47,
-          "dots": 22.8,
-          "since": 2022,
-          "comps": [
-           "IPL",
-           "BBL"
-          ],
-          "matches": 6
-         }
-        },
-        "fact": {
-         "text": "Nathan Ellis has dismissed David Warner 1 time in all T20 (data since 2005), in 57 balls.",
-         "sample": "57 balls, 6 matches",
-         "coverage": "unchecked",
-         "coverage_note": "league matches not audited",
-         "to_verify": false
-        },
-        "cov": "unchecked",
-        "covNote": "league matches not audited",
-        "footer": {
-         "sample": "57 balls, 6 matches",
-         "coverage": "not checked",
-         "note": "All T20 = IPL, BBL. The Hundred left out (100-ball format)."
         }
        }
       }
@@ -4508,14 +4616,15 @@
           "b": 24.9
          }
         ],
-        "verdict": "Marizanne Kapp has the edge: a wicket every 18 balls, against every 25 for Hayley Matthews against everyone else.",
+        "verdict": "Marizanne Kapp has the edge: a dismissal every 18 balls against Hayley Matthews; other bowlers need 25.",
         "edge": "bowler",
         "restBalls": 5133,
+        "strength": 1.364,
         "colors": [
          null,
          null
         ],
-        "sample": "201 balls in 31 matches, T20I/WPL/WBBL/WCPL, since 2016. 'Everyone else' = his other 5133 balls in the same competitions."
+        "sample": "201 balls in 31 matches, T20I/WPL/WBBL/WCPL, since 2016. 'Everyone else' = the batter's other 5,133 balls in the same competitions."
        },
        "template": "star",
        "title": "Marizanne Kapp v Hayley Matthews",
@@ -4584,14 +4693,15 @@
           "b": 36.3
          }
         ],
-        "verdict": "Even contest: 232 runs off 194 balls, 6 dismissals.",
+        "verdict": "Even contest: 232 runs off 194 balls, 6 dismissals, strike rate 120 against 129 against everyone else.",
         "edge": "even",
         "restBalls": 7545,
+        "strength": 0.0,
         "colors": [
          null,
          null
         ],
-        "sample": "194 balls in 26 matches, T20I/WPL/WBBL, since 2016. 'Everyone else' = his other 7545 balls in the same competitions."
+        "sample": "194 balls in 26 matches, T20I/WPL/WBBL, since 2016. 'Everyone else' = the batter's other 7,545 balls in the same competitions."
        },
        "template": "star",
        "title": "Deepti Sharma v Beth Mooney",
@@ -4659,14 +4769,15 @@
           "b": 35.9
          }
         ],
-        "verdict": "Even contest: 210 runs off 194 balls, 4 dismissals.",
+        "verdict": "Even contest: 210 runs off 194 balls, 4 dismissals, strike rate 108 against 129 against everyone else.",
         "edge": "even",
         "restBalls": 7545,
+        "strength": 0.0,
         "colors": [
          null,
          null
         ],
-        "sample": "194 balls in 24 matches, T20I/WPL/WBBL, since 2018. 'Everyone else' = his other 7545 balls in the same competitions."
+        "sample": "194 balls in 24 matches, T20I/WPL/WBBL, since 2018. 'Everyone else' = the batter's other 7,545 balls in the same competitions."
        },
        "template": "star",
        "title": "Marizanne Kapp v Beth Mooney",
@@ -4733,14 +4844,15 @@
           "b": 25.2
          }
         ],
-        "verdict": "Even contest: 176 runs off 171 balls, 8 dismissals.",
-        "edge": "even",
+        "verdict": "Ashleigh Gardner keeps Smriti Mandhana quiet: strike rate 103 in this matchup, 132 against everyone else.",
+        "edge": "bowler",
         "restBalls": 4813,
+        "strength": 1.288,
         "colors": [
          null,
          null
         ],
-        "sample": "171 balls in 29 matches, T20I/WPL/WBBL, since 2018. 'Everyone else' = his other 4813 balls in the same competitions."
+        "sample": "171 balls in 29 matches, T20I/WPL/WBBL, since 2018. 'Everyone else' = the batter's other 4,813 balls in the same competitions."
        },
        "template": "star",
        "title": "Ashleigh Gardner v Smriti Mandhana",
@@ -4806,14 +4918,15 @@
           "b": 31.3
          }
         ],
-        "verdict": "Even contest: 250 runs off 152 balls, 5 dismissals.",
+        "verdict": "Even contest: 250 runs off 152 balls, 5 dismissals, strike rate 164 against 120 against everyone else.",
         "edge": "even",
         "restBalls": 4849,
+        "strength": 0.0,
         "colors": [
          null,
          null
         ],
-        "sample": "152 balls in 30 matches, T20I/WPL/WBBL, since 2018. 'Everyone else' = his other 4849 balls in the same competitions."
+        "sample": "152 balls in 30 matches, T20I/WPL/WBBL, since 2018. 'Everyone else' = the batter's other 4,849 balls in the same competitions."
        },
        "template": "star",
        "title": "Ashleigh Gardner v Harmanpreet Kaur",
@@ -4880,14 +4993,15 @@
           "b": 34.5
          }
         ],
-        "verdict": "Even contest: 150 runs off 142 balls, 3 dismissals.",
+        "verdict": "Even contest: 150 runs off 142 balls, 3 dismissals, strike rate 106 against 121 against everyone else.",
         "edge": "even",
         "restBalls": 5893,
+        "strength": 0.0,
         "colors": [
          null,
          null
         ],
-        "sample": "142 balls in 20 matches, T20I/WPL/WBBL/WCPL, since 2016. 'Everyone else' = his other 5893 balls in the same competitions."
+        "sample": "142 balls in 20 matches, T20I/WPL/WBBL/WCPL, since 2016. 'Everyone else' = the batter's other 5,893 balls in the same competitions."
        },
        "template": "star",
        "title": "Shabnim Ismail v Meg Lanning",
@@ -4936,7 +5050,7 @@
       "bowler": [
        "wpl-mu-annabel-sutherland-harmanpreet-kaur",
        "wpl-mu-shabnim-ismail-shafali-verma",
-       "wpl-mu-jess-jonassen-phoebe-litchfield"
+       "wpl-mu-sophie-ecclestone-shafali-verma"
       ],
       "batter": [],
       "cards": {
@@ -4966,14 +5080,15 @@
            "b": 31.9
           }
          ],
-         "verdict": "Annabel Sutherland has the edge: a wicket every 16 balls, against every 32 for Harmanpreet Kaur against everyone else.",
+         "verdict": "Annabel Sutherland has the edge: a dismissal every 16 balls against Harmanpreet Kaur; other bowlers need 32.",
          "edge": "bowler",
          "restBalls": 4886,
+         "strength": 1.944,
          "colors": [
           null,
           null
          ],
-         "sample": "115 balls in 21 matches, T20I/WPL/WBBL, since 2019. 'Everyone else' = his other 4886 balls in the same competitions."
+         "sample": "115 balls in 21 matches, T20I/WPL/WBBL, since 2019. 'Everyone else' = the batter's other 4,886 balls in the same competitions."
         },
         "template": "star",
         "title": "Annabel Sutherland v Harmanpreet Kaur",
@@ -5041,14 +5156,15 @@
            "b": 22.2
           }
          ],
-         "verdict": "Shabnim Ismail has the edge: a wicket every 14 balls, against every 22 for Shafali Verma against everyone else.",
+         "verdict": "Shabnim Ismail has the edge: a dismissal every 14 balls against Shafali Verma; other bowlers need 22.",
          "edge": "bowler",
          "restBalls": 3241,
+         "strength": 1.539,
          "colors": [
           null,
           null
          ],
-         "sample": "101 balls in 16 matches, T20I/WPL, since 2019. 'Everyone else' = his other 3241 balls in the same competitions."
+         "sample": "101 balls in 16 matches, T20I/WPL, since 2019. 'Everyone else' = the batter's other 3,241 balls in the same competitions."
         },
         "template": "star",
         "title": "Shabnim Ismail v Shafali Verma",
@@ -5089,66 +5205,69 @@
          "note": "All T20 = T20I, WPL. The Hundred left out (100-ball format)."
         }
        },
-       "wpl-mu-jess-jonassen-phoebe-litchfield": {
-        "id": "wpl-mu-jess-jonassen-phoebe-litchfield",
+       "wpl-mu-sophie-ecclestone-shafali-verma": {
+        "id": "wpl-mu-sophie-ecclestone-shafali-verma",
         "h2h": {
          "how": {
-          "caught": 3
+          "bowled": 2,
+          "caught and bowled": 1,
+          "caught": 1
          },
          "compare": [
           {
            "label": "Strike rate",
-           "a": 127.7,
-           "b": 128.1
+           "a": 102.0,
+           "b": 143.9
           },
           {
            "label": "Dot balls",
-           "a": 34.0,
-           "b": 40.0,
+           "a": 53.1,
+           "b": 39.1,
            "unit": "%"
           },
           {
            "label": "Balls per dismissal",
-           "a": 15.7,
-           "b": 21.9
+           "a": 24.5,
+           "b": 21.8
           }
          ],
-         "verdict": "Jess Jonassen has the edge: a wicket every 16 balls, against every 22 for Phoebe Litchfield against everyone else.",
+         "verdict": "Sophie Ecclestone keeps Shafali Verma quiet: strike rate 102 in this matchup, 144 against everyone else.",
          "edge": "bowler",
-         "restBalls": 2494,
+         "restBalls": 3244,
+         "strength": 1.411,
          "colors": [
           null,
           null
          ],
-         "sample": "47 balls in 14 matches, WPL/WBBL, since 2019. 'Everyone else' = his other 2494 balls in the same competitions."
+         "sample": "98 balls in 16 matches, T20I/WPL, since 2020. 'Everyone else' = the batter's other 3,244 balls in the same competitions."
         },
         "template": "star",
-        "title": "Jess Jonassen v Phoebe Litchfield",
-        "bowler": "Jess Jonassen",
-        "batter": "Phoebe Litchfield",
+        "title": "Sophie Ecclestone v Shafali Verma",
+        "bowler": "Sophie Ecclestone",
+        "batter": "Shafali Verma",
         "teams": [
-         "Royal Challengers Bengaluru",
-         "UP Warriorz"
+         "UP Warriorz",
+         "Delhi Capitals"
         ],
         "flag": false,
         "lines": {
          "All T20 in the data": {
-          "balls": 47,
-          "runs": 60,
-          "outs": 3,
-          "sr": 127.66,
-          "dots": 34.0,
-          "since": 2019,
+          "balls": 98,
+          "runs": 100,
+          "outs": 4,
+          "sr": 102.04,
+          "dots": 53.1,
+          "since": 2020,
           "comps": [
-           "WPL",
-           "WBBL"
+           "T20I",
+           "WPL"
           ],
-          "matches": 14
+          "matches": 16
          }
         },
         "fact": {
-         "text": "Jess Jonassen has dismissed Phoebe Litchfield 3 times in all T20 (data since 2009), in 47 balls.",
-         "sample": "47 balls, 14 matches",
+         "text": "Sophie Ecclestone has dismissed Shafali Verma 4 times in all T20 (data since 2009), in 98 balls.",
+         "sample": "98 balls, 16 matches",
          "coverage": "unchecked",
          "coverage_note": "league matches not audited",
          "to_verify": false
@@ -5156,9 +5275,9 @@
         "cov": "unchecked",
         "covNote": "league matches not audited",
         "footer": {
-         "sample": "47 balls, 14 matches",
+         "sample": "98 balls, 16 matches",
          "coverage": "not checked",
-         "note": "All T20 = WPL, WBBL. The Hundred left out (100-ball format)."
+         "note": "All T20 = T20I, WPL. The Hundred left out (100-ball format)."
         }
        }
       }
@@ -5580,7 +5699,5 @@
    "heldMatchups": 0,
    "flagged": []
   }
- ],
- "_display": true,
- "_known": "e27ad537de"
+ ]
 }

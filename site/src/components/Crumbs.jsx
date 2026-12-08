@@ -48,12 +48,12 @@ export default function Crumbs() {
   const items = [{ path: "/", title: "Home" }, ...list];
   if (!exact && tail) items.push({ path: null, title: tail });
   return (
-    <nav aria-label="Breadcrumb" className="w-full mx-auto max-w-[1200px] px-4 pt-3">
-      <ol className="flex flex-wrap items-center gap-x-1.5 display text-[12px] text-steel">
+    <nav aria-label="Breadcrumb" className="w-full wrap pt-3">
+      <ol className="flex flex-wrap items-center gap-x-2 display text-[12px] text-steel">
         {items.map((c, i) => {
           const last = i === items.length - 1;
           return (
-            <li key={i} className="flex items-center gap-1.5">
+            <li key={i} className="flex items-center gap-2">
               {last || !c.path ? <span aria-current={last ? "page" : undefined} className={last ? "text-ink" : ""}>{c.title}</span>
                 : <Link className="hover:text-live" to={c.path}>{c.title}</Link>}
               {!last && <span aria-hidden="true">›</span>}

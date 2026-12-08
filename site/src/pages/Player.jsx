@@ -28,16 +28,16 @@ export default function Player() {
     return () => { live = false; };
   }, [id]);
   useCrumb(p?.name || null);
-  if (err) return <section className="mx-auto max-w-[1200px] px-4 pt-12"><p>No profile for this player (profiles cover players since 2023 for full-member teams and in our leagues). <Link className="underline" to="/players">Find a player</Link></p></section>;
-  if (!p) return <div className="mx-auto max-w-[1200px] px-4 pt-12 display text-sm text-steel" role="status">Loading…</div>;
+  if (err) return <section className="wrap page"><p>No profile for this player (profiles cover players since 2023 for full-member teams and in our leagues). <Link className="underline" to="/players">Find a player</Link></p></section>;
+  if (!p) return <div className="wrap page display text-sm text-steel" role="status">Loading…</div>;
   const bat = p.comps.filter((c) => c.bat), bowl = p.comps.filter((c) => c.bowl && c.bowl.balls);
   // One banner per national team / league he currently plays for (teamComps from the export).
   const gaps = Object.entries(p.teamComps || {}).filter(([c], i, a) => !/^(test|odi|t20i)_/.test(c) || a.findIndex(([x]) => /^(test|odi|t20i)_/.test(x)) === i);
   const M = fam ? p.matchups[fam] : null;
   return (
-    <article className="mx-auto max-w-[1200px] px-4 pt-6 pb-16">
-      <div className="display text-sm text-live">{Object.entries(p.teams).map(([c, t]) => `${t} (${c})`).join(" · ")}</div>
-      <h1 className="head text-[2.4rem] md:text-[3.6rem] leading-[1.05] mt-2 anim-rise">{p.name}</h1>
+    <article className="wrap page">
+      <div className="eyebrow">{Object.entries(p.teams).map(([c, t]) => `${t} (${c})`).join(" · ")}</div>
+      <h1 className="page-title anim-rise">{p.name}</h1>
       <p className="mt-3 text-[16px] max-w-[65ch]">
         Played {fmtDate(p.first)} to {fmtDate(p.last)} in the data{p.name !== p.scorecard ? `; scorecard name ${p.scorecard}` : ""}.{p.formal ? <Note label="Formal name">Formal name: {p.formal}.</Note> : null}
         {!p.fullNameSourced ? <Note label="About the name">Full name not yet sourced: scorecard name shown.</Note> : null}

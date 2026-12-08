@@ -29,7 +29,7 @@ function Teams() {
       <div className="flex flex-wrap gap-2 mt-4" role="group" aria-label="Team">
         {data.teams.map((t) => (
           <button key={t.team} aria-pressed={t.team === team} onClick={() => setTeam(t.team)}
-            className={`flex items-stretch gap-2 border px-2.5 py-1.5 display text-[12px] ${t.team === team ? "border-acc bg-panel text-panel-ink" : "border-rule"}`}>
+            className={`flex items-stretch gap-2 border px-3 py-2 display text-[12px] ${t.team === team ? "border-acc bg-panel text-panel-ink" : "border-rule"}`}>
             <Stripe c={C[t.team]} w={4} />{t.team}
           </button>))}
       </div>
@@ -38,7 +38,7 @@ function Teams() {
         <div className="flex-1 pl-4 md:pl-6 min-w-0">
           <h3 className="head text-2xl md:text-3xl">{T.team}</h3>
           <p className="mt-1 text-[16px]">{data.lastSeason}: won <span className="num">{T.won}</span> of {T.played}{T.champion ? ", champions" : ""}. Current run: {T.streak}. Titles: {T.titles.length}.</p>
-          <div className="grid grid-cols-12 gap-x-3 md:gap-x-6 gap-y-6 mt-5">
+          <div className="grid grid-cols-12 gap-x-3 md:gap-x-6 gap-y-6 mt-6">
             <div className="col-span-12 md:col-span-5">
               <div className="display text-[12px] text-steel">Phase numbers v league · {data.lastSeason}</div>
               <div className="mt-3"><PhaseBars phases={T.phases} league={data.leagueRpo} labels={PH.filter(([k]) => data.leagueRpo[k] != null)} /></div>
@@ -98,7 +98,7 @@ function Players() {
         {TABS.map(([k, l]) => <Btn key={k} on={tab === k} onClick={() => setTab(k)}>{l}</Btn>)}
         {(tab === "bat" || tab === "bowl") && <span className="ml-auto flex gap-2">{[SPAN, data.lastSeason].map((p) => <Btn key={p} on={per === p} onClick={() => setPer(p)}>{p}</Btn>)}</span>}
       </div>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-10 mt-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12 mt-6">
         {cards.slice(0, 8).map((x) => <PlayerCard key={x.name} {...x} c={C[x.team]} />)}
       </div>
       <p className="text-[13px] text-steel mt-2">{note}</p>
@@ -173,7 +173,7 @@ function Stats() {
         <Table head={["Team", "Innings", "Runs", "Wickets", "Median start", `${data.lastSeason} runs`]} right={[1, 2, 3, 4, 5]} min={520}
           rows={surgeTeams.map((t) => [t.team, t.surge.n, f1(t.surge.runs), f2(t.surge.wkts), t.surge.start, f1(t.surge.runsLast)])} />
       </More>
-      <h3 className="display text-sm text-steel mt-10">Derbies</h3>
+      <h3 className="display text-sm text-steel mt-12">Derbies</h3>
       <div className="grid grid-cols-12 gap-4 mt-3">
         {data.derbies.map((d) => {
           const [a, b] = d.pair.split(" v ");
@@ -186,7 +186,7 @@ function Stats() {
             </div>);
         })}
       </div>
-      <h3 className="display text-sm text-steel mt-10">Unique stats</h3>
+      <h3 className="display text-sm text-steel mt-12">Unique stats</h3>
       <StatStrip items={[["Champions " + data.lastSeason, data.champion.team], ["Most titles", `${most.team}: ${most.titles.length}`],
         ["Longest current winning run", run ? `${run.team}: ${run.streak}` : "–"],
         ["Biggest surge, by team", `${surgeTeams[0].team}: ${f1(surgeTeams[0].surge.runs)} runs from the two overs (${surgeTeams[0].surge.n} innings)`],
@@ -197,14 +197,14 @@ function Stats() {
 }
 
 function TeamChip2({ t }) {
-  return <span className="inline-flex items-stretch gap-1.5 display text-[12px]"><Stripe c={C[t]} w={4} />{t}</span>;
+  return <span className="inline-flex items-stretch gap-2 display text-[12px]"><Stripe c={C[t]} w={4} />{t}</span>;
 }
 
 export default function Bbl() {
   const [h] = useHub("bbl");
   const w = Object.fromEntries(data.surge.window.map((r) => [r.rel, r]));
   const m1 = data.fixtures[0];
-  if (!h) return <div className="mx-auto max-w-[1200px] px-4 pt-12 display text-sm text-steel" role="status">Loading…</div>;
+  if (!h) return <div className="wrap page display text-sm text-steel" role="status">Loading…</div>;
   // An instance of the shared hub template (pages/Hub.jsx): hero and sections below are this league's own; Fixtures and Results come from the template.
   return (
     <HubTemplate h={h}

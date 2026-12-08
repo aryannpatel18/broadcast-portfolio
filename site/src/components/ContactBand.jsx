@@ -11,7 +11,7 @@ export function CopyEmail({ className = "" }) {
   return (
     <span className={`inline-flex flex-wrap items-center gap-2 ${className}`}>
       <a href={`mailto:${EMAIL}`} className="font-bold text-[18px] md:text-[22px] underline decoration-2 underline-offset-4 break-all">{EMAIL}</a>
-      <button type="button" onClick={copy} className="btn-line !text-[13px] !py-1 !px-2.5" aria-live="polite">{done ? "Copied" : "Copy"}</button>
+      <button type="button" onClick={copy} className="btn-line !text-[13px] !py-1 !px-3" aria-live="polite">{done ? "Copied" : "Copy"}</button>
     </span>
   );
 }
@@ -19,10 +19,10 @@ export function CopyEmail({ className = "" }) {
 export default function ContactBand() {
   return (
     <section className="contact-band onair-band bleed mt-16 no-print" aria-labelledby="contact-band-h">
-      <div className="mx-auto max-w-[1200px] px-4 py-10 md:py-14 grid grid-cols-12 gap-x-6 gap-y-6 items-end">
+      <div className="wrap py-12 md:py-12 grid grid-cols-12 gap-x-6 gap-y-6 items-end">
         <div className="col-span-12 lg:col-span-7">
           <div className="label !text-live">Work with me</div>
-          <h2 id="contact-band-h" className="head text-[2rem] md:text-[2.8rem] mt-2 max-w-[20ch]">Need on-air numbers for your next match?</h2>
+          <h2 id="contact-band-h" className="page-title max-w-[20ch]">Need on-air numbers for your next match?</h2>
           <p className="text-[16px] text-steel mt-3 max-w-[52ch]">For broadcasters, production companies and stats teams. Every number built from ball-by-ball data, with its sample.</p>
         </div>
         <div className="col-span-12 lg:col-span-5 space-y-4">

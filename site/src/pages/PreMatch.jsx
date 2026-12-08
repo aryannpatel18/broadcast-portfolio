@@ -10,7 +10,7 @@ import { Fact, InfoButton, InfoPanel, Note, useInfo } from "../components/Dot.js
 
 function H2({ id, kicker, title, children }) {
   return (
-    <div id={id} className="mt-16 md:mt-24 scroll-mt-20">
+    <div id={id} className="sec scroll-mt-20">
       <div className="rule2 mb-4" />
       <div className="display text-[12px] text-live">{kicker}</div>
       <h2 className="head text-[1.8rem] md:text-[2.6rem] leading-tight mt-1">{title}</h2>
@@ -36,13 +36,13 @@ export default function PreMatch() {
   const s = d.sample;
   const next = d.next.filter((n) => n.pack && fixtureState(n.pack) === "upcoming");
   return (
-    <article className="mx-auto max-w-[1200px] px-4 pt-8 pb-16">
-      <div className="display text-sm text-live">Pre-match notes</div>
-      <h1 className="head text-[2.3rem] md:text-[3.8rem] leading-[1.05] mt-2 anim-rise max-w-[980px]">A commentator's pack for every fixture</h1>
-      <p className="mt-4 text-lg max-w-[65ch]">Milestones, matchups and records for the commentary box, rebuilt each time the data refreshes. <Link to="/matches/upcoming" className="underline whitespace-nowrap">All packs</Link></p>
+    <article className="wrap page">
+      <div className="eyebrow">Pre-match notes</div>
+      <h1 className="page-title anim-rise max-w-[980px]">A commentator's pack for every fixture</h1>
+      <p className="page-intro">Milestones, matchups and records for the commentary box, rebuilt each time the data refreshes. <Link to="/matches/upcoming" className="underline whitespace-nowrap">All packs</Link></p>
 
       <H2 id="next" kicker="Next up" title="The next pack for each audience" />
-      <ul className="grid grid-cols-12 gap-x-3 md:gap-x-8 gap-y-10 mt-6">
+      <ul className="grid grid-cols-12 gap-x-3 md:gap-x-8 gap-y-12 mt-6">
         {next.map((n) => {
           const p = n.pack;
           return (
@@ -75,7 +75,7 @@ export default function PreMatch() {
           </li>))}
       </ol>
 
-      <div className="grid grid-cols-12 gap-x-3 md:gap-x-8 gap-y-8 mt-16 md:mt-24">
+      <div className="grid grid-cols-12 gap-x-3 md:gap-x-8 gap-y-8 sec">
         <section id="print" className="col-span-12 md:col-span-7 self-start data-panel cut p-5 sm:p-6">
           <div className="display text-[12px]" style={{ color: "var(--acc)" }}>Print it</div>
           <h2 className="display text-2xl mt-1">The {s.series} {s.match} pack as a PDF</h2>
@@ -88,9 +88,9 @@ export default function PreMatch() {
         <Archive a={d.archive} />
       </div>
 
-      <section id="method" className="mt-16 md:mt-24 border-t border-rule pt-4 max-w-[65ch]">
+      <section id="method" className="sec border-t border-rule pt-4 max-w-[65ch]">
         <h2 className="display text-[13px] text-steel">Method</h2>
-        <ul className="text-[14px] text-steel mt-2 space-y-1.5 list-disc pl-5">
+        <ul className="text-[14px] text-steel mt-2 space-y-2 list-disc pl-5">
           <li>Each pack is built from Cricsheet ball-by-ball data through {fmtDate(meta.dataThrough)} and rebuilt on every refresh.</li>
           <li>A pack is published once its fixture is official.</li>
           <li>A fact flagged "Check before air" rests on matches that may be missing from the data, or still needs a look at the scorecard.</li>

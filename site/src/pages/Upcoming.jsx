@@ -42,12 +42,12 @@ export default function Upcoming() {
   const nextUp = groupSeries(rows).map((s) => s.rows[0]).sort((a, b) => a.date.localeCompare(b.date));
 
   return (
-    <section className="mx-auto max-w-[1200px] px-4 pt-8 pb-16">
-      <div className="display text-sm text-live">Upcoming</div>
-      <h1 className="head text-[2.6rem] md:text-[4rem] mt-2 anim-rise">{tab ? tab[1] : "Notes packs for every fixture"}</h1>
-      <p className="mt-3 text-lg max-w-[65ch]">Every confirmed fixture gets a notes pack covering head to head, form, venue and matchups, plus the facts worth saying on air.</p>
+    <section className="wrap page">
+      <div className="eyebrow">Upcoming</div>
+      <h1 className="page-title anim-rise">{tab ? tab[1] : "Notes packs for every fixture"}</h1>
+      <p className="page-intro">Every confirmed fixture gets a notes pack covering head to head, form, venue and matchups, plus the facts worth saying on air.</p>
 
-      <div className="flex gap-2 mt-6 overflow-x-auto -mx-4 px-4 pb-1 [scrollbar-width:none]" role="tablist" aria-label="Tournaments">
+      <div className="flex gap-2 mt-6 overflow-x-auto -mx-5 px-5 md:-mx-8 md:px-8 pb-1 [scrollbar-width:none]" role="tablist" aria-label="Tournaments">
         {[[null, "All"], ...tabs.map(([k, l]) => [k, l])].map(([k, l]) => {
           const on = (tab?.[0] ?? null) === k;
           return <button key={l} role="tab" aria-selected={on} onClick={() => setQ(k ? { for: k } : {}, { replace: true })}
@@ -66,7 +66,7 @@ export default function Upcoming() {
           <div className="mt-2 max-w-[860px]">{nextUp.map((r) => <FixtureRow key={r.slug} r={r} showSeries />)}</div>
         </div>)}
 
-      <div className="mt-14">
+      <div className="mt-12">
         <h2 className="display text-[13px] text-live">{tab ? "Series" : "All series and tournaments"}</h2>
         <SeriesCards rows={rows} />
       </div>

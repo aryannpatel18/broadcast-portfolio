@@ -12,10 +12,10 @@ export default function Search({ players = false }) {
   const r = idx && query ? search(idx, query, 40) : null;
   const groups = r ? (players ? [["Players", r.players]] : [["Competitions", r.comps], ["Players", r.players], ["Teams", r.teams], ["Matches", r.matches]]).filter(([, l]) => l.length) : [];
   return (
-    <section className="mx-auto max-w-[1200px] px-4 pt-8 pb-16">
-      <div className="display text-sm text-live">{players ? "Players" : "Search"}</div>
-      <h1 className="head text-[2.4rem] md:text-[3.6rem] mt-2 anim-rise">{players ? "Find a player" : query ? `Results for "${query}"` : "Search"}</h1>
-      <p className="mt-3 text-lg max-w-[65ch]">{players ? `Profiles for ${idx ? idx.players.length.toLocaleString("en-IN") : "every"} players who have played since 2023 for a full-member team or in a league we carry.`
+    <section className="wrap page">
+      <div className="eyebrow">{players ? "Players" : "Search"}</div>
+      <h1 className="page-title anim-rise">{players ? "Find a player" : query ? `Results for "${query}"` : "Search"}</h1>
+      <p className="page-intro">{players ? `Profiles for ${idx ? idx.players.length.toLocaleString("en-IN") : "every"} players who have played since 2023 for a full-member team or in a league we carry.`
         : "Players, teams, matches and competitions."}</p>
       <div className="mt-6 max-w-[560px]"><SearchBox wide autoFocus /></div>
       {query && idx && !groups.length ? <p className="mt-8 text-steel">Nothing matches "{query}".</p> : null}
@@ -30,10 +30,10 @@ export default function Search({ players = false }) {
           </ul>
         </div>))}
       {players && !query && idx ? (
-        <div className="mt-10">
+        <div className="mt-12">
           <h2 className="display text-[13px] text-live">Browse by team</h2>
           <ul className="mt-2 flex flex-wrap gap-2">
-            {[...new Set(idx.players.flatMap((p) => p.tm))].sort().map((t) => <li key={t}><Link className="border border-rule px-2.5 py-1 inline-block text-[13px] hover:text-live" to={`/players?q=${encodeURIComponent(t)}`}>{t}</Link></li>)}
+            {[...new Set(idx.players.flatMap((p) => p.tm))].sort().map((t) => <li key={t}><Link className="border border-rule px-3 py-1 inline-block text-[13px] hover:text-live" to={`/players?q=${encodeURIComponent(t)}`}>{t}</Link></li>)}
           </ul>
         </div>) : null}
     </section>

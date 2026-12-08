@@ -32,7 +32,7 @@ export function StatTable({ cols, rows, min = 0, stack = false, caption, classNa
         {r.cells.map((c, i) => {
           const C = i === 0 ? "th" : "td";
           return <C key={i} scope={i === 0 ? "row" : undefined}
-            className={`${cols[i]?.num ? "n" : ""}${i === 0 ? " stk" : ""}${r.key?.includes(i) ? " k" : ""} ${cols[i]?.className ?? ""}`}>{c}</C>;
+            className={`${cols[i]?.num ? "n" : ""}${i === 0 ? " stk" : ""}${(Array.isArray(r.key) && r.key.includes(i)) ? " k" : ""} ${cols[i]?.className ?? ""}`}>{c}</C>;
         })}
       </tr>);
   });
@@ -45,7 +45,7 @@ export function StatTable({ cols, rows, min = 0, stack = false, caption, classNa
             : <li key={r.id ?? j} className="st-card">
                 <div className="st-card-t">{r.cells[0]}</div>
                 <dl>{r.cells.slice(1).map((c, i) => (
-                  <div key={i}><dt className="label">{cols[i + 1].h}</dt><dd className={`${cols[i + 1].num ? "num" : ""}${r.key?.includes(i + 1) ? " text-live" : ""}`}>{c}</dd></div>))}</dl>
+                  <div key={i}><dt className="label">{cols[i + 1].h}</dt><dd className={`${cols[i + 1].num ? "num" : ""}${(Array.isArray(r.key) && r.key.includes(i + 1)) ? " text-live" : ""}`}>{c}</dd></div>))}</dl>
               </li>)}
         </ul>) : null}
       <div className="st-scroll-box relative">
@@ -66,13 +66,13 @@ export function StatTable({ cols, rows, min = 0, stack = false, caption, classNa
 /* ---------------------------------------------------------------- StatCard
    A headline number (Anton), a small-caps label under it, then the sample. accent = the one key number. */
 export function StatCard({ value, label, sample, accent = false, size = "md", className = "", sub }) {
-  const sz = size === "lg" ? "text-[56px] md:text-[72px]" : size === "sm" ? "text-[36px] md:text-[44px]" : "text-[48px] md:text-[60px]";
+  const px = size === "lg" ? 72 : size === "sm" ? 44 : 60;     // desktop size; .fit caps it at 30% of the card's width
   return (
-    <div className={`card ${accent ? "card-key" : "card-data"} p-4 md:p-5 ${className}`}>
-      <div className={`big ${sz} ${accent ? "text-live" : ""}`}>{value}</div>
+    <div className={`card card-pad fit h-full ${accent ? "card-key" : "card-data"} ${className}`}>
+      <div className={`big ${accent ? "text-live" : ""}`} style={{ "--big": `${px}px` }}>{value}</div>
       <div className="label mt-2 !text-[color:var(--panel-ink)]">{label}</div>
       {sub ? <div className="text-[14px] mt-1">{sub}</div> : null}
-      {sample ? <div className="text-[12px] text-steel mt-1.5">{sample}</div> : null}
+      {sample ? <div className="text-[12px] text-steel mt-2">{sample}</div> : null}
     </div>
   );
 }
@@ -116,7 +116,7 @@ export function GroupBars({ cats, series, max = 100, unit = "%", keyCat, classNa
   return (
     <figure className={className}>
       <div className="flex flex-wrap gap-x-4 gap-y-1 text-[12px] text-steel mb-3" aria-hidden="true">
-        {series.map((s, i) => <span key={s.name} className="inline-flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-[2px] inline-block" style={{ background: tone[i] }} />{s.name}</span>)}
+        {series.map((s, i) => <span key={s.name} className="inline-flex items-center gap-2"><span className="w-2.5 h-2.5 rounded-[2px] inline-block" style={{ background: tone[i] }} />{s.name}</span>)}
       </div>
       <ul className="space-y-3">
         {cats.map((c) => (
@@ -144,13 +144,13 @@ export function LowerThird({ kicker, name, line, value, valueLabel, stripe = "va
       <span className="w-1.5 shrink-0" style={{ background: stripe }} aria-hidden="true" />
       <div className="flex-1 min-w-0 px-4 py-3 md:px-5">
         {kicker ? <div className="label">{kicker}</div> : null}
-        <div className="font-extrabold uppercase tracking-[0.02em] text-[18px] md:text-[22px] leading-tight mt-0.5">{name}</div>
-        {line ? <div className="text-[14px] md:text-[15px] mt-0.5 text-steel">{line}</div> : null}
+        <div className="font-extrabold uppercase tracking-[0.02em] text-[18px] md:text-[22px] leading-tight mt-1">{name}</div>
+        {line ? <div className="text-[14px] md:text-[15px] mt-1 text-steel">{line}</div> : null}
       </div>
       {value != null ? (
         <div className="lt-val shrink-0 grid place-items-center px-4 md:px-6 text-center">
           <div className="big text-[40px] md:text-[52px]">{value}</div>
-          {valueLabel ? <div className="label !text-[color:inherit] opacity-80 -mt-0.5">{valueLabel}</div> : null}
+          {valueLabel ? <div className="label !text-[color:inherit] opacity-80 -mt-1">{valueLabel}</div> : null}
         </div>) : null}
     </div>
   );
@@ -238,14 +238,14 @@ export function StoryArc({ kicker, title, question, chart, moment, onAir, to, li
   return (
     <section id={id} className={`story ${className}`} aria-labelledby={id ? `${id}-h` : undefined}>
       {kicker ? <div className="label !text-live">{kicker}</div> : null}
-      {title ? <h2 id={id ? `${id}-h` : undefined} className="head text-[1.9rem] md:text-[2.6rem] mt-1 max-w-[22ch]">{title}</h2> : null}
+      {title ? <h2 id={id ? `${id}-h` : undefined} className="page-title max-w-[22ch]">{title}</h2> : null}
       <div className="grid grid-cols-12 gap-x-6 gap-y-6 mt-6">
         <div className="col-span-12 lg:col-span-4 space-y-6">
-          <div><div className="step">The question</div><p className="prose-serif mt-1.5 max-w-[42ch]">{question}</p></div>
+          <div><div className="step">The question</div><p className="prose-serif mt-2 max-w-[42ch]">{question}</p></div>
           <div><div className="step">The moment that proves it</div><div className="mt-2">{moment}</div></div>
         </div>
         <div className="col-span-12 lg:col-span-8">
-          <div className="card p-4 md:p-5"><div className="step mb-3">What the data shows</div>{chart}</div>
+          <div className="card"><div className="step mb-3">What the data shows</div>{chart}</div>
         </div>
         <div className="col-span-12 grid md:grid-cols-[1fr_auto] gap-4 items-end border-t border-hair pt-4">
           <div><div className="step">Use it on air</div><p className="text-[15px] mt-1 max-w-[70ch]">{onAir}</p></div>
@@ -298,8 +298,8 @@ export function bigNumberOf(text) {
 }
 export function FactCard({ big, headline, children, sample, flag, className = "" }) {
   return (
-    <article className={`card card-key p-5 flex flex-col ${className}`}>
-      {big ? <div className="big text-[64px] md:text-[72px] text-live">{big}</div> : null}
+    <article className={`card card-pad card-key fit flex flex-col h-full ${className}`}>
+      {big ? <div className="big text-live" style={{ "--big": "72px" }}>{big}</div> : null}
       <h3 className="font-extrabold text-[19px] leading-tight mt-2">{headline}{flag}</h3>
       {children ? <div className="text-[15px] mt-2 text-steel leading-snug">{children}</div> : null}
       {sample ? <div className="text-[12px] text-steel mt-auto pt-3">{sample}</div> : null}
@@ -307,13 +307,30 @@ export function FactCard({ big, headline, children, sample, flag, className = ""
   );
 }
 
-/* Swipe strip on phones (scroll-snap), grid of `cols` from md up. A visible "Swipe" cue + edge fade when it overflows. */
-export function Strip({ children, cols = 3, className = "", label = "Swipe", always = false }) {
+/* Scroll strip: whole cards with a peek of the next one; arrow buttons from md up; scroll-snap; keyboard scrollable.
+   `always` = a strip at every width; otherwise a strip on phones and a grid of `cols` from md up. */
+export function Strip({ children, cols = 3, className = "", always = false, label = "Cards" }) {
+  const ref = useRef(null);
+  const [edge, setEdge] = useState({ start: true, end: false });
   const g = { 2: "md:grid-cols-2", 3: "md:grid-cols-3", 4: "md:grid-cols-4" }[cols];
+  const sync = () => {
+    const el = ref.current;
+    if (el) setEdge({ start: el.scrollLeft < 4, end: el.scrollLeft + el.clientWidth >= el.scrollWidth - 4 });
+  };
+  useEffect(() => { sync(); }, []);
+  const go = (dir) => {
+    const el = ref.current;
+    const card = el?.firstElementChild;
+    if (el && card) el.scrollBy({ left: dir * (card.getBoundingClientRect().width + 16), behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  };
   return (
-    <div className={`strip-wrap relative ${className}`}>
-      <div className={`label strip-cue ${always ? "" : "md:hidden"}`} aria-hidden="true">{label} <span className="num">→</span></div>
-      <div className={`strip ${always ? "strip-always" : `md:grid ${g} md:overflow-visible`} gap-3`} tabIndex={0} role="region" aria-label="Cards (scroll sideways)">{children}</div>
+    <div className={`relative ${className}`}>
+      {always ? (
+        <div className="hidden md:flex justify-end gap-2 mb-4">
+          <button type="button" className="strip-btn" onClick={() => go(-1)} disabled={edge.start} aria-label="Previous cards">←</button>
+          <button type="button" className="strip-btn" onClick={() => go(1)} disabled={edge.end} aria-label="Next cards">→</button>
+        </div>) : null}
+      <div ref={ref} onScroll={sync} className={`strip ${always ? "strip-always" : `md:grid ${g}`}`} tabIndex={0} role="region" aria-label={`${label} (scroll sideways)`}>{children}</div>
     </div>
   );
 }
@@ -329,28 +346,28 @@ export function H2HCard({ m, className = "" }) {
       <span className="w-1.5 shrink-0" style={{ background: color || "var(--acc-2)" }} aria-hidden="true" />
       <div className="min-w-0">
         <div className="label">{role}{team ? ` · ${team}` : ""}</div>
-        <div className="font-extrabold uppercase text-[20px] md:text-[26px] leading-[1.05] mt-0.5">{who}</div>
+        <div className="font-extrabold uppercase text-[20px] md:text-[26px] leading-[1.05] mt-1">{who}</div>
       </div>
     </div>
   );
   const rows = (m.compare || []).filter((r) => r.a != null && r.b != null);
   return (
-    <article className={`card card-key p-4 md:p-6 ${className}`}>
+    <article className={`card card-pad card-key ${className}`}>
       <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-3">
         {side(m.bowler, "Bowler", m.teams?.[0], m.colors?.[0], false)}
         <span className="label !text-[color:var(--ink)] text-center">v</span>
         {side(m.batter, "Batter", m.teams?.[1], m.colors?.[1], true)}
       </div>
-      <div className="grid grid-cols-4 gap-2 mt-5 text-center">
+      <div className="grid grid-cols-4 gap-2 mt-6 text-center">
         {[["wickets", L.outs, true], ["balls", L.balls], ["runs", L.runs], ["strike rate", L.sr?.toFixed ? L.sr.toFixed(1) : L.sr]].map(([l, v, k]) => (
-          <div key={l} className={`py-3 ${k ? "bg-[color:var(--live)] text-[color:var(--on-live)]" : "bg-track"}`}>
-            <div className="big text-[34px] md:text-[48px]">{v}</div>
+          <div key={l} className={`fit py-3 px-1 ${k ? "bg-[color:var(--live)] text-[color:var(--on-live)]" : "bg-track"}`}>
+            <div className="big" style={{ "--big": "48px" }}>{v}</div>
             <div className={`label !text-[color:inherit] ${k ? "" : "opacity-80"}`}>{l}</div>
           </div>))}
       </div>
       {rows.length ? (
-        <div className="mt-5">
-          <div className="grid grid-cols-2 gap-3 text-[12px] text-steel mb-1.5"><span>v {m.bowlerShort || "this bowler"}</span><span className="text-right">v everyone else</span></div>
+        <div className="mt-6">
+          <div className="grid grid-cols-2 gap-3 text-[12px] text-steel mb-2"><span>v {m.bowlerShort || "this bowler"}</span><span className="text-right">v everyone else</span></div>
           <ul className="space-y-2">
             {rows.map((r) => {
               const mx = Math.max(r.a, r.b) || 1;
@@ -366,26 +383,47 @@ export function H2HCard({ m, className = "" }) {
           </ul>
         </div>) : null}
       {m.how && Object.keys(m.how).length ? (
-        <div className="mt-5">
-          <div className="label mb-1.5">How he gets out to {m.bowlerShort || "him"}</div>
+        <div className="mt-6">
+          <div className="label mb-2">How {m.batterShort || "the batter"} gets out to {m.bowlerShort || "this bowler"}</div>
           <div className="flex h-6 overflow-hidden gap-[2px]" role="img" aria-label={Object.entries(m.how).map(([k, v]) => `${k} ${v}`).join(", ")}>
             {Object.entries(m.how).map(([k, v], i) => <span key={k} className="h-full" style={{ flex: v, background: i === 0 ? "var(--live)" : i === 1 ? "var(--acc)" : "var(--acc-2)" }} title={`${k}: ${v}`} />)}
           </div>
-          <div className="flex flex-wrap gap-x-4 gap-y-1 mt-1.5 text-[13px]">{Object.entries(m.how).map(([k, v]) => <span key={k}><span className="num">{v}</span> {k}</span>)}</div>
+          <div className="flex flex-wrap gap-x-4 gap-y-1 mt-2 text-[13px]">{Object.entries(m.how).map(([k, v]) => <span key={k}><span className="num">{v}</span> {k}</span>)}</div>
         </div>) : null}
-      {m.verdict ? <p className="mt-5 border-t border-hair pt-3 text-[15px]"><span className="label !text-live mr-2">On air</span>{m.verdict}</p> : null}
+      {m.verdict ? <p className="mt-6 border-t border-hair pt-3 text-[15px]"><span className="label !text-live mr-2">On air</span>{m.verdict}</p> : null}
       {m.sample ? <p className="text-[12px] text-steel mt-2">{m.sample}</p> : null}
     </article>
+  );
+}
+
+/* Compact H2H for lists: names, format, the four numbers and the verdict; opens the full card when clicked. */
+export function H2HMini({ g, open, onToggle }) {
+  const L = g.line || Object.values(g.lines || {})[0] || {};
+  return (
+    <div className={`card ${g.h2h?.edge === "bowler" ? "card-key" : "card-data"} h-full flex flex-col`}>
+      <button type="button" onClick={onToggle} aria-expanded={open} className="text-left card-pad flex-1 flex flex-col">
+        <span className="label">{g.format || ""}{g.teams?.length ? `${g.format ? " · " : ""}${g.teams[0]} v ${g.teams[1]}` : ""}</span>
+        <span className="font-extrabold text-[18px] leading-tight mt-2">{g.bowler} <span className="text-steel font-semibold">v</span> {g.batter}</span>
+        <span className="grid grid-cols-4 gap-2 mt-4 num">
+          <span><b className="block text-[22px] leading-none">{L.outs}</b><span className="text-[12px] text-steel font-normal">wkts</span></span>
+          <span><b className="block text-[22px] leading-none">{L.balls}</b><span className="text-[12px] text-steel font-normal">balls</span></span>
+          <span><b className="block text-[22px] leading-none">{L.runs}</b><span className="text-[12px] text-steel font-normal">runs</span></span>
+          <span><b className="block text-[22px] leading-none">{Math.round(L.sr)}</b><span className="text-[12px] text-steel font-normal">SR</span></span>
+        </span>
+        <span className="text-[15px] mt-4 leading-snug">{g.h2h?.verdict}</span>
+        <span className="text-[13px] font-semibold underline underline-offset-4 mt-auto pt-4">{open ? "Hide the full card" : "Open the full card"}</span>
+      </button>
+    </div>
   );
 }
 
 /* Series matchup (series.json, export_series.py) -> H2HCard props. */
 export function h2hProps(g) {
   if (!g) return null;
-  const line = Object.values(g.lines || {})[0] || {};
+  const line = g.line || Object.values(g.lines || {})[0] || {};
   const h = g.h2h || {};
-  return { bowler: g.bowler, batter: g.batter, teams: g.teams, colors: h.colors || [], line, compare: h.compare, how: h.how,
-    verdict: h.verdict, sample: h.sample, bowlerShort: g.bowler?.split(" ").slice(-1)[0] };
+  return { bowler: g.bowler, batter: g.batter, teams: g.teams, colors: g.colors || h.colors || [], line, compare: h.compare, how: h.how,
+    verdict: h.verdict, sample: g.sample || h.sample, format: g.format, bowlerShort: g.bowler?.split(" ").slice(-1)[0], batterShort: g.batter?.split(" ").slice(-1)[0] };
 }
 
 /* "Best matchups": the biggest rivalries either way, as compact rows; tap one to open its H2H card. */
@@ -397,11 +435,12 @@ export function BestMatchups({ best, className = "", stacked = false }) {
     const g = card(x);
     if (!g) return null;
     const L = Object.values(g.lines || {})[0] || {};
-    const on = open === g.id;
+    const id = g.id ?? `${g.bowler}-${g.batter}-${g.format ?? ""}`;
+    const on = open === id;
     return (
-      <li key={g.id} className="border-t border-hair">
-        <button type="button" onClick={() => setOpen(on ? null : g.id)} aria-expanded={on}
-          className="w-full text-left py-2.5 grid grid-cols-[1fr_auto] gap-3 items-baseline hover:text-live">
+      <li key={id} className="border-t border-hair">
+        <button type="button" onClick={() => setOpen(on ? null : id)} aria-expanded={on}
+          className="w-full text-left py-3 grid grid-cols-[1fr_auto] gap-3 items-baseline hover:text-live">
           <span className="font-bold text-[15px] leading-snug">{g.bowler} <span className="text-steel font-normal">v</span> {g.batter}</span>
           <span className="num text-[15px] whitespace-nowrap">{L.outs} out · SR {Math.round(L.sr)} · {L.balls} b</span>
         </button>
@@ -415,7 +454,7 @@ export function BestMatchups({ best, className = "", stacked = false }) {
           <h3 className="label !text-[color:var(--ink)]">{t}</h3>
           {list?.length ? <ul className="mt-1">{list.map(row)}</ul> : <p className="text-[15px] text-steel mt-2">No pair clears the bar yet.</p>}
         </div>))}
-      <p className={`${stacked ? "" : "md:col-span-2"} text-[12px] text-steel`}>Approved star players only, {best.min}+ balls faced in the pair. Bowler on top = needs at least a quarter fewer balls per dismissal than the batter's record against everyone else; batter on top = strike rate 15% above his record against everyone else, at most one dismissal.</p>
+      <p className={`${stacked ? "" : "md:col-span-2"} text-[12px] text-steel`}>Approved star players only, {best.min}+ balls faced in the pair. Bowler on top = dismisses the batter at least a quarter more often than other bowlers do, or holds the strike rate 15% below the batter's record against everyone else; batter on top = strike rate 15% above that record with few dismissals.</p>
     </div>
   );
 }
@@ -423,17 +462,18 @@ export function BestMatchups({ best, className = "", stacked = false }) {
 /* Big moment card: player, match, before -> after win chance, mini win line. */
 export function MomentCard({ m }) {
   return (
-    <article className="card p-4 flex flex-col h-full">
+    <article className="card card-pad fit flex flex-col h-full">
       <div className="label !text-live">{m.tag} · {m.date?.slice(0, 4)}</div>
-      <h3 className="font-extrabold text-[18px] leading-tight mt-1.5">{m.title}</h3>
+      <div className="font-extrabold text-[20px] leading-tight mt-2">{m.player}</div>
+      <h3 className="text-[16px] font-semibold leading-snug mt-1">{m.title}</h3>
       <div className="text-[13px] text-steel mt-1">{m.teams[0]} v {m.teams[1]} · {m.comp}</div>
-      <MiniLine p={m.line.p} mark={m.line.mark} markEnd={m.line.markEnd} className="mt-3" />
-      <div className="flex items-baseline gap-2 mt-2">
-        <span className="big text-[30px] text-steel">{m.before}%</span><span className="text-steel" aria-hidden="true">→</span>
-        <span className="big text-[30px] text-live">{m.after}%</span>
+      <MiniLine p={m.line.p} mark={m.line.mark} markEnd={m.line.markEnd} className="mt-4" />
+      <div className="flex items-baseline gap-2 mt-3">
+        <span className="big text-steel" style={{ "--big": "32px" }}>{m.before}%</span><span className="text-steel" aria-hidden="true">→</span>
+        <span className="big text-live" style={{ "--big": "32px" }}>{m.after}%</span>
       </div>
-      <div className="text-[13px] mt-1">{m.battingTeam}&rsquo;s win chance · {m.situation}</div>
-      <div className="text-[12px] text-steel mt-auto pt-2">{m.result}</div>
+      <div className="text-[13px] mt-2">{m.battingTeam}&rsquo;s win chance · {m.situation}</div>
+      <div className="text-[12px] text-steel mt-auto pt-3">{m.result}</div>
     </article>
   );
 }

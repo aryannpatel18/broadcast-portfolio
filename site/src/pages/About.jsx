@@ -22,10 +22,10 @@ const CREDS = [
 
 export default function About() {
   return (
-    <article className="mx-auto max-w-[1200px] px-4 pt-10 pb-16">
-      <div className="display text-sm text-live">About</div>
-      <h1 className="head text-[2.4rem] md:text-[4rem] leading-[1.05] mt-2 anim-rise">Aryan Patel - cricket analyst</h1>
-      <div className="grid grid-cols-12 gap-x-3 md:gap-x-6 gap-y-10 mt-8">
+    <article className="wrap page">
+      <div className="eyebrow">About</div>
+      <h1 className="page-title anim-rise">Aryan Patel - cricket analyst</h1>
+      <div className="grid grid-cols-12 gap-x-3 md:gap-x-6 gap-y-12 mt-8">
         <div className="col-span-12 md:col-span-7 space-y-4 text-[17px] leading-relaxed">
           <p>I played competitive cricket for 10+ years and represented the Baroda Cricket Association at U-14 level. I'm a Computer Science graduate, based in Vadodara.</p>
           <p>On this site you'll find <Link className="underline" to="/matches/upcoming">notes packs</Link> for upcoming fixtures, <Link className="underline" to="/matches/live">live match notes</Link>, <Link className="underline" to="/graphics">on-air graphics</Link> and original metrics (<Link className="underline" to="/analysis/swingers">Match Swingers</Link>, <Link className="underline" to="/analysis/turning-points">Turning Points</Link>, <Link className="underline" to="/analysis/captains-call">Captain's Call</Link>). The numbers come from Cricsheet ball-by-ball data, and each page states its sample and the period it covers.</p>
@@ -39,12 +39,12 @@ export default function About() {
         <aside className="col-span-12 md:col-span-5">
           <div className="data-panel cut p-5">
             <div className="display text-[12px]" style={{ color: "var(--acc)" }}>Open to</div>
-            <ul className="mt-3 space-y-1.5 text-[16px]">{OPEN_TO.map((o) => <li key={o} className="border-t border-hair pt-1.5">{o}</li>)}</ul>
+            <ul className="mt-3 space-y-2 text-[16px]">{OPEN_TO.map((o) => <li key={o} className="border-t border-hair pt-2">{o}</li>)}</ul>
             <p className="mt-4 text-[14px] opacity-80">Freelance, contract or full-time. Remote or on-site.</p>
           </div>
         </aside>
       </div>
-      <h2 className="display text-2xl sm:text-3xl border-b border-rule pb-2 mt-14">What I can deliver this week</h2>
+      <h2 className="display text-2xl sm:text-3xl border-b border-rule pb-2 mt-12">What I can deliver this week</h2>
       <ul className="grid sm:grid-cols-2 gap-x-6">
         {DELIVER.map(([t, d, to]) => (
           <li key={t} className="border-b border-rule py-4">
@@ -52,15 +52,15 @@ export default function About() {
               <span className="block text-[15px] text-steel mt-1">{d}</span></Link>
           </li>))}
       </ul>
-      <section className="mt-14" aria-labelledby="credentials">
+      <section className="mt-12" aria-labelledby="credentials">
         <h2 id="credentials" className="display text-2xl sm:text-3xl border-b border-rule pb-2">Credentials</h2>
         <ul className="grid sm:grid-cols-2 gap-x-6">
           {CREDS.map((c) => (
             <li key={c.title} className="border-b border-rule py-4 max-w-[65ch]">
               <div className="display text-[17px]">{c.title}</div>
-              <div className="text-[14px] text-steel mt-0.5">{c.by}{c.date ? <> · <span className="num">{c.date}</span></> : null}{c.extra ? ` · ${c.extra}` : ""}</div>
-              {c.line ? <p className="text-[15px] mt-1.5">{c.line}</p> : null}
-              {c.verify ? <a className="text-[14px] underline inline-block mt-1.5" href={c.verify} target="_blank" rel="noopener">Verify ↗</a> : null}
+              <div className="text-[14px] text-steel mt-1">{c.by}{c.date ? <> · <span className="num">{c.date}</span></> : null}{c.extra ? ` · ${c.extra}` : ""}</div>
+              {c.line ? <p className="text-[15px] mt-2">{c.line}</p> : null}
+              {c.verify ? <a className="text-[14px] underline inline-block mt-2" href={c.verify} target="_blank" rel="noopener">Verify ↗</a> : null}
             </li>))}
         </ul>
       </section>

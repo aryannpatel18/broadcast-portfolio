@@ -32,7 +32,7 @@ function Teams() {
       <div className="flex flex-wrap gap-2 mt-4" role="group" aria-label="Team">
         {data.teams.map((t) => (
           <button key={t.team} aria-pressed={t.team === team} onClick={() => setTeam(t.team)}
-            className={`flex items-stretch gap-2 border px-2.5 py-1.5 display text-[12px] ${t.team === team ? "border-acc bg-panel text-panel-ink" : "border-rule"}`}>
+            className={`flex items-stretch gap-2 border px-3 py-2 display text-[12px] ${t.team === team ? "border-acc bg-panel text-panel-ink" : "border-rule"}`}>
             <Stripe c={C[t.team]} w={4} />{t.team}
           </button>))}
       </div>
@@ -42,7 +42,7 @@ function Teams() {
           <h3 className="head text-2xl md:text-3xl">{T.team}</h3>
           <p className="mt-1 text-[16px]">{L}: won <span className="num">{T.won}</span> of {T.played}{T.champion ? ", champions" : ""}. Current run: {T.current}. Titles: {T.titles.length ? T.titles.join(", ") : "none"}; finals: {T.finals}.</p>
           {T.team === "Delhi Capitals" ? <p className="mt-1 text-[15px]"><span className="display text-[12px] text-live mr-1">Storyline</span> {dc.finals} finals, no title: lost {dc.lost.map((f) => `${f.season} to ${f.to}`).join(", ")}.</p> : null}
-          <div className="grid grid-cols-12 gap-x-3 md:gap-x-6 gap-y-6 mt-5">
+          <div className="grid grid-cols-12 gap-x-3 md:gap-x-6 gap-y-6 mt-6">
             <div className="col-span-12 md:col-span-5">
               <div className="display text-[12px] text-steel">Phase numbers v league · {L}</div>
               <div className="mt-3"><PhaseBars phases={T.phases} league={data.leagueRpo} labels={PH} /></div>
@@ -105,7 +105,7 @@ function Players() {
         {TABS.map(([k, l]) => <Btn key={k} on={tab === k} onClick={() => setTab(k)}>{l}</Btn>)}
         {(tab === "bat" || tab === "bowl") && <span className="ml-auto flex gap-2">{data.periods.map((p) => <Btn key={p} on={per === p} onClick={() => setPer(p)}>{p}</Btn>)}</span>}
       </div>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-10 mt-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12 mt-6">
         {cards.slice(0, 8).map((x) => <PlayerCard key={x.name} {...x} c={C[x.team]} />)}
       </div>
       <p className="text-[13px] text-steel mt-2">{note}</p>
@@ -173,10 +173,10 @@ function Stats() {
         <Table head={["Season", "Powerplay", "Middle", "Death"]} right={[1, 2, 3]} min={360} rows={G.bySeason.map((r) => [r.season, f2(r.pp), f2(r.middle), f2(r.death)])} />
         <p className="text-[13px] mt-2">Balls per boundary at the death: WPL {f1(g.death.wplBpb)}, IPL {f1(g.death.iplBpb)}; powerplay {f1(g.powerplay.wplBpb)} v {f1(g.powerplay.iplBpb)}. The IPL has the Impact Player; this describes the leagues, it doesn't rank players.</p>
       </More>
-      <h3 className="display text-sm text-steel mt-10">Trends: first-innings scores by season</h3>
+      <h3 className="display text-sm text-steel mt-12">Trends: first-innings scores by season</h3>
       <div className="data-panel cut p-5 mt-3">
         {trend.map((s) => (
-          <div key={s.season} className="grid grid-cols-12 items-center gap-3 py-1.5">
+          <div key={s.season} className="grid grid-cols-12 items-center gap-3 py-2">
             <div className="col-span-2 sm:col-span-1 num">{s.season}</div>
             <div className="col-span-7 sm:col-span-9"><div style={{ width: `${(s.firstInns / Math.max(...trend.map((x) => x.firstInns))) * 100}%`, height: 14, background: s === tN ? "var(--acc)" : "var(--steel)" }} /></div>
             <div className="col-span-3 sm:col-span-2 num text-right">{f1(s.firstInns)}</div>
@@ -187,7 +187,7 @@ function Stats() {
         <Table head={["Season", "M", "Avg 1st inns", "Runs/over", "Sixes/match", "180+", "Chasing won", "Toss: bowl", "Toss winner won"]} right={[1, 2, 3, 4, 5]} min={820}
           rows={trend.map((s) => [s.season, s.matches, f1(s.firstInns), f2(s.rpo), f1(s.sixes), s.s180, `${s.chasingWon} of ${s.results}`, `${s.tossBowl} of ${s.matches}`, `${s.tossWon} of ${s.results}`])} />
       </More>
-      <h3 className="display text-sm text-steel mt-10">Rivalries and records</h3>
+      <h3 className="display text-sm text-steel mt-12">Rivalries and records</h3>
       <StatStrip items={[["Delhi Capitals", `${data.dc.finals} finals, no title`], ["Most one-sided rivalry", data.rivalry], ["Only hundred", data.records.hundreds[0]],
         ["Highest chase", data.records.highest_chases[0]], ["Highest total", data.records.highest_totals[0]], ["Best bowling", data.bestBowling]]} />
       <More label={`More: head to head, finals (${data.h2h.length} pairs)`}>
@@ -204,7 +204,7 @@ export default function Wpl() {
   const G = data.gap;
   const g = Object.fromEntries(G.rows.map((r) => [r.phase, r]));
   const m1 = data.fixtures[0];
-  if (!h) return <div className="mx-auto max-w-[1200px] px-4 pt-12 display text-sm text-steel" role="status">Loading…</div>;
+  if (!h) return <div className="wrap page display text-sm text-steel" role="status">Loading…</div>;
   // An instance of the shared hub template (pages/Hub.jsx): hero and sections below are this league's own; Fixtures and Results come from the template.
   return (
     <HubTemplate h={h}

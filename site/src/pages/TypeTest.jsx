@@ -26,7 +26,7 @@ function Sample() {
   return (
     <div style={{ fontFamily: "var(--font-body)" }}>
       <div className="label !text-live">{h.kicker}</div>
-      <h2 className="head text-[2rem] md:text-[3rem] mt-2 max-w-[20ch]">{h.headline}</h2>
+      <h2 className="page-title max-w-[20ch]">{h.headline}</h2>
       <div className="grid sm:grid-cols-2 gap-4 mt-6">
         <StatCard value={h.big} label={h.bigLabel} accent />
         <LowerThird kicker={h.series} name={h.title} line={h.situation} value={`${h.after}%`} valueLabel="after" />
@@ -49,7 +49,7 @@ export default function TypeTest() {
     return () => m.remove();
   }, []);
   return (
-    <div className="mx-auto max-w-[1200px] px-4 mt-8 pb-8">
+    <div className="wrap mt-8 pb-8">
       <h1 className="head text-[2rem]">Type test</h1>
       <p className="text-[15px] text-steel mt-1">Hidden preview: the same content in three pairings, light and dark. The site keeps pairing A until one is chosen.</p>
       {PAIRS.map((p) => (

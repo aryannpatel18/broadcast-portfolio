@@ -10,6 +10,7 @@ Choices (redesign, 8 Dec 2026):
 - stories = Match Swingers lead, Captain's Call lead, Turning Points #1 of the ranked top 10 (a different match from the hero)
 """
 import json
+from datetime import date
 from pathlib import Path
 
 DATA = Path(__file__).resolve().parents[1] / "src" / "data"
@@ -66,31 +67,35 @@ turning_story = {
               {"value": f"{TU['decidedCount']:,}", "label": "decided early", "sample": "no moment inside 10-90%"}],
 }
 
-# ---- Match Swingers
-L = SW["lead"]
-comp = next(c for c in SW["comps"] if c["key"] == L["comp"])
-tb = comp["tables"][L["period"]][L["roleKind"]]
-rows = [r for r in tb["best"] if r["verdict"] == "clearly positive"][:6]
-if not any(r["name"] == L["name"] for r in rows):
-    rows.append({k: L[k] for k in ("name", "team", "adj", "adjMargin", "stat", "statRank", "rank", "matches", "verdict")})
-stat_word = L["statName"]
-who = "bowlers" if L["roleKind"] == "bowl" else "batters"
-where = f"{comp['label']} ({comp['view'].lower()})"
-swingers_story = {
-    "key": "swingers", "to": "/analysis/swingers", "kicker": "Match Swingers",
-    "title": f"{L['name']}: more wins than {stat_word} suggest",
-    "question": f"Which {who} in {where} swing more matches than their {stat_word} show, once you compare them with players "
-                f"doing the same job?",
-    "bars": [{"label": r["name"], "note": f"{r['team']} · {ordinal(r['statRank'])} for {stat_word}" if r.get("statRank") else r["team"],
-              "v": r["adj"], "text": sgn(r["adj"], 2), "key": r["name"] == L["name"]} for r in rows],
-    "barsTitle": f"Wins added, role-adjusted · {comp['label']} ({comp['view'].lower()}) · {L['period']} · {'bowlers' if L['roleKind'] == 'bowl' else 'batters'}",
-    "moment": f"{L['name']} ({L['team']}, {L['role']}): {sgn(L['adj'], 2)} wins over {L['matches']} matches (± {L['adjMargin']:.2f}), "
-              f"{ordinal(L['rank'])} of {L['n']} for wins added but {ordinal(L['statRank'])} for {stat_word} ({L['stat']}).",
-    "onAir": f"When the scorecard undersells a player: \"{L['name']} is {ordinal(L['statRank'])} for {stat_word} among {who} in "
-             f"{where} since {SW['since']}, but {ordinal(L['rank'])} for wins added.\" Swing is an estimate: "
-             f"say \"about {L['adj']:.1f} wins\", and only for players marked clearly positive.",
-    "lead": {"name": L["name"], "team": L["team"], "adj": sgn(L["adj"], 2), "line": f"{L['team']} · {ordinal(L['rank'])} of {L['n']} for wins added, {ordinal(L['statRank'])} for {stat_word}", "rank": L["rank"], "statRank": L["statRank"], "n": L["n"]},
-}
+# ---- Match Swingers (the page's lead; Home uses the best marquee player marked clearly positive instead)
+def sw_story(L):
+    comp = next(c for c in SW["comps"] if c["key"] == L["comp"])
+    tb = comp["tables"][L["period"]][L["roleKind"]]
+    rows = [r for r in tb["best"] if r["verdict"] == "clearly positive"][:6]
+    if not any(r["name"] == L["name"] for r in rows):
+        rows.append({k: L[k] for k in ("name", "team", "adj", "adjMargin", "stat", "statRank", "rank", "matches", "verdict")})
+    stat_word = L["statName"]
+    who = "bowlers" if L["roleKind"] == "bowl" else "batters"
+    where = f"{comp['label']} ({comp['view'].lower()})" if comp.get("view") else comp["label"]
+    swingers_story = {
+        "key": "swingers", "to": "/analysis/swingers", "kicker": "Match Swingers",
+        "title": f"{L['name']}: more wins than {stat_word} suggest",
+        "question": f"Which {who} in {where} swing more matches than their {stat_word} show, once you compare them with players "
+                    f"doing the same job?",
+        "bars": [{"label": r["name"], "note": f"{r['team']} · {ordinal(r['statRank'])} for {stat_word}" if r.get("statRank") else r["team"],
+                  "v": r["adj"], "text": sgn(r["adj"], 2), "key": r["name"] == L["name"]} for r in rows],
+        "barsTitle": f"Wins added, role-adjusted · {where} · {L['period']} · {'bowlers' if L['roleKind'] == 'bowl' else 'batters'}",
+        "moment": f"{L['name']} ({L['team']}, {L['role']}): {sgn(L['adj'], 2)} wins over {L['matches']} matches (± {L['adjMargin']:.2f}), "
+                  f"{ordinal(L['rank'])} of {L['n']} for wins added but {ordinal(L['statRank'])} for {stat_word} ({L['stat']}).",
+        "onAir": f"When the scorecard undersells a player: \"{L['name']} is {ordinal(L['statRank'])} for {stat_word} among {who} in "
+                 f"{where} since {SW['since']}, but {ordinal(L['rank'])} for wins added.\" Swing is an estimate: "
+                 f"say \"about {L['adj']:.1f} wins\", and only for players marked clearly positive.",
+        "lead": {"name": L["name"], "team": L["team"], "adj": sgn(L["adj"], 2), "line": f"{L['team']} · {ordinal(L['rank'])} of {L['n']} for wins added, {ordinal(L['statRank'])} for {stat_word}", "rank": L["rank"], "statRank": L["statRank"], "n": L["n"]},
+    }
+    return swingers_story
+
+
+swingers_story = sw_story(SW["lead"])
 
 # ---- Captain's Call
 C = CA["lead"]
@@ -122,25 +127,30 @@ storylines_arc = {
     "onAir": "Each story below has a line written to be read out, the numbers behind it and a 16:9 graphic you can export.",
 }
 
-# ---- Big moments: turning points from high-profile matches, tagged only with what the data says (no stage column, so
-# nothing is called a final). Tier: World Cup proper (not a qualifier) > the big four playing each other > IPL/WPL with
-# an approved star player in the moment. Since 2024, swing 15+ points, one per match, at most 10.
+# ---- Big moments: turning points (T20 only: the win-chance model covers T20s) that involve a marquee player
+# (data/marquee_players.csv) in a big match, tagged only with what the data says (no stage column: nothing is called a final).
+# Big match, in order: World Cup proper (not a qualifier); India v Australia / England / Pakistan; England v Australia;
+# IPL, WPL, BBL with a marquee player. Since 2022, swing 15+ pts, one per match. Variety: caps per tag (CAP; rivalries 2 each,
+# 6 together), 2 per series,
+# 2 per player. 12 at most.
 import csv
 PUB = DATA.parents[1] / "public" / "data" / "turning"
 ROOT = DATA.parents[2]
-BIG4 = {"India", "Australia", "England", "Pakistan"}
-STARS = {r["player"] for r in csv.DictReader(open(ROOT / "data" / "star_players.csv", encoding="utf-8")) if r["approved"] == "yes"}
-STARS |= {r["scorecard"] for r in csv.DictReader(open(ROOT / "data" / "star_players.csv", encoding="utf-8")) if r["approved"] == "yes"}
+MQ = list(csv.DictReader(open(ROOT / "data" / "marquee_players.csv", encoding="utf-8")))
+MQN = {r["name"] for r in MQ} | {r["scorecard"] for r in MQ}
 IDX = json.loads((PUB / "index.json").read_text(encoding="utf-8"))["matches"]
+RIVAL = {frozenset({"India", "Australia"}): "India v Australia", frozenset({"India", "England"}): "India v England",
+         frozenset({"India", "Pakistan"}): "India v Pakistan", frozenset({"England", "Australia"}): "England v Australia"}
+CAP = {"World Cup": 3, "IPL": 2, "WPL": 1, "BBL": 1}          # per tag; each rivalry 2, all rivalries together 6
 
 
 def tier(m):
-    sr = m["series"] or ""
+    sr, t = m["series"] or "", set(m["teams"])
     if "World Cup" in sr and "Qualifier" not in sr and "Region" not in sr:
         return 0, "World Cup"
-    if set(m["teams"]) <= BIG4 and m["compKey"] in ("t20i_m", "t20i_w"):
-        return 1, f"{m['teams'][0]} v {m['teams'][1]}"
-    if m["compKey"] in ("ipl", "wpl") and (m["batter"] in STARS or m["bowler"] in STARS):
+    if m["compKey"].startswith("t20i") and frozenset(t) in RIVAL:
+        return 1, RIVAL[frozenset(t)]
+    if m["compKey"] in ("ipl", "wpl", "bbl"):
         return 2, m["comp"]
     return None, None
 
@@ -155,31 +165,76 @@ def mini(m):
     return {"p": p[::step], "mark": w["start"] // step, "markEnd": w["end"] // step}
 
 
-moments = []
-for m in sorted(IDX, key=lambda m: -abs(m["swing"] or 0)):
-    if not m["kind"] or not m["major"] or m["date"] < "2024-01-01" or abs(m["swing"]) < 15 or m["id"] == lead["id"]:
+def star_of(m):
+    """The marquee player in the moment: the batter for an over that went for runs, the bowler for a wicket or a tight over."""
+    first = m["batter"] if m["kind"] in ("big over", "boundary cluster") else m["bowler"]
+    other = m["bowler"] if first == m["batter"] else m["batter"]
+    return first if first in MQN else other if other in MQN else None
+
+
+cands = []
+for m in IDX:
+    if not m["kind"] or not m["major"] or m["date"] < "2022-01-01" or abs(m["swing"]) < 15 or m["id"] == lead["id"]:
         continue
     t, tag = tier(m)
-    if t is None or not (ml := mini(m)):
+    who = star_of(m)
+    if t is None or not who:
         continue
-    moments.append({"id": m["id"], "tag": tag, "tier": t, "title": m["title"], "player": m["batter"] if m["kind"] in ("big over", "boundary cluster") else m["bowler"],
-                    "batter": m["batter"], "bowler": m["bowler"], "battingTeam": m["battingTeam"], "teams": m["teams"], "comp": m["comp"],
-                    "date": m["date"], "series": m["series"], "situation": m["situation"], "before": m["before"], "after": m["after"],
-                    "swing": m["swing"], "result": m["result"], "line": ml})
-moments = sorted(moments, key=lambda x: (x["tier"], -abs(x["swing"])))[:10]
+    cands.append((t, -abs(m["swing"]), m, tag, who))
+cands.sort(key=lambda x: (x[0], x[1]))
+moments, per_tag, per_series, per_player = [], {}, {}, {}
+for t, _, m, tag, who in cands:
+    if per_tag.get(tag, 0) >= CAP.get(tag, 2) or (t == 1 and sum(v for k, v in per_tag.items() if k in RIVAL.values()) >= 6) or per_series.get(m["series"], 0) >= 2 or per_player.get(who, 0) >= 2:
+        continue
+    ml = mini(m)
+    if not ml:
+        continue
+    per_tag[tag] = per_tag.get(tag, 0) + 1
+    per_series[m["series"]] = per_series.get(m["series"], 0) + 1
+    per_player[who] = per_player.get(who, 0) + 1
+    moments.append({"id": m["id"], "tag": tag, "tier": t, "title": m["title"], "player": who, "batter": m["batter"], "bowler": m["bowler"],
+                    "battingTeam": m["battingTeam"], "teams": m["teams"], "comp": m["comp"], "date": m["date"], "series": m["series"],
+                    "situation": m["situation"], "before": m["before"], "after": m["after"], "swing": m["swing"], "result": m["result"], "line": ml})
+    if len(moments) == 12:
+        break
 
-# ---- H2H for Home: the priority-1 series' star matchup + its best rivalries either way (series.json, export_series.py)
-SE = J("series.json")["series"]
-h2h = None
-if SE:
-    s0 = SE[0]
-    leg = s0["legs"][0] if s0["legs"] else {}
-    b = leg.get("best", {})
-    h2h = {"series": s0["title"], "key": s0["key"], "next": s0["next"], "star": s0.get("starGraphic"),
-           "best": {"min": b.get("min"), "bowler": [b["cards"][i] for i in b.get("bowler", [])], "batter": [b["cards"][i] for i in b.get("batter", [])]}}
+# ---- Home versions of the three stories, each with a marquee player as the example
+mq_rows = []
+for c in SW["comps"]:
+    for per, tbs in c["tables"].items():
+        for rk, tb in tbs.items():
+            for r in tb["best"]:
+                if r["name"] in MQN and r["verdict"] == "clearly positive":
+                    mq_rows.append((c.get("view") == "Full members", r["adj"], {**r, "comp": c["key"], "compLabel": c["label"], "view": c.get("view", ""), "roleKind": rk,
+                                                                         "n": tb["n"], "period": per, "statName": "wickets" if rk == "bowl" else "runs"}))
+# Home is for broadcasters in India first: the men's full-member T20I table, then the rest
+mq_rows.sort(key=lambda x: (not (x[0] and x[2]["comp"].startswith("t20i_m")), not x[0], -x[1]))
+mq_rows = [r for r in mq_rows if r[2]["name"] != CA["lead"]["call"]] or mq_rows      # a different player from the Captain's Call example
+swingers_home = sw_story(mq_rows[0][2]) if mq_rows else swingers_story
 
-out = {"dataThrough": SW["dataThrough"], "hero": hero, "moments": moments, "h2h": h2h, "stories": [swingers_story, captains_story, turning_story],
+tm_home = next((m for m in IDX if moments and m["id"] == moments[0]["id"]), top)
+turning_home = {**turning_story, "match": turning_card(tm_home),
+                "moment": f"{tm_home['title']} ({tm_home['comp']}, {tm_home['teams'][0]} v {tm_home['teams'][1]}): {tm_home['what']}. {poss(tm_home['battingTeam'])} chance went "
+                          f"from {tm_home['before']}% to {tm_home['after']}% ({sgn(tm_home['after'] - tm_home['before'], 0)} pts); {tm_home['laterLabel']}: {tm_home['later']}%."}
+home_star = moments[0]["player"] if moments else tm_home["batter"]
+turning_home["title"] = f"{home_star}: {tm_home['title']}"
+captains_home = {**captains_story, "title": f"{C['call']}: the data's pick for over {C['over']}, {C['teams'][0]} v {C['teams'][1]}"}
+moments = moments[1:]          # the first is the Home story's example; the strip shows the rest
+
+# ---- Home hero: who I am + proof stats from the data + a featured on-air graphic (a marquee head to head)
+META = J("meta.json")
+packs_n = len(list((DATA / "packs").glob("*.json")))
+players_n = len([f for f in (DATA.parents[1] / "public" / "data" / "players").glob("*.json") if f.stem != "index"])
+MU = json.loads((DATA.parents[1] / "public" / "data" / "matchups.json").read_text(encoding="utf-8"))
+feat = next((g for t in MU["tabs"] for g in t["bowler"] + t["batter"] if g["marquee"] == 2), None)
+intro = {"line": "I turn ball-by-ball data into pre-match notes, on-air graphics and live lines for cricket broadcasts.",
+         "proof": [{"value": f"{META['nMatches']:,}", "label": "matches in the data", "sample": f"{len(META['competitions'])} competitions, through {date.fromisoformat(META['dataThrough']).day} {date.fromisoformat(META['dataThrough']):%b %Y}"},
+                   {"value": f"{packs_n}", "label": "notes packs published", "sample": "every fact with its sample"},
+                   {"value": f"{players_n:,}", "label": "player profiles", "sample": "batted or bowled since 2023"}],
+         "featured": feat}
+
+out = {"dataThrough": SW["dataThrough"], "hero": hero, "intro": intro, "moments": moments, "home": [swingers_home, captains_home, turning_home], "stories": [swingers_story, captains_story, turning_story],
        "arcs": {"turning": turning_story,
                 "swingers": swingers_story, "captains": captains_story, "storylines": storylines_arc}}
 (DATA / "stories.json").write_text(json.dumps(out, ensure_ascii=False, indent=1, allow_nan=False), encoding="utf-8")
-print("stories.json: hero", lead["id"], "| moments", len(moments), "| h2h", bool(h2h), "| stories", [s["key"] for s in out["stories"]], "| turning story match", top["id"])
+print("stories.json: hero", lead["id"], "| moments", len(moments), "| home swinger", swingers_home["lead"]["name"], "| home turning", tm_home["id"], "| stories", [s["key"] for s in out["stories"]], "| turning story match", top["id"])

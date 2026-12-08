@@ -27,6 +27,7 @@ export const PAGES = [
   { path: "/players", title: "Players", group: "players", blurb: "Search any player: numbers by competition, recent form, matchups, swing." },
   { path: "/search", title: "Search", nav: false, blurb: "Players, teams, matches and competitions." },
   { path: "/analysis", title: "All analysis", group: "analysis", nav: false, blurb: "Models and stories built from ball-by-ball data." },
+  { path: "/analysis/matchups", title: "Matchups", group: "analysis", parent: "/analysis", blurb: "Bowler v batter rivalries: India v Australia, England and Pakistan, the Ashes, IPL, WPL, BBL." },
   { path: "/analysis/swingers", title: "Match Swingers", group: "analysis", parent: "/analysis", blurb: "How many wins each batter and bowler swung, against players in the same role." },
   { path: "/analysis/turning-points", title: "Turning Points", group: "analysis", parent: "/analysis", blurb: "The moment in each match that moved the win chance most, and held." },
   { path: "/analysis/captains-call", title: "Captain's Call", group: "analysis", parent: "/analysis", blurb: "Before every over, the bowler the data favoured v the captain's choice." },

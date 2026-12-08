@@ -21,6 +21,7 @@ const Pack = lazy(() => import("./pages/Pack.jsx"));
 const Live = lazy(() => import("./pages/Live.jsx"));
 const Graphics = lazy(() => import("./pages/Graphics.jsx"));
 const Swingers = lazy(() => import("./pages/Swingers.jsx"));
+const Matchups = lazy(() => import("./pages/Matchups.jsx"));
 const Turning = lazy(() => import("./pages/Turning.jsx"));
 const Captains = lazy(() => import("./pages/Captains.jsx"));
 const Bbl = lazy(() => import("./pages/Bbl.jsx"));
@@ -67,6 +68,7 @@ createRoot(document.getElementById("root")).render(
             <Route path="/competitions/wpl" element={<S><Wpl /></S>} />
             <Route path="/competitions/:key" element={<S><Hub /></S>} />
             <Route path="/analysis" element={<S><Section group="analysis" path="/analysis" /></S>} />
+            <Route path="/analysis/matchups" element={<S><Matchups /></S>} />
             <Route path="/analysis/swingers" element={<S><Swingers /></S>} />
             <Route path="/analysis/turning-points" element={<S><Turning /></S>} />
             <Route path="/analysis/captains-call" element={<S><Captains /></S>} />

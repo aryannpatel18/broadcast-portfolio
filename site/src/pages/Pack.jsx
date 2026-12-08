@@ -15,7 +15,7 @@ const loaders = import.meta.glob(["../data/packs/*.json", "!../data/packs/index.
 function Section({ id, title, note, children }) {
   const info = useInfo();
   return (
-    <section id={id} className="mt-14 md:mt-20 break-inside-avoid scroll-mt-20">
+    <section id={id} className="sec break-inside-avoid scroll-mt-20">
       <h2 className="display text-2xl sm:text-3xl border-b border-rule pb-1">{title}{note ? <InfoButton open={info.open} onClick={info.toggle} controls={info.id} label="About this section" /> : null}</h2>
       {note ? <InfoPanel info={info}>{note}</InfoPanel> : null}
       <div className="mt-4">{children}</div>
@@ -41,7 +41,7 @@ function DidYouKnow({ facts }) {
   return (
     <section id="facts" className="mt-12 dyk scroll-mt-20" aria-label="Did you know">
       <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
-        <span className="bg-live text-white display text-lg px-3 py-1.5">Did you know</span>
+        <span className="bg-live text-white display text-lg px-3 py-2">Did you know</span>
       </div>
       <LowerThird className="mt-3" kicker="Headline fact" name={headlineOf(facts[0].text)} line={facts[0].sample ? noUrl(facts[0].sample) : null} />
       <Strip className="mt-8">
@@ -57,7 +57,7 @@ function DidYouKnow({ facts }) {
 
 function FormStrip({ items }) {
   return (
-    <div className="flex gap-1.5 flex-wrap">
+    <div className="flex gap-2 flex-wrap">
       {items.map((x, i) => (
         <span key={i} title={`${fmtDate(x.date)} v ${x.opp}: ${x.result}`}
           className={`num w-8 h-8 grid place-items-center text-lg ${x.res === "W" ? "bg-live text-white" : "bg-panel text-panel-ink"}`}>
@@ -87,7 +87,7 @@ function Venue({ v, fx }) {
   return (
     <dl className="grid sm:grid-cols-2 gap-x-8">
       {rows.map(([k, val]) => (
-        <div key={k} className="flex justify-between gap-4 border-t border-rule py-1.5">
+        <div key={k} className="flex justify-between gap-4 border-t border-rule py-2">
           <dt className="text-steel">{k}</dt><dd className="num text-right">{val}</dd>
         </div>
       ))}
@@ -108,9 +108,9 @@ export default function Pack() {
     loaders[key]().then((m) => setP(m.default));
   }, [slug]);
 
-  if (missing) return <section className="mx-auto max-w-[1200px] px-4 pt-12"><p>No pack for this fixture. <Link className="underline" to="/matches/upcoming">All packs</Link></p></section>;
-  if (!p) return <section className="mx-auto max-w-[1200px] px-4 pt-12 text-steel">Loading…</section>;
-  if (!p.published) return <section className="mx-auto max-w-[1200px] px-4 pt-12"><p>This fixture is provisional; its pack is published once the date is confirmed.</p></section>;
+  if (missing) return <section className="wrap page"><p>No pack for this fixture. <Link className="underline" to="/matches/upcoming">All packs</Link></p></section>;
+  if (!p) return <section className="wrap page text-steel">Loading…</section>;
+  if (!p.published) return <section className="wrap page"><p>This fixture is provisional; its pack is published once the date is confirmed.</p></section>;
 
   return <PackBody p={p} />;
 }
@@ -118,7 +118,7 @@ export default function Pack() {
 function Milestone({ x }) {
   const info = useInfo();
   return (
-    <li className="border-t border-rule py-2.5">
+    <li className="border-t border-rule py-3">
       <span className="font-semibold">{x.player}</span> needs <span className="num">{x.needs}</span> for {x.what}
       <InfoButton open={info.open} onClick={info.toggle} controls={info.id} label="Where this comes from" />
       <InfoPanel info={info}>{noUrl(x.basis)}{x.to_verify ? " · to verify before air" : ""}.</InfoPanel>
@@ -132,14 +132,14 @@ function PackBody({ p }) {
   const fx = p.fixture;
   const [t1, t2] = [fx.team1, fx.team2];
   return (
-    <article className="mx-auto max-w-[1200px] px-4 pt-10 pack">
+    <article className="wrap page pack">
       <div className="flex flex-wrap items-center gap-3 justify-between">
         <Link to="/matches/upcoming" className="display text-steel hover:text-ink no-print">← All packs</Link>
         <button onClick={() => window.print()} className="display text-sm border border-rule px-3 py-1 hover:text-live no-print">Print notes</button>
       </div>
       {/* Status shown once, here, in plain words (docs/declutter-brief.md 2) */}
       <p className="display text-live text-lg mt-4">{fx.series}</p>
-      <h1 className="head text-[2.4rem] md:text-[4.2rem] leading-[1.05] mt-1">{t1} <span className="text-steel">v</span> {t2}, {fx.match_no}</h1>
+      <h1 className="page-title">{t1} <span className="text-steel">v</span> {t2}, {fx.match_no}</h1>
       {/* Ground subheading (Aryan, 24 Nov 2026): short name + date; full name behind (i), printed open */}
       <p className="display text-xl md:text-2xl mt-3">
         {fx.venue} · <span className="num whitespace-nowrap">{fmtRange(fx.date, fx.end_date)}</span>
@@ -153,7 +153,7 @@ function PackBody({ p }) {
         Squads: {t1} {p.squads[t1].source}; {t2} {p.squads[t2].source}.
       </InfoPanel>
 
-      <DataGap teams={[t1, t2]} comp={fx.competition} className="mt-5" />
+      <DataGap teams={[t1, t2]} comp={fx.competition} className="mt-6" />
       <DidYouKnow facts={p.facts.top} />
 
       <Section id="h2h" title="Head to head" note={`${fx.format}s in the data since ${p.h2h.since?.slice(0, 4) ?? "–"}`}>
@@ -173,7 +173,7 @@ function PackBody({ p }) {
       <Section id="form" title="Form" note="Last 5 in this format, newest first">
         <GapLine comp={fx.competition} teams={[t1, t2]} kind="results" />
         {[t1, t2].map((t) => (
-          <div key={t} className="flex items-center gap-4 py-1.5"><span className="display text-xl w-40">{t}</span><FormStrip items={p.form[t]} /></div>
+          <div key={t} className="flex items-center gap-4 py-2"><span className="display text-xl w-40">{t}</span><FormStrip items={p.form[t]} /></div>
         ))}
       </Section>
 

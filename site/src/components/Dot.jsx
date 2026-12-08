@@ -10,7 +10,7 @@ export function Dot({ k, why }) {
   const d = DOT.warn;
   const tip = why ? `${d.label}: ${why}` : d.label;
   return (
-    <span className="dot-wrap relative inline-flex align-middle ml-1.5" tabIndex={0} aria-label={tip}>
+    <span className="dot-wrap relative inline-flex align-middle ml-2" tabIndex={0} aria-label={tip}>
       <svg aria-hidden="true" width="11" height="10" viewBox="0 0 11 10" style={{ color: d.color }}>
         <path d="M5.5 0.6 10.6 9.4H0.4Z" fill="currentColor" />
         <path d="M5.5 3.6v2.8M5.5 7.4v0.6" stroke="var(--studio)" strokeWidth="1.2" strokeLinecap="round" />
@@ -29,7 +29,7 @@ export function CovDot({ c, note, toVerify = false }) {
 export function InfoButton({ open, onClick, controls, label = "Details" }) {
   return (
     <button type="button" onClick={onClick} aria-expanded={open} aria-controls={controls} title={label}
-      className="info-btn no-print ml-1.5 align-middle inline-grid place-items-center w-[18px] h-[18px] rounded-full border border-current text-[12px] leading-none text-steel hover:text-ink">
+      className="info-btn no-print ml-2 align-middle inline-grid place-items-center w-[18px] h-[18px] rounded-full border border-current text-[12px] leading-none text-steel hover:text-ink">
       <span aria-hidden="true" className="font-serif italic">i</span><span className="sr-only">{open ? "Hide" : "Show"} {label.toLowerCase()}</span>
     </button>
   );
@@ -41,7 +41,7 @@ export function useInfo() {
   return { id, open, toggle: () => setOpen((o) => !o) };
 }
 export function InfoPanel({ info, children, className = "" }) {
-  return <div id={info.id} className={`${info.open ? "" : "hidden print:block"} text-[13px] text-steel mt-1.5 max-w-[65ch] ${className}`}>{children}</div>;
+  return <div id={info.id} className={`${info.open ? "" : "hidden print:block"} text-[13px] text-steel mt-2 max-w-[65ch] ${className}`}>{children}</div>;
 }
 
 // Inline (i) for a caveat: <Note>caveat text</Note> after a line; the text opens underneath. Block-level panel, so
@@ -52,7 +52,7 @@ export function Note({ children, label = "Details", className = "" }) {
   return (
     <>
       <InfoButton open={info.open} onClick={info.toggle} controls={info.id} label={label} />
-      <span id={info.id} className={`${info.open ? "block" : "hidden print:block"} text-[13px] text-steel mt-1.5 max-w-[65ch] font-normal normal-case tracking-normal ${className}`} style={{ fontFamily: "var(--font-body)" }}>{children}</span>
+      <span id={info.id} className={`${info.open ? "block" : "hidden print:block"} text-[13px] text-steel mt-2 max-w-[65ch] font-normal normal-case tracking-normal ${className}`} style={{ fontFamily: "var(--font-body)" }}>{children}</span>
     </>
   );
 }
