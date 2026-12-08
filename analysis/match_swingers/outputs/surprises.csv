@@ -1,145 +1,145 @@
 comp,period,role,player,team,matches,total_wins,swing_rank,runs_rank,runs,n_qualified,wickets_rank,wickets
-Men's T20Is between full members,2023-26,bat,IS Sodhi,New Zealand,20,0.36,40,111.0,118.0,117,,
-Men's T20Is between full members,2023-26,bat,R Ngarava,Zimbabwe,16,0.2,50,117.0,59.0,117,,
-Men's T20Is between full members,2023-26,bat,Akeal Hosein,West Indies,21,0.35,42,108.0,172.0,117,,
-Men's T20Is between full members,2023-26,bat,Sikandar Raza,Zimbabwe,43,-0.7,104,24.0,1055.0,117,,
-Men's T20Is between full members,2023-26,bat,Ryan Burl,Zimbabwe,39,-1.32,115,37.0,788.0,117,,
-Men's T20Is between full members,2023-26,bat,KIC Asalanka,Sri Lanka,37,-0.96,108,38.0,780.0,117,,
-Men's T20Is between full members,2023-26,bowl,Brian Bennett,Zimbabwe,17,0.07,32,,,89,88.0,7.0
-Men's T20Is between full members,2023-26,bowl,Rachin Ravindra,New Zealand,16,0.3,23,,,89,77.0,17.0
-Men's T20Is between full members,2023-26,bowl,Nasum Ahmed,Bangladesh,15,0.03,34,,,89,85.0,10.0
-Men's T20Is between full members,2023-26,bowl,Romario Shepherd,West Indies,51,-1.84,89,,,89,11.0,54.0
-Men's T20Is between full members,2023-26,bowl,Akeal Hosein,West Indies,53,-0.87,79,,,89,8.0,56.0
-Men's T20Is between full members,2023-26,bowl,Haris Rauf,Pakistan,29,-1.15,82,,,89,13.0,52.0
-Men's T20Is between full members,2026,bat,Naman Dhir,India,8,0.69,8,46.0,176.0,61,,
-Men's T20Is between full members,2026,bat,Romario Shepherd,West Indies,8,0.25,20,54.0,136.0,61,,
-Men's T20Is between full members,2026,bat,Shadab Khan,Pakistan,8,0.3,18,52.0,143.0,61,,
-Men's T20Is between full members,2026,bat,Jos Buttler,England,13,-0.24,50,9.0,483.0,61,,
-Men's T20Is between full members,2026,bat,Kusal Mendis,Sri Lanka,13,-0.07,39,13.0,444.0,61,,
-Men's T20Is between full members,2026,bat,Ryan Burl,Zimbabwe,14,-0.37,58,33.0,247.0,61,,
-Men's T20Is between full members,2026,bowl,CE McConchie,New Zealand,8,-0.02,16,,,42,41.0,5.0
-Men's T20Is between full members,2026,bowl,Hardik Pandya,India,10,0.4,5,,,42,29.0,10.0
-Men's T20Is between full members,2026,bowl,IS Sodhi,New Zealand,8,-0.03,17,,,42,36.0,8.0
-Men's T20Is between full members,2026,bowl,PVD Chameera,Sri Lanka,13,-1.23,41,,,42,4.0,21.0
-Men's T20Is between full members,2026,bowl,Arshdeep Singh,India,24,-0.6,33,,,42,1.0,33.0
-Men's T20Is between full members,2026,bowl,Axar Patel,India,23,-0.48,32,,,42,2.0,26.0
-IPL,2023-26,bat,Ashutosh Sharma,Delhi Capitals,25,1.38,15,63.0,564.0,100,,
-IPL,2023-26,bat,Aniket Verma,Sunrisers Hyderabad,19,0.26,38,83.0,315.0,100,,
-IPL,2023-26,bat,Rachin Ravindra,Chennai Super Kings,18,0.25,39,78.0,413.0,100,,
-IPL,2023-26,bat,Aiden Markram,Lucknow Super Giants,45,-1.17,98,28.0,1144.0,100,,
-IPL,2023-26,bat,Hardik Pandya,Mumbai Indians,45,-1.29,99,37.0,992.0,100,,
-IPL,2023-26,bat,Ayush Badoni,Lucknow Super Giants,43,-0.99,94,35.0,1017.0,100,,
-IPL,2023-26,bowl,Nithish Kumar Reddy,Sunrisers Hyderabad,24,0.06,32,,,84,76.0,13.0
-IPL,2023-26,bowl,Mitchell Santner,Mumbai Indians,23,0.48,18,,,84,62.0,20.0
-IPL,2023-26,bowl,Rahul Chahar,Punjab Kings,23,0.17,24,,,84,68.0,18.0
-IPL,2023-26,bowl,Arshdeep Singh,Punjab Kings,54,-0.95,68,,,84,2.0,71.0
-IPL,2023-26,bowl,Vaibhav Arora,Kolkata Knight Riders,34,-1.31,77,,,84,20.0,44.0
-IPL,2023-26,bowl,Mitchell Starc,Delhi Capitals,28,-1.75,80,,,84,24.0,42.0
-IPL,2026,bat,Ashutosh Sharma,Delhi Capitals,8,0.42,14,54.0,171.0,61,,
-IPL,2026,bat,David Miller,Delhi Capitals,10,0.39,16,50.0,211.0,61,,
-IPL,2026,bat,Shashank Singh,Punjab Kings,9,0.14,24,58.0,132.0,61,,
-IPL,2026,bat,Jos Buttler,Gujarat Titans,17,-0.22,50,10.0,526.0,61,,
-IPL,2026,bat,Ruturaj Gaikwad,Chennai Super Kings,14,-0.4,57,26.0,337.0,61,,
-IPL,2026,bat,Heinrich Klaasen,Sunrisers Hyderabad,15,0.03,34,5.0,624.0,61,,
-IPL,2026,bowl,Gurjapneet Singh,Chennai Super Kings,8,0.12,18,,,50,49.0,4.0
-IPL,2026,bowl,Nithish Kumar Reddy,Sunrisers Hyderabad,14,0.27,12,,,50,39.0,8.0
-IPL,2026,bowl,Jasprit Bumrah,Mumbai Indians,12,0.01,25,,,50,49.0,4.0
-IPL,2026,bowl,Kartik Tyagi,Kolkata Knight Riders,13,-0.29,37,,,50,9.0,18.0
-IPL,2026,bowl,Nandre Burger,Rajasthan Royals,12,-0.52,45,,,50,19.0,14.0
-IPL,2026,bowl,Rashid Khan,Gujarat Titans,17,-0.08,28,,,50,4.0,21.0
-WPL,2023-26,bat,Shikha Pandey,Delhi Capitals,15,0.67,17,43.0,120.0,48,,
-WPL,2023-26,bat,Radha Yadav,Royal Challengers Bengaluru,15,0.78,15,38.0,188.0,48,,
-WPL,2023-26,bat,Jess Jonassen,Delhi Capitals,18,0.98,10,32.0,295.0,48,,
-WPL,2023-26,bat,Deepti Sharma,UP Warriorz,31,-1.14,48,16.0,638.0,48,,
-WPL,2023-26,bat,Amelia Kerr,Mumbai Indians,28,-0.47,41,17.0,511.0,48,,
-WPL,2023-26,bat,Harleen Deol,Gujarat Giants,27,-0.12,36,14.0,649.0,48,,
+Men's T20Is between full members,2023-26,bat,Ish Sodhi,New Zealand,20,0.78,23,111.0,118.0,119,,
+Men's T20Is between full members,2023-26,bat,Akeal Hosein,West Indies,21,0.66,30,108.0,172.0,119,,
+Men's T20Is between full members,2023-26,bat,Richard Ngarava,Zimbabwe,16,0.28,46,118.0,59.0,119,,
+Men's T20Is between full members,2023-26,bat,Towhid Hridoy,Bangladesh,41,-0.55,101,18.0,1146.0,119,,
+Men's T20Is between full members,2023-26,bat,Ryan Burl,Zimbabwe,39,-1.32,118,37.0,788.0,119,,
+Men's T20Is between full members,2023-26,bat,Sikandar Raza,Zimbabwe,43,-0.7,104,25.0,1055.0,119,,
+Men's T20Is between full members,2023-26,bowl,Abhishek Sharma,India,21,0.17,26,,,90,83.0,12.0
+Men's T20Is between full members,2023-26,bowl,Rachin Ravindra,New Zealand,16,0.29,22,,,90,78.0,17.0
+Men's T20Is between full members,2023-26,bowl,Brian Bennett,Zimbabwe,17,0.06,35,,,90,89.0,7.0
+Men's T20Is between full members,2023-26,bowl,Romario Shepherd,West Indies,51,-1.39,88,,,90,11.0,54.0
+Men's T20Is between full members,2023-26,bowl,Haris Rauf,Pakistan,29,-0.92,81,,,90,13.0,52.0
+Men's T20Is between full members,2023-26,bowl,Jason Holder,West Indies,40,-0.91,80,,,90,17.0,49.0
+Men's T20Is between full members,2026,bat,Naman Dhir,India,8,0.9,8,48.0,176.0,64,,
+Men's T20Is between full members,2026,bat,Arshdeep Singh,India,11,0.08,28,63.0,38.0,64,,
+Men's T20Is between full members,2026,bat,Romario Shepherd,West Indies,8,0.27,21,55.0,136.0,64,,
+Men's T20Is between full members,2026,bat,Jos Buttler,England,13,-0.06,39,9.0,483.0,64,,
+Men's T20Is between full members,2026,bat,Tom Banton,England,14,-0.29,54,26.0,330.0,64,,
+Men's T20Is between full members,2026,bat,Ryan Burl,Zimbabwe,14,-0.43,62,35.0,247.0,64,,
+Men's T20Is between full members,2026,bowl,Abhishek Sharma,India,9,0.07,12,,,42,39.0,6.0
+Men's T20Is between full members,2026,bowl,CE McConchie,New Zealand,8,-0.02,17,,,42,41.0,5.0
+Men's T20Is between full members,2026,bowl,Ish Sodhi,New Zealand,8,0.0,16,,,42,36.0,8.0
+Men's T20Is between full members,2026,bowl,Dushmantha Chameera,Sri Lanka,13,-1.19,41,,,42,6.0,21.0
+Men's T20Is between full members,2026,bowl,Axar Patel,India,23,-0.33,28,,,42,2.0,26.0
+Men's T20Is between full members,2026,bowl,Jamie Overton,England,12,-0.39,30,,,42,5.0,22.0
+IPL,2023-26,bat,Ashutosh Sharma,Delhi Capitals,25,1.2,20,63.0,564.0,100,,
+IPL,2023-26,bat,Dinesh Karthik,Royal Challengers Bengaluru,26,0.64,29,71.0,466.0,100,,
+IPL,2023-26,bat,Sameer Rizvi,Delhi Capitals,18,0.53,33,75.0,424.0,100,,
+IPL,2023-26,bat,Aiden Markram,Lucknow Super Giants,45,-0.97,96,28.0,1144.0,100,,
+IPL,2023-26,bat,Ayush Badoni,Lucknow Super Giants,43,-1.01,97,35.0,1017.0,100,,
+IPL,2023-26,bat,Hardik Pandya,Mumbai Indians,45,-1.43,99,37.0,992.0,100,,
+IPL,2023-26,bowl,Will Jacks,Mumbai Indians,18,-0.19,37,,,84,80.0,10.0
+IPL,2023-26,bowl,Nithish Kumar Reddy,Sunrisers Hyderabad,24,-0.18,35,,,84,76.0,13.0
+IPL,2023-26,bowl,Moeen Ali,Chennai Super Kings,19,0.02,29,,,84,70.0,17.0
+IPL,2023-26,bowl,Arshdeep Singh,Punjab Kings,54,-1.32,76,,,84,2.0,71.0
+IPL,2023-26,bowl,Noor Ahmad,Chennai Super Kings,50,-0.87,62,,,84,7.0,61.0
+IPL,2023-26,bowl,Mitchell Starc,Delhi Capitals,28,-1.28,75,,,84,24.0,42.0
+IPL,2026,bat,Ashutosh Sharma,Delhi Capitals,8,0.25,22,54.0,171.0,61,,
+IPL,2026,bat,David Miller,Delhi Capitals,10,0.17,29,50.0,211.0,61,,
+IPL,2026,bat,Nithish Kumar Reddy,Sunrisers Hyderabad,13,0.46,15,34.0,302.0,61,,
+IPL,2026,bat,Ruturaj Gaikwad,Chennai Super Kings,14,-0.31,56,26.0,337.0,61,,
+IPL,2026,bat,Naman Dhir,Mumbai Indians,13,-0.25,55,29.0,318.0,61,,
+IPL,2026,bat,Jos Buttler,Gujarat Titans,17,0.0,34,10.0,526.0,61,,
+IPL,2026,bowl,Gurjapneet Singh,Chennai Super Kings,8,0.23,13,,,50,49.0,4.0
+IPL,2026,bowl,Ravindra Jadeja,Rajasthan Royals,12,0.4,9,,,50,30.0,10.0
+IPL,2026,bowl,Nithish Kumar Reddy,Sunrisers Hyderabad,14,0.05,19,,,50,39.0,8.0
+IPL,2026,bowl,Kartik Tyagi,Kolkata Knight Riders,13,-0.34,38,,,50,9.0,18.0
+IPL,2026,bowl,Nandre Burger,Rajasthan Royals,12,-0.53,45,,,50,19.0,14.0
+IPL,2026,bowl,Jason Holder,Gujarat Titans,11,-0.14,30,,,50,10.0,17.0
+WPL,2023-26,bat,Shikha Pandey,Delhi Capitals,15,0.65,15,43.0,120.0,48,,
+WPL,2023-26,bat,Arundhati Reddy,Delhi Capitals,13,0.19,25,48.0,94.0,48,,
+WPL,2023-26,bat,Radha Yadav,Royal Challengers Bengaluru,15,0.64,16,38.0,188.0,48,,
+WPL,2023-26,bat,Deepti Sharma,UP Warriorz,31,-1.23,48,16.0,638.0,48,,
+WPL,2023-26,bat,Amelia Kerr,Mumbai Indians,28,-0.48,40,17.0,511.0,48,,
+WPL,2023-26,bat,Phoebe Litchfield,Gujarat Giants,20,-0.44,39,19.0,442.0,48,,
+WPL,2023-26,bowl,Pooja Vastrakar,Mumbai Indians,11,0.17,8,,,42,39.0,7.0
 WPL,2023-26,bowl,Sanskriti Gupta,Mumbai Indians,11,0.11,10,,,42,41.0,5.0
-WPL,2023-26,bowl,Sophie Molineux,Royal Challengers Bengaluru,10,0.36,5,,,42,33.0,12.0
-WPL,2023-26,bowl,Pooja Vastrakar,Mumbai Indians,11,0.08,12,,,42,39.0,7.0
-WPL,2023-26,bowl,Nat Sciver-Brunt,Mumbai Indians,35,-2.23,42,,,42,4.0,40.0
-WPL,2023-26,bowl,Ashleigh Gardner,Gujarat Giants,33,-2.1,41,,,42,9.0,31.0
-WPL,2023-26,bowl,Deepti Sharma,UP Warriorz,33,-0.73,32,,,42,7.0,34.0
-WPL,2026,bat,Shikha Pandey,UP Warriorz,5,0.36,13,37.0,27.0,40,,
-WPL,2026,bat,Nadine de Klerk,Royal Challengers Bengaluru,6,0.96,2,21.0,133.0,40,,
-WPL,2026,bat,Renuka Singh,Gujarat Giants,5,0.06,21,40.0,12.0,40,,
-WPL,2026,bat,Richa Ghosh,Royal Challengers Bengaluru,8,-0.25,39,14.0,189.0,40,,
-WPL,2026,bat,Harleen Deol,UP Warriorz,8,-0.2,34,18.0,167.0,40,,
-WPL,2026,bat,Ashleigh Gardner,Gujarat Giants,9,0.01,24,10.0,244.0,40,,
-WPL,2026,bowl,Tanuja Kanwer,Gujarat Giants,6,-0.17,13,,,33,33.0,0.0
+WPL,2023-26,bowl,Sophie Molineux,Royal Challengers Bengaluru,10,0.47,3,,,42,33.0,12.0
+WPL,2023-26,bowl,Nat Sciver-Brunt,Mumbai Indians,35,-1.83,40,,,42,4.0,40.0
+WPL,2023-26,bowl,Ashleigh Gardner,Gujarat Giants,33,-1.83,41,,,42,9.0,31.0
+WPL,2023-26,bowl,Deepti Sharma,UP Warriorz,33,-0.66,29,,,42,7.0,34.0
+WPL,2026,bat,Shikha Pandey,UP Warriorz,5,0.33,13,37.0,27.0,40,,
+WPL,2026,bat,Renuka Singh,Gujarat Giants,5,0.14,19,40.0,12.0,40,,
+WPL,2026,bat,Nadine de Klerk,Royal Challengers Bengaluru,6,0.85,3,21.0,133.0,40,,
+WPL,2026,bat,Ashleigh Gardner,Gujarat Giants,9,-0.29,38,10.0,244.0,40,,
+WPL,2026,bat,Richa Ghosh,Royal Challengers Bengaluru,8,-0.39,39,14.0,189.0,40,,
+WPL,2026,bat,Harleen Deol,UP Warriorz,8,-0.15,30,18.0,167.0,40,,
 WPL,2026,bowl,Minnu Mani,Delhi Capitals,9,0.33,3,,,33,21.0,6.0
-WPL,2026,bowl,Arundhati Reddy,Royal Challengers Bengaluru,7,-0.14,11,,,33,29.0,2.0
-WPL,2026,bowl,Nadine de Klerk,Royal Challengers Bengaluru,9,-0.56,27,,,33,3.0,16.0
-WPL,2026,bowl,Nat Sciver-Brunt,Mumbai Indians,7,-1.17,33,,,33,12.0,8.0
-WPL,2026,bowl,N Sree Charani,Delhi Capitals,10,-0.49,25,,,33,5.0,14.0
-Women's T20Is between full members,2023-26,bat,Sinalo Jafta,South Africa,20,0.42,33,92.0,114.0,94,,
-Women's T20Is between full members,2023-26,bat,Sophie Ecclestone,England,22,0.67,27,81.0,203.0,94,,
-Women's T20Is between full members,2023-26,bat,Nashra Sandhu,Pakistan,18,-0.06,50,94.0,55.0,94,,
-Women's T20Is between full members,2023-26,bat,Nigar Sultana,Bangladesh,45,-1.66,90,20.0,1074.0,94,,
-Women's T20Is between full members,2023-26,bat,Sobhana Mostary,Bangladesh,39,-2.34,94,33.0,718.0,94,,
-Women's T20Is between full members,2023-26,bat,Nadine de Klerk,South Africa,41,-1.75,92,44.0,587.0,94,,
-Women's T20Is between full members,2023-26,bowl,Suzie Bates,New Zealand,16,1.06,6,,,82,81.0,7.0
-Women's T20Is between full members,2023-26,bowl,Ellyse Perry,Australia,17,0.7,10,,,82,66.0,14.0
-Women's T20Is between full members,2023-26,bowl,S Luus,South Africa,20,-0.01,28,,,82,79.0,8.0
-Women's T20Is between full members,2023-26,bowl,Fatima Sana,Pakistan,41,-2.04,81,,,82,11.0,51.0
-Women's T20Is between full members,2023-26,bowl,Amelia Kerr,New Zealand,47,-0.78,64,,,82,6.0,58.0
-Women's T20Is between full members,2023-26,bowl,WK Dilhari,Sri Lanka,50,-0.85,68,,,82,12.0,48.0
-Women's T20Is between full members,2026,bat,EMKNH Senavirathna,Sri Lanka,8,0.4,23,66.0,80.0,73,,
-Women's T20Is between full members,2026,bat,Jess Kerr,New Zealand,9,0.22,28,68.0,67.0,73,,
-Women's T20Is between full members,2026,bat,Arundhati Reddy,India,9,0.13,33,71.0,45.0,73,,
-Women's T20Is between full members,2026,bat,Tazmin Brits,South Africa,14,-0.61,70,22.0,310.0,73,,
-Women's T20Is between full members,2026,bat,Beloved Biza,Zimbabwe,16,-0.67,72,31.0,257.0,73,,
-Women's T20Is between full members,2026,bat,Harmanpreet Kaur,India,20,0.04,38,4.0,627.0,73,,
-Women's T20Is between full members,2026,bowl,Rabeya Khan,Bangladesh,9,0.65,2,,,59,53.0,5.0
-Women's T20Is between full members,2026,bowl,Nilakshi de Silva,Sri Lanka,8,0.22,10,,,59,55.0,4.0
-Women's T20Is between full members,2026,bowl,AA Alleyne,West Indies,8,0.19,12,,,59,53.0,5.0
-Women's T20Is between full members,2026,bowl,Deepti Sharma,India,22,-0.7,52,,,59,2.0,31.0
-Women's T20Is between full members,2026,bowl,Fatima Sana,Pakistan,14,-0.66,49,,,59,3.0,24.0
-Women's T20Is between full members,2026,bowl,Amelia Kerr,New Zealand,17,-1.02,57,,,59,15.0,15.0
-"Men's T20Is, all teams",2023-26,bat,Blessing Muzarabani,Zimbabwe,16,0.42,182,697.0,44.0,702,,
-"Men's T20Is, all teams",2023-26,bat,Adil Rashid,England,15,0.17,245,688.0,72.0,702,,
-"Men's T20Is, all teams",2023-26,bat,Akeal Hosein,West Indies,23,0.5,163,592.0,190.0,702,,
-"Men's T20Is, all teams",2023-26,bat,D Ndikubwimana,Rwanda,73,-1.6,688,18.0,1628.0,702,,
-"Men's T20Is, all teams",2023-26,bat,O Manishimwe,Rwanda,64,-2.29,700,68.0,1108.0,702,,
-"Men's T20Is, all teams",2023-26,bat,IK Gamantika,Indonesia,63,-1.59,687,75.0,1060.0,702,,
-"Men's T20Is, all teams",2023-26,bowl,DC Smith,Philippines,19,0.57,148,,,517,479.0,13.0
-"Men's T20Is, all teams",2023-26,bowl,VD Adewoye,Nigeria,18,0.98,84,,,517,411.0,18.0
-"Men's T20Is, all teams",2023-26,bowl,M Choamba,Malawi,20,0.73,124,,,517,445.0,16.0
-"Men's T20Is, all teams",2023-26,bowl,Arshdeep Singh,India,70,-1.44,504,,,517,5.0,106.0
-"Men's T20Is, all teams",2023-26,bowl,Rishad Hossain,Bangladesh,51,-1.79,513,,,517,24.0,72.0
-"Men's T20Is, all teams",2023-26,bowl,Shaheen Shah Afridi,Pakistan,49,-1.41,503,,,517,19.0,75.0
-"Men's T20Is, all teams",2026,bat,Jofra Archer,England,8,0.28,90,312.0,47.0,321,,
-"Men's T20Is, all teams",2026,bat,Zabiullah Zahid,Sweden,9,0.66,38,249.0,111.0,321,,
-"Men's T20Is, all teams",2026,bat,Usman Khan,France,10,0.26,95,302.0,66.0,321,,
-"Men's T20Is, all teams",2026,bat,KN Chaddha,Indonesia,21,-0.47,282,14.0,589.0,321,,
-"Men's T20Is, all teams",2026,bat,P Kurup,Bahrain,17,-0.66,306,47.0,399.0,321,,
-"Men's T20Is, all teams",2026,bat,Virandeep Singh,Malaysia,17,-0.42,279,33.0,464.0,321,,
-"Men's T20Is, all teams",2026,bowl,Muhammad Ajmal,Malta,8,0.49,50,,,247,205.0,7.0
-"Men's T20Is, all teams",2026,bowl,KJ Ferrary,Gibraltar,8,0.47,52,,,247,205.0,7.0
-"Men's T20Is, all teams",2026,bowl,B Kgosiemang,Botswana,13,0.25,77,,,247,220.0,6.0
-"Men's T20Is, all teams",2026,bowl,Arshdeep Singh,India,27,-1.28,245,,,247,1.0,36.0
-"Men's T20Is, all teams",2026,bowl,PVD Chameera,Sri Lanka,14,-1.44,246,,,247,22.0,23.0
-"Men's T20Is, all teams",2026,bowl,Axar Patel,India,25,-0.55,219,,,247,8.0,30.0
-"Women's T20Is, all teams",2023-26,bat,Geovanis Uwase,Rwanda,16,0.61,86,416.0,82.0,457,,
-"Women's T20Is, all teams",2023-26,bat,R Slater,Scotland,17,0.44,97,404.0,95.0,457,,
-"Women's T20Is, all teams",2023-26,bat,BMSM Kumari,Sri Lanka,16,0.01,152,449.0,43.0,457,,
-"Women's T20Is, all teams",2023-26,bat,I Nakisuuyi,Uganda,62,-1.57,443,36.0,1071.0,457,,
-"Women's T20Is, all teams",2023-26,bat,MD Bimenyimana,Rwanda,54,-1.31,425,41.0,1008.0,457,,
-"Women's T20Is, all teams",2023-26,bat,WA Duraisingam,Malaysia,49,-2.11,455,71.0,766.0,457,,
-"Women's T20Is, all teams",2023-26,bowl,Suzie Bates,New Zealand,16,0.85,70,,,374,369.0,7.0
-"Women's T20Is, all teams",2023-26,bowl,A Kanukuntla,Germany,18,1.21,48,,,374,311.0,14.0
-"Women's T20Is, all teams",2023-26,bowl,E Kusuda-Nairn,Japan,16,0.38,118,,,374,369.0,7.0
-"Women's T20Is, all teams",2023-26,bowl,Amelia Kerr,New Zealand,48,-2.28,370,,,374,25.0,61.0
-"Women's T20Is, all teams",2023-26,bowl,Fatima Sana,Pakistan,47,-3.16,373,,,374,28.0,59.0
-"Women's T20Is, all teams",2023-26,bowl,Afy Fletcher,West Indies,53,-1.57,359,,,374,30.0,58.0
-"Women's T20Is, all teams",2026,bat,EMKNH Senavirathna,Sri Lanka,10,0.88,24,182.0,98.0,232,,
-"Women's T20Is, all teams",2026,bat,SR Magar,Nepal,10,0.75,34,163.0,113.0,232,,
-"Women's T20Is, all teams",2026,bat,Arundhati Reddy,India,9,0.17,95,219.0,45.0,232,,
-"Women's T20Is, all teams",2026,bat,Mas Elysa,Malaysia,24,-1.06,232,48.0,336.0,232,,
-"Women's T20Is, all teams",2026,bat,Ainna Hamizah Hashim,Malaysia,19,-0.76,227,71.0,268.0,232,,
-"Women's T20Is, all teams",2026,bat,WA Duraisingam,Malaysia,20,-1.06,231,88.0,224.0,232,,
-"Women's T20Is, all teams",2026,bowl,Alifiya Sayed,Oman,9,0.35,29,,,188,179.0,4.0
-"Women's T20Is, all teams",2026,bowl,A Gurung,Bhutan,9,0.59,14,,,188,144.0,8.0
-"Women's T20Is, all teams",2026,bowl,G Matome,Botswana,8,0.29,33,,,188,157.0,7.0
-"Women's T20Is, all teams",2026,bowl,Deepti Sharma,India,26,-1.35,184,,,188,4.0,39.0
-"Women's T20Is, all teams",2026,bowl,Fatima Sana,Pakistan,18,-0.91,178,,,188,8.0,31.0
-"Women's T20Is, all teams",2026,bowl,Ayabonga Khaka,South Africa,16,-1.28,183,,,188,16.0,24.0
+WPL,2026,bowl,Arundhati Reddy,Royal Challengers Bengaluru,7,-0.11,12,,,33,29.0,2.0
+WPL,2026,bowl,Shafali Verma,Delhi Capitals,5,-0.11,11,,,33,26.0,3.0
+WPL,2026,bowl,N Sree Charani,Delhi Capitals,10,-0.65,30,,,33,5.0,14.0
+WPL,2026,bowl,Nadine de Klerk,Royal Challengers Bengaluru,9,-0.51,25,,,33,3.0,16.0
+WPL,2026,bowl,Nat Sciver-Brunt,Mumbai Indians,7,-1.11,33,,,33,12.0,8.0
+Women's T20Is between full members,2023-26,bat,Sophie Ecclestone,England,22,1.27,18,84.0,203.0,100,,
+Women's T20Is between full members,2023-26,bat,Sinalo Jafta,South Africa,20,0.51,33,99.0,114.0,100,,
+Women's T20Is between full members,2023-26,bat,EMKNH Senavirathna,Sri Lanka,15,0.66,30,94.0,135.0,100,,
+Women's T20Is between full members,2023-26,bat,Nigar Sultana,Bangladesh,46,-1.4,94,19.0,1101.0,100,,
+Women's T20Is between full members,2023-26,bat,Sobhana Mostary,Bangladesh,40,-2.18,100,32.0,724.0,100,,
+Women's T20Is between full members,2023-26,bat,Nadine de Klerk,South Africa,41,-1.88,99,47.0,587.0,100,,
+Women's T20Is between full members,2023-26,bowl,Suzie Bates,New Zealand,16,1.08,7,,,87,86.0,7.0
+Women's T20Is between full members,2023-26,bowl,Shafali Verma,India,23,0.31,19,,,87,76.0,11.0
+Women's T20Is between full members,2023-26,bowl,Ellyse Perry,Australia,17,0.62,13,,,87,68.0,14.0
+Women's T20Is between full members,2023-26,bowl,Fatima Sana,Pakistan,41,-1.74,86,,,87,13.0,51.0
+Women's T20Is between full members,2023-26,bowl,Nadine de Klerk,South Africa,52,-2.41,87,,,87,29.0,34.0
+Women's T20Is between full members,2023-26,bowl,Ayabonga Khaka,South Africa,42,-1.27,80,,,87,24.0,40.0
+Women's T20Is between full members,2026,bat,EMKNH Senavirathna,Sri Lanka,9,0.45,20,76.0,83.0,84,,
+Women's T20Is between full members,2026,bat,Arundhati Reddy,India,9,0.24,29,81.0,45.0,84,,
+Women's T20Is between full members,2026,bat,Jess Kerr,New Zealand,9,0.27,28,78.0,67.0,84,,
+Women's T20Is between full members,2026,bat,K Ndlovu,Zimbabwe,19,-0.63,80,20.0,325.0,84,,
+Women's T20Is between full members,2026,bat,Tazmin Brits,South Africa,14,-0.53,77,24.0,310.0,84,,
+Women's T20Is between full members,2026,bat,Beloved Biza,Zimbabwe,20,-0.95,83,30.0,274.0,84,,
+Women's T20Is between full members,2026,bowl,Nilakshi de Silva,Sri Lanka,9,0.21,10,,,66,58.0,5.0
+Women's T20Is between full members,2026,bowl,Rabeya Khan,Bangladesh,11,0.56,4,,,66,49.0,8.0
+Women's T20Is between full members,2026,bowl,AA Alleyne,West Indies,8,0.12,17,,,66,58.0,5.0
+Women's T20Is between full members,2026,bowl,Deepti Sharma,India,22,-0.51,53,,,66,2.0,31.0
+Women's T20Is between full members,2026,bowl,Fatima Sana,Pakistan,14,-0.58,55,,,66,4.0,24.0
+Women's T20Is between full members,2026,bowl,Ayabonga Khaka,South Africa,15,-0.63,58,,,66,7.0,21.0
+"Men's T20Is, all teams",2023-26,bat,Blessing Muzarabani,Zimbabwe,16,0.42,186,698.0,44.0,704,,
+"Men's T20Is, all teams",2023-26,bat,Akeal Hosein,West Indies,23,0.66,124,593.0,190.0,704,,
+"Men's T20Is, all teams",2023-26,bat,Adil Rashid,England,17,0.27,218,686.0,79.0,704,,
+"Men's T20Is, all teams",2023-26,bat,D Ndikubwimana,Rwanda,73,-1.51,688,19.0,1628.0,704,,
+"Men's T20Is, all teams",2023-26,bat,O Manishimwe,Rwanda,64,-2.23,701,68.0,1108.0,704,,
+"Men's T20Is, all teams",2023-26,bat,IK Gamantika,Indonesia,63,-1.64,690,75.0,1060.0,704,,
+"Men's T20Is, all teams",2023-26,bowl,Shashikant Laxman,Mexico,16,1.05,75,,,520,412.0,18.0
+"Men's T20Is, all teams",2023-26,bowl,DC Smith,Philippines,19,0.57,147,,,520,480.0,13.0
+"Men's T20Is, all teams",2023-26,bowl,VD Adewoye,Nigeria,18,0.97,86,,,520,412.0,18.0
+"Men's T20Is, all teams",2023-26,bowl,Rishad Hossain,Bangladesh,51,-1.75,516,,,520,25.0,72.0
+"Men's T20Is, all teams",2023-26,bowl,Shaheen Shah Afridi,Pakistan,49,-1.32,505,,,520,19.0,75.0
+"Men's T20Is, all teams",2023-26,bowl,Romario Shepherd,West Indies,55,-2.69,519,,,520,42.0,61.0
+"Men's T20Is, all teams",2026,bat,Jofra Archer,England,8,0.29,88,321.0,47.0,332,,
+"Men's T20Is, all teams",2026,bat,Zabiullah Zahid,Sweden,9,0.64,38,255.0,111.0,332,,
+"Men's T20Is, all teams",2026,bat,LN Oluoch,Kenya,9,0.19,111,307.0,68.0,332,,
+"Men's T20Is, all teams",2026,bat,P Kurup,Bahrain,18,-0.65,317,36.0,446.0,332,,
+"Men's T20Is, all teams",2026,bat,KN Chaddha,Indonesia,21,-0.44,289,14.0,589.0,332,,
+"Men's T20Is, all teams",2026,bat,GA Priandana,Indonesia,24,-0.44,290,35.0,451.0,332,,
+"Men's T20Is, all teams",2026,bowl,Muhammad Ajmal,Malta,8,0.48,52,,,253,209.0,7.0
+"Men's T20Is, all teams",2026,bowl,KJ Ferrary,Gibraltar,8,0.48,54,,,253,209.0,7.0
+"Men's T20Is, all teams",2026,bowl,Sageer Ahmad,South Korea,9,0.19,91,,,253,245.0,4.0
+"Men's T20Is, all teams",2026,bowl,Arshdeep Singh,India,27,-1.08,249,,,253,1.0,36.0
+"Men's T20Is, all teams",2026,bowl,Dushmantha Chameera,Sri Lanka,14,-1.42,252,,,253,26.0,23.0
+"Men's T20Is, all teams",2026,bowl,Axar Patel,India,25,-0.54,227,,,253,8.0,30.0
+"Women's T20Is, all teams",2023-26,bat,S Siegers,Netherlands,16,0.73,81,453.0,47.0,469,,
+"Women's T20Is, all teams",2023-26,bat,R Slater,Scotland,17,0.75,80,412.0,95.0,469,,
+"Women's T20Is, all teams",2023-26,bat,MH Ushanga,Tanzania,15,0.12,134,466.0,34.0,469,,
+"Women's T20Is, all teams",2023-26,bat,I Nakisuuyi,Uganda,67,-1.81,460,40.0,1111.0,469,,
+"Women's T20Is, all teams",2023-26,bat,MD Bimenyimana,Rwanda,60,-1.83,461,43.0,1046.0,469,,
+"Women's T20Is, all teams",2023-26,bat,WA Duraisingam,Malaysia,51,-2.21,467,72.0,804.0,469,,
+"Women's T20Is, all teams",2023-26,bowl,Suzie Bates,New Zealand,16,0.83,71,,,386,382.0,7.0
+"Women's T20Is, all teams",2023-26,bowl,A Kanukuntla,Germany,18,1.23,43,,,386,320.0,14.0
+"Women's T20Is, all teams",2023-26,bowl,L Barnett,Isle of Man,18,1.25,40,,,386,297.0,16.0
+"Women's T20Is, all teams",2023-26,bowl,Fatima Sana,Pakistan,47,-3.24,385,,,386,31.0,59.0
+"Women's T20Is, all teams",2023-26,bowl,Amelia Kerr,New Zealand,48,-2.09,381,,,386,28.0,61.0
+"Women's T20Is, all teams",2023-26,bowl,Nahida Akter,Bangladesh,54,-1.58,372,,,386,29.0,60.0
+"Women's T20Is, all teams",2026,bat,S Siegers,Netherlands,8,0.16,100,268.0,30.0,274,,
+"Women's T20Is, all teams",2026,bat,Riya Sharma,Nepal,8,0.14,105,273.0,12.0,274,,
+"Women's T20Is, all teams",2026,bat,T Chopra,United States of America,8,0.47,68,235.0,77.0,274,,
+"Women's T20Is, all teams",2026,bat,Mas Elysa,Malaysia,28,-0.53,244,29.0,487.0,274,,
+"Women's T20Is, all teams",2026,bat,Beloved Biza,Zimbabwe,27,-0.68,261,49.0,369.0,274,,
+"Women's T20Is, all teams",2026,bat,Mahirah Izzati Ismail,Malaysia,28,-0.79,265,64.0,328.0,274,,
+"Women's T20Is, all teams",2026,bowl,Alifiya Sayed,Oman,9,0.36,44,,,222,210.0,4.0
+"Women's T20Is, all teams",2026,bowl,A Gurung,Bhutan,9,0.56,20,,,222,173.0,8.0
+"Women's T20Is, all teams",2026,bowl,G Matome,Botswana,8,0.4,35,,,222,187.0,7.0
+"Women's T20Is, all teams",2026,bowl,Deepti Sharma,India,26,-1.3,216,,,222,4.0,39.0
+"Women's T20Is, all teams",2026,bowl,Fatima Sana,Pakistan,18,-1.0,213,,,222,13.0,31.0
+"Women's T20Is, all teams",2026,bowl,Ayabonga Khaka,South Africa,16,-1.37,217,,,222,21.0,24.0

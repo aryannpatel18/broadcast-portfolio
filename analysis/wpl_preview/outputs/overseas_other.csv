@@ -1,82 +1,82 @@
 pid,name,squad27,country,comp,runs,balls_faced,outs,sr,wkts,balls_bowled,runs_conceded,rpb
-bc969efb,Ashleigh Gardner,Gujarat Giants,Australia,WBBL,372.0,301.0,19.0,123.6,40.0,491.0,593.0,1.208
-be150fc8,Ellyse Perry,Royal Challengers Bengaluru,Australia,WBBL,897.0,644.0,18.0,139.3,8.0,210.0,281.0,1.338
-c347ffe6,Lucy Hamilton,Delhi Capitals,Australia,WBBL,34.0,25.0,3.0,136.0,21.0,378.0,431.0,1.14
-75820733,Chinelle Henry,Delhi Capitals,West Indies,WBBL,179.0,143.0,10.0,125.2,6.0,110.0,148.0,1.345
-27e003ce,Meg Lanning,UP Warriorz,Australia,WBBL,781.0,595.0,20.0,131.3,,,,
-4d4605e6,Chloe Tryon,Royal Challengers Bengaluru,South Africa,WBBL,94.0,88.0,7.0,106.8,4.0,108.0,133.0,1.231
-f13d3eba,Kathryn Bryce,UP Warriorz,Scotland,WBBL,84.0,63.0,5.0,133.3,5.0,135.0,178.0,1.319
-52d1dbc8,Beth Mooney,Gujarat Giants,Australia,WBBL,1010.0,746.0,23.0,135.4,,,,
-cdb82f1c,Sophie Ecclestone,UP Warriorz,England,WBBL,66.0,62.0,8.0,106.5,19.0,373.0,470.0,1.26
-ea544967,Nadine de Klerk,Royal Challengers Bengaluru,South Africa,WBBL,216.0,156.0,12.0,138.5,11.0,222.0,300.0,1.351
+bc969efb,Ashleigh Gardner,Gujarat Giants,Australia,WBBL,678.0,486.0,25.0,139.5,64.0,678.0,835.0,1.232
+7673c908,Amelia Kerr,Mumbai Indians,New Zealand,WBBL,326.0,283.0,16.0,115.2,38.0,520.0,665.0,1.279
+de69af96,Sophie Devine,Gujarat Giants,New Zealand,WBBL,746.0,631.0,30.0,118.2,44.0,657.0,863.0,1.314
+99e23670,Sophie Molineux,UP Warriorz,Australia,WBBL,413.0,327.0,19.0,126.3,30.0,514.0,623.0,1.212
+4d4605e6,Chloe Tryon,Royal Challengers Bengaluru,South Africa,WBBL,243.0,174.0,12.0,139.7,6.0,180.0,214.0,1.189
+c347ffe6,Lucy Hamilton,Delhi Capitals,Australia,WBBL,127.0,104.0,8.0,122.1,38.0,612.0,732.0,1.196
+f0b4e47d,Georgia Wareham,Gujarat Giants,Australia,WBBL,760.0,552.0,24.0,137.7,42.0,662.0,700.0,1.057
+cdb82f1c,Sophie Ecclestone,UP Warriorz,England,WBBL,95.0,78.0,9.0,121.8,21.0,445.0,567.0,1.274
+be150fc8,Ellyse Perry,Royal Challengers Bengaluru,Australia,WBBL,1270.0,946.0,23.0,134.2,9.0,228.0,304.0,1.333
 8ae7bb3e,Tara Norris,Mumbai Indians,United States of America,WBBL,,,,,0.0,18.0,26.0,1.444
-de69af96,Sophie Devine,Gujarat Giants,New Zealand,WBBL,506.0,430.0,20.0,117.7,31.0,468.0,600.0,1.282
 63e3b6b3,Marizanne Kapp,Delhi Capitals,South Africa,WBBL,232.0,175.0,14.0,132.6,17.0,336.0,376.0,1.119
-0475a86b,Jess Jonassen,Royal Challengers Bengaluru,Australia,WBBL,312.0,248.0,11.0,125.8,22.0,384.0,477.0,1.242
-e60f81c9,Laura Wolvaardt,Delhi Capitals,South Africa,WBBL,527.0,427.0,15.0,123.4,,,,
-108c4c09,Shabnim Ismail,Mumbai Indians,South Africa,WBBL,18.0,33.0,5.0,54.5,22.0,443.0,534.0,1.205
-f0b4e47d,Georgia Wareham,Gujarat Giants,Australia,WBBL,589.0,435.0,17.0,135.4,30.0,459.0,503.0,1.096
-d32cf49a,Hayley Matthews,Mumbai Indians,West Indies,WBBL,376.0,287.0,10.0,131.0,14.0,226.0,274.0,1.212
-65d9b6b6,Annabel Sutherland,Delhi Capitals,Australia,WBBL,405.0,337.0,21.0,120.2,22.0,419.0,554.0,1.322
-99e23670,Sophie Molineux,UP Warriorz,Australia,WBBL,244.0,194.0,12.0,125.8,19.0,316.0,396.0,1.253
-dff806f4,Nicola Carey,Mumbai Indians,Australia,WBBL,447.0,375.0,16.0,119.2,25.0,444.0,600.0,1.351
-72166006,Grace Harris,UP Warriorz,Australia,WBBL,432.0,325.0,17.0,132.9,2.0,48.0,60.0,1.25
-0b69a844,Kim Garth,Gujarat Giants,Ireland,WBBL,162.0,143.0,9.0,113.3,27.0,414.0,473.0,1.143
+f13d3eba,Kathryn Bryce,UP Warriorz,Scotland,WBBL,84.0,63.0,5.0,133.3,5.0,135.0,178.0,1.319
 f3a18a0c,Nat Sciver-Brunt,Mumbai Indians,England,WBBL,205.0,148.0,9.0,138.5,6.0,114.0,160.0,1.404
-4e6ef14f,Phoebe Litchfield,UP Warriorz,Australia,WBBL,668.0,473.0,22.0,141.2,,,,
-38b4583c,Lauren Bell,Royal Challengers Bengaluru,England,WBBL,,,,,1.0,48.0,73.0,1.521
-7673c908,Amelia Kerr,Mumbai Indians,New Zealand,WBBL,192.0,171.0,9.0,112.3,25.0,328.0,424.0,1.293
-5c30d455,Georgia Voll,Royal Challengers Bengaluru,Australia,WBBL,531.0,394.0,21.0,134.8,16.0,194.0,252.0,1.299
+d32cf49a,Hayley Matthews,Mumbai Indians,West Indies,WBBL,563.0,443.0,18.0,127.1,22.0,376.0,462.0,1.229
+52d1dbc8,Beth Mooney,Gujarat Giants,Australia,WBBL,1289.0,944.0,30.0,136.5,,,,
+65d9b6b6,Annabel Sutherland,Delhi Capitals,Australia,WBBL,443.0,365.0,24.0,121.4,25.0,485.0,644.0,1.328
+5c30d455,Georgia Voll,Royal Challengers Bengaluru,Australia,WBBL,570.0,433.0,27.0,131.6,16.0,278.0,369.0,1.327
+0475a86b,Jess Jonassen,Royal Challengers Bengaluru,Australia,WBBL,312.0,248.0,11.0,125.8,22.0,384.0,477.0,1.242
+dff806f4,Nicola Carey,Mumbai Indians,Australia,WBBL,703.0,563.0,21.0,124.9,33.0,584.0,786.0,1.346
+ea544967,Nadine de Klerk,Royal Challengers Bengaluru,South Africa,WBBL,314.0,233.0,17.0,134.8,16.0,372.0,531.0,1.427
+27e003ce,Meg Lanning,UP Warriorz,Australia,WBBL,1024.0,794.0,26.0,129.0,,,,
+72166006,Grace Harris,UP Warriorz,Australia,WBBL,786.0,549.0,25.0,143.2,7.0,118.0,155.0,1.314
+0b69a844,Kim Garth,Gujarat Giants,Ireland,WBBL,182.0,156.0,9.0,116.7,31.0,521.0,639.0,1.226
+4e6ef14f,Phoebe Litchfield,UP Warriorz,Australia,WBBL,918.0,633.0,29.0,145.0,,,,
+108c4c09,Shabnim Ismail,Mumbai Indians,South Africa,WBBL,18.0,33.0,5.0,54.5,22.0,443.0,534.0,1.205
+e60f81c9,Laura Wolvaardt,Delhi Capitals,South Africa,WBBL,1049.0,760.0,22.0,138.0,,,,
+38b4583c,Lauren Bell,Royal Challengers Bengaluru,England,WBBL,14.0,15.0,1.0,93.3,3.0,201.0,349.0,1.736
+75820733,Chinelle Henry,Delhi Capitals,West Indies,WBBL,236.0,190.0,17.0,124.2,7.0,152.0,237.0,1.559
 bc969efb,Ashleigh Gardner,Gujarat Giants,Australia,The Hundred,470.0,339.0,21.0,138.6,29.0,432.0,546.0,1.264
-be150fc8,Ellyse Perry,Royal Challengers Bengaluru,Australia,The Hundred,634.0,494.0,18.0,128.3,10.0,195.0,285.0,1.462
-75820733,Chinelle Henry,Delhi Capitals,West Indies,The Hundred,178.0,128.0,6.0,139.1,1.0,65.0,100.0,1.538
-27e003ce,Meg Lanning,UP Warriorz,Australia,The Hundred,600.0,465.0,24.0,129.0,,,,
-4d4605e6,Chloe Tryon,Royal Challengers Bengaluru,South Africa,The Hundred,222.0,177.0,10.0,125.4,7.0,160.0,192.0,1.2
-f13d3eba,Kathryn Bryce,UP Warriorz,Scotland,The Hundred,319.0,291.0,16.0,109.6,21.0,313.0,394.0,1.259
-52d1dbc8,Beth Mooney,Gujarat Giants,Australia,The Hundred,529.0,438.0,20.0,120.8,,,,
-cdb82f1c,Sophie Ecclestone,UP Warriorz,England,The Hundred,112.0,93.0,12.0,120.4,23.0,440.0,479.0,1.089
-ea544967,Nadine de Klerk,Royal Challengers Bengaluru,South Africa,The Hundred,165.0,132.0,6.0,125.0,9.0,141.0,216.0,1.532
-8ae7bb3e,Tara Norris,Mumbai Indians,United States of America,The Hundred,3.0,9.0,2.0,33.3,11.0,200.0,233.0,1.165
+7673c908,Amelia Kerr,Mumbai Indians,New Zealand,The Hundred,245.0,205.0,12.0,119.5,12.0,295.0,357.0,1.21
 de69af96,Sophie Devine,Gujarat Giants,New Zealand,The Hundred,412.0,353.0,15.0,116.7,16.0,255.0,319.0,1.251
-63e3b6b3,Marizanne Kapp,Delhi Capitals,South Africa,The Hundred,561.0,421.0,16.0,133.3,31.0,440.0,459.0,1.043
-0475a86b,Jess Jonassen,Royal Challengers Bengaluru,Australia,The Hundred,377.0,288.0,17.0,130.9,31.0,464.0,553.0,1.192
-e60f81c9,Laura Wolvaardt,Delhi Capitals,South Africa,The Hundred,651.0,522.0,20.0,124.7,,,,
-108c4c09,Shabnim Ismail,Mumbai Indians,South Africa,The Hundred,15.0,25.0,2.0,60.0,14.0,241.0,263.0,1.091
-f0b4e47d,Georgia Wareham,Gujarat Giants,Australia,The Hundred,254.0,192.0,9.0,132.3,13.0,301.0,359.0,1.193
-d32cf49a,Hayley Matthews,Mumbai Indians,West Indies,The Hundred,457.0,419.0,21.0,109.1,35.0,422.0,540.0,1.28
-65d9b6b6,Annabel Sutherland,Delhi Capitals,Australia,The Hundred,733.0,520.0,15.0,141.0,37.0,520.0,559.0,1.075
 99e23670,Sophie Molineux,UP Warriorz,Australia,The Hundred,128.0,129.0,6.0,99.2,11.0,155.0,151.0,0.974
+4d4605e6,Chloe Tryon,Royal Challengers Bengaluru,South Africa,The Hundred,222.0,177.0,10.0,125.4,7.0,160.0,192.0,1.2
+f0b4e47d,Georgia Wareham,Gujarat Giants,Australia,The Hundred,254.0,192.0,9.0,132.3,13.0,301.0,359.0,1.193
+cdb82f1c,Sophie Ecclestone,UP Warriorz,England,The Hundred,112.0,93.0,12.0,120.4,23.0,440.0,479.0,1.089
+be150fc8,Ellyse Perry,Royal Challengers Bengaluru,Australia,The Hundred,634.0,494.0,18.0,128.3,10.0,195.0,285.0,1.462
+8ae7bb3e,Tara Norris,Mumbai Indians,United States of America,The Hundred,3.0,9.0,2.0,33.3,11.0,200.0,233.0,1.165
+63e3b6b3,Marizanne Kapp,Delhi Capitals,South Africa,The Hundred,561.0,421.0,16.0,133.3,31.0,440.0,459.0,1.043
+f13d3eba,Kathryn Bryce,UP Warriorz,Scotland,The Hundred,319.0,291.0,16.0,109.6,21.0,313.0,394.0,1.259
+f3a18a0c,Nat Sciver-Brunt,Mumbai Indians,England,The Hundred,756.0,512.0,16.0,147.7,6.0,137.0,172.0,1.255
+d32cf49a,Hayley Matthews,Mumbai Indians,West Indies,The Hundred,457.0,419.0,21.0,109.1,35.0,422.0,540.0,1.28
+52d1dbc8,Beth Mooney,Gujarat Giants,Australia,The Hundred,529.0,438.0,20.0,120.8,,,,
+65d9b6b6,Annabel Sutherland,Delhi Capitals,Australia,The Hundred,733.0,520.0,15.0,141.0,37.0,520.0,559.0,1.075
+5c30d455,Georgia Voll,Royal Challengers Bengaluru,Australia,The Hundred,361.0,282.0,16.0,128.0,2.0,90.0,138.0,1.533
+0475a86b,Jess Jonassen,Royal Challengers Bengaluru,Australia,The Hundred,377.0,288.0,17.0,130.9,31.0,464.0,553.0,1.192
 dff806f4,Nicola Carey,Mumbai Indians,Australia,The Hundred,152.0,116.0,6.0,131.0,10.0,249.0,342.0,1.373
+ea544967,Nadine de Klerk,Royal Challengers Bengaluru,South Africa,The Hundred,165.0,132.0,6.0,125.0,9.0,141.0,216.0,1.532
+27e003ce,Meg Lanning,UP Warriorz,Australia,The Hundred,600.0,465.0,24.0,129.0,,,,
 72166006,Grace Harris,UP Warriorz,Australia,The Hundred,327.0,199.0,14.0,164.3,5.0,65.0,97.0,1.492
 0b69a844,Kim Garth,Gujarat Giants,Ireland,The Hundred,9.0,12.0,2.0,75.0,13.0,300.0,358.0,1.193
-f3a18a0c,Nat Sciver-Brunt,Mumbai Indians,England,The Hundred,756.0,512.0,16.0,147.7,6.0,137.0,172.0,1.255
 4e6ef14f,Phoebe Litchfield,UP Warriorz,Australia,The Hundred,766.0,501.0,23.0,152.9,,,,
+108c4c09,Shabnim Ismail,Mumbai Indians,South Africa,The Hundred,15.0,25.0,2.0,60.0,14.0,241.0,263.0,1.091
+e60f81c9,Laura Wolvaardt,Delhi Capitals,South Africa,The Hundred,651.0,522.0,20.0,124.7,,,,
 38b4583c,Lauren Bell,Royal Challengers Bengaluru,England,The Hundred,19.0,16.0,2.0,118.8,34.0,508.0,561.0,1.104
-7673c908,Amelia Kerr,Mumbai Indians,New Zealand,The Hundred,245.0,205.0,12.0,119.5,12.0,295.0,357.0,1.21
-5c30d455,Georgia Voll,Royal Challengers Bengaluru,Australia,The Hundred,361.0,282.0,16.0,128.0,2.0,90.0,138.0,1.533
+75820733,Chinelle Henry,Delhi Capitals,West Indies,The Hundred,178.0,128.0,6.0,139.1,1.0,65.0,100.0,1.538
 bc969efb,Ashleigh Gardner,Gujarat Giants,Australia,Women's T20Is,475.0,352.0,18.0,134.9,27.0,554.0,635.0,1.146
-be150fc8,Ellyse Perry,Royal Challengers Bengaluru,Australia,Women's T20Is,821.0,649.0,29.0,126.5,8.0,108.0,101.0,0.935
-c347ffe6,Lucy Hamilton,Delhi Capitals,Australia,Women's T20Is,,,,,3.0,126.0,119.0,0.944
-75820733,Chinelle Henry,Delhi Capitals,West Indies,Women's T20Is,335.0,264.0,12.0,126.9,17.0,396.0,432.0,1.091
-4d4605e6,Chloe Tryon,Royal Challengers Bengaluru,South Africa,Women's T20Is,355.0,306.0,24.0,116.0,20.0,665.0,751.0,1.129
-f13d3eba,Kathryn Bryce,UP Warriorz,Scotland,Women's T20Is,630.0,511.0,20.0,123.3,36.0,524.0,546.0,1.042
-52d1dbc8,Beth Mooney,Gujarat Giants,Australia,Women's T20Is,1352.0,1022.0,31.0,132.3,,,,
-cdb82f1c,Sophie Ecclestone,UP Warriorz,England,Women's T20Is,158.0,102.0,8.0,154.9,45.0,840.0,896.0,1.067
-ea544967,Nadine de Klerk,Royal Challengers Bengaluru,South Africa,Women's T20Is,443.0,388.0,20.0,114.2,30.0,708.0,960.0,1.356
-8ae7bb3e,Tara Norris,Mumbai Indians,United States of America,Women's T20Is,73.0,71.0,6.0,102.8,17.0,228.0,180.0,0.789
+7673c908,Amelia Kerr,Mumbai Indians,New Zealand,Women's T20Is,1185.0,958.0,35.0,123.7,49.0,853.0,992.0,1.163
 de69af96,Sophie Devine,Gujarat Giants,New Zealand,Women's T20Is,710.0,547.0,25.0,129.8,17.0,353.0,506.0,1.433
-63e3b6b3,Marizanne Kapp,Delhi Capitals,South Africa,Women's T20Is,551.0,399.0,22.0,138.1,24.0,558.0,501.0,0.898
-e60f81c9,Laura Wolvaardt,Delhi Capitals,South Africa,Women's T20Is,1687.0,1252.0,40.0,134.7,,,,
-108c4c09,Shabnim Ismail,Mumbai Indians,South Africa,Women's T20Is,5.0,6.0,1.0,83.3,8.0,132.0,153.0,1.159
-f0b4e47d,Georgia Wareham,Gujarat Giants,Australia,Women's T20Is,316.0,230.0,21.0,137.4,40.0,667.0,638.0,0.957
-d32cf49a,Hayley Matthews,Mumbai Indians,West Indies,Women's T20Is,1356.0,1111.0,33.0,122.1,39.0,807.0,911.0,1.129
-65d9b6b6,Annabel Sutherland,Delhi Capitals,Australia,Women's T20Is,189.0,137.0,14.0,138.0,41.0,671.0,703.0,1.048
 99e23670,Sophie Molineux,UP Warriorz,Australia,Women's T20Is,71.0,42.0,8.0,169.0,31.0,492.0,527.0,1.071
+4d4605e6,Chloe Tryon,Royal Challengers Bengaluru,South Africa,Women's T20Is,355.0,306.0,24.0,116.0,20.0,665.0,751.0,1.129
+c347ffe6,Lucy Hamilton,Delhi Capitals,Australia,Women's T20Is,,,,,3.0,126.0,119.0,0.944
+f0b4e47d,Georgia Wareham,Gujarat Giants,Australia,Women's T20Is,316.0,230.0,21.0,137.4,40.0,667.0,638.0,0.957
+cdb82f1c,Sophie Ecclestone,UP Warriorz,England,Women's T20Is,158.0,102.0,8.0,154.9,45.0,840.0,896.0,1.067
+be150fc8,Ellyse Perry,Royal Challengers Bengaluru,Australia,Women's T20Is,821.0,649.0,29.0,126.5,8.0,108.0,101.0,0.935
+8ae7bb3e,Tara Norris,Mumbai Indians,United States of America,Women's T20Is,73.0,71.0,6.0,102.8,17.0,228.0,180.0,0.789
+63e3b6b3,Marizanne Kapp,Delhi Capitals,South Africa,Women's T20Is,551.0,399.0,22.0,138.1,24.0,558.0,501.0,0.898
+f13d3eba,Kathryn Bryce,UP Warriorz,Scotland,Women's T20Is,862.0,689.0,25.0,125.1,44.0,672.0,691.0,1.028
+f3a18a0c,Nat Sciver-Brunt,Mumbai Indians,England,Women's T20Is,864.0,634.0,18.0,136.3,7.0,252.0,295.0,1.171
+d32cf49a,Hayley Matthews,Mumbai Indians,West Indies,Women's T20Is,1356.0,1111.0,33.0,122.1,39.0,807.0,911.0,1.129
+52d1dbc8,Beth Mooney,Gujarat Giants,Australia,Women's T20Is,1352.0,1022.0,31.0,132.3,,,,
+65d9b6b6,Annabel Sutherland,Delhi Capitals,Australia,Women's T20Is,189.0,137.0,14.0,138.0,41.0,671.0,703.0,1.048
+5c30d455,Georgia Voll,Royal Challengers Bengaluru,Australia,Women's T20Is,604.0,400.0,20.0,151.0,0.0,6.0,10.0,1.667
 dff806f4,Nicola Carey,Mumbai Indians,Australia,Women's T20Is,99.0,76.0,3.0,130.3,0.0,42.0,66.0,1.571
+ea544967,Nadine de Klerk,Royal Challengers Bengaluru,South Africa,Women's T20Is,443.0,388.0,20.0,114.2,30.0,708.0,960.0,1.356
 72166006,Grace Harris,UP Warriorz,Australia,Women's T20Is,210.0,155.0,9.0,135.5,0.0,12.0,18.0,1.5
 0b69a844,Kim Garth,Gujarat Giants,Ireland,Women's T20Is,18.0,24.0,1.0,75.0,17.0,407.0,481.0,1.182
-f3a18a0c,Nat Sciver-Brunt,Mumbai Indians,England,Women's T20Is,864.0,634.0,18.0,136.3,7.0,252.0,295.0,1.171
 4e6ef14f,Phoebe Litchfield,UP Warriorz,Australia,Women's T20Is,588.0,453.0,23.0,129.8,,,,
+108c4c09,Shabnim Ismail,Mumbai Indians,South Africa,Women's T20Is,5.0,6.0,1.0,83.3,8.0,132.0,153.0,1.159
+e60f81c9,Laura Wolvaardt,Delhi Capitals,South Africa,Women's T20Is,1687.0,1252.0,40.0,134.7,,,,
 38b4583c,Lauren Bell,Royal Challengers Bengaluru,England,Women's T20Is,4.0,12.0,2.0,33.3,49.0,752.0,923.0,1.227
-7673c908,Amelia Kerr,Mumbai Indians,New Zealand,Women's T20Is,1185.0,958.0,35.0,123.7,49.0,853.0,992.0,1.163
-5c30d455,Georgia Voll,Royal Challengers Bengaluru,Australia,Women's T20Is,604.0,400.0,20.0,151.0,0.0,6.0,10.0,1.667
+75820733,Chinelle Henry,Delhi Capitals,West Indies,Women's T20Is,335.0,264.0,12.0,126.9,17.0,396.0,432.0,1.091

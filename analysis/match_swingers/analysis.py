@@ -36,6 +36,7 @@ sys.path.insert(0, str(ROOT))
 from packs.data import deliveries, matches, player_names  # noqa: E402
 
 OUT = Path(__file__).parent / "outputs"
+if __import__("os").environ.get("SW_OUT"): OUT = Path(__import__("os").environ["SW_OUT"]); OUT.mkdir(parents=True, exist_ok=True)
 OUT.mkdir(exist_ok=True)
 MIN_N = 25            # past matches per look-up
 WINDOW_YEARS = 5
@@ -112,21 +113,34 @@ def _shift(a, k, axis):
     return out
 
 
-def _bands(wide=1):
+# SHRINKAGE (Aryan, 8 Dec 2026): a state seen in few past matches is pulled toward a simpler, broader reading of the same
+# state (same wickets and balls left, runs within ~15 either side), and that broader reading toward the competition's
+# average result for the innings. figure = (n x exact + K x broad) / (n + K): with K past matches' worth of pull, a state
+# behind 300 past matches barely moves; one behind 10 moves most of the way. WIN_SHRINK=0 switches it off (audit).
+SHRINK = __import__("os").environ.get("WIN_SHRINK", "1") != "0"
+K_BROAD = 30      # pull of the broad reading, in past matches
+K_BASE = 10       # pull of the average result on the broad reading
+BROAD_RUNS = 15   # runs spread of the broad reading (chases: narrower near the end)
+
+
+def _bands(wide=1, broad=False):
     """Spread per innings and balls-left value b, as arrays [innings 1, innings 2] x 121.
     Chase (2nd innings): the runs window narrows at the end, where one run decides the match: RUN_BAND (5) until 15
     balls left, 2 runs at 6 balls, 1 in the last 3; balls-left span up to 3 either side, exact in the last 3 balls.
     Batting first: one run late on changes little, so RUN_BAND and BALL_SPAN throughout.
     wide multiplies the balls-left span only (never the runs window)."""
     b = np.arange(121)
+    if broad:
+        return (np.vstack([np.full(121, float(BROAD_RUNS)), np.clip(np.round(b / 2), 1, BROAD_RUNS)]),
+                np.vstack([np.full(121, 6), np.minimum(6, b // 4)]))
     band = np.vstack([np.full(121, float(RUN_BAND)), np.clip(b / 3, 1, RUN_BAND)])
     span = np.vstack([np.full(121, BALL_SPAN), np.minimum(BALL_SPAN, b // 4)]) * wide
     return band, span
 
 
-def _smooth(a, power=1, wide=1, any_wkts=False):
+def _smooth(a, power=1, wide=1, any_wkts=False, broad=False):
     """Spread each count to nearby states (closer = counts more); power=2 squares the weights (effective sample size)."""
-    band, span = _bands(wide)
+    band, span = _bands(wide, broad)
     # runs axis: a different bell curve for each innings and balls-left value
     out = np.zeros_like(a)
     for i in range(a.shape[0]):
@@ -202,6 +216,12 @@ def lookup(hist, q, window_years, min_n):
         S6, SW6 = _smooth(N, 1, 3, True), _smooth(W, 1, 3, True)
         use = (how == 0) & (S6 > 0)
         P, n, how = np.where(use, SW6 / np.where(S6 > 0, S6, 1), P), np.where(use, 0.5, n), np.where(use, 6, how)
+        if SHRINK:
+            base = np.array([W[i].sum() / max(N[i].sum(), 1) for i in (0, 1)])[:, None, None, None]
+            Sb, SWb = _smooth(N, 1, 1, broad=True), _smooth(W, 1, 1, broad=True)
+            Pb = (SWb + K_BASE * base) / (Sb + K_BASE)
+            nn = np.where(np.isnan(P), 0.0, n)
+            P = (nn * np.nan_to_num(P) + K_BROAD * Pb) / (nn + K_BROAD)
         P, n, how = np.where(dead, 0.0, P), np.where(dead, float(min_n), n), np.where(dead, 4, how)
         # monotone in runs for every row the queries use
         ii, bb, ww, rr = g.inn.to_numpy(int) - 1, g.b.to_numpy(int), g.w.to_numpy(int), np.clip(g.r.to_numpy(int), 0, RMAX)
@@ -322,6 +342,7 @@ for comp, cfg in COMPS.items():
     cal = good.groupby("bin").agg(predicted=("p0", "mean"), actual=("actual", "mean"), balls=("p0", "size"),
                                   matches=("match_id", "nunique")).reset_index()
     cal["comp"] = cfg["label"]
+    good[["match_id", "date", "innings", "b0", "w0", "s0", "n_before", "p0", "pA", "actual"]].assign(comp=comp).to_parquet(OUT / f"eval_{comp}.parquet")
     all_cal.append(cal)
     brier = float(((good.p0 - good.actual) ** 2).mean())
     base = float(((0.5 - good.actual) ** 2).mean())

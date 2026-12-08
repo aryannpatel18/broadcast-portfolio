@@ -128,9 +128,9 @@
    "bowlingTeam": "Delhi Capitals",
    "situation": "UP Warriorz 39/3 with 78 balls left",
    "before": 31,
-   "after": 20,
-   "later": 17,
-   "swing": -11.2,
+   "after": 21,
+   "later": 18,
+   "swing": -10.5,
    "nextBalls": 12,
    "phase": "middle",
    "laterLabel": "12 legal balls later"

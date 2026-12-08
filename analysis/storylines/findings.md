@@ -10,11 +10,11 @@ Surprise and relevance are my editorial calls (reason given); evidence follows t
 | 2 | WPL v IPL: the gap is 2.24 an over in the powerplay, 0.58 at the death | 3 | 3 | 2 | **8** | not checked |
 | 3 | Tilak Varma is 60 away from 2,000 T20I runs **(new)** | 1 | 3 | 3 | **7** | clear |
 | 4 | The Power Surge: 7.8 to 11.2 runs an over, and wickets more than double | 2 | 3 | 2 | **7** | not checked |
-| 5 | Washington Sundar: 55th for wickets, 11th for winning matches | 3 | 2 | 2 | **7** | may be incomplete |
+| 5 | Washington Sundar: 55th for wickets, 14th for winning matches | 3 | 2 | 2 | **7** | may be incomplete |
 | 6 | Siraj v Kusal Mendis: 4 dismissals, 23 runs **(new)** | 2 | 3 | 1 | **6** | unchecked, to verify |
 | 7 | IPL spinners get the easier death overs: required rate 10.0 v 13.5 | 2 | 1 | 2 | **5** | not checked |
-| 8 | Over 16, 51 needed off 30: the data's call was Jasprit Bumrah, not AM Ghazanfar | 2 | 1 | 2 | **5** | labelled model |
-| 9 | The turning point of 2026: 24 off Kuldeep Yadav's over | 2 | 1 | 2 | **5** | labelled model |
+| 8 | Over 16, 51 needed off 30: the data's call was Jasprit Bumrah, not Allah Mohammad Ghazanfar | 2 | 1 | 2 | **5** | labelled model |
+| 9 | The turning point of 2026: 29 off Rm Bishnoi's over | 2 | 1 | 2 | **5** | labelled model |
 
 ## 1. Delhi Capitals: 4 finals, no title
 
@@ -60,16 +60,16 @@ Surprise and relevance are my editorial calls (reason given); evidence follows t
 - **Source page:** `/competitions/bbl` · **Graphic:** PowerSurgeCard (Export PNG)
 - **Scores:** surprise 2 (the wicket cost is the less-known half), relevance 3 (BBL|16 (Dec-Jan)), evidence 2
 
-## 5. Washington Sundar: 55th for wickets, 11th for winning matches
+## 5. Washington Sundar: 55th for wickets, 14th for winning matches
 
-**On air (under 30 s):** "Washington Sundar doesn't top the wickets charts: he's 55th of 90 bowlers in Men's T20Is since 2023. But measure what his overs did to India's chances of winning and he jumps to 11th. He bowls the overs that hold a game."
+**On air (under 30 s):** "Washington Sundar doesn't top the wickets charts: he's 55th of 90 bowlers in Men's T20Is since 2023. But measure what his overs did to India's chances of winning and he jumps to 14th. He bowls the overs that hold a game."
 
-- **Key numbers:** swing +1.00 wins ± 0.79 (role-adjusted, clearly positive); 25 wickets; 21 matches; rank 11 v 55 of 90
+- **Key numbers:** swing +0.91 wins ± 0.71 (role-adjusted, clearly positive); 25 wickets; 21 matches; rank 14 v 55 of 90
 - **Sample:** 21 matches, 90 bowlers ranked, full members Men's T20Is 2023-26
 - **Coverage:** `may be incomplete`: T20Is: Cricsheet withholds Afghanistan matches
 - **Why it matters (producer):** India's home T20Is v Sri Lanka start 22 Dec: a reason to watch his overs, not his wickets column.
 - **Source page:** `/analysis/swingers` · **Graphic:** SwingerCard (Match Swingers) (Export PNG)
-- **Scores:** surprise 3 (44-place gap between wickets rank and swing rank), relevance 2 (India T20Is v Sri Lanka (Dec)), evidence 2
+- **Scores:** surprise 3 (41-place gap between wickets rank and swing rank), relevance 2 (India T20Is v Sri Lanka (Dec)), evidence 2
 
 ## 6. Siraj v Kusal Mendis: 4 dismissals, 23 runs (new)
 
@@ -94,27 +94,27 @@ Surprise and relevance are my editorial calls (reason given); evidence follows t
 - **Scores:** surprise 2 (selection effect most viewers won't know), relevance 1 (IPL is not in the next three months; method story), evidence 2
 - **Caveat:** Men's T20Is (full members): spinners 12.0 v pace 12.0: no difference.
 
-## 8. Over 16, 51 needed off 30: the data's call was Jasprit Bumrah, not AM Ghazanfar
+## 8. Over 16, 51 needed off 30: the data's call was Jasprit Bumrah, not Allah Mohammad Ghazanfar
 
-**On air (under 30 s):** "Mumbai Indians v Sunrisers Hyderabad, 51 needed off 30 balls. AM Ghazanfar got the over; it went for 19. On his death record the data would have gone to Jasprit Bumrah: about 14 points of win chance better, on expected values."
+**On air (under 30 s):** "Mumbai Indians v Sunrisers Hyderabad, 51 needed off 30 balls. Allah Mohammad Ghazanfar got the over; it went for 19. On his death record the data would have gone to Jasprit Bumrah: about 13 points of win chance better, on expected values."
 
-- **Key numbers:** expected -16.2 pts (AM Ghazanfar) v -2.2 (Jasprit Bumrah); gap 14.0 ± 5.0
-- **Sample:** Jasprit Bumrah: death 8.4 runs and 0.50 wickets an over (456 balls); AM Ghazanfar: 9.8 and 0.44 (67 balls, outside the usual role for this over). These batters in this situation (required 10.2 an over, 7 wickets in hand): x1.34 runs v Jasprit Bumrah, x1.70 v AM Ghazanfar.
+- **Key numbers:** expected -15.5 pts (Allah Mohammad Ghazanfar) v -2.1 (Jasprit Bumrah); gap 13.4 ± 4.9
+- **Sample:** Jasprit Bumrah: death 8.4 runs and 0.50 wickets an over (456 balls); Allah Mohammad Ghazanfar: 9.8 and 0.44 (67 balls, outside the usual role for this over). These batters in this situation (required 10.2 an over, 7 wickets in hand): x1.34 runs v Jasprit Bumrah, x1.70 v Allah Mohammad Ghazanfar.
 - **Coverage:** `labelled model`: expected values only; says nothing about what Bumrah would actually have done
 - **Why it matters (producer):** A clean example of a broadcast 'what if' that stays honest: expected values, a margin, a stated reason.
 - **Source page:** `/analysis/captains-call` · **Graphic:** CaptainsCall (Export PNG)
 - **Scores:** surprise 2 (captain picked a bowler outside his usual role), relevance 1 (IPL 2026, not upcoming), evidence 2
 
-## 9. The turning point of 2026: 24 off Kuldeep Yadav's over
+## 9. The turning point of 2026: 29 off Rm Bishnoi's over
 
-**On air (under 30 s):** "India v West Indies, Men's T20I: West Indies 199/4, needing 51 off 24 balls. Then over 17: 24 runs off Kuldeep Yadav (1 four, 3 sixes; Shai Hope top scorer). Win chance before: 33%. After it: 76%, and 100% 9 balls later. The biggest swing of the year in our data."
+**On air (under 30 s):** "India v England, Men's T20I: England 142/5, needing 49 off 24 balls. Then over 17: 29 runs off Rm Bishnoi (1 four, 3 sixes; Jacob Bethell top scorer). Win chance before: 26%. After it: 86%, and 100% 12 balls later. The biggest swing of the year in our data."
 
-- **Key numbers:** win chance 33% -> 76% (+43.9 pts; 100% 9 legal balls later)
-- **Sample:** biggest of 11 2026 matches scored (IPL, full-member T20Is; WPL indicative, left out)
+- **Key numbers:** win chance 26% -> 86% (+60.6 pts; 100% 12 legal balls later)
+- **Sample:** biggest of 12 2026 matches scored (IPL, full-member T20Is; WPL indicative, left out)
 - **Coverage:** `labelled model`: win chance = look-up of past matches; the moment itself from the scorecard
 - **Why it matters (producer):** End-of-year package piece; re-usable as a 'remember this' cold open.
 - **Source page:** `/analysis/turning-points` · **Graphic:** TurningPoint (Export PNG)
-- **Scores:** surprise 2 (big over, 33% to 76%), relevance 1 (2026 review, no upcoming fixture), evidence 2
+- **Scores:** surprise 2 (big over, 26% to 86%), relevance 1 (2026 review, no upcoming fixture), evidence 2
 
 ## Notes and open questions
 

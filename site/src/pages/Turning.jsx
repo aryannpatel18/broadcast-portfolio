@@ -184,6 +184,11 @@ export default function Turning() {
         <h3 className="display text-sm">How it works</h3>
         <p className="mt-2">Before and after every ball we look up how often sides in the same spot (score or runs needed, balls and wickets
           left) went on to win, using only matches played before that month: the same look-up as Match Swingers. The BBL and WBBL each use their own league's past matches (8 seasons).</p>
+        <p className="mt-2">Some spots are rare, such as a fast start early in the first innings, and a figure built on a handful of past
+          matches can look far too sure. So each figure is pulled toward a broader reading of the same spot (same wickets and balls left, the
+          score within about 15 runs either side), and that broader reading toward the competition's average result. The fewer past matches
+          behind a spot, the bigger the pull: a spot seen hundreds of times barely moves; one seen a few times moves most of the way.
+          We check the result by grouping every figure into 10-point bins and comparing it with how often those sides actually won.</p>
         <p className="mt-2">{data.method}</p>
         <p className="mt-2">The finish is the biggest ball of the chase's last 2 overs, boxed only when the match was still open (10-90%) going into them. A match with no qualifying moment says when it was decided: the first ball after which the win chance never came back inside 10-90%.</p>
       </section>

@@ -1,39 +1,39 @@
 # Turning points v3: findings
 
-- Matches scored: 3912 (1257 major); with a turning point: 3238; decided early: 674.
-- Matches with a 'finish' box: 771.
-- Turning point by kind: tight over 1498, big over 1029, boundary cluster 457, wicket 254.
-- By innings: 1 1634, 2 1604; by phase: middle 1384, powerplay 1281, death 540, power surge 33.
+- Matches scored: 3912 (1257 major); with a turning point: 3201; decided early: 711.
+- Matches with a 'finish' box: 823.
+- Turning point by kind: tight over 1485, big over 998, boundary cluster 437, wicket 281.
+- By innings: 1 1564, 2 1637; by phase: middle 1389, powerplay 1246, death 535, power surge 31.
 
 ## Top 10 of 2026, major cricket (IPL, WPL indicative, full-member T20Is)
 
 | # | Date | Comp | Match | Moment | Moment swing | 12 balls later |
 |---|---|---|---|---|---|---|
-| 1 | 2026-06-20 | t20i_w_full | Bangladesh v Pakistan | inns 2, middle, ball 14.1: tight over: Rabeya Khan's over 15, 0 runs | Pakistan 67% -> 19% (-47.8) | 0% after 12 legal |
-| 2 | 2026-11-02 | wbbl | Perth Scorchers v Melbourne Stars | inns 2, death, ball 17.1: tight over: A King's over 18, 0 runs | Melbourne Stars 61% -> 15% (-45.9) | 0% after 1 legal |
-| 3 | 2026-09-06 | t20i_w_full | Bangladesh v Sri Lanka | inns 2, death, ball 17.1: big over: Ritu Moni's over 18, 16 runs | Sri Lanka 27% -> 71% (+44.4) | 100% after 8 legal |
-| 4 | 2026-10-09 | t20i_m_full | India v West Indies | inns 2, death, ball 16.1: big over: Kuldeep Yadav's over 17, 24 runs | West Indies 33% -> 76% (+43.9) | 100% after 9 legal |
-| 5 | 2026-01-09 | wpl | Mumbai Indians v Royal Challengers Bengaluru | inns 2, middle, ball 7.1: tight over: AC Kerr's over 8, 2 runs | Royal Challengers Bengaluru 67% -> 26% (-40.5) | 34% after 12 legal |
-| 6 | 2026-04-25 | ipl | Delhi Capitals v Punjab Kings | inns 2, death, ball 15.1: big over: Kuldeep Yadav's over 16, 23 runs | Punjab Kings 29% -> 69% (+40.3) | 93% after 12 legal |
-| 7 | 2026-11-12 | wbbl | Melbourne Stars v Brisbane Heat | inns 2, middle, ball 13.1: big over: KJ Garth's over 14, 19 runs | Brisbane Heat 41% -> 79% (+38.0) | 82% after 12 legal |
-| 8 | 2026-09-15 | t20i_m_full | England v Sri Lanka | inns 1, powerplay, ball 4.1: big over: DN Wellalage's over 5, 30 runs | England 58% -> 93% (+35.0) | 99% after 12 legal |
-| 9 | 2026-05-31 | t20i_w_full | Pakistan v Ireland | inns 2, death, ball 16.1: big over: Sadia Iqbal's over 17, 18 runs | Ireland 47% -> 82% (+35.0) | 100% after 12 legal |
-| 10 | 2026-10-22 | t20i_m_full | New Zealand v India | inns 2, death, ball 16.1: big over: MJ Santner's over 17, 19 runs | India 31% -> 65% (+34.9) | 73% after 12 legal |
+| 1 | 2026-07-04 | t20i_m_full | India v England | inns 2, death, ball 16.1: big over: Ravi Bishnoi's over 17, 29 runs | England 26% -> 86% (+60.6) | 100% after 12 legal |
+| 2 | 2026-06-20 | t20i_w_full | Bangladesh v Pakistan | inns 2, middle, ball 14.1: tight over: Rabeya Khan's over 15, 0 runs | Pakistan 65% -> 21% (-44.6) | 3% after 12 legal |
+| 3 | 2026-09-06 | t20i_w_full | Bangladesh v Sri Lanka | inns 2, death, ball 17.1: big over: Ritu Moni's over 18, 16 runs | Sri Lanka 28% -> 70% (+42.7) | 100% after 8 legal |
+| 4 | 2026-10-09 | t20i_m_full | India v West Indies | inns 2, death, ball 16.1: big over: Kuldeep Yadav's over 17, 24 runs | West Indies 34% -> 76% (+42.5) | 100% after 9 legal |
+| 5 | 2026-11-02 | wbbl | Perth Scorchers v Melbourne Stars | inns 2, death, ball 17.1: tight over: A King's over 18, 0 runs | Melbourne Stars 59% -> 19% (-40.7) | 0% after 1 legal |
+| 6 | 2026-01-09 | wpl | Mumbai Indians v Royal Challengers Bengaluru | inns 2, middle, ball 7.1: tight over: AC Kerr's over 8, 2 runs | Royal Challengers Bengaluru 65% -> 27% (-38.5) | 33% after 12 legal |
+| 7 | 2026-04-25 | ipl | Delhi Capitals v Punjab Kings | inns 2, death, ball 15.1: big over: Kuldeep Yadav's over 16, 23 runs | Punjab Kings 31% -> 69% (+37.8) | 92% after 12 legal |
+| 8 | 2026-11-12 | wbbl | Melbourne Stars v Brisbane Heat | inns 2, middle, ball 13.1: big over: KJ Garth's over 14, 19 runs | Brisbane Heat 42% -> 78% (+36.6) | 82% after 12 legal |
+| 9 | 2026-10-22 | t20i_m_full | New Zealand v India | inns 2, death, ball 16.1: big over: MJ Santner's over 17, 19 runs | India 31% -> 65% (+34.0) | 71% after 12 legal |
+| 10 | 2026-11-01 | wbbl | Brisbane Heat v Sydney Thunder | inns 2, middle, ball 13.1: big over: SU Ginger's over 14, 20 runs | Sydney Thunder 51% -> 84% (+33.4) | 99% after 12 legal |
 
 ## BBL look-up calibration (every ball since 2023; predicted v actual win rate)
 
 | Predicted | Actual | Balls | Matches |
 |---|---|---|---|
-| 4% | 8% | 2898 | 79 |
-| 15% | 19% | 1950 | 106 |
-| 25% | 23% | 2537 | 113 |
-| 35% | 33% | 3650 | 129 |
-| 46% | 40% | 6443 | 149 |
-| 55% | 49% | 5407 | 136 |
-| 65% | 60% | 3483 | 129 |
-| 75% | 71% | 2736 | 125 |
-| 85% | 84% | 2550 | 111 |
-| 97% | 92% | 3673 | 107 |
+| 5% | 4% | 1987 | 66 |
+| 15% | 18% | 2574 | 101 |
+| 25% | 23% | 2689 | 113 |
+| 35% | 33% | 3736 | 130 |
+| 46% | 40% | 6521 | 149 |
+| 55% | 49% | 5536 | 136 |
+| 65% | 61% | 3554 | 128 |
+| 75% | 72% | 3148 | 126 |
+| 85% | 87% | 2718 | 111 |
+| 95% | 96% | 2864 | 85 |
 
 Largest gap: 6.1 pts.
 
@@ -41,59 +41,59 @@ Largest gap: 6.1 pts.
 
 | # | Date | Comp | Match | Moment | Moment swing | 12 balls later |
 |---|---|---|---|---|---|---|
-| 1 | 2023-02-04 | bbl | Brisbane Heat v Perth Scorchers | inns 2, death, ball 17.1: big over: JJ Bazley's over 18, 18 runs | Perth Scorchers 28% -> 68% (+40.0) | 99% after 8 legal |
-| 2 | 2024-12-26 | bbl | Melbourne Stars v Sydney Sixers | inns 2, power surge, ball 14.1: big over: GJ Maxwell's over 15, 25 runs | Sydney Sixers 52% -> 91% (+38.9) | 98% after 12 legal |
-| 3 | 2025-01-05 | bbl | Adelaide Strikers v Hobart Hurricanes | inns 2, power surge, ball 14.1: big over: J Overton's over 15, 26 runs | Hobart Hurricanes 53% -> 89% (+36.2) | 96% after 12 legal |
-| 4 | 2026-01-01 | bbl | Melbourne Renegades v Sydney Sixers | inns 2, power surge, ball 12.1: big over: AJ Tye's over 13, 20 runs | Sydney Sixers 35% -> 69% (+33.1) | 65% after 12 legal |
-| 5 | 2025-12-27 | bbl | Brisbane Heat v Adelaide Strikers | inns 2, power surge, ball 14.1: big over: JD Wildermuth's over 15, 24 runs | Adelaide Strikers 51% -> 81% (+30.4) | 77% after 12 legal |
+| 1 | 2023-02-04 | bbl | Brisbane Heat v Perth Scorchers | inns 2, death, ball 17.1: big over: JJ Bazley's over 18, 18 runs | Perth Scorchers 28% -> 67% (+39.1) | 90% after 8 legal |
+| 2 | 2024-12-26 | bbl | Melbourne Stars v Sydney Sixers | inns 2, power surge, ball 14.1: big over: GJ Maxwell's over 15, 25 runs | Sydney Sixers 53% -> 90% (+37.2) | 98% after 12 legal |
+| 3 | 2025-01-05 | bbl | Adelaide Strikers v Hobart Hurricanes | inns 2, power surge, ball 14.1: big over: J Overton's over 15, 26 runs | Hobart Hurricanes 52% -> 88% (+35.4) | 96% after 12 legal |
+| 4 | 2026-01-01 | bbl | Melbourne Renegades v Sydney Sixers | inns 2, power surge, ball 12.1: big over: AJ Tye's over 13, 20 runs | Sydney Sixers 36% -> 68% (+32.0) | 64% after 12 legal |
+| 5 | 2023-01-28 | bbl | Sydney Sixers v Perth Scorchers | inns 2, powerplay, ball 3.1: tight over: SA Abbott's over 4, 0 runs | Perth Scorchers 66% -> 36% (-29.6) | 39% after 12 legal |
 
 ## WBBL look-up calibration (every ball since 2023; predicted v actual win rate)
 
 | Predicted | Actual | Balls | Matches |
 |---|---|---|---|
-| 3% | 6% | 4550 | 92 |
-| 15% | 17% | 2134 | 107 |
-| 26% | 24% | 3408 | 129 |
-| 35% | 38% | 3616 | 137 |
-| 46% | 47% | 5723 | 159 |
-| 55% | 55% | 5617 | 154 |
-| 65% | 70% | 5189 | 150 |
-| 74% | 78% | 3558 | 140 |
-| 84% | 81% | 1866 | 112 |
-| 97% | 93% | 2486 | 98 |
+| 6% | 6% | 3782 | 85 |
+| 15% | 14% | 2675 | 109 |
+| 26% | 23% | 3469 | 132 |
+| 35% | 36% | 3765 | 140 |
+| 46% | 47% | 5820 | 159 |
+| 55% | 55% | 5751 | 155 |
+| 65% | 71% | 5359 | 152 |
+| 75% | 79% | 3662 | 137 |
+| 85% | 81% | 2027 | 109 |
+| 96% | 97% | 1837 | 71 |
 
-Largest gap: 5.6 pts.
+Largest gap: 6.2 pts.
 
 ## WBBL top 5 (all scored seasons)
 
 | # | Date | Comp | Match | Moment | Moment swing | 12 balls later |
 |---|---|---|---|---|---|---|
-| 1 | 2025-11-22 | wbbl | Perth Scorchers v Adelaide Strikers | inns 2, middle, ball 15.1: tight over: AL Edgar's over 16, 1 runs | Adelaide Strikers 65% -> 18% (-47.8) | 10% after 12 legal |
-| 2 | 2026-11-02 | wbbl | Perth Scorchers v Melbourne Stars | inns 2, death, ball 17.1: tight over: A King's over 18, 0 runs | Melbourne Stars 61% -> 15% (-45.9) | 0% after 1 legal |
-| 3 | 2025-11-22 | wbbl | Sydney Sixers v Hobart Hurricanes | inns 2, death, ball 17.1: tight over: A Gardner's over 18, 2 runs | Hobart Hurricanes 63% -> 22% (-40.6) | 0% after 4 legal |
-| 4 | 2024-10-27 | wbbl | Melbourne Renegades v Sydney Sixers | inns 2, death, ball 17.1: big over: LCN Smith's over 18, 18 runs | Sydney Sixers 28% -> 67% (+38.9) | 100% after 6 legal |
-| 5 | 2026-11-12 | wbbl | Melbourne Stars v Brisbane Heat | inns 2, middle, ball 13.1: big over: KJ Garth's over 14, 19 runs | Brisbane Heat 41% -> 79% (+38.0) | 82% after 12 legal |
+| 1 | 2025-11-22 | wbbl | Perth Scorchers v Adelaide Strikers | inns 2, middle, ball 15.1: tight over: AL Edgar's over 16, 1 runs | Adelaide Strikers 65% -> 18% (-47.1) | 11% after 12 legal |
+| 2 | 2026-11-02 | wbbl | Perth Scorchers v Melbourne Stars | inns 2, death, ball 17.1: tight over: A King's over 18, 0 runs | Melbourne Stars 59% -> 19% (-40.7) | 0% after 1 legal |
+| 3 | 2025-11-22 | wbbl | Sydney Sixers v Hobart Hurricanes | inns 2, death, ball 17.1: tight over: A Gardner's over 18, 2 runs | Hobart Hurricanes 62% -> 24% (-37.9) | 0% after 4 legal |
+| 4 | 2024-10-27 | wbbl | Melbourne Renegades v Sydney Sixers | inns 2, death, ball 17.1: big over: LCN Smith's over 18, 18 runs | Sydney Sixers 28% -> 66% (+37.5) | 100% after 6 legal |
+| 5 | 2026-11-12 | wbbl | Melbourne Stars v Brisbane Heat | inns 2, middle, ball 13.1: big over: KJ Garth's over 14, 19 runs | Brisbane Heat 42% -> 78% (+36.6) | 82% after 12 legal |
 
 ## Biggest powerplay turning point of 2026 (major)
 
 | # | Date | Comp | Match | Moment | Moment swing | 12 balls later |
 |---|---|---|---|---|---|---|
-| 1 | 2026-09-15 | t20i_m_full | England v Sri Lanka | inns 1, powerplay, ball 4.1: big over: DN Wellalage's over 5, 30 runs | England 58% -> 93% (+35.0) | 99% after 12 legal |
+| 1 | 2026-04-28 | t20i_w_full | Sri Lanka v Bangladesh | inns 2, powerplay, ball 4.1: tight over: M Madara's over 5, 0 runs | Bangladesh 50% -> 23% (-27.1) | 11% after 12 legal |
 
 ## Biggest power surge turning point of 2026 (major)
 
 | # | Date | Comp | Match | Moment | Moment swing | 12 balls later |
 |---|---|---|---|---|---|---|
-| 1 | 2026-01-01 | bbl | Melbourne Renegades v Sydney Sixers | inns 2, power surge, ball 12.1: big over: AJ Tye's over 13, 20 runs | Sydney Sixers 35% -> 69% (+33.1) | 65% after 12 legal |
+| 1 | 2026-01-01 | bbl | Melbourne Renegades v Sydney Sixers | inns 2, power surge, ball 12.1: big over: AJ Tye's over 13, 20 runs | Sydney Sixers 36% -> 68% (+32.0) | 64% after 12 legal |
 
 ## Biggest middle turning point of 2026 (major)
 
 | # | Date | Comp | Match | Moment | Moment swing | 12 balls later |
 |---|---|---|---|---|---|---|
-| 1 | 2026-06-20 | t20i_w_full | Bangladesh v Pakistan | inns 2, middle, ball 14.1: tight over: Rabeya Khan's over 15, 0 runs | Pakistan 67% -> 19% (-47.8) | 0% after 12 legal |
+| 1 | 2026-06-20 | t20i_w_full | Bangladesh v Pakistan | inns 2, middle, ball 14.1: tight over: Rabeya Khan's over 15, 0 runs | Pakistan 65% -> 21% (-44.6) | 3% after 12 legal |
 
 ## Biggest death turning point of 2026 (major)
 
 | # | Date | Comp | Match | Moment | Moment swing | 12 balls later |
 |---|---|---|---|---|---|---|
-| 1 | 2026-11-02 | wbbl | Perth Scorchers v Melbourne Stars | inns 2, death, ball 17.1: tight over: A King's over 18, 0 runs | Melbourne Stars 61% -> 15% (-45.9) | 0% after 1 legal |
+| 1 | 2026-07-04 | t20i_m_full | India v England | inns 2, death, ball 16.1: big over: Ravi Bishnoi's over 17, 29 runs | England 26% -> 86% (+60.6) | 100% after 12 legal |

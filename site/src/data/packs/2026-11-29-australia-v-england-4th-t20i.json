@@ -134,9 +134,9 @@
    "bowlingTeam": "Australia",
    "situation": "England 42/0, needing 143 off 96 balls",
    "before": 58,
-   "after": 84,
-   "later": 92,
-   "swing": 26.3,
+   "after": 83,
+   "later": 91,
+   "swing": 25.5,
    "nextBalls": 12,
    "phase": "powerplay",
    "laterLabel": "12 legal balls later"

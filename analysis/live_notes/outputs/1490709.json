@@ -1,0 +1,2332 @@
+{
+ "meta": {
+  "match": 1490709,
+  "teams": [
+   "England",
+   "Australia"
+  ],
+  "venue": "Lord's",
+  "date": "2026-07-05",
+  "event": "ICC Women's T20 World Cup",
+  "match_no": null,
+  "comp": "t20i_w",
+  "result": "Australia won by 7 wickets",
+  "data_through": "2026-12-07",
+  "history_matches_used": 2080,
+  "history_through": "2026-07-02",
+  "par_method": "Headline par: average score at the end of each over in full-member women's T20Is since 2019 (445 matches). Second line: the same at this ground (5 matches).",
+  "chase_method": "Past full-member women's T20Is chases since 2019 (418 with no D/L or reduced overs) at the same over, needing within +-8 runs (+-16 if fewer than 25 match) with wickets lost within +-1. A count of what happened before, not a prediction."
+ },
+ "overs": [
+  {
+   "innings": 1,
+   "over": 1,
+   "team": "England",
+   "score": "7/0",
+   "runs": 7,
+   "wkts": 0,
+   "run_rate": 7.0,
+   "par": {
+    "full_members": {
+     "avg": 5.1,
+     "n": 445,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 5.2,
+     "n": 5
+    }
+   },
+   "note": {
+    "text": "England 7/0 after 1: 2 above par (5.1).",
+    "sample": "par: 445 full-member women's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "0",
+    "4",
+    "1",
+    "0",
+    "1",
+    "1"
+   ],
+   "n_del": 6,
+   "bowler": "KJ Garth",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "England 7/0 after 1: 2 above par (5.1).",
+     "sample": "par: 445 full-member women's T20Is innings since 2019"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 2,
+   "team": "England",
+   "score": "11/1",
+   "runs": 11,
+   "wkts": 1,
+   "run_rate": 5.5,
+   "par": {
+    "full_members": {
+     "avg": 11.5,
+     "n": 445,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 12.2,
+     "n": 5
+    }
+   },
+   "note": {
+    "text": "England 11/1 after 2: 0 below par (11.5).",
+    "sample": "par: 445 full-member women's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "0",
+    "W",
+    "4",
+    "0",
+    "0",
+    "0"
+   ],
+   "n_del": 12,
+   "bowler": "LK Hamilton",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: KJ Garth v DN Wyatt. 2 outs in 29 balls, 53 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: KJ Garth v NR Sciver-Brunt. 3 outs in 49 balls, 70 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 3,
+   "team": "England",
+   "score": "14/1",
+   "runs": 14,
+   "wkts": 1,
+   "run_rate": 4.67,
+   "par": {
+    "full_members": {
+     "avg": 18.3,
+     "n": 443,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 18.4,
+     "n": 5
+    }
+   },
+   "note": {
+    "text": "England 14/1 after 3: 4 below par (18.3).",
+    "sample": "par: 443 full-member women's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "1",
+    "0",
+    "0",
+    "2",
+    "0",
+    "0"
+   ],
+   "n_del": 18,
+   "bowler": "KJ Garth",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "England 14/1 after 3: 4 below par (18.3).",
+     "sample": "par: 443 full-member women's T20Is innings since 2019"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 4,
+   "team": "England",
+   "score": "20/1",
+   "runs": 20,
+   "wkts": 1,
+   "run_rate": 5.0,
+   "par": {
+    "full_members": {
+     "avg": 25.1,
+     "n": 442,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 27.0,
+     "n": 5
+    }
+   },
+   "note": {
+    "text": "England 20/1 after 4: 5 below par (25.1).",
+    "sample": "par: 442 full-member women's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "4",
+    "1",
+    "0",
+    "1",
+    "0",
+    "0"
+   ],
+   "n_del": 24,
+   "bowler": "S Molineux",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: A Sutherland v NR Sciver-Brunt. 3 outs in 60 balls, 52 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: A Sutherland v DN Wyatt. 1 out in 40 balls, 67 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 5,
+   "team": "England",
+   "score": "33/2",
+   "runs": 33,
+   "wkts": 2,
+   "run_rate": 6.6,
+   "par": {
+    "full_members": {
+     "avg": 31.9,
+     "n": 442,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 31.8,
+     "n": 5
+    }
+   },
+   "note": {
+    "text": "England 33/2 after 5: 1 above par (31.9).",
+    "sample": "par: 442 full-member women's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "4",
+    "1",
+    "nb+1",
+    "4",
+    "1lb",
+    "W",
+    "1"
+   ],
+   "n_del": 31,
+   "bowler": "A Sutherland",
+   "cards": [
+    {
+     "type": "projected",
+     "text": "Projected score: 132 at 6.6 an over (current rate), 147 at 7.6, 162 at 8.6.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 6,
+   "team": "England",
+   "score": "39/2",
+   "runs": 39,
+   "wkts": 2,
+   "run_rate": 6.5,
+   "par": {
+    "full_members": {
+     "avg": 39.1,
+     "n": 440,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 39.8,
+     "n": 5
+    }
+   },
+   "note": {
+    "text": "Powerplay: 39/2, against an average of 43.1 in the 64 powerplays of this series.",
+    "sample": "64 innings",
+    "priority": 5,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "0",
+    "1",
+    "1",
+    "nb",
+    "1",
+    "1",
+    "1"
+   ],
+   "n_del": 38,
+   "bowler": "LK Hamilton",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Powerplay: 39/2, against an average of 43.1 in the 64 powerplays of this series.",
+     "sample": "64 innings"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: G Wareham v A Capsey. 0 outs in 18 balls, 17 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: G Wareham v NR Sciver-Brunt. 4 outs in 43 balls, 43 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 130 at 6.5 an over (current rate), 144 at 7.5, 158 at 8.5.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 7,
+   "team": "England",
+   "score": "43/2",
+   "runs": 43,
+   "wkts": 2,
+   "run_rate": 6.14,
+   "par": {
+    "full_members": {
+     "avg": 45.0,
+     "n": 440,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 44.8,
+     "n": 5
+    }
+   },
+   "note": {
+    "text": "England 43/2 after 7: 2 below par (45.0).",
+    "sample": "par: 440 full-member women's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "1",
+    "2",
+    "0",
+    "1",
+    "0",
+    "0"
+   ],
+   "n_del": 44,
+   "bowler": "G Wareham",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: A Sutherland v NR Sciver-Brunt. 3 outs in 60 balls, 52 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 123 at 6.1 an over (current rate), 136 at 7.1, 149 at 8.1.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 8,
+   "team": "England",
+   "score": "48/2",
+   "runs": 48,
+   "wkts": 2,
+   "run_rate": 6.0,
+   "par": {
+    "full_members": {
+     "avg": 51.4,
+     "n": 440,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 53.2,
+     "n": 5
+    }
+   },
+   "note": {
+    "text": "England 48/2 after 8: 3 below par (51.4).",
+    "sample": "par: 440 full-member women's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "0",
+    "1",
+    "1lb",
+    "1",
+    "wd",
+    "0",
+    "1"
+   ],
+   "n_del": 51,
+   "bowler": "A Sutherland",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: A Gardner v A Capsey. 2 outs in 39 balls, 56 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: A Gardner v NR Sciver-Brunt. 2 outs in 38 balls, 55 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 120 at 6.0 an over (current rate), 132 at 7.0, 144 at 8.0.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 9,
+   "team": "England",
+   "score": "64/2",
+   "runs": 64,
+   "wkts": 2,
+   "run_rate": 7.11,
+   "par": {
+    "full_members": {
+     "avg": 58.0,
+     "n": 438,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 61.8,
+     "n": 5
+    }
+   },
+   "note": {
+    "text": "England 64/2 after 9: 6 above par (58.0).",
+    "sample": "par: 438 full-member women's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "4",
+    "1",
+    "1",
+    "6",
+    "0",
+    "4"
+   ],
+   "n_del": 57,
+   "bowler": "A Gardner",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: S Molineux v A Capsey. 1 out in 15 balls, 14 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "partnership",
+     "text": "NR Sciver-Brunt and A Capsey: 32 off 26 balls for the 3rd wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 142 at 7.1 an over (current rate), 153 at 8.1, 164 at 9.1.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 10,
+   "team": "England",
+   "score": "68/3",
+   "runs": 68,
+   "wkts": 3,
+   "run_rate": 6.8,
+   "par": {
+    "full_members": {
+     "avg": 64.8,
+     "n": 435,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 67.8,
+     "n": 5
+    }
+   },
+   "note": {
+    "text": "England 68/3 after 10: 3 above par (64.8).",
+    "sample": "par: 435 full-member women's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "1",
+    "0",
+    "2",
+    "W",
+    "0",
+    "1"
+   ],
+   "n_del": 63,
+   "bowler": "S Molineux",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: KJ Garth v HC Knight. 0 outs in 15 balls, 21 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: KJ Garth v NR Sciver-Brunt. 3 outs in 49 balls, 70 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 136 at 6.8 an over (current rate), 146 at 7.8, 156 at 8.8.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 11,
+   "team": "England",
+   "score": "70/4",
+   "runs": 70,
+   "wkts": 4,
+   "run_rate": 6.36,
+   "par": {
+    "full_members": {
+     "avg": 71.8,
+     "n": 435,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 75.8,
+     "n": 5
+    }
+   },
+   "note": {
+    "text": "England 70/4 after 11: 2 below par (71.8).",
+    "sample": "par: 435 full-member women's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "1",
+    "1",
+    "0",
+    "0",
+    "W",
+    "0"
+   ],
+   "n_del": 69,
+   "bowler": "KJ Garth",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: G Wareham v NR Sciver-Brunt. 4 outs in 43 balls, 43 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 127 at 6.4 an over (current rate), 136 at 7.4, 145 at 8.4.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 12,
+   "team": "England",
+   "score": "76/4",
+   "runs": 76,
+   "wkts": 4,
+   "run_rate": 6.33,
+   "par": {
+    "full_members": {
+     "avg": 79.0,
+     "n": 435,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 84.6,
+     "n": 5
+    }
+   },
+   "note": {
+    "text": "England 76/4 after 12: 3 below par (79.0).",
+    "sample": "par: 435 full-member women's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "2",
+    "0",
+    "1lb",
+    "1",
+    "wd",
+    "1",
+    "0"
+   ],
+   "n_del": 76,
+   "bowler": "G Wareham",
+   "cards": [
+    {
+     "type": "projected",
+     "text": "Projected score: 127 at 6.3 an over (current rate), 135 at 7.3, 143 at 8.3.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 13,
+   "team": "England",
+   "score": "85/4",
+   "runs": 85,
+   "wkts": 4,
+   "run_rate": 6.54,
+   "par": {
+    "full_members": {
+     "avg": 86.2,
+     "n": 435,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 92.0,
+     "n": 5
+    }
+   },
+   "note": {
+    "text": "England 85/4 after 13: 1 below par (86.2).",
+    "sample": "par: 435 full-member women's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "1",
+    "2",
+    "4",
+    "1",
+    "0",
+    "1"
+   ],
+   "n_del": 82,
+   "bowler": "LK Hamilton",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: A Gardner v NR Sciver-Brunt. 2 outs in 38 balls, 55 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 131 at 6.5 an over (current rate), 138 at 7.5, 145 at 8.5.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 14,
+   "team": "England",
+   "score": "93/4",
+   "runs": 93,
+   "wkts": 4,
+   "run_rate": 6.64,
+   "par": {
+    "full_members": {
+     "avg": 93.3,
+     "n": 435,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 99.4,
+     "n": 5
+    }
+   },
+   "note": {
+    "text": "England have hit 9 boundaries after 14 overs, against a series average of 12.2 at this point.",
+    "sample": "62 series innings that reached over 14",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "2",
+    "1",
+    "2",
+    "1",
+    "1",
+    "1"
+   ],
+   "n_del": 88,
+   "bowler": "A Gardner",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "England have hit 9 boundaries after 14 overs, against a series average of 12.2 at this point.",
+     "sample": "62 series innings that reached over 14"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: A Sutherland v FG Kemp. 1 out in 13 balls, 16 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: A Sutherland v NR Sciver-Brunt. 3 outs in 60 balls, 52 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 133 at 6.6 an over (current rate), 139 at 7.6, 145 at 8.6.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 15,
+   "team": "England",
+   "score": "105/4",
+   "runs": 105,
+   "wkts": 4,
+   "run_rate": 7.0,
+   "par": {
+    "full_members": {
+     "avg": 100.5,
+     "n": 431,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 107.0,
+     "n": 5
+    }
+   },
+   "note": {
+    "text": "England 105/4 after 15: 4 above par (100.5).",
+    "sample": "par: 431 full-member women's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "4",
+    "1",
+    "1",
+    "4",
+    "1",
+    "1"
+   ],
+   "n_del": 94,
+   "bowler": "A Sutherland",
+   "cards": [
+    {
+     "type": "partnership",
+     "text": "NR Sciver-Brunt and FG Kemp: 35 off 25 balls for the 5th wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 140 at 7.0 an over (current rate), 145 at 8.0, 150 at 9.0.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 16,
+   "team": "England",
+   "score": "114/4",
+   "runs": 114,
+   "wkts": 4,
+   "run_rate": 7.12,
+   "par": {
+    "full_members": {
+     "avg": 107.8,
+     "n": 430,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 114.6,
+     "n": 5
+    }
+   },
+   "note": {
+    "text": "England 114/4 after 16: 6 above par (107.8).",
+    "sample": "par: 430 full-member women's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "4",
+    "1",
+    "0",
+    "2",
+    "1",
+    "1"
+   ],
+   "n_del": 100,
+   "bowler": "S Molineux",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: KJ Garth v NR Sciver-Brunt. 3 outs in 49 balls, 70 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "milestone",
+     "text": "NR Sciver-Brunt is 7 short of 50 (43 off 41).",
+     "sample": "this match"
+    },
+    {
+     "type": "partnership",
+     "text": "NR Sciver-Brunt and FG Kemp: 44 off 31 balls for the 5th wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 142 at 7.1 an over (current rate), 146 at 8.1, 150 at 9.1.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 17,
+   "team": "England",
+   "score": "122/4",
+   "runs": 122,
+   "wkts": 4,
+   "run_rate": 7.18,
+   "par": {
+    "full_members": {
+     "avg": 115.4,
+     "n": 428,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 121.6,
+     "n": 5
+    }
+   },
+   "note": {
+    "text": "50 partnership for the 5th wicket off 35 balls. Best 5th-wicket stand in the series before today: 63.",
+    "sample": "32 series games",
+    "priority": 7,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "wd",
+    "1",
+    "0",
+    "1",
+    "4",
+    "1",
+    "0"
+   ],
+   "n_del": 107,
+   "bowler": "KJ Garth",
+   "cards": [
+    {
+     "type": "partnership",
+     "text": "50 partnership for the 5th wicket off 35 balls. Best 5th-wicket stand in the series before today: 63.",
+     "sample": "32 series games"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: A Gardner v NR Sciver-Brunt. 2 outs in 38 balls, 55 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "milestone",
+     "text": "NR Sciver-Brunt is 1 short of 50 (49 off 44).",
+     "sample": "this match"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 144 at 7.2 an over (current rate), 147 at 8.2, 150 at 9.2.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 18,
+   "team": "England",
+   "score": "131/4",
+   "runs": 131,
+   "wkts": 4,
+   "run_rate": 7.28,
+   "par": {
+    "full_members": {
+     "avg": 123.9,
+     "n": 421,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 133.8,
+     "n": 5
+    }
+   },
+   "note": {
+    "text": "NR Sciver-Brunt reaches 50 off 45 balls (series best: 23).",
+    "sample": "40 fifties in the series",
+    "priority": 6,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "1",
+    "1",
+    "1lb",
+    "4",
+    "1",
+    "1"
+   ],
+   "n_del": 113,
+   "bowler": "A Gardner",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "NR Sciver-Brunt reaches 50 off 45 balls (series best: 23).",
+     "sample": "40 fifties in the series"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: A Sutherland v NR Sciver-Brunt. 3 outs in 60 balls, 52 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: A Sutherland v FG Kemp. 1 out in 13 balls, 16 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "partnership",
+     "text": "NR Sciver-Brunt and FG Kemp: 61 off 43 balls for the 5th wicket.",
+     "sample": "this match"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 19,
+   "team": "England",
+   "score": "137/4",
+   "runs": 137,
+   "wkts": 4,
+   "run_rate": 7.21,
+   "par": {
+    "full_members": {
+     "avg": 133.2,
+     "n": 415,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 142.8,
+     "n": 5
+    }
+   },
+   "note": {
+    "text": "England 137/4 after 19: 4 above par (133.2).",
+    "sample": "par: 415 full-member women's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "1",
+    "1",
+    "2",
+    "1",
+    "1",
+    "0"
+   ],
+   "n_del": 119,
+   "bowler": "A Sutherland",
+   "cards": [
+    {
+     "type": "partnership",
+     "text": "FG Kemp and NR Sciver-Brunt: 67 off 49 balls for the 5th wicket.",
+     "sample": "this match"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 20,
+   "team": "England",
+   "score": "150/4",
+   "runs": 150,
+   "wkts": 4,
+   "run_rate": 7.5,
+   "par": {
+    "full_members": {
+     "avg": 143.8,
+     "n": 406,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 156.6,
+     "n": 5
+    }
+   },
+   "note": {
+    "text": "FG Kemp hits S Molineux for six: the first six S Molineux has conceded in 47 balls this series.",
+    "sample": "47 balls in the series",
+    "priority": 8,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "1",
+    "2",
+    "1",
+    "6",
+    "2",
+    "1"
+   ],
+   "n_del": 125,
+   "bowler": "S Molineux",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "FG Kemp hits S Molineux for six: the first six S Molineux has conceded in 47 balls this series.",
+     "sample": "47 balls in the series"
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 1,
+   "team": "Australia",
+   "score": "6/0",
+   "runs": 6,
+   "wkts": 0,
+   "run_rate": 6.0,
+   "par": {
+    "full_members": {
+     "avg": 5.8,
+     "n": 408,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 6.8,
+     "n": 5
+    }
+   },
+   "target": 151,
+   "required": 145,
+   "balls_left": 114,
+   "req_rate": 7.63,
+   "chase": {
+    "n": 79,
+    "won": 30,
+    "pct": 38,
+    "line": "Teams in this spot have won 30 of 79 chases (38%).",
+    "method": "Past full-member women's T20Is chases since 2019 (no D/L) after 1 overs, needing 137-153, 0-1 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Teams in this spot have won 30 of 79 chases (38%).",
+    "sample": "Past full-member women's T20Is chases since 2019 (no D/L) after 1 overs, needing 137-153, 0-1 down. A count of past results, not a prediction.",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "4",
+    "0",
+    "1",
+    "0",
+    "0",
+    "1"
+   ],
+   "n_del": 131,
+   "bowler": "CE Dean",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: LK Bell v BL Mooney. 0 outs in 64 balls, 109 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 30 of 79 chases (38%).",
+     "sample": "Past full-member women's T20Is chases since 2019 (no D/L) after 1 overs, needing 137-153, 0-1 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 2,
+   "team": "Australia",
+   "score": "21/1",
+   "runs": 21,
+   "wkts": 1,
+   "run_rate": 10.5,
+   "par": {
+    "full_members": {
+     "avg": 12.3,
+     "n": 408,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 13.8,
+     "n": 5
+    }
+   },
+   "target": 151,
+   "required": 130,
+   "balls_left": 108,
+   "req_rate": 7.22,
+   "chase": {
+    "n": 77,
+    "won": 37,
+    "pct": 48,
+    "line": "Teams in this spot have won 37 of 77 chases (48%).",
+    "method": "Past full-member women's T20Is chases since 2019 (no D/L) after 2 overs, needing 122-138, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Teams in this spot have won 37 of 77 chases (48%).",
+    "sample": "Past full-member women's T20Is chases since 2019 (no D/L) after 2 overs, needing 122-138, 0-2 down. A count of past results, not a prediction.",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "0",
+    "0",
+    "1",
+    "nb",
+    "4",
+    "wd",
+    "W",
+    "4"
+   ],
+   "n_del": 139,
+   "bowler": "LK Bell",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: LCN Smith v BL Mooney. 0 outs in 39 balls, 55 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 37 of 77 chases (48%).",
+     "sample": "Past full-member women's T20Is chases since 2019 (no D/L) after 2 overs, needing 122-138, 0-2 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 3,
+   "team": "Australia",
+   "score": "29/1",
+   "runs": 29,
+   "wkts": 1,
+   "run_rate": 9.67,
+   "par": {
+    "full_members": {
+     "avg": 19.4,
+     "n": 408,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 18.8,
+     "n": 5
+    }
+   },
+   "target": 151,
+   "required": 122,
+   "balls_left": 102,
+   "req_rate": 7.18,
+   "chase": {
+    "n": 84,
+    "won": 45,
+    "pct": 54,
+    "line": "Teams in this spot have won 45 of 84 chases (54%).",
+    "method": "Past full-member women's T20Is chases since 2019 (no D/L) after 3 overs, needing 114-130, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Teams in this spot have won 45 of 84 chases (54%).",
+    "sample": "Past full-member women's T20Is chases since 2019 (no D/L) after 3 overs, needing 114-130, 0-2 down. A count of past results, not a prediction.",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "2",
+    "0",
+    "4",
+    "0",
+    "1",
+    "1"
+   ],
+   "n_del": 145,
+   "bowler": "LCN Smith",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: LK Bell v BL Mooney. 0 outs in 64 balls, 109 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 45 of 84 chases (54%).",
+     "sample": "Past full-member women's T20Is chases since 2019 (no D/L) after 3 overs, needing 114-130, 0-2 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 4,
+   "team": "Australia",
+   "score": "45/1",
+   "runs": 45,
+   "wkts": 1,
+   "run_rate": 11.25,
+   "par": {
+    "full_members": {
+     "avg": 26.1,
+     "n": 407,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 27.0,
+     "n": 5
+    }
+   },
+   "target": 151,
+   "required": 106,
+   "balls_left": 96,
+   "req_rate": 6.62,
+   "chase": {
+    "n": 60,
+    "won": 41,
+    "pct": 68,
+    "line": "Teams in this spot have won 41 of 60 chases (68%).",
+    "method": "Past full-member women's T20Is chases since 2019 (no D/L) after 4 overs, needing 98-114, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Australia have hit 7 boundaries after 4 overs, against a series average of 3.9 at this point.",
+    "sample": "64 series innings that reached over 4",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "1",
+    "4",
+    "0",
+    "4",
+    "1",
+    "2wd",
+    "4"
+   ],
+   "n_del": 152,
+   "bowler": "LK Bell",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Australia have hit 7 boundaries after 4 overs, against a series average of 3.9 at this point.",
+     "sample": "64 series innings that reached over 4"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: CE Dean v BL Mooney. 0 outs in 46 balls, 49 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "partnership",
+     "text": "P Litchfield and BL Mooney: 28 off 13 balls for the 2nd wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 41 of 60 chases (68%).",
+     "sample": "Past full-member women's T20Is chases since 2019 (no D/L) after 4 overs, needing 98-114, 0-2 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 5,
+   "team": "Australia",
+   "score": "55/1",
+   "runs": 55,
+   "wkts": 1,
+   "run_rate": 11.0,
+   "par": {
+    "full_members": {
+     "avg": 33.1,
+     "n": 407,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 34.0,
+     "n": 5
+    }
+   },
+   "target": 151,
+   "required": 96,
+   "balls_left": 90,
+   "req_rate": 6.4,
+   "chase": {
+    "n": 63,
+    "won": 45,
+    "pct": 71,
+    "line": "Teams in this spot have won 45 of 63 chases (71%).",
+    "method": "Past full-member women's T20Is chases since 2019 (no D/L) after 5 overs, needing 88-104, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "P Litchfield hits CE Dean for six: the first six CE Dean has conceded in 33 balls this series.",
+    "sample": "33 balls in the series",
+    "priority": 8,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false,
+    "other_candidates": [
+     "Australia have hit 9 boundaries after 5 overs, against a series average of 5.1 at this point."
+    ]
+   },
+   "balls": [
+    "0",
+    "4",
+    "0",
+    "6",
+    "0",
+    "0"
+   ],
+   "n_del": 158,
+   "bowler": "CE Dean",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "P Litchfield hits CE Dean for six: the first six CE Dean has conceded in 33 balls this series.",
+     "sample": "33 balls in the series"
+    },
+    {
+     "type": "stats",
+     "text": "Australia have hit 9 boundaries after 5 overs, against a series average of 5.1 at this point.",
+     "sample": "64 series innings that reached over 5"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: LCN Smith v BL Mooney. 0 outs in 39 balls, 55 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "partnership",
+     "text": "BL Mooney and P Litchfield: 38 off 19 balls for the 2nd wicket.",
+     "sample": "this match"
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 6,
+   "team": "Australia",
+   "score": "62/1",
+   "runs": 62,
+   "wkts": 1,
+   "run_rate": 10.33,
+   "par": {
+    "full_members": {
+     "avg": 40.5,
+     "n": 406,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 44.6,
+     "n": 5
+    }
+   },
+   "target": 151,
+   "required": 89,
+   "balls_left": 84,
+   "req_rate": 6.36,
+   "chase": {
+    "n": 55,
+    "won": 40,
+    "pct": 73,
+    "line": "Teams in this spot have won 40 of 55 chases (73%).",
+    "method": "Past full-member women's T20Is chases since 2019 (no D/L) after 6 overs, needing 81-97, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Powerplay: 62/1, against an average of 43.1 in the 64 powerplays of this series.",
+    "sample": "64 innings",
+    "priority": 5,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false,
+    "other_candidates": [
+     "Australia have hit 10 boundaries after 6 overs, against a series average of 6.2 at this point."
+    ]
+   },
+   "balls": [
+    "1",
+    "0",
+    "0",
+    "1",
+    "4",
+    "1"
+   ],
+   "n_del": 164,
+   "bowler": "LCN Smith",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Powerplay: 62/1, against an average of 43.1 in the 64 powerplays of this series.",
+     "sample": "64 innings"
+    },
+    {
+     "type": "stats",
+     "text": "Australia have hit 10 boundaries after 6 overs, against a series average of 6.2 at this point.",
+     "sample": "64 series innings that reached over 6"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: FG Kemp v BL Mooney. 1 out in 22 balls, 28 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "partnership",
+     "text": "BL Mooney and P Litchfield: 45 off 25 balls for the 2nd wicket.",
+     "sample": "this match"
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 7,
+   "team": "Australia",
+   "score": "72/1",
+   "runs": 72,
+   "wkts": 1,
+   "run_rate": 10.29,
+   "par": {
+    "full_members": {
+     "avg": 46.3,
+     "n": 404,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 50.6,
+     "n": 5
+    }
+   },
+   "target": 151,
+   "required": 79,
+   "balls_left": 78,
+   "req_rate": 6.08,
+   "chase": {
+    "n": 56,
+    "won": 46,
+    "pct": 82,
+    "line": "Teams in this spot have won 46 of 56 chases (82%).",
+    "method": "Past full-member women's T20Is chases since 2019 (no D/L) after 7 overs, needing 71-87, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "50 partnership for the 2nd wicket off 29 balls. Best 2nd-wicket stand in the series before today: 128.",
+    "sample": "32 series games",
+    "priority": 7,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false,
+    "other_candidates": [
+     "Australia have hit 11 boundaries after 7 overs, against a series average of 6.9 at this point."
+    ]
+   },
+   "balls": [
+    "2",
+    "1",
+    "1",
+    "4",
+    "1",
+    "1"
+   ],
+   "n_del": 170,
+   "bowler": "FG Kemp",
+   "cards": [
+    {
+     "type": "partnership",
+     "text": "50 partnership for the 2nd wicket off 29 balls. Best 2nd-wicket stand in the series before today: 128.",
+     "sample": "32 series games"
+    },
+    {
+     "type": "stats",
+     "text": "Australia have hit 11 boundaries after 7 overs, against a series average of 6.9 at this point.",
+     "sample": "64 series innings that reached over 7"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: S Ecclestone v P Litchfield. 1 out in 32 balls, 41 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: S Ecclestone v BL Mooney. 4 outs in 81 balls, 121 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 8,
+   "team": "Australia",
+   "score": "80/1",
+   "runs": 80,
+   "wkts": 1,
+   "run_rate": 10.0,
+   "par": {
+    "full_members": {
+     "avg": 52.8,
+     "n": 403,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 57.2,
+     "n": 5
+    }
+   },
+   "target": 151,
+   "required": 71,
+   "balls_left": 72,
+   "req_rate": 5.92,
+   "chase": {
+    "n": 52,
+    "won": 44,
+    "pct": 85,
+    "line": "Teams in this spot have won 44 of 52 chases (85%).",
+    "method": "Past full-member women's T20Is chases since 2019 (no D/L) after 8 overs, needing 63-79, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Australia have hit 12 boundaries after 8 overs, against a series average of 7.6 at this point.",
+    "sample": "64 series innings that reached over 8",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "1",
+    "1",
+    "0",
+    "4",
+    "1",
+    "1"
+   ],
+   "n_del": 176,
+   "bowler": "S Ecclestone",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Australia have hit 12 boundaries after 8 overs, against a series average of 7.6 at this point.",
+     "sample": "64 series innings that reached over 8"
+    },
+    {
+     "type": "partnership",
+     "text": "BL Mooney and P Litchfield: 63 off 37 balls for the 2nd wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 44 of 52 chases (85%).",
+     "sample": "Past full-member women's T20Is chases since 2019 (no D/L) after 8 overs, needing 63-79, 0-2 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 9,
+   "team": "Australia",
+   "score": "87/1",
+   "runs": 87,
+   "wkts": 1,
+   "run_rate": 9.67,
+   "par": {
+    "full_members": {
+     "avg": 59.3,
+     "n": 402,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 65.0,
+     "n": 5
+    }
+   },
+   "target": 151,
+   "required": 64,
+   "balls_left": 66,
+   "req_rate": 5.82,
+   "chase": {
+    "n": 51,
+    "won": 45,
+    "pct": 88,
+    "line": "Teams in this spot have won 45 of 51 chases (88%).",
+    "method": "Past full-member women's T20Is chases since 2019 (no D/L) after 9 overs, needing 56-72, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Australia have hit 13 boundaries after 9 overs, against a series average of 8.2 at this point.",
+    "sample": "64 series innings that reached over 9",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "1",
+    "0",
+    "4",
+    "1",
+    "0",
+    "1"
+   ],
+   "n_del": 182,
+   "bowler": "DR Gibson",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Australia have hit 13 boundaries after 9 overs, against a series average of 8.2 at this point.",
+     "sample": "64 series innings that reached over 9"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: LK Bell v BL Mooney. 0 outs in 64 balls, 109 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "milestone",
+     "text": "BL Mooney is 10 short of 50 (40 off 28).",
+     "sample": "this match"
+    },
+    {
+     "type": "partnership",
+     "text": "BL Mooney and P Litchfield: 70 off 43 balls for the 2nd wicket.",
+     "sample": "this match"
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 10,
+   "team": "Australia",
+   "score": "98/1",
+   "runs": 98,
+   "wkts": 1,
+   "run_rate": 9.8,
+   "par": {
+    "full_members": {
+     "avg": 65.9,
+     "n": 400,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 71.0,
+     "n": 5
+    }
+   },
+   "target": 151,
+   "required": 53,
+   "balls_left": 60,
+   "req_rate": 5.3,
+   "chase": {
+    "n": 35,
+    "won": 32,
+    "pct": 91,
+    "line": "Teams in this spot have won 32 of 35 chases (91%).",
+    "method": "Past full-member women's T20Is chases since 2019 (no D/L) after 10 overs, needing 45-61, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Australia have hit 15 boundaries after 10 overs, against a series average of 9.1 at this point.",
+    "sample": "64 series innings that reached over 10",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "1",
+    "4",
+    "4",
+    "0",
+    "1",
+    "1"
+   ],
+   "n_del": 188,
+   "bowler": "LK Bell",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Australia have hit 15 boundaries after 10 overs, against a series average of 9.1 at this point.",
+     "sample": "64 series innings that reached over 10"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: LCN Smith v BL Mooney. 0 outs in 39 balls, 55 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "milestone",
+     "text": "BL Mooney is 8 short of 50 (42 off 30).",
+     "sample": "this match"
+    },
+    {
+     "type": "partnership",
+     "text": "BL Mooney and P Litchfield: 81 off 49 balls for the 2nd wicket.",
+     "sample": "this match"
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 11,
+   "team": "Australia",
+   "score": "107/1",
+   "runs": 107,
+   "wkts": 1,
+   "run_rate": 9.73,
+   "par": {
+    "full_members": {
+     "avg": 72.3,
+     "n": 397,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 74.8,
+     "n": 5
+    }
+   },
+   "target": 151,
+   "required": 44,
+   "balls_left": 54,
+   "req_rate": 4.89,
+   "chase": {
+    "n": 34,
+    "won": 33,
+    "pct": 97,
+    "line": "Teams in this spot have won 33 of 34 chases (97%).",
+    "method": "Past full-member women's T20Is chases since 2019 (no D/L) after 11 overs, needing 36-52, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "P Litchfield hits LCN Smith for six: the first six LCN Smith has conceded in 65 balls this series.",
+    "sample": "65 balls in the series",
+    "priority": 8,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false,
+    "other_candidates": [
+     "Australia have hit 16 boundaries after 11 overs, against a series average of 9.8 at this point."
+    ]
+   },
+   "balls": [
+    "1",
+    "1",
+    "0",
+    "1",
+    "6",
+    "0"
+   ],
+   "n_del": 194,
+   "bowler": "LCN Smith",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "P Litchfield hits LCN Smith for six: the first six LCN Smith has conceded in 65 balls this series.",
+     "sample": "65 balls in the series"
+    },
+    {
+     "type": "stats",
+     "text": "Australia have hit 16 boundaries after 11 overs, against a series average of 9.8 at this point.",
+     "sample": "63 series innings that reached over 11"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: S Ecclestone v BL Mooney. 4 outs in 81 balls, 121 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: S Ecclestone v P Litchfield. 1 out in 32 balls, 41 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 12,
+   "team": "Australia",
+   "score": "113/1",
+   "runs": 113,
+   "wkts": 1,
+   "run_rate": 9.42,
+   "par": {
+    "full_members": {
+     "avg": 78.5,
+     "n": 392,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 84.0,
+     "n": 5
+    }
+   },
+   "target": 151,
+   "required": 38,
+   "balls_left": 48,
+   "req_rate": 4.75,
+   "chase": {
+    "n": 34,
+    "won": 33,
+    "pct": 97,
+    "line": "Teams in this spot have won 33 of 34 chases (97%).",
+    "method": "Past full-member women's T20Is chases since 2019 (no D/L) after 12 overs, needing 30-46, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Australia have hit 17 boundaries after 12 overs, against a series average of 10.6 at this point.",
+    "sample": "63 series innings that reached over 12",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "4",
+    "0",
+    "0",
+    "1",
+    "0",
+    "wd",
+    "0"
+   ],
+   "n_del": 201,
+   "bowler": "S Ecclestone",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Australia have hit 17 boundaries after 12 overs, against a series average of 10.6 at this point.",
+     "sample": "63 series innings that reached over 12"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: CE Dean v BL Mooney. 0 outs in 46 balls, 49 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "milestone",
+     "text": "BL Mooney is 1 short of 50 (49 off 37).",
+     "sample": "this match"
+    },
+    {
+     "type": "milestone",
+     "text": "P Litchfield is 4 short of 50 (46 off 30).",
+     "sample": "this match"
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 13,
+   "team": "Australia",
+   "score": "117/2",
+   "runs": 117,
+   "wkts": 2,
+   "run_rate": 9.0,
+   "par": {
+    "full_members": {
+     "avg": 84.9,
+     "n": 383,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 92.0,
+     "n": 5
+    }
+   },
+   "target": 151,
+   "required": 34,
+   "balls_left": 42,
+   "req_rate": 4.86,
+   "chase": {
+    "n": 49,
+    "won": 47,
+    "pct": 96,
+    "line": "Teams in this spot have won 47 of 49 chases (96%).",
+    "method": "Past full-member women's T20Is chases since 2019 (no D/L) after 13 overs, needing 26-42, 1-3 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "100 partnership for the 2nd wicket off 66 balls. Best 2nd-wicket stand in the series before today: 128.",
+    "sample": "32 series games",
+    "priority": 7,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false,
+    "other_candidates": [
+     "BL Mooney reaches 50 off 38 balls (series best: 23).",
+     "Australia have hit 17 boundaries after 13 overs, against a series average of 11.3 at this point."
+    ]
+   },
+   "balls": [
+    "1",
+    "0",
+    "wd",
+    "0",
+    "0",
+    "2",
+    "W"
+   ],
+   "n_del": 208,
+   "bowler": "CE Dean",
+   "cards": [
+    {
+     "type": "partnership",
+     "text": "100 partnership for the 2nd wicket off 66 balls. Best 2nd-wicket stand in the series before today: 128.",
+     "sample": "32 series games"
+    },
+    {
+     "type": "stats",
+     "text": "BL Mooney reaches 50 off 38 balls (series best: 23).",
+     "sample": "41 fifties in the series"
+    },
+    {
+     "type": "stats",
+     "text": "Australia have hit 17 boundaries after 13 overs, against a series average of 11.3 at this point.",
+     "sample": "63 series innings that reached over 13"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: FG Kemp v BL Mooney. 1 out in 22 balls, 28 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 14,
+   "team": "Australia",
+   "score": "129/2",
+   "runs": 129,
+   "wkts": 2,
+   "run_rate": 9.21,
+   "par": {
+    "full_members": {
+     "avg": 91.1,
+     "n": 374,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 98.8,
+     "n": 5
+    }
+   },
+   "target": 151,
+   "required": 22,
+   "balls_left": 36,
+   "req_rate": 3.67,
+   "chase": {
+    "n": 36,
+    "won": 35,
+    "pct": 97,
+    "line": "Teams in this spot have won 35 of 36 chases (97%).",
+    "method": "Past full-member women's T20Is chases since 2019 (no D/L) after 14 overs, needing 14-30, 1-3 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Australia have hit 20 boundaries after 14 overs, against a series average of 12.2 at this point.",
+    "sample": "62 series innings that reached over 14",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "0",
+    "4",
+    "4",
+    "0",
+    "4",
+    "0"
+   ],
+   "n_del": 214,
+   "bowler": "FG Kemp",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Australia have hit 20 boundaries after 14 overs, against a series average of 12.2 at this point.",
+     "sample": "62 series innings that reached over 14"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: CE Dean v BL Mooney. 0 outs in 46 balls, 49 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 35 of 36 chases (97%).",
+     "sample": "Past full-member women's T20Is chases since 2019 (no D/L) after 14 overs, needing 14-30, 1-3 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 15,
+   "team": "Australia",
+   "score": "137/2",
+   "runs": 137,
+   "wkts": 2,
+   "run_rate": 9.13,
+   "par": {
+    "full_members": {
+     "avg": 97.8,
+     "n": 362,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 102.5,
+     "n": 4
+    }
+   },
+   "target": 151,
+   "required": 14,
+   "balls_left": 30,
+   "req_rate": 2.8,
+   "chase": {
+    "n": 34,
+    "won": 34,
+    "pct": 100,
+    "line": "Teams in this spot have won 34 of 34 chases (100%).",
+    "method": "Past full-member women's T20Is chases since 2019 (no D/L) after 15 overs, needing 6-22, 1-3 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Australia have hit 21 boundaries after 15 overs, against a series average of 12.9 at this point.",
+    "sample": "61 series innings that reached over 15",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "0",
+    "1",
+    "0",
+    "wd",
+    "1",
+    "4",
+    "1"
+   ],
+   "n_del": 221,
+   "bowler": "CE Dean",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Australia have hit 21 boundaries after 15 overs, against a series average of 12.9 at this point.",
+     "sample": "61 series innings that reached over 15"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: S Ecclestone v EA Perry. 3 outs in 73 balls, 100 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: S Ecclestone v BL Mooney. 4 outs in 81 balls, 121 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 34 of 34 chases (100%).",
+     "sample": "Past full-member women's T20Is chases since 2019 (no D/L) after 15 overs, needing 6-22, 1-3 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 16,
+   "team": "Australia",
+   "score": "140/3",
+   "runs": 140,
+   "wkts": 3,
+   "run_rate": 8.75,
+   "par": {
+    "full_members": {
+     "avg": 104.6,
+     "n": 347,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 109.0,
+     "n": 4
+    }
+   },
+   "target": 151,
+   "required": 11,
+   "balls_left": 24,
+   "req_rate": 2.75,
+   "chase": {
+    "n": 44,
+    "won": 44,
+    "pct": 100,
+    "line": "Teams in this spot have won 44 of 44 chases (100%).",
+    "method": "Past full-member women's T20Is chases since 2019 (no D/L) after 16 overs, needing 3-19, 2-4 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Australia have hit 21 boundaries after 16 overs, against a series average of 13.6 at this point.",
+    "sample": "61 series innings that reached over 16",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "0",
+    "1",
+    "0",
+    "1",
+    "1",
+    "W"
+   ],
+   "n_del": 227,
+   "bowler": "S Ecclestone",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Australia have hit 21 boundaries after 16 overs, against a series average of 13.6 at this point.",
+     "sample": "61 series innings that reached over 16"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: LCN Smith v EA Perry. 0 outs in 14 balls, 17 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 44 of 44 chases (100%).",
+     "sample": "Past full-member women's T20Is chases since 2019 (no D/L) after 16 overs, needing 3-19, 2-4 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 17,
+   "team": "Australia",
+   "score": "146/3",
+   "runs": 146,
+   "wkts": 3,
+   "run_rate": 8.59,
+   "par": {
+    "full_members": {
+     "avg": 111.8,
+     "n": 336,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 119.5,
+     "n": 4
+    }
+   },
+   "target": 151,
+   "required": 5,
+   "balls_left": 18,
+   "req_rate": 1.67,
+   "chase": {
+    "n": 54,
+    "won": 54,
+    "pct": 100,
+    "line": "Teams in this spot have won 54 of 54 chases (100%).",
+    "method": "Past full-member women's T20Is chases since 2019 (no D/L) after 17 overs, needing 0-13, 2-4 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Australia have hit 22 boundaries after 17 overs, against a series average of 14.2 at this point.",
+    "sample": "60 series innings that reached over 17",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "0",
+    "4",
+    "0",
+    "1",
+    "1",
+    "0"
+   ],
+   "n_del": 233,
+   "bowler": "LCN Smith",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Australia have hit 22 boundaries after 17 overs, against a series average of 14.2 at this point.",
+     "sample": "60 series innings that reached over 17"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: S Ecclestone v A Gardner. 3 outs in 61 balls, 77 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: S Ecclestone v EA Perry. 3 outs in 73 balls, 100 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 54 of 54 chases (100%).",
+     "sample": "Past full-member women's T20Is chases since 2019 (no D/L) after 17 overs, needing 0-13, 2-4 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 18,
+   "team": "Australia",
+   "score": "153/3",
+   "runs": 153,
+   "wkts": 3,
+   "run_rate": 8.91,
+   "par": {
+    "full_members": {
+     "avg": 117.7,
+     "n": 310,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 129.2,
+     "n": 4
+    }
+   },
+   "target": 151,
+   "required": -2,
+   "balls_left": 17,
+   "req_rate": null,
+   "chase": null,
+   "note": {
+    "text": "Australia win with 17 balls to spare: 153/3 chasing 151.",
+    "sample": "this match",
+    "priority": 10,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false,
+    "other_candidates": [
+     "Australia have hit 22 boundaries after 18 overs, against a series average of 15.4 at this point."
+    ]
+   },
+   "balls": [
+    "2",
+    "5wd"
+   ],
+   "n_del": 235,
+   "bowler": "S Ecclestone",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Australia win with 17 balls to spare: 153/3 chasing 151.",
+     "sample": "this match"
+    },
+    {
+     "type": "stats",
+     "text": "Australia have hit 22 boundaries after 18 overs, against a series average of 15.4 at this point.",
+     "sample": "55 series innings that reached over 18"
+    }
+   ]
+  }
+ ]
+}

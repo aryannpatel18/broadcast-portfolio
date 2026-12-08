@@ -579,7 +579,7 @@
    ],
    "highlight": 12,
    "line": "Teams in this spot have won 51 of 70 chases (73%).",
-   "method": "Past full-member men's T20I chases since 2019 (604 with no D/L or reduced overs) at the same over, needing within +-8 runs (+-16 if fewer than 25 match) with wickets lost within +-1. A count of what happened before, not a prediction.",
+   "method": "Past full-member men's T20Is chases since 2019 (604 with no D/L or reduced overs) at the same over, needing within +-8 runs (+-16 if fewer than 25 match) with wickets lost within +-1. A count of what happened before, not a prediction.",
    "footer": {
     "sample": "70 similar chases at over 12",
     "coverage": "par (count over many matches)"

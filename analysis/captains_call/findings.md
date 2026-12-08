@@ -8,7 +8,7 @@ _Expected values only: nothing here says what another bowler would actually have
 
 ## 1. Method in plain words
 
-**Scope.** IPL and men's T20Is between full members, 2023-26, full-length matches with a result: 281 IPL matches (10,872 overs), 305 Men's T20Is (full members) matches (11,596 overs).
+**Scope.** IPL and men's T20Is between full members, 2023-26, full-length matches with a result: 281 IPL matches (10,882 overs), 309 Men's T20Is (full members) matches (11,763 overs).
 
 **No hindsight.** Everything about a bowler or batter comes from men's T20 matches before the 1st of the match's month,
 last 3 years (T20Is and the men's leagues in the data, The Hundred left out; combined only for player records and labelled
@@ -68,28 +68,28 @@ Before comparing with captains, a check on the over model itself (the overs actu
 
 | Expected runs (fifth of overs) | Overs | Expected (mean) | Actual (mean) |
 |---|---|---|---|
-| (2.8930000000000002, 6.655] | 4,494 | 5.81 | 7.13 |
-| (6.655, 7.752] | 4,493 | 7.22 | 8.23 |
-| (7.752, 8.794] | 4,495 | 8.26 | 9.02 |
-| (8.794, 10.178] | 4,492 | 9.44 | 9.65 |
-| (10.178, 20.144] | 4,494 | 11.93 | 11.07 |
+| (2.8930000000000002, 6.65] | 4,529 | 5.81 | 7.13 |
+| (6.65, 7.746] | 4,529 | 7.21 | 8.24 |
+| (7.746, 8.784] | 4,529 | 8.26 | 9.05 |
+| (8.784, 10.173] | 4,530 | 9.43 | 9.65 |
+| (10.173, 20.144] | 4,528 | 11.92 | 11.05 |
 
 By phase and how much the bowler had bowled in that phase before:
 
 | Phase | Bowler's balls in that phase before | Overs | Expected runs | Actual runs | Expected wkts | Actual wkts |
 |---|---|---|---|---|---|---|
-| death | <30 balls | 725 | 10.09 | 9.97 | 0.45 | 0.50 |
-| death | 30-100 | 901 | 10.10 | 9.89 | 0.49 | 0.49 |
-| death | 100-300 | 1,837 | 10.29 | 10.00 | 0.51 | 0.52 |
-| death | 300+ | 1,576 | 10.39 | 10.00 | 0.49 | 0.50 |
-| middle | <30 balls | 856 | 8.33 | 9.03 | 0.24 | 0.30 |
-| middle | 30-100 | 1,118 | 8.52 | 9.16 | 0.27 | 0.29 |
-| middle | 100-300 | 2,781 | 8.36 | 8.60 | 0.28 | 0.30 |
-| middle | 300+ | 5,654 | 7.92 | 8.37 | 0.28 | 0.29 |
-| powerplay | <30 balls | 735 | 8.02 | 9.30 | 0.22 | 0.28 |
-| powerplay | 30-100 | 760 | 8.34 | 9.18 | 0.23 | 0.26 |
-| powerplay | 100-300 | 1,916 | 7.93 | 9.07 | 0.25 | 0.30 |
-| powerplay | 300+ | 3,609 | 7.72 | 8.86 | 0.25 | 0.27 |
+| death | <30 balls | 728 | 10.08 | 9.96 | 0.45 | 0.51 |
+| death | 30-100 | 908 | 10.09 | 9.91 | 0.49 | 0.49 |
+| death | 100-300 | 1,852 | 10.28 | 10.00 | 0.51 | 0.53 |
+| death | 300+ | 1,591 | 10.38 | 10.00 | 0.49 | 0.50 |
+| middle | <30 balls | 858 | 8.33 | 9.03 | 0.24 | 0.30 |
+| middle | 30-100 | 1,121 | 8.52 | 9.17 | 0.27 | 0.29 |
+| middle | 100-300 | 2,792 | 8.35 | 8.61 | 0.28 | 0.30 |
+| middle | 300+ | 5,715 | 7.92 | 8.37 | 0.28 | 0.29 |
+| powerplay | <30 balls | 747 | 8.01 | 9.35 | 0.22 | 0.28 |
+| powerplay | 30-100 | 772 | 8.32 | 9.16 | 0.23 | 0.26 |
+| powerplay | 100-300 | 1,923 | 7.93 | 9.06 | 0.25 | 0.30 |
+| powerplay | 300+ | 3,638 | 7.73 | 8.87 | 0.25 | 0.27 |
 
 - Higher expected runs do mean more runs, but the spread is narrow: one over is mostly luck (correlation of expected and
   actual runs 0.27), so single-over calls are weak evidence; totals over hundreds of overs are where it means something.
@@ -101,10 +101,10 @@ By phase and how much the bowler had bowled in that phase before:
 
 | Competition | Overs | Matches | Options per over (median) | Agree (this over) | Agree (keeping overs) | Within 0.5 pts | Saving-overs check changed the call |
 |---|---|---|---|---|---|---|---|
-| IPL | 10,872 | 281 | 3 | 39.0% | 38.6% | 78.3% | 2.5% |
-| Men's T20Is (full members) | 11,596 | 305 | 3 | 35.1% | 34.8% | 75.2% | 3.3% |
+| IPL | 10,882 | 281 | 3 | 38.9% | 38.5% | 79.1% | 2.6% |
+| Men's T20Is (full members) | 11,763 | 309 | 3 | 34.7% | 34.5% | 75.6% | 3.1% |
 
-Verdict per over: IPL: close call 57.6%, agree 38.6%, data's call 3.8%; Men's T20Is (full members): close call 61.9%, agree 34.8%, data's call 3.3%.
+Verdict per over: IPL: close call 58.1%, agree 38.5%, data's call 3.4%; Men's T20Is (full members): close call 62.5%, agree 34.5%, data's call 3.0%.
 "Agree" = the captain chose the data's call; "close call" = a different bowler within the margin or under 2 points;
 "data's call" = a different bowler, clearly behind on expected values.
 
@@ -118,8 +118,8 @@ Agreement by phase (keeping overs):
 
 | Competition | Powerplay | Middle | Death |
 |---|---|---|---|
-| IPL | 42.3% | 28.8% | 53.2% |
-| Men's T20Is (full members) | 35.4% | 27.6% | 49.0% |
+| IPL | 42.1% | 28.5% | 53.7% |
+| Men's T20Is (full members) | 35.6% | 27.0% | 48.8% |
 
 **By team** (sides with 100+ overs). "Avg expected gap" = how much better, on expected values, the data's call was than the
 captain's choice, per over. "Chosen overs: expected / actual" = the chosen bowlers' expected change in win chance v what the
@@ -128,27 +128,27 @@ per-captain figures need a sourced list of who captained each match.
 
 | Competition | Bowling side | Overs | Options per over | Agree | Within 0.5 pts | Avg expected gap (pts) | Chosen overs: expected | Chosen overs: actual |
 |---|---|---|---|---|---|---|---|---|
-| IPL | Royal Challengers Bengaluru | 1114 | 2.6 | 54% | 81% | 0.30 | -0.26 | -0.29 |
-| IPL | Chennai Super Kings | 1081 | 2.8 | 46% | 81% | 0.22 | -0.25 | -0.34 |
-| IPL | Mumbai Indians | 1105 | 2.9 | 41% | 76% | 0.42 | -0.31 | -0.70 |
-| IPL | Gujarat Titans | 1135 | 2.6 | 39% | 81% | 0.12 | +0.04 | -0.21 |
-| IPL | Delhi Capitals | 1068 | 2.3 | 38% | 76% | 0.33 | -0.42 | -0.35 |
-| IPL | Rajasthan Royals | 1144 | 2.3 | 37% | 78% | 0.22 | -0.32 | -0.56 |
-| IPL | Kolkata Knight Riders | 980 | 3.0 | 36% | 81% | 0.13 | -0.12 | -0.25 |
-| IPL | Sunrisers Hyderabad | 1105 | 3.4 | 35% | 79% | 0.34 | -0.46 | -0.66 |
-| IPL | Punjab Kings | 1078 | 3.0 | 30% | 70% | 0.59 | -0.87 | -0.89 |
-| IPL | Lucknow Super Giants | 1062 | 3.1 | 29% | 80% | 0.15 | -0.29 | -0.54 |
-| Men's T20Is (full members) | India | 1650 | 2.9 | 41% | 80% | 0.29 | +0.64 | +0.26 |
-| Men's T20Is (full members) | Sri Lanka | 1103 | 2.6 | 38% | 77% | 0.28 | +0.49 | -0.41 |
-| Men's T20Is (full members) | Pakistan | 1205 | 2.5 | 38% | 75% | 0.33 | +0.56 | -0.04 |
-| Men's T20Is (full members) | Zimbabwe | 893 | 2.6 | 35% | 76% | 0.30 | +0.28 | -0.51 |
-| Men's T20Is (full members) | New Zealand | 1313 | 2.7 | 35% | 72% | 0.46 | +0.13 | -0.32 |
-| Men's T20Is (full members) | Bangladesh | 944 | 2.8 | 34% | 75% | 0.35 | +0.39 | +0.34 |
-| Men's T20Is (full members) | Ireland | 490 | 2.3 | 34% | 80% | 0.16 | +0.35 | -0.71 |
-| Men's T20Is (full members) | South Africa | 1026 | 3.0 | 32% | 72% | 0.44 | +0.13 | -0.43 |
-| Men's T20Is (full members) | Australia | 803 | 4.6 | 31% | 72% | 0.36 | +0.49 | -0.35 |
-| Men's T20Is (full members) | England | 938 | 3.3 | 31% | 78% | 0.29 | +0.08 | -0.26 |
-| Men's T20Is (full members) | West Indies | 1231 | 3.8 | 30% | 70% | 0.48 | +0.25 | -0.81 |
+| IPL | Royal Challengers Bengaluru | 1114 | 2.6 | 53% | 82% | 0.27 | -0.23 | -0.27 |
+| IPL | Chennai Super Kings | 1081 | 2.8 | 46% | 83% | 0.20 | -0.24 | -0.34 |
+| IPL | Mumbai Indians | 1105 | 2.9 | 39% | 76% | 0.41 | -0.31 | -0.65 |
+| IPL | Delhi Capitals | 1068 | 2.3 | 38% | 77% | 0.30 | -0.52 | -0.32 |
+| IPL | Gujarat Titans | 1135 | 2.6 | 38% | 81% | 0.13 | -0.07 | -0.17 |
+| IPL | Rajasthan Royals | 1144 | 2.3 | 37% | 79% | 0.21 | -0.41 | -0.53 |
+| IPL | Kolkata Knight Riders | 980 | 3.0 | 36% | 82% | 0.14 | -0.25 | -0.25 |
+| IPL | Sunrisers Hyderabad | 1109 | 3.4 | 36% | 80% | 0.32 | -0.45 | -0.62 |
+| IPL | Punjab Kings | 1080 | 2.9 | 31% | 71% | 0.54 | -0.81 | -0.86 |
+| IPL | Lucknow Super Giants | 1066 | 3.1 | 29% | 81% | 0.15 | -0.37 | -0.52 |
+| Men's T20Is (full members) | India | 1660 | 2.9 | 41% | 80% | 0.28 | +0.63 | +0.30 |
+| Men's T20Is (full members) | Pakistan | 1205 | 2.5 | 38% | 76% | 0.32 | +0.47 | -0.07 |
+| Men's T20Is (full members) | Sri Lanka | 1103 | 2.6 | 37% | 77% | 0.27 | +0.40 | -0.43 |
+| Men's T20Is (full members) | Zimbabwe | 893 | 2.6 | 36% | 77% | 0.30 | +0.22 | -0.54 |
+| Men's T20Is (full members) | New Zealand | 1313 | 2.7 | 35% | 73% | 0.43 | +0.09 | -0.31 |
+| Men's T20Is (full members) | Bangladesh | 946 | 2.8 | 35% | 75% | 0.33 | +0.30 | +0.32 |
+| Men's T20Is (full members) | Ireland | 490 | 2.3 | 34% | 81% | 0.14 | +0.30 | -0.74 |
+| Men's T20Is (full members) | South Africa | 1026 | 3.0 | 32% | 73% | 0.41 | +0.00 | -0.40 |
+| Men's T20Is (full members) | Australia | 877 | 4.5 | 31% | 74% | 0.34 | +0.40 | -0.36 |
+| Men's T20Is (full members) | West Indies | 1232 | 3.8 | 29% | 70% | 0.45 | +0.17 | -0.78 |
+| Men's T20Is (full members) | England | 1018 | 3.2 | 29% | 77% | 0.28 | +0.07 | -0.23 |
 
 _Expected values only: nothing here says what another bowler would actually have done._
 
@@ -163,32 +163,32 @@ in 5,442 of 21,321 overs (26%):
 - powerplay spin->pace: 1,626 overs
 
 Of the old model's clear calls, 446 of 1487 changed type. Unusual options worth
-considering: IPL 4.9% of overs, Men's T20Is (full members) 2.2% of overs.
+considering: IPL 4.4% of overs, Men's T20Is (full members) 2.1% of overs.
 
 ## 4. The 10 biggest disagreements of 2026
 
 Only overs labelled "data's call" (gap beyond its margin and 2+ points), ranked by the expected gap, with what the chosen
 over actually did:
 
-1. (IPL) 29 Apr 2026, Mumbai Indians bowling to Sunrisers Hyderabad, over 16 (chasing 244, 193/3): captain chose AM Ghazanfar (expected -16.2 pts for the bowling side), data's call Jasprit Bumrah (-2.2 pts; gap 14.0 ± 5.0). The over went 19 runs, 0 wkt; bowling side's win chance moved -21.1 pts.
-   Why the data favoured it: Jasprit Bumrah: death 8.4 runs and 0.50 wickets an over (456 balls); AM Ghazanfar: 9.8 and 0.44 (67 balls). These batters in this situation: x1.34 runs v Jasprit Bumrah, x1.70 v AM Ghazanfar (phase record, set or new, record v type, required rate).
-2. (IPL) 24 May 2026, Delhi Capitals bowling to Kolkata Knight Riders, over 7 (chasing 204, 55/1): captain chose M Tiwari (expected -9.4 pts for the bowling side), data's call Kuldeep Singh Yadav (+4.0 pts; gap 13.4 ± 5.9). The over went 9 runs, 0 wkt; bowling side's win chance moved -2.9 pts.
-   Why the data favoured it: Kuldeep Singh Yadav: middle-overs 8.4 runs and 0.33 wickets an over (1112 balls); M Tiwari: 9.7 and 0.28 (6 balls). These batters in this situation: x0.99 runs v Kuldeep Singh Yadav, x1.15 v M Tiwari (phase record, set or new, record v type, required rate).
-3. (IPL) 04 Apr 2026, Mumbai Indians bowling to Delhi Capitals, over 9 (chasing 163, 54/2): captain chose Corbin Bosch (expected -13.7 pts for the bowling side), data's call Mitchell Santner (-3.1 pts; gap 10.5 ± 3.1). The over went 12 runs, 0 wkt; bowling side's win chance moved -15.1 pts.
+1. (IPL) 29 Apr 2026, Mumbai Indians bowling to Sunrisers Hyderabad, over 16 (chasing 244, 193/3): captain chose Allah Mohammad Ghazanfar (expected -15.5 pts for the bowling side), data's call Jasprit Bumrah (-2.1 pts; gap 13.4 ± 4.9). The over went 19 runs, 0 wkt; bowling side's win chance moved -20.7 pts.
+   Why the data favoured it: Jasprit Bumrah: death 8.4 runs and 0.50 wickets an over (456 balls); Allah Mohammad Ghazanfar: 9.8 and 0.44 (67 balls). These batters in this situation: x1.34 runs v Jasprit Bumrah, x1.70 v Allah Mohammad Ghazanfar (phase record, set or new, record v type, required rate).
+2. (IPL) 24 May 2026, Delhi Capitals bowling to Kolkata Knight Riders, over 7 (chasing 204, 55/1): captain chose M Tiwari (expected -8.7 pts for the bowling side), data's call Kuldeep Yadav (+3.8 pts; gap 12.5 ± 5.4). The over went 9 runs, 0 wkt; bowling side's win chance moved -2.9 pts.
+   Why the data favoured it: Kuldeep Yadav: middle-overs 8.4 runs and 0.33 wickets an over (1112 balls); M Tiwari: 9.7 and 0.28 (6 balls). These batters in this situation: x0.99 runs v Kuldeep Yadav, x1.15 v M Tiwari (phase record, set or new, record v type, required rate).
+3. (IPL) 04 Apr 2026, Mumbai Indians bowling to Delhi Capitals, over 9 (chasing 163, 54/2): captain chose Corbin Bosch (expected -12.4 pts for the bowling side), data's call Mitchell Santner (-2.6 pts; gap 9.7 ± 2.9). The over went 12 runs, 0 wkt; bowling side's win chance moved -14.0 pts.
    Why the data favoured it: Mitchell Santner: middle-overs 8.5 runs and 0.25 wickets an over (1176 balls); Corbin Bosch: 9.8 and 0.31 (390 balls). Batting hand: Mitchell Santner x0.93 runs v these batters' hands (right-hander (991 balls v that hand); right-hander (991 balls v that hand)); Corbin Bosch x1.01. These batters in this situation: x0.92 runs v Mitchell Santner, x1.24 v Corbin Bosch (phase record, set or new, record v type, required rate).
-4. (IPL) 26 Apr 2026, Kolkata Knight Riders bowling to Lucknow Super Giants, over 12 (chasing 156, 67/2): captain chose Kartik Tyagi (expected -10.5 pts for the bowling side), data's call Sunil Narine (-0.5 pts; gap 10.0 ± 4.1). The over went 7 runs, 0 wkt; bowling side's win chance moved -1.2 pts.
+4. (IPL) 26 Apr 2026, Kolkata Knight Riders bowling to Lucknow Super Giants, over 12 (chasing 156, 67/2): captain chose Kartik Tyagi (expected -9.5 pts for the bowling side), data's call Sunil Narine (-0.2 pts; gap 9.3 ± 3.9). The over went 7 runs, 0 wkt; bowling side's win chance moved -1.0 pts.
    Why the data favoured it: Sunil Narine: middle-overs 6.8 runs and 0.21 wickets an over (1926 balls); Kartik Tyagi: 9.8 and 0.27 (36 balls). Batting hand: Sunil Narine x1.06 runs v these batters' hands (left-hander (818 balls v that hand); left-hander (818 balls v that hand)); Kartik Tyagi x1.00. These batters in this situation: x1.04 runs v Sunil Narine, x1.13 v Kartik Tyagi (phase record, set or new, record v type, required rate).
-5. (IPL) 10 May 2026, Mumbai Indians bowling to Royal Challengers Bengaluru, over 17 (chasing 167, 131/6): captain chose Deepak Chahar (expected -8.1 pts for the bowling side), data's call Jasprit Bumrah (+1.5 pts; gap 9.6 ± 5.7). The over went 6 runs, 0 wkt; bowling side's win chance moved +4.6 pts.
+5. (IPL) 10 May 2026, Mumbai Indians bowling to Royal Challengers Bengaluru, over 17 (chasing 167, 131/6): captain chose Deepak Chahar (expected -8.4 pts for the bowling side), data's call Jasprit Bumrah (+0.5 pts; gap 8.9 ± 5.5). The over went 6 runs, 0 wkt; bowling side's win chance moved +3.3 pts.
    Why the data favoured it: Jasprit Bumrah: death 8.4 runs and 0.49 wickets an over (492 balls); Deepak Chahar: 11.9 and 0.46 (34 balls). These batters in this situation: x1.10 runs v Jasprit Bumrah, x1.11 v Deepak Chahar (phase record, set or new, record v type, required rate).
-6. (Men's T20Is (full members)) 29 Jan 2026, West Indies bowling to South Africa, over 12 (chasing 222, 129/1): captain chose JNT Seales (expected -7.7 pts for the bowling side), data's call Roston Chase (+1.7 pts; gap 9.3 ± 4.3). The over went 25 runs, 0 wkt; bowling side's win chance moved -18.5 pts.
-   Why the data favoured it: Roston Chase: middle-overs 7.1 runs and 0.28 wickets an over (804 balls); JNT Seales: 8.9 and 0.34 (90 balls). Batting hand: Roston Chase x0.91 runs v these batters' hands (left-hander (462 balls v that hand); left-hander (462 balls v that hand)); JNT Seales x1.01. These batters in this situation: x1.33 runs v Roston Chase, x1.53 v JNT Seales (phase record, set or new, record v type, required rate).
-7. (IPL) 09 Apr 2026, Kolkata Knight Riders bowling to Lucknow Super Giants, over 12 (chasing 182, 90/3): captain chose Kartik Tyagi (expected -11.2 pts for the bowling side), data's call Sunil Narine (-2.2 pts; gap 8.9 ± 5.8). The over went 6 runs, 1 wkt; bowling side's win chance moved +3.9 pts.
+6. (Men's T20Is (full members)) 29 Jan 2026, West Indies bowling to South Africa, over 12 (chasing 222, 129/1): captain chose Jayden Seales (expected -7.6 pts for the bowling side), data's call Roston Chase (+1.1 pts; gap 8.7 ± 4.0). The over went 25 runs, 0 wkt; bowling side's win chance moved -18.6 pts.
+   Why the data favoured it: Roston Chase: middle-overs 7.1 runs and 0.28 wickets an over (804 balls); Jayden Seales: 8.9 and 0.34 (90 balls). Batting hand: Roston Chase x0.91 runs v these batters' hands (left-hander (462 balls v that hand); left-hander (462 balls v that hand)); Jayden Seales x1.01. These batters in this situation: x1.33 runs v Roston Chase, x1.53 v Jayden Seales (phase record, set or new, record v type, required rate).
+7. (IPL) 09 Apr 2026, Kolkata Knight Riders bowling to Lucknow Super Giants, over 12 (chasing 182, 90/3): captain chose Kartik Tyagi (expected -10.3 pts for the bowling side), data's call Sunil Narine (-2.1 pts; gap 8.2 ± 5.3). The over went 6 runs, 1 wkt; bowling side's win chance moved +4.3 pts.
    Why the data favoured it: Sunil Narine: middle-overs 6.8 runs and 0.21 wickets an over (1926 balls); Kartik Tyagi: 9.8 and 0.27 (36 balls). These batters in this situation: x1.18 runs v Sunil Narine, x1.23 v Kartik Tyagi (phase record, set or new, record v type, required rate).
-8. (IPL) 24 May 2026, Delhi Capitals bowling to Kolkata Knight Riders, over 13 (chasing 204, 115/3): captain chose M Tiwari (expected -3.3 pts for the bowling side), data's call Axar Patel (+5.0 pts; gap 8.3 ± 4.1). The over went 11 runs, 0 wkt; bowling side's win chance moved -3.2 pts.
+8. (IPL) 24 May 2026, Delhi Capitals bowling to Kolkata Knight Riders, over 13 (chasing 204, 115/3): captain chose M Tiwari (expected -3.7 pts for the bowling side), data's call Axar Patel (+4.5 pts; gap 8.2 ± 3.9). The over went 11 runs, 0 wkt; bowling side's win chance moved -3.6 pts.
    Why the data favoured it: Axar Patel: middle-overs 8.5 runs and 0.28 wickets an over (1086 balls); M Tiwari: 9.7 and 0.28 (6 balls). These batters in this situation: x0.94 runs v Axar Patel, x1.15 v M Tiwari (phase record, set or new, record v type, required rate).
-9. (IPL) 18 Apr 2026, Royal Challengers Bengaluru bowling to Delhi Capitals, over 4 (chasing 176, 22/3): captain chose Rasikh Salam (expected -18.5 pts for the bowling side), data's call Josh Hazlewood (-10.2 pts; gap 8.3 ± 7.0). The over went 9 runs, 0 wkt; bowling side's win chance moved -19.8 pts.
-   Why the data favoured it: Josh Hazlewood: powerplay 8.0 runs and 0.30 wickets an over (414 balls); Rasikh Salam: 10.0 and 0.23 (24 balls). These batters in this situation: x0.92 runs v Josh Hazlewood, x0.91 v Rasikh Salam (phase record, set or new, record v type, required rate).
-10. (IPL) 16 Apr 2026, Punjab Kings bowling to Mumbai Indians, over 8 (67/2): captain chose Xavier Bartlett (expected -10.8 pts for the bowling side), data's call Cooper Connolly (-2.6 pts; gap 8.3 ± 4.5). The over went 7 runs, 0 wkt; bowling side's win chance moved +0.1 pts.
+9. (Men's T20Is (full members)) 16 Feb 2026, Australia bowling to Sri Lanka, over 15 (chasing 182, 121/2): captain chose Marcus Stoinis (expected -3.4 pts for the bowling side), data's call Cooper Connolly (+4.3 pts; gap 7.7 ± 4.8). The over went 20 runs, 0 wkt; bowling side's win chance moved -32.1 pts.
+   Why the data favoured it: Cooper Connolly: middle-overs 6.3 runs and 0.33 wickets an over (311 balls); Marcus Stoinis: 7.6 and 0.31 (797 balls). These batters in this situation: x1.25 runs v Cooper Connolly, x1.35 v Marcus Stoinis (phase record, set or new, record v type, required rate).
+10. (IPL) 16 Apr 2026, Punjab Kings bowling to Mumbai Indians, over 8 (67/2): captain chose Xavier Bartlett (expected -10.1 pts for the bowling side), data's call Cooper Connolly (-2.4 pts; gap 7.7 ± 4.2). The over went 7 runs, 0 wkt; bowling side's win chance moved +0.1 pts.
    Why the data favoured it: Cooper Connolly: middle-overs 8.0 runs and 0.28 wickets an over (353 balls); Xavier Bartlett: 10.1 and 0.26 (304 balls). These batters in this situation: x1.18 runs v Cooper Connolly, x1.24 v Xavier Bartlett (phase record, set or new, record v type, required rate).
 
 What stands out: specialists held back (Jasprit Bumrah, Josh Hazlewood, Sunil Narine, Kuldeep Yadav, Lockie Ferguson)

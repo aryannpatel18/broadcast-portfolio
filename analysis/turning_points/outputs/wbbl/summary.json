@@ -11,26 +11,26 @@
     "wbbl"
    ],
    "team_bucket": {
-    "not_credited_wickets_wins": -4.25,
+    "not_credited_wickets_wins": -4.4,
     "not_credited_wickets_n": 146,
-    "byes_legbyes_penalty_wins": 10.28,
-    "per_match_not_credited_wickets": 0.036
+    "byes_legbyes_penalty_wins": 9.81,
+    "per_match_not_credited_wickets": 0.037
    },
    "history_matches": 501,
    "scored_matches": 160,
    "left_out_thin": 1,
    "matches_in_tables": 159,
    "balls": 38147,
-   "brier": 0.1789,
+   "brier": 0.1784,
    "brier_coin_flip": 0.2452,
-   "dots_raising_chance_pct": 2.6,
-   "max_abs_swing_1st_inns": 0.307,
-   "p99_abs_swing_1st_inns": 0.089,
-   "p99_abs_swing_2nd_inns": 0.142,
-   "median_abs_swing_six": 0.039,
-   "p95_abs_swing_six_1st_inns": 0.096,
+   "dots_raising_chance_pct": 3.2,
+   "max_abs_swing_1st_inns": 0.278,
+   "p99_abs_swing_1st_inns": 0.086,
+   "p99_abs_swing_2nd_inns": 0.143,
+   "median_abs_swing_six": 0.035,
+   "p95_abs_swing_six_1st_inns": 0.089,
    "median_past_matches_per_lookup": 327.22625118113933,
-   "seconds": 38
+   "seconds": 63
   }
  }
 }

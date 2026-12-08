@@ -9,12 +9,20 @@
   "date": "2026-11-01",
   "event": "India tour of New Zealand",
   "match_no": 5,
+  "comp": "t20i_m",
   "result": "New Zealand won by 7 wickets",
-  "data_through": "2026-11-02",
+  "data_through": "2026-12-07",
   "history_matches_used": 3648,
   "history_through": "2026-10-30",
-  "par_method": "Headline par: average score at the end of each over in men's T20Is between full members since 2019 (644 matches). Second line: the same at this ground (14 matches).",
-  "chase_method": "Past full-member men's T20I chases since 2019 (604 with no D/L or reduced overs) at the same over, needing within +-8 runs (+-16 if fewer than 25 match) with wickets lost within +-1. A count of what happened before, not a prediction.",
+  "par_method": "Headline par: average score at the end of each over in full-member men's T20Is since 2019 (644 matches). Second line: the same at this ground (14 matches).",
+  "chase_method": "Past full-member men's T20Is chases since 2019 (604 with no D/L or reduced overs) at the same over, needing within +-8 runs (+-16 if fewer than 25 match) with wickets lost within +-1. A count of what happened before, not a prediction.",
+  "comp_label": "Men's T20I",
+  "tag": "5th T20I",
+  "colours": {
+   "India": "#0A4DA2",
+   "New Zealand": "#141414"
+  },
+  "win_note": "Win chance from past matches in the same state (score, wickets, balls left), built only from matches before this one; the same look-up as Turning Points.",
   "turning": {
    "id": 1539436,
    "comp": "Men's T20I",
@@ -45,258 +53,13 @@
    "battingTeam": "New Zealand",
    "bowlingTeam": "India",
    "situation": "New Zealand 109/2, needing 83 off 54 balls",
-   "before": 60,
-   "after": 78,
+   "before": 61,
+   "after": 77,
    "later": 95,
-   "swing": 17.2,
+   "swing": 16.3,
    "nextBalls": 12,
    "phase": "middle",
    "laterLabel": "12 legal balls later"
-  },
-  "turning_line": {
-   "p": [
-    50,
-    50,
-    50,
-    50,
-    50,
-    50,
-    50,
-    45,
-    45,
-    44,
-    44,
-    44,
-    44,
-    47,
-    47,
-    49,
-    48,
-    47,
-    47,
-    41,
-    41,
-    43,
-    41,
-    40,
-    38,
-    36,
-    44,
-    44,
-    47,
-    47,
-    50,
-    49,
-    51,
-    51,
-    51,
-    51,
-    51,
-    51,
-    51,
-    52,
-    52,
-    52,
-    51,
-    51,
-    51,
-    55,
-    56,
-    57,
-    56,
-    56,
-    57,
-    58,
-    57,
-    61,
-    62,
-    61,
-    65,
-    65,
-    69,
-    69,
-    69,
-    69,
-    73,
-    76,
-    75,
-    74,
-    73,
-    72,
-    71,
-    72,
-    72,
-    74,
-    75,
-    70,
-    69,
-    68,
-    67,
-    66,
-    66,
-    66,
-    66,
-    66,
-    66,
-    67,
-    67,
-    67,
-    68,
-    66,
-    65,
-    66,
-    65,
-    66,
-    64,
-    64,
-    66,
-    65,
-    65,
-    66,
-    64,
-    69,
-    67,
-    64,
-    60,
-    62,
-    60,
-    61,
-    64,
-    63,
-    66,
-    64,
-    63,
-    63,
-    63,
-    63,
-    63,
-    66,
-    65,
-    58,
-    58,
-    62,
-    62,
-    54,
-    55,
-    62,
-    57,
-    70,
-    70,
-    70,
-    71,
-    71,
-    69,
-    69,
-    68,
-    67,
-    66,
-    68,
-    68,
-    69,
-    70,
-    71,
-    71,
-    72,
-    72,
-    72,
-    71,
-    71,
-    70,
-    70,
-    70,
-    70,
-    66,
-    67,
-    66,
-    64,
-    64,
-    65,
-    66,
-    66,
-    67,
-    65,
-    59,
-    53,
-    53,
-    52,
-    52,
-    52,
-    51,
-    50,
-    49,
-    46,
-    47,
-    48,
-    48,
-    46,
-    41,
-    41,
-    41,
-    41,
-    41,
-    56,
-    56,
-    56,
-    55,
-    52,
-    52,
-    52,
-    52,
-    50,
-    46,
-    43,
-    42,
-    43,
-    43,
-    38,
-    40,
-    40,
-    38,
-    36,
-    34,
-    26,
-    22,
-    20,
-    17,
-    17,
-    14,
-    14,
-    11,
-    11,
-    11,
-    10,
-    10,
-    7,
-    5,
-    3,
-    3,
-    1,
-    2,
-    2,
-    2,
-    3,
-    2,
-    4,
-    3,
-    3,
-    3,
-    3,
-    1,
-    1,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0
-   ],
-   "inn2": 125,
-   "bat1": "India",
-   "start": 194,
-   "end": 200
   }
  },
  "overs": [
@@ -321,11 +84,32 @@
    },
    "note": {
     "text": "India 2/0 after 1: 4 below par (6.5).",
-    "sample": "par: 644 full-member T20Is since 2019",
+    "sample": "par: 644 full-member men's T20Is innings since 2019",
     "priority": 1,
     "coverage": "par",
     "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
     "to_verify": false
+   },
+   "balls": [
+    "0",
+    "1",
+    "1",
+    "0",
+    "0",
+    "0"
+   ],
+   "n_del": 6,
+   "bowler": "Jacob Duffy",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: Adam Milne v Abhishek Sharma. 0 outs in 19 balls, 53 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 50
    }
   },
   {
@@ -349,11 +133,37 @@
    },
    "note": {
     "text": "India 5/1 after 2: 9 below par (13.9).",
-    "sample": "par: 643 full-member T20Is since 2019",
+    "sample": "par: 643 full-member men's T20Is innings since 2019",
     "priority": 1,
     "coverage": "par",
     "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
     "to_verify": false
+   },
+   "balls": [
+    "W",
+    "0",
+    "0",
+    "1lb",
+    "0",
+    "2"
+   ],
+   "n_del": 12,
+   "bowler": "Adam Milne",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: Jacob Duffy v Ishan Kishan. 3 outs in 31 balls, 29 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Jacob Duffy v Sanju Samson. 3 outs in 20 balls, 26 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 44
    }
   },
   {
@@ -376,12 +186,33 @@
     }
    },
    "note": {
-    "text": "Ishan Kishan hits Jacob Duffy for six: the first six he has conceded in 30 balls this series.",
+    "text": "Ishan Kishan hits Jacob Duffy for six: the first six Jacob Duffy has conceded in 30 balls this series.",
     "sample": "30 balls in the series",
     "priority": 8,
     "coverage": "clear",
     "coverage_note": "no missing matches in this period",
     "to_verify": false
+   },
+   "balls": [
+    "6",
+    "2",
+    "4",
+    "1",
+    "0",
+    "1"
+   ],
+   "n_del": 18,
+   "bowler": "Jacob Duffy",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Ishan Kishan hits Jacob Duffy for six: the first six Jacob Duffy has conceded in 30 balls this series.",
+     "sample": "30 balls in the series"
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 47
    }
   },
   {
@@ -410,6 +241,38 @@
     "coverage": "clear",
     "coverage_note": "no missing matches in this period",
     "to_verify": false
+   },
+   "balls": [
+    "W",
+    "1",
+    "wd",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "n_del": 25,
+   "bowler": "Adam Milne",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Adam Milne: 75% dot balls in this spell (12 balls), against 43% in the series.",
+     "sample": "54 series balls"
+    },
+    {
+     "type": "stats",
+     "text": "India have hit 2 boundaries after 4 overs, against a series average of 7.2 at this point.",
+     "sample": "8 series innings that reached over 4"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Nathan Smith v Shreyas Iyer. 0 outs in 16 balls, 22 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 37
    }
   },
   {
@@ -438,6 +301,32 @@
     "coverage": "clear",
     "coverage_note": "no missing matches in this period",
     "to_verify": false
+   },
+   "balls": [
+    "6",
+    "1",
+    "4",
+    "1",
+    "4",
+    "0"
+   ],
+   "n_del": 31,
+   "bowler": "Nathan Smith",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "India have hit 5 boundaries after 5 overs, against a series average of 8.6 at this point.",
+     "sample": "8 series innings that reached over 5"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 148 at 7.4 an over (current rate), 163 at 8.4, 178 at 9.4.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 49
    }
   },
   {
@@ -466,6 +355,42 @@
     "coverage": "clear",
     "coverage_note": "no missing matches in this period",
     "to_verify": false
+   },
+   "balls": [
+    "6",
+    "1",
+    "1",
+    "4",
+    "1",
+    "0"
+   ],
+   "n_del": 37,
+   "bowler": "BM Tickner",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Powerplay: 50/2, against an average of 68.8 in the 8 powerplays of this series.",
+     "sample": "8 innings"
+    },
+    {
+     "type": "stats",
+     "text": "India have hit 7 boundaries after 6 overs, against a series average of 10.5 at this point.",
+     "sample": "8 series innings that reached over 6"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Mitchell Santner v Ishan Kishan. 1 out in 44 balls, 79 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Mitchell Santner v Shreyas Iyer. 2 outs in 32 balls, 36 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 50
    }
   },
   {
@@ -494,6 +419,42 @@
     "coverage": "clear",
     "coverage_note": "no missing matches in this period",
     "to_verify": false
+   },
+   "balls": [
+    "6",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "n_del": 43,
+   "bowler": "Mitchell Santner",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "India have hit 8 boundaries after 7 overs, against a series average of 11.4 at this point.",
+     "sample": "8 series innings that reached over 7"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Michael Bracewell v Ishan Kishan. 2 outs in 15 balls, 8 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "partnership",
+     "text": "Ishan Kishan and Shreyas Iyer: 42 off 23 balls for the 3rd wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 174 at 8.7 an over (current rate), 187 at 9.7, 200 at 10.7.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 51
    }
   },
   {
@@ -522,6 +483,43 @@
     "coverage": "clear",
     "coverage_note": "no missing matches in this period",
     "to_verify": false
+   },
+   "balls": [
+    "1",
+    "6",
+    "wd",
+    "1",
+    "0",
+    "1",
+    "1"
+   ],
+   "n_del": 50,
+   "bowler": "Michael Bracewell",
+   "cards": [
+    {
+     "type": "partnership",
+     "text": "50 partnership for the 3rd wicket off 25 balls. Best 3rd-wicket stand in the series before today: 59.",
+     "sample": "4 series games"
+    },
+    {
+     "type": "stats",
+     "text": "India have hit 9 boundaries after 8 overs, against a series average of 12.9 at this point.",
+     "sample": "8 series innings that reached over 8"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Mitchell Santner v Shreyas Iyer. 2 outs in 32 balls, 36 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Mitchell Santner v Ishan Kishan. 1 out in 44 balls, 79 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 57
    }
   },
   {
@@ -550,6 +548,43 @@
     "coverage": "clear",
     "coverage_note": "no missing matches in this period",
     "to_verify": false
+   },
+   "balls": [
+    "1",
+    "0",
+    "4",
+    "wd",
+    "0",
+    "6",
+    "0"
+   ],
+   "n_del": 57,
+   "bowler": "Mitchell Santner",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Ishan Kishan reaches 50 off 28 balls (series best: 15).",
+     "sample": "9 fifties in the series"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Michael Bracewell v Ishan Kishan. 2 outs in 15 balls, 8 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "partnership",
+     "text": "Shreyas Iyer and Ishan Kishan: 65 off 35 balls for the 3rd wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 187 at 9.3 an over (current rate), 198 at 10.3, 209 at 11.3.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 64
    }
   },
   {
@@ -573,11 +608,42 @@
    },
    "note": {
     "text": "India 111/2 after 10: 32 above par (79.3).",
-    "sample": "par: 626 full-member T20Is since 2019",
+    "sample": "par: 626 full-member men's T20Is innings since 2019",
     "priority": 1,
     "coverage": "par",
     "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
     "to_verify": false
+   },
+   "balls": [
+    "6",
+    "4",
+    "6",
+    "1",
+    "6",
+    "4"
+   ],
+   "n_del": 63,
+   "bowler": "Michael Bracewell",
+   "cards": [
+    {
+     "type": "milestone",
+     "text": "Shreyas Iyer is 9 short of 50 (41 off 17).",
+     "sample": "this match"
+    },
+    {
+     "type": "partnership",
+     "text": "Shreyas Iyer and Ishan Kishan: 92 off 41 balls for the 3rd wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 222 at 11.1 an over (current rate), 232 at 12.1, 242 at 13.1.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 75
    }
   },
   {
@@ -601,11 +667,47 @@
    },
    "note": {
     "text": "India 116/3 after 11: 29 above par (87.4).",
-    "sample": "par: 623 full-member T20Is since 2019",
+    "sample": "par: 623 full-member men's T20Is innings since 2019",
     "priority": 1,
     "coverage": "par",
     "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
     "to_verify": false
+   },
+   "balls": [
+    "1",
+    "W",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "n_del": 69,
+   "bowler": "BM Tickner",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: Nathan Smith v Shreyas Iyer. 0 outs in 16 balls, 22 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Nathan Smith v Tilak Varma. 0 outs in 12 balls, 25 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "milestone",
+     "text": "Shreyas Iyer is 6 short of 50 (44 off 20).",
+     "sample": "this match"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 211 at 10.5 an over (current rate), 220 at 11.5, 229 at 12.5.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 71
    }
   },
   {
@@ -634,6 +736,43 @@
     "coverage": "clear",
     "coverage_note": "no missing matches in this period",
     "to_verify": false
+   },
+   "balls": [
+    "2",
+    "4",
+    "wd",
+    "W",
+    "0",
+    "0",
+    "0"
+   ],
+   "n_del": 76,
+   "bowler": "Nathan Smith",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Shreyas Iyer reaches 50 off 22 balls (series best: 15).",
+     "sample": "10 fifties in the series"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Mitchell Santner v Tilak Varma. 0 outs in 25 balls, 27 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Mitchell Santner v Naman Dhir. 1 out in 19 balls, 34 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 205 at 10.2 an over (current rate), 213 at 11.2, 221 at 12.2.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 66
    }
   },
   {
@@ -657,11 +796,37 @@
    },
    "note": {
     "text": "India 129/4 after 13: 25 above par (103.9).",
-    "sample": "par: 616 full-member T20Is since 2019",
+    "sample": "par: 616 full-member men's T20Is innings since 2019",
     "priority": 1,
     "coverage": "par",
     "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
     "to_verify": false
+   },
+   "balls": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "n_del": 82,
+   "bowler": "Mitchell Santner",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: Nathan Smith v Tilak Varma. 0 outs in 12 balls, 25 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 198 at 9.9 an over (current rate), 205 at 10.9, 212 at 11.9.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 66
    }
   },
   {
@@ -690,6 +855,38 @@
     "coverage": "clear",
     "coverage_note": "no missing matches in this period",
     "to_verify": false
+   },
+   "balls": [
+    "1",
+    "nb",
+    "1",
+    "1",
+    "W",
+    "0",
+    "1"
+   ],
+   "n_del": 89,
+   "bowler": "Nathan Smith",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Nathan Smith: 46% dot balls in this spell (13 balls), against 27% in the series.",
+     "sample": "55 series balls"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Mitchell Santner v Naman Dhir. 1 out in 19 balls, 34 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 191 at 9.6 an over (current rate), 197 at 10.6, 203 at 11.6.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 64
    }
   },
   {
@@ -713,11 +910,32 @@
    },
    "note": {
     "text": "India 144/5 after 15: 23 above par (120.9).",
-    "sample": "par: 610 full-member T20Is since 2019",
+    "sample": "par: 610 full-member men's T20Is innings since 2019",
     "priority": 1,
     "coverage": "par",
     "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
     "to_verify": false
+   },
+   "balls": [
+    "1",
+    "3",
+    "0",
+    "1",
+    "4",
+    "1"
+   ],
+   "n_del": 95,
+   "bowler": "Mitchell Santner",
+   "cards": [
+    {
+     "type": "projected",
+     "text": "Projected score: 192 at 9.6 an over (current rate), 197 at 10.6, 202 at 11.6.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 65
    }
   },
   {
@@ -741,11 +959,32 @@
    },
    "note": {
     "text": "India 152/5 after 16: 22 above par (130.4).",
-    "sample": "par: 603 full-member T20Is since 2019",
+    "sample": "par: 603 full-member men's T20Is innings since 2019",
     "priority": 1,
     "coverage": "par",
     "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
     "to_verify": false
+   },
+   "balls": [
+    "1",
+    "1",
+    "0",
+    "4",
+    "1",
+    "1"
+   ],
+   "n_del": 101,
+   "bowler": "BM Tickner",
+   "cards": [
+    {
+     "type": "projected",
+     "text": "Projected score: 190 at 9.5 an over (current rate), 194 at 10.5, 198 at 11.5.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 63
    }
   },
   {
@@ -769,11 +1008,37 @@
    },
    "note": {
     "text": "India 161/5 after 17: 21 above par (140.1).",
-    "sample": "par: 601 full-member T20Is since 2019",
+    "sample": "par: 601 full-member men's T20Is innings since 2019",
     "priority": 1,
     "coverage": "par",
     "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
     "to_verify": false
+   },
+   "balls": [
+    "0",
+    "4",
+    "0",
+    "1",
+    "4",
+    "0"
+   ],
+   "n_del": 107,
+   "bowler": "Adam Milne",
+   "cards": [
+    {
+     "type": "partnership",
+     "text": "Nithish Kumar Reddy and Naman Dhir: 28 off 20 balls for the 6th wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 189 at 9.5 an over (current rate), 192 at 10.5, 195 at 11.5.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 63
    }
   },
   {
@@ -797,11 +1062,37 @@
    },
    "note": {
     "text": "India 172/5 after 18: 22 above par (149.9).",
-    "sample": "par: 597 full-member T20Is since 2019",
+    "sample": "par: 597 full-member men's T20Is innings since 2019",
     "priority": 1,
     "coverage": "par",
     "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
     "to_verify": false
+   },
+   "balls": [
+    "6",
+    "0",
+    "1",
+    "4",
+    "0",
+    "0"
+   ],
+   "n_del": 113,
+   "bowler": "Jacob Duffy",
+   "cards": [
+    {
+     "type": "partnership",
+     "text": "Nithish Kumar Reddy and Naman Dhir: 39 off 26 balls for the 6th wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 191 at 9.6 an over (current rate), 193 at 10.6, 195 at 11.6.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 63
    }
   },
   {
@@ -825,11 +1116,32 @@
    },
    "note": {
     "text": "India 184/6 after 19: 24 above par (159.8).",
-    "sample": "par: 593 full-member T20Is since 2019",
+    "sample": "par: 593 full-member men's T20Is innings since 2019",
     "priority": 1,
     "coverage": "par",
     "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
     "to_verify": false
+   },
+   "balls": [
+    "1",
+    "6",
+    "0",
+    "W",
+    "1",
+    "4"
+   ],
+   "n_del": 119,
+   "bowler": "BM Tickner",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "India 184/6 after 19: 24 above par (159.8).",
+     "sample": "par: 593 full-member men's T20Is innings since 2019"
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 62
    }
   },
   {
@@ -858,6 +1170,27 @@
     "coverage": "clear",
     "coverage_note": "no missing matches in this period",
     "to_verify": false
+   },
+   "balls": [
+    "1",
+    "W",
+    "1b",
+    "4",
+    "W",
+    "1"
+   ],
+   "n_del": 125,
+   "bowler": "Adam Milne",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Adam Milne 4-19 (4 ov): the best figures of the series (previous best 4-21).",
+     "sample": "4 series games + today"
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 70
    }
   },
   {
@@ -888,15 +1221,46 @@
     "won": 23,
     "pct": 28,
     "line": "Teams in this spot have won 23 of 83 chases (28%).",
-    "method": "Full-member men's T20I chases since 2019 (no D/L) after 1 overs, needing 178-194, 0-1 down. A count of past results, not a prediction."
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 1 overs, needing 178-194, 0-1 down. A count of past results, not a prediction."
    },
    "note": {
     "text": "Teams in this spot have won 23 of 83 chases (28%).",
-    "sample": "Full-member men's T20I chases since 2019 (no D/L) after 1 overs, needing 178-194, 0-1 down. A count of past results, not a prediction.",
+    "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 1 overs, needing 178-194, 0-1 down. A count of past results, not a prediction.",
     "priority": 1,
     "coverage": "par",
     "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
     "to_verify": false
+   },
+   "balls": [
+    "0",
+    "0",
+    "1",
+    "1",
+    "4",
+    "0"
+   ],
+   "n_del": 131,
+   "bowler": "Bhuvneshwar Kumar",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: Arshdeep Singh v Finn Allen. 1 out in 49 balls, 85 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Arshdeep Singh v Tim Seifert. 4 outs in 26 balls, 43 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 23 of 83 chases (28%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 1 overs, needing 178-194, 0-1 down. A count of past results, not a prediction."
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 68
    }
   },
   {
@@ -927,15 +1291,48 @@
     "won": 24,
     "pct": 31,
     "line": "Teams in this spot have won 24 of 78 chases (31%).",
-    "method": "Full-member men's T20I chases since 2019 (no D/L) after 2 overs, needing 174-190, 0-2 down. A count of past results, not a prediction."
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 2 overs, needing 174-190, 0-2 down. A count of past results, not a prediction."
    },
    "note": {
     "text": "Teams in this spot have won 24 of 78 chases (31%).",
-    "sample": "Full-member men's T20I chases since 2019 (no D/L) after 2 overs, needing 174-190, 0-2 down. A count of past results, not a prediction.",
+    "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 2 overs, needing 174-190, 0-2 down. A count of past results, not a prediction.",
     "priority": 1,
     "coverage": "par",
     "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
     "to_verify": false
+   },
+   "balls": [
+    "1",
+    "wd",
+    "1",
+    "W",
+    "wd",
+    "0",
+    "0",
+    "0"
+   ],
+   "n_del": 139,
+   "bowler": "Arshdeep Singh",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: Bhuvneshwar Kumar v Tim Seifert. 0 outs in 20 balls, 27 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Bhuvneshwar Kumar v Daryl Mitchell. 1 out in 16 balls, 22 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 24 of 78 chases (31%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 2 overs, needing 174-190, 0-2 down. A count of past results, not a prediction."
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 71
    }
   },
   {
@@ -966,7 +1363,7 @@
     "won": 25,
     "pct": 32,
     "line": "Teams in this spot have won 25 of 77 chases (32%).",
-    "method": "Full-member men's T20I chases since 2019 (no D/L) after 3 overs, needing 169-185, 0-2 down. A count of past results, not a prediction."
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 3 overs, needing 169-185, 0-2 down. A count of past results, not a prediction."
    },
    "note": {
     "text": "Bhuvneshwar Kumar: 58% dot balls in this spell (12 balls), against 21% in the series.",
@@ -975,6 +1372,42 @@
     "coverage": "clear",
     "coverage_note": "no missing matches in this period",
     "to_verify": false
+   },
+   "balls": [
+    "0",
+    "0",
+    "0",
+    "4",
+    "0",
+    "1"
+   ],
+   "n_del": 145,
+   "bowler": "Bhuvneshwar Kumar",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Bhuvneshwar Kumar: 58% dot balls in this spell (12 balls), against 21% in the series.",
+     "sample": "75 series balls"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Arshdeep Singh v Tim Seifert. 4 outs in 26 balls, 43 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Arshdeep Singh v Daryl Mitchell. 3 outs in 58 balls, 106 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 25 of 77 chases (32%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 3 overs, needing 169-185, 0-2 down. A count of past results, not a prediction."
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 70
    }
   },
   {
@@ -1005,7 +1438,7 @@
     "won": 20,
     "pct": 29,
     "line": "Teams in this spot have won 20 of 69 chases (29%).",
-    "method": "Full-member men's T20I chases since 2019 (no D/L) after 4 overs, needing 159-175, 0-2 down. A count of past results, not a prediction."
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 4 overs, needing 159-175, 0-2 down. A count of past results, not a prediction."
    },
    "note": {
     "text": "Arshdeep Singh: 50% dot balls in this spell (12 balls), against 32% in the series.",
@@ -1014,6 +1447,42 @@
     "coverage": "clear",
     "coverage_note": "no missing matches in this period",
     "to_verify": false
+   },
+   "balls": [
+    "2",
+    "0",
+    "1",
+    "1",
+    "6",
+    "0"
+   ],
+   "n_del": 151,
+   "bowler": "Arshdeep Singh",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Arshdeep Singh: 50% dot balls in this spell (12 balls), against 32% in the series.",
+     "sample": "96 series balls"
+    },
+    {
+     "type": "stats",
+     "text": "New Zealand have hit 3 boundaries after 4 overs, against a series average of 7.2 at this point.",
+     "sample": "8 series innings that reached over 4"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Prince Yadav v Daryl Mitchell. 0 outs in 13 balls, 29 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 20 of 69 chases (29%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 4 overs, needing 159-175, 0-2 down. A count of past results, not a prediction."
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 67
    }
   },
   {
@@ -1044,7 +1513,7 @@
     "won": 25,
     "pct": 33,
     "line": "Teams in this spot have won 25 of 76 chases (33%).",
-    "method": "Full-member men's T20I chases since 2019 (no D/L) after 5 overs, needing 145-161, 0-2 down. A count of past results, not a prediction."
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 5 overs, needing 145-161, 0-2 down. A count of past results, not a prediction."
    },
    "note": {
     "text": "New Zealand have hit 5 boundaries after 5 overs, against a series average of 8.6 at this point.",
@@ -1053,6 +1522,42 @@
     "coverage": "clear",
     "coverage_note": "no missing matches in this period",
     "to_verify": false
+   },
+   "balls": [
+    "6",
+    "6",
+    "0",
+    "1",
+    "0",
+    "1"
+   ],
+   "n_del": 157,
+   "bowler": "Prince Yadav",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "New Zealand have hit 5 boundaries after 5 overs, against a series average of 8.6 at this point.",
+     "sample": "8 series innings that reached over 5"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Bhuvneshwar Kumar v Tim Seifert. 0 outs in 20 balls, 27 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Bhuvneshwar Kumar v Daryl Mitchell. 1 out in 16 balls, 22 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "partnership",
+     "text": "Tim Seifert and Daryl Mitchell: 30 off 21 balls for the 2nd wicket.",
+     "sample": "this match"
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 66
    }
   },
   {
@@ -1083,7 +1588,7 @@
     "won": 39,
     "pct": 48,
     "line": "Teams in this spot have won 39 of 82 chases (48%).",
-    "method": "Full-member men's T20I chases since 2019 (no D/L) after 6 overs, needing 125-141, 0-2 down. A count of past results, not a prediction."
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 6 overs, needing 125-141, 0-2 down. A count of past results, not a prediction."
    },
    "note": {
     "text": "50 partnership for the 2nd wicket off 27 balls. Best 2nd-wicket stand in the series before today: 86.",
@@ -1092,6 +1597,42 @@
     "coverage": "clear",
     "coverage_note": "no missing matches in this period",
     "to_verify": false
+   },
+   "balls": [
+    "0",
+    "4",
+    "6",
+    "6",
+    "0",
+    "4"
+   ],
+   "n_del": 163,
+   "bowler": "Bhuvneshwar Kumar",
+   "cards": [
+    {
+     "type": "partnership",
+     "text": "50 partnership for the 2nd wicket off 27 balls. Best 2nd-wicket stand in the series before today: 86.",
+     "sample": "4 series games"
+    },
+    {
+     "type": "stats",
+     "text": "Powerplay: 59/1, against an average of 68.8 in the 8 powerplays of this series.",
+     "sample": "8 innings"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Varun Chakravarthy v Daryl Mitchell. 0 outs in 16 balls, 13 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "milestone",
+     "text": "Tim Seifert is 9 short of 50 (41 off 25).",
+     "sample": "this match"
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 52
    }
   },
   {
@@ -1122,15 +1663,52 @@
     "won": 35,
     "pct": 44,
     "line": "Teams in this spot have won 35 of 79 chases (44%).",
-    "method": "Full-member men's T20I chases since 2019 (no D/L) after 7 overs, needing 114-130, 0-2 down. A count of past results, not a prediction."
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 7 overs, needing 114-130, 0-2 down. A count of past results, not a prediction."
    },
    "note": {
     "text": "Teams in this spot have won 35 of 79 chases (44%).",
-    "sample": "Full-member men's T20I chases since 2019 (no D/L) after 7 overs, needing 114-130, 0-2 down. A count of past results, not a prediction.",
+    "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 7 overs, needing 114-130, 0-2 down. A count of past results, not a prediction.",
     "priority": 1,
     "coverage": "par",
     "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
     "to_verify": false
+   },
+   "balls": [
+    "1",
+    "1",
+    "wd",
+    "1",
+    "1",
+    "6",
+    "0"
+   ],
+   "n_del": 170,
+   "bowler": "Varun Chakravarthy",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: Prince Yadav v Daryl Mitchell. 0 outs in 13 balls, 29 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "milestone",
+     "text": "Tim Seifert is 7 short of 50 (43 off 27).",
+     "sample": "this match"
+    },
+    {
+     "type": "partnership",
+     "text": "Tim Seifert and Daryl Mitchell: 61 off 33 balls for the 2nd wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 35 of 79 chases (44%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 7 overs, needing 114-130, 0-2 down. A count of past results, not a prediction."
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 46
    }
   },
   {
@@ -1161,15 +1739,51 @@
     "won": 28,
     "pct": 42,
     "line": "Teams in this spot have won 28 of 66 chases (42%).",
-    "method": "Full-member men's T20I chases since 2019 (no D/L) after 8 overs, needing 103-119, 0-2 down. A count of past results, not a prediction."
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 8 overs, needing 103-119, 0-2 down. A count of past results, not a prediction."
    },
    "note": {
     "text": "Teams in this spot have won 28 of 66 chases (42%).",
-    "sample": "Full-member men's T20I chases since 2019 (no D/L) after 8 overs, needing 103-119, 0-2 down. A count of past results, not a prediction.",
+    "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 8 overs, needing 103-119, 0-2 down. A count of past results, not a prediction.",
     "priority": 1,
     "coverage": "par",
     "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
     "to_verify": false
+   },
+   "balls": [
+    "0",
+    "1",
+    "2lb",
+    "6",
+    "1",
+    "1"
+   ],
+   "n_del": 176,
+   "bowler": "Prince Yadav",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: Varun Chakravarthy v Daryl Mitchell. 0 outs in 16 balls, 13 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "milestone",
+     "text": "Tim Seifert is 5 short of 50 (45 off 30).",
+     "sample": "this match"
+    },
+    {
+     "type": "partnership",
+     "text": "Tim Seifert and Daryl Mitchell: 72 off 39 balls for the 2nd wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 28 of 66 chases (42%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 8 overs, needing 103-119, 0-2 down. A count of past results, not a prediction."
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 40
    }
   },
   {
@@ -1200,15 +1814,46 @@
     "won": 36,
     "pct": 43,
     "line": "Teams in this spot have won 36 of 84 chases (43%).",
-    "method": "Full-member men's T20I chases since 2019 (no D/L) after 9 overs, needing 100-116, 1-3 down. A count of past results, not a prediction."
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 9 overs, needing 100-116, 1-3 down. A count of past results, not a prediction."
    },
    "note": {
     "text": "Teams in this spot have won 36 of 84 chases (43%).",
-    "sample": "Full-member men's T20I chases since 2019 (no D/L) after 9 overs, needing 100-116, 1-3 down. A count of past results, not a prediction.",
+    "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 9 overs, needing 100-116, 1-3 down. A count of past results, not a prediction.",
     "priority": 1,
     "coverage": "par",
     "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
     "to_verify": false
+   },
+   "balls": [
+    "0",
+    "1",
+    "W",
+    "0",
+    "1",
+    "1"
+   ],
+   "n_del": 182,
+   "bowler": "Varun Chakravarthy",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: Nithish Kumar Reddy v Glenn Phillips. 1 out in 38 balls, 86 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "milestone",
+     "text": "Tim Seifert is 3 short of 50 (47 off 33).",
+     "sample": "this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 36 of 84 chases (43%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 9 overs, needing 100-116, 1-3 down. A count of past results, not a prediction."
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 55
    }
   },
   {
@@ -1239,7 +1884,7 @@
     "won": 37,
     "pct": 47,
     "line": "Teams in this spot have won 37 of 78 chases (47%).",
-    "method": "Full-member men's T20I chases since 2019 (no D/L) after 10 overs, needing 88-104, 1-3 down. A count of past results, not a prediction."
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 10 overs, needing 88-104, 1-3 down. A count of past results, not a prediction."
    },
    "note": {
     "text": "Tim Seifert reaches 50 off 34 balls (series best: 15).",
@@ -1248,6 +1893,32 @@
     "coverage": "clear",
     "coverage_note": "no missing matches in this period",
     "to_verify": false
+   },
+   "balls": [
+    "6",
+    "1",
+    "0",
+    "0",
+    "1",
+    "4"
+   ],
+   "n_del": 188,
+   "bowler": "Nithish Kumar Reddy",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Tim Seifert reaches 50 off 34 balls (series best: 15).",
+     "sample": "11 fifties in the series"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 37 of 78 chases (47%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 10 overs, needing 88-104, 1-3 down. A count of past results, not a prediction."
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 46
    }
   },
   {
@@ -1278,15 +1949,51 @@
     "won": 38,
     "pct": 59,
     "line": "Teams in this spot have won 38 of 64 chases (59%).",
-    "method": "Full-member men's T20I chases since 2019 (no D/L) after 11 overs, needing 75-91, 1-3 down. A count of past results, not a prediction."
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 11 overs, needing 75-91, 1-3 down. A count of past results, not a prediction."
    },
    "note": {
     "text": "Teams in this spot have won 38 of 64 chases (59%).",
-    "sample": "Full-member men's T20I chases since 2019 (no D/L) after 11 overs, needing 75-91, 1-3 down. A count of past results, not a prediction.",
+    "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 11 overs, needing 75-91, 1-3 down. A count of past results, not a prediction.",
     "priority": 1,
     "coverage": "par",
     "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
     "to_verify": false
+   },
+   "balls": [
+    "4",
+    "1",
+    "1",
+    "1",
+    "6",
+    "0"
+   ],
+   "n_del": 194,
+   "bowler": "Abhishek Sharma",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: Arshdeep Singh v Glenn Phillips. 1 out in 41 balls, 64 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Arshdeep Singh v Tim Seifert. 4 outs in 26 balls, 43 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "partnership",
+     "text": "Glenn Phillips and Tim Seifert: 27 off 15 balls for the 3rd wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 38 of 64 chases (59%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 11 overs, needing 75-91, 1-3 down. A count of past results, not a prediction."
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 39
    }
   },
   {
@@ -1317,15 +2024,51 @@
     "won": 51,
     "pct": 73,
     "line": "Teams in this spot have won 51 of 70 chases (73%).",
-    "method": "Full-member men's T20I chases since 2019 (no D/L) after 12 overs, needing 64-80, 1-3 down. A count of past results, not a prediction."
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 12 overs, needing 64-80, 1-3 down. A count of past results, not a prediction."
    },
    "note": {
     "text": "Teams in this spot have won 51 of 70 chases (73%).",
-    "sample": "Full-member men's T20I chases since 2019 (no D/L) after 12 overs, needing 64-80, 1-3 down. A count of past results, not a prediction.",
+    "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 12 overs, needing 64-80, 1-3 down. A count of past results, not a prediction.",
     "priority": 1,
     "coverage": "par",
     "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
     "to_verify": false
+   },
+   "balls": [
+    "0",
+    "1",
+    "1",
+    "1",
+    "4",
+    "4"
+   ],
+   "n_del": 200,
+   "bowler": "Arshdeep Singh",
+   "cards": [
+    {
+     "type": "turning",
+     "text": "Turning point: 2 boundaries off Arshdeep Singh. New Zealand 61% before, 77% after.",
+     "sample": "win chance from past matches in the same state"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Varun Chakravarthy v Glenn Phillips. 0 outs in 15 balls, 24 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "partnership",
+     "text": "Glenn Phillips and Tim Seifert: 38 off 21 balls for the 3rd wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 51 of 70 chases (73%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 12 overs, needing 64-80, 1-3 down. A count of past results, not a prediction."
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 23
    }
   },
   {
@@ -1356,7 +2099,7 @@
     "won": 66,
     "pct": 84,
     "line": "Teams in this spot have won 66 of 79 chases (84%).",
-    "method": "Full-member men's T20I chases since 2019 (no D/L) after 13 overs, needing 46-62, 1-3 down. A count of past results, not a prediction."
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 13 overs, needing 46-62, 1-3 down. A count of past results, not a prediction."
    },
    "note": {
     "text": "50 partnership for the 3rd wicket off 25 balls. Best 3rd-wicket stand in the series before today: 59.",
@@ -1365,6 +2108,42 @@
     "coverage": "clear",
     "coverage_note": "no missing matches in this period",
     "to_verify": false
+   },
+   "balls": [
+    "4",
+    "4",
+    "1",
+    "4",
+    "1",
+    "4"
+   ],
+   "n_del": 206,
+   "bowler": "Varun Chakravarthy",
+   "cards": [
+    {
+     "type": "partnership",
+     "text": "50 partnership for the 3rd wicket off 25 balls. Best 3rd-wicket stand in the series before today: 59.",
+     "sample": "4 series games"
+    },
+    {
+     "type": "stats",
+     "text": "New Zealand have hit 21 boundaries after 13 overs, against a series average of 17.5 at this point.",
+     "sample": "8 series innings that reached over 13"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Prince Yadav v Glenn Phillips. 0 outs in 18 balls, 33 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 66 of 79 chases (84%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 13 overs, needing 46-62, 1-3 down. A count of past results, not a prediction."
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 12
    }
   },
   {
@@ -1395,7 +2174,7 @@
     "won": 59,
     "pct": 92,
     "line": "Teams in this spot have won 59 of 64 chases (92%).",
-    "method": "Full-member men's T20I chases since 2019 (no D/L) after 14 overs, needing 34-50, 1-3 down. A count of past results, not a prediction."
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 14 overs, needing 34-50, 1-3 down. A count of past results, not a prediction."
    },
    "note": {
     "text": "New Zealand have hit 23 boundaries after 14 overs, against a series average of 19.2 at this point.",
@@ -1404,6 +2183,42 @@
     "coverage": "clear",
     "coverage_note": "no missing matches in this period",
     "to_verify": false
+   },
+   "balls": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "4",
+    "4"
+   ],
+   "n_del": 212,
+   "bowler": "Prince Yadav",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "New Zealand have hit 23 boundaries after 14 overs, against a series average of 19.2 at this point.",
+     "sample": "8 series innings that reached over 14"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Varun Chakravarthy v Glenn Phillips. 0 outs in 15 balls, 24 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "partnership",
+     "text": "Glenn Phillips and Tim Seifert: 68 off 33 balls for the 3rd wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 59 of 64 chases (92%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 14 overs, needing 34-50, 1-3 down. A count of past results, not a prediction."
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 5
    }
   },
   {
@@ -1434,7 +2249,7 @@
     "won": 60,
     "pct": 95,
     "line": "Teams in this spot have won 60 of 63 chases (95%).",
-    "method": "Full-member men's T20I chases since 2019 (no D/L) after 15 overs, needing 21-37, 1-3 down. A count of past results, not a prediction."
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 15 overs, needing 21-37, 1-3 down. A count of past results, not a prediction."
    },
    "note": {
     "text": "New Zealand have hit 25 boundaries after 15 overs, against a series average of 17.7 at this point.",
@@ -1443,6 +2258,42 @@
     "coverage": "clear",
     "coverage_note": "no missing matches in this period",
     "to_verify": false
+   },
+   "balls": [
+    "6",
+    "0",
+    "6",
+    "0",
+    "0",
+    "1"
+   ],
+   "n_del": 218,
+   "bowler": "Varun Chakravarthy",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "New Zealand have hit 25 boundaries after 15 overs, against a series average of 17.7 at this point.",
+     "sample": "7 series innings that reached over 15"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Nithish Kumar Reddy v Glenn Phillips. 1 out in 38 balls, 86 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "partnership",
+     "text": "Glenn Phillips and Tim Seifert: 81 off 39 balls for the 3rd wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 60 of 63 chases (95%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 15 overs, needing 21-37, 1-3 down. A count of past results, not a prediction."
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 3
    }
   },
   {
@@ -1473,7 +2324,7 @@
     "won": 69,
     "pct": 93,
     "line": "Teams in this spot have won 69 of 74 chases (93%).",
-    "method": "Full-member men's T20I chases since 2019 (no D/L) after 16 overs, needing 14-30, 2-4 down. A count of past results, not a prediction."
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 16 overs, needing 14-30, 2-4 down. A count of past results, not a prediction."
    },
    "note": {
     "text": "New Zealand have hit 26 boundaries after 16 overs, against a series average of 19.4 at this point.",
@@ -1482,6 +2333,42 @@
     "coverage": "clear",
     "coverage_note": "no missing matches in this period",
     "to_verify": false
+   },
+   "balls": [
+    "1",
+    "4",
+    "W",
+    "1",
+    "0",
+    "1"
+   ],
+   "n_del": 224,
+   "bowler": "Nithish Kumar Reddy",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "New Zealand have hit 26 boundaries after 16 overs, against a series average of 19.4 at this point.",
+     "sample": "7 series innings that reached over 16"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Arshdeep Singh v Glenn Phillips. 1 out in 41 balls, 64 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Arshdeep Singh v Bevon Jacobs. 0 outs in 12 balls, 19 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "milestone",
+     "text": "Glenn Phillips is 10 short of 50 (40 off 26).",
+     "sample": "this match"
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 4
    }
   },
   {
@@ -1512,7 +2399,7 @@
     "won": 56,
     "pct": 100,
     "line": "Teams in this spot have won 56 of 56 chases (100%).",
-    "method": "Full-member men's T20I chases since 2019 (no D/L) after 17 overs, needing 0-15, 2-4 down. A count of past results, not a prediction."
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 17 overs, needing 0-15, 2-4 down. A count of past results, not a prediction."
    },
    "note": {
     "text": "Glenn Phillips reaches 50 off 29 balls (series best: 15).",
@@ -1521,6 +2408,42 @@
     "coverage": "clear",
     "coverage_note": "no missing matches in this period",
     "to_verify": false
+   },
+   "balls": [
+    "0",
+    "6",
+    "4",
+    "0",
+    "4",
+    "1"
+   ],
+   "n_del": 230,
+   "bowler": "Arshdeep Singh",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Glenn Phillips reaches 50 off 29 balls (series best: 15).",
+     "sample": "12 fifties in the series"
+    },
+    {
+     "type": "stats",
+     "text": "New Zealand have hit 29 boundaries after 17 overs, against a series average of 21.3 at this point.",
+     "sample": "7 series innings that reached over 17"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Bhuvneshwar Kumar v Glenn Phillips. 0 outs in 19 balls, 43 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Bhuvneshwar Kumar v Bevon Jacobs. 0 outs in 13 balls, 26 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 1
    }
   },
   {
@@ -1554,7 +2477,107 @@
     "coverage": "clear",
     "coverage_note": "no missing matches in this period",
     "to_verify": false
+   },
+   "balls": [
+    "2",
+    "0",
+    "0",
+    "0",
+    "4",
+    "4"
+   ],
+   "n_del": 236,
+   "bowler": "Bhuvneshwar Kumar",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "New Zealand win with 12 balls to spare: 195/3 chasing 192.",
+     "sample": "this match"
+    },
+    {
+     "type": "stats",
+     "text": "New Zealand have hit 31 boundaries after 18 overs, against a series average of 22.6 at this point.",
+     "sample": "7 series innings that reached over 18"
+    }
+   ],
+   "win": {
+    "bat1": "India",
+    "p": 0
    }
+  }
+ ],
+ "matches": [
+  {
+   "id": 1539436,
+   "comp": "t20i_m",
+   "label": "Men's T20I",
+   "tag": "5th T20I",
+   "teams": [
+    "India",
+    "New Zealand"
+   ],
+   "date": "2026-11-01",
+   "result": "New Zealand won by 7 wickets"
+  },
+  {
+   "id": 1528710,
+   "comp": "t20i_m",
+   "label": "Men's T20I",
+   "tag": "5th T20I",
+   "teams": [
+    "Australia",
+    "England"
+   ],
+   "date": "2026-12-02",
+   "result": "Australia won by 33 runs"
+  },
+  {
+   "id": 1535465,
+   "comp": "ipl",
+   "label": "IPL",
+   "tag": "IPL 2026 final",
+   "teams": [
+    "Gujarat Titans",
+    "Royal Challengers Bengaluru"
+   ],
+   "date": "2026-05-31",
+   "result": "Royal Challengers Bengaluru won by 5 wickets"
+  },
+  {
+   "id": 1513703,
+   "comp": "wpl",
+   "label": "WPL",
+   "tag": "WPL 2026 final",
+   "teams": [
+    "Delhi Capitals",
+    "Royal Challengers Bengaluru"
+   ],
+   "date": "2026-02-05",
+   "result": "Royal Challengers Bengaluru won by 6 wickets"
+  },
+  {
+   "id": 1493281,
+   "comp": "bbl",
+   "label": "BBL",
+   "tag": "BBL|15 final",
+   "teams": [
+    "Sydney Sixers",
+    "Perth Scorchers"
+   ],
+   "date": "2026-01-25",
+   "result": "Perth Scorchers won by 6 wickets"
+  },
+  {
+   "id": 1490709,
+   "comp": "t20i_w",
+   "label": "Women's T20I",
+   "tag": "Women's T20 World Cup 2026 final",
+   "teams": [
+    "England",
+    "Australia"
+   ],
+   "date": "2026-07-05",
+   "result": "Australia won by 7 wickets"
   }
  ],
  "_display": true,

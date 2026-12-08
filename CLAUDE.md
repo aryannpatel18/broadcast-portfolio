@@ -202,6 +202,15 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   (export_stories `won_for`, windows 90/180/365/730 days; Captain's Call needed 730: Apr 2025); Big moments strip winning side,
   newest first. Menu = `MENU` in lib/pages.js (Analysis, Broadcast, Competitions, Matches, Players, My work, About; items may have
   `href` + `tag`), rendered by NavV2 and the footer site map (Layout.jsx: about line, Work with me, site map, Cricsheet + data date).
+- **WIN-CHANCE SHRINKAGE (Aryan, 8 Dec 2026):** `lookup()` in match_swingers/analysis.py pulls each figure toward a broad
+  reading of the same state (runs +-15, same wickets/balls) with K_BROAD=30 past matches' weight, and that toward the comp
+  average (K_BASE=10); WIN_SHRINK=0 = old look-up. Audit: `analysis/win_model/audit.py <before_dir>` -> findings.md (thin
+  states, calibration before/after). Every eval run writes `eval_<comp>.parquet`. Rerun order: analysis.py, bbl_preview/swingers.py,
+  turning_points/wbbl_lookup.py, roles/report/write_findings, moments.py, captains_call (analysis, calls), wpl_preview, `npm run data`.
+- **Live notes v2 (8 Dec 2026):** `analysis/live_notes/analysis.py <id> <comp>` (any T20; typed cards: stats, matchup,
+  milestone, partnership, projected, chase; ball chips) driven by `scripts/export_live.py` (MATCHES list, win chance from
+  public/data/turning/<id>.json p[n_del], turning card) -> public/data/live/<id>.json + live.json (sample) + liveIndex.json
+  (picker, `home` = Home mini replay). Runs after export_turning. Page: replay 1x/2x/4x, timeline markers; Home `LiveMini`.
 - **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
   Graphics package, Storylines, WPL, About/Contact.
 

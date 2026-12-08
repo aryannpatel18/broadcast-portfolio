@@ -1,7 +1,7 @@
 {
  "rivalry": "Mumbai Indians lead Gujarat Giants 8-1 in 9 matches",
  "bestBowling": "Ellyse Perry 6/15, Royal Challengers Bengaluru, 12 Mar 2024",
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-12-07",
  "lastSeason": "2026",
  "seasons": [
   "2023",
@@ -632,8 +632,8 @@
      "squad": "UP Warriorz",
      "role": "opener",
      "matches": 30,
-     "adj": 2.42,
-     "margin": 2.18,
+     "adj": 2.26,
+     "margin": 2.1,
      "verdict": "clearly positive",
      "nums": {
       "runs": 818,
@@ -647,8 +647,8 @@
      "squad": "Mumbai Indians",
      "role": "top order",
      "matches": 35,
-     "adj": 2.15,
-     "margin": 1.68,
+     "adj": 2.11,
+     "margin": 1.61,
      "verdict": "clearly positive",
      "nums": {
       "runs": 1348,
@@ -662,8 +662,8 @@
      "squad": "Mumbai Indians",
      "role": "middle order",
      "matches": 33,
-     "adj": 1.72,
-     "margin": 2.32,
+     "adj": 2.02,
+     "margin": 2.36,
      "verdict": "within margin",
      "nums": {
       "runs": 1193,
@@ -677,8 +677,8 @@
      "squad": "Gujarat Giants",
      "role": "opener",
      "matches": 26,
-     "adj": 0.87,
-     "margin": 1.24,
+     "adj": 0.79,
+     "margin": 1.16,
      "verdict": "within margin",
      "nums": {
       "runs": 780,
@@ -688,33 +688,18 @@
      }
     },
     {
-     "name": "Jess Jonassen",
+     "name": "Richa Ghosh",
      "squad": "Royal Challengers Bengaluru",
-     "role": "finisher",
-     "matches": 18,
-     "adj": 0.87,
-     "margin": 1.58,
+     "role": "middle order",
+     "matches": 31,
+     "adj": 0.7,
+     "margin": 1.62,
      "verdict": "within margin",
      "nums": {
-      "runs": 295,
-      "bf": 213,
-      "sr": 138.5,
-      "m": 24
-     }
-    },
-    {
-     "name": "Radha Yadav",
-     "squad": "Royal Challengers Bengaluru",
-     "role": "finisher",
-     "matches": 15,
-     "adj": 0.74,
-     "margin": 1.55,
-     "verdict": "within margin",
-     "nums": {
-      "runs": 188,
-      "bf": 132,
-      "sr": 142.4,
-      "m": 28
+      "runs": 814,
+      "bf": 539,
+      "sr": 151.0,
+      "m": 32
      }
     },
     {
@@ -722,8 +707,8 @@
      "squad": "Delhi Capitals",
      "role": "opener",
      "matches": 36,
-     "adj": 0.69,
-     "margin": 0.92,
+     "adj": 0.65,
+     "margin": 0.87,
      "verdict": "within margin",
      "nums": {
       "runs": 1124,
@@ -733,18 +718,33 @@
      }
     },
     {
-     "name": "Sophie Devine",
-     "squad": "Gujarat Giants",
-     "role": "opener",
-     "matches": 26,
-     "adj": 0.68,
-     "margin": 1.66,
+     "name": "Jess Jonassen",
+     "squad": "Royal Challengers Bengaluru",
+     "role": "finisher",
+     "matches": 18,
+     "adj": 0.65,
+     "margin": 1.5,
      "verdict": "within margin",
      "nums": {
-      "runs": 645,
-      "bf": 426,
-      "sr": 151.4,
-      "m": 27
+      "runs": 295,
+      "bf": 213,
+      "sr": 138.5,
+      "m": 24
+     }
+    },
+    {
+     "name": "Shikha Pandey",
+     "squad": "UP Warriorz",
+     "role": "finisher",
+     "matches": 15,
+     "adj": 0.63,
+     "margin": 0.49,
+     "verdict": "clearly positive",
+     "nums": {
+      "runs": 120,
+      "bf": 100,
+      "sr": 120.0,
+      "m": 35
      }
     }
    ]
@@ -758,8 +758,8 @@
      "squad": "Gujarat Giants",
      "role": "mostly powerplay",
      "matches": 22,
-     "adj": 1.98,
-     "margin": 2.41,
+     "adj": 1.88,
+     "margin": 2.26,
      "verdict": "within margin",
      "nums": {
       "wkts": 26,
@@ -769,12 +769,27 @@
      }
     },
     {
+     "name": "Marizanne Kapp",
+     "squad": "Delhi Capitals",
+     "role": "mostly powerplay",
+     "matches": 33,
+     "adj": 1.64,
+     "margin": 1.59,
+     "verdict": "clearly positive",
+     "nums": {
+      "wkts": 38,
+      "bb": 798,
+      "econ": 6.05,
+      "m": 34
+     }
+    },
+    {
      "name": "Hayley Matthews",
      "squad": "Mumbai Indians",
      "role": "mostly middle",
      "matches": 33,
-     "adj": 1.7,
-     "margin": 1.91,
+     "adj": 1.39,
+     "margin": 1.6,
      "verdict": "within margin",
      "nums": {
       "wkts": 46,
@@ -784,28 +799,13 @@
      }
     },
     {
-     "name": "Marizanne Kapp",
-     "squad": "Delhi Capitals",
-     "role": "mostly powerplay",
-     "matches": 33,
-     "adj": 1.67,
-     "margin": 1.74,
-     "verdict": "within margin",
-     "nums": {
-      "wkts": 38,
-      "bb": 798,
-      "econ": 6.05,
-      "m": 34
-     }
-    },
-    {
      "name": "Sophie Ecclestone",
      "squad": "UP Warriorz",
      "role": "mostly middle",
      "matches": 33,
-     "adj": 1.38,
-     "margin": 1.27,
-     "verdict": "clearly positive",
+     "adj": 1.0,
+     "margin": 1.31,
+     "verdict": "within margin",
      "nums": {
       "wkts": 43,
       "bb": 762,
@@ -814,27 +814,12 @@
      }
     },
     {
-     "name": "Georgia Wareham",
-     "squad": "Gujarat Giants",
-     "role": "mostly middle",
-     "matches": 27,
-     "adj": 1.21,
-     "margin": 1.66,
-     "verdict": "within margin",
-     "nums": {
-      "wkts": 27,
-      "bb": 492,
-      "econ": 8.76,
-      "m": 28
-     }
-    },
-    {
      "name": "Shikha Pandey",
      "squad": "UP Warriorz",
      "role": "mostly powerplay",
      "matches": 34,
-     "adj": 1.06,
-     "margin": 1.48,
+     "adj": 1.0,
+     "margin": 1.36,
      "verdict": "within margin",
      "nums": {
       "wkts": 37,
@@ -844,33 +829,48 @@
      }
     },
     {
-     "name": "Shabnim Ismail",
-     "squad": "Mumbai Indians",
-     "role": "mostly powerplay",
+     "name": "Georgia Wareham",
+     "squad": "Gujarat Giants",
+     "role": "mostly middle",
      "matches": 27,
-     "adj": 0.8,
-     "margin": 1.25,
+     "adj": 0.86,
+     "margin": 1.56,
      "verdict": "within margin",
      "nums": {
-      "wkts": 26,
-      "bb": 639,
-      "econ": 6.66,
-      "m": 27
+      "wkts": 27,
+      "bb": 492,
+      "econ": 8.76,
+      "m": 28
      }
     },
     {
-     "name": "Amelia Kerr",
-     "squad": "Mumbai Indians",
-     "role": "mostly middle",
-     "matches": 35,
-     "adj": 0.79,
-     "margin": 2.04,
+     "name": "Jess Jonassen",
+     "squad": "Royal Challengers Bengaluru",
+     "role": "mostly death",
+     "matches": 23,
+     "adj": 0.82,
+     "margin": 1.1,
      "verdict": "within margin",
      "nums": {
-      "wkts": 54,
-      "bb": 730,
-      "econ": 7.61,
-      "m": 36
+      "wkts": 33,
+      "bb": 531,
+      "econ": 7.74,
+      "m": 24
+     }
+    },
+    {
+     "name": "Sophie Molineux",
+     "squad": "UP Warriorz",
+     "role": "mostly powerplay",
+     "matches": 10,
+     "adj": 0.8,
+     "margin": 1.31,
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 12,
+      "bb": 228,
+      "econ": 7.32,
+      "m": 10
      }
     }
    ]
@@ -884,8 +884,8 @@
      "squad": "Royal Challengers Bengaluru",
      "role": "finisher",
      "matches": 6,
-     "adj": 0.97,
-     "margin": 2.0,
+     "adj": 0.87,
+     "margin": 1.97,
      "verdict": "within margin",
      "nums": {
       "runs": 134,
@@ -895,18 +895,18 @@
      }
     },
     {
-     "name": "Grace Harris",
-     "squad": "UP Warriorz",
-     "role": "opener",
-     "matches": 9,
-     "adj": 0.6,
-     "margin": 0.82,
+     "name": "Laura Wolvaardt",
+     "squad": "Delhi Capitals",
+     "role": "top order",
+     "matches": 10,
+     "adj": 0.76,
+     "margin": 1.07,
      "verdict": "within margin",
      "nums": {
-      "runs": 818,
-      "bf": 547,
-      "sr": 149.5,
-      "m": 31
+      "runs": 659,
+      "bf": 506,
+      "sr": 130.2,
+      "m": 23
      }
     },
     {
@@ -914,8 +914,8 @@
      "squad": "Royal Challengers Bengaluru",
      "role": "opener",
      "matches": 9,
-     "adj": 0.56,
-     "margin": 1.0,
+     "adj": 0.61,
+     "margin": 1.01,
      "verdict": "within margin",
      "nums": {
       "runs": 1023,
@@ -925,27 +925,12 @@
      }
     },
     {
-     "name": "Jemimah Rodrigues",
-     "squad": "Delhi Capitals",
-     "role": "middle order",
-     "matches": 10,
-     "adj": 0.52,
-     "margin": 0.83,
-     "verdict": "within margin",
-     "nums": {
-      "runs": 771,
-      "bf": 549,
-      "sr": 140.4,
-      "m": 34
-     }
-    },
-    {
      "name": "Harmanpreet Kaur",
      "squad": "Mumbai Indians",
      "role": "middle order",
      "matches": 8,
-     "adj": 0.44,
-     "margin": 0.65,
+     "adj": 0.55,
+     "margin": 0.8,
      "verdict": "within margin",
      "nums": {
       "runs": 1193,
@@ -955,18 +940,33 @@
      }
     },
     {
-     "name": "Sophie Devine",
-     "squad": "Gujarat Giants",
+     "name": "Grace Harris",
+     "squad": "UP Warriorz",
      "role": "opener",
      "matches": 9,
-     "adj": 0.4,
-     "margin": 1.17,
+     "adj": 0.54,
+     "margin": 0.8,
      "verdict": "within margin",
      "nums": {
-      "runs": 645,
-      "bf": 426,
-      "sr": 151.4,
-      "m": 27
+      "runs": 818,
+      "bf": 547,
+      "sr": 149.5,
+      "m": 31
+     }
+    },
+    {
+     "name": "Jemimah Rodrigues",
+     "squad": "Delhi Capitals",
+     "role": "middle order",
+     "matches": 10,
+     "adj": 0.5,
+     "margin": 0.74,
+     "verdict": "within margin",
+     "nums": {
+      "runs": 771,
+      "bf": 549,
+      "sr": 140.4,
+      "m": 34
      }
     },
     {
@@ -974,7 +974,7 @@
      "squad": "UP Warriorz",
      "role": "finisher",
      "matches": 5,
-     "adj": 0.36,
+     "adj": 0.34,
      "margin": 0.27,
      "verdict": "clearly positive",
      "nums": {
@@ -985,18 +985,18 @@
      }
     },
     {
-     "name": "Nicola Carey",
-     "squad": "Mumbai Indians",
-     "role": "middle order",
+     "name": "Radha Yadav",
+     "squad": "Royal Challengers Bengaluru",
+     "role": "finisher",
      "matches": 6,
-     "adj": 0.29,
-     "margin": 0.74,
+     "adj": 0.32,
+     "margin": 0.78,
      "verdict": "within margin",
      "nums": {
-      "runs": 149,
-      "bf": 105,
-      "sr": 141.9,
-      "m": 6
+      "runs": 188,
+      "bf": 132,
+      "sr": 142.4,
+      "m": 28
      }
     }
    ]
@@ -1010,8 +1010,8 @@
      "squad": "Gujarat Giants",
      "role": "mostly middle",
      "matches": 9,
-     "adj": 2.05,
-     "margin": 2.2,
+     "adj": 1.89,
+     "margin": 2.06,
      "verdict": "within margin",
      "nums": {
       "wkts": 26,
@@ -1025,8 +1025,8 @@
      "squad": "Mumbai Indians",
      "role": "mostly middle",
      "matches": 7,
-     "adj": 0.6,
-     "margin": 1.41,
+     "adj": 0.63,
+     "margin": 1.32,
      "verdict": "within margin",
      "nums": {
       "wkts": 54,
@@ -1040,8 +1040,8 @@
      "squad": "Royal Challengers Bengaluru",
      "role": "mostly powerplay",
      "matches": 9,
-     "adj": 0.54,
-     "margin": 0.43,
+     "adj": 0.51,
+     "margin": 0.42,
      "verdict": "clearly positive",
      "nums": {
       "wkts": 12,
@@ -1055,8 +1055,8 @@
      "squad": "Delhi Capitals",
      "role": "mostly middle",
      "matches": 9,
-     "adj": 0.49,
-     "margin": 0.48,
+     "adj": 0.48,
+     "margin": 0.45,
      "verdict": "clearly positive",
      "nums": {
       "wkts": 15,
@@ -1066,27 +1066,12 @@
      }
     },
     {
-     "name": "Georgia Wareham",
-     "squad": "Gujarat Giants",
-     "role": "mostly middle",
-     "matches": 8,
-     "adj": 0.43,
-     "margin": 0.49,
-     "verdict": "within margin",
-     "nums": {
-      "wkts": 27,
-      "bb": 492,
-      "econ": 8.76,
-      "m": 28
-     }
-    },
-    {
      "name": "Sayali Satghare",
      "squad": "Royal Challengers Bengaluru",
      "role": "mostly powerplay",
      "matches": 6,
-     "adj": 0.37,
-     "margin": 0.61,
+     "adj": 0.33,
+     "margin": 0.56,
      "verdict": "within margin",
      "nums": {
       "wkts": 10,
@@ -1096,32 +1081,47 @@
      }
     },
     {
-     "name": "Nandani Sharma",
-     "squad": "Delhi Capitals",
-     "role": "mostly death",
-     "matches": 10,
-     "adj": 0.32,
-     "margin": 0.37,
+     "name": "Georgia Wareham",
+     "squad": "Gujarat Giants",
+     "role": "mostly middle",
+     "matches": 8,
+     "adj": 0.26,
+     "margin": 0.44,
      "verdict": "within margin",
      "nums": {
-      "wkts": 17,
-      "bb": 228,
-      "econ": 8.32,
-      "m": 10
+      "wkts": 27,
+      "bb": 492,
+      "econ": 8.76,
+      "m": 28
      }
     },
     {
-     "name": "Sophie Ecclestone",
+     "name": "Rajeshwari Gayakwad",
+     "squad": "Gujarat Giants",
+     "role": "mostly middle",
+     "matches": 7,
+     "adj": 0.25,
+     "margin": 0.64,
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 24,
+      "bb": 486,
+      "econ": 8.46,
+      "m": 25
+     }
+    },
+    {
+     "name": "Deepti Sharma",
      "squad": "UP Warriorz",
      "role": "mostly middle",
      "matches": 8,
-     "adj": 0.27,
-     "margin": 0.7,
+     "adj": 0.2,
+     "margin": 0.46,
      "verdict": "within margin",
      "nums": {
-      "wkts": 43,
-      "bb": 762,
-      "econ": 6.87,
+      "wkts": 34,
+      "bb": 722,
+      "econ": 8.4,
       "m": 33
      }
     }
@@ -1516,13 +1516,13 @@
    "records": [
     {
      "comp": "WBBL",
-     "runs": 405,
-     "bf": 337,
-     "outs": 21,
-     "sr": 120.2,
-     "wkts": 22,
-     "bb": 419,
-     "econ": 7.93
+     "runs": 443,
+     "bf": 365,
+     "outs": 24,
+     "sr": 121.4,
+     "wkts": 25,
+     "bb": 485,
+     "econ": 7.97
     },
     {
      "comp": "The Hundred",
@@ -1553,13 +1553,13 @@
    "records": [
     {
      "comp": "WBBL",
-     "runs": 179,
-     "bf": 143,
-     "outs": 10,
-     "sr": 125.2,
-     "wkts": 6,
-     "bb": 110,
-     "econ": 8.07
+     "runs": 236,
+     "bf": 190,
+     "outs": 17,
+     "sr": 124.2,
+     "wkts": 7,
+     "bb": 152,
+     "econ": 9.36
     },
     {
      "comp": "The Hundred",
@@ -1590,10 +1590,10 @@
    "records": [
     {
      "comp": "WBBL",
-     "runs": 527,
-     "bf": 427,
-     "outs": 15,
-     "sr": 123.4
+     "runs": 1049,
+     "bf": 760,
+     "outs": 22,
+     "sr": 138.0
     },
     {
      "comp": "The Hundred",
@@ -1618,9 +1618,13 @@
    "records": [
     {
      "comp": "WBBL",
-     "wkts": 21,
-     "bb": 378,
-     "econ": 6.84
+     "runs": 127,
+     "bf": 104,
+     "outs": 8,
+     "sr": 122.1,
+     "wkts": 38,
+     "bb": 612,
+     "econ": 7.18
     },
     {
      "comp": "Women's T20Is",
@@ -1674,13 +1678,13 @@
    "records": [
     {
      "comp": "WBBL",
-     "runs": 372,
-     "bf": 301,
-     "outs": 19,
-     "sr": 123.6,
-     "wkts": 40,
-     "bb": 491,
-     "econ": 7.25
+     "runs": 678,
+     "bf": 486,
+     "outs": 25,
+     "sr": 139.5,
+     "wkts": 64,
+     "bb": 678,
+     "econ": 7.39
     },
     {
      "comp": "The Hundred",
@@ -1711,10 +1715,10 @@
    "records": [
     {
      "comp": "WBBL",
-     "runs": 1010,
-     "bf": 746,
-     "outs": 23,
-     "sr": 135.4
+     "runs": 1289,
+     "bf": 944,
+     "outs": 30,
+     "sr": 136.5
     },
     {
      "comp": "The Hundred",
@@ -1739,13 +1743,13 @@
    "records": [
     {
      "comp": "WBBL",
-     "runs": 589,
-     "bf": 435,
-     "outs": 17,
-     "sr": 135.4,
-     "wkts": 30,
-     "bb": 459,
-     "econ": 6.58
+     "runs": 760,
+     "bf": 552,
+     "outs": 24,
+     "sr": 137.7,
+     "wkts": 42,
+     "bb": 662,
+     "econ": 6.34
     },
     {
      "comp": "The Hundred",
@@ -1776,13 +1780,13 @@
    "records": [
     {
      "comp": "WBBL",
-     "runs": 162,
-     "bf": 143,
+     "runs": 182,
+     "bf": 156,
      "outs": 9,
-     "sr": 113.3,
-     "wkts": 27,
-     "bb": 414,
-     "econ": 6.86
+     "sr": 116.7,
+     "wkts": 31,
+     "bb": 521,
+     "econ": 7.36
     },
     {
      "comp": "The Hundred",
@@ -1805,13 +1809,13 @@
    "records": [
     {
      "comp": "WBBL",
-     "runs": 506,
-     "bf": 430,
-     "outs": 20,
-     "sr": 117.7,
-     "wkts": 31,
-     "bb": 468,
-     "econ": 7.69
+     "runs": 746,
+     "bf": 631,
+     "outs": 30,
+     "sr": 118.2,
+     "wkts": 44,
+     "bb": 657,
+     "econ": 7.88
     },
     {
      "comp": "The Hundred",
@@ -1842,13 +1846,13 @@
    "records": [
     {
      "comp": "WBBL",
-     "runs": 192,
-     "bf": 171,
-     "outs": 9,
-     "sr": 112.3,
-     "wkts": 25,
-     "bb": 328,
-     "econ": 7.76
+     "runs": 326,
+     "bf": 283,
+     "outs": 16,
+     "sr": 115.2,
+     "wkts": 38,
+     "bb": 520,
+     "econ": 7.67
     },
     {
      "comp": "The Hundred",
@@ -1879,13 +1883,13 @@
    "records": [
     {
      "comp": "WBBL",
-     "runs": 376,
-     "bf": 287,
-     "outs": 10,
-     "sr": 131.0,
-     "wkts": 14,
-     "bb": 226,
-     "econ": 7.27
+     "runs": 563,
+     "bf": 443,
+     "outs": 18,
+     "sr": 127.1,
+     "wkts": 22,
+     "bb": 376,
+     "econ": 7.37
     },
     {
      "comp": "The Hundred",
@@ -1953,13 +1957,13 @@
    "records": [
     {
      "comp": "WBBL",
-     "runs": 447,
-     "bf": 375,
-     "outs": 16,
-     "sr": 119.2,
-     "wkts": 25,
-     "bb": 444,
-     "econ": 8.11
+     "runs": 703,
+     "bf": 563,
+     "outs": 21,
+     "sr": 124.9,
+     "wkts": 33,
+     "bb": 584,
+     "econ": 8.08
     },
     {
      "comp": "The Hundred",
@@ -2039,13 +2043,13 @@
    "records": [
     {
      "comp": "WBBL",
-     "runs": 94,
-     "bf": 88,
-     "outs": 7,
-     "sr": 106.8,
-     "wkts": 4,
-     "bb": 108,
-     "econ": 7.39
+     "runs": 243,
+     "bf": 174,
+     "outs": 12,
+     "sr": 139.7,
+     "wkts": 6,
+     "bb": 180,
+     "econ": 7.13
     },
     {
      "comp": "The Hundred",
@@ -2076,13 +2080,13 @@
    "records": [
     {
      "comp": "WBBL",
-     "runs": 897,
-     "bf": 644,
-     "outs": 18,
-     "sr": 139.3,
-     "wkts": 8,
-     "bb": 210,
-     "econ": 8.03
+     "runs": 1270,
+     "bf": 946,
+     "outs": 23,
+     "sr": 134.2,
+     "wkts": 9,
+     "bb": 228,
+     "econ": 8.0
     },
     {
      "comp": "The Hundred",
@@ -2113,13 +2117,13 @@
    "records": [
     {
      "comp": "WBBL",
-     "runs": 531,
-     "bf": 394,
-     "outs": 21,
-     "sr": 134.8,
+     "runs": 570,
+     "bf": 433,
+     "outs": 27,
+     "sr": 131.6,
      "wkts": 16,
-     "bb": 194,
-     "econ": 7.79
+     "bb": 278,
+     "econ": 7.96
     },
     {
      "comp": "The Hundred",
@@ -2173,6 +2177,12 @@
    "country": "England",
    "records": [
     {
+     "comp": "WBBL",
+     "wkts": 3,
+     "bb": 201,
+     "econ": 10.42
+    },
+    {
      "comp": "The Hundred",
      "wkts": 34,
      "bb": 508,
@@ -2193,13 +2203,13 @@
    "records": [
     {
      "comp": "WBBL",
-     "runs": 216,
-     "bf": 156,
-     "outs": 12,
-     "sr": 138.5,
-     "wkts": 11,
-     "bb": 222,
-     "econ": 8.11
+     "runs": 314,
+     "bf": 233,
+     "outs": 17,
+     "sr": 134.8,
+     "wkts": 16,
+     "bb": 372,
+     "econ": 8.56
     },
     {
      "comp": "The Hundred",
@@ -2230,10 +2240,13 @@
    "records": [
     {
      "comp": "WBBL",
-     "runs": 432,
-     "bf": 325,
-     "outs": 17,
-     "sr": 132.9
+     "runs": 786,
+     "bf": 549,
+     "outs": 25,
+     "sr": 143.2,
+     "wkts": 7,
+     "bb": 118,
+     "econ": 7.88
     },
     {
      "comp": "The Hundred",
@@ -2281,13 +2294,13 @@
     },
     {
      "comp": "Women's T20Is",
-     "runs": 630,
-     "bf": 511,
-     "outs": 20,
-     "sr": 123.3,
-     "wkts": 36,
-     "bb": 524,
-     "econ": 6.25
+     "runs": 862,
+     "bf": 689,
+     "outs": 25,
+     "sr": 125.1,
+     "wkts": 44,
+     "bb": 672,
+     "econ": 6.17
     }
    ]
   },
@@ -2298,10 +2311,10 @@
    "records": [
     {
      "comp": "WBBL",
-     "runs": 781,
-     "bf": 595,
-     "outs": 20,
-     "sr": 131.3
+     "runs": 1024,
+     "bf": 794,
+     "outs": 26,
+     "sr": 129.0
     },
     {
      "comp": "The Hundred",
@@ -2319,10 +2332,10 @@
    "records": [
     {
      "comp": "WBBL",
-     "runs": 668,
-     "bf": 473,
-     "outs": 22,
-     "sr": 141.2
+     "runs": 918,
+     "bf": 633,
+     "outs": 29,
+     "sr": 145.0
     },
     {
      "comp": "The Hundred",
@@ -2347,13 +2360,13 @@
    "records": [
     {
      "comp": "WBBL",
-     "runs": 66,
-     "bf": 62,
-     "outs": 8,
-     "sr": 106.5,
-     "wkts": 19,
-     "bb": 373,
-     "econ": 7.56
+     "runs": 95,
+     "bf": 78,
+     "outs": 9,
+     "sr": 121.8,
+     "wkts": 21,
+     "bb": 445,
+     "econ": 7.64
     },
     {
      "comp": "The Hundred",
@@ -2384,13 +2397,13 @@
    "records": [
     {
      "comp": "WBBL",
-     "runs": 244,
-     "bf": 194,
-     "outs": 12,
-     "sr": 125.8,
-     "wkts": 19,
-     "bb": 316,
-     "econ": 7.52
+     "runs": 413,
+     "bf": 327,
+     "outs": 19,
+     "sr": 126.3,
+     "wkts": 30,
+     "bb": 514,
+     "econ": 7.27
     },
     {
      "comp": "The Hundred",
@@ -2427,7 +2440,7 @@
    "wkts": null,
    "bb": null,
    "econ": null,
-   "swingBat": -0.93,
+   "swingBat": -0.82,
    "swingBowl": null
   },
   {
@@ -2442,7 +2455,7 @@
    "bb": 99,
    "econ": 7.33,
    "swingBat": null,
-   "swingBowl": 0.22
+   "swingBowl": 0.21
   },
   {
    "name": "Simran Shaikh",
@@ -2455,7 +2468,7 @@
    "wkts": null,
    "bb": null,
    "econ": null,
-   "swingBat": -0.78,
+   "swingBat": -0.74,
    "swingBowl": null
   },
   {
@@ -2501,20 +2514,6 @@
    "swingBowl": null
   },
   {
-   "name": "Happy Kumari",
-   "squad": "Gujarat Giants",
-   "matches": 1,
-   "runs": null,
-   "bf": null,
-   "outs": null,
-   "sr": null,
-   "wkts": 0,
-   "bb": 6,
-   "econ": 10.0,
-   "swingBat": null,
-   "swingBowl": null
-  },
-  {
    "name": "Shipra Giri",
    "squad": "UP Warriorz",
    "matches": 1,
@@ -2539,6 +2538,20 @@
    "wkts": null,
    "bb": null,
    "econ": null,
+   "swingBat": null,
+   "swingBowl": null
+  },
+  {
+   "name": "Happy Kumari",
+   "squad": "Gujarat Giants",
+   "matches": 1,
+   "runs": null,
+   "bf": null,
+   "outs": null,
+   "sr": null,
+   "wkts": 0,
+   "bb": 6,
+   "econ": 10.0,
    "swingBat": null,
    "swingBowl": null
   }
@@ -2567,28 +2580,6 @@
    }
   },
   {
-   "name": "N Sree Charani",
-   "squad": "Delhi Capitals",
-   "first": "2025-04-27",
-   "wplM": 12,
-   "wpl": {
-    "runs": 24,
-    "bf": 21,
-    "outs": 0,
-    "wkts": 18,
-    "bb": 274,
-    "rc": 384
-   },
-   "t20i": {
-    "runs": 15,
-    "bf": 15,
-    "outs": 2,
-    "wkts": 64,
-    "bb": 787,
-    "rc": 814
-   }
-  },
-  {
    "name": "Kashvee Gautam",
    "squad": "Gujarat Giants",
    "first": "2025-04-27",
@@ -2608,6 +2599,28 @@
     "wkts": 1,
     "bb": 48,
     "rc": 87
+   }
+  },
+  {
+   "name": "N Sree Charani",
+   "squad": "Delhi Capitals",
+   "first": "2025-04-27",
+   "wplM": 12,
+   "wpl": {
+    "runs": 24,
+    "bf": 21,
+    "outs": 0,
+    "wkts": 18,
+    "bb": 274,
+    "rc": 384
+   },
+   "t20i": {
+    "runs": 15,
+    "bf": 15,
+    "outs": 2,
+    "wkts": 64,
+    "bb": 787,
+    "rc": 814
    }
   },
   {
@@ -3899,8 +3912,8 @@
     "name": "Shafali Verma",
     "kind": "bat",
     "basis": "swing",
-    "adj": 0.69,
-    "margin": 0.92,
+    "adj": 0.65,
+    "margin": 0.87,
     "verdict": "within margin",
     "role": "opener",
     "nums": {
@@ -3916,8 +3929,8 @@
     "name": "Laura Wolvaardt",
     "kind": "bat",
     "basis": "swing",
-    "adj": 0.08,
-    "margin": 0.91,
+    "adj": 0.59,
+    "margin": 1.31,
     "verdict": "within margin",
     "role": "opener",
     "nums": {
@@ -3933,9 +3946,9 @@
     "name": "Marizanne Kapp",
     "kind": "bowl",
     "basis": "swing",
-    "adj": 1.67,
-    "margin": 1.74,
-    "verdict": "within margin",
+    "adj": 1.64,
+    "margin": 1.59,
+    "verdict": "clearly positive",
     "role": "mostly powerplay",
     "nums": {
      "wkts": 38,
@@ -3950,8 +3963,8 @@
     "name": "Minnu Mani",
     "kind": "bowl",
     "basis": "swing",
-    "adj": 0.42,
-    "margin": 0.72,
+    "adj": 0.4,
+    "margin": 0.67,
     "verdict": "within margin",
     "role": "mostly middle",
     "nums": {
@@ -3969,8 +3982,8 @@
     "name": "Beth Mooney",
     "kind": "bat",
     "basis": "swing",
-    "adj": 0.87,
-    "margin": 1.24,
+    "adj": 0.79,
+    "margin": 1.16,
     "verdict": "within margin",
     "role": "opener",
     "nums": {
@@ -3986,8 +3999,8 @@
     "name": "Sophie Devine",
     "kind": "bat",
     "basis": "swing",
-    "adj": 0.68,
-    "margin": 1.66,
+    "adj": 0.5,
+    "margin": 1.53,
     "verdict": "within margin",
     "role": "opener",
     "nums": {
@@ -4003,8 +4016,8 @@
     "name": "Georgia Wareham",
     "kind": "bowl",
     "basis": "swing",
-    "adj": 1.21,
-    "margin": 1.66,
+    "adj": 0.86,
+    "margin": 1.56,
     "verdict": "within margin",
     "role": "mostly middle",
     "nums": {
@@ -4020,8 +4033,8 @@
     "name": "Kim Garth",
     "kind": "bowl",
     "basis": "swing",
-    "adj": 0.58,
-    "margin": 1.06,
+    "adj": 0.33,
+    "margin": 0.9,
     "verdict": "within margin",
     "role": "mostly powerplay",
     "nums": {
@@ -4039,8 +4052,8 @@
     "name": "Nat Sciver-Brunt",
     "kind": "bat",
     "basis": "swing",
-    "adj": 2.15,
-    "margin": 1.68,
+    "adj": 2.11,
+    "margin": 1.61,
     "verdict": "clearly positive",
     "role": "top order",
     "nums": {
@@ -4056,8 +4069,8 @@
     "name": "Harmanpreet Kaur",
     "kind": "bat",
     "basis": "swing",
-    "adj": 1.72,
-    "margin": 2.32,
+    "adj": 2.02,
+    "margin": 2.36,
     "verdict": "within margin",
     "role": "middle order",
     "nums": {
@@ -4069,29 +4082,12 @@
     "span": "2023-26"
    },
    {
-    "pid": "108c4c09",
-    "name": "Shabnim Ismail",
-    "kind": "bowl",
-    "basis": "swing",
-    "adj": 0.8,
-    "margin": 1.25,
-    "verdict": "within margin",
-    "role": "mostly powerplay",
-    "nums": {
-     "wkts": 26,
-     "bb": 639,
-     "econ": 6.66,
-     "m": 27
-    },
-    "span": "2023-26"
-   },
-   {
     "pid": "7673c908",
     "name": "Amelia Kerr",
     "kind": "bowl",
     "basis": "swing",
-    "adj": 0.79,
-    "margin": 2.04,
+    "adj": 0.69,
+    "margin": 1.92,
     "verdict": "within margin",
     "role": "mostly middle",
     "nums": {
@@ -4099,6 +4095,23 @@
      "bb": 730,
      "econ": 7.61,
      "m": 36
+    },
+    "span": "2023-26"
+   },
+   {
+    "pid": "108c4c09",
+    "name": "Shabnim Ismail",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.48,
+    "margin": 1.18,
+    "verdict": "within margin",
+    "role": "mostly powerplay",
+    "nums": {
+     "wkts": 26,
+     "bb": 639,
+     "econ": 6.66,
+     "m": 27
     },
     "span": "2023-26"
    }
@@ -4109,8 +4122,8 @@
     "name": "Richa Ghosh",
     "kind": "bat",
     "basis": "swing",
-    "adj": 0.63,
-    "margin": 1.6,
+    "adj": 0.7,
+    "margin": 1.62,
     "verdict": "within margin",
     "role": "middle order",
     "nums": {
@@ -4126,8 +4139,8 @@
     "name": "Smriti Mandhana",
     "kind": "bat",
     "basis": "swing",
-    "adj": 0.5,
-    "margin": 1.5,
+    "adj": 0.39,
+    "margin": 1.48,
     "verdict": "within margin",
     "role": "opener",
     "nums": {
@@ -4139,11 +4152,28 @@
     "span": "2023-26"
    },
    {
+    "pid": "0475a86b",
+    "name": "Jess Jonassen",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.82,
+    "margin": 1.1,
+    "verdict": "within margin",
+    "role": "mostly death",
+    "nums": {
+     "wkts": 33,
+     "bb": 531,
+     "econ": 7.74,
+     "m": 24
+    },
+    "span": "2023-26"
+   },
+   {
     "pid": "33946d69",
     "name": "Shreyanka Patil",
     "kind": "bowl",
     "basis": "swing",
-    "adj": 0.68,
+    "adj": 0.44,
     "margin": 1.48,
     "verdict": "within margin",
     "role": "mostly middle",
@@ -4151,23 +4181,6 @@
      "wkts": 30,
      "bb": 429,
      "econ": 8.73,
-     "m": 24
-    },
-    "span": "2023-26"
-   },
-   {
-    "pid": "0475a86b",
-    "name": "Jess Jonassen",
-    "kind": "bowl",
-    "basis": "swing",
-    "adj": 0.58,
-    "margin": 1.14,
-    "verdict": "within margin",
-    "role": "mostly death",
-    "nums": {
-     "wkts": 33,
-     "bb": 531,
-     "econ": 7.74,
      "m": 24
     },
     "span": "2023-26"
@@ -4179,8 +4192,8 @@
     "name": "Grace Harris",
     "kind": "bat",
     "basis": "swing",
-    "adj": 2.42,
-    "margin": 2.18,
+    "adj": 2.26,
+    "margin": 2.1,
     "verdict": "clearly positive",
     "role": "opener",
     "nums": {
@@ -4196,8 +4209,8 @@
     "name": "Meg Lanning",
     "kind": "bat",
     "basis": "swing",
-    "adj": 0.22,
-    "margin": 1.32,
+    "adj": 0.43,
+    "margin": 1.27,
     "verdict": "within margin",
     "role": "opener",
     "nums": {
@@ -4213,9 +4226,9 @@
     "name": "Sophie Ecclestone",
     "kind": "bowl",
     "basis": "swing",
-    "adj": 1.38,
-    "margin": 1.27,
-    "verdict": "clearly positive",
+    "adj": 1.0,
+    "margin": 1.31,
+    "verdict": "within margin",
     "role": "mostly middle",
     "nums": {
      "wkts": 43,
@@ -4230,8 +4243,8 @@
     "name": "Shikha Pandey",
     "kind": "bowl",
     "basis": "swing",
-    "adj": 1.06,
-    "margin": 1.48,
+    "adj": 1.0,
+    "margin": 1.36,
     "verdict": "within margin",
     "role": "mostly powerplay",
     "nums": {

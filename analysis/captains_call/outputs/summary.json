@@ -4,101 +4,101 @@
   "ipl": {
    "label": "IPL",
    "matches": 281,
-   "overs": 10872,
-   "agree_pct": 39.0,
-   "agree_keep_pct": 38.6,
+   "overs": 10882,
+   "agree_pct": 38.9,
+   "agree_keep_pct": 38.5,
    "verdicts": {
-    "close call": 57.6,
-    "agree": 38.6,
-    "data's call": 3.8
+    "close call": 58.1,
+    "agree": 38.5,
+    "data's call": 3.4
    },
    "no_eligible_pct": 5.0,
-   "near_pct": 78.3,
-   "saving_flag_pct": 2.5,
-   "unusual_pct": 4.9,
+   "near_pct": 79.1,
+   "saving_flag_pct": 2.6,
+   "unusual_pct": 4.4,
    "median_options": 3.0,
-   "chosen_exp_pts": -0.33,
-   "chosen_actual_pts": -0.48,
+   "chosen_exp_pts": -0.36,
+   "chosen_actual_pts": -0.45,
    "by_phase_agree_keep": {
-    "death": 53.2,
-    "middle": 28.8,
-    "powerplay": 42.3
+    "death": 53.7,
+    "middle": 28.5,
+    "powerplay": 42.1
    }
   },
   "t20i_m_full": {
    "label": "Men's T20Is between full members",
-   "matches": 305,
-   "overs": 11596,
-   "agree_pct": 35.1,
-   "agree_keep_pct": 34.8,
+   "matches": 309,
+   "overs": 11763,
+   "agree_pct": 34.7,
+   "agree_keep_pct": 34.5,
    "verdicts": {
-    "close call": 61.9,
-    "agree": 34.8,
-    "data's call": 3.3
+    "close call": 62.5,
+    "agree": 34.5,
+    "data's call": 3.0
    },
    "no_eligible_pct": 3.3,
-   "near_pct": 75.2,
-   "saving_flag_pct": 3.3,
-   "unusual_pct": 2.2,
+   "near_pct": 75.6,
+   "saving_flag_pct": 3.1,
+   "unusual_pct": 2.1,
    "median_options": 3.0,
-   "chosen_exp_pts": 0.36,
+   "chosen_exp_pts": 0.29,
    "chosen_actual_pts": -0.25,
    "by_phase_agree_keep": {
-    "death": 49.0,
-    "middle": 27.6,
-    "powerplay": 35.4
+    "death": 48.8,
+    "middle": 27.0,
+    "powerplay": 35.6
    }
   }
  },
  "biggest_2026": [
   {
    "comp": "ipl",
-   "text": "29 Apr 2026, Mumbai Indians bowling to Sunrisers Hyderabad, over 16 (chasing 244, 193/3): captain chose AM Ghazanfar (expected -16.2 pts for the bowling side), data's call Jasprit Bumrah (-2.2 pts; gap 14.0 ± 5.0). The over went 19 runs, 0 wkt; bowling side's win chance moved -21.1 pts.",
-   "reason": "Jasprit Bumrah: death 8.4 runs and 0.50 wickets an over (456 balls); AM Ghazanfar: 9.8 and 0.44 (67 balls). These batters in this situation: x1.34 runs v Jasprit Bumrah, x1.70 v AM Ghazanfar (phase record, set or new, record v type, required rate)"
+   "text": "29 Apr 2026, Mumbai Indians bowling to Sunrisers Hyderabad, over 16 (chasing 244, 193/3): captain chose Allah Mohammad Ghazanfar (expected -15.5 pts for the bowling side), data's call Jasprit Bumrah (-2.1 pts; gap 13.4 ± 4.9). The over went 19 runs, 0 wkt; bowling side's win chance moved -20.7 pts.",
+   "reason": "Jasprit Bumrah: death 8.4 runs and 0.50 wickets an over (456 balls); Allah Mohammad Ghazanfar: 9.8 and 0.44 (67 balls). These batters in this situation: x1.34 runs v Jasprit Bumrah, x1.70 v Allah Mohammad Ghazanfar (phase record, set or new, record v type, required rate)"
   },
   {
    "comp": "ipl",
-   "text": "24 May 2026, Delhi Capitals bowling to Kolkata Knight Riders, over 7 (chasing 204, 55/1): captain chose M Tiwari (expected -9.4 pts for the bowling side), data's call Kuldeep Singh Yadav (+4.0 pts; gap 13.4 ± 5.9). The over went 9 runs, 0 wkt; bowling side's win chance moved -2.9 pts.",
-   "reason": "Kuldeep Singh Yadav: middle-overs 8.4 runs and 0.33 wickets an over (1112 balls); M Tiwari: 9.7 and 0.28 (6 balls). These batters in this situation: x0.99 runs v Kuldeep Singh Yadav, x1.15 v M Tiwari (phase record, set or new, record v type, required rate)"
+   "text": "24 May 2026, Delhi Capitals bowling to Kolkata Knight Riders, over 7 (chasing 204, 55/1): captain chose M Tiwari (expected -8.7 pts for the bowling side), data's call Kuldeep Yadav (+3.8 pts; gap 12.5 ± 5.4). The over went 9 runs, 0 wkt; bowling side's win chance moved -2.9 pts.",
+   "reason": "Kuldeep Yadav: middle-overs 8.4 runs and 0.33 wickets an over (1112 balls); M Tiwari: 9.7 and 0.28 (6 balls). These batters in this situation: x0.99 runs v Kuldeep Yadav, x1.15 v M Tiwari (phase record, set or new, record v type, required rate)"
   },
   {
    "comp": "ipl",
-   "text": "04 Apr 2026, Mumbai Indians bowling to Delhi Capitals, over 9 (chasing 163, 54/2): captain chose Corbin Bosch (expected -13.7 pts for the bowling side), data's call Mitchell Santner (-3.1 pts; gap 10.5 ± 3.1). The over went 12 runs, 0 wkt; bowling side's win chance moved -15.1 pts.",
+   "text": "04 Apr 2026, Mumbai Indians bowling to Delhi Capitals, over 9 (chasing 163, 54/2): captain chose Corbin Bosch (expected -12.4 pts for the bowling side), data's call Mitchell Santner (-2.6 pts; gap 9.7 ± 2.9). The over went 12 runs, 0 wkt; bowling side's win chance moved -14.0 pts.",
    "reason": "Mitchell Santner: middle-overs 8.5 runs and 0.25 wickets an over (1176 balls); Corbin Bosch: 9.8 and 0.31 (390 balls). Batting hand: Mitchell Santner x0.93 runs v these batters' hands (right-hander (991 balls v that hand); right-hander (991 balls v that hand)); Corbin Bosch x1.01. These batters in this situation: x0.92 runs v Mitchell Santner, x1.24 v Corbin Bosch (phase record, set or new, record v type, required rate)"
   },
   {
    "comp": "ipl",
-   "text": "26 Apr 2026, Kolkata Knight Riders bowling to Lucknow Super Giants, over 12 (chasing 156, 67/2): captain chose Kartik Tyagi (expected -10.5 pts for the bowling side), data's call Sunil Narine (-0.5 pts; gap 10.0 ± 4.1). The over went 7 runs, 0 wkt; bowling side's win chance moved -1.2 pts.",
+   "text": "26 Apr 2026, Kolkata Knight Riders bowling to Lucknow Super Giants, over 12 (chasing 156, 67/2): captain chose Kartik Tyagi (expected -9.5 pts for the bowling side), data's call Sunil Narine (-0.2 pts; gap 9.3 ± 3.9). The over went 7 runs, 0 wkt; bowling side's win chance moved -1.0 pts.",
    "reason": "Sunil Narine: middle-overs 6.8 runs and 0.21 wickets an over (1926 balls); Kartik Tyagi: 9.8 and 0.27 (36 balls). Batting hand: Sunil Narine x1.06 runs v these batters' hands (left-hander (818 balls v that hand); left-hander (818 balls v that hand)); Kartik Tyagi x1.00. These batters in this situation: x1.04 runs v Sunil Narine, x1.13 v Kartik Tyagi (phase record, set or new, record v type, required rate)"
   },
   {
    "comp": "ipl",
-   "text": "10 May 2026, Mumbai Indians bowling to Royal Challengers Bengaluru, over 17 (chasing 167, 131/6): captain chose Deepak Chahar (expected -8.1 pts for the bowling side), data's call Jasprit Bumrah (+1.5 pts; gap 9.6 ± 5.7). The over went 6 runs, 0 wkt; bowling side's win chance moved +4.6 pts.",
+   "text": "10 May 2026, Mumbai Indians bowling to Royal Challengers Bengaluru, over 17 (chasing 167, 131/6): captain chose Deepak Chahar (expected -8.4 pts for the bowling side), data's call Jasprit Bumrah (+0.5 pts; gap 8.9 ± 5.5). The over went 6 runs, 0 wkt; bowling side's win chance moved +3.3 pts.",
    "reason": "Jasprit Bumrah: death 8.4 runs and 0.49 wickets an over (492 balls); Deepak Chahar: 11.9 and 0.46 (34 balls). These batters in this situation: x1.10 runs v Jasprit Bumrah, x1.11 v Deepak Chahar (phase record, set or new, record v type, required rate)"
   },
   {
    "comp": "t20i_m_full",
-   "text": "29 Jan 2026, West Indies bowling to South Africa, over 12 (chasing 222, 129/1): captain chose JNT Seales (expected -7.7 pts for the bowling side), data's call Roston Chase (+1.7 pts; gap 9.3 ± 4.3). The over went 25 runs, 0 wkt; bowling side's win chance moved -18.5 pts.",
-   "reason": "Roston Chase: middle-overs 7.1 runs and 0.28 wickets an over (804 balls); JNT Seales: 8.9 and 0.34 (90 balls). Batting hand: Roston Chase x0.91 runs v these batters' hands (left-hander (462 balls v that hand); left-hander (462 balls v that hand)); JNT Seales x1.01. These batters in this situation: x1.33 runs v Roston Chase, x1.53 v JNT Seales (phase record, set or new, record v type, required rate)"
+   "text": "29 Jan 2026, West Indies bowling to South Africa, over 12 (chasing 222, 129/1): captain chose Jayden Seales (expected -7.6 pts for the bowling side), data's call Roston Chase (+1.1 pts; gap 8.7 ± 4.0). The over went 25 runs, 0 wkt; bowling side's win chance moved -18.6 pts.",
+   "reason": "Roston Chase: middle-overs 7.1 runs and 0.28 wickets an over (804 balls); Jayden Seales: 8.9 and 0.34 (90 balls). Batting hand: Roston Chase x0.91 runs v these batters' hands (left-hander (462 balls v that hand); left-hander (462 balls v that hand)); Jayden Seales x1.01. These batters in this situation: x1.33 runs v Roston Chase, x1.53 v Jayden Seales (phase record, set or new, record v type, required rate)"
   },
   {
    "comp": "ipl",
-   "text": "09 Apr 2026, Kolkata Knight Riders bowling to Lucknow Super Giants, over 12 (chasing 182, 90/3): captain chose Kartik Tyagi (expected -11.2 pts for the bowling side), data's call Sunil Narine (-2.2 pts; gap 8.9 ± 5.8). The over went 6 runs, 1 wkt; bowling side's win chance moved +3.9 pts.",
+   "text": "09 Apr 2026, Kolkata Knight Riders bowling to Lucknow Super Giants, over 12 (chasing 182, 90/3): captain chose Kartik Tyagi (expected -10.3 pts for the bowling side), data's call Sunil Narine (-2.1 pts; gap 8.2 ± 5.3). The over went 6 runs, 1 wkt; bowling side's win chance moved +4.3 pts.",
    "reason": "Sunil Narine: middle-overs 6.8 runs and 0.21 wickets an over (1926 balls); Kartik Tyagi: 9.8 and 0.27 (36 balls). These batters in this situation: x1.18 runs v Sunil Narine, x1.23 v Kartik Tyagi (phase record, set or new, record v type, required rate)"
   },
   {
    "comp": "ipl",
-   "text": "24 May 2026, Delhi Capitals bowling to Kolkata Knight Riders, over 13 (chasing 204, 115/3): captain chose M Tiwari (expected -3.3 pts for the bowling side), data's call Axar Patel (+5.0 pts; gap 8.3 ± 4.1). The over went 11 runs, 0 wkt; bowling side's win chance moved -3.2 pts.",
+   "text": "24 May 2026, Delhi Capitals bowling to Kolkata Knight Riders, over 13 (chasing 204, 115/3): captain chose M Tiwari (expected -3.7 pts for the bowling side), data's call Axar Patel (+4.5 pts; gap 8.2 ± 3.9). The over went 11 runs, 0 wkt; bowling side's win chance moved -3.6 pts.",
    "reason": "Axar Patel: middle-overs 8.5 runs and 0.28 wickets an over (1086 balls); M Tiwari: 9.7 and 0.28 (6 balls). These batters in this situation: x0.94 runs v Axar Patel, x1.15 v M Tiwari (phase record, set or new, record v type, required rate)"
   },
   {
-   "comp": "ipl",
-   "text": "18 Apr 2026, Royal Challengers Bengaluru bowling to Delhi Capitals, over 4 (chasing 176, 22/3): captain chose Rasikh Salam (expected -18.5 pts for the bowling side), data's call Josh Hazlewood (-10.2 pts; gap 8.3 ± 7.0). The over went 9 runs, 0 wkt; bowling side's win chance moved -19.8 pts.",
-   "reason": "Josh Hazlewood: powerplay 8.0 runs and 0.30 wickets an over (414 balls); Rasikh Salam: 10.0 and 0.23 (24 balls). These batters in this situation: x0.92 runs v Josh Hazlewood, x0.91 v Rasikh Salam (phase record, set or new, record v type, required rate)"
+   "comp": "t20i_m_full",
+   "text": "16 Feb 2026, Australia bowling to Sri Lanka, over 15 (chasing 182, 121/2): captain chose Marcus Stoinis (expected -3.4 pts for the bowling side), data's call Cooper Connolly (+4.3 pts; gap 7.7 ± 4.8). The over went 20 runs, 0 wkt; bowling side's win chance moved -32.1 pts.",
+   "reason": "Cooper Connolly: middle-overs 6.3 runs and 0.33 wickets an over (311 balls); Marcus Stoinis: 7.6 and 0.31 (797 balls). These batters in this situation: x1.25 runs v Cooper Connolly, x1.35 v Marcus Stoinis (phase record, set or new, record v type, required rate)"
   },
   {
    "comp": "ipl",
-   "text": "16 Apr 2026, Punjab Kings bowling to Mumbai Indians, over 8 (67/2): captain chose Xavier Bartlett (expected -10.8 pts for the bowling side), data's call Cooper Connolly (-2.6 pts; gap 8.3 ± 4.5). The over went 7 runs, 0 wkt; bowling side's win chance moved +0.1 pts.",
+   "text": "16 Apr 2026, Punjab Kings bowling to Mumbai Indians, over 8 (67/2): captain chose Xavier Bartlett (expected -10.1 pts for the bowling side), data's call Cooper Connolly (-2.4 pts; gap 7.7 ± 4.2). The over went 7 runs, 0 wkt; bowling side's win chance moved +0.1 pts.",
    "reason": "Cooper Connolly: middle-overs 8.0 runs and 0.28 wickets an over (353 balls); Xavier Bartlett: 10.1 and 0.26 (304 balls). These batters in this situation: x1.18 runs v Cooper Connolly, x1.24 v Xavier Bartlett (phase record, set or new, record v type, required rate)"
   }
  ]

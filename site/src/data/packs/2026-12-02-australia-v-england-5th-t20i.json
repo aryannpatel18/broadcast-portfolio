@@ -116,13 +116,13 @@
    "result": "England won by 7 runs",
    "indicative": false,
    "finish": {
-    "ball": "19.4",
-    "what": "Mitch Marsh caught, bowled by HT Crocombe",
+    "ball": "19.5",
+    "what": "Joel Davies lbw, bowled by HT Crocombe",
     "battingTeam": "Australia",
-    "situation": "Australia 173/5, needing 9 off 3 balls",
-    "before": 52,
-    "after": 8,
-    "swing": -43.4
+    "situation": "Australia 173/6, needing 9 off 2 balls",
+    "before": 34,
+    "after": 0,
+    "swing": -34.3
    },
    "decided": null,
    "major": true,
@@ -142,7 +142,7 @@
    "before": 62,
    "after": 34,
    "later": 0,
-   "swing": -28.4,
+   "swing": -28.2,
    "nextBalls": 12,
    "phase": "death",
    "laterLabel": "12 legal balls later"

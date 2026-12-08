@@ -112,13 +112,13 @@
    "result": "Hobart Hurricanes won by 4 wickets",
    "indicative": false,
    "finish": {
-    "ball": "18.5",
+    "ball": "18.1",
     "what": "Matthew Wade six off Gurinder Sandhu",
     "battingTeam": "Hobart Hurricanes",
-    "situation": "Hobart Hurricanes 153/6, needing 10 off 8 balls",
-    "before": 82,
-    "after": 98,
-    "swing": 15.2
+    "situation": "Hobart Hurricanes 145/6, needing 18 off 12 balls",
+    "before": 66,
+    "after": 80,
+    "swing": 14.5
    },
    "decided": null,
    "major": true,
@@ -135,10 +135,10 @@
    "battingTeam": "Hobart Hurricanes",
    "bowlingTeam": "Melbourne Renegades",
    "situation": "Hobart Hurricanes 14/0, needing 149 off 102 balls",
-   "before": 43,
+   "before": 44,
    "after": 57,
    "later": 55,
-   "swing": 13.9,
+   "swing": 13.6,
    "nextBalls": 12,
    "phase": "powerplay",
    "laterLabel": "12 legal balls later"

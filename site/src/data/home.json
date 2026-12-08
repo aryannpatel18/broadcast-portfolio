@@ -56,10 +56,10 @@
     "restBalls": 19633,
     "strength": 1.36,
     "colors": [
-     null,
-     null
+     "#0A4DA2",
+     "#00704A"
     ],
-    "sample": "806 balls in 14 matches, Test, since 2013. 'Everyone else' = the batter's other 19,633 balls in the same competitions."
+    "sample": "806 balls in 14 matches, Test, since 2022. 'Everyone else' = the batter's other 19,633 balls in the same competitions."
    },
    "template": "star",
    "title": "Ravindra Jadeja v Steve Smith",
@@ -77,7 +77,7 @@
      "outs": 8,
      "sr": 39.95,
      "dots": 76.6,
-     "since": 2013,
+     "since": 2022,
      "comps": [
       "Test"
      ],

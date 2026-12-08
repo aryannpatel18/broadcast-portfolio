@@ -130,7 +130,7 @@ for (comp, mid), gm in X.groupby(["comp", "match_id"], sort=False):
                 "wicket_type": r0.wicket_type if kind == "wicket" else None,
                 "runs": int(o.total_runs.sum()), "wkts": int(o.is_wicket.sum()), "fours": int(o.is_four.sum()), "sixes": int(o.is_six.sum()),
                 "s0": int(r0.team_runs_before), "w0": int(r0.team_wkts_before), "b0": int(round(so * 6 - r0.legal_balls_before)),
-                "need": None if inn == 1 else int(r0.runs_required),
+                "need": None if inn == 1 or pd.isna(r0.runs_required) else int(r0.runs_required),
                 "p0": r0.pb0, "p_end": r1.pb1, "p_next": avg, "next_legal": nleg, "swing": swing, "lasting": stood,
                 "phase": phase(comp, mid, inn, int(r1.over)) if kind != "wicket" else phase(comp, mid, inn, int(r0.over)), "major": comp in MAJOR,
                 "pos0": int(gm.index.get_loc(g.index[0]) if False else 0), "row_a": a, "row_b": b,
@@ -164,7 +164,7 @@ for (comp, mid), gm in X.groupby(["comp", "match_id"], sort=False):
                       "fin_dismissed": None if fin is None or not fin.is_wicket else fin.player_dismissed,
                       "fin_how": None if fin is None or not fin.is_wicket else fin.wicket_type,
                       "fin_s0": None if fin is None else int(fin.team_runs_before), "fin_w0": None if fin is None else int(fin.team_wkts_before),
-                      "fin_need": None if fin is None else int(fin.runs_required), "fin_b0": None if fin is None else int(fin.balls_remaining),
+                      "fin_need": None if fin is None or pd.isna(fin.runs_required) else int(fin.runs_required), "fin_b0": None if fin is None else int(fin.balls_remaining),
                       "fin_p0": None if fin is None else float(fin.pb0), "fin_p1": None if fin is None else float(fin.pb1)})
 
 mo = pd.DataFrame(moments).drop(columns=["pos0"])

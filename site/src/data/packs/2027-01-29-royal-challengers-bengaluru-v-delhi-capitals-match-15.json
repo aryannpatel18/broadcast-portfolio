@@ -116,9 +116,9 @@
     "what": "Radha Yadav four off N Sree Charani",
     "battingTeam": "Royal Challengers Bengaluru",
     "situation": "Royal Challengers Bengaluru 200/4, needing 4 off 3 balls",
-    "before": 85,
+    "before": 71,
     "after": 100,
-    "swing": 14.6
+    "swing": 28.8
    },
    "decided": null,
    "major": true,
@@ -135,10 +135,10 @@
    "battingTeam": "Royal Challengers Bengaluru",
    "bowlingTeam": "Delhi Capitals",
    "situation": "Royal Challengers Bengaluru 135/1, needing 69 off 42 balls",
-   "before": 54,
-   "after": 81,
-   "later": 88,
-   "swing": 26.7,
+   "before": 56,
+   "after": 80,
+   "later": 87,
+   "swing": 24.3,
    "nextBalls": 12,
    "phase": "middle",
    "laterLabel": "12 legal balls later"

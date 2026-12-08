@@ -1,0 +1,77 @@
+{
+ "matches": [
+  {
+   "id": 1539436,
+   "comp": "t20i_m",
+   "label": "Men's T20I",
+   "tag": "5th T20I",
+   "teams": [
+    "India",
+    "New Zealand"
+   ],
+   "date": "2026-11-01",
+   "result": "New Zealand won by 7 wickets"
+  },
+  {
+   "id": 1528710,
+   "comp": "t20i_m",
+   "label": "Men's T20I",
+   "tag": "5th T20I",
+   "teams": [
+    "Australia",
+    "England"
+   ],
+   "date": "2026-12-02",
+   "result": "Australia won by 33 runs"
+  },
+  {
+   "id": 1535465,
+   "comp": "ipl",
+   "label": "IPL",
+   "tag": "IPL 2026 final",
+   "teams": [
+    "Gujarat Titans",
+    "Royal Challengers Bengaluru"
+   ],
+   "date": "2026-05-31",
+   "result": "Royal Challengers Bengaluru won by 5 wickets"
+  },
+  {
+   "id": 1513703,
+   "comp": "wpl",
+   "label": "WPL",
+   "tag": "WPL 2026 final",
+   "teams": [
+    "Delhi Capitals",
+    "Royal Challengers Bengaluru"
+   ],
+   "date": "2026-02-05",
+   "result": "Royal Challengers Bengaluru won by 6 wickets"
+  },
+  {
+   "id": 1493281,
+   "comp": "bbl",
+   "label": "BBL",
+   "tag": "BBL|15 final",
+   "teams": [
+    "Sydney Sixers",
+    "Perth Scorchers"
+   ],
+   "date": "2026-01-25",
+   "result": "Perth Scorchers won by 6 wickets"
+  },
+  {
+   "id": 1490709,
+   "comp": "t20i_w",
+   "label": "Women's T20I",
+   "tag": "Women's T20 World Cup 2026 final",
+   "teams": [
+    "England",
+    "Australia"
+   ],
+   "date": "2026-07-05",
+   "result": "Australia won by 7 wickets"
+  }
+ ],
+ "home": 1535465
+}

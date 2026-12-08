@@ -252,11 +252,14 @@ _up = [f for f in _pk if f["date"] > META["dataThrough"]]
 packs_note = f"upcoming fixtures across {len({f['competition'] for f in _up})} competitions" if _up and len(_up) == packs_n else None
 players_n = len([f for f in (DATA.parents[1] / "public" / "data" / "players").glob("*.json") if f.stem != "index"])
 MU = json.loads((DATA.parents[1] / "public" / "data" / "matchups.json").read_text(encoding="utf-8"))
+_lf = Path(__file__).resolve().parents[1] / "src" / "data" / "liveIndex.json"
+LIVE = json.loads(_lf.read_text(encoding="utf-8")) if _lf.exists() else None
 feat = next((g for t in MU["tabs"] for g in t["bowler"] + t["batter"] if g["marquee"] == 2), None)
 intro = {"line": "I turn ball-by-ball data into pre-match notes, on-air graphics and live lines for cricket broadcasts.",
          "proof": [{"value": f"{META['nMatches']:,}", "label": "matches in the data", "sample": f"{len(META['competitions'])} competitions, through {date.fromisoformat(META['dataThrough']).day} {date.fromisoformat(META['dataThrough']):%b %Y}"},
                    {"value": f"{packs_n}", "label": "notes packs published", "sample": packs_note},
-                   {"value": f"{players_n:,}", "label": "player profiles", "sample": "batted or bowled since 2023"}],
+                   {"value": f"{players_n:,}", "label": "player profiles", "sample": "batted or bowled since 2023"}]
+                  + ([{"value": f"{len(LIVE['matches'])}", "label": "matches with live notes", "sample": "replayed over by over", "to": "/matches/live"}] if LIVE else []),
          "featured": feat}
 
 showcase = []
@@ -283,6 +286,8 @@ if BBL1:
 # from the WINNING side (the marquee maker's team won). One Turning Point, one Big moment, one Match Swingers finding (the latest
 # season's table), one Captain's Call over that paid off; four different players.
 from datetime import timedelta
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from h2h_common import team_colour  # noqa: E402
 
 END_D = date.fromisoformat(META["dataThrough"] if "META" in dir() else SW["dataThrough"])
@@ -386,7 +391,7 @@ for mt in CA["matches"]:
             edge = round(o["callExp"] - nxt[0], 1) if nxt else None
             if edge is not None and edge >= 2 and edge > o["margin"]:
                 cc.append((mt, o, edge))
-for days in WINDOWS:
+for days in WINDOWS + [1095, 1460]:   # Captain's Call: clear calls are rarer after the 8 Dec shrinkage; go further back if needed
     c = [t for t in cc if t[0]["date"] >= (END_D - timedelta(days=days)).isoformat()]
     if c:
         mt, o, edge = max(c, key=lambda t: t[1]["actualSwing"])

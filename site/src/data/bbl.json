@@ -721,8 +721,8 @@
      "bbl16": "Hobart Hurricanes",
      "role": "opener",
      "matches": 23,
-     "adj": 1.51,
-     "margin": 1.3,
+     "adj": 1.56,
+     "margin": 1.34,
      "verdict": "clearly positive",
      "nums": {
       "runs": 647,
@@ -732,19 +732,19 @@
      }
     },
     {
-     "name": "Max Bryant",
+     "name": "Matt Renshaw",
      "teamThen": "Brisbane Heat",
      "bbl16": "Brisbane Heat",
      "role": "middle order",
-     "matches": 23,
-     "adj": 1.11,
-     "margin": 1.83,
-     "verdict": "within margin",
+     "matches": 26,
+     "adj": 1.06,
+     "margin": 1.0,
+     "verdict": "clearly positive",
      "nums": {
-      "runs": 575,
-      "bf": 360,
-      "sr": 159.7,
-      "m": 24
+      "runs": 779,
+      "bf": 518,
+      "sr": 150.4,
+      "m": 29
      }
     },
     {
@@ -753,8 +753,8 @@
      "bbl16": "Hobart Hurricanes",
      "role": "middle order",
      "matches": 20,
-     "adj": 1.11,
-     "margin": 1.63,
+     "adj": 1.04,
+     "margin": 1.61,
      "verdict": "within margin",
      "nums": {
       "runs": 464,
@@ -764,35 +764,19 @@
      }
     },
     {
-     "name": "Finn Allen",
-     "teamThen": "Perth Scorchers",
-     "bbl16": "Melbourne Stars",
-     "role": "opener",
-     "matches": 20,
-     "adj": 1.07,
-     "margin": 0.82,
-     "verdict": "clearly positive",
-     "nums": {
-      "runs": 647,
-      "bf": 351,
-      "sr": 184.3,
-      "m": 21
-     }
-    },
-    {
-     "name": "Matt Renshaw",
+     "name": "Max Bryant",
      "teamThen": "Brisbane Heat",
      "bbl16": "Brisbane Heat",
      "role": "middle order",
-     "matches": 26,
-     "adj": 0.98,
-     "margin": 1.08,
+     "matches": 23,
+     "adj": 0.89,
+     "margin": 1.82,
      "verdict": "within margin",
      "nums": {
-      "runs": 779,
-      "bf": 518,
-      "sr": 150.4,
-      "m": 29
+      "runs": 575,
+      "bf": 360,
+      "sr": 159.7,
+      "m": 24
      }
     },
     {
@@ -801,8 +785,8 @@
      "bbl16": "Hobart Hurricanes",
      "role": "middle order",
      "matches": 25,
-     "adj": 0.89,
-     "margin": 1.34,
+     "adj": 0.8,
+     "margin": 1.33,
      "verdict": "within margin",
      "nums": {
       "runs": 769,
@@ -812,29 +796,13 @@
      }
     },
     {
-     "name": "Glenn Maxwell",
-     "teamThen": "Melbourne Stars",
-     "bbl16": "Melbourne Stars",
-     "role": "middle order",
-     "matches": 22,
-     "adj": 0.78,
-     "margin": 1.35,
-     "verdict": "within margin",
-     "nums": {
-      "runs": 644,
-      "bf": 377,
-      "sr": 170.8,
-      "m": 29
-     }
-    },
-    {
      "name": "Marcus Stoinis",
      "teamThen": "Melbourne Stars",
      "bbl16": "Melbourne Stars",
      "role": "middle order",
      "matches": 25,
-     "adj": 0.75,
-     "margin": 1.41,
+     "adj": 0.8,
+     "margin": 1.38,
      "verdict": "within margin",
      "nums": {
       "runs": 753,
@@ -842,33 +810,49 @@
       "sr": 130.7,
       "m": 32
      }
-    }
-   ],
-   "out": [
+    },
     {
-     "name": "LJ Evans",
+     "name": "Finn Allen",
      "teamThen": "Perth Scorchers",
-     "bbl16": "not in a current squad",
-     "role": "middle order",
-     "matches": 19,
-     "adj": 0.83,
-     "margin": 1.13,
-     "verdict": "within margin",
+     "bbl16": "Melbourne Stars",
+     "role": "opener",
+     "matches": 20,
+     "adj": 0.77,
+     "margin": 0.65,
+     "verdict": "clearly positive",
      "nums": {
-      "runs": 489,
-      "bf": 292,
-      "sr": 167.5,
+      "runs": 647,
+      "bf": 351,
+      "sr": 184.3,
       "m": 21
      }
     },
+    {
+     "name": "Daniel Sams",
+     "teamThen": "Sydney Thunder",
+     "bbl16": "Sydney Thunder",
+     "role": "finisher",
+     "matches": 20,
+     "adj": 0.74,
+     "margin": 1.98,
+     "verdict": "within margin",
+     "nums": {
+      "runs": 251,
+      "bf": 170,
+      "sr": 147.6,
+      "m": 24
+     }
+    }
+   ],
+   "out": [
     {
      "name": "Matthew Wade",
      "teamThen": "Hobart Hurricanes",
      "bbl16": "not in a current squad",
      "role": "finisher",
      "matches": 22,
-     "adj": 0.79,
-     "margin": 1.51,
+     "adj": 1.04,
+     "margin": 1.48,
      "verdict": "within margin",
      "nums": {
       "runs": 515,
@@ -878,13 +862,29 @@
      }
     },
     {
+     "name": "LJ Evans",
+     "teamThen": "Perth Scorchers",
+     "bbl16": "not in a current squad",
+     "role": "middle order",
+     "matches": 19,
+     "adj": 0.69,
+     "margin": 1.06,
+     "verdict": "within margin",
+     "nums": {
+      "runs": 489,
+      "bf": 292,
+      "sr": 167.5,
+      "m": 21
+     }
+    },
+    {
      "name": "Moises Henriques",
      "teamThen": "Sydney Sixers",
      "bbl16": "not in a current squad",
      "role": "middle order",
      "matches": 30,
-     "adj": 0.29,
-     "margin": 2.71,
+     "adj": 0.17,
+     "margin": 2.61,
      "verdict": "within margin",
      "nums": {
       "runs": 678,
@@ -899,8 +899,8 @@
      "bbl16": "not in a current squad",
      "role": "top order",
      "matches": 24,
-     "adj": 0.26,
-     "margin": 1.13,
+     "adj": 0.12,
+     "margin": 1.02,
      "verdict": "within margin",
      "nums": {
       "runs": 712,
@@ -920,8 +920,8 @@
      "bbl16": "Melbourne Stars",
      "role": "mostly middle",
      "matches": 21,
-     "adj": 1.57,
-     "margin": 0.84,
+     "adj": 1.5,
+     "margin": 0.82,
      "verdict": "clearly positive",
      "nums": {
       "wkts": 31,
@@ -936,8 +936,8 @@
      "bbl16": "Brisbane Heat",
      "role": "mostly middle",
      "matches": 15,
-     "adj": 1.48,
-     "margin": 1.21,
+     "adj": 1.32,
+     "margin": 1.2,
      "verdict": "clearly positive",
      "nums": {
       "wkts": 32,
@@ -952,9 +952,9 @@
      "bbl16": "Perth Scorchers",
      "role": "mostly middle",
      "matches": 26,
-     "adj": 1.01,
-     "margin": 0.96,
-     "verdict": "clearly positive",
+     "adj": 0.88,
+     "margin": 0.9,
+     "verdict": "within margin",
      "nums": {
       "wkts": 27,
       "bb": 420,
@@ -963,61 +963,13 @@
      }
     },
     {
-     "name": "Jason Behrendorff",
-     "teamThen": "Perth Scorchers",
-     "bbl16": "Melbourne Renegades",
-     "role": "mostly powerplay",
-     "matches": 25,
-     "adj": 0.9,
-     "margin": 1.55,
-     "verdict": "within margin",
-     "nums": {
-      "wkts": 38,
-      "bb": 577,
-      "econ": 8.04,
-      "m": 27
-     }
-    },
-    {
-     "name": "Todd Murphy",
-     "teamThen": "Sydney Sixers",
-     "bbl16": "Melbourne Stars",
-     "role": "mostly middle",
-     "matches": 16,
-     "adj": 0.88,
-     "margin": 0.85,
-     "verdict": "clearly positive",
-     "nums": {
-      "wkts": 12,
-      "bb": 228,
-      "econ": 7.42,
-      "m": 20
-     }
-    },
-    {
-     "name": "Jhye Richardson",
-     "teamThen": "Perth Scorchers",
-     "bbl16": "Perth Scorchers",
-     "role": "mostly powerplay",
-     "matches": 19,
-     "adj": 0.8,
-     "margin": 1.38,
-     "verdict": "within margin",
-     "nums": {
-      "wkts": 25,
-      "bb": 430,
-      "econ": 8.92,
-      "m": 19
-     }
-    },
-    {
      "name": "Matthew Kuhnemann",
      "teamThen": "Brisbane Heat",
      "bbl16": "Brisbane Heat",
      "role": "mostly middle",
      "matches": 25,
-     "adj": 0.79,
-     "margin": 1.48,
+     "adj": 0.87,
+     "margin": 1.35,
      "verdict": "within margin",
      "nums": {
       "wkts": 26,
@@ -1027,19 +979,67 @@
      }
     },
     {
-     "name": "Lloyd Pope",
-     "teamThen": "Adelaide Strikers",
-     "bbl16": "Adelaide Strikers",
+     "name": "Todd Murphy",
+     "teamThen": "Sydney Sixers",
+     "bbl16": "Melbourne Stars",
      "role": "mostly middle",
-     "matches": 26,
-     "adj": 0.61,
-     "margin": 2.26,
+     "matches": 16,
+     "adj": 0.82,
+     "margin": 0.83,
      "verdict": "within margin",
      "nums": {
-      "wkts": 43,
-      "bb": 546,
-      "econ": 8.66,
-      "m": 26
+      "wkts": 12,
+      "bb": 228,
+      "econ": 7.42,
+      "m": 20
+     }
+    },
+    {
+     "name": "Jason Behrendorff",
+     "teamThen": "Perth Scorchers",
+     "bbl16": "Melbourne Renegades",
+     "role": "mostly powerplay",
+     "matches": 25,
+     "adj": 0.72,
+     "margin": 1.51,
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 38,
+      "bb": 577,
+      "econ": 8.04,
+      "m": 27
+     }
+    },
+    {
+     "name": "Jhye Richardson",
+     "teamThen": "Perth Scorchers",
+     "bbl16": "Perth Scorchers",
+     "role": "mostly powerplay",
+     "matches": 19,
+     "adj": 0.68,
+     "margin": 1.21,
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 25,
+      "bb": 430,
+      "econ": 8.92,
+      "m": 19
+     }
+    },
+    {
+     "name": "Ben Dwarshuis",
+     "teamThen": "Sydney Sixers",
+     "bbl16": "Sydney Sixers",
+     "role": "mostly middle",
+     "matches": 29,
+     "adj": 0.66,
+     "margin": 1.42,
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 47,
+      "bb": 706,
+      "econ": 8.01,
+      "m": 33
      }
     }
    ],
@@ -1050,8 +1050,8 @@
      "bbl16": "not in a current squad",
      "role": "mostly middle",
      "matches": 19,
-     "adj": 0.87,
-     "margin": 1.46,
+     "adj": 1.0,
+     "margin": 1.25,
      "verdict": "within margin",
      "nums": {
       "wkts": 20,
@@ -1066,8 +1066,8 @@
      "bbl16": "not in a current squad",
      "role": "mostly powerplay",
      "matches": 16,
-     "adj": 0.31,
-     "margin": 0.97,
+     "adj": 0.36,
+     "margin": 1.03,
      "verdict": "within margin",
      "nums": {
       "wkts": 23,
@@ -1082,8 +1082,8 @@
      "bbl16": "not in a current squad",
      "role": "mostly middle",
      "matches": 16,
-     "adj": -1.43,
-     "margin": 1.42,
+     "adj": -1.6,
+     "margin": 1.5,
      "verdict": "clearly negative",
      "nums": {
       "wkts": 18,
@@ -1103,8 +1103,8 @@
      "bbl16": "Melbourne Renegades",
      "role": "middle order",
      "matches": 6,
-     "adj": 0.75,
-     "margin": 1.54,
+     "adj": 0.61,
+     "margin": 1.31,
      "verdict": "within margin",
      "nums": {
       "runs": 184,
@@ -1114,45 +1114,13 @@
      }
     },
     {
-     "name": "Max Bryant",
-     "teamThen": "Brisbane Heat",
-     "bbl16": "Brisbane Heat",
-     "role": "middle order",
-     "matches": 10,
-     "adj": 0.57,
-     "margin": 1.37,
-     "verdict": "within margin",
-     "nums": {
-      "runs": 575,
-      "bf": 360,
-      "sr": 159.7,
-      "m": 24
-     }
-    },
-    {
-     "name": "Joel Davies",
-     "teamThen": "Sydney Sixers",
-     "bbl16": "Sydney Sixers",
-     "role": "finisher",
-     "matches": 8,
-     "adj": 0.56,
-     "margin": 0.56,
-     "verdict": "clearly positive",
-     "nums": {
-      "runs": 179,
-      "bf": 111,
-      "sr": 161.3,
-      "m": 19
-     }
-    },
-    {
      "name": "Marcus Stoinis",
      "teamThen": "Melbourne Stars",
      "bbl16": "Melbourne Stars",
      "role": "middle order",
      "matches": 7,
-     "adj": 0.55,
-     "margin": 0.48,
+     "adj": 0.58,
+     "margin": 0.46,
      "verdict": "clearly positive",
      "nums": {
       "runs": 753,
@@ -1162,35 +1130,19 @@
      }
     },
     {
-     "name": "Finn Allen",
-     "teamThen": "Perth Scorchers",
-     "bbl16": "Melbourne Stars",
-     "role": "opener",
-     "matches": 10,
+     "name": "Joel Davies",
+     "teamThen": "Sydney Sixers",
+     "bbl16": "Sydney Sixers",
+     "role": "finisher",
+     "matches": 8,
      "adj": 0.53,
-     "margin": 0.55,
+     "margin": 0.61,
      "verdict": "within margin",
      "nums": {
-      "runs": 647,
-      "bf": 351,
-      "sr": 184.3,
-      "m": 21
-     }
-    },
-    {
-     "name": "Ashton Turner",
-     "teamThen": "Perth Scorchers",
-     "bbl16": "Perth Scorchers",
-     "role": "middle order",
-     "matches": 11,
-     "adj": 0.52,
-     "margin": 0.99,
-     "verdict": "within margin",
-     "nums": {
-      "runs": 502,
-      "bf": 313,
-      "sr": 160.4,
-      "m": 24
+      "runs": 179,
+      "bf": 111,
+      "sr": 161.3,
+      "m": 19
      }
     },
     {
@@ -1199,8 +1151,8 @@
      "bbl16": "Perth Scorchers",
      "role": "middle order",
      "matches": 11,
-     "adj": 0.47,
-     "margin": 0.84,
+     "adj": 0.44,
+     "margin": 0.8,
      "verdict": "within margin",
      "nums": {
       "runs": 793,
@@ -1210,19 +1162,67 @@
      }
     },
     {
-     "name": "Will Sutherland",
-     "teamThen": "Melbourne Renegades",
-     "bbl16": "Melbourne Renegades",
-     "role": "finisher",
-     "matches": 9,
+     "name": "Ashton Turner",
+     "teamThen": "Perth Scorchers",
+     "bbl16": "Perth Scorchers",
+     "role": "middle order",
+     "matches": 11,
      "adj": 0.42,
+     "margin": 0.96,
+     "verdict": "within margin",
+     "nums": {
+      "runs": 502,
+      "bf": 313,
+      "sr": 160.4,
+      "m": 24
+     }
+    },
+    {
+     "name": "Max Bryant",
+     "teamThen": "Brisbane Heat",
+     "bbl16": "Brisbane Heat",
+     "role": "middle order",
+     "matches": 10,
+     "adj": 0.41,
      "margin": 1.38,
      "verdict": "within margin",
      "nums": {
-      "runs": 423,
-      "bf": 315,
-      "sr": 134.3,
-      "m": 29
+      "runs": 575,
+      "bf": 360,
+      "sr": 159.7,
+      "m": 24
+     }
+    },
+    {
+     "name": "David Warner",
+     "teamThen": "Sydney Thunder",
+     "bbl16": "Sydney Thunder",
+     "role": "opener",
+     "matches": 8,
+     "adj": 0.34,
+     "margin": 0.97,
+     "verdict": "within margin",
+     "nums": {
+      "runs": 888,
+      "bf": 616,
+      "sr": 144.2,
+      "m": 22
+     }
+    },
+    {
+     "name": "Ben McDermott",
+     "teamThen": "Hobart Hurricanes",
+     "bbl16": "Hobart Hurricanes",
+     "role": "middle order",
+     "matches": 10,
+     "adj": 0.33,
+     "margin": 1.0,
+     "verdict": "within margin",
+     "nums": {
+      "runs": 769,
+      "bf": 559,
+      "sr": 137.6,
+      "m": 27
      }
     }
    ],
@@ -1249,7 +1249,7 @@
      "bbl16": "not in a current squad",
      "role": "finisher",
      "matches": 9,
-     "adj": 0.32,
+     "adj": 0.34,
      "margin": 0.29,
      "verdict": "clearly positive",
      "nums": {
@@ -1265,8 +1265,8 @@
      "bbl16": "not in a current squad",
      "role": "finisher",
      "matches": 6,
-     "adj": 0.12,
-     "margin": 0.38,
+     "adj": 0.1,
+     "margin": 0.33,
      "verdict": "within margin",
      "nums": {
       "runs": 489,
@@ -1281,8 +1281,8 @@
      "bbl16": "not in a current squad",
      "role": "finisher",
      "matches": 6,
-     "adj": -0.07,
-     "margin": 0.62,
+     "adj": -0.03,
+     "margin": 0.36,
      "verdict": "within margin",
      "nums": {
       "runs": 26,
@@ -1302,8 +1302,8 @@
      "bbl16": "Perth Scorchers",
      "role": "mostly middle",
      "matches": 10,
-     "adj": 0.79,
-     "margin": 0.6,
+     "adj": 0.85,
+     "margin": 0.55,
      "verdict": "clearly positive",
      "nums": {
       "wkts": 16,
@@ -1313,28 +1313,12 @@
      }
     },
     {
-     "name": "Jamie Overton",
-     "teamThen": "Adelaide Strikers",
-     "bbl16": "Melbourne Stars",
-     "role": "mostly middle",
-     "matches": 9,
-     "adj": 0.75,
-     "margin": 1.16,
-     "verdict": "within margin",
-     "nums": {
-      "wkts": 39,
-      "bb": 576,
-      "econ": 8.36,
-      "m": 28
-     }
-    },
-    {
      "name": "Peter Siddle",
      "teamThen": "Melbourne Stars",
      "bbl16": "Melbourne Stars",
      "role": "mostly middle",
      "matches": 10,
-     "adj": 0.74,
+     "adj": 0.69,
      "margin": 0.49,
      "verdict": "clearly positive",
      "nums": {
@@ -1345,13 +1329,29 @@
      }
     },
     {
+     "name": "Jamie Overton",
+     "teamThen": "Adelaide Strikers",
+     "bbl16": "Melbourne Stars",
+     "role": "mostly middle",
+     "matches": 9,
+     "adj": 0.65,
+     "margin": 1.06,
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 39,
+      "bb": 576,
+      "econ": 8.36,
+      "m": 28
+     }
+    },
+    {
      "name": "Jack Edwards",
      "teamThen": "Sydney Sixers",
      "bbl16": "Sydney Sixers",
      "role": "mostly middle",
      "matches": 11,
-     "adj": 0.61,
-     "margin": 0.75,
+     "adj": 0.59,
+     "margin": 0.64,
      "verdict": "within margin",
      "nums": {
       "wkts": 38,
@@ -1361,29 +1361,13 @@
      }
     },
     {
-     "name": "Joel Davies",
-     "teamThen": "Sydney Sixers",
-     "bbl16": "Sydney Sixers",
-     "role": "mostly middle",
-     "matches": 11,
-     "adj": 0.47,
-     "margin": 0.63,
-     "verdict": "within margin",
-     "nums": {
-      "wkts": 15,
-      "bb": 240,
-      "econ": 6.7,
-      "m": 19
-     }
-    },
-    {
      "name": "Joel Paris",
      "teamThen": "Perth Scorchers",
      "bbl16": "Perth Scorchers",
      "role": "mostly powerplay",
      "matches": 6,
-     "adj": 0.45,
-     "margin": 0.98,
+     "adj": 0.44,
+     "margin": 0.86,
      "verdict": "within margin",
      "nums": {
       "wkts": 26,
@@ -1393,13 +1377,29 @@
      }
     },
     {
+     "name": "Cooper Connolly",
+     "teamThen": "Perth Scorchers",
+     "bbl16": "Perth Scorchers",
+     "role": "mostly middle",
+     "matches": 11,
+     "adj": 0.39,
+     "margin": 0.55,
+     "verdict": "within margin",
+     "nums": {
+      "wkts": 27,
+      "bb": 420,
+      "econ": 6.83,
+      "m": 33
+     }
+    },
+    {
      "name": "Jhye Richardson",
      "teamThen": "Perth Scorchers",
      "bbl16": "Perth Scorchers",
      "role": "mostly powerplay",
      "matches": 7,
-     "adj": 0.45,
-     "margin": 1.04,
+     "adj": 0.39,
+     "margin": 0.89,
      "verdict": "within margin",
      "nums": {
       "wkts": 25,
@@ -1409,19 +1409,19 @@
      }
     },
     {
-     "name": "Matt Renshaw",
-     "teamThen": "Brisbane Heat",
-     "bbl16": "Brisbane Heat",
+     "name": "Joel Davies",
+     "teamThen": "Sydney Sixers",
+     "bbl16": "Sydney Sixers",
      "role": "mostly middle",
-     "matches": 8,
-     "adj": 0.43,
-     "margin": 0.34,
-     "verdict": "clearly positive",
+     "matches": 11,
+     "adj": 0.37,
+     "margin": 0.6,
+     "verdict": "within margin",
      "nums": {
-      "wkts": 5,
-      "bb": 85,
-      "econ": 6.85,
-      "m": 29
+      "wkts": 15,
+      "bb": 240,
+      "econ": 6.7,
+      "m": 19
      }
     }
    ],
@@ -1432,8 +1432,8 @@
      "bbl16": "not in a current squad",
      "role": "mostly middle",
      "matches": 6,
-     "adj": 0.59,
-     "margin": 0.43,
+     "adj": 0.73,
+     "margin": 0.44,
      "verdict": "clearly positive",
      "nums": {
       "wkts": 23,
@@ -1448,8 +1448,8 @@
      "bbl16": "not in a current squad",
      "role": "mostly middle",
      "matches": 10,
-     "adj": 0.33,
-     "margin": 0.44,
+     "adj": 0.29,
+     "margin": 0.42,
      "verdict": "within margin",
      "nums": {
       "wkts": 15,
@@ -1465,7 +1465,7 @@
      "role": "mostly middle",
      "matches": 9,
      "adj": 0.27,
-     "margin": 0.51,
+     "margin": 0.5,
      "verdict": "within margin",
      "nums": {
       "wkts": 6,
@@ -1480,8 +1480,8 @@
      "bbl16": "not in a current squad",
      "role": "mostly middle",
      "matches": 8,
-     "adj": 0.09,
-     "margin": 0.89,
+     "adj": 0.25,
+     "margin": 0.56,
      "verdict": "within margin",
      "nums": {
       "wkts": 9,
@@ -2931,7 +2931,7 @@
    },
    {
     "pid": "3d8feaf8",
-    "name": "Mitch Marsh",
+    "name": "Mitchell Marsh",
     "team": "Perth Scorchers",
     "how": "name",
     "matches": 3,
@@ -3937,8 +3937,8 @@
     "name": "Matt Short",
     "kind": "bat",
     "basis": "swing",
-    "adj": 0.5,
-    "margin": 1.17,
+    "adj": 0.33,
+    "margin": 1.1,
     "verdict": "within margin",
     "role": "opener",
     "nums": {
@@ -3954,8 +3954,8 @@
     "name": "Liam Scott",
     "kind": "bat",
     "basis": "swing",
-    "adj": 0.33,
-    "margin": 0.87,
+    "adj": 0.28,
+    "margin": 0.96,
     "verdict": "within margin",
     "role": "middle order",
     "nums": {
@@ -3971,8 +3971,8 @@
     "name": "Lloyd Pope",
     "kind": "bowl",
     "basis": "swing",
-    "adj": 0.61,
-    "margin": 2.26,
+    "adj": 0.4,
+    "margin": 2.02,
     "verdict": "within margin",
     "role": "mostly middle",
     "nums": {
@@ -3988,8 +3988,8 @@
     "name": "Nathan McAndrew",
     "kind": "bowl",
     "basis": "swing",
-    "adj": -0.8,
-    "margin": 0.94,
+    "adj": -0.55,
+    "margin": 1.0,
     "verdict": "within margin",
     "role": "mostly powerplay",
     "nums": {
@@ -4003,12 +4003,29 @@
   ],
   "Brisbane Heat": [
    {
+    "pid": "218d4d78",
+    "name": "Matt Renshaw",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 1.06,
+    "margin": 1.0,
+    "verdict": "clearly positive",
+    "role": "middle order",
+    "nums": {
+     "runs": 779,
+     "bf": 518,
+     "sr": 150.4,
+     "m": 29
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
     "pid": "f32012f4",
     "name": "Max Bryant",
     "kind": "bat",
     "basis": "swing",
-    "adj": 1.11,
-    "margin": 1.83,
+    "adj": 0.89,
+    "margin": 1.82,
     "verdict": "within margin",
     "role": "middle order",
     "nums": {
@@ -4020,29 +4037,12 @@
     "span": "2023/24-2025/26"
    },
    {
-    "pid": "218d4d78",
-    "name": "Matt Renshaw",
-    "kind": "bat",
-    "basis": "swing",
-    "adj": 0.98,
-    "margin": 1.08,
-    "verdict": "within margin",
-    "role": "middle order",
-    "nums": {
-     "runs": 779,
-     "bf": 518,
-     "sr": 150.4,
-     "m": 29
-    },
-    "span": "2023/24-2025/26"
-   },
-   {
     "pid": "83c3e8e3",
     "name": "Spencer Johnson",
     "kind": "bowl",
     "basis": "swing",
-    "adj": 1.48,
-    "margin": 1.21,
+    "adj": 1.32,
+    "margin": 1.2,
     "verdict": "clearly positive",
     "role": "mostly middle",
     "nums": {
@@ -4058,8 +4058,8 @@
     "name": "Matthew Kuhnemann",
     "kind": "bowl",
     "basis": "swing",
-    "adj": 0.79,
-    "margin": 1.48,
+    "adj": 0.87,
+    "margin": 1.35,
     "verdict": "within margin",
     "role": "mostly middle",
     "nums": {
@@ -4077,8 +4077,8 @@
     "name": "Mitch Owen",
     "kind": "bat",
     "basis": "swing",
-    "adj": 1.51,
-    "margin": 1.3,
+    "adj": 1.56,
+    "margin": 1.34,
     "verdict": "clearly positive",
     "role": "opener",
     "nums": {
@@ -4094,8 +4094,8 @@
     "name": "Tim David",
     "kind": "bat",
     "basis": "swing",
-    "adj": 1.11,
-    "margin": 1.63,
+    "adj": 1.04,
+    "margin": 1.61,
     "verdict": "within margin",
     "role": "middle order",
     "nums": {
@@ -4107,29 +4107,12 @@
     "span": "2023/24-2025/26"
    },
    {
-    "pid": "9eb1455b",
-    "name": "Nathan Ellis",
-    "kind": "bowl",
-    "basis": "swing",
-    "adj": 0.42,
-    "margin": 1.2,
-    "verdict": "within margin",
-    "role": "mostly middle",
-    "nums": {
-     "wkts": 39,
-     "bb": 631,
-     "econ": 8.39,
-     "m": 29
-    },
-    "span": "2023/24-2025/26"
-   },
-   {
     "pid": "14f96089",
     "name": "Adam Zampa",
     "kind": "bowl",
     "basis": "swing",
-    "adj": 0.39,
-    "margin": 1.14,
+    "adj": 0.65,
+    "margin": 1.23,
     "verdict": "within margin",
     "role": "mostly middle",
     "nums": {
@@ -4139,33 +4122,33 @@
      "m": 22
     },
     "span": "2023/24-2025/26"
+   },
+   {
+    "pid": "9eb1455b",
+    "name": "Nathan Ellis",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.03,
+    "margin": 1.03,
+    "verdict": "within margin",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 39,
+     "bb": 631,
+     "econ": 8.39,
+     "m": 29
+    },
+    "span": "2023/24-2025/26"
    }
   ],
   "Melbourne Renegades": [
-   {
-    "pid": "647e7d44",
-    "name": "Josh Brown",
-    "kind": "bat",
-    "basis": "swing",
-    "adj": 0.59,
-    "margin": 1.19,
-    "verdict": "within margin",
-    "role": "opener",
-    "nums": {
-     "runs": 860,
-     "bf": 568,
-     "sr": 151.4,
-     "m": 28
-    },
-    "span": "2023/24-2025/26"
-   },
    {
     "pid": "9b6e1b3f",
     "name": "Jake Fraser-McGurk",
     "kind": "bat",
     "basis": "swing",
-    "adj": 0.51,
-    "margin": 1.95,
+    "adj": 0.48,
+    "margin": 1.9,
     "verdict": "within margin",
     "role": "top order",
     "nums": {
@@ -4177,12 +4160,29 @@
     "span": "2023/24-2025/26"
    },
    {
+    "pid": "647e7d44",
+    "name": "Josh Brown",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 0.38,
+    "margin": 1.02,
+    "verdict": "within margin",
+    "role": "opener",
+    "nums": {
+     "runs": 860,
+     "bf": 568,
+     "sr": 151.4,
+     "m": 28
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
     "pid": "4933f499",
     "name": "Jason Behrendorff",
     "kind": "bowl",
     "basis": "swing",
-    "adj": 0.9,
-    "margin": 1.55,
+    "adj": 0.72,
+    "margin": 1.51,
     "verdict": "within margin",
     "role": "mostly powerplay",
     "nums": {
@@ -4194,31 +4194,48 @@
     "span": "2023/24-2025/26"
    },
    {
-    "pid": "1b04e02b",
-    "name": "Tom Rogers",
+    "pid": "bc2d4f2e",
+    "name": "Will Sutherland",
     "kind": "bowl",
     "basis": "swing",
-    "adj": -0.63,
-    "margin": 1.44,
+    "adj": -0.74,
+    "margin": 1.08,
     "verdict": "within margin",
-    "role": "mostly powerplay",
+    "role": "mostly middle",
     "nums": {
-     "wkts": 24,
-     "bb": 405,
-     "econ": 8.49,
-     "m": 19
+     "wkts": 23,
+     "bb": 524,
+     "econ": 8.59,
+     "m": 29
     },
     "span": "2023/24-2025/26"
    }
   ],
   "Melbourne Stars": [
    {
+    "pid": "d9273ee7",
+    "name": "Marcus Stoinis",
+    "kind": "bat",
+    "basis": "swing",
+    "adj": 0.8,
+    "margin": 1.38,
+    "verdict": "within margin",
+    "role": "middle order",
+    "nums": {
+     "runs": 753,
+     "bf": 576,
+     "sr": 130.7,
+     "m": 32
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
     "pid": "bf74b130",
     "name": "Finn Allen",
     "kind": "bat",
     "basis": "swing",
-    "adj": 1.07,
-    "margin": 0.82,
+    "adj": 0.77,
+    "margin": 0.65,
     "verdict": "clearly positive",
     "role": "opener",
     "nums": {
@@ -4230,29 +4247,12 @@
     "span": "2023/24-2025/26"
    },
    {
-    "pid": "b681e71e",
-    "name": "Glenn Maxwell",
-    "kind": "bat",
-    "basis": "swing",
-    "adj": 0.78,
-    "margin": 1.35,
-    "verdict": "within margin",
-    "role": "middle order",
-    "nums": {
-     "runs": 644,
-     "bf": 377,
-     "sr": 170.8,
-     "m": 29
-    },
-    "span": "2023/24-2025/26"
-   },
-   {
     "pid": "bd93fea4",
     "name": "Peter Siddle",
     "kind": "bowl",
     "basis": "swing",
-    "adj": 1.57,
-    "margin": 0.84,
+    "adj": 1.5,
+    "margin": 0.82,
     "verdict": "clearly positive",
     "role": "mostly middle",
     "nums": {
@@ -4268,9 +4268,9 @@
     "name": "Todd Murphy",
     "kind": "bowl",
     "basis": "swing",
-    "adj": 0.88,
-    "margin": 0.85,
-    "verdict": "clearly positive",
+    "adj": 0.82,
+    "margin": 0.83,
+    "verdict": "within margin",
     "role": "mostly middle",
     "nums": {
      "wkts": 12,
@@ -4287,8 +4287,8 @@
     "name": "Aaron Hardie",
     "kind": "bat",
     "basis": "swing",
-    "adj": 0.67,
-    "margin": 1.33,
+    "adj": 0.62,
+    "margin": 1.27,
     "verdict": "within margin",
     "role": "top order",
     "nums": {
@@ -4304,8 +4304,8 @@
     "name": "Ashton Turner",
     "kind": "bat",
     "basis": "swing",
-    "adj": 0.15,
-    "margin": 1.1,
+    "adj": 0.19,
+    "margin": 1.07,
     "verdict": "within margin",
     "role": "middle order",
     "nums": {
@@ -4321,8 +4321,8 @@
     "name": "Jhye Richardson",
     "kind": "bowl",
     "basis": "swing",
-    "adj": 0.8,
-    "margin": 1.38,
+    "adj": 0.68,
+    "margin": 1.21,
     "verdict": "within margin",
     "role": "mostly powerplay",
     "nums": {
@@ -4338,8 +4338,8 @@
     "name": "Lance Morris",
     "kind": "bowl",
     "basis": "swing",
-    "adj": 0.54,
-    "margin": 1.53,
+    "adj": 0.59,
+    "margin": 1.57,
     "verdict": "within margin",
     "role": "mostly middle",
     "nums": {
@@ -4357,8 +4357,8 @@
     "name": "Tim Seifert",
     "kind": "bat",
     "basis": "swing",
-    "adj": -0.16,
-    "margin": 0.99,
+    "adj": -0.21,
+    "margin": 0.9,
     "verdict": "within margin",
     "role": "opener",
     "nums": {
@@ -4375,7 +4375,7 @@
     "kind": "bat",
     "basis": "swing",
     "adj": -0.3,
-    "margin": 0.79,
+    "margin": 0.78,
     "verdict": "within margin",
     "role": "top order",
     "nums": {
@@ -4387,35 +4387,35 @@
     "span": "2023/24-2025/26"
    },
    {
-    "pid": "f787e0eb",
-    "name": "Jack Edwards",
-    "kind": "bowl",
-    "basis": "swing",
-    "adj": 0.52,
-    "margin": 1.33,
-    "verdict": "within margin",
-    "role": "mostly middle",
-    "nums": {
-     "wkts": 38,
-     "bb": 662,
-     "econ": 7.93,
-     "m": 33
-    },
-    "span": "2023/24-2025/26"
-   },
-   {
     "pid": "e1b9f3a9",
     "name": "Ben Dwarshuis",
     "kind": "bowl",
     "basis": "swing",
-    "adj": 0.47,
-    "margin": 1.46,
+    "adj": 0.66,
+    "margin": 1.42,
     "verdict": "within margin",
     "role": "mostly middle",
     "nums": {
      "wkts": 47,
      "bb": 706,
      "econ": 8.01,
+     "m": 33
+    },
+    "span": "2023/24-2025/26"
+   },
+   {
+    "pid": "f787e0eb",
+    "name": "Jack Edwards",
+    "kind": "bowl",
+    "basis": "swing",
+    "adj": 0.51,
+    "margin": 1.23,
+    "verdict": "within margin",
+    "role": "mostly middle",
+    "nums": {
+     "wkts": 38,
+     "bb": 662,
+     "econ": 7.93,
      "m": 33
     },
     "span": "2023/24-2025/26"
@@ -4427,8 +4427,8 @@
     "name": "David Warner",
     "kind": "bat",
     "basis": "swing",
-    "adj": 0.17,
-    "margin": 1.3,
+    "adj": 0.47,
+    "margin": 1.16,
     "verdict": "within margin",
     "role": "opener",
     "nums": {
@@ -4444,8 +4444,8 @@
     "name": "Sam Billings",
     "kind": "bat",
     "basis": "swing",
-    "adj": -0.06,
-    "margin": 1.1,
+    "adj": -0.14,
+    "margin": 1.07,
     "verdict": "within margin",
     "role": "middle order",
     "nums": {
@@ -4461,8 +4461,8 @@
     "name": "Tanveer Sangha",
     "kind": "bowl",
     "basis": "swing",
-    "adj": -0.08,
-    "margin": 0.93,
+    "adj": -0.06,
+    "margin": 0.89,
     "verdict": "within margin",
     "role": "mostly middle",
     "nums": {
@@ -4478,8 +4478,8 @@
     "name": "Chris Green",
     "kind": "bowl",
     "basis": "swing",
-    "adj": -0.1,
-    "margin": 2.18,
+    "adj": -0.32,
+    "margin": 2.11,
     "verdict": "within margin",
     "role": "mostly middle",
     "nums": {

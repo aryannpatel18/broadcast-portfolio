@@ -28,10 +28,17 @@ sys.path.insert(0, str(ROOT))
 from packs.data import career_totals, coverage, deliveries, grounds, matches, player_names  # noqa: E402
 
 OUT = Path(__file__).parent / "outputs"
-MATCH, COMP, FMT = 1539436, "t20i_m", "T20I"
+# analysis.py [match_id comp]: any T20 match in the data (default: the sample match). Writes outputs/<id>.json
+# (the sample also to overs.json). League matches: par and chase look-up from the same league; internationals: full members.
+MATCH, COMP = (int(sys.argv[1]), sys.argv[2]) if len(sys.argv) > 2 else (1539436, "t20i_m")
+INTL = COMP.startswith("t20i")
+FMT = "T20I"
+GENDER_W = COMP in ("t20i_w", "wpl", "wbbl")
+T20_FAMILY = ["t20i_w", "wpl", "wbbl", "wcpl"] if GENDER_W else ["t20i_m", "ipl", "bbl", "sa20", "ilt20", "cpl", "mlc"]
+MATCHUP_SINCE, MATCHUP_MIN = "2022-01-01", 12
 FULL = {"India", "Australia", "England", "South Africa", "New Zealand", "Pakistan", "Sri Lanka", "West Indies",
         "Bangladesh", "Zimbabwe", "Ireland", "Afghanistan"}
-SINCE = "2019-01-01"
+SINCE = "2023-01-01" if COMP == "ipl" else "2019-01-01"
 RUN_WINDOW, MIN_SIMILAR = 8, 25
 SIX_SERIES_MIN = 30           # balls in the series without conceding a six before a six is worth a note
 RUN_STEP, WKT_STEP = 500, 25  # T20I milestones
@@ -51,12 +58,37 @@ DAY = info["date"]
 before = m[m.date < DAY]                                       # NO HINDSIGHT
 d_all = deliveries(COMP)
 d_hist = d_all[d_all.match_id.isin(before.match_id)]
-live = d_all[d_all.match_id == MATCH].copy()
+live = d_all[(d_all.match_id == MATCH) & ~d_all.is_super_over].copy()
 gaps = set(pd.read_csv(ROOT / "data" / "processed" / "source_gaps.csv").match_id)
 
-venues = grounds().get("Seddon Park", []) or ["Seddon Park, Hamilton"]
+# Matchup history (MATCHUP ALERT cards): this gender's T20s (T20Is + leagues, never the Hundred) since 2022, before this match.
+mh = pd.concat([deliveries(c) for c in T20_FAMILY])
+mh = mh[(mh.date >= MATCHUP_SINCE) & (mh.date < DAY) & ~mh.is_super_over]
+mu = mh.groupby(["bowler_id", "batter_id"]).agg(balls=("ball_faced", "sum"), runs=("batter_runs", "sum"),
+                                                outs=("is_bowler_wicket", "sum"))
+
+
+def chip(r):
+    """One ball as a chip: W, 6, 4, runs, or the extra (wd, nb, lb, b) with its runs."""
+    if r.is_wicket:
+        return "W"
+    if r.wides:
+        return f"{int(r.total_runs)}wd" if r.total_runs > 1 else "wd"
+    if r.noballs:
+        return f"nb{'+' + str(int(r.batter_runs)) if r.batter_runs else ''}"
+    if r.legbyes:
+        return f"{int(r.legbyes)}lb"
+    if r.byes:
+        return f"{int(r.byes)}b"
+    return str(int(r.batter_runs))
+
+info_v = m_all.set_index("match_id").loc[MATCH, "venue"]
+venues = next((v for v in grounds().values() if info_v in v), [info_v])
 v_ids = set(before[before.venue.isin(venues) & ~before.match_id.isin(gaps)].match_id)
-fm = before[before.team1.isin(FULL) & before.team2.isin(FULL) & (before.date >= SINCE) & ~before.match_id.isin(gaps)]
+fm = before[((before.team1.isin(FULL) & before.team2.isin(FULL)) if INTL else True) & (before.date >= SINCE) & ~before.match_id.isin(gaps)]
+LG = {"t20i_m": "full-member men's T20Is", "t20i_w": "full-member women's T20Is", "ipl": "IPL", "wpl": "WPL",
+      "bbl": "BBL", "wbbl": "WBBL"}.get(COMP, "past matches")
+SEASON = (lambda t: t) if INTL else (lambda t: __import__("re").sub(r"\bseries\b", "season", t))
 fm_full = fm[(fm.dl_method == "") & (fm.target_overs.fillna(20) == 20)]
 
 
@@ -74,7 +106,7 @@ ch["won"] = ch.match_id.map(second_team) == ch.match_winner
 ch["req"] = ch.target_runs - ch.r
 
 # Series so far
-ser = before[(before.event == info.event) & (before.date >= DAY - pd.Timedelta(days=30))]
+ser = before[(before.event == info.event) & (before.date >= DAY - pd.Timedelta(days=30 if INTL else 75))]
 d_ser = d_hist[d_hist.match_id.isin(ser.match_id)]
 SER_START = ser.date.min()
 
@@ -117,7 +149,7 @@ ser_six_any = {pid: bool(g.is_six.any()) for pid, g in d_ser[d_ser.ball_faced].g
 # Official career totals (as of a date BEFORE this match) + data matches between that date and the match
 official = {}
 for (name, fmt), r in career_totals().items():
-    if fmt != FMT or pd.Timestamp(r.as_of) >= DAY:
+    if not INTL or fmt != FMT or pd.Timestamp(r.as_of) >= DAY:
         continue
     pid = next((p for p, n in nm.items() if n == name), None)
     if pid is None:
@@ -129,6 +161,7 @@ for (name, fmt), r in career_totals().items():
 
 # --------------------------------------------------------------------------- #
 rows = []
+ndel = 0          # deliveries so far in the match (index into the Turning Points win line)
 for inn, g in live.groupby("innings"):
     bat = g.batting_team.iloc[0]
     target = info.target_runs if inn == 2 else None
@@ -139,6 +172,8 @@ for inn, g in live.groupby("innings"):
     best_today = ser_best
     for k, o in g.groupby("over"):
         notes = []       # (priority, text, sample, scope)
+        chips = [chip(r) for r in o.itertuples()]
+        ndel += len(o)
         for r in o.itertuples():
             score += r.total_runs
             legal += int(r.is_legal)
@@ -185,8 +220,8 @@ for inn, g in live.groupby("innings"):
                 if n >= SIX_SERIES_MIN:
                     first = "first six" if not ser_six_any.get(r.bowler_id) else "first six for"
                     notes.append((8, f"{r.batter} hits {r.bowler} for six: "
-                                     + (f"the first six he has conceded in this series, after {n} balls." if not ser_six_any.get(r.bowler_id)
-                                        else f"the first six he has conceded in {n} balls this series."),
+                                     + (f"the first six {r.bowler} has conceded in this series, after {n} balls." if not ser_six_any.get(r.bowler_id)
+                                        else f"the first six {r.bowler} has conceded in {n} balls this series."),
                                   f"{n} balls in the series", "series"))
                 ser_six_gap[r.bowler_id] = 0
                 ser_six_any[r.bowler_id] = True
@@ -254,7 +289,7 @@ for inn, g in live.groupby("innings"):
                         break
                 row["chase"] = {"n": int(len(s)), "won": int(s.won.sum()), "pct": round(100 * s.won.mean()) if len(s) else None,
                                 "line": f"Teams in this spot have won {int(s.won.sum())} of {len(s)} chases ({round(100 * s.won.mean())}%)." if len(s) else None,
-                                "method": f"Full-member men's T20I chases since {SINCE[:4]} (no D/L) after {k} overs, needing "
+                                "method": f"Past {LG} chases since {SINCE[:4]} (no D/L) after {k} overs, needing "
                                           f"{max(0, need - w)}-{need + w}, {max(0, wk - 1)}-{wk + 1} down. A count of past results, not a prediction."}
                 if row["req_rate"] and row["req_rate"] >= 12:
                     notes.append((4, f"{need} needed off {balls_left}: required rate {row['req_rate']}.", "this match", "series"))
@@ -263,9 +298,42 @@ for inn, g in live.groupby("innings"):
                 diff = score - row["par"]["full_members"]["avg"]
                 notes.append((1, f"{bat} {score}/{wk} after {k}: {abs(diff):.0f} {'above' if diff >= 0 else 'below'} par "
                                  f"({row['par']['full_members']['avg']}).",
-                              f"par: {row['par']['full_members']['n']} full-member T20Is since {SINCE[:4]}", "par"))
+                              f"par: {row['par']['full_members']['n']} {LG} innings since {SINCE[:4]}", "par"))
             elif row.get("chase") and row["chase"]["line"]:
                 notes.append((1, row["chase"]["line"], row["chase"]["method"], "par"))
+        # ---- producer-feed cards (typed). Facts only from this match, the series, or the matchup history above.
+        cards = []
+        for pri, text, sample, scope in sorted(notes, key=lambda x: -x[0]):
+            if pri > 1:
+                cards.append({"type": "partnership" if "partnership" in text else "stats", "text": text, "sample": sample})
+        nxt = g[g.over == k + 1]
+        if len(nxt):
+            f = nxt.iloc[0]
+            pair = [(f.batter_id, f.batter), (f.non_striker_id, f.non_striker)]
+            for pid, name in pair:
+                if (f.bowler_id, pid) in mu.index:
+                    h = mu.loc[(f.bowler_id, pid)]
+                    if h.balls >= MATCHUP_MIN:
+                        outs = int(h.outs)
+                        cards.append({"type": "matchup", "text": f"Next over: {f.bowler} v {name}. {outs} out{'s' if outs != 1 else ''} in "
+                                      f"{int(h.balls)} balls, {int(h.runs)} runs.",
+                                      "sample": f"T20s since {MATCHUP_SINCE[:4]} (T20Is and leagues), before this match"
+                                                + ("; small sample" if h.balls < 30 else "")})
+            for pid, name in pair:
+                rr, bb = bat_runs.get(pid, 0), bat_balls.get(pid, 0)
+                for mark in (50, 100):
+                    if mark - 10 <= rr < mark:
+                        cards.append({"type": "milestone", "text": f"{name} is {mark - rr} short of {mark} ({rr} off {bb}).",
+                                      "sample": "this match"})
+            if part_balls >= 12 and part_runs >= 25 and not any(c["type"] == "partnership" for c in cards):
+                cards.append({"type": "partnership", "text": f"{f.batter} and {f.non_striker}: {part_runs} off {part_balls} balls "
+                              f"for the {ORD(wk + 1)} wicket.", "sample": "this match"})
+        if inn == 1 and 5 <= k <= 18 and legal:
+            rr = 6 * score / legal
+            left = 120 - legal
+            proj = [f"{score + round(x * left / 6)} at {x:.1f}" for x in (rr, rr + 1, rr + 2)]
+            cards.append({"type": "projected", "text": f"Projected score: {proj[0]} an over (current rate), {proj[1]}, {proj[2]}.",
+                          "sample": "this match; simple arithmetic, not a model"})
         notes.sort(key=lambda x: -x[0])
         pri, text, sample, scope = notes[0]
         if isinstance(scope, tuple):
@@ -276,19 +344,35 @@ for inn, g in live.groupby("innings"):
             cov = {"status": "par", "note": "par and chase look-ups are averages/counts over many matches, shown with their sample"}
         row["note"] = {"text": text, "sample": sample, "priority": pri, "coverage": cov["status"], "coverage_note": cov["note"],
                        "to_verify": isinstance(scope, tuple), "other_candidates": [n[1] for n in notes[1:]]}
+        if row.get("chase") and row["chase"].get("line"):
+            cards.append({"type": "chase", "text": row["chase"]["line"], "sample": row["chase"]["method"]})
+        if not cards:
+            cards.append({"type": "stats", "text": text, "sample": sample})
+        row["balls"] = chips
+        row["n_del"] = ndel
+        row["bowler"] = o.bowler.iloc[-1]
+        row["cards"] = cards[:4]
         rows.append(row)
 
 OUT.mkdir(exist_ok=True)
 meta = {"match": MATCH, "teams": [info.team1, info.team2], "venue": info.venue, "date": f"{DAY:%Y-%m-%d}",
-        "event": info.event, "match_no": int(info.match_number), "result": f"{info.winner} won by {int(info.winner_wickets)} wickets",
+        "event": info.event, "match_no": None if pd.isna(info.match_number) else int(info.match_number), "comp": COMP,
+        "result": f"{info.winner} won by " + (f"{int(info.winner_wickets)} wicket{'s' if info.winner_wickets != 1 else ''}" if pd.notna(info.winner_wickets) and info.winner_wickets else f"{int(info.winner_runs)} run{'s' if info.winner_runs != 1 else ''}"),
         "data_through": f"{m_all.date.max():%Y-%m-%d}", "history_matches_used": int(len(before)),
         "history_through": f"{before.date.max():%Y-%m-%d}",
-        "par_method": f"Headline par: average score at the end of each over in men's T20Is between full members since {SINCE[:4]} "
+        "par_method": f"Headline par: average score at the end of each over in {LG} since {SINCE[:4]} "
                       f"({len(fm)} matches). Second line: the same at this ground ({len(v_ids)} matches).",
-        "chase_method": f"Past full-member men's T20I chases since {SINCE[:4]} ({fm_full.match_id.nunique()} with no D/L or reduced overs) "
+        "chase_method": f"Past {LG} chases since {SINCE[:4]} ({fm_full.match_id.nunique()} with no D/L or reduced overs) "
                         f"at the same over, needing within +-{RUN_WINDOW} runs (+-{2 * RUN_WINDOW} if fewer than {MIN_SIMILAR} match) "
                         f"with wickets lost within +-1. A count of what happened before, not a prediction."}
-(OUT / "overs.json").write_text(json.dumps({"meta": meta, "overs": rows}, indent=1, default=str), encoding="utf-8")
+for r in rows:
+    r["note"]["text"], r["note"]["sample"] = SEASON(r["note"]["text"]), SEASON(r["note"]["sample"])
+    for c in r["cards"]:
+        c["text"], c["sample"] = SEASON(c["text"]), SEASON(c["sample"])
+js = json.dumps({"meta": meta, "overs": rows}, indent=1, default=str)
+(OUT / f"{MATCH}.json").write_text(js, encoding="utf-8")
+if MATCH == 1539436:
+    (OUT / "overs.json").write_text(js, encoding="utf-8")
 pd.json_normalize(rows).to_csv(OUT / "overs.csv", index=False)
 for r in rows:
     print(f"{r['innings']}.{r['over']:>2} {r['score']:>7}  [{r['note']['coverage']:9}] {r['note']['text']}")

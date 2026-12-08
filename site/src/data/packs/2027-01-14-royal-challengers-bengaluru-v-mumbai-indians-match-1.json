@@ -114,12 +114,12 @@
    "finish": null,
    "decided": {
     "innings": 2,
-    "ball": "3.5",
+    "ball": "5.5",
     "battingTeam": "Royal Challengers Bengaluru",
-    "score": "31/3",
+    "score": "40/5",
     "chanceBat1": 91,
     "leaderIsBat1": false,
-    "line": "Decided by ball 3.5 of the second innings (Royal Challengers Bengaluru 31/3): from there the win chance never came back inside 10-90%."
+    "line": "Decided by ball 5.5 of the second innings (Royal Challengers Bengaluru 40/5): from there the win chance never came back inside 10-90%."
    },
    "major": true,
    "audience": true,

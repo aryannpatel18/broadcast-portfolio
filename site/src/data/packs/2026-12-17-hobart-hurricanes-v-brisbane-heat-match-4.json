@@ -128,9 +128,9 @@
    "bowlingTeam": "Brisbane Heat",
    "situation": "Hobart Hurricanes 62/2, needing 99 off 78 balls",
    "before": 68,
-   "after": 84,
-   "later": 87,
-   "swing": 16.0,
+   "after": 83,
+   "later": 86,
+   "swing": 15.5,
    "nextBalls": 12,
    "phase": "middle",
    "laterLabel": "12 legal balls later"

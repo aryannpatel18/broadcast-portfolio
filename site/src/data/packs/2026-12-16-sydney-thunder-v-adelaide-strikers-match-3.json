@@ -116,9 +116,9 @@
     "what": "David Willey six off Jamie Overton",
     "battingTeam": "Sydney Thunder",
     "situation": "Sydney Thunder 147/6, needing 19 off 9 balls",
-    "before": 46,
-    "after": 70,
-    "swing": 24.0
+    "before": 45,
+    "after": 69,
+    "swing": 23.4
    },
    "decided": null,
    "major": true,
@@ -138,7 +138,7 @@
    "before": 70,
    "after": 49,
    "later": 51,
-   "swing": -21.2,
+   "swing": -20.7,
    "nextBalls": 12,
    "phase": "middle",
    "laterLabel": "12 legal balls later"

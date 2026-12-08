@@ -1,6 +1,6 @@
 # WPL 2027 preview: findings for review
 
-Data through 2026-11-02 (Cricsheet ball-by-ball). WPL in the data: 4 seasons (2023-2026), all
+Data through 2026-12-07 (Cricsheet ball-by-ball). WPL in the data: 4 seasons (2023-2026), all
 88 matches. Women's T20 only; standard T20 phases (powerplay 1-6, middle 7-15, death 16-20). Men's IPL
 appears only as a labelled comparison, never in the same stat. "Last season" = 2026. **Champions: 2023 MI, 2024 RCB, 2025 MI, 2026 RCB.**
 Coverage: WPL is complete in the data (22 matches a season, as scheduled), but it has not been audited against an official
@@ -75,16 +75,16 @@ Batters, 2023-26 (min matches as in Match Swingers):
 
 | Player | Team then | 2027 | Role | M | Role-adjusted swing (wins) | Verdict |
 |---|---|---|---|---|---|---|
-| Grace Harris | UP Warriorz | UPW | opener | 30 | +2.42 ± 2.18 | clearly positive |
-| Nat Sciver-Brunt | Mumbai Indians | MI | top order | 35 | +2.15 ± 1.68 | clearly positive |
-| Harmanpreet Kaur | Mumbai Indians | MI | middle order | 33 | +1.72 ± 2.32 | within margin |
-| Beth Mooney | Gujarat Giants | GG | opener | 26 | +0.87 ± 1.24 | within margin |
-| Jess Jonassen | Delhi Capitals | RCB | finisher | 18 | +0.87 ± 1.58 | within margin |
-| Radha Yadav | Royal Challengers Bengaluru | RCB | finisher | 15 | +0.74 ± 1.55 | within margin |
-| Shafali Verma | Delhi Capitals | DC | opener | 36 | +0.69 ± 0.92 | within margin |
-| Sophie Devine | Royal Challengers Bengaluru | GG | opener | 26 | +0.68 ± 1.66 | within margin |
+| Grace Harris | UP Warriorz | UPW | opener | 30 | +2.26 ± 2.10 | clearly positive |
+| Nat Sciver-Brunt | Mumbai Indians | MI | top order | 35 | +2.11 ± 1.61 | clearly positive |
+| Harmanpreet Kaur | Mumbai Indians | MI | middle order | 33 | +2.02 ± 2.36 | within margin |
+| Beth Mooney | Gujarat Giants | GG | opener | 26 | +0.79 ± 1.16 | within margin |
+| Richa Ghosh | Royal Challengers Bengaluru | RCB | middle order | 31 | +0.70 ± 1.62 | within margin |
+| Shafali Verma | Delhi Capitals | DC | opener | 36 | +0.65 ± 0.87 | within margin |
+| Jess Jonassen | Delhi Capitals | RCB | finisher | 18 | +0.65 ± 1.50 | within margin |
+| Shikha Pandey | Delhi Capitals | UPW | finisher | 15 | +0.63 ± 0.49 | clearly positive |
 
-High on the list but not in a 2027 squad: Deandra Dottin (+0.21), Lizelle Lee (+0.17), Alyssa Healy (+0.15), Alice Capsey (-0.07)
+High on the list but not in a 2027 squad: Lizelle Lee (+0.22), Deandra Dottin (+0.17), Alyssa Healy (+0.11), S Meghana (-0.18)
 
 Bowlers, 2023-26:
 
@@ -92,16 +92,16 @@ Bowlers, 2023-26:
 
 | Player | Team then | 2027 | Role | M | Role-adjusted swing (wins) | Verdict |
 |---|---|---|---|---|---|---|
-| Sophie Devine | Gujarat Giants | GG | mostly powerplay | 22 | +1.98 ± 2.41 | within margin |
-| Hayley Matthews | Mumbai Indians | MI | mostly middle | 33 | +1.70 ± 1.91 | within margin |
-| Marizanne Kapp | Delhi Capitals | DC | mostly powerplay | 33 | +1.67 ± 1.74 | within margin |
-| Sophie Ecclestone | UP Warriorz | UPW | mostly middle | 33 | +1.38 ± 1.27 | clearly positive |
-| Georgia Wareham | Royal Challengers Bengaluru | GG | mostly middle | 27 | +1.21 ± 1.66 | within margin |
-| Shikha Pandey | Delhi Capitals | UPW | mostly powerplay | 34 | +1.06 ± 1.48 | within margin |
-| Shabnim Ismail | Mumbai Indians | MI | mostly powerplay | 27 | +0.80 ± 1.25 | within margin |
-| Amelia Kerr | Mumbai Indians | MI | mostly middle | 35 | +0.79 ± 2.04 | within margin |
+| Sophie Devine | Gujarat Giants | GG | mostly powerplay | 22 | +1.88 ± 2.26 | within margin |
+| Marizanne Kapp | Delhi Capitals | DC | mostly powerplay | 33 | +1.64 ± 1.59 | clearly positive |
+| Hayley Matthews | Mumbai Indians | MI | mostly middle | 33 | +1.39 ± 1.60 | within margin |
+| Sophie Ecclestone | UP Warriorz | UPW | mostly middle | 33 | +1.00 ± 1.31 | within margin |
+| Shikha Pandey | Delhi Capitals | UPW | mostly powerplay | 34 | +1.00 ± 1.36 | within margin |
+| Georgia Wareham | Royal Challengers Bengaluru | GG | mostly middle | 27 | +0.86 ± 1.56 | within margin |
+| Jess Jonassen | Delhi Capitals | RCB | mostly death | 23 | +0.82 ± 1.10 | within margin |
+| Sophie Molineux | Royal Challengers Bengaluru | UPW | mostly powerplay | 10 | +0.80 ± 1.31 | within margin |
 
-High on the list but not in a 2027 squad: Issy Wong (+0.54), Saika Ishaque (+0.22), Meghna Singh (-0.01), Alice Capsey (-0.29)
+High on the list but not in a 2027 squad: Issy Wong (+0.44), Saika Ishaque (+0.26), Meghna Singh (+0.00), Alice Capsey (-0.30)
 
 Last season (2026), batters then bowlers:
 
@@ -109,25 +109,25 @@ Last season (2026), batters then bowlers:
 
 | Player | Team then | 2027 | Role | M | Role-adjusted swing (wins) | Verdict |
 |---|---|---|---|---|---|---|
-| Nadine de Klerk | Royal Challengers Bengaluru | RCB | finisher | 6 | +0.97 ± 2.00 | within margin |
-| Grace Harris | Royal Challengers Bengaluru | UPW | opener | 9 | +0.60 ± 0.82 | within margin |
-| Smriti Mandhana | Royal Challengers Bengaluru | RCB | opener | 9 | +0.56 ± 1.00 | within margin |
-| Jemimah Rodrigues | Delhi Capitals | DC | middle order | 10 | +0.52 ± 0.83 | within margin |
-| Harmanpreet Kaur | Mumbai Indians | MI | middle order | 8 | +0.44 ± 0.65 | within margin |
-| Sophie Devine | Gujarat Giants | GG | opener | 9 | +0.40 ± 1.17 | within margin |
+| Nadine de Klerk | Royal Challengers Bengaluru | RCB | finisher | 6 | +0.87 ± 1.97 | within margin |
+| Laura Wolvaardt | Delhi Capitals | DC | top order | 10 | +0.76 ± 1.07 | within margin |
+| Smriti Mandhana | Royal Challengers Bengaluru | RCB | opener | 9 | +0.61 ± 1.01 | within margin |
+| Harmanpreet Kaur | Mumbai Indians | MI | middle order | 8 | +0.55 ± 0.80 | within margin |
+| Grace Harris | Royal Challengers Bengaluru | UPW | opener | 9 | +0.54 ± 0.80 | within margin |
+| Jemimah Rodrigues | Delhi Capitals | DC | middle order | 10 | +0.50 ± 0.74 | within margin |
 
-High on the list but not in a 2027 squad: Lizelle Lee (+0.13)
+High on the list but not in a 2027 squad: Lizelle Lee (+0.17)
 
 33 ranked.
 
 | Player | Team then | 2027 | Role | M | Role-adjusted swing (wins) | Verdict |
 |---|---|---|---|---|---|---|
-| Sophie Devine | Gujarat Giants | GG | mostly middle | 9 | +2.05 ± 2.20 | within margin |
-| Amelia Kerr | Mumbai Indians | MI | mostly middle | 7 | +0.60 ± 1.41 | within margin |
-| Lauren Bell | Royal Challengers Bengaluru | RCB | mostly powerplay | 9 | +0.54 ± 0.43 | clearly positive |
-| Minnu Mani | Delhi Capitals | DC | mostly middle | 9 | +0.49 ± 0.48 | clearly positive |
-| Georgia Wareham | Gujarat Giants | GG | mostly middle | 8 | +0.43 ± 0.49 | within margin |
-| Sayali Satghare | Royal Challengers Bengaluru | RCB | mostly powerplay | 6 | +0.37 ± 0.61 | within margin |
+| Sophie Devine | Gujarat Giants | GG | mostly middle | 9 | +1.89 ± 2.06 | within margin |
+| Amelia Kerr | Mumbai Indians | MI | mostly middle | 7 | +0.63 ± 1.32 | within margin |
+| Lauren Bell | Royal Challengers Bengaluru | RCB | mostly powerplay | 9 | +0.51 ± 0.42 | clearly positive |
+| Minnu Mani | Delhi Capitals | DC | mostly middle | 9 | +0.48 ± 0.45 | clearly positive |
+| Sayali Satghare | Royal Challengers Bengaluru | RCB | mostly powerplay | 6 | +0.33 ± 0.56 | within margin |
+| Georgia Wareham | Gujarat Giants | GG | mostly middle | 8 | +0.26 ± 0.44 | within margin |
 
 **Death bowlers** (overs 16-20, all 4 WPL seasons, 60+ death balls, best economy first; league death economy
 9.33; 60 balls = 10 overs, so read the top as small samples):
@@ -188,34 +188,34 @@ shown per ball, because its overs are 5 balls; competitions are never added toge
 
 | Player | 2027 | Country | WBBL | The Hundred | Women's T20Is |
 |---|---|---|---|---|---|
-| Annabel Sutherland | DC | Australia | 405 off 337 (SR 120); 22 wkts in 419 balls, 7.93 an over | 733 off 520 (SR 141); 37 wkts in 520 balls, 1.07 a ball | 189 off 137 (SR 138); 41 wkts in 671 balls, 6.29 an over |
-| Chinelle Henry | DC | West Indies | 179 off 143 (SR 125); 6 wkts in 110 balls, 8.07 an over | 178 off 128 (SR 139); 1 wkts in 65 balls, 1.54 a ball | 335 off 264 (SR 127); 17 wkts in 396 balls, 6.55 an over |
-| Laura Wolvaardt | DC | South Africa | 527 off 427 (SR 123) | 651 off 522 (SR 125) | 1687 off 1252 (SR 135) |
-| Lucy Hamilton | DC | Australia | 21 wkts in 378 balls, 6.84 an over | – | 3 wkts in 126 balls, 5.66 an over |
+| Annabel Sutherland | DC | Australia | 443 off 365 (SR 121); 25 wkts in 485 balls, 7.97 an over | 733 off 520 (SR 141); 37 wkts in 520 balls, 1.07 a ball | 189 off 137 (SR 138); 41 wkts in 671 balls, 6.29 an over |
+| Chinelle Henry | DC | West Indies | 236 off 190 (SR 124); 7 wkts in 152 balls, 9.35 an over | 178 off 128 (SR 139); 1 wkts in 65 balls, 1.54 a ball | 335 off 264 (SR 127); 17 wkts in 396 balls, 6.55 an over |
+| Laura Wolvaardt | DC | South Africa | 1049 off 760 (SR 138) | 651 off 522 (SR 125) | 1687 off 1252 (SR 135) |
+| Lucy Hamilton | DC | Australia | 127 off 104 (SR 122); 38 wkts in 612 balls, 7.18 an over | – | 3 wkts in 126 balls, 5.66 an over |
 | Marizanne Kapp | DC | South Africa | 232 off 175 (SR 133); 17 wkts in 336 balls, 6.71 an over | 561 off 421 (SR 133); 31 wkts in 440 balls, 1.04 a ball | 551 off 399 (SR 138); 24 wkts in 558 balls, 5.39 an over |
-| Ashleigh Gardner | GG | Australia | 372 off 301 (SR 124); 40 wkts in 491 balls, 7.25 an over | 470 off 339 (SR 139); 29 wkts in 432 balls, 1.26 a ball | 475 off 352 (SR 135); 27 wkts in 554 balls, 6.88 an over |
-| Beth Mooney | GG | Australia | 1010 off 746 (SR 135) | 529 off 438 (SR 121) | 1352 off 1022 (SR 132) |
-| Georgia Wareham | GG | Australia | 589 off 435 (SR 135); 30 wkts in 459 balls, 6.58 an over | 254 off 192 (SR 132); 13 wkts in 301 balls, 1.19 a ball | 316 off 230 (SR 137); 40 wkts in 667 balls, 5.74 an over |
-| Kim Garth | GG | Ireland | 162 off 143 (SR 113); 27 wkts in 414 balls, 6.86 an over | 13 wkts in 300 balls, 1.19 a ball | 17 wkts in 407 balls, 7.09 an over |
-| Sophie Devine | GG | New Zealand | 506 off 430 (SR 118); 31 wkts in 468 balls, 7.69 an over | 412 off 353 (SR 117); 16 wkts in 255 balls, 1.25 a ball | 710 off 547 (SR 130); 17 wkts in 353 balls, 8.60 an over |
-| Amelia Kerr | MI | New Zealand | 192 off 171 (SR 112); 25 wkts in 328 balls, 7.76 an over | 245 off 205 (SR 120); 12 wkts in 295 balls, 1.21 a ball | 1185 off 958 (SR 124); 49 wkts in 853 balls, 6.98 an over |
-| Hayley Matthews | MI | West Indies | 376 off 287 (SR 131); 14 wkts in 226 balls, 7.27 an over | 457 off 419 (SR 109); 35 wkts in 422 balls, 1.28 a ball | 1356 off 1111 (SR 122); 39 wkts in 807 balls, 6.77 an over |
+| Ashleigh Gardner | GG | Australia | 678 off 486 (SR 140); 64 wkts in 678 balls, 7.39 an over | 470 off 339 (SR 139); 29 wkts in 432 balls, 1.26 a ball | 475 off 352 (SR 135); 27 wkts in 554 balls, 6.88 an over |
+| Beth Mooney | GG | Australia | 1289 off 944 (SR 136) | 529 off 438 (SR 121) | 1352 off 1022 (SR 132) |
+| Georgia Wareham | GG | Australia | 760 off 552 (SR 138); 42 wkts in 662 balls, 6.34 an over | 254 off 192 (SR 132); 13 wkts in 301 balls, 1.19 a ball | 316 off 230 (SR 137); 40 wkts in 667 balls, 5.74 an over |
+| Kim Garth | GG | Ireland | 182 off 156 (SR 117); 31 wkts in 521 balls, 7.36 an over | 13 wkts in 300 balls, 1.19 a ball | 17 wkts in 407 balls, 7.09 an over |
+| Sophie Devine | GG | New Zealand | 746 off 631 (SR 118); 44 wkts in 657 balls, 7.88 an over | 412 off 353 (SR 117); 16 wkts in 255 balls, 1.25 a ball | 710 off 547 (SR 130); 17 wkts in 353 balls, 8.60 an over |
+| Amelia Kerr | MI | New Zealand | 326 off 283 (SR 115); 38 wkts in 520 balls, 7.67 an over | 245 off 205 (SR 120); 12 wkts in 295 balls, 1.21 a ball | 1185 off 958 (SR 124); 49 wkts in 853 balls, 6.98 an over |
+| Hayley Matthews | MI | West Indies | 563 off 443 (SR 127); 22 wkts in 376 balls, 7.37 an over | 457 off 419 (SR 109); 35 wkts in 422 balls, 1.28 a ball | 1356 off 1111 (SR 122); 39 wkts in 807 balls, 6.77 an over |
 | Nat Sciver-Brunt | MI | England | 205 off 148 (SR 138); 6 wkts in 114 balls, 8.42 an over | 756 off 512 (SR 148); 6 wkts in 137 balls, 1.25 a ball | 864 off 634 (SR 136); 7 wkts in 252 balls, 7.03 an over |
-| Nicola Carey | MI | Australia | 447 off 375 (SR 119); 25 wkts in 444 balls, 8.11 an over | 152 off 116 (SR 131); 10 wkts in 249 balls, 1.37 a ball | 99 off 76 (SR 130) |
+| Nicola Carey | MI | Australia | 703 off 563 (SR 125); 33 wkts in 584 balls, 8.08 an over | 152 off 116 (SR 131); 10 wkts in 249 balls, 1.37 a ball | 99 off 76 (SR 130) |
 | Shabnim Ismail | MI | South Africa | 18 off 33 (SR 54); 22 wkts in 443 balls, 7.23 an over | 14 wkts in 241 balls, 1.09 a ball | 8 wkts in 132 balls, 6.95 an over |
 | Tara Norris | MI | United States of America | small sample | 11 wkts in 200 balls, 1.17 a ball | 73 off 71 (SR 103); 17 wkts in 228 balls, 4.73 an over |
-| Chloe Tryon | RCB | South Africa | 94 off 88 (SR 107); 4 wkts in 108 balls, 7.39 an over | 222 off 177 (SR 125); 7 wkts in 160 balls, 1.20 a ball | 355 off 306 (SR 116); 20 wkts in 665 balls, 6.77 an over |
-| Ellyse Perry | RCB | Australia | 897 off 644 (SR 139); 8 wkts in 210 balls, 8.03 an over | 634 off 494 (SR 128); 10 wkts in 195 balls, 1.46 a ball | 821 off 649 (SR 126); 8 wkts in 108 balls, 5.61 an over |
-| Georgia Voll | RCB | Australia | 531 off 394 (SR 135); 16 wkts in 194 balls, 7.79 an over | 361 off 282 (SR 128); 2 wkts in 90 balls, 1.53 a ball | 604 off 400 (SR 151) |
+| Chloe Tryon | RCB | South Africa | 243 off 174 (SR 140); 6 wkts in 180 balls, 7.13 an over | 222 off 177 (SR 125); 7 wkts in 160 balls, 1.20 a ball | 355 off 306 (SR 116); 20 wkts in 665 balls, 6.77 an over |
+| Ellyse Perry | RCB | Australia | 1270 off 946 (SR 134); 9 wkts in 228 balls, 8.00 an over | 634 off 494 (SR 128); 10 wkts in 195 balls, 1.46 a ball | 821 off 649 (SR 126); 8 wkts in 108 balls, 5.61 an over |
+| Georgia Voll | RCB | Australia | 570 off 433 (SR 132); 16 wkts in 278 balls, 7.96 an over | 361 off 282 (SR 128); 2 wkts in 90 balls, 1.53 a ball | 604 off 400 (SR 151) |
 | Jess Jonassen | RCB | Australia | 312 off 248 (SR 126); 22 wkts in 384 balls, 7.45 an over | 377 off 288 (SR 131); 31 wkts in 464 balls, 1.19 a ball | – |
-| Lauren Bell | RCB | England | small sample | 34 wkts in 508 balls, 1.10 a ball | 49 wkts in 752 balls, 7.36 an over |
-| Nadine de Klerk | RCB | South Africa | 216 off 156 (SR 138); 11 wkts in 222 balls, 8.11 an over | 165 off 132 (SR 125); 9 wkts in 141 balls, 1.53 a ball | 443 off 388 (SR 114); 30 wkts in 708 balls, 8.14 an over |
-| Grace Harris | UPW | Australia | 432 off 325 (SR 133) | 327 off 199 (SR 164); 5 wkts in 65 balls, 1.49 a ball | 210 off 155 (SR 136) |
-| Kathryn Bryce | UPW | Scotland | 84 off 63 (SR 133); 5 wkts in 135 balls, 7.91 an over | 319 off 291 (SR 110); 21 wkts in 313 balls, 1.26 a ball | 630 off 511 (SR 123); 36 wkts in 524 balls, 6.25 an over |
-| Meg Lanning | UPW | Australia | 781 off 595 (SR 131) | 600 off 465 (SR 129) | – |
-| Phoebe Litchfield | UPW | Australia | 668 off 473 (SR 141) | 766 off 501 (SR 153) | 588 off 453 (SR 130) |
-| Sophie Ecclestone | UPW | England | 66 off 62 (SR 106); 19 wkts in 373 balls, 7.56 an over | 112 off 93 (SR 120); 23 wkts in 440 balls, 1.09 a ball | 158 off 102 (SR 155); 45 wkts in 840 balls, 6.40 an over |
-| Sophie Molineux | UPW | Australia | 244 off 194 (SR 126); 19 wkts in 316 balls, 7.52 an over | 128 off 129 (SR 99); 11 wkts in 155 balls, 0.97 a ball | 71 off 42 (SR 169); 31 wkts in 492 balls, 6.43 an over |
+| Lauren Bell | RCB | England | 3 wkts in 201 balls, 10.42 an over | 34 wkts in 508 balls, 1.10 a ball | 49 wkts in 752 balls, 7.36 an over |
+| Nadine de Klerk | RCB | South Africa | 314 off 233 (SR 135); 16 wkts in 372 balls, 8.56 an over | 165 off 132 (SR 125); 9 wkts in 141 balls, 1.53 a ball | 443 off 388 (SR 114); 30 wkts in 708 balls, 8.14 an over |
+| Grace Harris | UPW | Australia | 786 off 549 (SR 143); 7 wkts in 118 balls, 7.88 an over | 327 off 199 (SR 164); 5 wkts in 65 balls, 1.49 a ball | 210 off 155 (SR 136) |
+| Kathryn Bryce | UPW | Scotland | 84 off 63 (SR 133); 5 wkts in 135 balls, 7.91 an over | 319 off 291 (SR 110); 21 wkts in 313 balls, 1.26 a ball | 862 off 689 (SR 125); 44 wkts in 672 balls, 6.17 an over |
+| Meg Lanning | UPW | Australia | 1024 off 794 (SR 129) | 600 off 465 (SR 129) | – |
+| Phoebe Litchfield | UPW | Australia | 918 off 633 (SR 145) | 766 off 501 (SR 153) | 588 off 453 (SR 130) |
+| Sophie Ecclestone | UPW | England | 95 off 78 (SR 122); 21 wkts in 445 balls, 7.64 an over | 112 off 93 (SR 120); 23 wkts in 440 balls, 1.09 a ball | 158 off 102 (SR 155); 45 wkts in 840 balls, 6.40 an over |
+| Sophie Molineux | UPW | Australia | 413 off 327 (SR 126); 30 wkts in 514 balls, 7.27 an over | 128 off 129 (SR 99); 11 wkts in 155 balls, 0.97 a ball | 71 off 42 (SR 169); 31 wkts in 492 balls, 6.43 an over |
 
 ## 4. Indian players: uncapped and newly capped
 
@@ -224,15 +224,15 @@ matches: **may be incomplete**). Only 9 of them have played a WPL match; several
 
 | Player | 2027 | WPL M | Batting | Bowling | Swing bat / bowl (2023-26) |
 |---|---|---|---|---|---|
-| Shweta Sehrawat | MI | 26 | 307 off 298, out 25 | – | -0.93 / – |
-| Sanskriti Gupta | MI | 14 | 33 off 24, out 4 | 5 wkts, 7.33 an over in 16.3 overs | – / +0.22 |
-| Simran Shaikh | UPW | 14 | 115 off 117, out 12 | – | -0.78 / – |
+| Shweta Sehrawat | MI | 26 | 307 off 298, out 25 | – | -0.82 / – |
+| Sanskriti Gupta | MI | 14 | 33 off 24, out 4 | 5 wkts, 7.33 an over in 16.3 overs | – / +0.21 |
+| Simran Shaikh | UPW | 14 | 115 off 117, out 12 | – | -0.74 / – |
 | Vrinda Dinesh | RCB | 9 | 102 off 118, out 9 | – | – / – |
 | Disha Kasat | MI | 4 | 11 off 25, out 5 | – | – / – |
 | Sahana Pawar | UPW | 1 | 0 off 1, out 1 | 0 wkts, 11.00 an over in 1.0 overs | – / – |
-| Happy Kumari | GG | 1 | – | 0 wkts, 10.00 an over in 1.0 overs | – / – |
 | Shipra Giri | UPW | 1 | 9 off 8, out 1 | – | – / – |
 | Rahila Firdous | MI | 1 | 1 off 1, out 0 | – | – / – |
+| Happy Kumari | GG | 1 | – | 0 wkts, 10.00 an over in 1.0 overs | – / – |
 
 Samples are tiny except Shweta Sehrawat and Simran Shaikh; neither has a positive role-adjusted swing.
 
@@ -241,8 +241,8 @@ Samples are tiny except Shweta Sehrawat and Simran Shaikh; neither has a positiv
 | Player | 2027 | First India match in the data | WPL batting | T20I batting (India) | WPL bowling | T20I bowling (India) |
 |---|---|---|---|---|---|---|
 | Sayali Satghare | RCB | 2025-01-10 | 23 off 24 (SR 96), out 2 | – | 10 wkts, 9.19 an over (26.0 ov) | – |
-| N Sree Charani | DC | 2025-04-27 | 24 off 21 (SR 114), out 0 | 15 off 15 (SR 100), out 2 | 18 wkts, 8.41 an over (45.4 ov) | 64 wkts, 6.21 an over (131.1 ov) |
 | Kashvee Gautam | GG | 2025-04-27 | 110 off 90 (SR 122), out 10 | 10 off 8 (SR 125), out 1 | 19 wkts, 7.95 an over (60.0 ov) | 1 wkts, 10.88 an over (8.0 ov) |
+| N Sree Charani | DC | 2025-04-27 | 24 off 21 (SR 114), out 0 | 15 off 15 (SR 100), out 2 | 18 wkts, 8.41 an over (45.4 ov) | 64 wkts, 6.21 an over (131.1 ov) |
 | Kranti Goud | UPW | 2025-05-11 | 9 off 9 (SR 100), out 1 | 32 off 21 (SR 152), out 2 | 9 wkts, 8.78 an over (45.0 ov) | 14 wkts, 7.03 an over (71.0 ov) |
 | Vaishnavi Sharma | MI | 2025-12-21 | – | – | 1 wkts, 7.00 an over (8.0 ov) | 5 wkts, 6.26 an over (19.0 ov) |
 | Gunalan Kamalini | GG | 2025-12-30 | 107 off 102 (SR 105), out 7 | 30 off 29 (SR 103), out 3 | – | – |

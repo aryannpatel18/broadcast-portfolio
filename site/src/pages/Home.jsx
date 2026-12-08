@@ -10,6 +10,8 @@ import MatchupTabs, { useMatchups } from "../components/Matchups.jsx";
 import { MomentCard, Strip } from "../components/stats.jsx";
 import Showcase from "../components/Showcase.jsx";
 import HeroStories from "../components/HeroStories.jsx";
+import LiveMini from "../components/LiveMini.jsx";
+import liveIndex from "../data/liveIndex.json";
 
 function SectionHead({ eyebrow, title, id, intro, children }) {
   return (
@@ -37,8 +39,20 @@ function Proof() {
   return (
     <ul className="proof-strip mt-8" aria-label="In the data">
       {S.intro.proof.map((p) => (
-        <li key={p.label}><span className="num font-bold text-[color:var(--ink)]">{p.value}</span> {p.label}{p.sample ? <span className="text-steel"> ({p.sample})</span> : null}</li>))}
+        <li key={p.label}>{p.to ? <Link to={p.to} className="hover:underline"><span className="num font-bold text-[color:var(--ink)]">{p.value}</span> {p.label}</Link> : <><span className="num font-bold text-[color:var(--ink)]">{p.value}</span> {p.label}</>}{p.sample ? <span className="text-steel"> ({p.sample})</span> : null}</li>))}
     </ul>
+  );
+}
+
+function LiveNotes() {
+  return (
+    <section className="sec" aria-labelledby="live-h">
+      <SectionHead eyebrow="Live notes" title="The feed a stats producer sends commentary" id="live-h"
+        intro="A match replayed over by over: score v par, win chance, and the note for the next over.">
+        <Link to="/matches/live" className="font-bold text-[15px] underline underline-offset-4">All {liveIndex.matches.length} matches</Link>
+      </SectionHead>
+      <LiveMini id={liveIndex.home} />
+    </section>
   );
 }
 
@@ -124,6 +138,7 @@ export default function Home() {
       <Hero />
       <Proof />
       <Matchups />
+      <LiveNotes />
       <Moments />
       <Graphics />
       <Upcoming />

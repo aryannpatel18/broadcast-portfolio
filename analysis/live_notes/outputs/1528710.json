@@ -1,0 +1,2453 @@
+{
+ "meta": {
+  "match": 1528710,
+  "teams": [
+   "Australia",
+   "England"
+  ],
+  "venue": "Manuka Oval, Canberra",
+  "date": "2026-12-02",
+  "event": "England tour of Australia",
+  "match_no": 5,
+  "comp": "t20i_m",
+  "result": "Australia won by 33 runs",
+  "data_through": "2026-12-07",
+  "history_matches_used": 3659,
+  "history_through": "2026-11-29",
+  "par_method": "Headline par: average score at the end of each over in full-member men's T20Is since 2019 (649 matches). Second line: the same at this ground (6 matches).",
+  "chase_method": "Past full-member men's T20Is chases since 2019 (608 with no D/L or reduced overs) at the same over, needing within +-8 runs (+-16 if fewer than 25 match) with wickets lost within +-1. A count of what happened before, not a prediction."
+ },
+ "overs": [
+  {
+   "innings": 1,
+   "over": 1,
+   "team": "Australia",
+   "score": "4/0",
+   "runs": 4,
+   "wkts": 0,
+   "run_rate": 4.0,
+   "par": {
+    "full_members": {
+     "avg": 6.5,
+     "n": 649,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 5.8,
+     "n": 6
+    }
+   },
+   "note": {
+    "text": "Australia 4/0 after 1: 2 below par (6.5).",
+    "sample": "par: 649 full-member men's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "0",
+    "1",
+    "2",
+    "0",
+    "1",
+    "0"
+   ],
+   "n_del": 6,
+   "bowler": "JM Coles",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: LA Dawson v MR Marsh. 1 out in 19 balls, 35 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 2,
+   "team": "Australia",
+   "score": "15/0",
+   "runs": 15,
+   "wkts": 0,
+   "run_rate": 7.5,
+   "par": {
+    "full_members": {
+     "avg": 13.9,
+     "n": 648,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 11.8,
+     "n": 6
+    }
+   },
+   "note": {
+    "text": "Australia 15/0 after 2: 1 above par (13.9).",
+    "sample": "par: 648 full-member men's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "1",
+    "4",
+    "0",
+    "2",
+    "4",
+    "0"
+   ],
+   "n_del": 12,
+   "bowler": "LA Dawson",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: HT Crocombe v MR Marsh. 2 outs in 25 balls, 44 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 3,
+   "team": "Australia",
+   "score": "29/0",
+   "runs": 29,
+   "wkts": 0,
+   "run_rate": 9.67,
+   "par": {
+    "full_members": {
+     "avg": 22.5,
+     "n": 647,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 20.5,
+     "n": 6
+    }
+   },
+   "note": {
+    "text": "Australia 29/0 after 3: 6 above par (22.5).",
+    "sample": "par: 647 full-member men's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "4",
+    "6",
+    "0",
+    "0",
+    "4",
+    "0"
+   ],
+   "n_del": 18,
+   "bowler": "HT Crocombe",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: SM Curran v MR Marsh. 1 out in 34 balls, 46 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "partnership",
+     "text": "MJ Owen and MR Marsh: 29 off 18 balls for the 1st wicket.",
+     "sample": "this match"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 4,
+   "team": "Australia",
+   "score": "34/1",
+   "runs": 34,
+   "wkts": 1,
+   "run_rate": 8.5,
+   "par": {
+    "full_members": {
+     "avg": 31.3,
+     "n": 644,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 28.0,
+     "n": 6
+    }
+   },
+   "note": {
+    "text": "Australia 34/1 after 4: 3 above par (31.3).",
+    "sample": "par: 644 full-member men's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "4",
+    "W",
+    "0",
+    "1",
+    "0",
+    "0"
+   ],
+   "n_del": 24,
+   "bowler": "SM Curran",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: JM Coles v MR Marsh. 0 outs in 16 balls, 24 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 5,
+   "team": "Australia",
+   "score": "36/1",
+   "runs": 36,
+   "wkts": 1,
+   "run_rate": 7.2,
+   "par": {
+    "full_members": {
+     "avg": 40.0,
+     "n": 642,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 34.0,
+     "n": 6
+    }
+   },
+   "note": {
+    "text": "Australia 36/1 after 5: 4 below par (40.0).",
+    "sample": "par: 642 full-member men's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "1",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0"
+   ],
+   "n_del": 30,
+   "bowler": "JM Coles",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: SM Curran v MR Marsh. 1 out in 34 balls, 46 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: SM Curran v SB Harper. 0 outs in 13 balls, 25 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 144 at 7.2 an over (current rate), 159 at 8.2, 174 at 9.2.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 6,
+   "team": "Australia",
+   "score": "40/1",
+   "runs": 40,
+   "wkts": 1,
+   "run_rate": 6.67,
+   "par": {
+    "full_members": {
+     "avg": 48.8,
+     "n": 639,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 42.0,
+     "n": 6
+    }
+   },
+   "note": {
+    "text": "Powerplay: 40/1, against an average of 61.9 in the 8 powerplays of this series.",
+    "sample": "8 innings",
+    "priority": 5,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": [
+     "SM Curran: 58% dot balls in this spell (12 balls), against 41% in the series.",
+     "Australia have hit 6 boundaries after 6 overs, against a series average of 9.1 at this point."
+    ]
+   },
+   "balls": [
+    "2",
+    "0",
+    "1",
+    "1",
+    "0",
+    "0"
+   ],
+   "n_del": 36,
+   "bowler": "SM Curran",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Powerplay: 40/1, against an average of 61.9 in the 8 powerplays of this series.",
+     "sample": "8 innings"
+    },
+    {
+     "type": "stats",
+     "text": "SM Curran: 58% dot balls in this spell (12 balls), against 41% in the series.",
+     "sample": "82 series balls"
+    },
+    {
+     "type": "stats",
+     "text": "Australia have hit 6 boundaries after 6 overs, against a series average of 9.1 at this point.",
+     "sample": "8 series innings that reached over 6"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: AU Rashid v MR Marsh. 2 outs in 36 balls, 41 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 7,
+   "team": "Australia",
+   "score": "49/1",
+   "runs": 49,
+   "wkts": 1,
+   "run_rate": 7.0,
+   "par": {
+    "full_members": {
+     "avg": 56.0,
+     "n": 639,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 49.3,
+     "n": 6
+    }
+   },
+   "note": {
+    "text": "MR Marsh hits AU Rashid for six: the first six AU Rashid has conceded in 50 balls this series.",
+    "sample": "50 balls in the series",
+    "priority": 8,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "1",
+    "6",
+    "0",
+    "1",
+    "1",
+    "0"
+   ],
+   "n_del": 42,
+   "bowler": "AU Rashid",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "MR Marsh hits AU Rashid for six: the first six AU Rashid has conceded in 50 balls this series.",
+     "sample": "50 balls in the series"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: LA Dawson v SB Harper. 1 out in 12 balls, 5 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: LA Dawson v MR Marsh. 1 out in 19 balls, 35 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 140 at 7.0 an over (current rate), 153 at 8.0, 166 at 9.0.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 8,
+   "team": "Australia",
+   "score": "57/1",
+   "runs": 57,
+   "wkts": 1,
+   "run_rate": 7.12,
+   "par": {
+    "full_members": {
+     "avg": 63.6,
+     "n": 637,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 54.7,
+     "n": 6
+    }
+   },
+   "note": {
+    "text": "Australia have hit 8 boundaries after 8 overs, against a series average of 11.6 at this point.",
+    "sample": "8 series innings that reached over 8",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "1",
+    "1",
+    "4",
+    "1",
+    "0",
+    "1"
+   ],
+   "n_del": 48,
+   "bowler": "LA Dawson",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Australia have hit 8 boundaries after 8 overs, against a series average of 11.6 at this point.",
+     "sample": "8 series innings that reached over 8"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: AU Rashid v MR Marsh. 2 outs in 36 balls, 41 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 143 at 7.1 an over (current rate), 155 at 8.1, 167 at 9.1.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 9,
+   "team": "Australia",
+   "score": "69/1",
+   "runs": 69,
+   "wkts": 1,
+   "run_rate": 7.67,
+   "par": {
+    "full_members": {
+     "avg": 71.3,
+     "n": 634,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 63.8,
+     "n": 6
+    }
+   },
+   "note": {
+    "text": "Australia 69/1 after 9: 2 below par (71.3).",
+    "sample": "par: 634 full-member men's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "6",
+    "4",
+    "1",
+    "1",
+    "0",
+    "0"
+   ],
+   "n_del": 54,
+   "bowler": "AU Rashid",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: J Overton v SB Harper. 1 out in 22 balls, 62 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: J Overton v MR Marsh. 0 outs in 20 balls, 59 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "milestone",
+     "text": "MR Marsh is 8 short of 50 (42 off 31).",
+     "sample": "this match"
+    },
+    {
+     "type": "partnership",
+     "text": "SB Harper and MR Marsh: 36 off 34 balls for the 2nd wicket.",
+     "sample": "this match"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 10,
+   "team": "Australia",
+   "score": "86/1",
+   "runs": 86,
+   "wkts": 1,
+   "run_rate": 8.6,
+   "par": {
+    "full_members": {
+     "avg": 79.4,
+     "n": 631,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 72.7,
+     "n": 6
+    }
+   },
+   "note": {
+    "text": "50 partnership for the 2nd wicket off 38 balls. Best 2nd-wicket stand in the series before today: 52.",
+    "sample": "4 series games",
+    "priority": 7,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": [
+     "MR Marsh reaches 50 off 33 balls (series best: 18)."
+    ]
+   },
+   "balls": [
+    "4",
+    "1lb",
+    "6",
+    "4",
+    "1",
+    "1"
+   ],
+   "n_del": 60,
+   "bowler": "J Overton",
+   "cards": [
+    {
+     "type": "partnership",
+     "text": "50 partnership for the 2nd wicket off 38 balls. Best 2nd-wicket stand in the series before today: 52.",
+     "sample": "4 series games"
+    },
+    {
+     "type": "stats",
+     "text": "MR Marsh reaches 50 off 33 balls (series best: 18).",
+     "sample": "6 fifties in the series"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: JM Coles v MR Marsh. 0 outs in 16 balls, 24 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 172 at 8.6 an over (current rate), 182 at 9.6, 192 at 10.6.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 11,
+   "team": "Australia",
+   "score": "97/1",
+   "runs": 97,
+   "wkts": 1,
+   "run_rate": 8.82,
+   "par": {
+    "full_members": {
+     "avg": 87.5,
+     "n": 628,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 79.0,
+     "n": 5
+    }
+   },
+   "note": {
+    "text": "Australia 97/1 after 11: 10 above par (87.5).",
+    "sample": "par: 628 full-member men's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "2",
+    "1",
+    "0",
+    "6",
+    "1",
+    "1"
+   ],
+   "n_del": 66,
+   "bowler": "JM Coles",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: HT Crocombe v MR Marsh. 2 outs in 25 balls, 44 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "partnership",
+     "text": "SB Harper and MR Marsh: 64 off 46 balls for the 2nd wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 176 at 8.8 an over (current rate), 185 at 9.8, 194 at 10.8.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 12,
+   "team": "Australia",
+   "score": "102/2",
+   "runs": 102,
+   "wkts": 2,
+   "run_rate": 8.5,
+   "par": {
+    "full_members": {
+     "avg": 95.5,
+     "n": 624,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 84.2,
+     "n": 5
+    }
+   },
+   "note": {
+    "text": "Australia 102/2 after 12: 6 above par (95.5).",
+    "sample": "par: 624 full-member men's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "W",
+    "1",
+    "0",
+    "1",
+    "wd",
+    "1",
+    "1"
+   ],
+   "n_del": 73,
+   "bowler": "HT Crocombe",
+   "cards": [
+    {
+     "type": "projected",
+     "text": "Projected score: 170 at 8.5 an over (current rate), 178 at 9.5, 186 at 10.5.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 13,
+   "team": "Australia",
+   "score": "120/2",
+   "runs": 120,
+   "wkts": 2,
+   "run_rate": 9.23,
+   "par": {
+    "full_members": {
+     "avg": 103.9,
+     "n": 621,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 83.8,
+     "n": 4
+    }
+   },
+   "note": {
+    "text": "Australia 120/2 after 13: 16 above par (103.9).",
+    "sample": "par: 621 full-member men's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "6",
+    "6",
+    "0",
+    "0",
+    "0",
+    "6"
+   ],
+   "n_del": 79,
+   "bowler": "AM Tribe",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: AU Rashid v Nikhil Chaudhary. 0 outs in 38 balls, 43 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: AU Rashid v MR Marsh. 2 outs in 36 balls, 41 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 185 at 9.2 an over (current rate), 192 at 10.2, 199 at 11.2.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 14,
+   "team": "Australia",
+   "score": "136/2",
+   "runs": 136,
+   "wkts": 2,
+   "run_rate": 9.71,
+   "par": {
+    "full_members": {
+     "avg": 112.2,
+     "n": 615,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 90.2,
+     "n": 4
+    }
+   },
+   "note": {
+    "text": "Australia have hit 20 boundaries after 14 overs, against a series average of 15.7 at this point.",
+    "sample": "7 series innings that reached over 14",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "0",
+    "1",
+    "4",
+    "6",
+    "4",
+    "1"
+   ],
+   "n_del": 85,
+   "bowler": "AU Rashid",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Australia have hit 20 boundaries after 14 overs, against a series average of 15.7 at this point.",
+     "sample": "7 series innings that reached over 14"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: SM Curran v MR Marsh. 1 out in 34 balls, 46 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: SM Curran v Nikhil Chaudhary. 1 out in 14 balls, 9 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "milestone",
+     "text": "MR Marsh is 5 short of 100 (95 off 50).",
+     "sample": "this match"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 15,
+   "team": "Australia",
+   "score": "143/3",
+   "runs": 143,
+   "wkts": 3,
+   "run_rate": 9.53,
+   "par": {
+    "full_members": {
+     "avg": 120.9,
+     "n": 615,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 100.2,
+     "n": 4
+    }
+   },
+   "note": {
+    "text": "Australia have hit 21 boundaries after 15 overs, against a series average of 15.0 at this point.",
+    "sample": "6 series innings that reached over 15",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "4",
+    "2",
+    "1",
+    "W",
+    "0",
+    "0"
+   ],
+   "n_del": 91,
+   "bowler": "SM Curran",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Australia have hit 21 boundaries after 15 overs, against a series average of 15.0 at this point.",
+     "sample": "6 series innings that reached over 15"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: LA Dawson v MR Marsh. 1 out in 19 balls, 35 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 191 at 9.5 an over (current rate), 196 at 10.5, 201 at 11.5.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 16,
+   "team": "Australia",
+   "score": "148/4",
+   "runs": 148,
+   "wkts": 4,
+   "run_rate": 9.25,
+   "par": {
+    "full_members": {
+     "avg": 130.4,
+     "n": 608,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 109.2,
+     "n": 4
+    }
+   },
+   "note": {
+    "text": "Australia have hit 21 boundaries after 16 overs, against a series average of 15.8 at this point.",
+    "sample": "6 series innings that reached over 16",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "0",
+    "wd",
+    "2",
+    "0",
+    "1",
+    "W",
+    "1"
+   ],
+   "n_del": 98,
+   "bowler": "LA Dawson",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Australia have hit 21 boundaries after 16 overs, against a series average of 15.8 at this point.",
+     "sample": "6 series innings that reached over 16"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: J Overton v L Shaw. 0 outs in 13 balls, 22 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: J Overton v MR Marsh. 0 outs in 20 balls, 59 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 185 at 9.2 an over (current rate), 189 at 10.2, 193 at 11.2.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 17,
+   "team": "Australia",
+   "score": "153/6",
+   "runs": 153,
+   "wkts": 6,
+   "run_rate": 9.0,
+   "par": {
+    "full_members": {
+     "avg": 140.1,
+     "n": 606,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 116.2,
+     "n": 4
+    }
+   },
+   "note": {
+    "text": "Australia have hit 21 boundaries after 17 overs, against a series average of 17.0 at this point.",
+    "sample": "6 series innings that reached over 17",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "1",
+    "wd",
+    "W",
+    "1",
+    "0",
+    "2",
+    "W"
+   ],
+   "n_del": 105,
+   "bowler": "J Overton",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Australia have hit 21 boundaries after 17 overs, against a series average of 17.0 at this point.",
+     "sample": "6 series innings that reached over 17"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 180 at 9.0 an over (current rate), 183 at 10.0, 186 at 11.0.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 18,
+   "team": "Australia",
+   "score": "155/7",
+   "runs": 155,
+   "wkts": 7,
+   "run_rate": 8.61,
+   "par": {
+    "full_members": {
+     "avg": 150.0,
+     "n": 601,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 126.0,
+     "n": 4
+    }
+   },
+   "note": {
+    "text": "Australia 155/7 after 18: 5 above par (150.0).",
+    "sample": "par: 601 full-member men's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "0",
+    "1",
+    "W",
+    "1",
+    "0",
+    "0"
+   ],
+   "n_del": 111,
+   "bowler": "AU Rashid",
+   "cards": [
+    {
+     "type": "projected",
+     "text": "Projected score: 172 at 8.6 an over (current rate), 174 at 9.6, 176 at 10.6.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 19,
+   "team": "Australia",
+   "score": "161/8",
+   "runs": 161,
+   "wkts": 8,
+   "run_rate": 8.47,
+   "par": {
+    "full_members": {
+     "avg": 159.9,
+     "n": 597,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 142.0,
+     "n": 4
+    }
+   },
+   "note": {
+    "text": "Australia 161/8 after 19: 1 above par (159.9).",
+    "sample": "par: 597 full-member men's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "0",
+    "1",
+    "4",
+    "W",
+    "1",
+    "0"
+   ],
+   "n_del": 117,
+   "bowler": "SM Curran",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Australia 161/8 after 19: 1 above par (159.9).",
+     "sample": "par: 597 full-member men's T20Is innings since 2019"
+    }
+   ]
+  },
+  {
+   "innings": 1,
+   "over": 20,
+   "team": "Australia",
+   "score": "164/10",
+   "runs": 164,
+   "wkts": 10,
+   "run_rate": 8.34,
+   "par": {
+    "full_members": {
+     "avg": 172.0,
+     "n": 581,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 152.5,
+     "n": 4
+    }
+   },
+   "note": {
+    "text": "Australia 164/10 after 20: 8 below par (172.0).",
+    "sample": "par: 581 full-member men's T20Is innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "wd",
+    "0",
+    "W",
+    "1",
+    "W"
+   ],
+   "n_del": 122,
+   "bowler": "HT Crocombe",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Australia 164/10 after 20: 8 below par (172.0).",
+     "sample": "par: 581 full-member men's T20Is innings since 2019"
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 1,
+   "team": "England",
+   "score": "1/1",
+   "runs": 1,
+   "wkts": 1,
+   "run_rate": 1.0,
+   "par": {
+    "full_members": {
+     "avg": 6.6,
+     "n": 587,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 6.2,
+     "n": 5
+    }
+   },
+   "target": 165,
+   "required": 164,
+   "balls_left": 114,
+   "req_rate": 8.63,
+   "chase": {
+    "n": 118,
+    "won": 41,
+    "pct": 35,
+    "line": "Teams in this spot have won 41 of 118 chases (35%).",
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 1 overs, needing 156-172, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Teams in this spot have won 41 of 118 chases (35%).",
+    "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 1 overs, needing 156-172, 0-2 down. A count of past results, not a prediction.",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "1",
+    "0",
+    "0",
+    "0",
+    "W",
+    "0"
+   ],
+   "n_del": 128,
+   "bowler": "JD Davies",
+   "cards": [
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 41 of 118 chases (35%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 1 overs, needing 156-172, 0-2 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 2,
+   "team": "England",
+   "score": "3/2",
+   "runs": 3,
+   "wkts": 2,
+   "run_rate": 1.5,
+   "par": {
+    "full_members": {
+     "avg": 14.3,
+     "n": 587,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 14.4,
+     "n": 5
+    }
+   },
+   "target": 165,
+   "required": 162,
+   "balls_left": 108,
+   "req_rate": 9.0,
+   "chase": {
+    "n": 54,
+    "won": 11,
+    "pct": 20,
+    "line": "Teams in this spot have won 11 of 54 chases (20%).",
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 2 overs, needing 154-170, 1-3 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Teams in this spot have won 11 of 54 chases (20%).",
+    "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 2 overs, needing 154-170, 1-3 down. A count of past results, not a prediction.",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "W",
+    "0",
+    "0",
+    "wd",
+    "0",
+    "0",
+    "1"
+   ],
+   "n_del": 135,
+   "bowler": "SH Johnson",
+   "cards": [
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 11 of 54 chases (20%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 2 overs, needing 154-170, 1-3 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 3,
+   "team": "England",
+   "score": "4/3",
+   "runs": 4,
+   "wkts": 3,
+   "run_rate": 1.33,
+   "par": {
+    "full_members": {
+     "avg": 22.9,
+     "n": 587,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 19.8,
+     "n": 5
+    }
+   },
+   "target": 165,
+   "required": 161,
+   "balls_left": 102,
+   "req_rate": 9.47,
+   "chase": {
+    "n": 30,
+    "won": 2,
+    "pct": 7,
+    "line": "Teams in this spot have won 2 of 30 chases (7%).",
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 3 overs, needing 153-169, 2-4 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "JD Davies: 83% dot balls in this spell (12 balls), against 28% in the series.",
+    "sample": "54 series balls",
+    "priority": 4,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": [
+     "England have hit 0 boundaries after 3 overs, against a series average of 3.5 at this point."
+    ]
+   },
+   "balls": [
+    "0",
+    "0",
+    "W",
+    "0",
+    "0",
+    "1"
+   ],
+   "n_del": 141,
+   "bowler": "JD Davies",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "JD Davies: 83% dot balls in this spell (12 balls), against 28% in the series.",
+     "sample": "54 series balls"
+    },
+    {
+     "type": "stats",
+     "text": "England have hit 0 boundaries after 3 overs, against a series average of 3.5 at this point.",
+     "sample": "8 series innings that reached over 3"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 2 of 30 chases (7%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 3 overs, needing 153-169, 2-4 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 4,
+   "team": "England",
+   "score": "12/4",
+   "runs": 12,
+   "wkts": 4,
+   "run_rate": 3.0,
+   "par": {
+    "full_members": {
+     "avg": 31.7,
+     "n": 587,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 28.4,
+     "n": 5
+    }
+   },
+   "target": 165,
+   "required": 153,
+   "balls_left": 96,
+   "req_rate": 9.56,
+   "chase": {
+    "n": 28,
+    "won": 1,
+    "pct": 4,
+    "line": "Teams in this spot have won 1 of 28 chases (4%).",
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 4 overs, needing 137-169, 3-5 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "England have hit 1 boundaries after 4 overs, against a series average of 5.8 at this point.",
+    "sample": "8 series innings that reached over 4",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "3lb",
+    "0",
+    "1",
+    "4",
+    "W",
+    "0"
+   ],
+   "n_del": 147,
+   "bowler": "SH Johnson",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "England have hit 1 boundaries after 4 overs, against a series average of 5.8 at this point.",
+     "sample": "8 series innings that reached over 4"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 1 of 28 chases (4%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 4 overs, needing 137-169, 3-5 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 5,
+   "team": "England",
+   "score": "22/5",
+   "runs": 22,
+   "wkts": 5,
+   "run_rate": 4.4,
+   "par": {
+    "full_members": {
+     "avg": 40.5,
+     "n": 586,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 39.5,
+     "n": 4
+    }
+   },
+   "target": 165,
+   "required": 143,
+   "balls_left": 90,
+   "req_rate": 9.53,
+   "chase": {
+    "n": 13,
+    "won": 0,
+    "pct": 0,
+    "line": "Teams in this spot have won 0 of 13 chases (0%).",
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 5 overs, needing 127-159, 4-6 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "JD Davies: 61% dot balls in this spell (18 balls), against 28% in the series.",
+    "sample": "54 series balls",
+    "priority": 4,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": [
+     "England have hit 2 boundaries after 5 overs, against a series average of 7.4 at this point."
+    ]
+   },
+   "balls": [
+    "W",
+    "1",
+    "6",
+    "1",
+    "1",
+    "1"
+   ],
+   "n_del": 153,
+   "bowler": "JD Davies",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "JD Davies: 61% dot balls in this spell (18 balls), against 28% in the series.",
+     "sample": "54 series balls"
+    },
+    {
+     "type": "stats",
+     "text": "England have hit 2 boundaries after 5 overs, against a series average of 7.4 at this point.",
+     "sample": "8 series innings that reached over 5"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 0 of 13 chases (0%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 5 overs, needing 127-159, 4-6 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 6,
+   "team": "England",
+   "score": "38/5",
+   "runs": 38,
+   "wkts": 5,
+   "run_rate": 6.33,
+   "par": {
+    "full_members": {
+     "avg": 49.1,
+     "n": 586,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 45.5,
+     "n": 4
+    }
+   },
+   "target": 165,
+   "required": 127,
+   "balls_left": 84,
+   "req_rate": 9.07,
+   "chase": {
+    "n": 21,
+    "won": 0,
+    "pct": 0,
+    "line": "Teams in this spot have won 0 of 21 chases (0%).",
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 6 overs, needing 111-143, 4-6 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Powerplay: 38/5, against an average of 61.9 in the 8 powerplays of this series.",
+    "sample": "8 innings",
+    "priority": 5,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": [
+     "England have hit 5 boundaries after 6 overs, against a series average of 9.1 at this point."
+    ]
+   },
+   "balls": [
+    "1",
+    "6",
+    "0",
+    "4",
+    "4",
+    "1"
+   ],
+   "n_del": 159,
+   "bowler": "RP Meredith",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Powerplay: 38/5, against an average of 61.9 in the 8 powerplays of this series.",
+     "sample": "8 innings"
+    },
+    {
+     "type": "stats",
+     "text": "England have hit 5 boundaries after 6 overs, against a series average of 9.1 at this point.",
+     "sample": "8 series innings that reached over 6"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: A Zampa v SM Curran. 0 outs in 47 balls, 72 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 0 of 21 chases (0%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 6 overs, needing 111-143, 4-6 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 7,
+   "team": "England",
+   "score": "42/5",
+   "runs": 42,
+   "wkts": 5,
+   "run_rate": 6.0,
+   "par": {
+    "full_members": {
+     "avg": 56.5,
+     "n": 585,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 50.2,
+     "n": 4
+    }
+   },
+   "target": 165,
+   "required": 123,
+   "balls_left": 78,
+   "req_rate": 9.46,
+   "chase": {
+    "n": 29,
+    "won": 1,
+    "pct": 3,
+    "line": "Teams in this spot have won 1 of 29 chases (3%).",
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 7 overs, needing 107-139, 4-6 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "England have hit 5 boundaries after 7 overs, against a series average of 9.8 at this point.",
+    "sample": "8 series innings that reached over 7",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "1",
+    "0",
+    "1",
+    "1",
+    "0",
+    "1"
+   ],
+   "n_del": 165,
+   "bowler": "A Zampa",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "England have hit 5 boundaries after 7 overs, against a series average of 9.8 at this point.",
+     "sample": "8 series innings that reached over 7"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Nikhil Chaudhary v SM Curran. 1 out in 13 balls, 9 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "partnership",
+     "text": "JM Coles and SM Curran: 30 off 17 balls for the 6th wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 1 of 29 chases (3%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 7 overs, needing 107-139, 4-6 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 8,
+   "team": "England",
+   "score": "46/5",
+   "runs": 46,
+   "wkts": 5,
+   "run_rate": 5.75,
+   "par": {
+    "full_members": {
+     "avg": 64.0,
+     "n": 584,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 56.0,
+     "n": 4
+    }
+   },
+   "target": 165,
+   "required": 119,
+   "balls_left": 72,
+   "req_rate": 9.92,
+   "chase": {
+    "n": 42,
+    "won": 1,
+    "pct": 2,
+    "line": "Teams in this spot have won 1 of 42 chases (2%).",
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 8 overs, needing 103-135, 4-6 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "England have hit 5 boundaries after 8 overs, against a series average of 11.6 at this point.",
+    "sample": "8 series innings that reached over 8",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "0",
+    "1",
+    "1",
+    "1",
+    "1",
+    "0"
+   ],
+   "n_del": 171,
+   "bowler": "Nikhil Chaudhary",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "England have hit 5 boundaries after 8 overs, against a series average of 11.6 at this point.",
+     "sample": "8 series innings that reached over 8"
+    },
+    {
+     "type": "partnership",
+     "text": "SM Curran and JM Coles: 34 off 23 balls for the 6th wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 1 of 42 chases (2%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 8 overs, needing 103-135, 4-6 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 9,
+   "team": "England",
+   "score": "53/5",
+   "runs": 53,
+   "wkts": 5,
+   "run_rate": 5.89,
+   "par": {
+    "full_members": {
+     "avg": 72.0,
+     "n": 584,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 65.8,
+     "n": 4
+    }
+   },
+   "target": 165,
+   "required": 112,
+   "balls_left": 66,
+   "req_rate": 10.18,
+   "chase": {
+    "n": 37,
+    "won": 4,
+    "pct": 11,
+    "line": "Teams in this spot have won 4 of 37 chases (11%).",
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 9 overs, needing 104-120, 4-6 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "England have hit 5 boundaries after 9 overs, against a series average of 12.8 at this point.",
+    "sample": "8 series innings that reached over 9",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "2",
+    "1",
+    "0",
+    "2",
+    "1",
+    "1"
+   ],
+   "n_del": 177,
+   "bowler": "J Edwards",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "England have hit 5 boundaries after 9 overs, against a series average of 12.8 at this point.",
+     "sample": "8 series innings that reached over 9"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: A Zampa v SM Curran. 0 outs in 47 balls, 72 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "partnership",
+     "text": "SM Curran and JM Coles: 41 off 29 balls for the 6th wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 4 of 37 chases (11%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 9 overs, needing 104-120, 4-6 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 10,
+   "team": "England",
+   "score": "60/6",
+   "runs": 60,
+   "wkts": 6,
+   "run_rate": 6.0,
+   "par": {
+    "full_members": {
+     "avg": 79.9,
+     "n": 583,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 76.8,
+     "n": 4
+    }
+   },
+   "target": 165,
+   "required": 105,
+   "balls_left": 60,
+   "req_rate": 10.5,
+   "chase": {
+    "n": 25,
+    "won": 0,
+    "pct": 0,
+    "line": "Teams in this spot have won 0 of 25 chases (0%).",
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 10 overs, needing 89-121, 5-7 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "England have hit 6 boundaries after 10 overs, against a series average of 13.1 at this point.",
+    "sample": "7 series innings that reached over 10",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "1",
+    "W",
+    "4",
+    "0",
+    "1",
+    "1"
+   ],
+   "n_del": 183,
+   "bowler": "A Zampa",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "England have hit 6 boundaries after 10 overs, against a series average of 13.1 at this point.",
+     "sample": "7 series innings that reached over 10"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Nikhil Chaudhary v SM Curran. 1 out in 13 balls, 9 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 0 of 25 chases (0%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 10 overs, needing 89-121, 5-7 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 11,
+   "team": "England",
+   "score": "71/6",
+   "runs": 71,
+   "wkts": 6,
+   "run_rate": 6.45,
+   "par": {
+    "full_members": {
+     "avg": 87.6,
+     "n": 578,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 83.8,
+     "n": 4
+    }
+   },
+   "target": 165,
+   "required": 94,
+   "balls_left": 54,
+   "req_rate": 10.44,
+   "chase": {
+    "n": 46,
+    "won": 2,
+    "pct": 4,
+    "line": "Teams in this spot have won 2 of 46 chases (4%).",
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 11 overs, needing 78-110, 5-7 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "England have hit 7 boundaries after 11 overs, against a series average of 13.4 at this point.",
+    "sample": "7 series innings that reached over 11",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "6",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "n_del": 189,
+   "bowler": "Nikhil Chaudhary",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "England have hit 7 boundaries after 11 overs, against a series average of 13.4 at this point.",
+     "sample": "7 series innings that reached over 11"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 2 of 46 chases (4%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 11 overs, needing 78-110, 5-7 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 12,
+   "team": "England",
+   "score": "75/6",
+   "runs": 75,
+   "wkts": 6,
+   "run_rate": 6.25,
+   "par": {
+    "full_members": {
+     "avg": 95.7,
+     "n": 572,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 90.5,
+     "n": 4
+    }
+   },
+   "target": 165,
+   "required": 90,
+   "balls_left": 48,
+   "req_rate": 11.25,
+   "chase": {
+    "n": 32,
+    "won": 1,
+    "pct": 3,
+    "line": "Teams in this spot have won 1 of 32 chases (3%).",
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 12 overs, needing 82-98, 5-7 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "England have hit 7 boundaries after 12 overs, against a series average of 14.1 at this point.",
+    "sample": "7 series innings that reached over 12",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "0",
+    "1",
+    "0",
+    "1",
+    "1",
+    "1"
+   ],
+   "n_del": 195,
+   "bowler": "J Edwards",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "England have hit 7 boundaries after 12 overs, against a series average of 14.1 at this point.",
+     "sample": "7 series innings that reached over 12"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: A Zampa v SM Curran. 0 outs in 47 balls, 72 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 1 of 32 chases (3%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 12 overs, needing 82-98, 5-7 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 13,
+   "team": "England",
+   "score": "86/6",
+   "runs": 86,
+   "wkts": 6,
+   "run_rate": 6.62,
+   "par": {
+    "full_members": {
+     "avg": 103.6,
+     "n": 566,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 99.8,
+     "n": 4
+    }
+   },
+   "target": 165,
+   "required": 79,
+   "balls_left": 42,
+   "req_rate": 11.29,
+   "chase": {
+    "n": 44,
+    "won": 1,
+    "pct": 2,
+    "line": "Teams in this spot have won 1 of 44 chases (2%).",
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 13 overs, needing 71-87, 5-7 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "England have hit 8 boundaries after 13 overs, against a series average of 14.9 at this point.",
+    "sample": "7 series innings that reached over 13",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "0",
+    "2",
+    "1",
+    "wd",
+    "1",
+    "4",
+    "wd",
+    "1"
+   ],
+   "n_del": 203,
+   "bowler": "A Zampa",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "England have hit 8 boundaries after 13 overs, against a series average of 14.9 at this point.",
+     "sample": "7 series innings that reached over 13"
+    },
+    {
+     "type": "partnership",
+     "text": "LA Dawson and SM Curran: 32 off 22 balls for the 7th wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 1 of 44 chases (2%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 13 overs, needing 71-87, 5-7 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 14,
+   "team": "England",
+   "score": "94/6",
+   "runs": 94,
+   "wkts": 6,
+   "run_rate": 6.71,
+   "par": {
+    "full_members": {
+     "avg": 112.1,
+     "n": 559,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 107.2,
+     "n": 4
+    }
+   },
+   "target": 165,
+   "required": 71,
+   "balls_left": 36,
+   "req_rate": 11.83,
+   "chase": {
+    "n": 49,
+    "won": 3,
+    "pct": 6,
+    "line": "Teams in this spot have won 3 of 49 chases (6%).",
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 14 overs, needing 63-79, 5-7 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "England have hit 8 boundaries after 14 overs, against a series average of 15.7 at this point.",
+    "sample": "7 series innings that reached over 14",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": []
+   },
+   "balls": [
+    "1",
+    "1",
+    "wd",
+    "1",
+    "2",
+    "1",
+    "1"
+   ],
+   "n_del": 210,
+   "bowler": "RP Meredith",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "England have hit 8 boundaries after 14 overs, against a series average of 15.7 at this point.",
+     "sample": "7 series innings that reached over 14"
+    },
+    {
+     "type": "milestone",
+     "text": "SM Curran is 7 short of 50 (43 off 27).",
+     "sample": "this match"
+    },
+    {
+     "type": "partnership",
+     "text": "LA Dawson and SM Curran: 40 off 28 balls for the 7th wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 3 of 49 chases (6%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 14 overs, needing 63-79, 5-7 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 15,
+   "team": "England",
+   "score": "104/6",
+   "runs": 104,
+   "wkts": 6,
+   "run_rate": 6.93,
+   "par": {
+    "full_members": {
+     "avg": 120.3,
+     "n": 538,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 115.0,
+     "n": 4
+    }
+   },
+   "target": 165,
+   "required": 61,
+   "balls_left": 30,
+   "req_rate": 12.2,
+   "chase": {
+    "n": 53,
+    "won": 7,
+    "pct": 13,
+    "line": "Teams in this spot have won 7 of 53 chases (13%).",
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 15 overs, needing 53-69, 5-7 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "50 partnership for the 7th wicket off 34 balls. Best 7th-wicket stand in the series before today: 37.",
+    "sample": "4 series games",
+    "priority": 7,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": [
+     "61 needed off 30: required rate 12.2.",
+     "England have hit 9 boundaries after 15 overs, against a series average of 15.0 at this point."
+    ]
+   },
+   "balls": [
+    "0",
+    "6",
+    "2",
+    "0",
+    "1",
+    "1"
+   ],
+   "n_del": 216,
+   "bowler": "SH Johnson",
+   "cards": [
+    {
+     "type": "partnership",
+     "text": "50 partnership for the 7th wicket off 34 balls. Best 7th-wicket stand in the series before today: 37.",
+     "sample": "4 series games"
+    },
+    {
+     "type": "stats",
+     "text": "61 needed off 30: required rate 12.2.",
+     "sample": "this match"
+    },
+    {
+     "type": "stats",
+     "text": "England have hit 9 boundaries after 15 overs, against a series average of 15.0 at this point.",
+     "sample": "6 series innings that reached over 15"
+    },
+    {
+     "type": "milestone",
+     "text": "SM Curran is 6 short of 50 (44 off 28).",
+     "sample": "this match"
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 16,
+   "team": "England",
+   "score": "111/7",
+   "runs": 111,
+   "wkts": 7,
+   "run_rate": 6.94,
+   "par": {
+    "full_members": {
+     "avg": 128.7,
+     "n": 521,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 120.2,
+     "n": 4
+    }
+   },
+   "target": 165,
+   "required": 54,
+   "balls_left": 24,
+   "req_rate": 13.5,
+   "chase": {
+    "n": 50,
+    "won": 2,
+    "pct": 4,
+    "line": "Teams in this spot have won 2 of 50 chases (4%).",
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 16 overs, needing 46-62, 6-8 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "54 needed off 24: required rate 13.5.",
+    "sample": "this match",
+    "priority": 4,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": [
+     "England have hit 10 boundaries after 16 overs, against a series average of 15.8 at this point."
+    ]
+   },
+   "balls": [
+    "W",
+    "1",
+    "1",
+    "1",
+    "4",
+    "0"
+   ],
+   "n_del": 222,
+   "bowler": "RP Meredith",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "54 needed off 24: required rate 13.5.",
+     "sample": "this match"
+    },
+    {
+     "type": "stats",
+     "text": "England have hit 10 boundaries after 16 overs, against a series average of 15.8 at this point.",
+     "sample": "6 series innings that reached over 16"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 2 of 50 chases (4%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 16 overs, needing 46-62, 6-8 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 17,
+   "team": "England",
+   "score": "115/8",
+   "runs": 115,
+   "wkts": 8,
+   "run_rate": 6.76,
+   "par": {
+    "full_members": {
+     "avg": 137.0,
+     "n": 489,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 131.8,
+     "n": 4
+    }
+   },
+   "target": 165,
+   "required": 50,
+   "balls_left": 18,
+   "req_rate": 16.67,
+   "chase": {
+    "n": 42,
+    "won": 0,
+    "pct": 0,
+    "line": "Teams in this spot have won 0 of 42 chases (0%).",
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 17 overs, needing 42-58, 7-9 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "50 needed off 18: required rate 16.67.",
+    "sample": "this match",
+    "priority": 4,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": [
+     "England have hit 10 boundaries after 17 overs, against a series average of 17.0 at this point."
+    ]
+   },
+   "balls": [
+    "1",
+    "1",
+    "W",
+    "1",
+    "1",
+    "0"
+   ],
+   "n_del": 228,
+   "bowler": "A Zampa",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "50 needed off 18: required rate 16.67.",
+     "sample": "this match"
+    },
+    {
+     "type": "stats",
+     "text": "England have hit 10 boundaries after 17 overs, against a series average of 17.0 at this point.",
+     "sample": "6 series innings that reached over 17"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 0 of 42 chases (0%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 17 overs, needing 42-58, 7-9 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 18,
+   "team": "England",
+   "score": "122/8",
+   "runs": 122,
+   "wkts": 8,
+   "run_rate": 6.78,
+   "par": {
+    "full_members": {
+     "avg": 146.1,
+     "n": 444,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 141.0,
+     "n": 3
+    }
+   },
+   "target": 165,
+   "required": 43,
+   "balls_left": 12,
+   "req_rate": 21.5,
+   "chase": {
+    "n": 47,
+    "won": 0,
+    "pct": 0,
+    "line": "Teams in this spot have won 0 of 47 chases (0%).",
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 18 overs, needing 35-51, 7-9 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "43 needed off 12: required rate 21.5.",
+    "sample": "this match",
+    "priority": 4,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": [
+     "England have hit 10 boundaries after 18 overs, against a series average of 19.2 at this point."
+    ]
+   },
+   "balls": [
+    "0",
+    "1",
+    "0",
+    "1",
+    "1",
+    "4b"
+   ],
+   "n_del": 234,
+   "bowler": "J Edwards",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "43 needed off 12: required rate 21.5.",
+     "sample": "this match"
+    },
+    {
+     "type": "stats",
+     "text": "England have hit 10 boundaries after 18 overs, against a series average of 19.2 at this point.",
+     "sample": "5 series innings that reached over 18"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 0 of 47 chases (0%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 18 overs, needing 35-51, 7-9 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 19,
+   "team": "England",
+   "score": "130/9",
+   "runs": 130,
+   "wkts": 9,
+   "run_rate": 6.84,
+   "par": {
+    "full_members": {
+     "avg": 153.4,
+     "n": 385,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 147.7,
+     "n": 3
+    }
+   },
+   "target": 165,
+   "required": 35,
+   "balls_left": 6,
+   "req_rate": 35.0,
+   "chase": {
+    "n": 49,
+    "won": 0,
+    "pct": 0,
+    "line": "Teams in this spot have won 0 of 49 chases (0%).",
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 19 overs, needing 27-43, 8-10 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "35 needed off 6: required rate 35.0.",
+    "sample": "this match",
+    "priority": 4,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": [
+     "England have hit 11 boundaries after 19 overs, against a series average of 21.6 at this point."
+    ]
+   },
+   "balls": [
+    "W",
+    "1",
+    "1",
+    "0",
+    "1",
+    "4"
+   ],
+   "n_del": 240,
+   "bowler": "RP Meredith",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "35 needed off 6: required rate 35.0.",
+     "sample": "this match"
+    },
+    {
+     "type": "stats",
+     "text": "England have hit 11 boundaries after 19 overs, against a series average of 21.6 at this point.",
+     "sample": "5 series innings that reached over 19"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 0 of 49 chases (0%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 19 overs, needing 27-43, 8-10 down. A count of past results, not a prediction."
+    }
+   ]
+  },
+  {
+   "innings": 2,
+   "over": 20,
+   "team": "England",
+   "score": "131/10",
+   "runs": 131,
+   "wkts": 10,
+   "run_rate": 6.78,
+   "par": {
+    "full_members": {
+     "avg": 162.4,
+     "n": 284,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 160.0,
+     "n": 2
+    }
+   },
+   "target": 165,
+   "required": 34,
+   "balls_left": 4,
+   "req_rate": 51.0,
+   "chase": {
+    "n": 46,
+    "won": 0,
+    "pct": 0,
+    "line": "Teams in this spot have won 0 of 46 chases (0%).",
+    "method": "Past full-member men's T20Is chases since 2019 (no D/L) after 20 overs, needing 18-50, 9-11 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "34 needed off 4: required rate 51.0.",
+    "sample": "this match",
+    "priority": 4,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Jun 2026",
+    "to_verify": false,
+    "other_candidates": [
+     "England have hit 11 boundaries after 20 overs, against a series average of 22.8 at this point."
+    ]
+   },
+   "balls": [
+    "1",
+    "W"
+   ],
+   "n_del": 242,
+   "bowler": "J Edwards",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "34 needed off 4: required rate 51.0.",
+     "sample": "this match"
+    },
+    {
+     "type": "stats",
+     "text": "England have hit 11 boundaries after 20 overs, against a series average of 22.8 at this point.",
+     "sample": "5 series innings that reached over 20"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 0 of 46 chases (0%).",
+     "sample": "Past full-member men's T20Is chases since 2019 (no D/L) after 20 overs, needing 18-50, 9-11 down. A count of past results, not a prediction."
+    }
+   ]
+  }
+ ]
+}

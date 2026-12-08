@@ -2,36 +2,36 @@
  "since": "2023",
  "comps": {
   "IPL": {
-   "overs": 10872,
+   "overs": 10882,
    "matches": 281,
    "verdicts": {
-    "close call": 57.6,
-    "agree": 38.6,
-    "data's call": 3.8
+    "close call": 58.1,
+    "agree": 38.5,
+    "data's call": 3.4
    },
    "byPhase": {
-    "death": 53.2,
-    "middle": 28.8,
-    "powerplay": 42.3
+    "death": 53.7,
+    "middle": 28.5,
+    "powerplay": 42.1
    },
    "options": 3.0,
-   "unusual": 4.9
+   "unusual": 4.4
   },
   "Men's T20I": {
-   "overs": 11596,
-   "matches": 305,
+   "overs": 11763,
+   "matches": 309,
    "verdicts": {
-    "close call": 61.9,
-    "agree": 34.8,
-    "data's call": 3.3
+    "close call": 62.5,
+    "agree": 34.5,
+    "data's call": 3.0
    },
    "byPhase": {
-    "death": 49.0,
-    "middle": 27.6,
-    "powerplay": 35.4
+    "death": 48.8,
+    "middle": 27.0,
+    "powerplay": 35.6
    },
    "options": 3.0,
-   "unusual": 2.2
+   "unusual": 2.1
   }
  },
  "teams": [
@@ -40,10 +40,10 @@
    "team": "Royal Challengers Bengaluru",
    "overs": 1114,
    "options": 2.6,
-   "agree": 53.5,
-   "close": 42.9,
-   "dataCall": 3.6,
-   "chosenExp": -0.3,
+   "agree": 53.1,
+   "close": 43.5,
+   "dataCall": 3.4,
+   "chosenExp": -0.2,
    "chosenActual": -0.3
   },
   {
@@ -51,10 +51,10 @@
    "team": "Chennai Super Kings",
    "overs": 1081,
    "options": 2.8,
-   "agree": 46.3,
-   "close": 50.1,
-   "dataCall": 3.6,
-   "chosenExp": -0.3,
+   "agree": 46.4,
+   "close": 50.4,
+   "dataCall": 3.1,
+   "chosenExp": -0.2,
    "chosenActual": -0.3
   },
   {
@@ -62,131 +62,131 @@
    "team": "Mumbai Indians",
    "overs": 1105,
    "options": 2.9,
-   "agree": 40.6,
-   "close": 53.7,
-   "dataCall": 5.7,
+   "agree": 38.6,
+   "close": 55.9,
+   "dataCall": 5.4,
    "chosenExp": -0.3,
    "chosenActual": -0.7
-  },
-  {
-   "comp": "IPL",
-   "team": "Gujarat Titans",
-   "overs": 1135,
-   "options": 2.6,
-   "agree": 39.3,
-   "close": 58.9,
-   "dataCall": 1.9,
-   "chosenExp": 0.0,
-   "chosenActual": -0.2
   },
   {
    "comp": "IPL",
    "team": "Delhi Capitals",
    "overs": 1068,
    "options": 2.3,
-   "agree": 37.8,
+   "agree": 38.3,
    "close": 58.3,
-   "dataCall": 3.8,
-   "chosenExp": -0.4,
+   "dataCall": 3.4,
+   "chosenExp": -0.5,
    "chosenActual": -0.3
+  },
+  {
+   "comp": "IPL",
+   "team": "Gujarat Titans",
+   "overs": 1135,
+   "options": 2.6,
+   "agree": 38.2,
+   "close": 59.9,
+   "dataCall": 1.9,
+   "chosenExp": -0.1,
+   "chosenActual": -0.2
   },
   {
    "comp": "IPL",
    "team": "Rajasthan Royals",
    "overs": 1144,
    "options": 2.3,
-   "agree": 36.9,
-   "close": 60.0,
-   "dataCall": 3.1,
-   "chosenExp": -0.3,
-   "chosenActual": -0.6
+   "agree": 37.2,
+   "close": 60.3,
+   "dataCall": 2.5,
+   "chosenExp": -0.4,
+   "chosenActual": -0.5
   },
   {
    "comp": "IPL",
    "team": "Kolkata Knight Riders",
    "overs": 980,
    "options": 3.0,
-   "agree": 36.3,
-   "close": 58.9,
-   "dataCall": 4.8,
-   "chosenExp": -0.1,
-   "chosenActual": -0.3
+   "agree": 36.4,
+   "close": 59.9,
+   "dataCall": 3.7,
+   "chosenExp": -0.3,
+   "chosenActual": -0.2
   },
   {
    "comp": "IPL",
    "team": "Sunrisers Hyderabad",
-   "overs": 1105,
+   "overs": 1109,
    "options": 3.4,
-   "agree": 35.1,
-   "close": 62.4,
-   "dataCall": 2.5,
+   "agree": 36.2,
+   "close": 61.8,
+   "dataCall": 2.1,
    "chosenExp": -0.5,
-   "chosenActual": -0.7
+   "chosenActual": -0.6
   },
   {
    "comp": "IPL",
    "team": "Punjab Kings",
-   "overs": 1078,
-   "options": 3.0,
-   "agree": 30.1,
-   "close": 62.3,
-   "dataCall": 7.5,
-   "chosenExp": -0.9,
+   "overs": 1080,
+   "options": 2.9,
+   "agree": 30.6,
+   "close": 62.8,
+   "dataCall": 6.7,
+   "chosenExp": -0.8,
    "chosenActual": -0.9
   },
   {
    "comp": "IPL",
    "team": "Lucknow Super Giants",
-   "overs": 1062,
+   "overs": 1066,
    "options": 3.1,
-   "agree": 29.1,
-   "close": 69.0,
-   "dataCall": 1.9,
-   "chosenExp": -0.3,
+   "agree": 29.3,
+   "close": 68.8,
+   "dataCall": 2.0,
+   "chosenExp": -0.4,
    "chosenActual": -0.5
   },
   {
    "comp": "Men's T20I",
    "team": "India",
-   "overs": 1650,
+   "overs": 1660,
    "options": 2.9,
-   "agree": 40.7,
-   "close": 56.2,
-   "dataCall": 3.1,
+   "agree": 40.8,
+   "close": 56.4,
+   "dataCall": 2.8,
    "chosenExp": 0.6,
    "chosenActual": 0.3
-  },
-  {
-   "comp": "Men's T20I",
-   "team": "Sri Lanka",
-   "overs": 1103,
-   "options": 2.6,
-   "agree": 38.3,
-   "close": 59.1,
-   "dataCall": 2.6,
-   "chosenExp": 0.5,
-   "chosenActual": -0.4
   },
   {
    "comp": "Men's T20I",
    "team": "Pakistan",
    "overs": 1205,
    "options": 2.5,
-   "agree": 37.7,
-   "close": 59.1,
-   "dataCall": 3.2,
-   "chosenExp": 0.6,
-   "chosenActual": -0.0
+   "agree": 37.8,
+   "close": 59.2,
+   "dataCall": 3.0,
+   "chosenExp": 0.5,
+   "chosenActual": -0.1
+  },
+  {
+   "comp": "Men's T20I",
+   "team": "Sri Lanka",
+   "overs": 1103,
+   "options": 2.6,
+   "agree": 36.6,
+   "close": 61.1,
+   "dataCall": 2.3,
+   "chosenExp": 0.4,
+   "chosenActual": -0.4
   },
   {
    "comp": "Men's T20I",
    "team": "Zimbabwe",
    "overs": 893,
    "options": 2.6,
-   "agree": 35.4,
-   "close": 63.8,
+   "agree": 35.6,
+   "close": 63.6,
    "dataCall": 0.8,
-   "chosenExp": 0.3,
+   "chosenExp": 0.2,
    "chosenActual": -0.5
   },
   {
@@ -194,21 +194,21 @@
    "team": "New Zealand",
    "overs": 1313,
    "options": 2.7,
-   "agree": 34.9,
+   "agree": 35.1,
    "close": 60.5,
-   "dataCall": 4.6,
+   "dataCall": 4.4,
    "chosenExp": 0.1,
    "chosenActual": -0.3
   },
   {
    "comp": "Men's T20I",
    "team": "Bangladesh",
-   "overs": 944,
+   "overs": 946,
    "options": 2.8,
-   "agree": 33.9,
-   "close": 63.3,
-   "dataCall": 2.8,
-   "chosenExp": 0.4,
+   "agree": 34.9,
+   "close": 62.7,
+   "dataCall": 2.4,
+   "chosenExp": 0.3,
    "chosenActual": 0.3
   },
   {
@@ -216,8 +216,8 @@
    "team": "Ireland",
    "overs": 490,
    "options": 2.3,
-   "agree": 33.7,
-   "close": 65.5,
+   "agree": 33.9,
+   "close": 65.3,
    "dataCall": 0.8,
    "chosenExp": 0.3,
    "chosenActual": -0.7
@@ -228,46 +228,106 @@
    "overs": 1026,
    "options": 3.0,
    "agree": 31.6,
-   "close": 65.0,
-   "dataCall": 3.4,
-   "chosenExp": 0.1,
+   "close": 65.6,
+   "dataCall": 2.8,
+   "chosenExp": 0.0,
    "chosenActual": -0.4
   },
   {
    "comp": "Men's T20I",
    "team": "Australia",
-   "overs": 803,
-   "options": 4.6,
-   "agree": 31.0,
-   "close": 66.6,
-   "dataCall": 2.4,
-   "chosenExp": 0.5,
-   "chosenActual": -0.3
-  },
-  {
-   "comp": "Men's T20I",
-   "team": "England",
-   "overs": 938,
-   "options": 3.3,
-   "agree": 30.7,
-   "close": 67.2,
-   "dataCall": 2.1,
-   "chosenExp": 0.1,
-   "chosenActual": -0.3
+   "overs": 877,
+   "options": 4.5,
+   "agree": 31.4,
+   "close": 66.5,
+   "dataCall": 2.2,
+   "chosenExp": 0.4,
+   "chosenActual": -0.4
   },
   {
    "comp": "Men's T20I",
    "team": "West Indies",
-   "overs": 1231,
+   "overs": 1232,
    "options": 3.8,
-   "agree": 29.7,
-   "close": 63.0,
-   "dataCall": 7.3,
-   "chosenExp": 0.3,
+   "agree": 29.0,
+   "close": 64.6,
+   "dataCall": 6.4,
+   "chosenExp": 0.2,
    "chosenActual": -0.8
+  },
+  {
+   "comp": "Men's T20I",
+   "team": "England",
+   "overs": 1018,
+   "options": 3.2,
+   "agree": 28.7,
+   "close": 68.9,
+   "dataCall": 2.5,
+   "chosenExp": 0.1,
+   "chosenActual": -0.2
   }
  ],
  "matches": [
+  {
+   "id": 1528710,
+   "comp": "Men's T20I",
+   "date": "2026-12-02",
+   "teams": [
+    "Australia",
+    "England"
+   ],
+   "series": "England tour of Australia",
+   "venue": "Manuka Oval, Canberra",
+   "result": "Australia won by 33 runs",
+   "overs": 40,
+   "dataCalls": 1,
+   "agree": 11
+  },
+  {
+   "id": 1528709,
+   "comp": "Men's T20I",
+   "date": "2026-11-29",
+   "teams": [
+    "England",
+    "Australia"
+   ],
+   "series": "England tour of Australia",
+   "venue": "SCG, Sydney",
+   "result": "England won by 7 runs",
+   "overs": 40,
+   "dataCalls": 2,
+   "agree": 11
+  },
+  {
+   "id": 1528707,
+   "comp": "Men's T20I",
+   "date": "2026-11-24",
+   "teams": [
+    "Australia",
+    "England"
+   ],
+   "series": "England tour of Australia",
+   "venue": "People First Stadium, Carrara",
+   "result": "England won by 8 wickets",
+   "overs": 34,
+   "dataCalls": 1,
+   "agree": 10
+  },
+  {
+   "id": 1528706,
+   "comp": "Men's T20I",
+   "date": "2026-11-21",
+   "teams": [
+    "England",
+    "Australia"
+   ],
+   "series": "England tour of Australia",
+   "venue": "MCG, Melbourne",
+   "result": "Australia won by 3 wickets",
+   "overs": 40,
+   "dataCalls": 4,
+   "agree": 7
+  },
   {
    "id": 1539436,
    "comp": "Men's T20I",
@@ -296,7 +356,7 @@
    "result": "New Zealand won by 87 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 15
+   "agree": 18
   },
   {
    "id": 1539434,
@@ -311,7 +371,7 @@
    "result": "India won by 6 wickets",
    "overs": 34,
    "dataCalls": 0,
-   "agree": 11
+   "agree": 13
   },
   {
    "id": 1539433,
@@ -356,7 +416,7 @@
    "result": "West Indies won by 24 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 14
+   "agree": 13
   },
   {
    "id": 1550710,
@@ -386,7 +446,7 @@
    "result": "Pakistan won by 82 runs",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 13
+   "agree": 15
   },
   {
    "id": 1529232,
@@ -400,8 +460,8 @@
    "venue": "Holkar Cricket Stadium, Indore",
    "result": "India won by 14 runs",
    "overs": 40,
-   "dataCalls": 1,
-   "agree": 16
+   "dataCalls": 0,
+   "agree": 18
   },
   {
    "id": 1550708,
@@ -430,7 +490,7 @@
    "venue": "JSCA International Stadium Complex, Ranchi",
    "result": "West Indies won by 6 wickets",
    "overs": 39,
-   "dataCalls": 2,
+   "dataCalls": 1,
    "agree": 15
   },
   {
@@ -460,8 +520,8 @@
    "venue": "Korogi Sports Park",
    "result": "India won by 19 runs",
    "overs": 40,
-   "dataCalls": 3,
-   "agree": 22
+   "dataCalls": 1,
+   "agree": 18
   },
   {
    "id": 1552778,
@@ -476,7 +536,7 @@
    "result": "Sri Lanka won by 63 runs",
    "overs": 38,
    "dataCalls": 0,
-   "agree": 20
+   "agree": 18
   },
   {
    "id": 1552777,
@@ -491,7 +551,7 @@
    "result": "India won by 124 runs",
    "overs": 30,
    "dataCalls": 0,
-   "agree": 11
+   "agree": 12
   },
   {
    "id": 1496587,
@@ -506,7 +566,7 @@
    "result": "England won by 8 wickets",
    "overs": 29,
    "dataCalls": 0,
-   "agree": 9
+   "agree": 8
   },
   {
    "id": 1496586,
@@ -521,7 +581,7 @@
    "result": "England won by 6 wickets",
    "overs": 33,
    "dataCalls": 1,
-   "agree": 11
+   "agree": 10
   },
   {
    "id": 1496585,
@@ -535,8 +595,8 @@
    "venue": "The Rose Bowl, Southampton",
    "result": "England won by 119 runs",
    "overs": 39,
-   "dataCalls": 1,
-   "agree": 11
+   "dataCalls": 0,
+   "agree": 7
   },
   {
    "id": 1549530,
@@ -551,7 +611,7 @@
    "result": "South Africa won by 48 runs",
    "overs": 38,
    "dataCalls": 0,
-   "agree": 10
+   "agree": 12
   },
   {
    "id": 1549527,
@@ -566,7 +626,7 @@
    "result": "South Africa won by 43 runs",
    "overs": 38,
    "dataCalls": 1,
-   "agree": 11
+   "agree": 12
   },
   {
    "id": 1549525,
@@ -581,7 +641,7 @@
    "result": "South Africa won by 7 wickets",
    "overs": 34,
    "dataCalls": 0,
-   "agree": 8
+   "agree": 7
   },
   {
    "id": 1530062,
@@ -611,7 +671,7 @@
    "result": "India won by 90 runs",
    "overs": 38,
    "dataCalls": 0,
-   "agree": 9
+   "agree": 8
   },
   {
    "id": 1530060,
@@ -656,7 +716,7 @@
    "result": "Bangladesh won by 34 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 19
+   "agree": 18
   },
   {
    "id": 1538301,
@@ -686,7 +746,7 @@
    "result": "England won by 56 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 14
+   "agree": 15
   },
   {
    "id": 1496577,
@@ -716,7 +776,7 @@
    "result": "England won by 125 runs",
    "overs": 32,
    "dataCalls": 0,
-   "agree": 12
+   "agree": 8
   },
   {
    "id": 1496575,
@@ -776,7 +836,7 @@
    "result": "Australia won by 7 wickets",
    "overs": 31,
    "dataCalls": 1,
-   "agree": 8
+   "agree": 11
   },
   {
    "id": 1532484,
@@ -791,7 +851,7 @@
    "result": "Australia won by 7 runs",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 14
+   "agree": 15
   },
   {
    "id": 1532483,
@@ -806,7 +866,7 @@
    "result": "Australia won by 4 wickets",
    "overs": 38,
    "dataCalls": 1,
-   "agree": 10
+   "agree": 9
   },
   {
    "id": 1538309,
@@ -836,7 +896,7 @@
    "result": "Sri Lanka won by 37 runs",
    "overs": 39,
    "dataCalls": 2,
-   "agree": 11
+   "agree": 10
   },
   {
    "id": 1538307,
@@ -971,7 +1031,7 @@
    "result": "Sunrisers Hyderabad won by 55 runs",
    "overs": 40,
    "dataCalls": 2,
-   "agree": 15
+   "agree": 14
   },
   {
    "id": 1529309,
@@ -986,7 +1046,7 @@
    "result": "Gujarat Titans won by 89 runs",
    "overs": 34,
    "dataCalls": 0,
-   "agree": 14
+   "agree": 15
   },
   {
    "id": 1529308,
@@ -1001,7 +1061,7 @@
    "result": "Kolkata Knight Riders won by 4 wickets",
    "overs": 39,
    "dataCalls": 0,
-   "agree": 18
+   "agree": 17
   },
   {
    "id": 1529307,
@@ -1016,7 +1076,7 @@
    "result": "Rajasthan Royals won by 7 wickets",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 12
+   "agree": 13
   },
   {
    "id": 1529306,
@@ -1030,7 +1090,7 @@
    "venue": "Chepauk, Chennai",
    "result": "Sunrisers Hyderabad won by 5 wickets",
    "overs": 39,
-   "dataCalls": 2,
+   "dataCalls": 3,
    "agree": 17
   },
   {
@@ -1060,8 +1120,8 @@
    "venue": "Himachal Pradesh Cricket Association Stadium, Dharamsala",
    "result": "Royal Challengers Bengaluru won by 23 runs",
    "overs": 40,
-   "dataCalls": 3,
-   "agree": 11
+   "dataCalls": 2,
+   "agree": 8
   },
   {
    "id": 1529303,
@@ -1076,7 +1136,7 @@
    "result": "Kolkata Knight Riders won by 29 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 20
+   "agree": 21
   },
   {
    "id": 1529302,
@@ -1091,7 +1151,7 @@
    "result": "Lucknow Super Giants won by 7 wickets",
    "overs": 37,
    "dataCalls": 0,
-   "agree": 14
+   "agree": 15
   },
   {
    "id": 1529301,
@@ -1121,7 +1181,7 @@
    "result": "Royal Challengers Bengaluru won by 6 wickets",
    "overs": 40,
    "dataCalls": 4,
-   "agree": 16
+   "agree": 17
   },
   {
    "id": 1529299,
@@ -1135,8 +1195,8 @@
    "venue": "Narendra Modi Stadium, Ahmedabad",
    "result": "Gujarat Titans won by 82 runs",
    "overs": 35,
-   "dataCalls": 0,
-   "agree": 17
+   "dataCalls": 1,
+   "agree": 14
   },
   {
    "id": 1529298,
@@ -1151,7 +1211,7 @@
    "result": "Delhi Capitals won by 3 wickets",
    "overs": 39,
    "dataCalls": 2,
-   "agree": 10
+   "agree": 9
   },
   {
    "id": 1529297,
@@ -1181,7 +1241,7 @@
    "result": "Chennai Super Kings won by 5 wickets",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 18
+   "agree": 17
   },
   {
    "id": 1529295,
@@ -1226,7 +1286,7 @@
    "result": "Sunrisers Hyderabad won by 33 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 10
+   "agree": 12
   },
   {
    "id": 1529291,
@@ -1255,7 +1315,7 @@
    "venue": "Wankhede, Mumbai",
    "result": "Mumbai Indians won by 6 wickets",
    "overs": 39,
-   "dataCalls": 1,
+   "dataCalls": 0,
    "agree": 12
   },
   {
@@ -1271,7 +1331,7 @@
    "result": "Gujarat Titans won by 4 wickets",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 17
+   "agree": 16
   },
   {
    "id": 1529288,
@@ -1286,7 +1346,7 @@
    "result": "Kolkata Knight Riders won by 7 wickets",
    "overs": 38,
    "dataCalls": 1,
-   "agree": 11
+   "agree": 10
   },
   {
    "id": 1529287,
@@ -1315,8 +1375,8 @@
    "venue": "Sawai Mansingh Stadium, Jaipur",
    "result": "Delhi Capitals won by 7 wickets",
    "overs": 40,
-   "dataCalls": 4,
-   "agree": 12
+   "dataCalls": 3,
+   "agree": 13
   },
   {
    "id": 1529285,
@@ -1330,7 +1390,7 @@
    "venue": "Narendra Modi Stadium, Ahmedabad",
    "result": "Gujarat Titans won by 4 wickets",
    "overs": 36,
-   "dataCalls": 4,
+   "dataCalls": 3,
    "agree": 16
   },
   {
@@ -1376,7 +1436,7 @@
    "result": "Royal Challengers Bengaluru won by 9 wickets",
    "overs": 24,
    "dataCalls": 0,
-   "agree": 6
+   "agree": 9
   },
   {
    "id": 1528275,
@@ -1436,7 +1496,7 @@
    "result": "Sunrisers Hyderabad won by 5 wickets",
    "overs": 39,
    "dataCalls": 0,
-   "agree": 8
+   "agree": 9
   },
   {
    "id": 1529278,
@@ -1540,7 +1600,7 @@
    "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
    "result": "Punjab Kings won by 54 runs",
    "overs": 40,
-   "dataCalls": 1,
+   "dataCalls": 0,
    "agree": 7
   },
   {
@@ -1555,8 +1615,8 @@
    "venue": "Eden Gardens, Kolkata",
    "result": "Kolkata Knight Riders won by 4 wickets",
    "overs": 40,
-   "dataCalls": 2,
-   "agree": 18
+   "dataCalls": 1,
+   "agree": 19
   },
   {
    "id": 1529270,
@@ -1631,7 +1691,7 @@
    "result": "Royal Challengers Bengaluru won by 5 wickets",
    "overs": 36,
    "dataCalls": 1,
-   "agree": 14
+   "agree": 13
   },
   {
    "id": 1529265,
@@ -1646,7 +1706,7 @@
    "result": "Chennai Super Kings won by 32 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 23
+   "agree": 24
   },
   {
    "id": 1529264,
@@ -1675,8 +1735,8 @@
    "venue": "Wankhede, Mumbai",
    "result": "Royal Challengers Bengaluru won by 18 runs",
    "overs": 40,
-   "dataCalls": 3,
-   "agree": 14
+   "dataCalls": 2,
+   "agree": 12
   },
   {
    "id": 1527692,
@@ -1735,8 +1795,8 @@
    "venue": "Barsapara Stadium, Guwahati",
    "result": "Rajasthan Royals won by 6 wickets",
    "overs": 38,
-   "dataCalls": 3,
-   "agree": 12
+   "dataCalls": 2,
+   "agree": 14
   },
   {
    "id": 1527688,
@@ -1781,7 +1841,7 @@
    "result": "Royal Challengers Bengaluru won by 43 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 21
+   "agree": 19
   },
   {
    "id": 1527683,
@@ -1795,8 +1855,8 @@
    "venue": "Rajiv Gandhi Stadium, Hyderabad",
    "result": "Lucknow Super Giants won by 5 wickets",
    "overs": 40,
-   "dataCalls": 1,
-   "agree": 14
+   "dataCalls": 0,
+   "agree": 13
   },
   {
    "id": 1527682,
@@ -1855,7 +1915,7 @@
    "venue": "Eden Gardens, Kolkata",
    "result": "Sunrisers Hyderabad won by 65 runs",
    "overs": 36,
-   "dataCalls": 2,
+   "dataCalls": 1,
    "agree": 7
   },
   {
@@ -1870,7 +1930,7 @@
    "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
    "result": "Delhi Capitals won by 6 wickets",
    "overs": 37,
-   "dataCalls": 1,
+   "dataCalls": 2,
    "agree": 11
   },
   {
@@ -1886,7 +1946,7 @@
    "result": "Punjab Kings won by 3 wickets",
    "overs": 40,
    "dataCalls": 2,
-   "agree": 13
+   "agree": 14
   },
   {
    "id": 1527676,
@@ -1901,7 +1961,7 @@
    "result": "Rajasthan Royals won by 8 wickets",
    "overs": 33,
    "dataCalls": 0,
-   "agree": 6
+   "agree": 5
   },
   {
    "id": 1527675,
@@ -1915,7 +1975,7 @@
    "venue": "Wankhede, Mumbai",
    "result": "Mumbai Indians won by 6 wickets",
    "overs": 40,
-   "dataCalls": 5,
+   "dataCalls": 3,
    "agree": 14
   },
   {
@@ -1931,7 +1991,7 @@
    "result": "Royal Challengers Bengaluru won by 6 wickets",
    "overs": 36,
    "dataCalls": 0,
-   "agree": 14
+   "agree": 15
   },
   {
    "id": 1491739,
@@ -1946,7 +2006,7 @@
    "result": "South Africa won by 33 runs",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 12
+   "agree": 13
   },
   {
    "id": 1491738,
@@ -1976,7 +2036,7 @@
    "result": "New Zealand won by 8 wickets",
    "overs": 37,
    "dataCalls": 2,
-   "agree": 15
+   "agree": 13
   },
   {
    "id": 1491736,
@@ -1991,7 +2051,7 @@
    "result": "New Zealand won by 68 runs",
    "overs": 36,
    "dataCalls": 1,
-   "agree": 14
+   "agree": 13
   },
   {
    "id": 1491735,
@@ -2006,7 +2066,7 @@
    "result": "South Africa won by 7 wickets",
    "overs": 32,
    "dataCalls": 0,
-   "agree": 9
+   "agree": 4
   },
   {
    "id": 1512773,
@@ -2020,8 +2080,8 @@
    "venue": "Narendra Modi Stadium, Ahmedabad",
    "result": "India won by 96 runs",
    "overs": 39,
-   "dataCalls": 1,
-   "agree": 13
+   "dataCalls": 0,
+   "agree": 12
   },
   {
    "id": 1512772,
@@ -2036,7 +2096,7 @@
    "result": "India won by 7 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 21
+   "agree": 15
   },
   {
    "id": 1512771,
@@ -2081,7 +2141,7 @@
    "result": "South Africa won by 5 wickets",
    "overs": 38,
    "dataCalls": 1,
-   "agree": 6
+   "agree": 5
   },
   {
    "id": 1512768,
@@ -2096,7 +2156,7 @@
    "result": "Pakistan won by 5 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 18
+   "agree": 17
   },
   {
    "id": 1512767,
@@ -2126,7 +2186,7 @@
    "result": "India won by 72 runs",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 9
+   "agree": 11
   },
   {
    "id": 1512765,
@@ -2156,7 +2216,7 @@
    "result": "New Zealand won by 61 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 11
+   "agree": 12
   },
   {
    "id": 1512763,
@@ -2186,7 +2246,7 @@
    "result": "West Indies won by 107 runs",
    "overs": 38,
    "dataCalls": 1,
-   "agree": 15
+   "agree": 12
   },
   {
    "id": 1512761,
@@ -2201,7 +2261,7 @@
    "result": "South Africa won by 76 runs",
    "overs": 39,
    "dataCalls": 1,
-   "agree": 18
+   "agree": 17
   },
   {
    "id": 1512760,
@@ -2216,7 +2276,7 @@
    "result": "England won by 51 runs",
    "overs": 37,
    "dataCalls": 1,
-   "agree": 14
+   "agree": 13
   },
   {
    "id": 1512756,
@@ -2261,7 +2321,7 @@
    "result": "India won by 61 runs",
    "overs": 38,
    "dataCalls": 1,
-   "agree": 12
+   "agree": 11
   },
   {
    "id": 1512742,
@@ -2276,7 +2336,7 @@
    "result": "South Africa won by 7 wickets",
    "overs": 38,
    "dataCalls": 0,
-   "agree": 17
+   "agree": 16
   },
   {
    "id": 1512737,
@@ -2291,7 +2351,7 @@
    "result": "Zimbabwe won by 23 runs",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 11
+   "agree": 10
   },
   {
    "id": 1512733,
@@ -2306,7 +2366,7 @@
    "result": "West Indies won by 30 runs",
    "overs": 39,
    "dataCalls": 1,
-   "agree": 12
+   "agree": 13
   },
   {
    "id": 1512732,
@@ -2321,7 +2381,7 @@
    "result": "Australia won by 67 runs",
    "overs": 37,
    "dataCalls": 0,
-   "agree": 9
+   "agree": 12
   },
   {
    "id": 1512724,
@@ -2336,7 +2396,7 @@
    "result": "Sri Lanka won by 20 runs",
    "overs": 40,
    "dataCalls": 2,
-   "agree": 15
+   "agree": 16
   },
   {
    "id": 1507721,
@@ -2365,7 +2425,7 @@
    "venue": "Gaddafi Stadium, Lahore",
    "result": "Pakistan won by 111 runs",
    "overs": 37,
-   "dataCalls": 2,
+   "dataCalls": 1,
    "agree": 8
   },
   {
@@ -2381,7 +2441,7 @@
    "result": "Pakistan won by 90 runs",
    "overs": 36,
    "dataCalls": 0,
-   "agree": 5
+   "agree": 6
   },
   {
    "id": 1490238,
@@ -2396,7 +2456,7 @@
    "result": "India won by 46 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 13
+   "agree": 15
   },
   {
    "id": 1519636,
@@ -2411,7 +2471,7 @@
    "result": "Pakistan won by 22 runs",
    "overs": 40,
    "dataCalls": 4,
-   "agree": 10
+   "agree": 11
   },
   {
    "id": 1477610,
@@ -2441,7 +2501,7 @@
    "result": "New Zealand won by 50 runs",
    "overs": 39,
    "dataCalls": 0,
-   "agree": 12
+   "agree": 13
   },
   {
    "id": 1477609,
@@ -2471,7 +2531,7 @@
    "result": "India won by 8 wickets",
    "overs": 30,
    "dataCalls": 2,
-   "agree": 12
+   "agree": 10
   },
   {
    "id": 1490235,
@@ -2486,7 +2546,7 @@
    "result": "India won by 7 wickets",
    "overs": 36,
    "dataCalls": 1,
-   "agree": 14
+   "agree": 13
   },
   {
    "id": 1490234,
@@ -2501,7 +2561,7 @@
    "result": "India won by 48 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 13
+   "agree": 18
   },
   {
    "id": 1514480,
@@ -2531,7 +2591,7 @@
    "result": "India won by 30 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 20
+   "agree": 17
   },
   {
    "id": 1479578,
@@ -2546,7 +2606,7 @@
    "result": "India won by 7 wickets",
    "overs": 36,
    "dataCalls": 1,
-   "agree": 17
+   "agree": 15
   },
   {
    "id": 1479577,
@@ -2561,7 +2621,7 @@
    "result": "South Africa won by 51 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 15
+   "agree": 18
   },
   {
    "id": 1479576,
@@ -2576,7 +2636,7 @@
    "result": "India won by 101 runs",
    "overs": 33,
    "dataCalls": 1,
-   "agree": 14
+   "agree": 15
   },
   {
    "id": 1506016,
@@ -2591,7 +2651,7 @@
    "result": "Bangladesh won by 8 wickets",
    "overs": 34,
    "dataCalls": 2,
-   "agree": 6
+   "agree": 7
   },
   {
    "id": 1506015,
@@ -2621,7 +2681,7 @@
    "result": "Pakistan won by 6 wickets",
    "overs": 39,
    "dataCalls": 0,
-   "agree": 12
+   "agree": 11
   },
   {
    "id": 1506014,
@@ -2635,8 +2695,8 @@
    "venue": "Bir Sreshtho Flight Lieutenant Matiur Rahman Stadium, Chattogram",
    "result": "Ireland won by 39 runs",
    "overs": 40,
-   "dataCalls": 1,
-   "agree": 14
+   "dataCalls": 0,
+   "agree": 15
   },
   {
    "id": 1502053,
@@ -2681,7 +2741,7 @@
    "result": "Pakistan won by 69 runs",
    "overs": 39,
    "dataCalls": 0,
-   "agree": 15
+   "agree": 13
   },
   {
    "id": 1502050,
@@ -2711,7 +2771,7 @@
    "result": "Zimbabwe won by 67 runs",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 15
+   "agree": 13
   },
   {
    "id": 1502048,
@@ -2741,7 +2801,7 @@
    "result": "New Zealand won by 8 wickets",
    "overs": 35,
    "dataCalls": 0,
-   "agree": 12
+   "agree": 13
   },
   {
    "id": 1491725,
@@ -2756,7 +2816,7 @@
    "result": "New Zealand won by 9 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 15
+   "agree": 14
   },
   {
    "id": 1491724,
@@ -2771,7 +2831,7 @@
    "result": "New Zealand won by 3 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 17
+   "agree": 14
   },
   {
    "id": 1478910,
@@ -2786,7 +2846,7 @@
    "result": "India won by 48 runs",
    "overs": 39,
    "dataCalls": 3,
-   "agree": 15
+   "agree": 13
   },
   {
    "id": 1491723,
@@ -2816,7 +2876,7 @@
    "result": "India won by 5 wickets",
    "overs": 39,
    "dataCalls": 3,
-   "agree": 16
+   "agree": 17
   },
   {
    "id": 1501897,
@@ -2860,7 +2920,7 @@
    "venue": "Gaddafi Stadium, Lahore",
    "result": "Pakistan won by 9 wickets",
    "overs": 34,
-   "dataCalls": 1,
+   "dataCalls": 0,
    "agree": 11
   },
   {
@@ -2891,7 +2951,7 @@
    "result": "West Indies won by 14 runs",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 11
+   "agree": 12
   },
   {
    "id": 1501895,
@@ -2906,7 +2966,7 @@
    "result": "South Africa won by 55 runs",
    "overs": 39,
    "dataCalls": 1,
-   "agree": 7
+   "agree": 9
   },
   {
    "id": 1505125,
@@ -2935,8 +2995,8 @@
    "venue": "Hagley Oval, Christchurch",
    "result": "England won by 65 runs",
    "overs": 38,
-   "dataCalls": 1,
-   "agree": 13
+   "dataCalls": 0,
+   "agree": 12
   },
   {
    "id": 1491716,
@@ -2981,7 +3041,7 @@
    "result": "India won by 5 wickets",
    "overs": 40,
    "dataCalls": 3,
-   "agree": 17
+   "agree": 16
   },
   {
    "id": 1496937,
@@ -2995,7 +3055,7 @@
    "venue": "Dubai International Stadium",
    "result": "Match tied",
    "overs": 40,
-   "dataCalls": 3,
+   "dataCalls": 2,
    "agree": 17
   },
   {
@@ -3026,7 +3086,7 @@
    "result": "India won by 41 runs",
    "overs": 40,
    "dataCalls": 2,
-   "agree": 15
+   "agree": 16
   },
   {
    "id": 1496934,
@@ -3131,7 +3191,7 @@
    "result": "Sri Lanka won by 6 wickets",
    "overs": 35,
    "dataCalls": 0,
-   "agree": 16
+   "agree": 18
   },
   {
    "id": 1448358,
@@ -3145,8 +3205,8 @@
    "venue": "Old Trafford",
    "result": "England won by 146 runs",
    "overs": 37,
-   "dataCalls": 1,
-   "agree": 7
+   "dataCalls": 0,
+   "agree": 11
   },
   {
    "id": 1492825,
@@ -3176,7 +3236,7 @@
    "result": "Zimbabwe won by 5 wickets",
    "overs": 33,
    "dataCalls": 0,
-   "agree": 12
+   "agree": 9
   },
   {
    "id": 1492823,
@@ -3206,7 +3266,7 @@
    "result": "Australia won by 2 wickets",
    "overs": 40,
    "dataCalls": 3,
-   "agree": 16
+   "agree": 17
   },
   {
    "id": 1478899,
@@ -3220,8 +3280,8 @@
    "venue": "Marrara Cricket Ground, Darwin",
    "result": "South Africa won by 53 runs",
    "overs": 38,
-   "dataCalls": 2,
-   "agree": 14
+   "dataCalls": 1,
+   "agree": 13
   },
   {
    "id": 1478898,
@@ -3235,8 +3295,8 @@
    "venue": "Marrara Cricket Ground, Darwin",
    "result": "Australia won by 17 runs",
    "overs": 40,
-   "dataCalls": 4,
-   "agree": 9
+   "dataCalls": 3,
+   "agree": 7
   },
   {
    "id": 1472527,
@@ -3296,7 +3356,7 @@
    "result": "Australia won by 3 wickets",
    "overs": 37,
    "dataCalls": 5,
-   "agree": 8
+   "agree": 7
   },
   {
    "id": 1478871,
@@ -3325,8 +3385,8 @@
    "venue": "Warner Park, St Kitts",
    "result": "Australia won by 3 wickets",
    "overs": 40,
-   "dataCalls": 5,
-   "agree": 10
+   "dataCalls": 4,
+   "agree": 9
   },
   {
    "id": 1472522,
@@ -3341,7 +3401,7 @@
    "result": "Australia won by 6 wickets",
    "overs": 37,
    "dataCalls": 1,
-   "agree": 10
+   "agree": 9
   },
   {
    "id": 1491905,
@@ -3371,7 +3431,7 @@
    "result": "New Zealand won by 60 runs",
    "overs": 39,
    "dataCalls": 0,
-   "agree": 11
+   "agree": 9
   },
   {
    "id": 1491904,
@@ -3386,7 +3446,7 @@
    "result": "Bangladesh won by 8 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 18
+   "agree": 20
   },
   {
    "id": 1478869,
@@ -3401,7 +3461,7 @@
    "result": "New Zealand won by 7 wickets",
    "overs": 36,
    "dataCalls": 1,
-   "agree": 11
+   "agree": 12
   },
   {
    "id": 1472521,
@@ -3431,7 +3491,7 @@
    "result": "Bangladesh won by 7 wickets",
    "overs": 36,
    "dataCalls": 0,
-   "agree": 16
+   "agree": 17
   },
   {
    "id": 1478868,
@@ -3461,7 +3521,7 @@
    "result": "Australia won by 3 wickets",
    "overs": 39,
    "dataCalls": 1,
-   "agree": 13
+   "agree": 12
   },
   {
    "id": 1478867,
@@ -3491,7 +3551,7 @@
    "result": "Bangladesh won by 8 wickets",
    "overs": 37,
    "dataCalls": 0,
-   "agree": 15
+   "agree": 14
   },
   {
    "id": 1478866,
@@ -3505,7 +3565,7 @@
    "venue": "Harare Sports Club",
    "result": "New Zealand won by 21 runs",
    "overs": 39,
-   "dataCalls": 1,
+   "dataCalls": 0,
    "agree": 14
   },
   {
@@ -3520,8 +3580,8 @@
    "venue": "Harare Sports Club",
    "result": "South Africa won by 5 wickets",
    "overs": 36,
-   "dataCalls": 3,
-   "agree": 8
+   "dataCalls": 1,
+   "agree": 9
   },
   {
    "id": 1485509,
@@ -3536,7 +3596,7 @@
    "result": "Bangladesh won by 83 runs",
    "overs": 36,
    "dataCalls": 0,
-   "agree": 15
+   "agree": 14
   },
   {
    "id": 1485508,
@@ -3566,7 +3626,7 @@
    "result": "West Indies won by 62 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 12
+   "agree": 15
   },
   {
    "id": 1448348,
@@ -3580,8 +3640,8 @@
    "venue": "The Rose Bowl, Southampton",
    "result": "England won by 37 runs",
    "overs": 40,
-   "dataCalls": 1,
-   "agree": 16
+   "dataCalls": 0,
+   "agree": 13
   },
   {
    "id": 1448347,
@@ -3656,7 +3716,7 @@
    "result": "Punjab Kings won by 5 wickets",
    "overs": 39,
    "dataCalls": 4,
-   "agree": 12
+   "agree": 13
   },
   {
    "id": 1483786,
@@ -3671,7 +3731,7 @@
    "result": "Pakistan won by 57 runs",
    "overs": 39,
    "dataCalls": 1,
-   "agree": 11
+   "agree": 10
   },
   {
    "id": 1473509,
@@ -3686,7 +3746,7 @@
    "result": "Mumbai Indians won by 20 runs",
    "overs": 40,
    "dataCalls": 4,
-   "agree": 17
+   "agree": 18
   },
   {
    "id": 1473508,
@@ -3700,8 +3760,8 @@
    "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
    "result": "Royal Challengers Bengaluru won by 8 wickets",
    "overs": 25,
-   "dataCalls": 3,
-   "agree": 9
+   "dataCalls": 2,
+   "agree": 12
   },
   {
    "id": 1483785,
@@ -3716,7 +3776,7 @@
    "result": "Pakistan won by 37 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 8
+   "agree": 9
   },
   {
    "id": 1473507,
@@ -3759,9 +3819,9 @@
    "series": "Indian Premier League",
    "venue": "Arun Jaitley Stadium",
    "result": "Sunrisers Hyderabad won by 110 runs",
-   "overs": 36,
-   "dataCalls": 2,
-   "agree": 11
+   "overs": 39,
+   "dataCalls": 1,
+   "agree": 13
   },
   {
    "id": 1473504,
@@ -3776,7 +3836,7 @@
    "result": "Chennai Super Kings won by 83 runs",
    "overs": 39,
    "dataCalls": 0,
-   "agree": 10
+   "agree": 12
   },
   {
    "id": 1485779,
@@ -3836,7 +3896,7 @@
    "result": "Mumbai Indians won by 59 runs",
    "overs": 39,
    "dataCalls": 2,
-   "agree": 17
+   "agree": 16
   },
   {
    "id": 1473500,
@@ -3850,8 +3910,8 @@
    "venue": "Arun Jaitley Stadium",
    "result": "Rajasthan Royals won by 6 wickets",
    "overs": 38,
-   "dataCalls": 2,
-   "agree": 14
+   "dataCalls": 1,
+   "agree": 17
   },
   {
    "id": 1473499,
@@ -3866,7 +3926,7 @@
    "result": "Sunrisers Hyderabad won by 6 wickets",
    "overs": 39,
    "dataCalls": 1,
-   "agree": 16
+   "agree": 17
   },
   {
    "id": 1473498,
@@ -3880,7 +3940,7 @@
    "venue": "Arun Jaitley Stadium",
    "result": "Gujarat Titans won by 10 wickets",
    "overs": 39,
-   "dataCalls": 4,
+   "dataCalls": 3,
    "agree": 6
   },
   {
@@ -3896,7 +3956,7 @@
    "result": "Punjab Kings won by 10 runs",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 17
+   "agree": 15
   },
   {
    "id": 1473494,
@@ -3910,8 +3970,8 @@
    "venue": "Eden Gardens, Kolkata",
    "result": "Chennai Super Kings won by 2 wickets",
    "overs": 40,
-   "dataCalls": 1,
-   "agree": 22
+   "dataCalls": 0,
+   "agree": 24
   },
   {
    "id": 1473491,
@@ -3926,7 +3986,7 @@
    "result": "Punjab Kings won by 37 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 21
+   "agree": 18
   },
   {
    "id": 1473490,
@@ -3940,7 +4000,7 @@
    "venue": "Eden Gardens, Kolkata",
    "result": "Kolkata Knight Riders won by 1 run",
    "overs": 40,
-   "dataCalls": 1,
+   "dataCalls": 0,
    "agree": 19
   },
   {
@@ -3955,8 +4015,8 @@
    "venue": "Chinnaswamy Stadium, Bengaluru",
    "result": "Royal Challengers Bengaluru won by 2 runs",
    "overs": 40,
-   "dataCalls": 5,
-   "agree": 13
+   "dataCalls": 4,
+   "agree": 14
   },
   {
    "id": 1473488,
@@ -3985,8 +4045,8 @@
    "venue": "Sawai Mansingh Stadium, Jaipur",
    "result": "Mumbai Indians won by 100 runs",
    "overs": 37,
-   "dataCalls": 1,
-   "agree": 8
+   "dataCalls": 0,
+   "agree": 9
   },
   {
    "id": 1473486,
@@ -4001,7 +4061,7 @@
    "result": "Punjab Kings won by 4 wickets",
    "overs": 40,
    "dataCalls": 3,
-   "agree": 17
+   "agree": 18
   },
   {
    "id": 1473485,
@@ -4016,7 +4076,7 @@
    "result": "Kolkata Knight Riders won by 14 runs",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 10
+   "agree": 11
   },
   {
    "id": 1473484,
@@ -4106,7 +4166,7 @@
    "result": "Mumbai Indians won by 7 wickets",
    "overs": 36,
    "dataCalls": 0,
-   "agree": 13
+   "agree": 12
   },
   {
    "id": 1473477,
@@ -4151,7 +4211,7 @@
    "result": "Mumbai Indians won by 9 wickets",
    "overs": 36,
    "dataCalls": 2,
-   "agree": 13
+   "agree": 14
   },
   {
    "id": 1473474,
@@ -4165,8 +4225,8 @@
    "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
    "result": "Royal Challengers Bengaluru won by 7 wickets",
    "overs": 39,
-   "dataCalls": 1,
-   "agree": 14
+   "dataCalls": 2,
+   "agree": 15
   },
   {
    "id": 1473473,
@@ -4181,7 +4241,7 @@
    "result": "Lucknow Super Giants won by 2 runs",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 15
+   "agree": 13
   },
   {
    "id": 1473472,
@@ -4195,7 +4255,7 @@
    "venue": "Narendra Modi Stadium, Ahmedabad",
    "result": "Gujarat Titans won by 7 wickets",
    "overs": 40,
-   "dataCalls": 4,
+   "dataCalls": 3,
    "agree": 10
   },
   {
@@ -4210,7 +4270,7 @@
    "venue": "Wankhede, Mumbai",
    "result": "Mumbai Indians won by 4 wickets",
    "overs": 39,
-   "dataCalls": 3,
+   "dataCalls": 2,
    "agree": 15
   },
   {
@@ -4241,7 +4301,7 @@
    "result": "Punjab Kings won by 16 runs",
    "overs": 32,
    "dataCalls": 0,
-   "agree": 17
+   "agree": 15
   },
   {
    "id": 1473467,
@@ -4285,7 +4345,7 @@
    "venue": "Sawai Mansingh Stadium, Jaipur",
    "result": "Royal Challengers Bengaluru won by 9 wickets",
    "overs": 38,
-   "dataCalls": 2,
+   "dataCalls": 1,
    "agree": 13
   },
   {
@@ -4301,7 +4361,7 @@
    "result": "Sunrisers Hyderabad won by 8 wickets",
    "overs": 39,
    "dataCalls": 2,
-   "agree": 8
+   "agree": 9
   },
   {
    "id": 1473463,
@@ -4346,7 +4406,7 @@
    "result": "Delhi Capitals won by 6 wickets",
    "overs": 38,
    "dataCalls": 3,
-   "agree": 8
+   "agree": 6
   },
   {
    "id": 1473460,
@@ -4361,7 +4421,7 @@
    "result": "Gujarat Titans won by 58 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 12
+   "agree": 13
   },
   {
    "id": 1473459,
@@ -4375,8 +4435,8 @@
    "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
    "result": "Punjab Kings won by 18 runs",
    "overs": 40,
-   "dataCalls": 6,
-   "agree": 16
+   "dataCalls": 5,
+   "agree": 17
   },
   {
    "id": 1473456,
@@ -4405,7 +4465,7 @@
    "venue": "Wankhede, Mumbai",
    "result": "Royal Challengers Bengaluru won by 12 runs",
    "overs": 40,
-   "dataCalls": 2,
+   "dataCalls": 1,
    "agree": 14
   },
   {
@@ -4466,7 +4526,7 @@
    "result": "Lucknow Super Giants won by 12 runs",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 15
+   "agree": 16
   },
   {
    "id": 1473452,
@@ -4496,7 +4556,7 @@
    "result": "Gujarat Titans won by 8 wickets",
    "overs": 38,
    "dataCalls": 0,
-   "agree": 16
+   "agree": 17
   },
   {
    "id": 1473450,
@@ -4525,7 +4585,7 @@
    "venue": "Wankhede, Mumbai",
    "result": "Mumbai Indians won by 8 wickets",
    "overs": 30,
-   "dataCalls": 1,
+   "dataCalls": 2,
    "agree": 11
   },
   {
@@ -4555,8 +4615,8 @@
    "venue": "ACA-VDCA Stadium, Visakhapatnam",
    "result": "Delhi Capitals won by 7 wickets",
    "overs": 35,
-   "dataCalls": 2,
-   "agree": 12
+   "dataCalls": 0,
+   "agree": 13
   },
   {
    "id": 1473446,
@@ -4571,7 +4631,7 @@
    "result": "Gujarat Titans won by 36 runs",
    "overs": 40,
    "dataCalls": 2,
-   "agree": 20
+   "agree": 21
   },
   {
    "id": 1473445,
@@ -4585,7 +4645,7 @@
    "venue": "Chepauk, Chennai",
    "result": "Royal Challengers Bengaluru won by 50 runs",
    "overs": 40,
-   "dataCalls": 1,
+   "dataCalls": 0,
    "agree": 13
   },
   {
@@ -4601,7 +4661,7 @@
    "result": "Lucknow Super Giants won by 5 wickets",
    "overs": 37,
    "dataCalls": 0,
-   "agree": 12
+   "agree": 13
   },
   {
    "id": 1473443,
@@ -4661,7 +4721,7 @@
    "result": "Delhi Capitals won by 1 wicket",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 9
+   "agree": 7
   },
   {
    "id": 1473440,
@@ -4675,7 +4735,7 @@
    "venue": "Chepauk, Chennai",
    "result": "Chennai Super Kings won by 4 wickets",
    "overs": 40,
-   "dataCalls": 1,
+   "dataCalls": 2,
    "agree": 18
   },
   {
@@ -4690,8 +4750,8 @@
    "venue": "Rajiv Gandhi Stadium, Hyderabad",
    "result": "Sunrisers Hyderabad won by 44 runs",
    "overs": 40,
-   "dataCalls": 2,
-   "agree": 13
+   "dataCalls": 0,
+   "agree": 15
   },
   {
    "id": 1443552,
@@ -4706,7 +4766,7 @@
    "result": "New Zealand won by 115 runs",
    "overs": 37,
    "dataCalls": 1,
-   "agree": 12
+   "agree": 14
   },
   {
    "id": 1473438,
@@ -4721,7 +4781,7 @@
    "result": "Royal Challengers Bengaluru won by 7 wickets",
    "overs": 37,
    "dataCalls": 1,
-   "agree": 17
+   "agree": 18
   },
   {
    "id": 1443551,
@@ -4736,7 +4796,7 @@
    "result": "Pakistan won by 9 wickets",
    "overs": 36,
    "dataCalls": 2,
-   "agree": 12
+   "agree": 10
   },
   {
    "id": 1443549,
@@ -4750,8 +4810,8 @@
    "venue": "Hagley Oval, Christchurch",
    "result": "New Zealand won by 9 wickets",
    "overs": 30,
-   "dataCalls": 1,
-   "agree": 12
+   "dataCalls": 0,
+   "agree": 11
   },
   {
    "id": 1467705,
@@ -4781,7 +4841,7 @@
    "result": "India won by 150 runs",
    "overs": 31,
    "dataCalls": 0,
-   "agree": 7
+   "agree": 9
   },
   {
    "id": 1439902,
@@ -4811,7 +4871,7 @@
    "result": "England won by 26 runs",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 12
+   "agree": 13
   },
   {
    "id": 1439900,
@@ -4825,7 +4885,7 @@
    "venue": "Chepauk, Chennai",
    "result": "India won by 2 wickets",
    "overs": 40,
-   "dataCalls": 1,
+   "dataCalls": 0,
    "agree": 8
   },
   {
@@ -4841,7 +4901,7 @@
    "result": "India won by 7 wickets",
    "overs": 33,
    "dataCalls": 0,
-   "agree": 13
+   "agree": 11
   },
   {
    "id": 1443545,
@@ -4886,7 +4946,7 @@
    "result": "New Zealand won by 8 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 14
+   "agree": 13
   },
   {
    "id": 1433385,
@@ -4901,7 +4961,7 @@
    "result": "Bangladesh won by 80 runs",
    "overs": 37,
    "dataCalls": 1,
-   "agree": 10
+   "agree": 12
   },
   {
    "id": 1433384,
@@ -4931,7 +4991,7 @@
    "result": "Bangladesh won by 7 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 16
+   "agree": 15
   },
   {
    "id": 1432212,
@@ -4991,7 +5051,7 @@
    "result": "Pakistan won by 10 wickets",
    "overs": 19,
    "dataCalls": 0,
-   "agree": 6
+   "agree": 8
   },
   {
    "id": 1444652,
@@ -5036,7 +5096,7 @@
    "result": "West Indies won by 5 wickets",
    "overs": 39,
    "dataCalls": 4,
-   "agree": 8
+   "agree": 7
   },
   {
    "id": 1426553,
@@ -5051,7 +5111,7 @@
    "result": "Australia won by 13 runs",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 14
+   "agree": 15
   },
   {
    "id": 1449304,
@@ -5066,7 +5126,7 @@
    "result": "India won by 135 runs",
    "overs": 39,
    "dataCalls": 0,
-   "agree": 13
+   "agree": 19
   },
   {
    "id": 1433375,
@@ -5080,7 +5140,7 @@
    "venue": "Darren Sammy National Cricket Stadium, Gros Islet, St Lucia",
    "result": "England won by 3 wickets",
    "overs": 40,
-   "dataCalls": 3,
+   "dataCalls": 2,
    "agree": 9
   },
   {
@@ -5096,7 +5156,7 @@
    "result": "India won by 11 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 18
+   "agree": 20
   },
   {
    "id": 1456442,
@@ -5140,8 +5200,8 @@
    "venue": "Kensington Oval",
    "result": "England won by 7 wickets",
    "overs": 35,
-   "dataCalls": 2,
-   "agree": 11
+   "dataCalls": 1,
+   "agree": 12
   },
   {
    "id": 1456441,
@@ -5186,7 +5246,7 @@
    "result": "India won by 61 runs",
    "overs": 38,
    "dataCalls": 0,
-   "agree": 14
+   "agree": 12
   },
   {
    "id": 1451816,
@@ -5216,7 +5276,7 @@
    "result": "Sri Lanka won by 73 runs",
    "overs": 37,
    "dataCalls": 2,
-   "agree": 12
+   "agree": 9
   },
   {
    "id": 1451814,
@@ -5244,9 +5304,9 @@
    "series": "Bangladesh tour of India",
    "venue": "Rajiv Gandhi Stadium, Hyderabad",
    "result": "India won by 133 runs",
-   "overs": 28,
+   "overs": 40,
    "dataCalls": 0,
-   "agree": 9
+   "agree": 12
   },
   {
    "id": 1439894,
@@ -5261,7 +5321,7 @@
    "result": "India won by 86 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 12
+   "agree": 17
   },
   {
    "id": 1439893,
@@ -5305,7 +5365,7 @@
    "venue": "Zayed Stadium, Abu Dhabi",
    "result": "South Africa won by 8 wickets",
    "overs": 38,
-   "dataCalls": 1,
+   "dataCalls": 0,
    "agree": 10
   },
   {
@@ -5335,8 +5395,8 @@
    "venue": "The Rose Bowl, Southampton",
    "result": "Australia won by 28 runs",
    "overs": 40,
-   "dataCalls": 3,
-   "agree": 10
+   "dataCalls": 2,
+   "agree": 8
   },
   {
    "id": 1433368,
@@ -5365,7 +5425,7 @@
    "venue": "Brian Lara Stadium, Tarouba, Trinidad",
    "result": "West Indies won by 7 wickets",
    "overs": 38,
-   "dataCalls": 1,
+   "dataCalls": 2,
    "agree": 12
   },
   {
@@ -5380,7 +5440,7 @@
    "venue": "Pallekele Stadium, Kandy",
    "result": "Match tied",
    "overs": 40,
-   "dataCalls": 0,
+   "dataCalls": 1,
    "agree": 10
   },
   {
@@ -5396,7 +5456,7 @@
    "result": "India won by 43 runs",
    "overs": 40,
    "dataCalls": 3,
-   "agree": 10
+   "agree": 9
   },
   {
    "id": 1420227,
@@ -5411,7 +5471,7 @@
    "result": "India won by 42 runs",
    "overs": 39,
    "dataCalls": 0,
-   "agree": 13
+   "agree": 12
   },
   {
    "id": 1420226,
@@ -5441,7 +5501,7 @@
    "result": "India won by 23 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 19
+   "agree": 21
   },
   {
    "id": 1420224,
@@ -5456,7 +5516,7 @@
    "result": "India won by 100 runs",
    "overs": 39,
    "dataCalls": 0,
-   "agree": 19
+   "agree": 20
   },
   {
    "id": 1420223,
@@ -5471,7 +5531,7 @@
    "result": "Zimbabwe won by 13 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 15
+   "agree": 14
   },
   {
    "id": 1415755,
@@ -5501,7 +5561,7 @@
    "result": "India won by 68 runs",
    "overs": 37,
    "dataCalls": 1,
-   "agree": 20
+   "agree": 18
   },
   {
    "id": 1415751,
@@ -5515,7 +5575,7 @@
    "venue": "Darren Sammy National Cricket Stadium, Gros Islet, St Lucia",
    "result": "India won by 24 runs",
    "overs": 40,
-   "dataCalls": 4,
+   "dataCalls": 5,
    "agree": 22
   },
   {
@@ -5530,8 +5590,8 @@
    "venue": "Sir Vivian Richards Stadium, North Sound, Antigua",
    "result": "India won by 50 runs",
    "overs": 40,
-   "dataCalls": 3,
-   "agree": 13
+   "dataCalls": 1,
+   "agree": 14
   },
   {
    "id": 1415745,
@@ -5561,7 +5621,7 @@
    "result": "England won by 8 wickets",
    "overs": 38,
    "dataCalls": 7,
-   "agree": 14
+   "agree": 13
   },
   {
    "id": 1415736,
@@ -5575,8 +5635,8 @@
    "venue": "Central Broward Regional Park Stadium Turf Ground, Lauderhill",
    "result": "Pakistan won by 3 wickets",
    "overs": 39,
-   "dataCalls": 1,
-   "agree": 18
+   "dataCalls": 0,
+   "agree": 15
   },
   {
    "id": 1415726,
@@ -5590,8 +5650,8 @@
    "venue": "Brian Lara Stadium, Tarouba, Trinidad",
    "result": "West Indies won by 13 runs",
    "overs": 40,
-   "dataCalls": 1,
-   "agree": 14
+   "dataCalls": 0,
+   "agree": 13
   },
   {
    "id": 1415721,
@@ -5606,7 +5666,7 @@
    "result": "South Africa won by 4 runs",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 15
+   "agree": 16
   },
   {
    "id": 1415719,
@@ -5621,7 +5681,7 @@
    "result": "India won by 6 runs",
    "overs": 39,
    "dataCalls": 2,
-   "agree": 13
+   "agree": 14
   },
   {
    "id": 1415717,
@@ -5636,7 +5696,7 @@
    "result": "Australia won by 36 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 9
+   "agree": 7
   },
   {
    "id": 1415715,
@@ -5681,7 +5741,7 @@
    "result": "South Africa won by 6 wickets",
    "overs": 37,
    "dataCalls": 0,
-   "agree": 16
+   "agree": 15
   },
   {
    "id": 1385690,
@@ -5696,7 +5756,7 @@
    "result": "England won by 7 wickets",
    "overs": 36,
    "dataCalls": 0,
-   "agree": 6
+   "agree": 7
   },
   {
    "id": 1433364,
@@ -5726,7 +5786,7 @@
    "result": "Kolkata Knight Riders won by 8 wickets",
    "overs": 30,
    "dataCalls": 1,
-   "agree": 9
+   "agree": 10
   },
   {
    "id": 1433363,
@@ -5756,7 +5816,7 @@
    "result": "England won by 23 runs",
    "overs": 40,
    "dataCalls": 2,
-   "agree": 13
+   "agree": 14
   },
   {
    "id": 1426311,
@@ -5771,7 +5831,7 @@
    "result": "Sunrisers Hyderabad won by 36 runs",
    "overs": 40,
    "dataCalls": 3,
-   "agree": 13
+   "agree": 14
   },
   {
    "id": 1433362,
@@ -5786,7 +5846,7 @@
    "result": "West Indies won by 28 runs",
    "overs": 40,
    "dataCalls": 4,
-   "agree": 7
+   "agree": 8
   },
   {
    "id": 1426310,
@@ -5815,8 +5875,8 @@
    "venue": "Narendra Modi Stadium, Ahmedabad",
    "result": "Kolkata Knight Riders won by 8 wickets",
    "overs": 34,
-   "dataCalls": 1,
-   "agree": 16
+   "dataCalls": 2,
+   "agree": 15
   },
   {
    "id": 1426307,
@@ -5831,7 +5891,7 @@
    "result": "Sunrisers Hyderabad won by 4 wickets",
    "overs": 40,
    "dataCalls": 3,
-   "agree": 17
+   "agree": 18
   },
   {
    "id": 1426306,
@@ -5875,8 +5935,8 @@
    "venue": "Barsapara Stadium, Guwahati",
    "result": "Punjab Kings won by 5 wickets",
    "overs": 39,
-   "dataCalls": 4,
-   "agree": 12
+   "dataCalls": 2,
+   "agree": 13
   },
   {
    "id": 1426832,
@@ -5905,8 +5965,8 @@
    "venue": "Arun Jaitley Stadium",
    "result": "Delhi Capitals won by 19 runs",
    "overs": 40,
-   "dataCalls": 2,
-   "agree": 16
+   "dataCalls": 1,
+   "agree": 15
   },
   {
    "id": 1426831,
@@ -5936,7 +5996,7 @@
    "result": "Royal Challengers Bengaluru won by 47 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 14
+   "agree": 15
   },
   {
    "id": 1426299,
@@ -5951,7 +6011,7 @@
    "result": "Chennai Super Kings won by 5 wickets",
    "overs": 39,
    "dataCalls": 0,
-   "agree": 13
+   "agree": 14
   },
   {
    "id": 1425130,
@@ -5996,7 +6056,7 @@
    "result": "Gujarat Titans won by 35 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 19
+   "agree": 16
   },
   {
    "id": 1425129,
@@ -6011,7 +6071,7 @@
    "result": "Bangladesh won by 5 runs",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 11
+   "agree": 12
   },
   {
    "id": 1426296,
@@ -6025,8 +6085,8 @@
    "venue": "Himachal Pradesh Cricket Association Stadium, Dharamsala",
    "result": "Royal Challengers Bengaluru won by 60 runs",
    "overs": 37,
-   "dataCalls": 3,
-   "agree": 8
+   "dataCalls": 2,
+   "agree": 5
   },
   {
    "id": 1426295,
@@ -6040,8 +6100,8 @@
    "venue": "Rajiv Gandhi Stadium, Hyderabad",
    "result": "Sunrisers Hyderabad won by 10 wickets",
    "overs": 30,
-   "dataCalls": 1,
-   "agree": 10
+   "dataCalls": 2,
+   "agree": 9
   },
   {
    "id": 1426294,
@@ -6055,8 +6115,8 @@
    "venue": "Arun Jaitley Stadium",
    "result": "Delhi Capitals won by 20 runs",
    "overs": 40,
-   "dataCalls": 4,
-   "agree": 15
+   "dataCalls": 3,
+   "agree": 17
   },
   {
    "id": 1425128,
@@ -6086,7 +6146,7 @@
    "result": "Mumbai Indians won by 7 wickets",
    "overs": 38,
    "dataCalls": 7,
-   "agree": 14
+   "agree": 13
   },
   {
    "id": 1426292,
@@ -6100,8 +6160,8 @@
    "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
    "result": "Kolkata Knight Riders won by 98 runs",
    "overs": 37,
-   "dataCalls": 1,
-   "agree": 9
+   "dataCalls": 0,
+   "agree": 13
   },
   {
    "id": 1426291,
@@ -6115,8 +6175,8 @@
    "venue": "Himachal Pradesh Cricket Association Stadium, Dharamsala",
    "result": "Chennai Super Kings won by 28 runs",
    "overs": 40,
-   "dataCalls": 3,
-   "agree": 12
+   "dataCalls": 2,
+   "agree": 10
   },
   {
    "id": 1425127,
@@ -6131,7 +6191,7 @@
    "result": "Bangladesh won by 6 wickets",
    "overs": 39,
    "dataCalls": 1,
-   "agree": 21
+   "agree": 20
   },
   {
    "id": 1426290,
@@ -6145,8 +6205,8 @@
    "venue": "Chinnaswamy Stadium, Bengaluru",
    "result": "Royal Challengers Bengaluru won by 4 wickets",
    "overs": 34,
-   "dataCalls": 1,
-   "agree": 16
+   "dataCalls": 2,
+   "agree": 13
   },
   {
    "id": 1426289,
@@ -6160,8 +6220,8 @@
    "venue": "Wankhede, Mumbai",
    "result": "Kolkata Knight Riders won by 24 runs",
    "overs": 39,
-   "dataCalls": 7,
-   "agree": 17
+   "dataCalls": 5,
+   "agree": 18
   },
   {
    "id": 1425126,
@@ -6175,7 +6235,7 @@
    "venue": "Zahur Ahmed Chowdhury Stadium, Chattogram",
    "result": "Bangladesh won by 8 wickets",
    "overs": 36,
-   "dataCalls": 1,
+   "dataCalls": 0,
    "agree": 8
   },
   {
@@ -6190,8 +6250,8 @@
    "venue": "Rajiv Gandhi Stadium, Hyderabad",
    "result": "Sunrisers Hyderabad won by 1 run",
    "overs": 40,
-   "dataCalls": 2,
-   "agree": 11
+   "dataCalls": 3,
+   "agree": 12
   },
   {
    "id": 1426287,
@@ -6221,7 +6281,7 @@
    "result": "Lucknow Super Giants won by 4 wickets",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 16
+   "agree": 15
   },
   {
    "id": 1426285,
@@ -6236,7 +6296,7 @@
    "result": "Kolkata Knight Riders won by 7 wickets",
    "overs": 37,
    "dataCalls": 1,
-   "agree": 14
+   "agree": 15
   },
   {
    "id": 1426284,
@@ -6251,7 +6311,7 @@
    "result": "Chennai Super Kings won by 78 runs",
    "overs": 39,
    "dataCalls": 0,
-   "agree": 12
+   "agree": 9
   },
   {
    "id": 1426283,
@@ -6296,7 +6356,7 @@
    "result": "Delhi Capitals won by 10 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 14
+   "agree": 11
   },
   {
    "id": 1424833,
@@ -6325,8 +6385,8 @@
    "venue": "Eden Gardens, Kolkata",
    "result": "Punjab Kings won by 8 wickets",
    "overs": 39,
-   "dataCalls": 3,
-   "agree": 13
+   "dataCalls": 1,
+   "agree": 9
   },
   {
    "id": 1426279,
@@ -6371,7 +6431,7 @@
    "result": "Delhi Capitals won by 4 runs",
    "overs": 40,
    "dataCalls": 3,
-   "agree": 19
+   "agree": 20
   },
   {
    "id": 1426277,
@@ -6386,7 +6446,7 @@
    "result": "Lucknow Super Giants won by 6 wickets",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 19
+   "agree": 18
   },
   {
    "id": 1426276,
@@ -6401,7 +6461,7 @@
    "result": "Rajasthan Royals won by 9 wickets",
    "overs": 39,
    "dataCalls": 2,
-   "agree": 17
+   "agree": 18
   },
   {
    "id": 1426275,
@@ -6415,7 +6475,7 @@
    "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
    "result": "Gujarat Titans won by 3 wickets",
    "overs": 40,
-   "dataCalls": 3,
+   "dataCalls": 2,
    "agree": 18
   },
   {
@@ -6430,8 +6490,8 @@
    "venue": "Eden Gardens, Kolkata",
    "result": "Kolkata Knight Riders won by 1 run",
    "overs": 40,
-   "dataCalls": 1,
-   "agree": 13
+   "dataCalls": 0,
+   "agree": 12
   },
   {
    "id": 1424831,
@@ -6446,7 +6506,7 @@
    "result": "New Zealand won by 7 wickets",
    "overs": 39,
    "dataCalls": 1,
-   "agree": 15
+   "agree": 14
   },
   {
    "id": 1426273,
@@ -6460,8 +6520,8 @@
    "venue": "Arun Jaitley Stadium",
    "result": "Sunrisers Hyderabad won by 67 runs",
    "overs": 40,
-   "dataCalls": 1,
-   "agree": 6
+   "dataCalls": 0,
+   "agree": 13
   },
   {
    "id": 1424830,
@@ -6476,7 +6536,7 @@
    "result": "Pakistan won by 7 wickets",
    "overs": 32,
    "dataCalls": 1,
-   "agree": 9
+   "agree": 10
   },
   {
    "id": 1426272,
@@ -6505,8 +6565,8 @@
    "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
    "result": "Mumbai Indians won by 9 runs",
    "overs": 40,
-   "dataCalls": 4,
-   "agree": 11
+   "dataCalls": 5,
+   "agree": 8
   },
   {
    "id": 1426270,
@@ -6521,7 +6581,7 @@
    "result": "Delhi Capitals won by 6 wickets",
    "overs": 27,
    "dataCalls": 0,
-   "agree": 14
+   "agree": 15
   },
   {
    "id": 1426269,
@@ -6536,7 +6596,7 @@
    "result": "Rajasthan Royals won by 2 wickets",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 15
+   "agree": 14
   },
   {
    "id": 1426268,
@@ -6551,7 +6611,7 @@
    "result": "Sunrisers Hyderabad won by 25 runs",
    "overs": 40,
    "dataCalls": 2,
-   "agree": 13
+   "agree": 11
   },
   {
    "id": 1426267,
@@ -6566,7 +6626,7 @@
    "result": "Chennai Super Kings won by 20 runs",
    "overs": 40,
    "dataCalls": 2,
-   "agree": 15
+   "agree": 14
   },
   {
    "id": 1426266,
@@ -6611,7 +6671,7 @@
    "result": "Delhi Capitals won by 6 wickets",
    "overs": 39,
    "dataCalls": 1,
-   "agree": 11
+   "agree": 12
   },
   {
    "id": 1426263,
@@ -6656,7 +6716,7 @@
    "result": "Sunrisers Hyderabad won by 2 runs",
    "overs": 40,
    "dataCalls": 2,
-   "agree": 18
+   "agree": 19
   },
   {
    "id": 1426260,
@@ -6671,7 +6731,7 @@
    "result": "Chennai Super Kings won by 7 wickets",
    "overs": 38,
    "dataCalls": 2,
-   "agree": 17
+   "agree": 14
   },
   {
    "id": 1422139,
@@ -6686,7 +6746,7 @@
    "result": "Lucknow Super Giants won by 33 runs",
    "overs": 39,
    "dataCalls": 0,
-   "agree": 18
+   "agree": 17
   },
   {
    "id": 1422138,
@@ -6701,7 +6761,7 @@
    "result": "Mumbai Indians won by 29 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 14
+   "agree": 12
   },
   {
    "id": 1422137,
@@ -6716,7 +6776,7 @@
    "result": "Rajasthan Royals won by 6 wickets",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 11
+   "agree": 10
   },
   {
    "id": 1422136,
@@ -6761,7 +6821,7 @@
    "result": "Kolkata Knight Riders won by 106 runs",
    "overs": 38,
    "dataCalls": 0,
-   "agree": 12
+   "agree": 15
   },
   {
    "id": 1422133,
@@ -6776,7 +6836,7 @@
    "result": "Lucknow Super Giants won by 28 runs",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 14
+   "agree": 12
   },
   {
    "id": 1422132,
@@ -6791,7 +6851,7 @@
    "result": "Rajasthan Royals won by 6 wickets",
    "overs": 36,
    "dataCalls": 1,
-   "agree": 20
+   "agree": 16
   },
   {
    "id": 1422131,
@@ -6836,7 +6896,7 @@
    "result": "Lucknow Super Giants won by 21 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 12
+   "agree": 11
   },
   {
    "id": 1422128,
@@ -6850,8 +6910,8 @@
    "venue": "Chinnaswamy Stadium, Bengaluru",
    "result": "Kolkata Knight Riders won by 7 wickets",
    "overs": 37,
-   "dataCalls": 3,
-   "agree": 12
+   "dataCalls": 2,
+   "agree": 14
   },
   {
    "id": 1422127,
@@ -6879,9 +6939,9 @@
    "series": "Indian Premier League",
    "venue": "Rajiv Gandhi Stadium, Hyderabad",
    "result": "Sunrisers Hyderabad won by 31 runs",
-   "overs": 39,
+   "overs": 40,
    "dataCalls": 1,
-   "agree": 11
+   "agree": 9
   },
   {
    "id": 1422125,
@@ -6896,7 +6956,7 @@
    "result": "Chennai Super Kings won by 63 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 17
+   "agree": 18
   },
   {
    "id": 1422124,
@@ -6926,7 +6986,7 @@
    "result": "Gujarat Titans won by 6 runs",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 15
+   "agree": 14
   },
   {
    "id": 1422122,
@@ -6955,8 +7015,8 @@
    "venue": "Eden Gardens, Kolkata",
    "result": "Kolkata Knight Riders won by 4 runs",
    "overs": 40,
-   "dataCalls": 2,
-   "agree": 21
+   "dataCalls": 1,
+   "agree": 19
   },
   {
    "id": 1422120,
@@ -6970,8 +7030,8 @@
    "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
    "result": "Punjab Kings won by 4 wickets",
    "overs": 40,
-   "dataCalls": 4,
-   "agree": 16
+   "dataCalls": 3,
+   "agree": 17
   },
   {
    "id": 1422119,
@@ -7001,7 +7061,7 @@
    "result": "Sri Lanka won by 28 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 16
+   "agree": 13
   },
   {
    "id": 1419825,
@@ -7015,7 +7075,7 @@
    "venue": "Sylhet International Cricket Stadium",
    "result": "Bangladesh won by 8 wickets",
    "overs": 39,
-   "dataCalls": 1,
+   "dataCalls": 0,
    "agree": 18
   },
   {
@@ -7031,7 +7091,7 @@
    "result": "Sri Lanka won by 3 runs",
    "overs": 40,
    "dataCalls": 2,
-   "agree": 14
+   "agree": 15
   },
   {
    "id": 1388224,
@@ -7046,7 +7106,7 @@
    "result": "Australia won by 72 runs",
    "overs": 37,
    "dataCalls": 2,
-   "agree": 14
+   "agree": 18
   },
   {
    "id": 1388223,
@@ -7105,8 +7165,8 @@
    "venue": "Bellerive Oval, Hobart",
    "result": "Australia won by 11 runs",
    "overs": 40,
-   "dataCalls": 3,
-   "agree": 8
+   "dataCalls": 1,
+   "agree": 10
   },
   {
    "id": 1388220,
@@ -7121,7 +7181,7 @@
    "result": "Pakistan won by 42 runs",
    "overs": 38,
    "dataCalls": 0,
-   "agree": 20
+   "agree": 23
   },
   {
    "id": 1388219,
@@ -7135,7 +7195,7 @@
    "venue": "Hagley Oval, Christchurch",
    "result": "New Zealand won by 7 wickets",
    "overs": 39,
-   "dataCalls": 4,
+   "dataCalls": 3,
    "agree": 10
   },
   {
@@ -7151,7 +7211,7 @@
    "result": "Sri Lanka won by 9 wickets",
    "overs": 26,
    "dataCalls": 0,
-   "agree": 15
+   "agree": 17
   },
   {
    "id": 1388218,
@@ -7166,7 +7226,7 @@
    "result": "New Zealand won by 45 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 17
+   "agree": 19
   },
   {
    "id": 1412543,
@@ -7181,7 +7241,7 @@
    "result": "Zimbabwe won by 4 wickets",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 16
+   "agree": 14
   },
   {
    "id": 1412542,
@@ -7211,7 +7271,7 @@
    "result": "New Zealand won by 21 runs",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 17
+   "agree": 18
   },
   {
    "id": 1388216,
@@ -7225,8 +7285,8 @@
    "venue": "Eden Park, Auckland",
    "result": "New Zealand won by 46 runs",
    "overs": 38,
-   "dataCalls": 1,
-   "agree": 13
+   "dataCalls": 2,
+   "agree": 14
   },
   {
    "id": 1388213,
@@ -7270,8 +7330,8 @@
    "venue": "Brian Lara Stadium, Tarouba, Trinidad",
    "result": "England won by 75 runs",
    "overs": 36,
-   "dataCalls": 1,
-   "agree": 11
+   "dataCalls": 0,
+   "agree": 8
   },
   {
    "id": 1373581,
@@ -7286,7 +7346,7 @@
    "result": "England won by 7 wickets",
    "overs": 40,
    "dataCalls": 3,
-   "agree": 14
+   "agree": 11
   },
   {
    "id": 1387599,
@@ -7316,7 +7376,7 @@
    "result": "West Indies won by 10 runs",
    "overs": 40,
    "dataCalls": 3,
-   "agree": 16
+   "agree": 15
   },
   {
    "id": 1373579,
@@ -7331,7 +7391,7 @@
    "result": "West Indies won by 4 wickets",
    "overs": 39,
    "dataCalls": 1,
-   "agree": 13
+   "agree": 12
   },
   {
    "id": 1408105,
@@ -7346,7 +7406,7 @@
    "result": "Ireland won by 6 wickets",
    "overs": 39,
    "dataCalls": 0,
-   "agree": 14
+   "agree": 13
   },
   {
    "id": 1408104,
@@ -7406,7 +7466,7 @@
    "result": "India won by 20 runs",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 20
+   "agree": 21
   },
   {
    "id": 1389393,
@@ -7421,7 +7481,7 @@
    "result": "Australia won by 5 wickets",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 18
+   "agree": 17
   },
   {
    "id": 1389392,
@@ -7466,7 +7526,7 @@
    "result": "India won by 9 wickets",
    "overs": 30,
    "dataCalls": 0,
-   "agree": 16
+   "agree": 18
   },
   {
    "id": 1336051,
@@ -7481,7 +7541,7 @@
    "result": "New Zealand won by 6 wickets",
    "overs": 38,
    "dataCalls": 0,
-   "agree": 11
+   "agree": 12
   },
   {
    "id": 1373570,
@@ -7496,7 +7556,7 @@
    "result": "Australia won by 5 wickets",
    "overs": 38,
    "dataCalls": 1,
-   "agree": 15
+   "agree": 14
   },
   {
    "id": 1336050,
@@ -7510,8 +7570,8 @@
    "venue": "Edgbaston",
    "result": "New Zealand won by 74 runs",
    "overs": 39,
-   "dataCalls": 1,
-   "agree": 15
+   "dataCalls": 0,
+   "agree": 16
   },
   {
    "id": 1373569,
@@ -7526,7 +7586,7 @@
    "result": "Australia won by 8 wickets",
    "overs": 35,
    "dataCalls": 0,
-   "agree": 13
+   "agree": 14
   },
   {
    "id": 1336049,
@@ -7541,7 +7601,7 @@
    "result": "England won by 95 runs",
    "overs": 34,
    "dataCalls": 1,
-   "agree": 17
+   "agree": 16
   },
   {
    "id": 1373568,
@@ -7556,7 +7616,7 @@
    "result": "Australia won by 111 runs",
    "overs": 36,
    "dataCalls": 1,
-   "agree": 9
+   "agree": 10
   },
   {
    "id": 1336048,
@@ -7616,7 +7676,7 @@
    "result": "India won by 9 wickets",
    "overs": 38,
    "dataCalls": 1,
-   "agree": 14
+   "agree": 13
   },
   {
    "id": 1381219,
@@ -7645,7 +7705,7 @@
    "venue": "Providence Stadium, Guyana",
    "result": "West Indies won by 2 wickets",
    "overs": 39,
-   "dataCalls": 3,
+   "dataCalls": 2,
    "agree": 16
   },
   {
@@ -7736,7 +7796,7 @@
    "result": "Mumbai Indians won by 8 wickets",
    "overs": 38,
    "dataCalls": 0,
-   "agree": 14
+   "agree": 15
   },
   {
    "id": 1359542,
@@ -7781,7 +7841,7 @@
    "result": "Rajasthan Royals won by 4 wickets",
    "overs": 40,
    "dataCalls": 5,
-   "agree": 11
+   "agree": 12
   },
   {
    "id": 1359539,
@@ -7796,7 +7856,7 @@
    "result": "Royal Challengers Bengaluru won by 8 wickets",
    "overs": 40,
    "dataCalls": 2,
-   "agree": 28
+   "agree": 27
   },
   {
    "id": 1359538,
@@ -7811,7 +7871,7 @@
    "result": "Delhi Capitals won by 15 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 14
+   "agree": 10
   },
   {
    "id": 1359537,
@@ -7841,7 +7901,7 @@
    "result": "Gujarat Titans won by 34 runs",
    "overs": 40,
    "dataCalls": 2,
-   "agree": 13
+   "agree": 11
   },
   {
    "id": 1359535,
@@ -7855,7 +7915,7 @@
    "venue": "Chepauk, Chennai",
    "result": "Kolkata Knight Riders won by 6 wickets",
    "overs": 39,
-   "dataCalls": 2,
+   "dataCalls": 1,
    "agree": 20
   },
   {
@@ -7886,7 +7946,7 @@
    "result": "Punjab Kings won by 31 runs",
    "overs": 40,
    "dataCalls": 2,
-   "agree": 16
+   "agree": 15
   },
   {
    "id": 1359532,
@@ -7915,8 +7975,8 @@
    "venue": "Wankhede, Mumbai",
    "result": "Mumbai Indians won by 27 runs",
    "overs": 40,
-   "dataCalls": 1,
-   "agree": 15
+   "dataCalls": 2,
+   "agree": 12
   },
   {
    "id": 1359530,
@@ -7930,8 +7990,8 @@
    "venue": "Eden Gardens, Kolkata",
    "result": "Rajasthan Royals won by 9 wickets",
    "overs": 34,
-   "dataCalls": 1,
-   "agree": 11
+   "dataCalls": 0,
+   "agree": 9
   },
   {
    "id": 1359529,
@@ -7946,7 +8006,7 @@
    "result": "Chennai Super Kings won by 27 runs",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 18
+   "agree": 17
   },
   {
    "id": 1359528,
@@ -7961,7 +8021,7 @@
    "result": "Mumbai Indians won by 6 wickets",
    "overs": 37,
    "dataCalls": 0,
-   "agree": 29
+   "agree": 27
   },
   {
    "id": 1359527,
@@ -7976,7 +8036,7 @@
    "result": "Kolkata Knight Riders won by 5 wickets",
    "overs": 40,
    "dataCalls": 6,
-   "agree": 12
+   "agree": 11
   },
   {
    "id": 1359526,
@@ -7991,7 +8051,7 @@
    "result": "Sunrisers Hyderabad won by 4 wickets",
    "overs": 40,
    "dataCalls": 2,
-   "agree": 17
+   "agree": 16
   },
   {
    "id": 1359525,
@@ -8006,7 +8066,7 @@
    "result": "Gujarat Titans won by 56 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 10
+   "agree": 9
   },
   {
    "id": 1359524,
@@ -8036,7 +8096,7 @@
    "result": "Chennai Super Kings won by 6 wickets",
    "overs": 38,
    "dataCalls": 1,
-   "agree": 14
+   "agree": 15
   },
   {
    "id": 1359522,
@@ -8051,7 +8111,7 @@
    "result": "Gujarat Titans won by 9 wickets",
    "overs": 32,
    "dataCalls": 1,
-   "agree": 18
+   "agree": 16
   },
   {
    "id": 1359521,
@@ -8065,7 +8125,7 @@
    "venue": "Rajiv Gandhi Stadium, Hyderabad",
    "result": "Kolkata Knight Riders won by 5 runs",
    "overs": 40,
-   "dataCalls": 2,
+   "dataCalls": 0,
    "agree": 13
   },
   {
@@ -8080,8 +8140,8 @@
    "venue": "Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",
    "result": "Mumbai Indians won by 6 wickets",
    "overs": 39,
-   "dataCalls": 1,
-   "agree": 16
+   "dataCalls": 2,
+   "agree": 17
   },
   {
    "id": 1359518,
@@ -8096,7 +8156,7 @@
    "result": "Delhi Capitals won by 5 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 17
+   "agree": 19
   },
   {
    "id": 1359517,
@@ -8126,7 +8186,7 @@
    "result": "Mumbai Indians won by 6 wickets",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 21
+   "agree": 20
   },
   {
    "id": 1359515,
@@ -8141,7 +8201,7 @@
    "result": "Punjab Kings won by 4 wickets",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 13
+   "agree": 14
   },
   {
    "id": 1359514,
@@ -8156,7 +8216,7 @@
    "result": "Sunrisers Hyderabad won by 9 runs",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 15
+   "agree": 17
   },
   {
    "id": 1359513,
@@ -8184,9 +8244,9 @@
    "series": "Indian Premier League",
    "venue": "Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",
    "result": "Lucknow Super Giants won by 56 runs",
-   "overs": 34,
+   "overs": 40,
    "dataCalls": 0,
-   "agree": 3
+   "agree": 15
   },
   {
    "id": 1359511,
@@ -8200,7 +8260,7 @@
    "venue": "Sawai Mansingh Stadium, Jaipur",
    "result": "Rajasthan Royals won by 32 runs",
    "overs": 40,
-   "dataCalls": 2,
+   "dataCalls": 1,
    "agree": 20
   },
   {
@@ -8215,7 +8275,7 @@
    "venue": "Chinnaswamy Stadium, Bengaluru",
    "result": "Kolkata Knight Riders won by 21 runs",
    "overs": 40,
-   "dataCalls": 4,
+   "dataCalls": 5,
    "agree": 23
   },
   {
@@ -8231,7 +8291,7 @@
    "result": "Gujarat Titans won by 55 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 18
+   "agree": 17
   },
   {
    "id": 1359508,
@@ -8245,8 +8305,8 @@
    "venue": "Rajiv Gandhi Stadium, Hyderabad",
    "result": "Delhi Capitals won by 7 runs",
    "overs": 40,
-   "dataCalls": 1,
-   "agree": 20
+   "dataCalls": 0,
+   "agree": 18
   },
   {
    "id": 1339618,
@@ -8350,8 +8410,8 @@
    "venue": "Arun Jaitley Stadium",
    "result": "Delhi Capitals won by 4 wickets",
    "overs": 40,
-   "dataCalls": 1,
-   "agree": 16
+   "dataCalls": 0,
+   "agree": 13
   },
   {
    "id": 1359501,
@@ -8365,7 +8425,7 @@
    "venue": "Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",
    "result": "Royal Challengers Bengaluru won by 24 runs",
    "overs": 39,
-   "dataCalls": 2,
+   "dataCalls": 1,
    "agree": 21
   },
   {
@@ -8411,7 +8471,7 @@
    "result": "Chennai Super Kings won by 8 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 31
+   "agree": 32
   },
   {
    "id": 1339616,
@@ -8426,7 +8486,7 @@
    "result": "New Zealand won by 4 runs",
    "overs": 40,
    "dataCalls": 4,
-   "agree": 19
+   "agree": 18
   },
   {
    "id": 1359497,
@@ -8486,7 +8546,7 @@
    "result": "Royal Challengers Bengaluru won by 23 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 26
+   "agree": 27
   },
   {
    "id": 1339615,
@@ -8501,7 +8561,7 @@
    "result": "Pakistan won by 38 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 23
+   "agree": 24
   },
   {
    "id": 1359493,
@@ -8515,7 +8575,7 @@
    "venue": "Eden Gardens, Kolkata",
    "result": "Sunrisers Hyderabad won by 23 runs",
    "overs": 40,
-   "dataCalls": 5,
+   "dataCalls": 3,
    "agree": 8
   },
   {
@@ -8531,7 +8591,7 @@
    "result": "Pakistan won by 88 runs",
    "overs": 36,
    "dataCalls": 1,
-   "agree": 12
+   "agree": 11
   },
   {
    "id": 1359492,
@@ -8591,7 +8651,7 @@
    "result": "Lucknow Super Giants won by 1 wicket",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 24
+   "agree": 25
   },
   {
    "id": 1359488,
@@ -8606,7 +8666,7 @@
    "result": "Sunrisers Hyderabad won by 8 wickets",
    "overs": 38,
    "dataCalls": 0,
-   "agree": 14
+   "agree": 13
   },
   {
    "id": 1359487,
@@ -8635,8 +8695,8 @@
    "venue": "Wankhede, Mumbai",
    "result": "Chennai Super Kings won by 7 wickets",
    "overs": 39,
-   "dataCalls": 3,
-   "agree": 25
+   "dataCalls": 2,
+   "agree": 24
   },
   {
    "id": 1359485,
@@ -8651,7 +8711,7 @@
    "result": "Rajasthan Royals won by 57 runs",
    "overs": 40,
    "dataCalls": 2,
-   "agree": 13
+   "agree": 10
   },
   {
    "id": 1322364,
@@ -8665,7 +8725,7 @@
    "venue": "Queenstown Events Centre",
    "result": "New Zealand won by 4 wickets",
    "overs": 40,
-   "dataCalls": 2,
+   "dataCalls": 1,
    "agree": 15
   },
   {
@@ -8681,7 +8741,7 @@
    "result": "Lucknow Super Giants won by 5 wickets",
    "overs": 36,
    "dataCalls": 0,
-   "agree": 5
+   "agree": 7
   },
   {
    "id": 1359483,
@@ -8696,7 +8756,7 @@
    "result": "Kolkata Knight Riders won by 81 runs",
    "overs": 38,
    "dataCalls": 0,
-   "agree": 25
+   "agree": 24
   },
   {
    "id": 1359482,
@@ -8711,7 +8771,7 @@
    "result": "Punjab Kings won by 5 runs",
    "overs": 40,
    "dataCalls": 1,
-   "agree": 15
+   "agree": 16
   },
   {
    "id": 1322363,
@@ -8755,8 +8815,8 @@
    "venue": "Chepauk, Chennai",
    "result": "Chennai Super Kings won by 12 runs",
    "overs": 40,
-   "dataCalls": 0,
-   "agree": 19
+   "dataCalls": 1,
+   "agree": 20
   },
   {
    "id": 1359479,
@@ -8771,7 +8831,7 @@
    "result": "Royal Challengers Bengaluru won by 8 wickets",
    "overs": 37,
    "dataCalls": 0,
-   "agree": 27
+   "agree": 25
   },
   {
    "id": 1359478,
@@ -8785,8 +8845,8 @@
    "venue": "Rajiv Gandhi Stadium, Hyderabad",
    "result": "Rajasthan Royals won by 72 runs",
    "overs": 40,
-   "dataCalls": 3,
-   "agree": 12
+   "dataCalls": 0,
+   "agree": 15
   },
   {
    "id": 1322362,
@@ -8816,7 +8876,7 @@
    "result": "Lucknow Super Giants won by 50 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 13
+   "agree": 14
   },
   {
    "id": 1359475,
@@ -8831,7 +8891,7 @@
    "result": "Gujarat Titans won by 5 wickets",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 19
+   "agree": 20
   },
   {
    "id": 1355722,
@@ -8860,7 +8920,7 @@
    "venue": "Wanderers, Johannesburg",
    "result": "West Indies won by 7 runs",
    "overs": 40,
-   "dataCalls": 2,
+   "dataCalls": 0,
    "agree": 12
   },
   {
@@ -8874,7 +8934,7 @@
    "series": "West Indies tour of South Africa",
    "venue": "SuperSport Park, Centurion",
    "result": "South Africa won by 6 wickets",
-   "overs": 38,
+   "overs": 39,
    "dataCalls": 3,
    "agree": 9
   },
@@ -8906,7 +8966,7 @@
    "result": "Bangladesh won by 4 wickets",
    "overs": 39,
    "dataCalls": 0,
-   "agree": 11
+   "agree": 12
   },
   {
    "id": 1351400,
@@ -8936,7 +8996,7 @@
    "result": "India won by 168 runs",
    "overs": 33,
    "dataCalls": 0,
-   "agree": 6
+   "agree": 4
   },
   {
    "id": 1348650,
@@ -8981,7 +9041,7 @@
    "result": "Zimbabwe won by 4 wickets",
    "overs": 39,
    "dataCalls": 0,
-   "agree": 10
+   "agree": 12
   },
   {
    "id": 1348324,
@@ -9011,7 +9071,7 @@
    "result": "Zimbabwe won by 5 wickets",
    "overs": 38,
    "dataCalls": 0,
-   "agree": 12
+   "agree": 11
   },
   {
    "id": 1348642,
@@ -9041,7 +9101,7 @@
    "result": "Sri Lanka won by 16 runs",
    "overs": 40,
    "dataCalls": 0,
-   "agree": 14
+   "agree": 12
   },
   {
    "id": 1348640,
@@ -9055,7 +9115,7 @@
    "venue": "Wankhede, Mumbai",
    "result": "India won by 2 runs",
    "overs": 40,
-   "dataCalls": 1,
+   "dataCalls": 0,
    "agree": 14
   }
  ],
@@ -9077,15 +9137,15 @@
   "need": 51,
   "balls": 30,
   "actual": "Allah Mohammad Ghazanfar",
-  "actualExp": -16.2,
+  "actualExp": -15.5,
   "call": "Jasprit Bumrah",
-  "callExp": -2.2,
-  "gap": 14.0,
-  "margin": 5.0,
+  "callExp": -2.1,
+  "gap": 13.4,
+  "margin": 4.9,
   "reason": "Jasprit Bumrah: death 8.4 runs and 0.50 wickets an over (456 balls); Allah Mohammad Ghazanfar: 9.8 and 0.44 (67 balls, outside the usual role for this over). These batters in this situation (required 10.2 an over, 7 wickets in hand): x1.34 runs v Jasprit Bumrah, x1.70 v Allah Mohammad Ghazanfar.",
   "runs": 19,
   "wkts": 0,
-  "actualSwing": -21.1
+  "actualSwing": -20.7
  },
  "bias": [
   {

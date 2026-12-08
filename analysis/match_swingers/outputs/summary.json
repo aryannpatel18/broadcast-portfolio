@@ -11,9 +11,9 @@
     "t20i_m"
    ],
    "team_bucket": {
-    "not_credited_wickets_wins": -58.93,
+    "not_credited_wickets_wins": -59.07,
     "not_credited_wickets_n": 1876,
-    "byes_legbyes_penalty_wins": 84.69,
+    "byes_legbyes_penalty_wins": 82.78,
     "per_match_not_credited_wickets": 0.034
    },
    "history_matches": 3353,
@@ -24,13 +24,13 @@
    "brier": 0.1571,
    "brier_coin_flip": 0.2471,
    "dots_raising_chance_pct": 0.9,
-   "max_abs_swing_1st_inns": 0.304,
-   "p99_abs_swing_1st_inns": 0.064,
-   "p99_abs_swing_2nd_inns": 0.123,
-   "median_abs_swing_six": 0.037,
-   "p95_abs_swing_six_1st_inns": 0.072,
+   "max_abs_swing_1st_inns": 0.306,
+   "p99_abs_swing_1st_inns": 0.063,
+   "p99_abs_swing_2nd_inns": 0.124,
+   "median_abs_swing_six": 0.036,
+   "p95_abs_swing_six_1st_inns": 0.07,
    "median_past_matches_per_lookup": 920.9570067534494,
-   "seconds": 206
+   "seconds": 519
   },
   "ipl": {
    "label": "IPL",
@@ -38,26 +38,26 @@
     "ipl"
    ],
    "team_bucket": {
-    "not_credited_wickets_wins": -5.34,
+    "not_credited_wickets_wins": -5.37,
     "not_credited_wickets_n": 185,
-    "byes_legbyes_penalty_wins": 13.32,
-    "per_match_not_credited_wickets": 0.027
+    "byes_legbyes_penalty_wins": 11.98,
+    "per_match_not_credited_wickets": 0.026
    },
    "history_matches": 1201,
    "scored_matches": 281,
    "left_out_thin": 4,
    "matches_in_tables": 277,
    "balls": 66875,
-   "brier": 0.1871,
+   "brier": 0.1858,
    "brier_coin_flip": 0.2481,
-   "dots_raising_chance_pct": 6.8,
-   "max_abs_swing_1st_inns": 0.307,
-   "p99_abs_swing_1st_inns": 0.099,
+   "dots_raising_chance_pct": 7.1,
+   "max_abs_swing_1st_inns": 0.211,
+   "p99_abs_swing_1st_inns": 0.087,
    "p99_abs_swing_2nd_inns": 0.145,
-   "median_abs_swing_six": 0.03,
-   "p95_abs_swing_six_1st_inns": 0.104,
+   "median_abs_swing_six": 0.026,
+   "p95_abs_swing_six_1st_inns": 0.089,
    "median_past_matches_per_lookup": 158.89969952718786,
-   "seconds": 65
+   "seconds": 148
   },
   "wpl": {
    "label": "WPL",
@@ -66,26 +66,26 @@
     "wbbl"
    ],
    "team_bucket": {
-    "not_credited_wickets_wins": -2.15,
+    "not_credited_wickets_wins": -2.27,
     "not_credited_wickets_n": 78,
-    "byes_legbyes_penalty_wins": 3.36,
-    "per_match_not_credited_wickets": 0.036
+    "byes_legbyes_penalty_wins": 3.06,
+    "per_match_not_credited_wickets": 0.037
    },
    "history_matches": 589,
    "scored_matches": 88,
    "left_out_thin": 2,
    "matches_in_tables": 86,
    "balls": 20178,
-   "brier": 0.1874,
+   "brier": 0.1852,
    "brier_coin_flip": 0.2469,
-   "dots_raising_chance_pct": 5.0,
-   "max_abs_swing_1st_inns": 0.311,
-   "p99_abs_swing_1st_inns": 0.108,
-   "p99_abs_swing_2nd_inns": 0.136,
-   "median_abs_swing_six": 0.032,
-   "p95_abs_swing_six_1st_inns": 0.102,
+   "dots_raising_chance_pct": 5.3,
+   "max_abs_swing_1st_inns": 0.255,
+   "p99_abs_swing_1st_inns": 0.097,
+   "p99_abs_swing_2nd_inns": 0.135,
+   "median_abs_swing_six": 0.023,
+   "p95_abs_swing_six_1st_inns": 0.087,
    "median_past_matches_per_lookup": 206.33649379295557,
-   "seconds": 29
+   "seconds": 68
   },
   "t20i_w": {
    "label": "Women's T20Is",
@@ -93,26 +93,26 @@
     "t20i_w"
    ],
    "team_bucket": {
-    "not_credited_wickets_wins": -80.12,
+    "not_credited_wickets_wins": -82.45,
     "not_credited_wickets_n": 2397,
-    "byes_legbyes_penalty_wins": 60.45,
-    "per_match_not_credited_wickets": 0.062
+    "byes_legbyes_penalty_wins": 57.55,
+    "per_match_not_credited_wickets": 0.066
    },
    "history_matches": 2082,
    "scored_matches": 1366,
    "left_out_thin": 1,
    "matches_in_tables": 1365,
    "balls": 320567,
-   "brier": 0.1557,
+   "brier": 0.1558,
    "brier_coin_flip": 0.2488,
-   "dots_raising_chance_pct": 1.6,
-   "max_abs_swing_1st_inns": 0.752,
-   "p99_abs_swing_1st_inns": 0.074,
-   "p99_abs_swing_2nd_inns": 0.109,
-   "median_abs_swing_six": 0.043,
-   "p95_abs_swing_six_1st_inns": 0.094,
+   "dots_raising_chance_pct": 1.9,
+   "max_abs_swing_1st_inns": 0.462,
+   "p99_abs_swing_1st_inns": 0.073,
+   "p99_abs_swing_2nd_inns": 0.11,
+   "median_abs_swing_six": 0.041,
+   "p95_abs_swing_six_1st_inns": 0.092,
    "median_past_matches_per_lookup": 531.3670727317163,
-   "seconds": 207
+   "seconds": 429
   },
   "t20i_m_full": {
    "label": "Men's T20Is between full members",
@@ -120,26 +120,26 @@
     "t20i_m"
    ],
    "team_bucket": {
-    "not_credited_wickets_wins": -6.54,
+    "not_credited_wickets_wins": -6.37,
     "not_credited_wickets_n": 215,
-    "byes_legbyes_penalty_wins": 13.03,
-    "per_match_not_credited_wickets": 0.026
+    "byes_legbyes_penalty_wins": 12.25,
+    "per_match_not_credited_wickets": 0.027
    },
    "history_matches": 1040,
    "scored_matches": 309,
    "left_out_thin": 2,
    "matches_in_tables": 307,
    "balls": 72468,
-   "brier": 0.1765,
+   "brier": 0.1766,
    "brier_coin_flip": 0.2474,
-   "dots_raising_chance_pct": 5.7,
-   "max_abs_swing_1st_inns": 0.323,
-   "p99_abs_swing_1st_inns": 0.085,
-   "p99_abs_swing_2nd_inns": 0.138,
-   "median_abs_swing_six": 0.026,
-   "p95_abs_swing_six_1st_inns": 0.089,
+   "dots_raising_chance_pct": 5.6,
+   "max_abs_swing_1st_inns": 0.255,
+   "p99_abs_swing_1st_inns": 0.078,
+   "p99_abs_swing_2nd_inns": 0.14,
+   "median_abs_swing_six": 0.024,
+   "p95_abs_swing_six_1st_inns": 0.08,
    "median_past_matches_per_lookup": 263.05060970362877,
-   "seconds": 168
+   "seconds": 269
   },
   "t20i_w_full": {
    "label": "Women's T20Is between full members",
@@ -147,26 +147,26 @@
     "t20i_w"
    ],
    "team_bucket": {
-    "not_credited_wickets_wins": -10.19,
+    "not_credited_wickets_wins": -9.91,
     "not_credited_wickets_n": 334,
-    "byes_legbyes_penalty_wins": 13.99,
-    "per_match_not_credited_wickets": 0.042
+    "byes_legbyes_penalty_wins": 12.77,
+    "per_match_not_credited_wickets": 0.046
    },
    "history_matches": 660,
    "scored_matches": 280,
    "left_out_thin": 1,
    "matches_in_tables": 279,
    "balls": 65652,
-   "brier": 0.1557,
+   "brier": 0.1562,
    "brier_coin_flip": 0.249,
-   "dots_raising_chance_pct": 2.6,
+   "dots_raising_chance_pct": 3.2,
    "max_abs_swing_1st_inns": 0.241,
-   "p99_abs_swing_1st_inns": 0.092,
-   "p99_abs_swing_2nd_inns": 0.122,
-   "median_abs_swing_six": 0.045,
-   "p95_abs_swing_six_1st_inns": 0.116,
+   "p99_abs_swing_1st_inns": 0.089,
+   "p99_abs_swing_2nd_inns": 0.124,
+   "median_abs_swing_six": 0.041,
+   "p95_abs_swing_six_1st_inns": 0.106,
    "median_past_matches_per_lookup": 194.7010570290961,
-   "seconds": 160
+   "seconds": 193
   }
  }
 }
