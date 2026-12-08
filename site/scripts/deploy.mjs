@@ -20,7 +20,7 @@ const tmp = path.join(os.tmpdir(), "broadcast-deploy");
 rmSync(tmp, { recursive: true, force: true });
 mkdirSync(tmp, { recursive: true });
 cpSync(dist, tmp, { recursive: true });            // dotfiles included (.htaccess)
-const files = (d) => readdirSync(d, { withFileTypes: true }).reduce((n, e) => n + (e.isDirectory() ? files(path.join(d, e.name)) : 1), 0);
+const files = (d) => readdirSync(d, { withFileTypes: true }).filter((e) => e.name !== ".git").reduce((n, e) => n + (e.isDirectory() ? files(path.join(d, e.name)) : 1), 0);
 
 git(["init", "-q", "-b", "deploy"], tmp);
 git(["config", "core.autocrlf", "false"], tmp);   // ship the bytes exactly as built
