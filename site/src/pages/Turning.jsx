@@ -5,6 +5,7 @@
 // IPL, WPL, BBL); ranked top 10 of major cricket below; tabs per competition; "All matches" adds associate T20Is.
 // Data: turning.json (scripts/export_turning.py); win lines /data/turning/<id>.json fetched on demand.
 import { useEffect, useMemo, useState } from "react";
+import { AnalysisArc } from "../components/arcs.jsx";
 import { useSearchParams } from "react-router-dom";
 import data from "../data/turning.json";
 import meta from "../data/meta.json";
@@ -88,6 +89,8 @@ export default function Turning() {
       <h1 className="head text-[2.6rem] md:text-[4rem] mt-2 anim-rise">The moment that turned it</h1>
       <p className="mt-4 text-lg max-w-[65ch]">For every match, the moment with time left that moved the win chance most and held: twelve legal balls later, no more than half of the swing had been given back. Finishes in the chase's last two overs are shown in a separate box.</p>
       <Caveat className="mt-2">{data.count} matches since {data.since} ({data.majorCount} major: IPL, WPL, BBL, WBBL and T20Is between full members; the rest are T20Is involving associates). {data.decidedCount} had no turning point (decided early); {data.finishCount} had a finish worth its own box. Win chance is a look-up of how often sides in the same spot won before.</Caveat>
+      <div className="mt-10"><AnalysisArc k="turning" /></div>
+      <h2 id="detail" className="label !text-[color:var(--ink)] mt-14 border-t border-rule pt-4">The detail</h2>
 
       {/* Lead: biggest of 2026 for the biggest audiences */}
       <section className="grid grid-cols-12 gap-x-4 md:gap-x-6 gap-y-6 mt-10">

@@ -178,7 +178,7 @@ function Stats() {
         {data.derbies.map((d) => {
           const [a, b] = d.pair.split(" v ");
           return (
-            <div key={d.pair} className="col-span-12 md:col-span-6 border-t-[3px] border-ink pt-3">
+            <div key={d.pair} className="col-span-12 md:col-span-6 border-t-2 border-ink pt-3">
               <div className="flex flex-wrap gap-3"><TeamChip2 t={a} /><span className="text-steel text-[12px]">v</span><TeamChip2 t={b} /></div>
               <div className="mt-2 text-lg"><span className="num">{d[a]}</span>–<span className="num">{d[b]}</span> in {d.matches} matches since {fmtDate(d.since)}{d.no_result ? `, ${d.no_result} no result` : ""}{d.finals ? ` (incl. ${d.finals} final${d.finals > 1 ? "s" : ""})` : ""}.</div>
               <div className="text-sm mt-1 text-steel">Current run: {d.streak} · Highest: {d.highest}</div>

@@ -1,0 +1,395 @@
+{
+ "dataThrough": "2026-12-07",
+ "hero": {
+  "id": 1529231,
+  "title": "24 off Kuldeep Yadav's over",
+  "what": "over 17: 24 runs off Kuldeep Yadav (1 four, 3 sixes; Shai Hope top scorer)",
+  "situation": "West Indies 199/4, needing 51 off 24 balls",
+  "teams": [
+   "India",
+   "West Indies"
+  ],
+  "comp": "Men's T20I",
+  "date": "2026-10-09",
+  "result": "West Indies won by 6 wickets",
+  "series": "West Indies tour of India",
+  "battingTeam": "West Indies",
+  "bowler": "Kuldeep Yadav",
+  "batter": "Shai Hope",
+  "before": 33,
+  "after": 76,
+  "later": 100,
+  "laterLabel": "9 legal balls later",
+  "swing": 43.9,
+  "phase": "death",
+  "kicker": "Turning Points · Men's T20I · India v West Indies",
+  "headline": "24 off Kuldeep Yadav's over: West Indies went from 33% to 76%",
+  "big": "+43.9",
+  "bigLabel": "points of win chance",
+  "line": "West Indies 199/4, needing 51 off 24 balls. 9 legal balls later: 100%. West Indies won by 6 wickets.",
+  "sample": "Win chance = look-up of how often sides in the same spot won before. 3,912 matches since 2023 scored."
+ },
+ "stories": [
+  {
+   "key": "swingers",
+   "to": "/analysis/swingers",
+   "kicker": "Match Swingers",
+   "title": "Washington Sundar: more wins than wickets suggest",
+   "question": "Which bowlers in Men's T20Is (full members) swing more matches than their wickets show, once you compare them with players doing the same job?",
+   "bars": [
+    {
+     "label": "Varun Chakravarthy",
+     "note": "India · 6th for wickets",
+     "v": 2.55,
+     "text": "+2.55",
+     "key": false
+    },
+    {
+     "label": "Jasprit Bumrah",
+     "note": "India · 18th for wickets",
+     "v": 2.48,
+     "text": "+2.48",
+     "key": false
+    },
+    {
+     "label": "Wanindu Hasaranga",
+     "note": "Sri Lanka · 3rd for wickets",
+     "v": 2.13,
+     "text": "+2.13",
+     "key": false
+    },
+    {
+     "label": "Axar Patel",
+     "note": "India · 5th for wickets",
+     "v": 1.98,
+     "text": "+1.98",
+     "key": false
+    },
+    {
+     "label": "Adil Rashid",
+     "note": "England · 2nd for wickets",
+     "v": 1.97,
+     "text": "+1.97",
+     "key": false
+    },
+    {
+     "label": "Gudakesh Motie",
+     "note": "West Indies · 26th for wickets",
+     "v": 1.81,
+     "text": "+1.81",
+     "key": false
+    },
+    {
+     "label": "Washington Sundar",
+     "note": "India · 55th for wickets",
+     "v": 1.0,
+     "text": "+1.00",
+     "key": true
+    }
+   ],
+   "barsTitle": "Wins added, role-adjusted · Men's T20Is (full members) · 2023-26 · bowlers",
+   "moment": "Washington Sundar (India, mostly middle): +1.00 wins over 21 matches (± 0.79), 11th of 90 for wins added but 55th for wickets (25).",
+   "onAir": "When the scorecard undersells a player: \"Washington Sundar is 55th for wickets among bowlers in Men's T20Is (full members) since 2023, but 11th for wins added.\" Swing is an estimate: say \"about 1.0 wins\", and only for players marked clearly positive.",
+   "lead": {
+    "name": "Washington Sundar",
+    "team": "India",
+    "adj": "+1.00",
+    "line": "India · 11th of 90 for wins added, 55th for wickets",
+    "rank": 11,
+    "statRank": 55,
+    "n": 90
+   }
+  },
+  {
+   "key": "captains",
+   "to": "/analysis/captains-call",
+   "kicker": "Captain's Call",
+   "title": "Before every over: the captain's pick v the data's",
+   "question": "Before each over, which bowler did the numbers favour, and how often did the captain pick someone else when it mattered?",
+   "cats": [
+    "Agreed with the data",
+    "Close call",
+    "Data favoured another bowler"
+   ],
+   "keyCat": "Data favoured another bowler",
+   "series": [
+    {
+     "name": "IPL (10,872 overs)",
+     "values": {
+      "Agreed with the data": 38.6,
+      "Close call": 57.6,
+      "Data favoured another bowler": 3.8
+     }
+    },
+    {
+     "name": "Men's T20I (11,596 overs)",
+     "values": {
+      "Agreed with the data": 34.8,
+      "Close call": 61.9,
+      "Data favoured another bowler": 3.3
+     }
+    }
+   ],
+   "moment": "IPL 2026, Mumbai Indians v Sunrisers Hyderabad, over 16: Sunrisers Hyderabad 193/3, needing 51 off 30. Mumbai Indians bowled AM Ghazanfar (expected −16.2 pts); the data's call was Jasprit Bumrah (−2.2), a gap of 14.0 ± 5.0. The over went for 19 and moved Mumbai Indians' chance −21.1 pts.",
+   "onAir": "Before the over, not after it: \"The numbers would bowl Jasprit Bumrah here.\" Every figure is an expected value; a close call is said as one."
+  },
+  {
+   "key": "turning",
+   "to": "/analysis/turning-points",
+   "kicker": "Turning Points",
+   "title": "The moment each match turned",
+   "question": "With time left in the match, which single over or wicket moved the win chance most, and did the swing hold?",
+   "match": {
+    "id": 1490691,
+    "title": "Rabeya Khan's maiden",
+    "what": "over 15: Rabeya Khan gave 0 runs and took 1 wicket",
+    "situation": "Pakistan 76/4, needing 48 off 36 balls",
+    "teams": [
+     "Bangladesh",
+     "Pakistan"
+    ],
+    "comp": "Women's T20I",
+    "date": "2026-06-20",
+    "result": "Bangladesh won by 23 runs",
+    "series": "ICC Women's T20 World Cup",
+    "battingTeam": "Pakistan",
+    "bowler": "Rabeya Khan",
+    "batter": "Iram Javed",
+    "before": 67,
+    "after": 19,
+    "later": 0,
+    "laterLabel": "12 legal balls later",
+    "swing": -47.8,
+    "phase": "middle"
+   },
+   "moment": "Rabeya Khan's maiden (Women's T20I, Bangladesh v Pakistan): over 15: Rabeya Khan gave 0 runs and took 1 wicket. Pakistan's chance went from 67% to 19% (−48 pts); 12 legal balls later: 0%.",
+   "onAir": "Call it as it happens: \"Pakistan were 67% before that over and 19% after it.\" Across 3,912 matches since 2023, 3,246 had a turning point (a swing of 10+ pts that held); 666 were decided early.",
+   "stats": [
+    {
+     "value": "3,912",
+     "label": "matches scored",
+     "sample": "since 2023"
+    },
+    {
+     "value": "3,246",
+     "label": "had a turning point",
+     "sample": "swing of 10+ pts that held"
+    },
+    {
+     "value": "666",
+     "label": "decided early",
+     "sample": "no moment inside 10-90%"
+    }
+   ]
+  }
+ ],
+ "arcs": {
+  "turning": {
+   "key": "turning",
+   "to": "/analysis/turning-points",
+   "kicker": "Turning Points",
+   "title": "The moment each match turned",
+   "question": "With time left in the match, which single over or wicket moved the win chance most, and did the swing hold?",
+   "match": {
+    "id": 1490691,
+    "title": "Rabeya Khan's maiden",
+    "what": "over 15: Rabeya Khan gave 0 runs and took 1 wicket",
+    "situation": "Pakistan 76/4, needing 48 off 36 balls",
+    "teams": [
+     "Bangladesh",
+     "Pakistan"
+    ],
+    "comp": "Women's T20I",
+    "date": "2026-06-20",
+    "result": "Bangladesh won by 23 runs",
+    "series": "ICC Women's T20 World Cup",
+    "battingTeam": "Pakistan",
+    "bowler": "Rabeya Khan",
+    "batter": "Iram Javed",
+    "before": 67,
+    "after": 19,
+    "later": 0,
+    "laterLabel": "12 legal balls later",
+    "swing": -47.8,
+    "phase": "middle"
+   },
+   "moment": "Rabeya Khan's maiden (Women's T20I, Bangladesh v Pakistan): over 15: Rabeya Khan gave 0 runs and took 1 wicket. Pakistan's chance went from 67% to 19% (−48 pts); 12 legal balls later: 0%.",
+   "onAir": "Call it as it happens: \"Pakistan were 67% before that over and 19% after it.\" Across 3,912 matches since 2023, 3,246 had a turning point (a swing of 10+ pts that held); 666 were decided early.",
+   "stats": [
+    {
+     "value": "3,912",
+     "label": "matches scored",
+     "sample": "since 2023"
+    },
+    {
+     "value": "3,246",
+     "label": "had a turning point",
+     "sample": "swing of 10+ pts that held"
+    },
+    {
+     "value": "666",
+     "label": "decided early",
+     "sample": "no moment inside 10-90%"
+    }
+   ]
+  },
+  "swingers": {
+   "key": "swingers",
+   "to": "/analysis/swingers",
+   "kicker": "Match Swingers",
+   "title": "Washington Sundar: more wins than wickets suggest",
+   "question": "Which bowlers in Men's T20Is (full members) swing more matches than their wickets show, once you compare them with players doing the same job?",
+   "bars": [
+    {
+     "label": "Varun Chakravarthy",
+     "note": "India · 6th for wickets",
+     "v": 2.55,
+     "text": "+2.55",
+     "key": false
+    },
+    {
+     "label": "Jasprit Bumrah",
+     "note": "India · 18th for wickets",
+     "v": 2.48,
+     "text": "+2.48",
+     "key": false
+    },
+    {
+     "label": "Wanindu Hasaranga",
+     "note": "Sri Lanka · 3rd for wickets",
+     "v": 2.13,
+     "text": "+2.13",
+     "key": false
+    },
+    {
+     "label": "Axar Patel",
+     "note": "India · 5th for wickets",
+     "v": 1.98,
+     "text": "+1.98",
+     "key": false
+    },
+    {
+     "label": "Adil Rashid",
+     "note": "England · 2nd for wickets",
+     "v": 1.97,
+     "text": "+1.97",
+     "key": false
+    },
+    {
+     "label": "Gudakesh Motie",
+     "note": "West Indies · 26th for wickets",
+     "v": 1.81,
+     "text": "+1.81",
+     "key": false
+    },
+    {
+     "label": "Washington Sundar",
+     "note": "India · 55th for wickets",
+     "v": 1.0,
+     "text": "+1.00",
+     "key": true
+    }
+   ],
+   "barsTitle": "Wins added, role-adjusted · Men's T20Is (full members) · 2023-26 · bowlers",
+   "moment": "Washington Sundar (India, mostly middle): +1.00 wins over 21 matches (± 0.79), 11th of 90 for wins added but 55th for wickets (25).",
+   "onAir": "When the scorecard undersells a player: \"Washington Sundar is 55th for wickets among bowlers in Men's T20Is (full members) since 2023, but 11th for wins added.\" Swing is an estimate: say \"about 1.0 wins\", and only for players marked clearly positive.",
+   "lead": {
+    "name": "Washington Sundar",
+    "team": "India",
+    "adj": "+1.00",
+    "line": "India · 11th of 90 for wins added, 55th for wickets",
+    "rank": 11,
+    "statRank": 55,
+    "n": 90
+   }
+  },
+  "captains": {
+   "key": "captains",
+   "to": "/analysis/captains-call",
+   "kicker": "Captain's Call",
+   "title": "Before every over: the captain's pick v the data's",
+   "question": "Before each over, which bowler did the numbers favour, and how often did the captain pick someone else when it mattered?",
+   "cats": [
+    "Agreed with the data",
+    "Close call",
+    "Data favoured another bowler"
+   ],
+   "keyCat": "Data favoured another bowler",
+   "series": [
+    {
+     "name": "IPL (10,872 overs)",
+     "values": {
+      "Agreed with the data": 38.6,
+      "Close call": 57.6,
+      "Data favoured another bowler": 3.8
+     }
+    },
+    {
+     "name": "Men's T20I (11,596 overs)",
+     "values": {
+      "Agreed with the data": 34.8,
+      "Close call": 61.9,
+      "Data favoured another bowler": 3.3
+     }
+    }
+   ],
+   "moment": "IPL 2026, Mumbai Indians v Sunrisers Hyderabad, over 16: Sunrisers Hyderabad 193/3, needing 51 off 30. Mumbai Indians bowled AM Ghazanfar (expected −16.2 pts); the data's call was Jasprit Bumrah (−2.2), a gap of 14.0 ± 5.0. The over went for 19 and moved Mumbai Indians' chance −21.1 pts.",
+   "onAir": "Before the over, not after it: \"The numbers would bowl Jasprit Bumrah here.\" Every figure is an expected value; a close call is said as one."
+  },
+  "storylines": {
+   "question": "Which numbers can carry a line on air all season, not just for one ball?",
+   "bars": [
+    {
+     "label": "Delhi Capitals: 4 finals, no title",
+     "note": "#1 · WPL 2027 (Jan-Feb)",
+     "v": 8,
+     "text": "8",
+     "key": true
+    },
+    {
+     "label": "WPL v IPL: the gap is 2.24 an over in the powerplay, 0.58 at the death",
+     "note": "#2 · WPL 2027 (Jan)",
+     "v": 8,
+     "text": "8",
+     "key": false
+    },
+    {
+     "label": "Tilak Varma is 60 away from 2,000 T20I runs",
+     "note": "#3 · India v Sri Lanka 1st T20I, 22 Dec",
+     "v": 7,
+     "text": "7",
+     "key": false
+    },
+    {
+     "label": "The Power Surge: 7.8 to 11.2 runs an over, and wickets more than double",
+     "note": "#4 · BBL|16 (Dec-Jan)",
+     "v": 7,
+     "text": "7",
+     "key": false
+    },
+    {
+     "label": "Washington Sundar: 55th for wickets, 11th for winning matches",
+     "note": "#5 · India T20Is v Sri Lanka (Dec)",
+     "v": 7,
+     "text": "7",
+     "key": false
+    },
+    {
+     "label": "Siraj v Kusal Mendis: 4 dismissals, 23 runs",
+     "note": "#6 · India v Sri Lanka ODIs (Dec)",
+     "v": 6,
+     "text": "6",
+     "key": false
+    }
+   ],
+   "barsTitle": "Story score = surprise + relevance + strength of evidence (each 1-3)",
+   "max": 9,
+   "moment": {
+    "headline": "Delhi Capitals: 4 finals, no title",
+    "onair": "Delhi Capitals have reached 4 WPL finals in 4 seasons, and lost every one of them: 2 to Mumbai Indians, 2 to Royal Challengers Bengaluru. Nobody's been closer without winning.",
+    "sample": "every WPL final 2023-2026"
+   },
+   "onAir": "Each story below has a line written to be read out, the numbers behind it and a 16:9 graphic you can export."
+  }
+ }
+}

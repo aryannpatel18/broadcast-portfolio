@@ -169,6 +169,15 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
 - **Studio Sheet redesign (8 Dec 2026, Aryan approved a 6-pass plan).** Pass 1 done: no "checked automatically" / "verified by
   hand" labels anywhere (pack `badge` field removed from make_packs + export_prematch); `Dot` renders ONLY the amber "Check before
   air" flag (ok/no render nothing); no "How to read" legend. The 24-hour pitch appears on Contact and in About's call-to-action only.
+- **Passes 2-5 + story-first (8 Dec 2026):** "Studio Sheet" REPLACES the Match-day Edition look below. Type: Anton (`.big`,
+  headline numbers), Inter Tight (UI, headings, tables; `.num` = tabular), Source Serif 4 only for long prose (`.prose-serif`);
+  Playfair/Oswald/JetBrains removed. Tokens in index.css: light #F7F7F5 page / white cards, accent red #C8102E, data blue #2459D6;
+  dark #07090F / #10141F cards, gold #E8B04B, blue #4C8DFF; neutral partner `--acc-2` (validated with the dataviz script).
+  `.data-panel`/`.card` = card with hairline + 3px top bar; only the 16:9 stage is dark (`.monitor` frame). Components:
+  `components/stats.jsx` (StatTable for EVERY table, StatCard, CompareBars, GroupBars, LowerThird, WinLine + sideLine, StoryArc),
+  `components/arcs.jsx` (story blocks). Data: `scripts/export_stories.py` -> `stories.json` (in data.mjs after export_storylines):
+  Home hero = Turning Points lead; stories = Swingers lead, Captain's Call lead, Turning Points #1 of the top 10; analysis pages
+  (Swingers, Turning, Captains, Storylines) open with The question / What the data shows / The moment / Use it on air.
 - **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
   Graphics package, Storylines, WPL, About/Contact.
 

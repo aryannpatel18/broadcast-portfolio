@@ -49,7 +49,7 @@ function SeriesSet({ s }) {
         </Caveat>) : null}
       {s.legs.map((l) => (
         <div key={l.comp}>
-          {s.legs.length > 1 ? <h3 className="display text-2xl mt-14 border-t-[3px] border-ink pt-3">{l.label}</h3> : null}
+          {s.legs.length > 1 ? <h3 className="display text-2xl mt-14 border-t-2 border-ink pt-3">{l.label}</h3> : null}
           <Group title="Star matchups" note="Approved star players only; balls faced exclude wides, dismissals credited to the bowler. Ranked by balls; at most two cards a player.">
             {l.matchups.length ? l.matchups.map((g, i) => <Card key={g.id} g={g} through={sets.dataThrough} wide={i === 0} />)
               : <p className="text-steel md:col-span-2">No approved pair has met the minimum balls in this format.</p>}

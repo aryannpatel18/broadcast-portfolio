@@ -73,7 +73,7 @@ function MobileMenu({ onClose }) {
   }, []);
   return (
     <div ref={ref} role="dialog" aria-modal="true" aria-label="Site menu" className="fixed inset-0 z-[60] bg-studio text-ink overflow-y-auto px-4 pb-10">
-      <div className="flex items-center justify-between py-4 border-b-4 border-double border-rule">
+      <div className="flex items-center justify-between py-4 border-b border-rule">
         <span className="head text-2xl">Aryan Patel</span>
         <button onClick={onClose} className="display text-[13px] border border-current px-3 py-1.5">Close</button>
       </div>

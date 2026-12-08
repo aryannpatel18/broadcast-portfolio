@@ -1,15 +1,14 @@
 import { StrictMode, Suspense, lazy } from "react";
 import { createRoot } from "react-dom/client";
 import { BrowserRouter, Routes, Route, Navigate, useLocation, useParams } from "react-router-dom";
-// Fonts are self-hosted (same origin) so the PNG export can embed them. Design: docs/design-brief-v2.md.
-import "@fontsource/playfair-display/700.css";
-import "@fontsource/playfair-display/900.css";
+// Fonts are self-hosted (same origin) so the PNG export can embed them. Design: Studio Sheet (Anton, Inter Tight, Source Serif 4).
+import "@fontsource/inter-tight/400.css";
+import "@fontsource/inter-tight/500.css";
+import "@fontsource/inter-tight/600.css";
+import "@fontsource/inter-tight/700.css";
+import "@fontsource/inter-tight/800.css";
 import "@fontsource/source-serif-4/400.css";
 import "@fontsource/source-serif-4/600.css";
-import "@fontsource/oswald/500.css";
-import "@fontsource/oswald/700.css";
-import "@fontsource/jetbrains-mono/500.css";
-import "@fontsource/jetbrains-mono/700.css";
 import "@fontsource/anton/400.css";
 import "./index.css";
 import Layout from "./components/Layout.jsx";

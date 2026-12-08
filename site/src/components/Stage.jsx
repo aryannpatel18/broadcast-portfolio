@@ -55,18 +55,20 @@ export default function Stage({ id, dataThrough, footer, children, filename, bar
 
   return (
     <div>
+      <div className={bare ? "" : "monitor"}>
       <div ref={outer} className="relative overflow-hidden"
         style={bare ? { width: STAGE_W, height: STAGE_H } : { width: "100%", aspectRatio: "16 / 9" }}>
         <div ref={inner} data-stage={id} className="onair absolute top-0 left-0 overflow-hidden"
           style={{ width: STAGE_W, height: STAGE_H, transform: `scale(${scale})`, transformOrigin: "top left",
-            background: "linear-gradient(120deg,#05070d 0%,#111a33 60%,#05070d 100%)", color: "#F5F3EE", fontFamily: "Oswald, 'Arial Narrow', sans-serif" }}>
+            background: "linear-gradient(120deg,#05070d 0%,#111a33 60%,#05070d 100%)", color: "#F5F3EE", fontFamily: "'Inter Tight', Arial, sans-serif" }}>
           {children}
           <Footer dataThrough={dataThrough} footer={footer} />
         </div>
       </div>
+      </div>
       {!bare && <div className="flex items-center gap-3 mt-2 no-print">
         <button onClick={exportPng} disabled={busy}
-          className="display text-sm border border-rule px-3 py-1.5 hover:text-live disabled:opacity-50">
+          className="btn btn-line !py-1.5 !px-3 !text-[12px] disabled:opacity-50">
           {busy ? "Exporting…" : "Export PNG (1920×1080)"}
         </button>
         {err && <span className="text-sm text-steel">{err}</span>}

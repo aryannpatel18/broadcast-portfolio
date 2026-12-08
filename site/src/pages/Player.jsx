@@ -7,6 +7,7 @@ import { useCrumb } from "../components/Crumbs.jsx";
 import { Btn, SectionHead, Table } from "../components/hub.jsx";
 import { fmtDate } from "../lib/format.js";
 import { Caveat, Dot, Note } from "../components/Dot.jsx";
+import { StatCard } from "../components/stats.jsx";
 
 const COMP = { ipl: "IPL", wpl: "WPL", t20i_m_full: "Men's full-member T20Is", t20i_w_full: "Women's full-member T20Is", t20i_m: "Men's T20Is (all teams)", t20i_w: "Women's T20Is (all teams)" };
 const d1 = (v) => (v == null ? "–" : v.toFixed(1));
@@ -41,6 +42,19 @@ export default function Player() {
         Played {fmtDate(p.first)} to {fmtDate(p.last)} in the data{p.name !== p.scorecard ? `; scorecard name ${p.scorecard}` : ""}.{p.formal ? <Note label="Formal name">Formal name: {p.formal}.</Note> : null}
         {!p.fullNameSourced ? <Note label="About the name">Full name not yet sourced: scorecard name shown.</Note> : null}
       </p>
+
+      {(() => {   // Headline numbers: the competition with most runs and the one with most wickets, each "in the data since".
+        const b = [...bat].sort((x, y) => y.bat.runs - x.bat.runs)[0];
+        const w = [...bowl].filter((c) => c.bowl.wkts > 0).sort((x, y) => y.bowl.wkts - x.bowl.wkts)[0];
+        if (!b && !w) return null;
+        return (
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 mt-6">
+            {b ? <><StatCard accent value={b.bat.runs.toLocaleString("en-IN")} label={`runs · ${b.label}`} sample={`in the data since ${b.since} · ${b.bat.inns} inns`} />
+              <StatCard value={d1(b.bat.sr)} label={`strike rate · ${b.label}`} sample={`${b.bat.balls.toLocaleString("en-IN")} balls`} /></> : null}
+            {w ? <><StatCard accent={!b} value={w.bowl.wkts} label={`wickets · ${w.label}`} sample={`in the data since ${w.since} · ${w.bowl.inns} inns`} />
+              <StatCard value={w.bowl.econ == null ? "–" : w.bowl.econ.toFixed(2)} label={`economy · ${w.label}`} sample={`${w.bowl.balls.toLocaleString("en-IN")} balls`} /></> : null}
+          </div>);
+      })()}
 
       {gaps.map(([c, t]) => <DataGap key={c + t} teams={[t]} comp={c} className="mt-4" />)}
 

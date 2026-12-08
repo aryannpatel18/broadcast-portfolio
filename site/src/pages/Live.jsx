@@ -60,7 +60,7 @@ function Worm({ upto }) {
         <circle cx={x(cur.over)} cy={y(cur.runs)} r="5" fill={cur.innings === 2 ? "var(--live)" : "var(--ink)"} />
       </svg>
       <figcaption className="flex flex-wrap gap-x-5 gap-y-1 text-sm text-steel">
-        <span><span className="inline-block w-5 border-t-[3px] border-ink align-middle mr-1.5" />{t1}</span>
+        <span><span className="inline-block w-5 border-t-2 border-ink align-middle mr-1.5" />{t1}</span>
         {cur.innings === 2 && <span><span className="inline-block w-5 border-t-[3px] border-live align-middle mr-1.5" />{t2}</span>}
         <span><span className="inline-block w-5 border-t-2 border-dashed border-steel align-middle mr-1.5" />Par ({cur.innings === 1 ? "1st" : "2nd"} innings, full members)</span>
         <span><span className="inline-block w-5 border-t-2 border-dotted border-steel align-middle mr-1.5" />Par at this ground</span>
@@ -156,7 +156,7 @@ export default function Live() {
         </div>
         <div>
           <h2 className="display text-2xl border-b border-rule pb-1">Par</h2>
-          <p className="mt-3"><span className="num text-4xl">{o.par.full_members.avg}</span>
+          <p className="mt-3"><span className="big text-4xl">{o.par.full_members.avg}</span>
             <span className="text-steel ml-2">par after {o.over} ({o.par.full_members.n} full-member T20Is since {o.par.full_members.since})</span></p>
           {o.par.venue.avg != null && (
             <p className="mt-1 text-steel">At this ground: <span className="num text-ink">{o.par.venue.avg}</span> ({o.par.venue.n} matches)</p>

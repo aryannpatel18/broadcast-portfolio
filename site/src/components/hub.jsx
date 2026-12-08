@@ -7,6 +7,7 @@ import Stage from "./Stage.jsx";
 import { fixtureState, fmtDate } from "../lib/format.js";
 import { Dot, FactText, Note } from "./Dot.jsx";
 import { SeriesCards } from "./Series.jsx";
+import { StatTable } from "./stats.jsx";
 
 export const SECTIONS = [["overview", "Overview"], ["teams", "Teams"], ["players", "Players"], ["venues", "Venues"], ["fixtures", "Fixtures"], ["stats", "Stats"], ["method", "Method"]];
 export const sgn = (v, d = 2) => (v == null ? "–" : `${v > 0 ? "+" : v < 0 ? "−" : ""}${Math.abs(v).toFixed(d)}`);
@@ -37,19 +38,18 @@ export function More({ label, children, open = false }) {
   );
 }
 
-export function Table({ head, rows, right = [], min = 560 }) {
-  return (
-    <div className="overflow-x-auto -mx-4 px-4 mt-2">
-      <table className="w-full text-[14px]" style={{ minWidth: min }}>
-        <thead><tr className="text-left text-steel">
-          {head.map((h, i) => <th key={h + i} className={`display text-[11px] py-1 pr-3 ${right.includes(i) ? "text-right" : ""}`}>{h}</th>)}
-        </tr></thead>
-        <tbody>{rows.map((r, j) => (
-          <tr key={j} className="border-t border-rule">{r.map((c, i) => <td key={i} className={`py-1.5 pr-3 ${right.includes(i) ? "num text-right" : ""}`}>{c}</td>)}</tr>))}
-        </tbody>
-      </table>
-    </div>
-  );
+// Every hub/match/player table goes through the shared StatTable (components/stats.jsx).
+// group = index of a column whose repeated values become subhead rows (the column is dropped); keyCol = accent column.
+export function Table({ head, rows, right = [], min = 560, group = null, keyCol = null, stack = false, caption }) {
+  const keep = head.map((_, i) => i).filter((i) => i !== group);
+  const cols = keep.map((i) => ({ h: head[i], num: right.includes(i) }));
+  const out = [];
+  let last;
+  rows.forEach((r, j) => {
+    if (group != null && r[group] !== last) { out.push({ group: r[group] }); last = r[group]; }
+    out.push({ id: j, cells: keep.map((i) => r[i]), key: keyCol != null ? [keep.indexOf(keyCol)] : undefined });
+  });
+  return <StatTable className="mt-2" cols={cols} rows={out} min={group != null ? Math.max(0, min - 160) : min} stack={stack} caption={caption} />;
 }
 
 export function useCountdown(date) {
@@ -71,7 +71,7 @@ export function Hero({ kicker, title, sub, match1, colours, story, links }) {
         <div className="border-l-[3px] border-live pl-4 mt-8 max-w-[65ch]">
           <div className="display text-xs text-live">{story.kicker}</div>
           <div className="mt-2 flex items-baseline gap-3 flex-wrap">
-            <span className="num text-[2.6rem] leading-none text-live">{story.big}</span>
+            <span className="big text-[2.6rem] leading-none text-live">{story.big}</span>
             <span className="text-[16px]"><FactText text={story.line} />{story.sample ? <Note label="Sample">{story.sample}</Note> : null}</span>
           </div>
         </div>
@@ -81,7 +81,7 @@ export function Hero({ kicker, title, sub, match1, colours, story, links }) {
           <div className="display text-xs" style={{ color: "var(--acc)" }}>Countdown · {match1.matchNo} · {fmtDate(match1.date)}</div>
           <div className="flex gap-6 mt-3">
             {cd?.started ? <span className="head text-3xl">Under way</span> : [["days", cd?.days], ["hours", cd?.hours]].map(([l, v]) => (
-              <div key={l}><div className="num text-[3.4rem] leading-none">{v == null ? "–" : v}</div><div className="display text-[11px] opacity-75 mt-1">{l}</div></div>))}
+              <div key={l}><div className="big text-[3.4rem] leading-none">{v == null ? "–" : v}</div><div className="display text-[11px] opacity-75 mt-1">{l}</div></div>))}
           </div>
           <div className="mt-4 flex flex-col gap-1.5 text-[15px]">
             <TeamChip team={match1.team1} c={colours[match1.team1]} /><TeamChip team={match1.team2} c={colours[match1.team2]} />
@@ -209,7 +209,7 @@ export function TypeNote() {
 
 export function VenueCard({ v, tag, extra }) {
   return (
-    <div className="border-t-[3px] border-ink pt-3 flex flex-col">
+    <div className="border-t-2 border-ink pt-3 flex flex-col">
       <div className="display text-[12px] text-live">{v.label}</div>
       <div className="head text-[20px] leading-tight mt-1">{v.venue}</div>
       <dl className="grid grid-cols-2 gap-x-4 gap-y-2 mt-3 text-[13px]">
@@ -240,7 +240,7 @@ export function StatStrip({ items }) {
   return (
     <div className="grid grid-cols-12 gap-3 mt-4">
       {items.map(([k, v]) => (
-        <div key={k} className="col-span-12 sm:col-span-6 lg:col-span-4 border-t-[3px] border-ink pt-3">
+        <div key={k} className="col-span-12 sm:col-span-6 lg:col-span-4 border-t-2 border-ink pt-3">
           <div className="display text-xs text-live">{k}</div>
           <div className="mt-1 text-[15px]">{v}</div>
         </div>))}

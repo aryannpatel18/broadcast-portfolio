@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { useCrumb } from "../components/Crumbs.jsx";
 import { SectionHead, Table } from "../components/hub.jsx";
+import { LowerThird, StatTable } from "../components/stats.jsx";
 import { fmtDate, fmtRange } from "../lib/format.js";
 import { Caveat, Dot, Note } from "../components/Dot.jsx";
 
@@ -125,18 +126,17 @@ export default function Match() {
       <SectionHead id="scorecard" kicker="Scorecard summary" title="Top batters and bowlers, each innings" />
       <div className="grid grid-cols-12 gap-x-3 md:gap-x-8 gap-y-10 mt-6">
         {m.innings.map((inn, i) => (
-          <div key={i} className="col-span-12 md:col-span-6 border-t-[3px] border-ink pt-3">
-            <div className="flex justify-between items-baseline">
-              <span className="display text-[13px] text-live">{inn.team}{m.innings.length > 2 ? ` · innings ${i + 1}` : ""}</span>
-              <span className="num text-[22px]">{inn.runs}/{inn.wkts} <span className="text-[13px] opacity-75">({inn.overs} ov)</span></span>
+          <div key={i} className="col-span-12 md:col-span-6 card card-data p-4">
+            <div className="flex justify-between items-baseline gap-3">
+              <span className="label !text-[color:var(--panel-ink)]">{inn.team}{m.innings.length > 2 ? ` · innings ${i + 1}` : ""}</span>
+              <span><span className="big text-[34px]">{inn.runs}/{inn.wkts}</span> <span className="num text-[13px] text-steel">({inn.overs} ov)</span></span>
             </div>
-            <table className="w-full text-[14px] mt-3"><tbody>
-              {inn.bat.map((b) => <tr key={b.name} className="border-t border-rule"><td className="py-1">{b.name}</td><td className="text-[12px] opacity-70">{b.out}</td>
-                <td className="num text-right">{b.runs} ({b.balls})</td><td className="num text-right text-[12px] opacity-70">{b["4s"]}x4 {b["6s"]}x6</td></tr>)}
-            </tbody></table>
-            <table className="w-full text-[14px] mt-2"><tbody>
-              {inn.bowl.map((b) => <tr key={b.name} className="border-t border-rule"><td className="py-1">{b.name}</td><td className="num text-right">{b.wkts}/{b.runs}</td><td className="num text-right text-[12px] opacity-70">{b.overs} ov</td></tr>)}
-            </tbody></table>
+            <StatTable className="mt-3" dense caption={`${inn.team} leading batters`}
+              cols={[{ h: "Batter" }, { h: "" }, { h: "R", num: true }, { h: "B", num: true }, { h: "4s", num: true }, { h: "6s", num: true }]}
+              rows={inn.bat.map((b, j) => ({ id: b.name, key: j === 0 ? [2] : undefined, cells: [b.name, <span className="text-[12px] text-steel">{b.out}</span>, b.runs, b.balls, b["4s"], b["6s"]] }))} />
+            <StatTable className="mt-3" dense caption={`${inn.team} innings: leading bowlers`}
+              cols={[{ h: "Bowler" }, { h: "O", num: true }, { h: "R", num: true }, { h: "W", num: true }]}
+              rows={inn.bowl.map((b, j) => ({ id: b.name, key: j === 0 ? [3] : undefined, cells: [b.name, b.overs, b.runs, b.wkts] }))} />
             <div className="text-[12px] text-steel mt-2">Extras {inn.extras}.<Note label="How these are counted">Balls faced exclude wides; bowler runs exclude byes and leg-byes.</Note></div>
           </div>))}
       </div>
@@ -146,6 +146,8 @@ export default function Match() {
       {m.win ? (
         <>
           <SectionHead id="win" kicker="Win chance" title="Win chance" />
+          {m.win.turning?.kind ? <LowerThird className="mt-4 max-w-[820px]" kicker={`Turning point · ${m.win.turning.situation}`} name={m.win.turning.title}
+            line={`${m.win.turning.battingTeam} ${m.win.turning.before}% → ${m.win.turning.after}%`} value={`${m.win.turning.swing > 0 ? "+" : "−"}${Math.abs(m.win.turning.swing).toFixed(0)}`} valueLabel="pts" /> : null}
           {m.win.turning ? <TurningNote x={m.win.turning} heading="Turning point" /> : null}
           <div className="mt-4 max-w-[820px]"><WinLine win={m.win} teams={m.teams} first={first} fmt={m.format} /></div>
           <h3 className="display text-sm text-steel mt-6">Top 3 match swingers (wins added)</h3>
@@ -157,7 +159,7 @@ export default function Match() {
       {m.phases ? (
         <>
           <SectionHead id="phases" kicker="Phases" title="Runs and wickets by phase" />
-          <Table head={["Team", "Phase", "Runs", "Wkts", "Balls", "Runs/over"]} right={[2, 3, 4, 5]} min={520}
+          <Table head={["Team", "Phase", "Runs", "Wkts", "Balls", "Runs/over"]} right={[2, 3, 4, 5]} min={520} group={0}
             rows={m.phases.flatMap((p) => p.rows.map((r) => [p.team, PH[r.phase], r.runs, r.wkts, r.balls, r.rpo.toFixed(2)]))} />
           <Caveat className="mt-1">{m.format === "ODI" ? "ODI phases: overs 1-10, 11-40, 41-50." : m.format === "100" ? "The Hundred: sets 1-5, 6-15, 16-20 of five balls." : "T20 phases: overs 1-6, 7-15, 16-20."}</Caveat>
         </>

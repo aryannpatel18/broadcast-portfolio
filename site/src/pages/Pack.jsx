@@ -7,6 +7,8 @@ import { useCrumb } from "../components/Crumbs.jsx";
 import { fmtDate, fmtRange } from "../lib/format.js";
 import { Fact, InfoButton, InfoPanel, Note, useInfo } from "../components/Dot.jsx";
 import { noUrl } from "../lib/facts.js";
+import { LowerThird, StatCard, StatTable } from "../components/stats.jsx";
+import { headlineOf } from "../lib/facts.js";
 
 const loaders = import.meta.glob(["../data/packs/*.json", "!../data/packs/index.json"]);
 
@@ -22,25 +24,17 @@ function Section({ id, title, note, children }) {
   );
 }
 
-function Table({ cols, rows }) {
-  return (
-    <div className="overflow-x-auto -mx-4 px-4">
-      <table className="w-full text-[15px] border-collapse min-w-[480px]">
-        <thead>
-          <tr className="text-left text-steel">
-            {cols.map((c) => <th key={c.k} className={`display font-bold py-1 pr-3 ${c.num ? "text-right" : ""}`}>{c.label}</th>)}
-          </tr>
-        </thead>
-        <tbody>
-          {rows.map((r, i) => (
-            <tr key={i} className="border-t border-rule">
-              {cols.map((c) => <td key={c.k} className={`py-1.5 pr-3 ${c.num ? "num text-right" : ""}`}>{c.f ? c.f(r) : (r[c.k] ?? "–")}</td>)}
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
-  );
+// Pack tables use the shared StatTable; `stack` turns wide tables into cards on phones.
+// group = a column key whose repeated values become subhead rows (that column is dropped).
+function Table({ cols, rows, stack = false, min = 480, group = null }) {
+  const cs = cols.filter((c) => c.k !== group);
+  const out = [];
+  let last;
+  rows.forEach((r, i) => {
+    if (group && r[group] !== last) { out.push({ group: r[group] }); last = r[group]; }
+    out.push({ id: i, cells: cs.map((c) => (c.f ? c.f(r) : (r[c.k] ?? "–"))) });
+  });
+  return <StatTable cols={cs.map((c) => ({ h: c.label, num: c.num }))} stack={stack} min={group ? Math.max(0, min - 120) : min} rows={out} />;
 }
 
 function DidYouKnow({ facts }) {
@@ -50,10 +44,11 @@ function DidYouKnow({ facts }) {
       <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
         <span className="bg-live text-white display text-lg px-3 py-1.5">Did you know</span>
       </div>
-      <ol className="data-panel cut divide-y divide-white/10">
+      <LowerThird className="mt-3" kicker="Headline fact" name={headlineOf(facts[0].text)} line={facts[0].sample ? noUrl(facts[0].sample) : null} />
+      <ol className="data-panel mt-3 divide-y divide-hair">
         {facts.map((f, i) => (
           <li key={f.id} className="px-4 py-4 flex gap-4">
-            <span className="num text-3xl text-live leading-none w-6 shrink-0">{i + 1}</span>
+            <span className="big text-3xl text-live leading-none w-6 shrink-0">{i + 1}</span>
             <Fact f={f} className="max-w-[65ch] [&_.text-steel]:!text-[color:inherit] [&_.text-steel]:opacity-70" textClass="text-[17px] font-medium leading-snug" />
           </li>
         ))}
@@ -165,10 +160,11 @@ function PackBody({ p }) {
 
       <Section id="h2h" title="Head to head" note={`${fx.format}s in the data since ${p.h2h.since?.slice(0, 4) ?? "–"}`}>
         <GapLine comp={fx.competition} teams={[t1, t2]} kind="results" />
-        <p className="display text-2xl mt-2">
-          {t1} <span className="num">{p.h2h.wins[t1]}</span> <span className="text-steel">–</span> <span className="num">{p.h2h.wins[t2]}</span> {t2}
-          <span className="text-steel text-lg ml-3">{p.h2h.matches} matches{p.h2h.other ? `, ${p.h2h.other} other` : ""}</span>
-        </p>
+        <div className="grid grid-cols-3 gap-3 mt-3 max-w-[720px]">
+          <StatCard value={p.h2h.wins[t1]} label={`${t1} won`} accent={p.h2h.wins[t1] > p.h2h.wins[t2]} size="sm" />
+          <StatCard value={p.h2h.wins[t2]} label={`${t2} won`} accent={p.h2h.wins[t2] > p.h2h.wins[t1]} size="sm" />
+          <StatCard value={p.h2h.matches} label="matches" sample={p.h2h.other ? `${p.h2h.other} other results` : null} size="sm" />
+        </div>
         <Table cols={[{ k: "date", label: "Date", f: (r) => fmtDate(r.date) }, { k: "venue", label: "Venue" }, { k: "result", label: "Result", f: (r) => (r.date >= "2025-01-01" && r.match_id ? <Link className="underline" to={`/matches/${r.match_id}`}>{r.result}</Link> : r.result) }]} rows={p.h2h.last5} />
         {p.h2h.last_turning && (p.h2h.last_turning.none
           ? <p className="mt-6 text-sm text-steel">Last meeting's turning point: {p.h2h.last_turning.none}</p>
@@ -215,7 +211,7 @@ function PackBody({ p }) {
       })()}>
         <Table cols={[{ k: "team", label: "Team" }, { k: "ty", label: "v" }, { k: "runs", label: "Runs", num: true }, { k: "balls", label: "Balls", num: true },
           { k: "outs", label: "Outs", num: true }, { k: "sr", label: "SR", num: true }, { k: "avg", label: "Avg", num: true }]}
-          rows={[t1, t2].flatMap((t) => ["pace", "spin", "unknown"].filter((k) => p.paceSpin[t][k]).map((k) => ({ team: t, ty: k, ...p.paceSpin[t][k] })))} />
+          group="team" rows={[t1, t2].flatMap((t) => ["pace", "spin", "unknown"].filter((k) => p.paceSpin[t][k]).map((k) => ({ team: t, ty: k, ...p.paceSpin[t][k] })))} />
       </Section>
 
       <Section id="matchups" title="Key matchups" note="Opposing squads, all matches in this format in the data. Balls faced exclude wides; outs credited to the bowler.">
@@ -246,11 +242,17 @@ function PackBody({ p }) {
         <Section key={t} title={`${t} squad sheet`} note="Official career figures where we have them; 'in data' figures are Cricsheet only and start at the year shown.">
           <Table cols={[
             { k: "player", label: "Player" },
-            { k: "off", label: "Official M / runs / wkts", num: true, f: (r) => r.official ? `${r.official.matches} / ${r.official.runs ?? "–"} / ${r.official.wickets ?? "–"}` : "–" },
-            { k: "data", label: "In data: runs (SR) / wkts (econ)", num: true, f: (r) => `${r.runs}${r.sr ? ` (${r.sr})` : ""} / ${r.wkts}${r.econ ? ` (${r.econ})` : ""}` },
+            { k: "om", label: "Official M", num: true, f: (r) => r.official?.matches ?? "–" },
+            { k: "or", label: "Official runs", num: true, f: (r) => r.official?.runs ?? "–" },
+            { k: "ow", label: "Official wkts", num: true, f: (r) => r.official?.wickets ?? "–" },
+            { k: "runs", label: "Data runs", num: true },
+            { k: "sr", label: "SR", num: true, f: (r) => r.sr ?? "–" },
+            { k: "wkts", label: "Data wkts", num: true },
+            { k: "econ", label: "Econ", num: true, f: (r) => r.econ ?? "–" },
             { k: "since", label: "Data since", num: true, f: (r) => r.data_since ?? "–" },
-            { k: "l10", label: "Last 10 inns", num: true, f: (r) => r.last10.inns ? `${r.last10.runs} off ${r.last10.balls}` : "–" },
-          ]} rows={p.players[t]} />
+            { k: "l10r", label: "Last 10: runs", num: true, f: (r) => r.last10.inns ? r.last10.runs : "–" },
+            { k: "l10b", label: "Last 10: balls", num: true, f: (r) => r.last10.inns ? r.last10.balls : "–" },
+          ]} rows={p.players[t]} stack min={900} />
         </Section>
       ))}
       <ContactCta className="mt-12" />

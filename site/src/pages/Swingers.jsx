@@ -1,6 +1,8 @@
 // Match Swingers (/swingers): how much each batter and bowler moved the win chance. Data: swingers.json
 // (analysis/match_swingers -> scripts/export_swingers.py). Every name and number comes from that JSON.
 import { useMemo, useState } from "react";
+import { AnalysisArc } from "../components/arcs.jsx";
+import { StatTable } from "../components/stats.jsx";
 import data from "../data/swingers.json";
 import Stage from "../components/Stage.jsx";
 import { SwingerCard } from "../components/graphics.jsx";
@@ -54,32 +56,13 @@ function Table({ rows, role, title }) {
   const stat = role === "bat" ? "Runs" : "Wkts";
   return (
     <div>
-      <h3 className="display text-sm mb-2">{title}</h3>
-      <div className="overflow-x-auto -mx-4 px-4">
-        <table className="w-full text-[15px] border-collapse min-w-[640px]">
-          <thead>
-            <tr className="text-left text-steel">
-              {["#", "Player", "Role", "M", "Role-adjusted (wins)", "Raw", stat, "Verdict"].map((h, i) => (
-                <th key={h} className={`display text-[11px] py-1 pr-3 ${i === 3 || i === 4 || i === 5 || i === 6 ? "text-right" : ""}`}>{h}</th>
-              ))}
-            </tr>
-          </thead>
-          <tbody>
-            {rows.map((x) => (
-              <tr key={x.name + x.team} className="border-t border-rule">
-                <td className="num py-1.5 pr-3 text-steel">{x.rank}</td>
-                <td className="py-1.5 pr-3"><span className="font-semibold">{x.name}</span> <span className="text-steel text-sm">{x.team}</span></td>
-                <td className="py-1.5 pr-3 text-sm text-steel">{x.role}</td>
-                <td className="num py-1.5 pr-3 text-right">{x.matches}</td>
-                <td className="num py-1.5 pr-3 text-right whitespace-nowrap">{sgn(x.adj)} <span className="text-steel text-xs">± {x.adjMargin.toFixed(2)}</span></td>
-                <td className="num py-1.5 pr-3 text-right text-steel whitespace-nowrap">{sgn(x.raw)}</td>
-                <td className="num py-1.5 pr-3 text-right whitespace-nowrap">{x.stat ?? "–"}{x.statRank ? <span className="text-steel text-xs"> ({ord(x.statRank)})</span> : null}</td>
-                <td className="py-1.5"><Verdict v={x.verdict} /></td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <h3 className="label !text-[color:var(--ink)] mb-2">{title}</h3>
+      <StatTable min={680} caption={title}
+        cols={[{ h: "Player" }, { h: "#", num: true }, { h: "Role" }, { h: "M", num: true }, { h: "Role-adjusted (wins)", num: true }, { h: "±", num: true }, { h: "Raw", num: true }, { h: stat, num: true }, { h: `${stat} rank`, num: true }, { h: "Verdict" }]}
+        rows={rows.map((x) => ({ id: x.name + x.team, key: x.verdict === "clearly positive" ? [4] : undefined, cells: [
+          <span>{x.name} <span className="text-steel text-[12px] font-normal">{x.team}</span></span>, x.rank,
+          <span className="text-[13px] text-steel">{x.role}</span>, x.matches, sgn(x.adj), x.adjMargin.toFixed(2), sgn(x.raw),
+          x.stat ?? "–", x.statRank ? ord(x.statRank) : "–", <Verdict v={x.verdict} />] }))} />
     </div>
   );
 }
@@ -105,6 +88,8 @@ export default function Swingers() {
       <h1 className="head text-[2.6rem] md:text-[4rem] mt-2 anim-rise">Who moves the match</h1>
       <p className="mt-4 text-lg max-w-[65ch]">How many wins each batter or bowler swung, compared with players doing the same job.</p>
       <Caveat className="mt-2">Every ball changes each side's chance of winning; a player's swing adds up the change they caused. Seasons {data.since}–{data.dataThrough.slice(0, 4)}, data through {fmtDate(data.dataThrough)}.</Caveat>
+      <div className="mt-10"><AnalysisArc k="swingers" /></div>
+      <h2 id="detail" className="label !text-[color:var(--ink)] mt-14 border-t border-rule pt-4">The detail</h2>
 
       {/* Lead story */}
       <div className="grid grid-cols-12 gap-x-4 md:gap-x-6 gap-y-8 mt-10">
@@ -129,14 +114,14 @@ export default function Swingers() {
           <div className="data-panel cut p-5">
             <div className="display text-xs opacity-70">{L.name} · {L.team} · {L.matches} matches</div>
             <div className="grid grid-cols-2 gap-4 mt-4">
-              <div><div className="num text-5xl text-live leading-none">{sgn(L.adj)}</div><div className="display text-[10px] opacity-60 mt-1">role-adjusted wins</div><div className="text-[11px] opacity-50">± {L.adjMargin.toFixed(2)} (95%)</div></div>
-              <div><div className="num text-5xl leading-none">{sgn(L.perMatch, 3)}</div><div className="display text-[10px] opacity-60 mt-1">per match</div></div>
+              <div><div className="big text-5xl text-live leading-none">{sgn(L.adj)}</div><div className="display text-[10px] opacity-60 mt-1">role-adjusted wins</div><div className="text-[11px] opacity-50">± {L.adjMargin.toFixed(2)} (95%)</div></div>
+              <div><div className="big text-5xl leading-none">{sgn(L.perMatch, 3)}</div><div className="display text-[10px] opacity-60 mt-1">per match</div></div>
             </div>
             <div className="mt-5 grid gap-2">
               {[["Swing rank", L.rank], [`${L.statName[0].toUpperCase()}${L.statName.slice(1)} rank`, L.statRank]].map(([k, v]) => (
                 <div key={k} className="grid grid-cols-[110px_1fr_70px] items-center gap-3">
                   <span className="display text-[11px] opacity-70">{k}</span>
-                  <div className="h-3 bg-white/10"><div className="bar h-3 origin-left" style={{ width: `${100 * (1 - (v - 1) / L.n)}%`, background: "var(--acc)" }} /></div>
+                  <div className="h-3 bg-track"><div className="bar h-3 origin-left" style={{ width: `${100 * (1 - (v - 1) / L.n)}%`, background: "var(--acc)" }} /></div>
                   <span className="num text-sm text-right">{v} of {L.n}</span>
                 </div>
               ))}

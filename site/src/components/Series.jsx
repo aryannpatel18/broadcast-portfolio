@@ -39,7 +39,7 @@ export function SeriesCard({ s, colours, show = 3 }) {
   const [all, setAll] = useState(false);
   const list = all ? s.rows : s.rows.slice(0, show);
   return (
-    <section className="border-t-[3px] border-ink pt-3" aria-label={s.name}>
+    <section className="border-t-2 border-ink pt-3" aria-label={s.name}>
       <h3 className="display text-xl leading-tight">{s.name}</h3>
       <p className="text-[13px] text-steel mt-0.5"><span className="num">{fmtRange(s.from, s.to)}</span> · {s.rows.length} {s.rows.length === 1 ? "match" : "matches"}</p>
       <div className="mt-2">{list.map((r) => <FixtureRow key={r.slug} r={r} colours={colours} />)}</div>

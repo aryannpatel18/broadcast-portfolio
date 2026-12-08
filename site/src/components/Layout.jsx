@@ -46,13 +46,12 @@ export default function Layout() {
       {/* Declutter (docs/declutter-brief.md 1): slim bar everywhere; the masthead and ticker only on Home. */}
       <NavV2 />
       {home && (
-        <header className="mx-auto w-full max-w-[1200px] px-4 pt-4 md:pt-6">
-          <div className="rule2" />
-          <div className="text-center py-2 md:py-4">
-            <span className="head block text-[2.2rem] md:text-[4.25rem] leading-tight">Aryan Patel</span>
-            <span className="display block text-[10px] md:text-[13px] md:mt-1 text-steel">Broadcast stats &amp; graphics · former Baroda U-14 cricketer · data through <span className="num">{fmtDate(meta.dataThrough)}</span></span>
+        <header className="mx-auto w-full max-w-[1200px] px-4 pt-6 md:pt-8">
+          <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 pb-3">
+            <span className="font-extrabold tracking-[-0.03em] text-[1.6rem] md:text-[2rem] leading-none">Aryan Patel</span>
+            <span className="label">Broadcast stats &amp; graphics · former Baroda U-14 cricketer · data through <span className="num">{fmtDate(meta.dataThrough)}</span></span>
           </div>
-          <div className="rule2" />
+          <div className="border-t border-rule" />
           <Ticker />
         </header>)}
       <CrumbProvider>
@@ -61,7 +60,7 @@ export default function Layout() {
           <Outlet />
         </main>
       </CrumbProvider>
-      <footer className="mx-auto w-full max-w-[1200px] px-4 mt-16 pb-8">
+      <footer className="mx-auto w-full max-w-[1200px] px-4 mt-12 pb-8">
         <div className="rule2" />
         <div className="py-4 text-sm text-steel flex flex-wrap gap-x-6 gap-y-1">
           <span>Data: <a className="underline" href="https://cricsheet.org">Cricsheet</a> ball-by-ball, through <span className="num">{fmtDate(meta.dataThrough)}</span>.</span>

@@ -14,7 +14,7 @@ export default function Section({ group, path }) {
       <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-10 mt-10">
         {list.map((p) => (
           <li key={p.path}>
-            <Link to={p.path} className="group block border-t-[3px] border-ink pt-3 h-full">
+            <Link to={p.path} className="group block border-t-2 border-ink pt-3 h-full">
               <span className="display text-[18px] group-hover:text-live">{p.title}</span>
               <span className="block text-[15px] mt-1 text-steel">{p.blurb}</span>
             </Link>

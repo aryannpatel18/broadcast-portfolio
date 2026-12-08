@@ -14,9 +14,7 @@
   },
   "dependencies": {
     "@fontsource/anton": "^5.0.8",
-    "@fontsource/jetbrains-mono": "^5.0.18",
-    "@fontsource/oswald": "^5.0.17",
-    "@fontsource/playfair-display": "^5.0.25",
+    "@fontsource/inter-tight": "^5.3.1",
     "@fontsource/source-serif-4": "^5.0.19",
     "@tailwindcss/vite": "^4.1.11",
     "html-to-image": "^1.11.11",

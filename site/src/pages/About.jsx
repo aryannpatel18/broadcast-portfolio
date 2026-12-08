@@ -39,7 +39,7 @@ export default function About() {
         <aside className="col-span-12 md:col-span-5">
           <div className="data-panel cut p-5">
             <div className="display text-[12px]" style={{ color: "var(--acc)" }}>Open to</div>
-            <ul className="mt-3 space-y-1.5 text-[16px]">{OPEN_TO.map((o) => <li key={o} className="border-t border-white/15 pt-1.5">{o}</li>)}</ul>
+            <ul className="mt-3 space-y-1.5 text-[16px]">{OPEN_TO.map((o) => <li key={o} className="border-t border-hair pt-1.5">{o}</li>)}</ul>
             <p className="mt-4 text-[14px] opacity-80">Freelance, contract or full-time. Remote or on-site.</p>
           </div>
         </aside>

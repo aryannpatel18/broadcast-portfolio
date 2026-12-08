@@ -1,12 +1,14 @@
 // Captain's Call (/captains-call): before each over, the bowler the data favoured v the captain's choice.
 // Data: captains.json + captains/<id>.json (scripts/export_captains.py). Expected values only, said on every output.
 import { useEffect, useMemo, useState } from "react";
+import { AnalysisArc } from "../components/arcs.jsx";
 import data from "../data/captains.json";
 import meta from "../data/meta.json";
 import Stage from "../components/Stage.jsx";
 import { CaptainsCall } from "../components/graphics.jsx";
 import { fmtDate } from "../lib/format.js";
 import { Caveat } from "../components/Dot.jsx";
+import { StatTable } from "../components/stats.jsx";
 
 const loaders = import.meta.glob("../data/captains/*.json");
 const NOTE = "Expected values only: nothing here says what another bowler would actually have done.";
@@ -57,6 +59,8 @@ export default function Captains() {
       <h1 className="head text-[2.6rem] md:text-[4rem] mt-2 anim-rise">Who should bowl the next over?</h1>
       <p className="mt-4 text-lg max-w-[65ch]">Before every over, the bowler the data would pick, set against the captain's choice. <b>{NOTE}</b></p>
       <Caveat className="mt-2">{Object.values(data.comps).reduce((a, c) => a + c.overs, 0).toLocaleString("en-IN")} overs since {data.since}, IPL and men's T20Is between full members. Each available bowler's record in that phase, against those two batters, is turned into the expected change in win chance; the data's call is shown only when it is clearly ahead of the captain's choice.</Caveat>
+      <div className="mt-10"><AnalysisArc k="captains" /></div>
+      <h2 id="detail" className="label !text-[color:var(--ink)] mt-14 border-t border-rule pt-4">The detail</h2>
 
       {/* Lead: the biggest clear call of 2026 */}
       <section className="grid grid-cols-12 gap-x-4 md:gap-x-6 gap-y-6 mt-10">
@@ -152,17 +156,11 @@ export default function Captains() {
                     {pick === o.over && (
                       <div className="mt-3 ml-0 md:ml-[60px]">
                         <p className="text-[15px]">{o.verdict === "close call" ? "Close call: either choice is reasonable. " : ""}{o.reason}</p>
-                        <table className="mt-2 text-sm w-full max-w-[520px]">
-                          <thead><tr className="text-steel text-left"><th className="display text-[10px] py-1">Option</th><th className="display text-[10px] text-right">Expected (pts)</th></tr></thead>
-                          <tbody>
-                            {o.options.map((p) => (
-                              <tr key={p.name} className="border-t border-rule">
-                                <td className="py-1">{p.name}{p.chosen ? " (chosen)" : ""}{p.unusual ? <span className="text-live text-[12px] ml-2">unusual option worth considering</span> : p.outside ? <span className="text-steel text-[12px] ml-2">outside usual role</span> : null}</td>
-                                <td className="num text-right">{sgn(p.exp)}</td>
-                              </tr>
-                            ))}
-                          </tbody>
-                        </table>
+                        <StatTable className="mt-2 max-w-[560px]" dense caption={`Options for over ${o.over}`}
+                          cols={[{ h: "Option" }, { h: "Expected (pts)", num: true }]}
+                          rows={o.options.map((p) => ({ id: p.name, key: p.chosen ? [1] : undefined, cells: [
+                            <span>{p.name}{p.chosen ? " (chosen)" : ""}{p.unusual ? <span className="text-live text-[12px] ml-2 font-normal">unusual option worth considering</span> : p.outside ? <span className="text-steel text-[12px] ml-2 font-normal">outside usual role</span> : null}</span>,
+                            sgn(p.exp)] }))} />
                         <p className="text-xs text-steel mt-1">Gap {o.gap.toFixed(1)} ± {o.margin.toFixed(1)} points. Actual change in {o.bowl}'s win chance over this over: {o.actualSwing == null ? "–" : sgn(o.actualSwing)}. {NOTE}</p>
                         {o.verdict === "data's call" && <div className="mt-3"><Card x={o} m={m} /></div>}
                       </div>
@@ -182,25 +180,10 @@ export default function Captains() {
         <h2 className="head text-3xl md:text-4xl">How often captains agree</h2>
         <p className="text-sm text-steel mt-2">By bowling side (100+ overs). Captains aren't recorded in the data, so this is per team. With about{" "}
           {data.comps.IPL.options} eligible bowlers an over, picking at random would agree about one time in {Math.round(data.comps.IPL.options)}. {NOTE}</p>
-        <div className="overflow-x-auto -mx-4 px-4 mt-4">
-          <table className="w-full text-[15px] min-w-[640px]">
-            <thead><tr className="text-left text-steel">
-              {["Competition", "Bowling side", "Overs", "Eligible / over", "Agree", "Close call", "Data's call", "Chosen overs: expected", "actual"].map((h, i) => (
-                <th key={h} className={`display text-[11px] py-1 pr-3 ${i >= 2 ? "text-right" : ""}`}>{h}</th>))}
-            </tr></thead>
-            <tbody>
-              {data.teams.map((t) => (
-                <tr key={t.comp + t.team} className="border-t border-rule">
-                  <td className="py-1.5 pr-3 text-steel">{t.comp}</td><td className="pr-3 font-semibold">{t.team}</td>
-                  <td className="num text-right pr-3">{t.overs}</td><td className="num text-right pr-3">{t.options}</td>
-                  <td className="num text-right pr-3">{t.agree}%</td><td className="num text-right pr-3">{t.close}%</td>
-                  <td className="num text-right pr-3 text-live">{t.dataCall}%</td>
-                  <td className="num text-right pr-3">{sgn(t.chosenExp)}</td><td className="num text-right">{sgn(t.chosenActual)}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+        <StatTable className="mt-4" min={720} caption="Agreement by bowling side"
+          cols={[{ h: "Bowling side" }, { h: "Overs", num: true }, { h: "Eligible / over", num: true }, { h: "Agree", num: true }, { h: "Close call", num: true }, { h: "Data's call", num: true }, { h: "Chosen: expected", num: true }, { h: "Chosen: actual", num: true }]}
+          rows={data.teams.flatMap((t, i, all) => [...(i === 0 || all[i - 1].comp !== t.comp ? [{ group: t.comp }] : []),
+            { id: t.comp + t.team, key: [5], cells: [t.team, t.overs, t.options, `${t.agree}%`, `${t.close}%`, `${t.dataCall}%`, sgn(t.chosenExp), sgn(t.chosenActual)] }])} />
         <p className="text-xs text-steel mt-2">Expected / actual = average change in the bowling side's win chance per over bowled by the captain's choice, in points.</p>
       </section>
 

@@ -22,7 +22,7 @@ function H2({ id, kicker, title, children }) {
 function Archive({ a }) {
   const info = useInfo();
   return (
-    <section id="archive" className="col-span-12 md:col-span-5 border-t-[3px] border-double border-ink pt-3">
+    <section id="archive" className="col-span-12 md:col-span-5 border-t border-rule pt-3">
       <div className="display text-[12px] text-steel">Archived sample · {fmtDate(a.date)}</div>
       <h3 className="display text-xl mt-1">{a.title}<InfoButton open={info.open} onClick={info.toggle} controls={info.id} label="About this sample" /></h3>
       <InfoPanel info={info}>{a.venue}. {a.note}</InfoPanel>
@@ -46,7 +46,7 @@ export default function PreMatch() {
         {next.map((n) => {
           const p = n.pack;
           return (
-            <li key={n.key} className="col-span-12 md:col-span-6 border-t-[3px] border-ink pt-3">
+            <li key={n.key} className="col-span-12 md:col-span-6 border-t-2 border-ink pt-3">
               <div className="display text-[12px] text-live">{n.label} · <span className="num">{fmtDate(p.date)}</span></div>
               <Link to={`/matches/upcoming/${p.slug}`} className="display text-2xl leading-tight mt-1 block hover:text-live">{p.teams}</Link>
               <div className="text-[14px] text-steel">{p.match} · {p.venue}{p.venueFull && p.venueFull !== p.venue ? <Note label="Full ground name">{p.venueFull}</Note> : null}</div>
@@ -82,7 +82,7 @@ export default function PreMatch() {
           <p className="text-[15px] mt-2 opacity-90 max-w-[60ch]">A4, as a commentator would carry it into the box.</p>
           <div className="flex flex-wrap gap-3 mt-4">
             <a href={s.pdf} download className="display text-[13px] bg-live px-4 py-2">Download the PDF</a>
-            <Link to={`/matches/upcoming/${s.slug}`} className="display text-[13px] border border-white/40 px-4 py-2">Open it on the site</Link>
+            <Link to={`/matches/upcoming/${s.slug}`} className="display text-[13px] border border-rule px-4 py-2">Open it on the site</Link>
           </div>
         </section>
         <Archive a={d.archive} />
@@ -98,7 +98,7 @@ export default function PreMatch() {
         </ul>
       </section>
 
-      <div className="border-t-[3px] border-double border-ink pt-4 mt-16 flex flex-wrap items-center gap-x-6 gap-y-3">
+      <div className="border-t border-rule pt-4 mt-16 flex flex-wrap items-center gap-x-6 gap-y-3">
         <p className="text-[17px] flex-1 min-w-[220px]">Need a pack for a fixture not listed? Tell me.</p>
         <Link to="/contact" className="display text-[13px] bg-live px-4 py-2">Contact</Link>
       </div>

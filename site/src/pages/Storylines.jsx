@@ -1,6 +1,7 @@
 // Stat Storylines (/storylines). Data: storylines.json (scripts/export_storylines.py, from analysis/storylines) plus the
 // source pages' JSON for each graphic. Filter by audience: /storylines?for=australia|india|wpl. Every number from the JSON.
 import { useEffect, useState } from "react";
+import { AnalysisArc } from "../components/arcs.jsx";
 import { Link, useSearchParams } from "react-router-dom";
 import data from "../data/storylines.json";
 import meta from "../data/meta.json";
@@ -49,7 +50,7 @@ function Card({ s, lines }) {
   const cov = tv ? COV["unchecked, to verify"] : COV[s.coverage];
   const fname = `storyline-${s.rank}-${s.key.replace(/_/g, "-")}`;
   return (
-    <article className="grid grid-cols-12 gap-x-4 md:gap-x-6 gap-y-5 pt-6 mt-12 border-t-4 border-double border-rule" id={s.key}>
+    <article className="grid grid-cols-12 gap-x-4 md:gap-x-6 gap-y-5 pt-6 mt-12 border-t border-rule" id={s.key}>
       <div className="col-span-12 lg:col-span-5">
         <div className="display text-sm text-live">
           #{s.rank} · {AUD[s.audience]}{s.new ? " · new" : ""} <Dot k={tv || cov[0] === "cov-gap" ? "warn" : "ok"} why={cov[1]} />
@@ -96,6 +97,8 @@ export default function Storylines() {
       <h1 className="head text-[2.6rem] md:text-[4rem] mt-2 anim-rise">{data.stories.length} stories ready for air</h1>
       <p className="mt-4 text-lg max-w-[65ch]">Each story has a headline, a line to read on air, the numbers behind it and a graphic you can export.</p>
       <Caveat className="mt-2">Ranked by surprise, relevance to the BBL, the WPL and India's home season, and strength of evidence. Data through {fmtDate(data.dataThrough)}.</Caveat>
+      <div className="mt-10"><AnalysisArc k="storylines" /></div>
+      <h2 id="detail" className="label !text-[color:var(--ink)] mt-14 border-t border-rule pt-4">The detail</h2>
       <div className="flex flex-wrap gap-2 mt-6" role="group" aria-label="Filter by audience">
         <button onClick={() => set(null)} aria-pressed={!sel}
           className={`display text-xs px-3 py-2 border ${!sel ? "bg-panel text-panel-ink border-acc" : "border-rule"}`}>All ({data.stories.length})</button>

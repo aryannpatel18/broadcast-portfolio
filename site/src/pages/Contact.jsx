@@ -17,7 +17,7 @@ export default function Contact() {
         <a href={`mailto:${EMAIL}`} className="block mt-2 num text-[clamp(1rem,4.6vw,1.6rem)] break-all underline decoration-1 underline-offset-4">{EMAIL}</a>
         <div className="flex flex-wrap gap-3 mt-5">
           <a href={`mailto:${EMAIL}?subject=${encodeURIComponent("Notes pack request")}`} className="display text-[13px] bg-live px-4 py-2">Write an email</a>
-          <button onClick={copy} className="display text-[13px] border border-white/40 px-4 py-2 hover:border-[var(--acc)]">{copied ? "Copied" : "Copy address"}</button>
+          <button onClick={copy} className="display text-[13px] border border-rule px-4 py-2 hover:border-[var(--acc)]">{copied ? "Copied" : "Copy address"}</button>
           <span role="status" aria-live="polite" className="sr-only">{copied ? "Email address copied" : ""}</span>
         </div>
       </div>
