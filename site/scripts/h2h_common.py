@@ -92,3 +92,10 @@ def colour_pair(comp, a, b):
     if ca and cb and sum((x - y) ** 2 for x, y in zip(_rgb(ca), _rgb(cb))) ** 0.5 < 90 and _SEC.get(kb) not in (None, "#FFFFFF"):
         cb = _SEC[kb]
     return [ca, cb]
+
+
+def team_colour(comp, team):
+    """One team's primary colour: league row when the competition has one, else the national ("intl") row."""
+    c = str(comp).lower()
+    league = "bbl" if c.startswith(("wbbl", "wbb")) else next((k for k in ("ipl", "wpl", "bbl") if c.startswith(k)), None)   # WBBL clubs wear the BBL colours
+    return _PRI.get((league, team)) if league and (league, team) in _PRI else _PRI.get(("intl", team))

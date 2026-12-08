@@ -297,10 +297,31 @@ p { max-width: 65ch; }
 .proof-strip { display: flex; flex-wrap: wrap; gap: 4px 24px; font-size: 14px; color: var(--ink); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 8px 0; }
 .showcase { max-width: min(100%, calc((100svh - 240px) * 16 / 9)); margin-inline: auto; }
 /* Home hero story slider (components/HeroStories.jsx): fills the first screen below the nav */
-.hero-stories { display: flex; flex-direction: column; justify-content: center; min-height: calc(85svh - 120px); padding-block: 24px 8px; }
+.hero-stories { display: flex; flex-direction: column; justify-content: center; min-height: calc(85svh - 120px); padding-block: 0 8px; }
 .hero-headline { font-family: var(--font-head); font-weight: 800; letter-spacing: -0.03em; line-height: 1.02; text-wrap: balance;
   font-size: clamp(2rem, 1.1rem + 3.2vw, 4.25rem); max-width: 22ch; }
 .hero-stat { font-size: clamp(40px, 2rem + 2.6vw, 84px); }
 .contact-pill { transition: opacity 160ms ease; }
 .contact-pill.pill-away { opacity: 0; pointer-events: none; }
 @media (prefers-reduced-motion: reduce) { .contact-pill { transition: none; } }
+/* Hero v3 (9 Dec 2026): team-colour wash, player tag, refined headline, compact tiles, chart as the star */
+.hero-slide { --tc-line: var(--tc); --tc-text: var(--tc); padding-block: 32px; height: 100%;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--tc) 7%, transparent), transparent 85%); }
+:root[data-theme="dark"] .hero-slide { --tc-text: color-mix(in srgb, var(--tc) 45%, #fff); --tc-line: color-mix(in srgb, var(--tc) 55%, #fff);
+  background: radial-gradient(70% 60% at 20% 0%, color-mix(in srgb, var(--tc) 28%, transparent), transparent 70%); }
+.hero-badge { width: 44px; height: 44px; border-radius: 999px; background: var(--tc); color: #fff; display: inline-flex; align-items: center;
+  justify-content: center; font-family: var(--font-big); font-size: 18px; letter-spacing: 0.02em; flex-shrink: 0; }
+.hero-chip { display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; padding: 3px 8px;
+  background: var(--live); color: var(--on-live); }
+.hero-headline { font-family: var(--font-head); font-weight: 500; letter-spacing: -0.02em; line-height: 1.05; text-wrap: balance;
+  font-size: 30px; }
+@media (min-width: 1024px) { .hero-headline { font-size: clamp(36px, 2.6vw, 44px); } }
+.hero-name { font-weight: 900; color: var(--tc-text); }
+.hero-key { color: var(--tc-text); }
+.hero-tile { border-top: 2px solid var(--tc-text); padding-top: 10px; }
+.hero-won { display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 10px;
+  border: 1px solid var(--tc-text); color: var(--tc-text); }
+.hero-chart { border: 1px solid var(--hair); padding: 12px 12px 4px; background: color-mix(in srgb, var(--panel) 60%, transparent); }
+.hero-quote { border-left: 3px solid var(--tc-text); padding: 8px 0 8px 14px; font-size: 16px; line-height: 1.45; max-width: 65ch; }
+
+.site-foot { border-top: 3px solid var(--ink); background: var(--panel); }

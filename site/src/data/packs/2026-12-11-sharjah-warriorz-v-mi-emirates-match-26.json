@@ -879,7 +879,7 @@
     }
    },
    {
-    "player": "AM Ghazanfar",
+    "player": "Allah Mohammad Ghazanfar",
     "official": null,
     "data_since": "2025",
     "matches": 21,
@@ -993,7 +993,7 @@
    {
     "id": "4ba5b65dddc0",
     "kind": "six drought",
-    "text": "AM Ghazanfar has bowled 72 balls in a row without conceding a six in the ILT20 (data since 2023).",
+    "text": "Allah Mohammad Ghazanfar has bowled 72 balls in a row without conceding a six in the ILT20 (data since 2023).",
     "sample": "443 balls bowled",
     "score": 1.73,
     "scope": "in Cricsheet data",
@@ -1045,5 +1045,5 @@
  "checks": [],
  "held": false,
  "_display": true,
- "_known": "cb016675ee"
+ "_known": "7f3cd893ef"
 }

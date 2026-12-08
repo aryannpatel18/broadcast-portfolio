@@ -70,7 +70,7 @@ function Matchups() {
 function Moments() {
   if (!S.moments?.length) return null;
   return (
-    <section className="sec" aria-labelledby="moments-h">
+    <section className="sec scroll-mt-20" id="big-moments" aria-labelledby="moments-h">
       <SectionHead eyebrow="Turning points" title="Big moments" id="moments-h"
         intro="World Cups, India against Australia, England and Pakistan, and the leagues: the over or wicket that moved the win chance most, each made by a marquee player.">
         <Link to="/analysis/turning-points" className="btn btn-line">All turning points</Link>

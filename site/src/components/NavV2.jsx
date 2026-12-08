@@ -3,15 +3,23 @@
 // link, arrows move, Esc closes and returns focus. Mobile (<768px): "Menu" opens a full-screen grouped sheet.
 import { useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { GROUPS, PAGES, inGroup } from "../lib/pages.js";
+import { MENU } from "../lib/pages.js";
 import SearchBox from "./SearchBox.jsx";
 
-const items = (g) => inGroup(g.id).filter((p) => !p.soon);
+const items = (g) => g.items.filter((p) => !p.soon);
 const groupOf = (path) => {
-  const best = PAGES.filter((p) => p.group && p.path !== "/" && (path === p.path || path.startsWith(p.path + "/")))
-    .sort((a, b) => b.path.length - a.path.length)[0];
-  return best?.group;
+  const all = MENU.flatMap((g) => g.items.filter((p) => p.path && p.path !== "/" && !p.path.startsWith("/#")).map((p) => [g.id, p.path]));
+  const best = all.filter(([, p]) => path === p || path.startsWith(p + "/")).sort((a, b) => b[1].length - a[1].length)[0];
+  return best?.[0];
 };
+
+// One menu item: in-site Link or outside link (new tab), with its optional tag ("coming soon", "demo on request").
+export function MenuLink({ p, onClick, className, children }) {
+  return p.href
+    ? <a href={p.href} target="_blank" rel="noopener" onClick={onClick} className={className}>{children}</a>
+    : <Link to={p.path} onClick={onClick} className={className}>{children}</Link>;
+}
+const Tag = ({ t }) => (t ? <span className="ml-2 align-middle text-[12px] font-semibold uppercase tracking-[0.06em] px-1.5 py-0.5 border border-rule text-steel">{t}</span> : null);
 
 let closer;
 
@@ -28,7 +36,7 @@ function Panel({ g, open, setOpen, current }) {
     else if (e.key === "ArrowUp") { e.preventDefault(); i <= 0 ? btn.current?.focus() : l[i - 1].focus(); }
   };
   const cls = `display text-[13px] px-3 h-full inline-flex items-center gap-2 border-b-[3px] ${current ? "border-live" : "border-transparent"} hover:text-live`;
-  if (list.length <= 1) return <li className="flex"><Link to={list[0]?.path || g.path} className={cls}>{g.label}</Link></li>;
+  if (list.length <= 1) return <li className="flex"><MenuLink p={list[0]} className={cls}>{g.label}</MenuLink></li>;
   return (
     // The item fills the bar's height (no gap above the panel) and closing waits a moment, so the pointer can reach the panel.
     <li className="flex" onMouseEnter={() => { clearTimeout(closer); setOpen(g.id); }} onMouseLeave={() => { closer = setTimeout(() => setOpen((o) => (o === g.id ? null : o)), 250); }} onKeyDown={onKey}>
@@ -42,11 +50,11 @@ function Panel({ g, open, setOpen, current }) {
           <div className="display text-[12px] text-live mb-3">{g.label}</div>
           <ul className="grid grid-cols-2 lg:grid-cols-4 gap-3">
             {list.map((p) => (
-              <li key={p.path}>
-                <Link to={p.path} onClick={() => setOpen(null)} className="block data-panel cut p-4 h-full hover:outline hover:outline-2 hover:outline-[var(--acc)] focus:outline focus:outline-2 focus:outline-[var(--acc)]">
-                  <span className="display text-[14px]" style={{ color: "var(--acc)" }}>{p.title}</span>
-                  <span className="block text-[13px] leading-snug opacity-85 mt-1">{p.blurb}</span>
-                </Link>
+              <li key={p.path || p.href}>
+                <MenuLink p={p} onClick={() => setOpen(null)} className="block card p-4 h-full hover:border-[var(--acc)] focus:outline focus:outline-2 focus:outline-[var(--acc)]">
+                  <span className="font-bold text-[15px]">{p.title}</span><Tag t={p.tag} />
+                  <span className="block text-[13px] leading-snug text-steel mt-1">{p.blurb}</span>
+                </MenuLink>
               </li>))}
           </ul>
         </div>
@@ -78,16 +86,16 @@ function MobileMenu({ onClose }) {
         <button onClick={onClose} className="display text-[13px] border border-current px-3 py-2">Close</button>
       </div>
       <div className="mt-4"><SearchBox wide onDone={onClose} /></div>
-      {GROUPS.filter((g) => items(g).length).map((g) => (
+      {MENU.filter((g) => items(g).length).map((g) => (
         <section key={g.id} className="mt-6">
           <h2 className="display text-[12px] text-live">{g.label}</h2>
           <ul className="mt-2">
             {items(g).map((p) => (
-              <li key={p.path} className="border-t border-rule">
-                <Link to={p.path} onClick={onClose} className="block py-3">
-                  <span className="display text-[15px]">{p.title}</span>
+              <li key={p.path || p.href} className="border-t border-rule">
+                <MenuLink p={p} onClick={onClose} className="block py-3">
+                  <span className="font-bold text-[16px]">{p.title}</span><Tag t={p.tag} />
                   <span className="block text-[14px] text-steel leading-snug">{p.blurb}</span>
-                </Link>
+                </MenuLink>
               </li>))}
           </ul>
         </section>))}
@@ -139,7 +147,7 @@ export default function NavV2() {
       <div className="relative wrap h-12 flex items-center gap-4">
         {pathname === "/" ? null : <Link to="/" className="head text-[1.35rem] leading-none whitespace-nowrap shrink-0">Aryan Patel</Link>}
         <ul className="hidden lg:flex flex-1 justify-center items-stretch self-stretch gap-1">
-          {GROUPS.filter((g) => items(g).length).map((g) => <Panel key={g.id} g={g} open={open} setOpen={setOpen} current={cur === g.id} />)}
+          {MENU.filter((g) => items(g).length).map((g) => <Panel key={g.id} g={g} open={open} setOpen={setOpen} current={cur === g.id} />)}
         </ul>
         <div className="ml-auto lg:ml-0 flex items-center gap-1 shrink-0">
           <button className={ICON} aria-label="Search" aria-expanded={find} aria-controls="site-search" title="Search ( / )" onClick={() => setFind(!find)}><SearchIcon /></button>

@@ -174,7 +174,7 @@ function useWidth(fallback = 640) {
   return [box, w];
 }
 
-export function WinLine({ p, mark, markEnd, split, team, height = 200, className = "", label }) {
+export function WinLine({ p, mark, markEnd, split, team, height = 200, className = "", label, color, callout }) {
   const [hov, setHov] = useState(null);
   const ref = useRef(null);
   const [box, W] = useWidth();
@@ -197,10 +197,18 @@ export function WinLine({ p, mark, markEnd, split, team, height = 200, className
             <text x={L - 6} y={y(v) + 4} textAnchor="end" fontSize="12" fill="var(--steel)">{v}%</text></g>)}
           {split ? <line x1={x(split)} x2={x(split)} y1={T} y2={H - B} stroke="var(--steel)" strokeDasharray="3 3" strokeWidth="1" /> : null}
           {mark != null ? <rect x={x(mark)} width={Math.max(3, x(markEnd ?? mark) - x(mark))} y={T} height={H - T - B} fill="var(--live)" opacity="0.14" /> : null}
-          <path d={d} fill="none" stroke="var(--acc)" strokeWidth="2" strokeLinejoin="round" />
+          <path d={d} fill="none" stroke={color || "var(--acc)"} strokeWidth={color ? 3 : 2} strokeLinejoin="round" />
           {mark != null ? <circle cx={x(markEnd ?? mark)} cy={y(p[markEnd ?? mark])} r="4.5" fill="var(--live)" stroke="var(--panel)" strokeWidth="2" /> : null}
           {split ? <><text x={(L + x(split)) / 2} y={H - 6} textAnchor="middle" fontSize="12" fill="var(--steel)">1st innings</text>
             <text x={(x(split) + W - R) / 2} y={H - 6} textAnchor="middle" fontSize="12" fill="var(--steel)">2nd innings</text></> : null}
+          {callout && mark != null ? (() => {
+            const cx = x(markEnd ?? mark), cy = y(p[markEnd ?? mark]);
+            const left = cx > W * 0.6, tw = callout.length * 7.4 + 16, ty = Math.max(T + 2, Math.min(cy - 34, H - B - 30));
+            const tx = left ? cx - 12 - tw : cx + 12;
+            return <g aria-hidden="true"><line x1={cx} y1={cy} x2={left ? tx + tw : tx} y2={ty + 13} stroke="var(--ink)" strokeWidth="1" />
+              <rect x={tx} y={ty} width={tw} height="26" fill="var(--panel)" stroke="var(--rule)" />
+              <text x={tx + 8} y={ty + 17} fontSize="13" fontWeight="700" fill="var(--ink)">{callout}</text></g>;
+          })() : null}
           {hov != null ? <><line x1={x(hov)} x2={x(hov)} y1={T} y2={H - B} stroke="var(--ink)" strokeWidth="1" opacity="0.4" />
             <circle cx={x(hov)} cy={y(p[hov])} r="4" fill="var(--acc)" stroke="var(--panel)" strokeWidth="2" /></> : null}
         </svg>

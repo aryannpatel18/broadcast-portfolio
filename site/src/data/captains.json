@@ -9076,13 +9076,13 @@
   "score": "193/3",
   "need": 51,
   "balls": 30,
-  "actual": "AM Ghazanfar",
+  "actual": "Allah Mohammad Ghazanfar",
   "actualExp": -16.2,
   "call": "Jasprit Bumrah",
   "callExp": -2.2,
   "gap": 14.0,
   "margin": 5.0,
-  "reason": "Jasprit Bumrah: death 8.4 runs and 0.50 wickets an over (456 balls); AM Ghazanfar: 9.8 and 0.44 (67 balls, outside the usual role for this over). These batters in this situation (required 10.2 an over, 7 wickets in hand): x1.34 runs v Jasprit Bumrah, x1.70 v AM Ghazanfar.",
+  "reason": "Jasprit Bumrah: death 8.4 runs and 0.50 wickets an over (456 balls); Allah Mohammad Ghazanfar: 9.8 and 0.44 (67 balls, outside the usual role for this over). These batters in this situation (required 10.2 an over, 7 wickets in hand): x1.34 runs v Jasprit Bumrah, x1.70 v Allah Mohammad Ghazanfar.",
   "runs": 19,
   "wkts": 0,
   "actualSwing": -21.1
@@ -9131,5 +9131,5 @@
  ],
  "wicketWorth": 4.55,
  "_display": true,
- "_known": "cb016675ee"
+ "_known": "7f3cd893ef"
 }

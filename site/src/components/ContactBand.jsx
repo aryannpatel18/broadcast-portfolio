@@ -17,7 +17,7 @@ export function CopyEmail({ className = "", small = false }) {
   );
 }
 
-const REQUEST = `mailto:${EMAIL}?subject=${encodeURIComponent("Notes pack request")}&body=${encodeURIComponent("Fixture (teams, date, ground):\nBroadcaster / production:\nWhat you need (pre-match notes, graphics, live lines):\nDeadline:\n")}`;
+export const REQUEST = `mailto:${EMAIL}?subject=${encodeURIComponent("Notes pack request")}&body=${encodeURIComponent("Fixture (teams, date, ground):\nBroadcaster / production:\nWhat you need (pre-match notes, graphics, live lines):\nDeadline:\n")}`;
 
 export default function ContactPill() {
   const [open, setOpen] = useState(false);

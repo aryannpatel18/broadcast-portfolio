@@ -46,3 +46,24 @@ export const REDIRECTS = {
 
 export const byPath = Object.fromEntries(PAGES.map((p) => [p.path, p]));
 export const inGroup = (id) => PAGES.filter((p) => p.group === id && p.nav !== false);
+
+// The menu (mega-menu, mobile menu, footer site map). Separate from GROUPS, which drive breadcrumbs.
+// An item has a path (in-site) or href (outside site), a one-line blurb, and an optional tag.
+import { PERFORMANCE_URL } from "./contact.js";
+const pg = (path, o = {}) => ({ ...byPath[path], ...o });
+export const MENU = [
+  { id: "analysis", label: "Analysis", items: [
+    pg("/analysis/turning-points"), pg("/analysis/swingers"), pg("/analysis/captains-call"), pg("/analysis/matchups"),
+    { path: "/#big-moments", title: "Big moments", blurb: "The overs and wickets that moved the win chance most, made by marquee players on the winning side." },
+    pg("/analysis/storylines") ] },
+  { id: "broadcast", label: "Broadcast", items: [
+    pg("/matches/upcoming", { title: "Notes packs", blurb: "Pre-match notes for every confirmed fixture: head to head, form, venue, matchups, facts." }),
+    pg("/matches/live", { title: "Live match notes" }), pg("/graphics") ] },
+  { id: "competitions", label: "Competitions", items: inGroup("competitions") },
+  { id: "matches", label: "Matches", items: [pg("/matches/results"), pg("/matches/pre-match")] },
+  { id: "players", label: "Players", items: [pg("/players")] },
+  { id: "mywork", label: "My work", items: [
+    { href: PERFORMANCE_URL, title: "Performance analysis portfolio", tag: "coming soon", blurb: "The sister site for franchises: player and team performance work." },
+    { path: "/contact", title: "Video analysis tool", tag: "demo on request", blurb: "Pitch maps, beehives and wagon wheels tagged from video." } ] },
+  { id: "about", label: "About", items: [pg("/about"), pg("/contact", { nav: true })] },
+];

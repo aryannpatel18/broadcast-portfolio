@@ -198,6 +198,10 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   now has "intl" (12 national sides) and "ipl" rows; `h2h_common.colour_pair` (clash -> second team's secondary). Every matchup
   uses matches since 2022 (series sets too). Name overrides for players missing from the register: `data/name_overrides.csv`.
   Contact pill fades out while a control sits under it.
+- **Hero v3 + menu + footer (8 Dec 2026, Aryan):** hero stories = most recent marquee stories where the player's side WON
+  (export_stories `won_for`, windows 90/180/365/730 days; Captain's Call needed 730: Apr 2025); Big moments strip winning side,
+  newest first. Menu = `MENU` in lib/pages.js (Analysis, Broadcast, Competitions, Matches, Players, My work, About; items may have
+  `href` + `tag`), rendered by NavV2 and the footer site map (Layout.jsx: about line, Work with me, site map, Cricsheet + data date).
 - **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
   Graphics package, Storylines, WPL, About/Contact.
 

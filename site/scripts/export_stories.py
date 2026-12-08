@@ -174,16 +174,27 @@ def star_of(m):
     return maker if maker in MQN else None
 
 
+def maker_team(m):
+    return m["battingTeam"] if m["kind"] in ("big over", "boundary cluster") else m["bowlingTeam"]
+
+
+def won_for(m):
+    """WINNING SIDE RULE (Aryan, 9 Dec 2026): the maker's team won the match and the moment moved the chance their way."""
+    t = maker_team(m)
+    good = m["after"] > m["before"] if t == m["battingTeam"] else m["after"] < m["before"]
+    return bool(m.get("result")) and m["result"].startswith(f"{t} won") and good
+
+
 cands = []
 for m in IDX:
     if not m["kind"] or not m["major"] or m["date"] < "2022-01-01" or abs(m["swing"]) < 15 or m["id"] == lead["id"]:
         continue
     t, tag = tier(m)
     who = star_of(m)
-    if t is None or not who:
+    if t is None or not who or not won_for(m):
         continue
     cands.append((t, -abs(m["swing"]), m, tag, who))
-cands.sort(key=lambda x: (x[0], x[1]))
+cands.sort(key=lambda x: x[2]["date"], reverse=True)      # newest first; caps below keep the variety
 moments, per_tag, per_series, per_player = [], {}, {}, {}
 for t, _, m, tag, who in cands:
     if per_tag.get(tag, 0) >= CAP.get(tag, 2) or (t == 1 and sum(v for k, v in per_tag.items() if k in RIVAL.values()) >= 6) or per_series.get(m["series"], 0) >= 2 or per_player.get(who, 0) >= 2:
@@ -268,72 +279,139 @@ if BBL1:
                      "h2h": P.get("h2h"), "venueStats": {k: P["venue"].get(k) for k in ("matches", "first")} if P.get("venue") else None,
                      "facts": [{"text": f["text"], "sample": f.get("sample"), "check": bool(f.get("to_verify")) or f.get("coverage") != "clear"} for f in facts[:3]]})
 
-# ---- Home hero: 4 full-screen stories, each a different analysis and a different marquee player (Aryan, 9 Dec 2026)
+# ---- Home hero: 4 stories (Aryan, 9 Dec 2026): RECENT (last 3 months to the data date; wider only if nothing qualifies) and told
+# from the WINNING side (the marquee maker's team won). One Turning Point, one Big moment, one Match Swingers finding (the latest
+# season's table), one Captain's Call over that paid off; four different players.
+from datetime import timedelta
+from h2h_common import team_colour  # noqa: E402
+
+END_D = date.fromisoformat(META["dataThrough"] if "META" in dir() else SW["dataThrough"])
+WINDOWS = [90, 180, 365, 730]
+
+
 def pct(v):
     return f"{v}%"
 
 
-def headline_of(m, who):
-    move = f"{m['battingTeam']} went from {m['before']}% to {m['after']}%"
-    if m["kind"] == "big over":
-        return f"{who} took {m['title']} and {move}"
-    if m["kind"] == "boundary cluster":
-        return f"{who} hit {m['title']} and {move}"
-    if m["kind"] == "tight over":
-        return f"{m['title']} took {m['battingTeam']} from {m['before']}% to {m['after']}%"
-    return f"{who}: {m['title']}; {move}"
+def margin_of(result, team):
+    return result[len(team) + 1:] if result.startswith(team + " ") else result      # "won by 4 wickets"
+
+
+def comp_key(m):
+    return m.get("compKey") or ""
 
 
 def line_story(kind, m, to):
     L = full_line(m["id"])
-    who = next(r["player"] for r in [{"player": star_of(m)}] if r["player"]) if star_of(m) else m["batter"]
+    who = star_of(m)
+    team = maker_team(m)
     gain = m["after"] - m["before"]
-    return {"kind": kind, "player": who, "to": to,
-            "eyebrow": [{"turning": "Turning Point", "moment": "Big moment"}[kind], m["series"] if "World Cup" in (m["series"] or "") else m["comp"], f"{m['teams'][0]} v {m['teams'][1]}", m["date"]],
-            "headline": headline_of(m, who),
-            "stats": [{"value": pct(m["before"]), "label": "win chance before"}, {"value": pct(m["after"]), "label": "after", "key": True},
-                      {"value": sgn(gain, 0), "label": "points of swing"}],
-            "chart": {"type": "line", **L, "team": m["battingTeam"]},
-            "onAir": f"\"{m['battingTeam']} were {m['before']}% before that over and {m['after']}% after it.\" {m['situation']}; {m['result']}."}
+    bat_side = team == m["battingTeam"]
+    won = margin_of(m["result"], team)
+    if m["kind"] == "big over":
+        lead_txt = f"took {m['title']}"
+    elif m["kind"] == "boundary cluster":
+        lead_txt = f"hit {m['title']}"
+    elif m["kind"] == "tight over":
+        lead_txt = "bowled a " + m["title"].split("'s ", 1)[-1]
+    else:
+        lead_txt = m["what"].split(": ", 1)[-1]
+    tb, ta = (m["before"], m["after"]) if bat_side else (100 - m["before"], 100 - m["after"])
+    short = who.split()[-1]
+    return {"kind": kind, "player": who, "team": team, "colour": team_colour(comp_key(m), team), "to": to,
+            "label": {"turning": "Turning Point", "moment": "Big moment"}[kind],
+            "meta": [f"{m['teams'][0]} v {m['teams'][1]}", m["series"] if "World Cup" in (m["series"] or "") else m["comp"], m["date"]],
+            "rest": f" {lead_txt} and {team} went from {tb}% to {ta}%, and {won}.",
+            "headline": f"{who} {lead_txt} and {team} went from {tb}% to {ta}%, and {won}.",
+            "result": won,
+            "stats": [{"value": pct(tb), "label": "win chance before"}, {"value": pct(ta), "label": "after", "key": True},
+                      {"value": f"{abs(ta - tb)}", "label": "points of swing", "dir": "up"}],
+            "chart": {"type": "line", **L, "team": team, "callout": f"{short}'s over: {tb}% → {ta}%" if m["kind"] != "wicket" else f"{short}: {tb}% → {ta}%"},
+            "onAir": f"\"{team} were {tb}% before that over and {ta}% after it.\" {m['situation']}; {m['result']}."}
 
 
-used = set()
-hero_stories = []
-tp = next((m for m in IDX if moments_all and m["id"] == moments_all[0]["id"]), None)
-if tp:
-    hero_stories.append(line_story("turning", tp, "/analysis/turning-points")); used.add(hero_stories[-1]["player"])
-bm = min((m for m in moments_all[1:] if m["player"] not in used),
-         key=lambda m: (next(x for x in IDX if x["id"] == m["id"])["kind"] not in ("big over", "boundary cluster"), m["tier"], -abs(m["swing"])), default=None)
-if bm:
-    hero_stories.append(line_story("moment", next(m for m in IDX if m["id"] == bm["id"]), "/analysis/turning-points")); used.add(hero_stories[-1]["player"])
-if C["call"] in MQN and C["call"] not in used:
-    hero_stories.append({"kind": "captains", "player": C["call"], "to": "/analysis/captains-call",
-        "eyebrow": ["Captain's Call", C["comp"], f"{C['teams'][0]} v {C['teams'][1]}", C["date"]],
-        "headline": f"{C['bowl']} kept {C['call']} back for over {C['over']}; {C['actual']}'s over went for {C['runs']}",
-        "stats": [{"value": sgn(C["callExp"]), "label": f"expected pts, {C['call']}", "key": True},
-                  {"value": sgn(C["actualExp"]), "label": f"expected pts, {C['actual']}"},
-                  {"value": sgn(C["actualSwing"]), "label": "what the over cost"}],
-        "chart": {"type": "bars", "title": f"Expected change in {poss(C['bowl'])} win chance, over {C['over']} (pts)",
-                  "rows": [{"label": C["call"], "note": "the data's call", "v": C["callExp"], "text": sgn(C["callExp"]), "key": True},
-                           {"label": C["actual"], "note": "bowled the over", "v": C["actualExp"], "text": sgn(C["actualExp"])}]},
-        "onAir": f"Before the over: \"The numbers would bowl {C['call']} here.\" {C['bat']} {C['score']}, needing {C['need']} off {C['balls']}; gap {C['gap']:.1f} ± {C['margin']:.1f} pts."})
-    used.add(C["call"])
-sw_h = next((r[2] for r in mq_rows if r[2]["name"] not in used), None)
-if sw_h:
-    st = sw_story(sw_h)
-    hero_stories.append({"kind": "swingers", "player": sw_h["name"], "to": "/analysis/swingers",
-        "eyebrow": ["Match Swingers", f"{sw_h['compLabel']}{', ' + sw_h['view'].lower() if sw_h['view'] else ''}", sw_h["team"], sw_h["period"]],
-        "headline": f"{sw_h['name']} is {ordinal(sw_h['statRank'])} for {sw_h['statName']} but {ordinal(sw_h['rank'])} for wins added",
-        "stats": [{"value": sgn(sw_h["adj"], 2), "label": "wins added, role-adjusted", "key": True},
-                  {"value": ordinal(sw_h["rank"]), "label": f"of {sw_h['n']} on match swing"},
-                  {"value": ordinal(sw_h["statRank"]), "label": f"on {sw_h['statName']}"}],
+def recent(pool, days):
+    cut = (END_D - timedelta(days=days)).isoformat()
+    return [m for m in pool if m["date"] >= cut]
+
+
+pool = [m for m in IDX if m["kind"] and m["major"] and star_of(m) and won_for(m) and abs(m["swing"]) >= 10]
+hero_stories, used, hero_window = [], set(), {}
+for kind, to in (("turning", "/analysis/turning-points"), ("moment", "/analysis/turning-points")):
+    for days in WINDOWS:
+        c = [m for m in recent(pool, days) if star_of(m) not in used and m["id"] not in {h.get("id") for h in hero_stories}]
+        if kind == "moment":
+            c = [m for m in c if tier(m)[0] is not None] or c          # a big match (World Cup, rivalry, IPL/WPL/BBL) first
+        if c:
+            m = max(c, key=lambda m: abs(m["swing"]))
+            st = line_story(kind, m, to)
+            st["id"] = m["id"]
+            hero_stories.append(st)
+            used.add(st["player"])
+            hero_window[kind] = days
+            break
+
+# Match Swingers: the latest season's table, marquee, clearly positive (a season finding: there is no single match to win)
+latest = max(p for c in SW["comps"] for p in c["tables"])
+sw_rows = [r for r in mq_rows if r[2]["period"] == latest and r[2]["name"] not in used and r[2]["rank"] < (r[2]["statRank"] or 999)]   # the finding: swing rank above the runs/wickets rank
+if sw_rows:
+    x = sw_rows[0][2]
+    st = sw_story(x)
+    hero_stories.append({"kind": "swingers", "player": x["name"], "team": x["team"], "colour": team_colour(x["comp"], x["team"]),
+        "to": "/analysis/swingers", "label": "Match Swingers",
+        "meta": [f"{x['compLabel']}{', ' + x['view'].lower() if x['view'] else ''}", f"{x['matches']} matches", latest],
+        "rest": f" is {ordinal(x['statRank'])} for {x['statName']} in {latest} but {ordinal(x['rank'])} of {x['n']} for wins added.",
+        "headline": f"{x['name']} is {ordinal(x['statRank'])} for {x['statName']} in {latest} but {ordinal(x['rank'])} of {x['n']} for wins added.",
+        "result": None,
+        "stats": [{"value": sgn(x["adj"], 2), "label": "wins added, role-adjusted", "key": True, "dir": "up" if x["adj"] >= 0 else "down"},
+                  {"value": ordinal(x["rank"]), "label": f"of {x['n']} on match swing"},
+                  {"value": ordinal(x["statRank"]), "label": f"on {x['statName']}"}],
         "chart": {"type": "bars", "title": st["barsTitle"], "rows": st["bars"]},
         "onAir": st["onAir"]})
-    used.add(sw_h["name"])
-# order on the page: Turning Point, Big moment, Match Swingers, Captain's Call
-hero_stories.sort(key=lambda h: ["turning", "moment", "swingers", "captains"].index(h["kind"]))
+    used.add(x["name"])
+    hero_window["swingers"] = latest
 
-out = {"dataThrough": SW["dataThrough"], "hero": hero, "intro": intro, "showcase": showcase, "heroStories": hero_stories, "moments": moments, "home": [swingers_home, captains_home, turning_home], "stories": [swingers_story, captains_story, turning_story],
+# Captain's Call: an over where the captain bowled the data's call (agree, a clear gap), the bowler is marquee, the over moved the
+# chance the bowling side's way, and the bowling side won the match. Recent first.
+CAP_DIR = DATA / "captains"
+cc = []
+for mt in CA["matches"]:
+    f = CAP_DIR / f"{mt['id']}.json"
+    if not f.exists() or not (mt.get("result") or "").split(" won")[0]:
+        continue
+    for o in json.loads(f.read_text(encoding="utf-8"))["overs"]:
+        if (o["verdict"] == "agree" and o["actual"] == o["call"] and o["actual"] in MQN and o["actual"] not in used
+                and mt["result"].startswith(f"{o['bowl']} won") and (o["actualSwing"] or 0) >= 5):
+            nxt = sorted([x["exp"] for x in o.get("options", []) if x["name"] != o["call"]], reverse=True)
+            edge = round(o["callExp"] - nxt[0], 1) if nxt else None
+            if edge is not None and edge >= 2 and edge > o["margin"]:
+                cc.append((mt, o, edge))
+for days in WINDOWS:
+    c = [t for t in cc if t[0]["date"] >= (END_D - timedelta(days=days)).isoformat()]
+    if c:
+        mt, o, edge = max(c, key=lambda t: t[1]["actualSwing"])
+        won = margin_of(mt["result"], o["bowl"])
+        opt2 = max((x for x in o["options"] if x["name"] != o["call"]), key=lambda x: x["exp"])
+        hero_stories.append({"kind": "captains", "player": o["call"], "team": o["bowl"], "colour": team_colour(mt["comp"].lower().split()[0], o["bowl"]),
+            "to": "/analysis/captains-call", "label": "Captain's Call",
+            "meta": [f"{mt['teams'][0]} v {mt['teams'][1]}", mt["comp"], mt["date"]],
+            "rest": f" was the data's call for over {o['over']}; {o['bowl']} bowled {o['call'].split()[-1]}, it went for {o['runs']}{' with ' + str(o['wkts']) + ' wicket' + ('s' if o['wkts'] != 1 else '') if o['wkts'] else ''}, and they {won}.",
+            "headline": f"{o['call']} was the data's call for over {o['over']}; {o['bowl']} bowled {o['call'].split()[-1]}, it went for {o['runs']}, and they {won}.",
+            "result": won,
+            "stats": [{"value": sgn(o["callExp"]), "label": f"expected pts, {o['call']}", "key": True},
+                      {"value": sgn(opt2["exp"]), "label": f"next best: {opt2['name']}"},
+                      {"value": sgn(o["actualSwing"]).lstrip("+"), "label": "points the over won", "dir": "up"}],
+            "chart": {"type": "bars", "title": f"Expected change in {poss(o['bowl'])} win chance before over {o['over']} (pts)",
+                      "rows": [{"label": x["name"], "note": "the data's call, bowled" if x["name"] == o["call"] else ("outside the usual role" if x["outside"] else ""),
+                                "v": x["exp"], "text": sgn(x["exp"]), "key": x["name"] == o["call"]} for x in o["options"][:4]]},
+            "onAir": f"Before the over: \"The numbers say {o['call']} here.\" {o['bat']} {o['score']}{', needing ' + str(o['need']) + ' off ' + str(o['balls']) if o['need'] else ''}; the over went for {o['runs']} and moved {poss(o['bowl'])} chance {sgn(o['actualSwing'])} pts."})
+        hero_window["captains"] = days
+        used.add(o["call"])
+        break
+hero_stories.sort(key=lambda h: ["turning", "moment", "swingers", "captains"].index(h["kind"]))
+print("hero windows:", hero_window)
+
+out = {"dataThrough": SW["dataThrough"], "hero": hero, "intro": intro, "showcase": showcase, "heroStories": hero_stories, "heroWindow": hero_window, "moments": moments, "home": [swingers_home, captains_home, turning_home], "stories": [swingers_story, captains_story, turning_story],
        "arcs": {"turning": turning_story,
                 "swingers": swingers_story, "captains": captains_story, "storylines": storylines_arc}}
 (DATA / "stories.json").write_text(json.dumps(out, ensure_ascii=False, indent=1, allow_nan=False), encoding="utf-8")
