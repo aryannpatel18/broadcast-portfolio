@@ -1341,7 +1341,7 @@
         "rank": 37
        },
        {
-        "name": "Rm Bishnoi",
+        "name": "Ravi Bishnoi",
         "team": "India",
         "role": "mostly middle",
         "matches": 8,
@@ -4206,7 +4206,7 @@
         "rank": 42
        },
        {
-        "name": "Rm Bishnoi",
+        "name": "Ravi Bishnoi",
         "team": "Rajasthan Royals",
         "role": "mostly middle",
         "matches": 8,
@@ -8482,5 +8482,5 @@
   "statName": "wickets"
  },
  "_display": true,
- "_known": "477088220b"
+ "_known": "cb016675ee"
 }

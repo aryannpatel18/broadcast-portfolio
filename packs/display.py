@@ -29,6 +29,12 @@ def _maps():
     for sc, f in register_full(reg).items():
         if sc not in names and sc not in shared and sc != f:
             names[sc] = f
+    # Manual overrides for players missing from the register file (data/name_overrides.csv)
+    ov = DATA / "name_overrides.csv"
+    if ov.exists():
+        for sc, f in pd.read_csv(ov).dropna(subset=["scorecard", "full_name"])[["scorecard", "full_name"]].itertuples(index=False):
+            if sc not in shared:
+                names[sc] = f
     g = pd.read_csv(DATA / "grounds.csv").fillna("")
     grounds = {}
     for r in g.itertuples():

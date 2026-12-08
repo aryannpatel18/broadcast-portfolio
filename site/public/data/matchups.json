@@ -29,8 +29,8 @@
       "India"
      ],
      "colors": [
-      null,
-      null
+      "#00704A",
+      "#0A4DA2"
      ],
      "marquee": 2,
      "line": {
@@ -39,7 +39,7 @@
       "outs": 3,
       "sr": 80.7,
       "dots": 64.9,
-      "since": 2023,
+      "since": 2022,
       "matches": 7
      },
      "h2h": {
@@ -69,7 +69,7 @@
       "restBalls": 3347,
       "strength": 3.388
      },
-     "sample": "57 balls in 7 ODIs since 2023. 'Everyone else' = the batter's other 3,347 balls in ODIs."
+     "sample": "57 balls in 7 ODIs since 2022. 'Everyone else' = the batter's other 3,347 balls in ODIs."
     },
     {
      "id": "ind-aus-test_m-pat-cummins-rishabh-pant",
@@ -83,8 +83,8 @@
       "India"
      ],
      "colors": [
-      null,
-      null
+      "#00704A",
+      "#0A4DA2"
      ],
      "marquee": 2,
      "line": {
@@ -93,7 +93,7 @@
       "outs": 4,
       "sr": 47.2,
       "dots": 75.0,
-      "since": 2024,
+      "since": 2022,
       "matches": 5
      },
      "h2h": {
@@ -123,7 +123,7 @@
       "restBalls": 2650,
       "strength": 2.517
      },
-     "sample": "108 balls in 5 Tests since 2024. 'Everyone else' = the batter's other 2,650 balls in Tests."
+     "sample": "108 balls in 5 Tests since 2022. 'Everyone else' = the batter's other 2,650 balls in Tests."
     },
     {
      "id": "ind-aus-test_m-jasprit-bumrah-marnus-labuschagne",
@@ -137,8 +137,8 @@
       "Australia"
      ],
      "colors": [
-      null,
-      null
+      "#0A4DA2",
+      "#00704A"
      ],
      "marquee": 2,
      "line": {
@@ -147,7 +147,7 @@
       "outs": 3,
       "sr": 20.8,
       "dots": 88.8,
-      "since": 2024,
+      "since": 2022,
       "matches": 5
      },
      "h2h": {
@@ -178,7 +178,7 @@
       "restBalls": 5181,
       "strength": 2.514
      },
-     "sample": "178 balls in 5 Tests since 2024. 'Everyone else' = the batter's other 5,181 balls in Tests."
+     "sample": "178 balls in 5 Tests since 2022. 'Everyone else' = the batter's other 5,181 balls in Tests."
     },
     {
      "id": "ind-aus-test_m-pat-cummins-rohit-sharma",
@@ -192,8 +192,8 @@
       "India"
      ],
      "colors": [
-      null,
-      null
+      "#00704A",
+      "#0A4DA2"
      ],
      "marquee": 2,
      "line": {
@@ -202,7 +202,7 @@
       "outs": 6,
       "sr": 55.6,
       "dots": 76.3,
-      "since": 2023,
+      "since": 2022,
       "matches": 6
      },
      "h2h": {
@@ -234,7 +234,7 @@
       "restBalls": 1910,
       "strength": 2.497
      },
-     "sample": "135 balls in 6 Tests since 2023. 'Everyone else' = the batter's other 1,910 balls in Tests."
+     "sample": "135 balls in 6 Tests since 2022. 'Everyone else' = the batter's other 1,910 balls in Tests."
     },
     {
      "id": "ind-aus-test_m-jasprit-bumrah-steve-smith",
@@ -248,8 +248,8 @@
       "Australia"
      ],
      "colors": [
-      null,
-      null
+      "#0A4DA2",
+      "#00704A"
      ],
      "marquee": 2,
      "line": {
@@ -258,7 +258,7 @@
       "outs": 3,
       "sr": 38.1,
       "dots": 77.0,
-      "since": 2024,
+      "since": 2022,
       "matches": 5
      },
      "h2h": {
@@ -289,7 +289,7 @@
       "restBalls": 6364,
       "strength": 2.449
      },
-     "sample": "113 balls in 5 Tests since 2024. 'Everyone else' = the batter's other 6,364 balls in Tests."
+     "sample": "113 balls in 5 Tests since 2022. 'Everyone else' = the batter's other 6,364 balls in Tests."
     },
     {
      "id": "ind-aus-test_m-mitchell-starc-virat-kohli",
@@ -303,8 +303,8 @@
       "India"
      ],
      "colors": [
-      null,
-      null
+      "#00704A",
+      "#0A4DA2"
      ],
      "marquee": 2,
      "line": {
@@ -313,7 +313,7 @@
       "outs": 3,
       "sr": 69.3,
       "dots": 70.9,
-      "since": 2023,
+      "since": 2022,
       "matches": 7
      },
      "h2h": {
@@ -343,7 +343,7 @@
       "restBalls": 2525,
       "strength": 1.657
      },
-     "sample": "127 balls in 7 Tests since 2023. 'Everyone else' = the batter's other 2,525 balls in Tests."
+     "sample": "127 balls in 7 Tests since 2022. 'Everyone else' = the batter's other 2,525 balls in Tests."
     }
    ],
    "batter": [
@@ -359,8 +359,8 @@
       "India"
      ],
      "colors": [
-      null,
-      null
+      "#00704A",
+      "#0A4DA2"
      ],
      "marquee": 2,
      "line": {
@@ -369,7 +369,7 @@
       "outs": 1,
       "sr": 77.6,
       "dots": 67.1,
-      "since": 2023,
+      "since": 2022,
       "matches": 5
      },
      "h2h": {
@@ -399,7 +399,7 @@
       "restBalls": 3739,
       "strength": 1.522
      },
-     "sample": "76 balls in 5 Tests since 2023. 'Everyone else' = the batter's other 3,739 balls in Tests."
+     "sample": "76 balls in 5 Tests since 2022. 'Everyone else' = the batter's other 3,739 balls in Tests."
     },
     {
      "id": "ind-aus-test_m-pat-cummins-shubman-gill",
@@ -413,8 +413,8 @@
       "India"
      ],
      "colors": [
-      null,
-      null
+      "#00704A",
+      "#0A4DA2"
      ],
      "marquee": 2,
      "line": {
@@ -423,7 +423,7 @@
       "outs": 0,
       "sr": 89.2,
       "dots": 61.5,
-      "since": 2023,
+      "since": 2022,
       "matches": 3
      },
      "h2h": {
@@ -446,7 +446,7 @@
       "restBalls": 3906,
       "strength": 1.441
      },
-     "sample": "65 balls in 3 Tests since 2023. 'Everyone else' = the batter's other 3,906 balls in Tests."
+     "sample": "65 balls in 3 Tests since 2022. 'Everyone else' = the batter's other 3,906 balls in Tests."
     },
     {
      "id": "ind-aus-test_m-mitchell-starc-rohit-sharma",
@@ -460,8 +460,8 @@
       "India"
      ],
      "colors": [
-      null,
-      null
+      "#00704A",
+      "#0A4DA2"
      ],
      "marquee": 2,
      "line": {
@@ -470,7 +470,7 @@
       "outs": 0,
       "sr": 70.1,
       "dots": 71.8,
-      "since": 2023,
+      "since": 2022,
       "matches": 6
      },
      "h2h": {
@@ -493,7 +493,7 @@
       "restBalls": 1928,
       "strength": 1.153
      },
-     "sample": "117 balls in 6 Tests since 2023. 'Everyone else' = the batter's other 1,928 balls in Tests."
+     "sample": "117 balls in 6 Tests since 2022. 'Everyone else' = the batter's other 1,928 balls in Tests."
     },
     {
      "id": "ind-aus-t20i_m-adam-zampa-suryakumar-yadav",
@@ -507,8 +507,8 @@
       "India"
      ],
      "colors": [
-      null,
-      null
+      "#00704A",
+      "#0A4DA2"
      ],
      "marquee": 1,
      "line": {
@@ -561,8 +561,8 @@
       "Australia"
      ],
      "colors": [
-      null,
-      null
+      "#0A4DA2",
+      "#00704A"
      ],
      "marquee": 1,
      "line": {
@@ -571,7 +571,7 @@
       "outs": 1,
       "sr": 83.1,
       "dots": 60.8,
-      "since": 2023,
+      "since": 2022,
       "matches": 7
      },
      "h2h": {
@@ -601,7 +601,7 @@
       "restBalls": 3694,
       "strength": 1.313
      },
-     "sample": "130 balls in 7 Tests since 2023. 'Everyone else' = the batter's other 3,694 balls in Tests."
+     "sample": "130 balls in 7 Tests since 2022. 'Everyone else' = the batter's other 3,694 balls in Tests."
     },
     {
      "id": "ind-aus-test_m-mohammed-shami-cameron-green",
@@ -615,8 +615,8 @@
       "Australia"
      ],
      "colors": [
-      null,
-      null
+      "#0A4DA2",
+      "#00704A"
      ],
      "marquee": 0,
      "line": {
@@ -625,7 +625,7 @@
       "outs": 1,
       "sr": 59.0,
       "dots": 73.1,
-      "since": 2023,
+      "since": 2022,
       "matches": 2
      },
      "h2h": {
@@ -655,7 +655,7 @@
       "restBalls": 3281,
       "strength": 1.155
      },
-     "sample": "78 balls in 2 Tests since 2023. 'Everyone else' = the batter's other 3,281 balls in Tests."
+     "sample": "78 balls in 2 Tests since 2022. 'Everyone else' = the batter's other 3,281 balls in Tests."
     }
    ],
    "pairs": 108,
@@ -689,8 +689,8 @@
       "England"
      ],
      "colors": [
-      null,
-      null
+      "#0A4DA2",
+      "#C8102E"
      ],
      "marquee": 2,
      "line": {
@@ -744,8 +744,8 @@
       "England"
      ],
      "colors": [
-      null,
-      null
+      "#0A4DA2",
+      "#C8102E"
      ],
      "marquee": 2,
      "line": {
@@ -798,8 +798,8 @@
       "England"
      ],
      "colors": [
-      null,
-      null
+      "#0A4DA2",
+      "#C8102E"
      ],
      "marquee": 2,
      "line": {
@@ -808,7 +808,7 @@
       "outs": 3,
       "sr": 58.8,
       "dots": 69.1,
-      "since": 2024,
+      "since": 2022,
       "matches": 4
      },
      "h2h": {
@@ -839,7 +839,7 @@
       "restBalls": 4042,
       "strength": 1.689
      },
-     "sample": "97 balls in 4 Tests since 2024. 'Everyone else' = the batter's other 4,042 balls in Tests."
+     "sample": "97 balls in 4 Tests since 2022. 'Everyone else' = the batter's other 4,042 balls in Tests."
     },
     {
      "id": "ind-eng-test_m-jasprit-bumrah-joe-root",
@@ -853,8 +853,8 @@
       "England"
      ],
      "colors": [
-      null,
-      null
+      "#0A4DA2",
+      "#C8102E"
      ],
      "marquee": 2,
      "line": {
@@ -909,8 +909,8 @@
       "India"
      ],
      "colors": [
-      null,
-      null
+      "#0B2A6F",
+      "#E8701A"
      ],
      "marquee": 2,
      "line": {
@@ -919,7 +919,7 @@
       "outs": 1,
       "sr": 42.6,
       "dots": 72.3,
-      "since": 2025,
+      "since": 2022,
       "matches": 2
      },
      "h2h": {
@@ -949,22 +949,22 @@
       "restBalls": 3721,
       "strength": 1.214
      },
-     "sample": "94 balls in 2 Tests since 2025. 'Everyone else' = the batter's other 3,721 balls in Tests."
+     "sample": "94 balls in 2 Tests since 2022. 'Everyone else' = the batter's other 3,721 balls in Tests."
     },
     {
-     "id": "ind-eng-test_m-jc-tongue-ravindra-jadeja",
+     "id": "ind-eng-test_m-josh-tongue-ravindra-jadeja",
      "tab": "ind-eng",
      "comp": "test_m",
      "format": "Tests",
-     "bowler": "JC Tongue",
+     "bowler": "Josh Tongue",
      "batter": "Ravindra Jadeja",
      "teams": [
       "England",
       "India"
      ],
      "colors": [
-      null,
-      null
+      "#0B2A6F",
+      "#E8701A"
      ],
      "marquee": 1,
      "line": {
@@ -973,7 +973,7 @@
       "outs": 4,
       "sr": 76.4,
       "dots": 62.5,
-      "since": 2025,
+      "since": 2022,
       "matches": 3
      },
      "h2h": {
@@ -999,12 +999,12 @@
         "b": 93.6
        }
       ],
-      "verdict": "JC Tongue has the edge: a dismissal every 18 balls against Ravindra Jadeja; other bowlers need 94.",
+      "verdict": "Josh Tongue has the edge: a dismissal every 18 balls against Ravindra Jadeja; other bowlers need 94.",
       "edge": "bowler",
       "restBalls": 3743,
       "strength": 5.199
      },
-     "sample": "72 balls in 3 Tests since 2025. 'Everyone else' = the batter's other 3,743 balls in Tests."
+     "sample": "72 balls in 3 Tests since 2022. 'Everyone else' = the batter's other 3,743 balls in Tests."
     }
    ],
    "batter": [
@@ -1020,8 +1020,8 @@
       "India"
      ],
      "colors": [
-      null,
-      null
+      "#0B2A6F",
+      "#E8701A"
      ],
      "marquee": 2,
      "line": {
@@ -1075,8 +1075,8 @@
       "India"
      ],
      "colors": [
-      null,
-      null
+      "#0B2A6F",
+      "#E8701A"
      ],
      "marquee": 2,
      "line": {
@@ -1085,7 +1085,7 @@
       "outs": 0,
       "sr": 82.5,
       "dots": 62.9,
-      "since": 2024,
+      "since": 2022,
       "matches": 6
      },
      "h2h": {
@@ -1108,7 +1108,7 @@
       "restBalls": 3874,
       "strength": 1.335
      },
-     "sample": "97 balls in 6 Tests since 2024. 'Everyone else' = the batter's other 3,874 balls in Tests."
+     "sample": "97 balls in 6 Tests since 2022. 'Everyone else' = the batter's other 3,874 balls in Tests."
     },
     {
      "id": "ind-eng-test_m-mohammed-siraj-ben-stokes",
@@ -1122,8 +1122,8 @@
       "England"
      ],
      "colors": [
-      null,
-      null
+      "#0A4DA2",
+      "#C8102E"
      ],
      "marquee": 2,
      "line": {
@@ -1165,19 +1165,19 @@
      "sample": "148 balls in 6 Tests since 2022. 'Everyone else' = the batter's other 3,991 balls in Tests."
     },
     {
-     "id": "ind-eng-test_m-tw-hartley-rohit-sharma",
+     "id": "ind-eng-test_m-tom-hartley-rohit-sharma",
      "tab": "ind-eng",
      "comp": "test_m",
      "format": "Tests",
-     "bowler": "TW Hartley",
+     "bowler": "Tom Hartley",
      "batter": "Rohit Sharma",
      "teams": [
       "England",
       "India"
      ],
      "colors": [
-      null,
-      null
+      "#0B2A6F",
+      "#E8701A"
      ],
      "marquee": 1,
      "line": {
@@ -1186,7 +1186,7 @@
       "outs": 2,
       "sr": 66.2,
       "dots": 70.0,
-      "since": 2024,
+      "since": 2022,
       "matches": 5
      },
      "h2h": {
@@ -1212,12 +1212,12 @@
         "b": 48.4
        }
       ],
-      "verdict": "Rohit Sharma has the edge: out every 104 balls against TW Hartley, every 48 against everyone else.",
+      "verdict": "Rohit Sharma has the edge: out every 104 balls against Tom Hartley, every 48 against everyone else.",
       "edge": "batter",
       "restBalls": 1838,
       "strength": 2.14
      },
-     "sample": "207 balls in 5 Tests since 2024. 'Everyone else' = the batter's other 1,838 balls in Tests."
+     "sample": "207 balls in 5 Tests since 2022. 'Everyone else' = the batter's other 1,838 balls in Tests."
     },
     {
      "id": "ind-eng-test_m-mohammed-siraj-jonny-bairstow",
@@ -1231,8 +1231,8 @@
       "England"
      ],
      "colors": [
-      null,
-      null
+      "#0A4DA2",
+      "#C8102E"
      ],
      "marquee": 1,
      "line": {
@@ -1278,8 +1278,8 @@
       "India"
      ],
      "colors": [
-      null,
-      null
+      "#0B2A6F",
+      "#E8701A"
      ],
      "marquee": 1,
      "line": {
@@ -1288,7 +1288,7 @@
       "outs": 1,
       "sr": 257.1,
       "dots": 28.6,
-      "since": 2025,
+      "since": 2022,
       "matches": 7
      },
      "h2h": {
@@ -1318,7 +1318,7 @@
       "restBalls": 1251,
       "strength": 1.783
      },
-     "sample": "35 balls in 7 T20Is since 2025. 'Everyone else' = the batter's other 1,251 balls in T20Is."
+     "sample": "35 balls in 7 T20Is since 2022. 'Everyone else' = the batter's other 1,251 balls in T20Is."
     }
    ],
    "pairs": 136,
@@ -1352,8 +1352,8 @@
       "India"
      ],
      "colors": [
-      null,
-      null
+      "#01411C",
+      "#0A4DA2"
      ],
      "marquee": 2,
      "line": {
@@ -1362,7 +1362,7 @@
       "outs": 3,
       "sr": 85.4,
       "dots": 68.3,
-      "since": 2023,
+      "since": 2022,
       "matches": 4
      },
      "h2h": {
@@ -1393,7 +1393,7 @@
       "restBalls": 2424,
       "strength": 3.225
      },
-     "sample": "41 balls in 4 ODIs since 2023. 'Everyone else' = the batter's other 2,424 balls in ODIs."
+     "sample": "41 balls in 4 ODIs since 2022. 'Everyone else' = the batter's other 2,424 balls in ODIs."
     },
     {
      "id": "ind-pak-t20i_m-hardik-pandya-mohammad-rizwan",
@@ -1407,8 +1407,8 @@
       "Pakistan"
      ],
      "colors": [
-      null,
-      null
+      "#0A4DA2",
+      "#01411C"
      ],
      "marquee": 2,
      "line": {
@@ -1461,8 +1461,8 @@
       "India"
      ],
      "colors": [
-      null,
-      null
+      "#01411C",
+      "#0A4DA2"
      ],
      "marquee": 2,
      "line": {
@@ -1471,7 +1471,7 @@
       "outs": 2,
       "sr": 117.0,
       "dots": 66.0,
-      "since": 2023,
+      "since": 2022,
       "matches": 4
      },
      "h2h": {
@@ -1501,7 +1501,7 @@
       "restBalls": 3351,
       "strength": 2.386
      },
-     "sample": "53 balls in 4 ODIs since 2023. 'Everyone else' = the batter's other 3,351 balls in ODIs."
+     "sample": "53 balls in 4 ODIs since 2022. 'Everyone else' = the batter's other 3,351 balls in ODIs."
     },
     {
      "id": "ind-pak-t20i_m-arshdeep-singh-mohammad-rizwan",
@@ -1515,8 +1515,8 @@
       "Pakistan"
      ],
      "colors": [
-      null,
-      null
+      "#0A4DA2",
+      "#01411C"
      ],
      "marquee": 1,
      "line": {
@@ -1571,8 +1571,8 @@
       "India"
      ],
      "colors": [
-      null,
-      null
+      "#01411C",
+      "#0A4DA2"
      ],
      "marquee": 2,
      "line": {
@@ -1581,7 +1581,7 @@
       "outs": 1,
       "sr": 125.6,
       "dots": 32.6,
-      "since": 2023,
+      "since": 2022,
       "matches": 4
      },
      "h2h": {
@@ -1611,7 +1611,7 @@
       "restBalls": 2920,
       "strength": 1.257
      },
-     "sample": "43 balls in 4 ODIs since 2023. 'Everyone else' = the batter's other 2,920 balls in ODIs."
+     "sample": "43 balls in 4 ODIs since 2022. 'Everyone else' = the batter's other 2,920 balls in ODIs."
     }
    ],
    "pairs": 11,
@@ -1641,8 +1641,8 @@
       "England"
      ],
      "colors": [
-      null,
-      null
+      "#00704A",
+      "#C8102E"
      ],
      "marquee": 2,
      "line": {
@@ -1696,8 +1696,8 @@
       "England"
      ],
      "colors": [
-      null,
-      null
+      "#00704A",
+      "#C8102E"
      ],
      "marquee": 2,
      "line": {
@@ -1751,8 +1751,8 @@
       "Australia"
      ],
      "colors": [
-      null,
-      null
+      "#0B2A6F",
+      "#B8860B"
      ],
      "marquee": 2,
      "line": {
@@ -1761,7 +1761,7 @@
       "outs": 2,
       "sr": 57.1,
       "dots": 71.4,
-      "since": 2025,
+      "since": 2022,
       "matches": 3
      },
      "h2h": {
@@ -1792,7 +1792,7 @@
       "restBalls": 5289,
       "strength": 2.042
      },
-     "sample": "70 balls in 3 Tests since 2025. 'Everyone else' = the batter's other 5,289 balls in Tests."
+     "sample": "70 balls in 3 Tests since 2022. 'Everyone else' = the batter's other 5,289 balls in Tests."
     },
     {
      "id": "ashes-test_m-ben-stokes-marnus-labuschagne",
@@ -1806,8 +1806,8 @@
       "Australia"
      ],
      "colors": [
-      null,
-      null
+      "#0B2A6F",
+      "#B8860B"
      ],
      "marquee": 2,
      "line": {
@@ -1860,8 +1860,8 @@
       "England"
      ],
      "colors": [
-      null,
-      null
+      "#00704A",
+      "#C8102E"
      ],
      "marquee": 2,
      "line": {
@@ -1870,7 +1870,7 @@
       "outs": 2,
       "sr": 55.1,
       "dots": 67.3,
-      "since": 2023,
+      "since": 2022,
       "matches": 4
      },
      "h2h": {
@@ -1900,7 +1900,7 @@
       "restBalls": 7325,
       "strength": 1.68
      },
-     "sample": "98 balls in 4 Tests since 2023. 'Everyone else' = the batter's other 7,325 balls in Tests."
+     "sample": "98 balls in 4 Tests since 2022. 'Everyone else' = the batter's other 7,325 balls in Tests."
     },
     {
      "id": "ashes-test_m-mitchell-starc-harry-brook",
@@ -1914,8 +1914,8 @@
       "England"
      ],
      "colors": [
-      null,
-      null
+      "#00704A",
+      "#C8102E"
      ],
      "marquee": 2,
      "line": {
@@ -1924,7 +1924,7 @@
       "outs": 4,
       "sr": 87.5,
       "dots": 54.5,
-      "since": 2023,
+      "since": 2022,
       "matches": 9
      },
      "h2h": {
@@ -1954,7 +1954,7 @@
       "restBalls": 4006,
       "strength": 1.493
      },
-     "sample": "176 balls in 9 Tests since 2023. 'Everyone else' = the batter's other 4,006 balls in Tests."
+     "sample": "176 balls in 9 Tests since 2022. 'Everyone else' = the batter's other 4,006 balls in Tests."
     }
    ],
    "batter": [
@@ -1970,8 +1970,8 @@
       "Australia"
      ],
      "colors": [
-      null,
-      null
+      "#0B2A6F",
+      "#B8860B"
      ],
      "marquee": 2,
      "line": {
@@ -1980,7 +1980,7 @@
       "outs": 1,
       "sr": 96.6,
       "dots": 56.8,
-      "since": 2025,
+      "since": 2022,
       "matches": 5
      },
      "h2h": {
@@ -2010,7 +2010,7 @@
       "restBalls": 4307,
       "strength": 1.232
      },
-     "sample": "88 balls in 5 Tests since 2025. 'Everyone else' = the batter's other 4,307 balls in Tests."
+     "sample": "88 balls in 5 Tests since 2022. 'Everyone else' = the batter's other 4,307 balls in Tests."
     },
     {
      "id": "ashes-test_m-joe-root-usman-khawaja",
@@ -2024,8 +2024,8 @@
       "Australia"
      ],
      "colors": [
-      null,
-      null
+      "#0B2A6F",
+      "#B8860B"
      ],
      "marquee": 1,
      "line": {
@@ -2060,19 +2060,19 @@
      "sample": "132 balls in 5 Tests since 2022. 'Everyone else' = the batter's other 6,914 balls in Tests."
     },
     {
-     "id": "ashes-test_m-ba-carse-marnus-labuschagne",
+     "id": "ashes-test_m-brydon-carse-marnus-labuschagne",
      "tab": "ashes",
      "comp": "test_m",
      "format": "Tests",
-     "bowler": "BA Carse",
+     "bowler": "Brydon Carse",
      "batter": "Marnus Labuschagne",
      "teams": [
       "England",
       "Australia"
      ],
      "colors": [
-      null,
-      null
+      "#0B2A6F",
+      "#B8860B"
      ],
      "marquee": 1,
      "line": {
@@ -2081,7 +2081,7 @@
       "outs": 0,
       "sr": 72.2,
       "dots": 75.0,
-      "since": 2025,
+      "since": 2022,
       "matches": 5
      },
      "h2h": {
@@ -2099,12 +2099,12 @@
         "unit": "%"
        }
       ],
-      "verdict": "Marnus Labuschagne has the edge: strike rate 72 against BA Carse, 51 against everyone else, and 0 dismissals in 72 balls.",
+      "verdict": "Marnus Labuschagne has the edge: strike rate 72 against Brydon Carse, 51 against everyone else, and 0 dismissals in 72 balls.",
       "edge": "batter",
       "restBalls": 5287,
       "strength": 1.416
      },
-     "sample": "72 balls in 5 Tests since 2025. 'Everyone else' = the batter's other 5,287 balls in Tests."
+     "sample": "72 balls in 5 Tests since 2022. 'Everyone else' = the batter's other 5,287 balls in Tests."
     },
     {
      "id": "ashes-test_m-pat-cummins-moeen-ali",
@@ -2118,8 +2118,8 @@
       "England"
      ],
      "colors": [
-      null,
-      null
+      "#00704A",
+      "#C8102E"
      ],
      "marquee": 1,
      "line": {
@@ -2128,7 +2128,7 @@
       "outs": 1,
       "sr": 79.8,
       "dots": 67.9,
-      "since": 2023,
+      "since": 2022,
       "matches": 4
      },
      "h2h": {
@@ -2158,7 +2158,7 @@
       "restBalls": 192,
       "strength": 1.355
      },
-     "sample": "84 balls in 4 Tests since 2023. 'Everyone else' = the batter's other 192 balls in Tests."
+     "sample": "84 balls in 4 Tests since 2022. 'Everyone else' = the batter's other 192 balls in Tests."
     },
     {
      "id": "ashes-test_m-nathan-lyon-joe-root",
@@ -2172,8 +2172,8 @@
       "England"
      ],
      "colors": [
-      null,
-      null
+      "#00704A",
+      "#C8102E"
      ],
      "marquee": 1,
      "line": {
@@ -2226,8 +2226,8 @@
       "England"
      ],
      "colors": [
-      null,
-      null
+      "#00704A",
+      "#C8102E"
      ],
      "marquee": 1,
      "line": {
@@ -2236,7 +2236,7 @@
       "outs": 0,
       "sr": 85.5,
       "dots": 53.9,
-      "since": 2023,
+      "since": 2022,
       "matches": 4
      },
      "h2h": {
@@ -2259,7 +2259,7 @@
       "restBalls": 3970,
       "strength": 1.227
      },
-     "sample": "76 balls in 4 Tests since 2023. 'Everyone else' = the batter's other 3,970 balls in Tests."
+     "sample": "76 balls in 4 Tests since 2022. 'Everyone else' = the batter's other 3,970 balls in Tests."
     }
    ],
    "pairs": 99,
@@ -2289,8 +2289,8 @@
       "Gujarat Titans"
      ],
      "colors": [
-      null,
-      null
+      "#004BA0",
+      "#1B2133"
      ],
      "marquee": 2,
      "line": {
@@ -2344,8 +2344,8 @@
       "Gujarat Titans"
      ],
      "colors": [
-      null,
-      null
+      "#C0461A",
+      "#1B2133"
      ],
      "marquee": 2,
      "line": {
@@ -2398,8 +2398,8 @@
       "Mumbai Indians"
      ],
      "colors": [
-      null,
-      null
+      "#1B2133",
+      "#004BA0"
      ],
      "marquee": 2,
      "line": {
@@ -2453,8 +2453,8 @@
       "Royal Challengers Bengaluru"
      ],
      "colors": [
-      null,
-      null
+      "#1B2133",
+      "#C8102E"
      ],
      "marquee": 2,
      "line": {
@@ -2507,8 +2507,8 @@
       "Sunrisers Hyderabad"
      ],
      "colors": [
-      null,
-      null
+      "#1B2133",
+      "#C0461A"
      ],
      "marquee": 2,
      "line": {
@@ -2517,7 +2517,7 @@
       "outs": 1,
       "sr": 143.8,
       "dots": 28.1,
-      "since": 2023,
+      "since": 2022,
       "matches": 4
      },
      "h2h": {
@@ -2547,7 +2547,7 @@
       "restBalls": 1173,
       "strength": 1.181
      },
-     "sample": "32 balls in 4 IPL matches since 2023. 'Everyone else' = the batter's other 1,173 balls in IPL."
+     "sample": "32 balls in 4 IPL matches since 2022. 'Everyone else' = the batter's other 1,173 balls in IPL."
     },
     {
      "id": "ipl-ipl-bhuvneshwar-kumar-shubman-gill",
@@ -2561,8 +2561,8 @@
       "Gujarat Titans"
      ],
      "colors": [
-      null,
-      null
+      "#C8102E",
+      "#1B2133"
      ],
      "marquee": 1,
      "line": {
@@ -2618,8 +2618,8 @@
       "Royal Challengers Bengaluru"
      ],
      "colors": [
-      null,
-      null
+      "#17449B",
+      "#C8102E"
      ],
      "marquee": 2,
      "line": {
@@ -2628,7 +2628,7 @@
       "outs": 0,
       "sr": 190.3,
       "dots": 25.8,
-      "since": 2024,
+      "since": 2022,
       "matches": 4
      },
      "h2h": {
@@ -2651,7 +2651,7 @@
       "restBalls": 2060,
       "strength": 1.31
      },
-     "sample": "31 balls in 4 IPL matches since 2024. 'Everyone else' = the batter's other 2,060 balls in IPL."
+     "sample": "31 balls in 4 IPL matches since 2022. 'Everyone else' = the batter's other 2,060 balls in IPL."
     },
     {
      "id": "ipl-ipl-kuldeep-yadav-shubman-gill",
@@ -2665,8 +2665,8 @@
       "Gujarat Titans"
      ],
      "colors": [
-      null,
-      null
+      "#17449B",
+      "#1B2133"
      ],
      "marquee": 2,
      "line": {
@@ -2712,8 +2712,8 @@
       "Gujarat Titans"
      ],
      "colors": [
-      null,
-      null
+      "#B5121B",
+      "#1B2133"
      ],
      "marquee": 2,
      "line": {
@@ -2766,8 +2766,8 @@
       "Royal Challengers Bengaluru"
      ],
      "colors": [
-      null,
-      null
+      "#C2186F",
+      "#141414"
      ],
      "marquee": 2,
      "line": {
@@ -2776,7 +2776,7 @@
       "outs": 1,
       "sr": 167.6,
       "dots": 37.8,
-      "since": 2023,
+      "since": 2022,
       "matches": 4
      },
      "h2h": {
@@ -2806,7 +2806,7 @@
       "restBalls": 2054,
       "strength": 1.151
      },
-     "sample": "37 balls in 4 IPL matches since 2023. 'Everyone else' = the batter's other 2,054 balls in IPL."
+     "sample": "37 balls in 4 IPL matches since 2022. 'Everyone else' = the batter's other 2,054 balls in IPL."
     },
     {
      "id": "ipl-ipl-kagiso-rabada-devdutt-padikkal",
@@ -2820,8 +2820,8 @@
       "Royal Challengers Bengaluru"
      ],
      "colors": [
-      null,
-      null
+      "#1B2133",
+      "#C8102E"
      ],
      "marquee": 1,
      "line": {
@@ -2874,8 +2874,8 @@
       "Mumbai Indians"
      ],
      "colors": [
-      null,
-      null
+      "#C2186F",
+      "#004BA0"
      ],
      "marquee": 1,
      "line": {
@@ -2947,7 +2947,7 @@
       "outs": 3,
       "sr": 100.0,
       "dots": 50.0,
-      "since": 2023,
+      "since": 2022,
       "matches": 6
      },
      "h2h": {
@@ -2979,7 +2979,7 @@
       "restBalls": 476,
       "strength": 3.4
      },
-     "sample": "30 balls in 6 WPL matches since 2023. 'Everyone else' = the batter's other 476 balls in WPL."
+     "sample": "30 balls in 6 WPL matches since 2022. 'Everyone else' = the batter's other 476 balls in WPL."
     },
     {
      "id": "wpl-wpl-sophie-ecclestone-ellyse-perry",
@@ -3003,7 +3003,7 @@
       "outs": 2,
       "sr": 92.1,
       "dots": 42.1,
-      "since": 2023,
+      "since": 2022,
       "matches": 6
      },
      "h2h": {
@@ -3033,7 +3033,7 @@
       "restBalls": 693,
       "strength": 3.316
      },
-     "sample": "38 balls in 6 WPL matches since 2023. 'Everyone else' = the batter's other 693 balls in WPL."
+     "sample": "38 balls in 6 WPL matches since 2022. 'Everyone else' = the batter's other 693 balls in WPL."
     },
     {
      "id": "wpl-wpl-marizanne-kapp-nat-sciver-brunt",
@@ -3048,7 +3048,7 @@
      ],
      "colors": [
       "#17449B",
-      "#004BA0"
+      "#D1AB3E"
      ],
      "marquee": 2,
      "line": {
@@ -3057,7 +3057,7 @@
       "outs": 1,
       "sr": 80.0,
       "dots": 62.5,
-      "since": 2023,
+      "since": 2022,
       "matches": 8
      },
      "h2h": {
@@ -3087,7 +3087,7 @@
       "restBalls": 896,
       "strength": 1.836
      },
-     "sample": "40 balls in 8 WPL matches since 2023. 'Everyone else' = the batter's other 896 balls in WPL."
+     "sample": "40 balls in 8 WPL matches since 2022. 'Everyone else' = the batter's other 896 balls in WPL."
     },
     {
      "id": "wpl-wpl-hayley-matthews-smriti-mandhana",
@@ -3111,7 +3111,7 @@
       "outs": 2,
       "sr": 88.6,
       "dots": 57.1,
-      "since": 2023,
+      "since": 2022,
       "matches": 7
      },
      "h2h": {
@@ -3141,7 +3141,7 @@
       "restBalls": 713,
       "strength": 1.57
      },
-     "sample": "35 balls in 7 WPL matches since 2023. 'Everyone else' = the batter's other 713 balls in WPL."
+     "sample": "35 balls in 7 WPL matches since 2022. 'Everyone else' = the batter's other 713 balls in WPL."
     },
     {
      "id": "wpl-wpl-marizanne-kapp-harmanpreet-kaur",
@@ -3156,7 +3156,7 @@
      ],
      "colors": [
       "#17449B",
-      "#004BA0"
+      "#D1AB3E"
      ],
      "marquee": 2,
      "line": {
@@ -3165,7 +3165,7 @@
       "outs": 1,
       "sr": 94.4,
       "dots": 44.4,
-      "since": 2023,
+      "since": 2022,
       "matches": 7
      },
      "h2h": {
@@ -3195,7 +3195,7 @@
       "restBalls": 784,
       "strength": 1.566
      },
-     "sample": "36 balls in 7 WPL matches since 2023. 'Everyone else' = the batter's other 784 balls in WPL."
+     "sample": "36 balls in 7 WPL matches since 2022. 'Everyone else' = the batter's other 784 balls in WPL."
     },
     {
      "id": "wpl-wpl-nat-sciver-brunt-smriti-mandhana",
@@ -3219,7 +3219,7 @@
       "outs": 2,
       "sr": 111.4,
       "dots": 57.1,
-      "since": 2023,
+      "since": 2022,
       "matches": 9
      },
      "h2h": {
@@ -3249,7 +3249,7 @@
       "restBalls": 713,
       "strength": 1.239
      },
-     "sample": "35 balls in 9 WPL matches since 2023. 'Everyone else' = the batter's other 713 balls in WPL."
+     "sample": "35 balls in 9 WPL matches since 2022. 'Everyone else' = the batter's other 713 balls in WPL."
     }
    ],
    "batter": [
@@ -3266,7 +3266,7 @@
      ],
      "colors": [
       "#004BA0",
-      "#17449B"
+      "#EF1B23"
      ],
      "marquee": 1,
      "line": {
@@ -3275,7 +3275,7 @@
       "outs": 1,
       "sr": 216.1,
       "dots": 22.6,
-      "since": 2023,
+      "since": 2022,
       "matches": 5
      },
      "h2h": {
@@ -3305,7 +3305,7 @@
       "restBalls": 518,
       "strength": 1.59
      },
-     "sample": "31 balls in 5 WPL matches since 2023. 'Everyone else' = the batter's other 518 balls in WPL."
+     "sample": "31 balls in 5 WPL matches since 2022. 'Everyone else' = the batter's other 518 balls in WPL."
     },
     {
      "id": "wpl-wpl-rajeshwari-gayakwad-harmanpreet-kaur",
@@ -3329,7 +3329,7 @@
       "outs": 0,
       "sr": 220.6,
       "dots": 17.6,
-      "since": 2023,
+      "since": 2022,
       "matches": 5
      },
      "h2h": {
@@ -3352,7 +3352,7 @@
       "restBalls": 786,
       "strength": 1.551
      },
-     "sample": "34 balls in 5 WPL matches since 2023. 'Everyone else' = the batter's other 786 balls in WPL."
+     "sample": "34 balls in 5 WPL matches since 2022. 'Everyone else' = the batter's other 786 balls in WPL."
     },
     {
      "id": "wpl-wpl-deepti-sharma-ellyse-perry",
@@ -3376,7 +3376,7 @@
       "outs": 1,
       "sr": 182.9,
       "dots": 22.9,
-      "since": 2023,
+      "since": 2022,
       "matches": 4
      },
      "h2h": {
@@ -3406,7 +3406,7 @@
       "restBalls": 696,
       "strength": 1.402
      },
-     "sample": "35 balls in 4 WPL matches since 2023. 'Everyone else' = the batter's other 696 balls in WPL."
+     "sample": "35 balls in 4 WPL matches since 2022. 'Everyone else' = the batter's other 696 balls in WPL."
     },
     {
      "id": "wpl-wpl-jess-jonassen-ellyse-perry",
@@ -3430,7 +3430,7 @@
       "outs": 0,
       "sr": 181.6,
       "dots": 26.3,
-      "since": 2023,
+      "since": 2022,
       "matches": 6
      },
      "h2h": {
@@ -3453,7 +3453,7 @@
       "restBalls": 693,
       "strength": 1.394
      },
-     "sample": "38 balls in 6 WPL matches since 2023. 'Everyone else' = the batter's other 693 balls in WPL."
+     "sample": "38 balls in 6 WPL matches since 2022. 'Everyone else' = the batter's other 693 balls in WPL."
     },
     {
      "id": "wpl-wpl-deepti-sharma-hayley-matthews",
@@ -3477,7 +3477,7 @@
       "outs": 0,
       "sr": 161.8,
       "dots": 29.4,
-      "since": 2023,
+      "since": 2022,
       "matches": 6
      },
      "h2h": {
@@ -3500,7 +3500,7 @@
       "restBalls": 677,
       "strength": 1.349
      },
-     "sample": "34 balls in 6 WPL matches since 2023. 'Everyone else' = the batter's other 677 balls in WPL."
+     "sample": "34 balls in 6 WPL matches since 2022. 'Everyone else' = the batter's other 677 balls in WPL."
     },
     {
      "id": "wpl-wpl-ashleigh-gardner-harmanpreet-kaur",
@@ -3524,7 +3524,7 @@
       "outs": 1,
       "sr": 182.0,
       "dots": 20.0,
-      "since": 2023,
+      "since": 2022,
       "matches": 7
      },
      "h2h": {
@@ -3554,7 +3554,7 @@
       "restBalls": 770,
       "strength": 1.272
      },
-     "sample": "50 balls in 7 WPL matches since 2023. 'Everyone else' = the batter's other 770 balls in WPL."
+     "sample": "50 balls in 7 WPL matches since 2022. 'Everyone else' = the batter's other 770 balls in WPL."
     }
    ],
    "pairs": 76,
@@ -3814,7 +3814,7 @@
       "outs": 3,
       "sr": 125.0,
       "dots": 50.0,
-      "since": 2023,
+      "since": 2022,
       "matches": 5
      },
      "h2h": {
@@ -3845,7 +3845,7 @@
       "restBalls": 710,
       "strength": 1.707
      },
-     "sample": "32 balls in 5 BBL matches since 2023. 'Everyone else' = the batter's other 710 balls in BBL."
+     "sample": "32 balls in 5 BBL matches since 2022. 'Everyone else' = the batter's other 710 balls in BBL."
     },
     {
      "id": "bbl-bbl-michael-neser-josh-philippe",
@@ -3925,7 +3925,7 @@
       "outs": 1,
       "sr": 206.1,
       "dots": 21.2,
-      "since": 2024,
+      "since": 2022,
       "matches": 4
      },
      "h2h": {
@@ -3955,7 +3955,7 @@
       "restBalls": 843,
       "strength": 1.55
      },
-     "sample": "33 balls in 4 BBL matches since 2024. 'Everyone else' = the batter's other 843 balls in BBL."
+     "sample": "33 balls in 4 BBL matches since 2022. 'Everyone else' = the batter's other 843 balls in BBL."
     },
     {
      "id": "bbl-bbl-chris-jordan-marcus-stoinis",
@@ -3979,7 +3979,7 @@
       "outs": 1,
       "sr": 206.2,
       "dots": 21.9,
-      "since": 2023,
+      "since": 2022,
       "matches": 3
      },
      "h2h": {
@@ -4009,7 +4009,7 @@
       "restBalls": 712,
       "strength": 1.495
      },
-     "sample": "32 balls in 3 BBL matches since 2023. 'Everyone else' = the batter's other 712 balls in BBL."
+     "sample": "32 balls in 3 BBL matches since 2022. 'Everyone else' = the batter's other 712 balls in BBL."
     },
     {
      "id": "bbl-bbl-sean-abbott-david-warner",
@@ -4033,7 +4033,7 @@
       "outs": 1,
       "sr": 197.1,
       "dots": 38.2,
-      "since": 2023,
+      "since": 2022,
       "matches": 5
      },
      "h2h": {
@@ -4063,7 +4063,7 @@
       "restBalls": 673,
       "strength": 1.442
      },
-     "sample": "34 balls in 5 BBL matches since 2023. 'Everyone else' = the batter's other 673 balls in BBL."
+     "sample": "34 balls in 5 BBL matches since 2022. 'Everyone else' = the batter's other 673 balls in BBL."
     },
     {
      "id": "bbl-bbl-daniel-sams-matthew-wade",
@@ -4141,7 +4141,7 @@
       "outs": 1,
       "sr": 187.8,
       "dots": 22.0,
-      "since": 2025,
+      "since": 2022,
       "matches": 3
      },
      "h2h": {
@@ -4171,7 +4171,7 @@
       "restBalls": 666,
       "strength": 1.375
      },
-     "sample": "41 balls in 3 BBL matches since 2025. 'Everyone else' = the batter's other 666 balls in BBL."
+     "sample": "41 balls in 3 BBL matches since 2022. 'Everyone else' = the batter's other 666 balls in BBL."
     },
     {
      "id": "bbl-bbl-will-sutherland-matt-renshaw",
@@ -4228,5 +4228,5 @@
   }
  ],
  "_display": true,
- "_known": "477088220b"
+ "_known": "cb016675ee"
 }

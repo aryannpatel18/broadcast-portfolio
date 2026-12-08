@@ -25,7 +25,7 @@ from packs.recent import gap  # noqa: E402
 from packs.sections import MATCHUP_MIN  # noqa: E402
 from packs.current_squads import current_squads  # noqa: E402
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from h2h_common import pair  # noqa: E402
+from h2h_common import colour_pair, pair  # noqa: E402
 
 DATA = SITE / "src" / "data"
 M = matches()
@@ -41,6 +41,7 @@ FX = FX[(FX.team1 != "TBD") & (FX.status == "official")].copy()
 FX["slug"] = [slugify(r.date, r.team1, "v", r.team2, r.match_no) for r in FX.itertuples()]
 FEAT = pd.read_csv(ROOT / "data" / "featured_series.csv", dtype=str).fillna("").astype({"priority": int}).sort_values("priority")
 TC = pd.read_csv(ROOT / "data" / "team_colours.csv")
+WINDOW = "2022-01-01"
 COL = {(r.competition, r.team): r.primary for r in TC.itertuples()}
 ALL_T20 = {"male": ["t20i_m", "ipl", "bbl", "sa20", "cpl", "mlc", "ilt20"], "female": ["t20i_w", "wpl", "wbbl", "wcpl"]}
 CL = {"t20i_m": "T20I", "t20i_w": "T20I", "ipl": "IPL", "bbl": "BBL", "sa20": "SA20", "cpl": "CPL", "mlc": "MLC", "ilt20": "ILT20",
@@ -73,6 +74,7 @@ def balls(comps):
 def teams_of(pid, comps):
     """{competition: the player's latest team} for competitions he has played in during the last 24 months."""
     d = balls(comps)
+    d = d[d.date >= WINDOW]          # one window for every matchup on the site (Aryan, 9 Dec 2026): 2022 on
     b = d[(d.date > CUT) & (d.batter_id == pid)][["comp", "date", "batting_team"]].set_axis(["comp", "date", "team"], axis=1)
     w = d[(d.date > CUT) & (d.bowler_id == pid)][["comp", "date", "bowling_team"]].set_axis(["comp", "date", "team"], axis=1)
     x = pd.concat([b, w]).sort_values("date", kind="stable")
@@ -133,16 +135,17 @@ def matchups(stars, comps, fmt, key, national):
             continue
         cv = coverage(comps[0], (rb.team, rw.team), True, g.date.min(), END) if national else {"status": "unchecked", "note": "league matches not audited"}
         cs = [CL[c] for c in comps if (g.comp == c).any()]
-        since = int(g.date.min().year)
+        since = int(WINDOW[:4])
         plural = {"Test": "Tests", "ODI": "ODIs", "T20I": "T20Is"}.get(fmt, "T20s")
         lab = plural if national else "All T20 in the data"
         # H2H: shared maths and verdict wording (h2h_common.py), the batter against everyone else in the same competitions
         hp = pair(d, b, w, bn, wn)
+        hp["line"]["since"] = since
         hh, rn = hp["h2h"], hp["h2h"]["restBalls"]
         comp0 = comps[0] if len(comps) == 1 else None
         out.append({"id": f"{key}-mu-{slugify(wn, bn)}",
                     "h2h": {**hh,
-                            "colors": [COL.get((comp0, rw.team)), COL.get((comp0, rb.team))],
+                            "colors": colour_pair(comp0, rw.team, rb.team),
                             "sample": f"{n} balls in {g.match_id.nunique()} matches, {'/'.join(cs)}, since {since}. "
                                       f"'Everyone else' = the batter's other {rn:,} balls in the same competitions."}, "template": "star", "title": f"{wn} v {bn}", "bowler": wn, "batter": bn,
                     "teams": [rw.team, rb.team], "flag": bool(rb.note.startswith("limited") or rw.note.startswith("limited")),

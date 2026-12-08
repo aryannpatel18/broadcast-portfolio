@@ -22,6 +22,27 @@ const REQUEST = `mailto:${EMAIL}?subject=${encodeURIComponent("Notes pack reques
 export default function ContactPill() {
   const [open, setOpen] = useState(false);
   const pill = useRef(null), card = useRef(null);
+  const [clash, setClash] = useState(false);
+  // Never cover a control: while a link, button or input sits under the pill, the pill steps aside (fades, not clickable).
+  useEffect(() => {
+    let raf = 0;
+    const check = () => {
+      raf = 0;
+      const el = pill.current;
+      if (!el) return;
+      const r = el.getBoundingClientRect();
+      const pts = [[r.left + 4, r.top + 4], [r.right - 4, r.top + 4], [r.left + 4, r.bottom - 4], [r.right - 4, r.bottom - 4], [r.left + r.width / 2, r.top + r.height / 2]];
+      const hit = pts.some(([x, y]) => document.elementsFromPoint(x, y).some((n) => n !== el && !el.contains(n) && !card.current?.contains(n)
+        && n.matches?.("a, button, input, select, textarea, [role=tab], summary")));
+      setClash(hit);
+    };
+    const on = () => { if (!raf) raf = requestAnimationFrame(check); };
+    window.addEventListener("scroll", on, { passive: true });
+    window.addEventListener("resize", on);
+    const t = setInterval(on, 1000);       // content that loads or moves without a scroll
+    on();
+    return () => { window.removeEventListener("scroll", on); window.removeEventListener("resize", on); clearInterval(t); if (raf) cancelAnimationFrame(raf); };
+  }, []);
   useEffect(() => {
     if (!open) return undefined;
     card.current?.querySelector("a,button")?.focus();
@@ -43,7 +64,7 @@ export default function ContactPill() {
             <a href={LINKEDIN} className="btn btn-line" rel="noopener" target="_blank">LinkedIn</a>
           </div>
         </div>) : null}
-      <button ref={pill} type="button" className="contact-pill btn no-print" aria-expanded={open} aria-controls="contact-pop" onClick={() => setOpen((o) => !o)}>
+      <button ref={pill} type="button" className={`contact-pill btn no-print ${clash && !open ? "pill-away" : ""}`} tabIndex={clash && !open ? -1 : 0} aria-expanded={open} aria-controls="contact-pop" onClick={() => setOpen((o) => !o)}>
         Contact
       </button>
     </>

@@ -66,3 +66,29 @@ def pair(d, b, w, bn, wn, min_rest=60):
     return {"line": {"balls": n, "runs": runs, "outs": outs, "sr": sr, "dots": round(100 * dots / n, 1) if n else 0,
                      "since": int(g.date.min().year), "matches": int(g.match_id.nunique())},
             "h2h": {"how": how, "compare": compare, "verdict": verdict, "edge": edge, "restBalls": rn, "strength": round(strength, 3)}}
+
+
+# ---- Team colours (data/team_colours.csv): league rows by competition, national sides under "intl" (any format, either gender).
+import pandas as _pd
+from pathlib import Path as _Path
+_TC = _pd.read_csv(_Path(__file__).resolve().parents[2] / "data" / "team_colours.csv")
+_PRI = {(r.competition, r.team): r.primary for r in _TC.itertuples()}
+_SEC = {(r.competition, r.team): r.secondary for r in _TC.itertuples()}
+
+
+def _rgb(h):
+    h = h.lstrip("#")
+    return [int(h[i:i + 2], 16) for i in (0, 2, 4)]
+
+
+def _key(comp, team):
+    return (comp, team) if (comp, team) in _PRI else ("intl", team)
+
+
+def colour_pair(comp, a, b):
+    """Primary colours for teams a and b; when they clash (close in RGB), b gets its secondary colour."""
+    ka, kb = _key(comp, a), _key(comp, b)
+    ca, cb = _PRI.get(ka), _PRI.get(kb)
+    if ca and cb and sum((x - y) ** 2 for x, y in zip(_rgb(ca), _rgb(cb))) ** 0.5 < 90 and _SEC.get(kb) not in (None, "#FFFFFF"):
+        cb = _SEC[kb]
+    return [ca, cb]

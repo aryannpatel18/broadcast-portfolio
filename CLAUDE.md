@@ -192,6 +192,12 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   player who MADE them (batter for runs, bowler for a wicket/tight over), marquee makers only. Full names: `packs/display.py`
   adds Cricsheet register full names (data/external/cricsheet_register_names.csv) for initials-only scorecard names.
   TURNING POINTS rule 7 (moments.py): first-innings moments starting 8+ down, or reading <2% / >98%, are not scored (thin look-up).
+- **Story hero (9 Dec 2026, Aryan):** Home hero = `components/HeroStories.jsx`, 4 full-screen stories (stories.json `heroStories`:
+  Turning Point, Big moment, Match Swingers, Captain's Call; different marquee players), 8 s auto-advance. The 16:9 showcase moved
+  to "Broadcast graphics" after Big moments; under 640px it shows stacked native cards. Team colours: `data/team_colours.csv`
+  now has "intl" (12 national sides) and "ipl" rows; `h2h_common.colour_pair` (clash -> second team's secondary). Every matchup
+  uses matches since 2022 (series sets too). Name overrides for players missing from the register: `data/name_overrides.csv`.
+  Contact pill fades out while a control sits under it.
 - **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
   Graphics package, Storylines, WPL, About/Contact.
 

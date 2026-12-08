@@ -72,10 +72,10 @@
      "restBalls": 19633,
      "strength": 1.36,
      "colors": [
-      null,
-      null
+      "#0A4DA2",
+      "#00704A"
      ],
-     "sample": "806 balls in 14 matches, Test, since 2013. 'Everyone else' = the batter's other 19,633 balls in the same competitions."
+     "sample": "806 balls in 14 matches, Test, since 2022. 'Everyone else' = the batter's other 19,633 balls in the same competitions."
     },
     "template": "star",
     "title": "Ravindra Jadeja v Steve Smith",
@@ -93,7 +93,7 @@
       "outs": 8,
       "sr": 39.95,
       "dots": 76.6,
-      "since": 2013,
+      "since": 2022,
       "comps": [
        "Test"
       ],
@@ -177,10 +177,10 @@
         "restBalls": 19633,
         "strength": 1.36,
         "colors": [
-         null,
-         null
+         "#0A4DA2",
+         "#00704A"
         ],
-        "sample": "806 balls in 14 matches, Test, since 2013. 'Everyone else' = the batter's other 19,633 balls in the same competitions."
+        "sample": "806 balls in 14 matches, Test, since 2022. 'Everyone else' = the batter's other 19,633 balls in the same competitions."
        },
        "template": "star",
        "title": "Ravindra Jadeja v Steve Smith",
@@ -198,7 +198,7 @@
          "outs": 8,
          "sr": 39.95,
          "dots": 76.6,
-         "since": 2013,
+         "since": 2022,
          "comps": [
           "Test"
          ],
@@ -250,10 +250,10 @@
         "restBalls": 7054,
         "strength": 0.0,
         "colors": [
-         null,
-         null
+         "#00704A",
+         "#0A4DA2"
         ],
-        "sample": "431 balls in 17 matches, Test, since 2013. 'Everyone else' = the batter's other 7,054 balls in the same competitions."
+        "sample": "431 balls in 17 matches, Test, since 2022. 'Everyone else' = the batter's other 7,054 balls in the same competitions."
        },
        "template": "star",
        "title": "Nathan Lyon v Ravindra Jadeja",
@@ -271,7 +271,7 @@
          "outs": 7,
          "sr": 49.65,
          "dots": 74.7,
-         "since": 2013,
+         "since": 2022,
          "comps": [
           "Test"
          ],
@@ -322,10 +322,10 @@
         "restBalls": 4690,
         "strength": 1.18,
         "colors": [
-         null,
-         null
+         "#00704A",
+         "#0A4DA2"
         ],
-        "sample": "404 balls in 10 matches, Test, since 2018. 'Everyone else' = the batter's other 4,690 balls in the same competitions."
+        "sample": "404 balls in 10 matches, Test, since 2022. 'Everyone else' = the batter's other 4,690 balls in the same competitions."
        },
        "template": "star",
        "title": "Nathan Lyon v Rishabh Pant",
@@ -343,7 +343,7 @@
          "outs": 6,
          "sr": 63.86,
          "dots": 66.6,
-         "since": 2018,
+         "since": 2022,
          "comps": [
           "Test"
          ],
@@ -394,10 +394,10 @@
         "restBalls": 8934,
         "strength": 0.0,
         "colors": [
-         null,
-         null
+         "#0A4DA2",
+         "#00704A"
         ],
-        "sample": "388 balls in 11 matches, Test, since 2020. 'Everyone else' = the batter's other 8,934 balls in the same competitions."
+        "sample": "388 balls in 11 matches, Test, since 2022. 'Everyone else' = the batter's other 8,934 balls in the same competitions."
        },
        "template": "star",
        "title": "Mohammed Siraj v Marnus Labuschagne",
@@ -415,7 +415,7 @@
          "outs": 4,
          "sr": 48.71,
          "dots": 77.6,
-         "since": 2020,
+         "since": 2022,
          "comps": [
           "Test"
          ],
@@ -467,10 +467,10 @@
         "restBalls": 8208,
         "strength": 0.0,
         "colors": [
-         null,
-         null
+         "#00704A",
+         "#0A4DA2"
         ],
-        "sample": "348 balls in 11 matches, Test, since 2015. 'Everyone else' = the batter's other 8,208 balls in the same competitions."
+        "sample": "348 balls in 11 matches, Test, since 2022. 'Everyone else' = the batter's other 8,208 balls in the same competitions."
        },
        "template": "star",
        "title": "Mitchell Starc v KL Rahul",
@@ -488,7 +488,7 @@
          "outs": 6,
          "sr": 55.75,
          "dots": 74.7,
-         "since": 2015,
+         "since": 2022,
          "comps": [
           "Test"
          ],
@@ -539,10 +539,10 @@
         "restBalls": 8216,
         "strength": 0.0,
         "colors": [
-         null,
-         null
+         "#00704A",
+         "#0A4DA2"
         ],
-        "sample": "340 balls in 10 matches, Test, since 2017. 'Everyone else' = the batter's other 8,216 balls in the same competitions."
+        "sample": "340 balls in 10 matches, Test, since 2022. 'Everyone else' = the batter's other 8,216 balls in the same competitions."
        },
        "template": "star",
        "title": "Pat Cummins v KL Rahul",
@@ -560,7 +560,7 @@
          "outs": 5,
          "sr": 48.53,
          "dots": 79.7,
-         "since": 2017,
+         "since": 2022,
          "comps": [
           "Test"
          ],
@@ -621,10 +621,10 @@
          "restBalls": 6783,
          "strength": 1.729,
          "colors": [
-          null,
-          null
+          "#0A4DA2",
+          "#00704A"
          ],
-         "sample": "220 balls in 9 matches, Test, since 2018. 'Everyone else' = the batter's other 6,783 balls in the same competitions."
+         "sample": "220 balls in 9 matches, Test, since 2022. 'Everyone else' = the batter's other 6,783 balls in the same competitions."
         },
         "template": "star",
         "title": "Jasprit Bumrah v Travis Head",
@@ -642,7 +642,7 @@
           "outs": 6,
           "sr": 60.45,
           "dots": 70.0,
-          "since": 2018,
+          "since": 2022,
           "comps": [
            "Test"
           ],
@@ -692,10 +692,10 @@
          "restBalls": 20129,
          "strength": 1.367,
          "colors": [
-          null,
-          null
+          "#0A4DA2",
+          "#00704A"
          ],
-         "sample": "310 balls in 11 matches, Test, since 2020. 'Everyone else' = the batter's other 20,129 balls in the same competitions."
+         "sample": "310 balls in 11 matches, Test, since 2022. 'Everyone else' = the batter's other 20,129 balls in the same competitions."
         },
         "template": "star",
         "title": "Mohammed Siraj v Steve Smith",
@@ -713,7 +713,7 @@
           "outs": 4,
           "sr": 46.77,
           "dots": 76.8,
-          "since": 2020,
+          "since": 2022,
           "comps": [
            "Test"
           ],
@@ -765,10 +765,10 @@
          "restBalls": 19633,
          "strength": 1.36,
          "colors": [
-          null,
-          null
+          "#0A4DA2",
+          "#00704A"
          ],
-         "sample": "806 balls in 14 matches, Test, since 2013. 'Everyone else' = the batter's other 19,633 balls in the same competitions."
+         "sample": "806 balls in 14 matches, Test, since 2022. 'Everyone else' = the batter's other 19,633 balls in the same competitions."
         },
         "template": "star",
         "title": "Ravindra Jadeja v Steve Smith",
@@ -786,7 +786,7 @@
           "outs": 8,
           "sr": 39.95,
           "dots": 76.6,
-          "since": 2013,
+          "since": 2022,
           "comps": [
            "Test"
           ],
@@ -1398,10 +1398,10 @@
      "restBalls": 5393,
      "strength": 2.763,
      "colors": [
-      null,
-      null
+      "#0A4DA2",
+      "#A67C00"
      ],
-     "sample": "64 balls in 9 matches, ODI, since 2023. 'Everyone else' = the batter's other 5,393 balls in the same competitions."
+     "sample": "64 balls in 9 matches, ODI, since 2022. 'Everyone else' = the batter's other 5,393 balls in the same competitions."
     },
     "template": "star",
     "title": "Mohammed Siraj v Kusal Mendis",
@@ -1419,7 +1419,7 @@
       "outs": 4,
       "sr": 35.94,
       "dots": 76.6,
-      "since": 2023,
+      "since": 2022,
       "comps": [
        "ODI"
       ],
@@ -1502,10 +1502,10 @@
         "restBalls": 5393,
         "strength": 2.763,
         "colors": [
-         null,
-         null
+         "#0A4DA2",
+         "#A67C00"
         ],
-        "sample": "64 balls in 9 matches, ODI, since 2023. 'Everyone else' = the batter's other 5,393 balls in the same competitions."
+        "sample": "64 balls in 9 matches, ODI, since 2022. 'Everyone else' = the batter's other 5,393 balls in the same competitions."
        },
        "template": "star",
        "title": "Mohammed Siraj v Kusal Mendis",
@@ -1523,7 +1523,7 @@
          "outs": 4,
          "sr": 35.94,
          "dots": 76.6,
-         "since": 2023,
+         "since": 2022,
          "comps": [
           "ODI"
          ],
@@ -1574,10 +1574,10 @@
         "restBalls": 1762,
         "strength": 2.622,
         "colors": [
-         null,
-         null
+         "#0A4DA2",
+         "#A67C00"
         ],
-        "sample": "56 balls in 6 matches, ODI, since 2023. 'Everyone else' = the batter's other 1,762 balls in the same competitions."
+        "sample": "56 balls in 6 matches, ODI, since 2022. 'Everyone else' = the batter's other 1,762 balls in the same competitions."
        },
        "template": "star",
        "title": "Mohammed Siraj v Avishka Fernando",
@@ -1595,7 +1595,7 @@
          "outs": 4,
          "sr": 114.29,
          "dots": 60.7,
-         "since": 2023,
+         "since": 2022,
          "comps": [
           "ODI"
          ],
@@ -1646,10 +1646,10 @@
         "restBalls": 3422,
         "strength": 2.306,
         "colors": [
-         null,
-         null
+         "#0B2F6B",
+         "#E8701A"
         ],
-        "sample": "53 balls in 5 matches, ODI, since 2023. 'Everyone else' = the batter's other 3,422 balls in the same competitions."
+        "sample": "53 balls in 5 matches, ODI, since 2022. 'Everyone else' = the batter's other 3,422 balls in the same competitions."
        },
        "template": "star",
        "title": "Dunith Wellalage v Shubman Gill",
@@ -1667,7 +1667,7 @@
          "outs": 2,
          "sr": 84.91,
          "dots": 56.6,
-         "since": 2023,
+         "since": 2022,
          "comps": [
           "ODI"
          ],
@@ -1717,10 +1717,10 @@
         "restBalls": 5408,
         "strength": 1.444,
         "colors": [
-         null,
-         null
+         "#0A4DA2",
+         "#A67C00"
         ],
-        "sample": "49 balls in 5 matches, ODI, since 2017. 'Everyone else' = the batter's other 5,408 balls in the same competitions."
+        "sample": "49 balls in 5 matches, ODI, since 2022. 'Everyone else' = the batter's other 5,408 balls in the same competitions."
        },
        "template": "star",
        "title": "Axar Patel v Kusal Mendis",
@@ -1738,7 +1738,7 @@
          "outs": 1,
          "sr": 61.22,
          "dots": 61.2,
-         "since": 2017,
+         "since": 2022,
          "comps": [
           "ODI"
          ],
@@ -1788,10 +1788,10 @@
         "restBalls": 501,
         "strength": 0.0,
         "colors": [
-         null,
-         null
+         "#0A4DA2",
+         "#A67C00"
         ],
-        "sample": "49 balls in 5 matches, ODI, since 2023. 'Everyone else' = the batter's other 501 balls in the same competitions."
+        "sample": "49 balls in 5 matches, ODI, since 2022. 'Everyone else' = the batter's other 501 balls in the same competitions."
        },
        "template": "star",
        "title": "Kuldeep Yadav v Dunith Wellalage",
@@ -1809,7 +1809,7 @@
          "outs": 1,
          "sr": 77.55,
          "dots": 55.1,
-         "since": 2023,
+         "since": 2022,
          "comps": [
           "ODI"
          ],
@@ -1852,10 +1852,10 @@
         "restBalls": 1773,
         "strength": 0.0,
         "colors": [
-         null,
-         null
+         "#0A4DA2",
+         "#A67C00"
         ],
-        "sample": "45 balls in 2 matches, ODI, since 2024. 'Everyone else' = the batter's other 1,773 balls in the same competitions."
+        "sample": "45 balls in 2 matches, ODI, since 2022. 'Everyone else' = the batter's other 1,773 balls in the same competitions."
        },
        "template": "star",
        "title": "Axar Patel v Avishka Fernando",
@@ -1873,7 +1873,7 @@
          "outs": 0,
          "sr": 48.89,
          "dots": 62.2,
-         "since": 2024,
+         "since": 2022,
          "comps": [
           "ODI"
          ],
@@ -1936,10 +1936,10 @@
          "restBalls": 5393,
          "strength": 2.763,
          "colors": [
-          null,
-          null
+          "#0A4DA2",
+          "#A67C00"
          ],
-         "sample": "64 balls in 9 matches, ODI, since 2023. 'Everyone else' = the batter's other 5,393 balls in the same competitions."
+         "sample": "64 balls in 9 matches, ODI, since 2022. 'Everyone else' = the batter's other 5,393 balls in the same competitions."
         },
         "template": "star",
         "title": "Mohammed Siraj v Kusal Mendis",
@@ -1957,7 +1957,7 @@
           "outs": 4,
           "sr": 35.94,
           "dots": 76.6,
-          "since": 2023,
+          "since": 2022,
           "comps": [
            "ODI"
           ],
@@ -2008,10 +2008,10 @@
          "restBalls": 1762,
          "strength": 2.622,
          "colors": [
-          null,
-          null
+          "#0A4DA2",
+          "#A67C00"
          ],
-         "sample": "56 balls in 6 matches, ODI, since 2023. 'Everyone else' = the batter's other 1,762 balls in the same competitions."
+         "sample": "56 balls in 6 matches, ODI, since 2022. 'Everyone else' = the batter's other 1,762 balls in the same competitions."
         },
         "template": "star",
         "title": "Mohammed Siraj v Avishka Fernando",
@@ -2029,7 +2029,7 @@
           "outs": 4,
           "sr": 114.29,
           "dots": 60.7,
-          "since": 2023,
+          "since": 2022,
           "comps": [
            "ODI"
           ],
@@ -2080,10 +2080,10 @@
          "restBalls": 3422,
          "strength": 2.306,
          "colors": [
-          null,
-          null
+          "#0B2F6B",
+          "#E8701A"
          ],
-         "sample": "53 balls in 5 matches, ODI, since 2023. 'Everyone else' = the batter's other 3,422 balls in the same competitions."
+         "sample": "53 balls in 5 matches, ODI, since 2022. 'Everyone else' = the batter's other 3,422 balls in the same competitions."
         },
         "template": "star",
         "title": "Dunith Wellalage v Shubman Gill",
@@ -2101,7 +2101,7 @@
           "outs": 2,
           "sr": 84.91,
           "dots": 56.6,
-          "since": 2023,
+          "since": 2022,
           "comps": [
            "ODI"
           ],
@@ -2144,10 +2144,10 @@
          "restBalls": 12677,
          "strength": 1.178,
          "colors": [
-          null,
-          null
+          "#0B2F6B",
+          "#E8701A"
          ],
-         "sample": "44 balls in 2 matches, ODI, since 2017. 'Everyone else' = the batter's other 12,677 balls in the same competitions."
+         "sample": "44 balls in 2 matches, ODI, since 2022. 'Everyone else' = the batter's other 12,677 balls in the same competitions."
         },
         "template": "star",
         "title": "Dushmantha Chameera v Rohit Sharma",
@@ -2165,7 +2165,7 @@
           "outs": 0,
           "sr": 109.09,
           "dots": 52.3,
-          "since": 2017,
+          "since": 2022,
           "comps": [
            "ODI"
           ],
@@ -3084,7 +3084,7 @@
          null,
          null
         ],
-        "sample": "93 balls in 14 matches, T20I/IPL/BBL/ILT20, since 2016. 'Everyone else' = the batter's other 5,402 balls in the same competitions."
+        "sample": "93 balls in 14 matches, T20I/IPL/BBL/ILT20, since 2022. 'Everyone else' = the batter's other 5,402 balls in the same competitions."
        },
        "template": "star",
        "title": "Chris Jordan v Marcus Stoinis",
@@ -3102,7 +3102,7 @@
          "outs": 2,
          "sr": 227.96,
          "dots": 20.4,
-         "since": 2016,
+         "since": 2022,
          "comps": [
           "T20I",
           "IPL",
@@ -3160,7 +3160,7 @@
          null,
          null
         ],
-        "sample": "84 balls in 12 matches, T20I/IPL/BBL, since 2018. 'Everyone else' = the batter's other 5,859 balls in the same competitions."
+        "sample": "84 balls in 12 matches, T20I/IPL/BBL, since 2022. 'Everyone else' = the batter's other 5,859 balls in the same competitions."
        },
        "template": "star",
        "title": "Chris Jordan v Glenn Maxwell",
@@ -3178,7 +3178,7 @@
          "outs": 4,
          "sr": 177.38,
          "dots": 27.4,
-         "since": 2018,
+         "since": 2022,
          "comps": [
           "T20I",
           "IPL",
@@ -3235,7 +3235,7 @@
          null,
          null
         ],
-        "sample": "82 balls in 15 matches, CPL, since 2018. 'Everyone else' = the batter's other 4,166 balls in the same competitions."
+        "sample": "82 balls in 15 matches, CPL, since 2022. 'Everyone else' = the batter's other 4,166 balls in the same competitions."
        },
        "template": "star",
        "title": "Chris Green v Shai Hope",
@@ -3253,7 +3253,7 @@
          "outs": 3,
          "sr": 118.29,
          "dots": 37.8,
-         "since": 2018,
+         "since": 2022,
          "comps": [
           "CPL"
          ],
@@ -3307,7 +3307,7 @@
          null,
          null
         ],
-        "sample": "80 balls in 13 matches, BBL, since 2015. 'Everyone else' = the batter's other 5,863 balls in the same competitions."
+        "sample": "80 balls in 13 matches, BBL, since 2022. 'Everyone else' = the batter's other 5,863 balls in the same competitions."
        },
        "template": "star",
        "title": "Ben Dwarshuis v Glenn Maxwell",
@@ -3325,7 +3325,7 @@
          "outs": 4,
          "sr": 202.5,
          "dots": 30.0,
-         "since": 2015,
+         "since": 2022,
          "comps": [
           "BBL"
          ],
@@ -3380,7 +3380,7 @@
          null,
          null
         ],
-        "sample": "72 balls in 11 matches, IPL/BBL, since 2017. 'Everyone else' = the batter's other 2,179 balls in the same competitions."
+        "sample": "72 balls in 11 matches, IPL/BBL, since 2022. 'Everyone else' = the batter's other 2,179 balls in the same competitions."
        },
        "template": "star",
        "title": "Daniel Sams v Josh Philippe",
@@ -3398,7 +3398,7 @@
          "outs": 3,
          "sr": 119.44,
          "dots": 44.4,
-         "since": 2017,
+         "since": 2022,
          "comps": [
           "IPL",
           "BBL"
@@ -3453,7 +3453,7 @@
          null,
          null
         ],
-        "sample": "72 balls in 15 matches, BBL, since 2014. 'Everyone else' = the batter's other 1,789 balls in the same competitions."
+        "sample": "72 balls in 15 matches, BBL, since 2022. 'Everyone else' = the batter's other 1,789 balls in the same competitions."
        },
        "template": "star",
        "title": "Sean Abbott v Ashton Turner",
@@ -3471,7 +3471,7 @@
          "outs": 4,
          "sr": 169.44,
          "dots": 26.4,
-         "since": 2014,
+         "since": 2022,
          "comps": [
           "BBL"
          ],
@@ -3540,7 +3540,7 @@
           null,
           null
          ],
-         "sample": "56 balls in 10 matches, BBL, since 2021. 'Everyone else' = the batter's other 2,195 balls in the same competitions."
+         "sample": "56 balls in 10 matches, BBL, since 2022. 'Everyone else' = the batter's other 2,195 balls in the same competitions."
         },
         "template": "star",
         "title": "Jason Behrendorff v Josh Philippe",
@@ -3558,7 +3558,7 @@
           "outs": 6,
           "sr": 92.86,
           "dots": 51.8,
-          "since": 2021,
+          "since": 2022,
           "comps": [
            "BBL"
           ],
@@ -3613,7 +3613,7 @@
           null,
           null
          ],
-         "sample": "41 balls in 9 matches, BBL, since 2018. 'Everyone else' = the batter's other 2,759 balls in the same competitions."
+         "sample": "41 balls in 9 matches, BBL, since 2022. 'Everyone else' = the batter's other 2,759 balls in the same competitions."
         },
         "template": "star",
         "title": "Peter Siddle v Ben McDermott",
@@ -3631,7 +3631,7 @@
           "outs": 3,
           "sr": 100.0,
           "dots": 39.0,
-          "since": 2018,
+          "since": 2022,
           "comps": [
            "BBL"
           ],
@@ -3686,7 +3686,7 @@
           null,
           null
          ],
-         "sample": "49 balls in 9 matches, T20I/IPL/BBL/ILT20, since 2017. 'Everyone else' = the batter's other 2,605 balls in the same competitions."
+         "sample": "49 balls in 9 matches, T20I/IPL/BBL/ILT20, since 2022. 'Everyone else' = the batter's other 2,605 balls in the same competitions."
         },
         "template": "star",
         "title": "Adam Zampa v Sam Billings",
@@ -3704,7 +3704,7 @@
           "outs": 4,
           "sr": 106.12,
           "dots": 24.5,
-          "since": 2017,
+          "since": 2022,
           "comps": [
            "T20I",
            "IPL",
@@ -3761,7 +3761,7 @@
           null,
           null
          ],
-         "sample": "93 balls in 14 matches, T20I/IPL/BBL/ILT20, since 2016. 'Everyone else' = the batter's other 5,402 balls in the same competitions."
+         "sample": "93 balls in 14 matches, T20I/IPL/BBL/ILT20, since 2022. 'Everyone else' = the batter's other 5,402 balls in the same competitions."
         },
         "template": "star",
         "title": "Chris Jordan v Marcus Stoinis",
@@ -3779,7 +3779,7 @@
           "outs": 2,
           "sr": 227.96,
           "dots": 20.4,
-          "since": 2016,
+          "since": 2022,
           "comps": [
            "T20I",
            "IPL",
@@ -3909,7 +3909,7 @@
           null,
           null
          ],
-         "sample": "44 balls in 6 matches, BBL, since 2019. 'Everyone else' = the batter's other 2,756 balls in the same competitions."
+         "sample": "44 balls in 6 matches, BBL, since 2022. 'Everyone else' = the batter's other 2,756 balls in the same competitions."
         },
         "template": "star",
         "title": "Lloyd Pope v Ben McDermott",
@@ -3927,7 +3927,7 @@
           "outs": 1,
           "sr": 202.27,
           "dots": 22.7,
-          "since": 2019,
+          "since": 2022,
           "comps": [
            "BBL"
           ],
@@ -4624,7 +4624,7 @@
          null,
          null
         ],
-        "sample": "201 balls in 31 matches, T20I/WPL/WBBL/WCPL, since 2016. 'Everyone else' = the batter's other 5,133 balls in the same competitions."
+        "sample": "201 balls in 31 matches, T20I/WPL/WBBL/WCPL, since 2022. 'Everyone else' = the batter's other 5,133 balls in the same competitions."
        },
        "template": "star",
        "title": "Marizanne Kapp v Hayley Matthews",
@@ -4642,7 +4642,7 @@
          "outs": 11,
          "sr": 102.49,
          "dots": 54.2,
-         "since": 2016,
+         "since": 2022,
          "comps": [
           "T20I",
           "WPL",
@@ -4701,7 +4701,7 @@
          null,
          null
         ],
-        "sample": "194 balls in 26 matches, T20I/WPL/WBBL, since 2016. 'Everyone else' = the batter's other 7,545 balls in the same competitions."
+        "sample": "194 balls in 26 matches, T20I/WPL/WBBL, since 2022. 'Everyone else' = the batter's other 7,545 balls in the same competitions."
        },
        "template": "star",
        "title": "Deepti Sharma v Beth Mooney",
@@ -4719,7 +4719,7 @@
          "outs": 6,
          "sr": 119.59,
          "dots": 35.1,
-         "since": 2016,
+         "since": 2022,
          "comps": [
           "T20I",
           "WPL",
@@ -4777,7 +4777,7 @@
          null,
          null
         ],
-        "sample": "194 balls in 24 matches, T20I/WPL/WBBL, since 2018. 'Everyone else' = the batter's other 7,545 balls in the same competitions."
+        "sample": "194 balls in 24 matches, T20I/WPL/WBBL, since 2022. 'Everyone else' = the batter's other 7,545 balls in the same competitions."
        },
        "template": "star",
        "title": "Marizanne Kapp v Beth Mooney",
@@ -4795,7 +4795,7 @@
          "outs": 4,
          "sr": 108.25,
          "dots": 49.0,
-         "since": 2018,
+         "since": 2022,
          "comps": [
           "T20I",
           "WPL",
@@ -4852,7 +4852,7 @@
          null,
          null
         ],
-        "sample": "171 balls in 29 matches, T20I/WPL/WBBL, since 2018. 'Everyone else' = the batter's other 4,813 balls in the same competitions."
+        "sample": "171 balls in 29 matches, T20I/WPL/WBBL, since 2022. 'Everyone else' = the batter's other 4,813 balls in the same competitions."
        },
        "template": "star",
        "title": "Ashleigh Gardner v Smriti Mandhana",
@@ -4870,7 +4870,7 @@
          "outs": 8,
          "sr": 102.92,
          "dots": 48.5,
-         "since": 2018,
+         "since": 2022,
          "comps": [
           "T20I",
           "WPL",
@@ -4926,7 +4926,7 @@
          null,
          null
         ],
-        "sample": "152 balls in 30 matches, T20I/WPL/WBBL, since 2018. 'Everyone else' = the batter's other 4,849 balls in the same competitions."
+        "sample": "152 balls in 30 matches, T20I/WPL/WBBL, since 2022. 'Everyone else' = the batter's other 4,849 balls in the same competitions."
        },
        "template": "star",
        "title": "Ashleigh Gardner v Harmanpreet Kaur",
@@ -4944,7 +4944,7 @@
          "outs": 5,
          "sr": 164.47,
          "dots": 30.9,
-         "since": 2018,
+         "since": 2022,
          "comps": [
           "T20I",
           "WPL",
@@ -5001,7 +5001,7 @@
          null,
          null
         ],
-        "sample": "142 balls in 20 matches, T20I/WPL/WBBL/WCPL, since 2016. 'Everyone else' = the batter's other 5,893 balls in the same competitions."
+        "sample": "142 balls in 20 matches, T20I/WPL/WBBL/WCPL, since 2022. 'Everyone else' = the batter's other 5,893 balls in the same competitions."
        },
        "template": "star",
        "title": "Shabnim Ismail v Meg Lanning",
@@ -5019,7 +5019,7 @@
          "outs": 3,
          "sr": 105.63,
          "dots": 56.3,
-         "since": 2016,
+         "since": 2022,
          "comps": [
           "T20I",
           "WPL",
@@ -5088,7 +5088,7 @@
           null,
           null
          ],
-         "sample": "115 balls in 21 matches, T20I/WPL/WBBL, since 2019. 'Everyone else' = the batter's other 4,886 balls in the same competitions."
+         "sample": "115 balls in 21 matches, T20I/WPL/WBBL, since 2022. 'Everyone else' = the batter's other 4,886 balls in the same competitions."
         },
         "template": "star",
         "title": "Annabel Sutherland v Harmanpreet Kaur",
@@ -5106,7 +5106,7 @@
           "outs": 7,
           "sr": 126.96,
           "dots": 41.7,
-          "since": 2019,
+          "since": 2022,
           "comps": [
            "T20I",
            "WPL",
@@ -5164,7 +5164,7 @@
           null,
           null
          ],
-         "sample": "101 balls in 16 matches, T20I/WPL, since 2019. 'Everyone else' = the batter's other 3,241 balls in the same competitions."
+         "sample": "101 balls in 16 matches, T20I/WPL, since 2022. 'Everyone else' = the batter's other 3,241 balls in the same competitions."
         },
         "template": "star",
         "title": "Shabnim Ismail v Shafali Verma",
@@ -5182,7 +5182,7 @@
           "outs": 7,
           "sr": 108.91,
           "dots": 62.4,
-          "since": 2019,
+          "since": 2022,
           "comps": [
            "T20I",
            "WPL"
@@ -5239,7 +5239,7 @@
           null,
           null
          ],
-         "sample": "98 balls in 16 matches, T20I/WPL, since 2020. 'Everyone else' = the batter's other 3,244 balls in the same competitions."
+         "sample": "98 balls in 16 matches, T20I/WPL, since 2022. 'Everyone else' = the batter's other 3,244 balls in the same competitions."
         },
         "template": "star",
         "title": "Sophie Ecclestone v Shafali Verma",
@@ -5257,7 +5257,7 @@
           "outs": 4,
           "sr": 102.04,
           "dots": 53.1,
-          "since": 2020,
+          "since": 2022,
           "comps": [
            "T20I",
            "WPL"
@@ -5701,5 +5701,5 @@
   }
  ],
  "_display": true,
- "_known": "477088220b"
+ "_known": "cb016675ee"
 }

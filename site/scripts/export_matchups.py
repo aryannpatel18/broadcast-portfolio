@@ -27,7 +27,7 @@ from packs.data import deliveries, matches, slugify  # noqa: E402
 from packs.display import text as display_text  # noqa: E402
 from packs.recent import gap  # noqa: E402
 from packs.sections import MATCHUP_MIN  # noqa: E402
-from h2h_common import pair  # noqa: E402
+from h2h_common import colour_pair, pair  # noqa: E402
 
 OUT = SITE / "public" / "data" / "matchups.json"
 M = matches()
@@ -110,13 +110,14 @@ def cards_for(tab):
             bn, wn = nm(bt, last.batter), nm(bw, last.bowler)
             # the comparison: the batter against everyone else in the same competition (international tabs: all opponents)
             p = pair(d, bt, bw, bn, wn)
+            p["line"]["since"] = int(SINCE[:4])   # the window, not the first meeting: one label everywhere
             assert p["line"]["balls"] == int(n), (bn, wn)
             if not p["h2h"]["compare"]:
                 continue
             mq = int(bt in MARQUEE) + int(bw in MARQUEE)
             out.append({"id": f"{tab['key']}-{c}-{slugify(wn, bn)}", "tab": tab["key"], "comp": c, "format": lab,
                         "bowler": wn, "batter": bn, "teams": [bowl_team, bat_team],
-                        "colors": [COL.get((c, bowl_team)), COL.get((c, bat_team))], "marquee": mq,
+                        "colors": colour_pair(c, bowl_team, bat_team), "marquee": mq,
                         **p, "sample": f"{p['line']['balls']} balls in {p['line']['matches']} {lab if lab.endswith('s') else lab + ' matches'} since {p['line']['since']}. "
                                       f"'Everyone else' = the batter's other {p['h2h']['restBalls']:,} balls in {lab}.",
                         "_p": (bt, bw)})
