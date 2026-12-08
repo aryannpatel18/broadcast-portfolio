@@ -68,12 +68,12 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 | style="text-align:left" | [[#England in Australia|13 November 2026]]
 | style="text-align:left" | {{cr|AUS}}
 | style="text-align:left" | {{cr|ENG}}
-| [1] || 1–2 [3] || [5]
+| [1] || 1–2 [3] || 2–3 [5]
 |-
 | style="text-align:left" | [[#Bangladesh in South Africa|15 November 2026]]
 | style="text-align:left" | {{cr|SA}}
 | style="text-align:left" | {{cr|BAN}}
-| 2–0 [2] || [3] || [3]
+| 2–0 [2] || 3–0 [3] || [3]
 |-
 | style="text-align:left" | [[#New Zealand in Australia|9 December 2026]]
 | style="text-align:left" | {{cr|AUS}}
@@ -264,8 +264,8 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 | style="text-align:left" colspan=4 | {{flagicon|UAE}} [[2026 Women's Emerging Nations Trophy]]
 | style="text-align:left" | {{crw|SL}}
 |-
-| style="text-align:left" | [[#2026 Under-19 Women's T20 Asia Cup|December 2026]]
-| style="text-align:left" colspan=4 | {{flagicon|UAE}} [[2026 Under-19 Women's T20 Asia Cup]]
+| style="text-align:left" | [[#2026 ACC Under-19 Women's T20 Asia Cup|December 2026]]
+| style="text-align:left" colspan=4 | {{flagicon|UAE}} [[2026 ACC Under-19 Women's T20 Asia Cup|2026 Under-19 Women's T20 Asia Cup]]
 | style="text-align:left" | 
 |-
 |- style="text-align:left"
@@ -937,7 +937,7 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 |-
 | [https://www.cricinfo.com/ci/engine/match/1528709.html T20I 4238] || 29 November || [[Sydney Cricket Ground]], [[Sydney]] || {{cr|ENG}} by 7 runs
 |-
-| [https://www.cricinfo.com/ci/engine/match/1528710.html T20I 4239] || 2 December || [[Manuka Oval]], [[Canberra]] ||
+| [https://www.cricinfo.com/ci/engine/match/1528710.html T20I 4239] || 2 December || [[Manuka Oval]], [[Canberra]] || {{cr|AUS}} by 33 runs
 |-
 ! colspan="4"| Only Test
 |-
@@ -972,11 +972,11 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 ! Venue
 ! Result
 |-
-| [https://www.cricinfo.com/ci/engine/match/1525664.html ODI 5068] || 1 December || [[Buffalo Park]], [[East London, South Africa|East London]] ||
+| [https://www.cricinfo.com/ci/engine/match/1525664.html ODI 5068] || 1 December || [[Buffalo Park]], [[East London, South Africa|East London]] || {{cr|SA}} by 6 wickets
 |-
-| [https://www.cricinfo.com/ci/engine/match/1525665.html ODI 5071] || 4 December || [[St George's Park Cricket Ground]], [[Gqeberha]] ||
+| [https://www.cricinfo.com/ci/engine/match/1525665.html ODI 5071] || 4 December || [[St George's Park Cricket Ground]], [[Gqeberha]] || {{cr|SA}} by 123 runs
 |-
-| [https://www.cricinfo.com/ci/engine/match/1525666.html ODI 5078] || 7 December || [[Newlands Cricket Ground]], [[Cape Town]] ||
+| [https://www.cricinfo.com/ci/engine/match/1525666.html ODI 5078] || 7 December || [[Newlands Cricket Ground]], [[Cape Town]] || {{cr|SA}} by 3 wickets
 |-
 ! colspan="4"| T20I series
 |-
@@ -985,11 +985,11 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 ! Venue
 ! Result
 |-
-| [https://www.cricinfo.com/ci/engine/match/1525667.html T20I 4240] || 10 December || [[De Beers Diamond Oval]], [[Kimberley, South Africa|Kimberley]] ||
+| [https://www.cricinfo.com/ci/engine/match/1525667.html T20I 4247] || 10 December || [[De Beers Diamond Oval]], [[Kimberley, South Africa|Kimberley]] ||
 |-
-| [https://www.cricinfo.com/ci/engine/match/1525668.html T20I 4242] || 12 December || [[Willowmoore Park]], [[Benoni, South Africa|Benoni]] ||
+| [https://www.cricinfo.com/ci/engine/match/1525668.html T20I 4253] || 12 December || [[Willowmoore Park]], [[Benoni, South Africa|Benoni]] ||
 |-
-| [https://www.cricinfo.com/ci/engine/match/1525669.html T20I 4244] || 13 December || [[Centurion Park]], [[Centurion, South Africa|Centurion]] ||
+| [https://www.cricinfo.com/ci/engine/match/1525669.html T20I 4258] || 13 December || [[Centurion Park]], [[Centurion, South Africa|Centurion]] ||
 |}
 
 ===2026 Asia Cup Rising Stars===
@@ -1058,45 +1058,45 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 ! Venue
 ! Result
 |-
-| [https://www.cricinfo.com/ci/engine/match/1561100.html 1st ODI] || 4 December || {{cr|NEP}} || {{cr|ITA}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+| [https://www.cricinfo.com/ci/engine/match/1561100.html ODI 5069] || 4 December || {{cr|NEP}} || {{cr|ITA}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || {{cr|ITA}} by 7 wickets
 |-
-| [https://www.cricinfo.com/ci/engine/match/1561101.html 2nd ODI] || 4 December || {{cr|NAM}} || {{cr|UGA}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
+| [https://www.cricinfo.com/ci/engine/match/1561101.html ODI 5070] || 4 December || {{cr|NAM}} || {{cr|UGA}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || {{cr|NAM}} by 108 runs
 |-
-| [https://www.cricinfo.com/ci/engine/match/1561102.html 3rd ODI] || 5 December || {{cr|JER}} || {{cr|UAE}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+| [https://www.cricinfo.com/ci/engine/match/1561102.html ODI 5072] || 5 December || {{cr|JER}} || {{cr|UAE}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || {{cr|UAE}} by 8 wickets
 |-
-| [https://www.cricinfo.com/ci/engine/match/1561103.html 4th ODI] || 5 December || {{cr|CAN}} || {{cr|KUW}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
+| [https://www.cricinfo.com/ci/engine/match/1561103.html ODI 5073] || 5 December || {{cr|CAN}} || {{cr|KUW}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || {{cr|KUW}} by 3 wickets
 |-
-| [https://www.cricinfo.com/ci/engine/match/1561104.html 5th ODI] || 6 December || {{cr|NEP}} || {{cr|UGA}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+| [https://www.cricinfo.com/ci/engine/match/1561104.html ODI 5074] || 6 December || {{cr|NEP}} || {{cr|UGA}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || {{cr|NEP}} by 66 runs
 |-
-| [https://www.cricinfo.com/ci/engine/match/1561105.html 6th ODI] || 6 December || {{cr|ITA}} || {{cr|NAM}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
+| [https://www.cricinfo.com/ci/engine/match/1561105.html ODI 5075] || 6 December || {{cr|ITA}} || {{cr|NAM}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || {{cr|NAM}} by 159 runs
 |-
-| [https://www.cricinfo.com/ci/engine/match/1561106.html 7th ODI] || 7 December || {{cr|JER}} || {{cr|KUW}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+| [https://www.cricinfo.com/ci/engine/match/1561106.html ODI 5076] || 7 December || {{cr|JER}} || {{cr|KUW}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || {{cr|JER}} by 4 wickets
 |-
-| [https://www.cricinfo.com/ci/engine/match/1561107.html 8th ODI] || 7 December || {{cr|CAN}} || {{cr|UAE}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
+| [https://www.cricinfo.com/ci/engine/match/1561107.html ODI 5077] || 7 December || {{cr|CAN}} || {{cr|UAE}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || {{cr|CAN}} by 2 wickets
 |-
-| [https://www.cricinfo.com/ci/engine/match/1561108.html 9th ODI] || 9 December || {{cr|CAN}} || {{cr|ITA}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+| [https://www.cricinfo.com/ci/engine/match/1561108.html ODI 5079] || 9 December || {{cr|CAN}} || {{cr|ITA}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
 |-
-| [https://www.cricinfo.com/ci/engine/match/1561109.html 10th ODI] || 9 December || {{cr|JER}} || {{cr|UGA}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
+| [https://www.cricinfo.com/ci/engine/match/1561109.html ODI 5080] || 9 December || {{cr|JER}} || {{cr|UGA}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
 |-
-| [https://www.cricinfo.com/ci/engine/match/1561110.html 11th ODI] || 10 December || {{cr|NEP}} || {{cr|UAE}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+| [https://www.cricinfo.com/ci/engine/match/1561110.html ODI 5081] || 10 December || {{cr|NEP}} || {{cr|UAE}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
 |-
-| [https://www.cricinfo.com/ci/engine/match/1561111.html 12th ODI] || 10 December || {{cr|KUW}} || {{cr|NAM}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
+| [https://www.cricinfo.com/ci/engine/match/1561111.html ODI 5082] || 10 December || {{cr|KUW}} || {{cr|NAM}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
 |-
-| [https://www.cricinfo.com/ci/engine/match/1561112.html 13th ODI] || 12 December || {{cr|NEP}} || {{cr|JER}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+| [https://www.cricinfo.com/ci/engine/match/1561112.html ODI 5083] || 12 December || {{cr|NEP}} || {{cr|JER}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
 |-
-| [https://www.cricinfo.com/ci/engine/match/1561113.html 14th ODI] || 12 December || {{cr|CAN}} || {{cr|NAM}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
+| [https://www.cricinfo.com/ci/engine/match/1561113.html ODI 5084] || 12 December || {{cr|CAN}} || {{cr|NAM}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
 |-
-| [https://www.cricinfo.com/ci/engine/match/1561114.html 15th ODI] || 13 December || {{cr|KUW}} || {{cr|UGA}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+| [https://www.cricinfo.com/ci/engine/match/1561114.html ODI 5085] || 13 December || {{cr|KUW}} || {{cr|UGA}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
 |-
-| [https://www.cricinfo.com/ci/engine/match/1561115.html 16th ODI] || 13 December || {{cr|ITA}} || {{cr|UAE}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
+| [https://www.cricinfo.com/ci/engine/match/1561115.html ODI 5086] || 13 December || {{cr|ITA}} || {{cr|UAE}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
 |-
-| [https://www.cricinfo.com/ci/engine/match/1561116.html 17th ODI] || 14 December || {{cr|NEP}} || {{cr|CAN}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+| [https://www.cricinfo.com/ci/engine/match/1561116.html ODI 5088] || 14 December || {{cr|NEP}} || {{cr|CAN}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
 |-
-| [https://www.cricinfo.com/ci/engine/match/1561117.html 18th ODI] || 14 December || {{cr|JER}} || {{cr|NAM}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
+| [https://www.cricinfo.com/ci/engine/match/1561117.html ODI 5089] || 14 December || {{cr|JER}} || {{cr|NAM}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
 |-
-| [https://www.cricinfo.com/ci/engine/match/1561118.html 19th ODI] || 15 December || {{cr|ITA}} || {{cr|UGA}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
+| [https://www.cricinfo.com/ci/engine/match/1561118.html ODI 5090] || 15 December || {{cr|ITA}} || {{cr|UGA}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
 |-
-| [https://www.cricinfo.com/ci/engine/match/1561119.html 20th ODI] || 15 December || {{cr|KUW}} || {{cr|UAE}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
+| [https://www.cricinfo.com/ci/engine/match/1561119.html ODI 5091] || 15 December || {{cr|KUW}} || {{cr|UAE}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
 |-
 | [https://www.cricinfo.com/ci/engine/match/1561120.html 21st ODI] || 17 December || {{cr|ITA}} || {{cr|KUW}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
 |-
@@ -1113,27 +1113,6 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 | [https://www.cricinfo.com/ci/engine/match/1561126.html 27th ODI] || 21 December || {{cr|NEP}} || {{cr|KUW}} || [[Tribhuvan University International Cricket Ground]], [[Kirtipur]] || 
 |-
 | [https://www.cricinfo.com/ci/engine/match/1561127.html 28th ODI] || 21 December || {{cr|CAN}} || {{cr|UGA}} || [[Mulpani International Cricket Ground]], [[Mulpani, Kathmandu|Mulpani]] || 
-|}
-
-===New Zealand in Australia===
-{{main| New Zealand cricket team in Australia in 2026–27}}
-
-{| class="wikitable"
-|-
-! colspan="4"| {{nowrap|[[2025–2027 World Test Championship|2025–2027 ICC World Test Championship]] – Test series}}
-|-
-! No.
-! Date
-! Venue
-! Result
-|-
-| [https://www.cricinfo.com/ci/engine/match/1528711.html Test 2650] || 9–13 December || [[Perth Stadium]], [[Perth]] ||
-|-
-| [https://www.cricinfo.com/ci/engine/match/1528712.html 2nd Test] || 17–21 December || [[Adelaide Oval]], [[Adelaide]] ||
-|-
-| [https://www.cricinfo.com/ci/engine/match/1528713.html 3rd Test] || 26–30 December || [[Melbourne Cricket Ground]], [[Melbourne]] ||
-|-
-| [https://www.cricinfo.com/ci/engine/match/1528714.html 4th Test] || 4–8 January || [[Sydney Cricket Ground]], [[Sydney]] ||
 |}
 
 ===Pakistan women in the West Indies===
@@ -1166,6 +1145,27 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 | [https://www.cricinfo.com/ci/engine/match/1564612.html 2nd WODI] || 17 December || [[Windsor Park (Dominica)|Windsor Park]], [[Dominica]] ||
 |-
 | [https://www.cricinfo.com/ci/engine/match/1564613.html 3rd WODI] || 20 December || [[Windsor Park (Dominica)|Windsor Park]], [[Dominica]] ||
+|}
+
+===New Zealand in Australia===
+{{main| New Zealand cricket team in Australia in 2026–27}}
+
+{| class="wikitable"
+|-
+! colspan="4"| {{nowrap|[[2025–2027 World Test Championship|2025–2027 ICC World Test Championship]] – Test series}}
+|-
+! No.
+! Date
+! Venue
+! Result
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528711.html Test 2650] || 9–13 December || [[Perth Stadium]], [[Perth]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528712.html 2nd Test] || 17–21 December || [[Adelaide Oval]], [[Adelaide]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528713.html 3rd Test] || 26–30 December || [[Melbourne Cricket Ground]], [[Melbourne]] ||
+|-
+| [https://www.cricinfo.com/ci/engine/match/1528714.html 4th Test] || 4–8 January || [[Sydney Cricket Ground]], [[Sydney]] ||
 |}
 
 ===India women in South Africa===
@@ -1241,6 +1241,9 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 | [https://www.cricinfo.com/ci/engine/match/1539526.html 3rd WODI] || 23 December || [[Bay Oval]], [[Tauranga]] ||
 |}
 
+===2026 Under-19 Women's T20 Asia Cup===
+{{main|2026 ACC Under-19 Women's T20 Asia Cup}}
+
 ===Sri Lanka  in India===
 {{main|Sri Lankan cricket team in India in 2026–27}}
 
@@ -1259,7 +1262,7 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 |-
 | [https://www.cricinfo.com/ci/engine/match/1529237.html 3rd ODI] || 19 December || [[Narendra Modi Stadium]], [[Ahmedabad]] ||
 |-
-! colspan="4"| T20I Series
+! colspan="4"| T20I series
 |-
 ! No.
 ! Date
@@ -1321,9 +1324,6 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 |-
 | [https://www.cricinfo.com/ci/engine/match/1525676.html 3rd ODI] || 15 January || [[Mangaung Oval]], [[Bloemfontein]] ||
 |}
-
-===2026 Under-19 Women's T20 Asia Cup===
-{{main|2026 Under-19 Women's T20 Asia Cup}}
 
 ==January==
 ===Zimbabwe  in India===
@@ -1388,7 +1388,6 @@ Australia is scheduled to host a one-off [[Day/night cricket|day-night]] Test ag
 |}
 
 ===Ireland in Pakistan===
-
 {| class="wikitable"
 |+
 ! colspan="4"| ODI series

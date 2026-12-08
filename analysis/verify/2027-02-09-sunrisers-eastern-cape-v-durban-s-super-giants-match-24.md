@@ -1,6 +1,6 @@
 # Verify: Sunrisers Eastern Cape v Durban's Super Giants, Match 24 (2027-02-09)
 
-Data through 2026-11-25. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-02-09-sunrisers-eastern-cape-v-durban-s-super-giants-match-24` in data/published_packs.csv; the pack then shows "verified".
+Data through 2026-12-07. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-02-09-sunrisers-eastern-cape-v-durban-s-super-giants-match-24` in data/published_packs.csv; the pack then shows "verified".
 
 ## Milestones (official total + later matches in the data)
 

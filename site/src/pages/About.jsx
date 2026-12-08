@@ -11,6 +11,15 @@ const DELIVER = [
   ["A player or matchup report", "Records by competition, matchups against bowlers and batters, pace v spin.", "/players"],
 ];
 
+// Credentials, newest first (Aryan, 8 Dec 2026).
+const CREDS = [
+  { title: "Sports Performance Analytics Specialization", by: "University of Michigan (Coursera)", date: "Dec 2026", extra: "5 courses",
+    line: "Win-probability, prediction and machine-learning models built on real sports data, the methods behind this site's win-chance and Match Swingers work.",
+    verify: "https://coursera.org/verify/specialization/84MLEERV70HI" },
+  { title: "Sports Analytics", by: "Rajasthan Royals", date: "Jan 2024", extra: null,
+    line: "Applied cricket analytics from an IPL franchise's own programme.", verify: null },
+];
+
 export default function About() {
   return (
     <article className="mx-auto max-w-[1200px] px-4 pt-10 pb-16">
@@ -43,6 +52,18 @@ export default function About() {
               <span className="block text-[15px] text-steel mt-1">{d} See an example →</span></Link>
           </li>))}
       </ul>
+      <section className="mt-14" aria-labelledby="credentials">
+        <h2 id="credentials" className="display text-2xl sm:text-3xl border-b border-rule pb-2">Credentials</h2>
+        <ul className="grid sm:grid-cols-2 gap-x-6">
+          {CREDS.map((c) => (
+            <li key={c.title} className="border-b border-rule py-4 max-w-[65ch]">
+              <div className="display text-[17px]">{c.title}</div>
+              <div className="text-[14px] text-steel mt-0.5">{c.by}{c.date ? <> · <span className="num">{c.date}</span></> : null}{c.extra ? ` · ${c.extra}` : ""}</div>
+              {c.line ? <p className="text-[15px] mt-1.5">{c.line}</p> : null}
+              {c.verify ? <a className="text-[14px] underline inline-block mt-1.5" href={c.verify} target="_blank" rel="noopener">Verify ↗</a> : null}
+            </li>))}
+        </ul>
+      </section>
       <ContactCta className="mt-12" />
     </article>
   );

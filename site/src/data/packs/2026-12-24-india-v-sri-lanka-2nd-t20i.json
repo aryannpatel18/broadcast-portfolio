@@ -21,7 +21,7 @@
   "slug": "2026-12-24-india-v-sri-lanka-2nd-t20i",
   "venue_full": "Barabati Stadium"
  },
- "dataThrough": "2026-11-25",
+ "dataThrough": "2026-12-07",
  "scope": "in T20Is",
  "squads": {
   "India": {
@@ -39,9 +39,8 @@
    "covered": 0,
    "pending": 0,
    "last": null,
-   "total": 2,
+   "total": 1,
    "by": {
-    "test_m": 1,
     "odi_m": 1
    }
   },

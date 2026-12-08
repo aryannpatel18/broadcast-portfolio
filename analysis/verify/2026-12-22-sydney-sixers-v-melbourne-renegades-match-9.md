@@ -1,6 +1,6 @@
 # Verify: Sydney Sixers v Melbourne Renegades, Match 9 (2026-12-22)
 
-Data through 2026-11-25. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2026-12-22-sydney-sixers-v-melbourne-renegades-match-9` in data/published_packs.csv; the pack then shows "verified".
+Data through 2026-12-07. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2026-12-22-sydney-sixers-v-melbourne-renegades-match-9` in data/published_packs.csv; the pack then shows "verified".
 
 ## Milestones (official total + later matches in the data)
 

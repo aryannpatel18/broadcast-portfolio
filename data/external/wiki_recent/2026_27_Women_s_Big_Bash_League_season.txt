@@ -1,24 +1,25 @@
+{{Being merged from|2026 T20 Spring Challenge|discussion=2026 T20 Spring Challenge|date=December 2026}}
 {{short description|Cricket tournament}}
 {{For|the men's tournament|2026–27 Big Bash League season}}
-{{Merge from |1=2026 T20 Spring Challenge |target=2026–27 Women's Big Bash League season |afd=2026 T20 Spring Challenge |date =November 2026 }}{{use Australian English|date=April 2026}}
+{{use Australian English|date=April 2026}}
 {{Use dmy dates|date=April 2026}}
 {{Infobox cricket tournament
 | name = 2026–27 Women's Big Bash League
 | image = 
-| fromdate = 29 October 
+| fromdate = 29 October
 | todate = 5 December 2026
 | administrator = [[Cricket Australia]]
 | cricket format = [[Women's Twenty20|Twenty20]]
 | tournament format = Double [[Round-robin tournament|round-robin]] and knockout finals
-| champions = 
-| runner up = 
+| champions = [[Sydney Sixers (WBBL)|Sydney Sixers]] (3rd title)
+| runner up = [[Perth Scorchers (WBBL)|Perth Scorchers]]
 | count = 
 | participants = 8
 | matches = 43
 | attendance = 
-| player of the series = 
-| most runs = 
-| most wickets = 
+| player of the series = [[Ashleigh Gardner]] ([[Sydney Sixers (WBBL)|SYS]])
+| most runs = [[Laura Wolvaardt]] ([[Adelaide Strikers (WBBL)|ADS]]) – 592
+| most wickets = [[Ashleigh Gardner]] ([[Sydney Sixers (WBBL)|SYS]]) – 29
 | previous_year = 2025–26
 | previous_tournament = 2025–26 Women's Big Bash League season
 | next_year = 2027–28
@@ -26,16 +27,18 @@
 | website = {{URL|https://www.cricket.com.au/matches/series/CA:4687/weber-wbbl-12|WBBL}}
 }}
 
-The '''2026–27 Women's Big Bash League season''' or '''WBBL|12''' is the 12th season of the [[Women's Big Bash League]] (WBBL). The tournament started on 29 October 2026 and the final is scheduled to be held on 5 December 2026. The [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]] are the defending champions.
+The '''2026–27 Women's Big Bash League season''' or '''WBBL|12''' was the 12th season of the [[Women's Big Bash League]] (WBBL). The tournament started on 29 October 2026 and the final was held on 5 December 2026. The [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]] were the defending champions.
+
+In the final, [[Sydney Sixers (WBBL)|Sydney Sixers]] defeated [[Perth Scorchers (WBBL)|Perth Scorchers]] by 1 wicket to win their third title.<ref>{{Cite web|url=https://www.cricket.com.au/news/4619259/wbbl-12-coin-toss-sydney-sixers-perth-scorchers-final-ash-gardner-beth-mooney-final-thrilling-finish|title=Sixers secure third WBBL title after final over thriller|access-date=5 December 2026|work=Cricket Australia}}</ref><ref>{{Cite web|url=https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/sydney-sixers-women-vs-perth-scorchers-women-final-1543986/match-report|title=Gardner brilliance ends Sixers' title drought in dramatic final|access-date=5 December 2026|work=Cricinfo}}</ref>
 
 == Background ==
-The [[Women's Big Bash League]] is a professional [[Women's Twenty20]] [[cricket]] league held in Australia and organised by [[Cricket Australia]].<ref name="WBBL">{{Cite web|url=https://www.cricket.com.au/news/4597039/ultimate-guide-womens-big-bash-league-2026-2027-wbbl-wbbl12-broadcast-streaming-details-how-to-watch-schedule-tickets-fixtures-new-season?|title=Ultimate Guide: All you need to know for WBBL{{!}}12|access-date=28 October 2026|work=Cricket Australia}}</ref><ref>{{Cite web|url=https://www.wisden.com/cricket-news/wbbl-2026-all-you-need-to-know-full-schedule-squads-venues-and-match-timings-for-womens-big-bash-league-2026|title=WBBL 2026, all you need to know: Full schedule, squads, venues and match timings for Women's Big bash League 2026|access-date=28 October 2026|work=Wisden}}</ref> It was first held in [[2015–16 Women's Big Bash League season|2015–16]], following the creation of the [[Big Bash League|men's league]] a few years prior, with the 2026–27 season marking its twelfth edition.<ref>{{Cite web |last=McGlashan |first=Andrew |date=2 July 2026 |url=https://www.espncricinfo.com/story/wbbl-still-the-best-competition-despite-growth-of-wpl-and-hundred-1543928 |title=WBBL still 'the best' competition despite growth of WPL and Hundred |access-date=2 July 2026 |work=Cricinfo}}</ref><ref>{{Cite web|url=https://www.cricket.com.au/news/4597648/womens-big-bash-wbbl12-season-preview-launch-ellyse-perry-sophie-devine?tags=9037|title=The benchmark': stars hail WBBL ahead of new season|access-date=23 October 2026|work=Cricinfo}}</ref> The eleventh edition was won by the [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]], who defeated the [[Perth Scorchers (WBBL)|Perth Scorchers]] in the final.<ref>{{Cite web |author=Australia Associated Press (AAP) |date=13 December 2025 |title=Lizelle Lee's 77* takes Hobart Hurricanes to first WBBL win |url=https://www.cricinfo.com/series/women-s-big-bash-league-2025-26-1490537/hobart-hurricanes-women-vs-perth-scorchers-women-final-1494568/match-report |access-date=2 July 2026 |work=Cricinfo}}</ref>
+The [[Women's Big Bash League]] is a professional [[Women's Twenty20]] [[cricket]] league held in Australia and organised by [[Cricket Australia]].<ref name="WBBL">{{Cite web|url=https://www.cricket.com.au/news/4597039/ultimate-guide-womens-big-bash-league-2026-2027-wbbl-wbbl12-broadcast-streaming-details-how-to-watch-schedule-tickets-fixtures-new-season?|title=Ultimate Guide: All you need to know for WBBL{{!}}12|access-date=28 October 2026|work=Cricket Australia}}</ref><ref>{{Cite web|url=https://www.wisden.com/cricket-news/wbbl-2026-all-you-need-to-know-full-schedule-squads-venues-and-match-timings-for-womens-big-bash-league-2026|title=WBBL 2026, all you need to know: Full schedule, squads, venues and match timings for Women's Big bash League 2026|access-date=28 October 2026|work=Wisden}}</ref> It was first held in [[2015–16 Women's Big Bash League season|2015–16]], following the creation of the [[Big Bash League|men's league]] a few years prior, with the 2026–27 season marking its twelfth edition.<ref>{{Cite web |last=McGlashan |first=Andrew |date=2 July 2026 |url=https://www.espncricinfo.com/story/wbbl-still-the-best-competition-despite-growth-of-wpl-and-hundred-1543928 |title=WBBL still 'the best' competition despite growth of WPL and Hundred |access-date=2 July 2026 |work=Cricinfo}}</ref><ref>{{Cite web|url=https://www.cricket.com.au/news/4597648/womens-big-bash-wbbl12-season-preview-launch-ellyse-perry-sophie-devine?tags=9037|title=The benchmark': stars hail WBBL ahead of new season|access-date=23 October 2026|work=Cricinfo}}</ref>
 
 === Format changes ===
 Over-rate penalty rules will be changed enforcing full [[Powerplay (cricket)|powerplay]] restrictions on teams who breach the over-rate timer.<ref>{{cite web |last=Paynter |first=Jack |date=31 August 2026 |title=Big Bash batters to benefit from change to over-rate penalties |url=https://www.cricket.com.au/news/4568917/big-bash-league-batters-to-benefit-from-tougher-over-rate-penalties-bbl16-wbbl12-playing-conditions-changes-countdown-timer-powerplay |website=Cricket Australia |access-date=1 September 2026}}</ref><ref>{{Cite web|url=https://femalecricket.com/women-cricket-news/99003-wbbl-2026-finals-format-explained-knockout-challenger-and-final-dates.html|title=WBBL 2026 Finals Format Explained: Knockout, Challenger and Final Dates|access-date=26 October 2026|work=Female Cricket}}</ref>
 
 ===Schedule===
-On 18 June 2026, [[Cricket Australia]] announced the schedule for the 12th season of the [[Women's Big Bash League]].<ref>{{Cite web|url=https://www.cricket.com.au/news/4529034/wbbl12-season-womens-big-bash-league-opening-day-double-header-melbourne-stars-renegades-new-era-under-lights-junction-oval |title=Melbourne teams begin new era to light up WBBL season |access-date=2 July 2026 |work=Cricket Australia}}</ref> The competition was scheduled to be held from 29 October to 5 December 2026, with the opening match featuring [[Melbourne Renegades]] against [[Sydney Thunder]] at [[Junction Oval]] in [[Melbourne]].<ref>{{Cite web |date=2 July 2026 |url=https://www.cricbuzz.com/cricket-news/139416/junction-oval-to-host-wbbl-2026-opening-day-double-header-cricbuzzcom |title=Junction Oval to host WBBL 2026 opening day double-header |access-date=2 July 2026 |work=Cricbuzz}}</ref> The final was scheduled to take place on 5 December 2026.<ref>{{Cite web|url=https://www.cricinfo.com/story/faqs-what-s-in-store-for-you-at-wbbl-2026-27-1559624|title=FAQs - What's in store for you at WBBL 2026-27?|access-date=26 October 2026|work=Cricinfo}}</ref>
+The competition held from 29 October to 5 December 2026,<ref>{{Cite web|url=https://www.cricket.com.au/news/4529034/wbbl12-season-womens-big-bash-league-opening-day-double-header-melbourne-stars-renegades-new-era-under-lights-junction-oval |title=Melbourne teams begin new era to light up WBBL season |access-date=2 July 2026 |work=Cricket Australia}}</ref> with the opening match featuring [[Melbourne Renegades]] against [[Sydney Thunder]] at [[Junction Oval]] in [[Melbourne]].<ref>{{Cite web |date=2 July 2026 |url=https://www.cricbuzz.com/cricket-news/139416/junction-oval-to-host-wbbl-2026-opening-day-double-header-cricbuzzcom |title=Junction Oval to host WBBL 2026 opening day double-header |access-date=2 July 2026 |work=Cricbuzz}}</ref> The final took place on 5 December 2026 at North Sydney Oval.<ref>{{Cite web|url=https://www.cricinfo.com/story/faqs-what-s-in-store-for-you-at-wbbl-2026-27-1559624|title=FAQs - What's in store for you at WBBL 2026-27?|access-date=26 October 2026|work=Cricinfo}}</ref>
 
 == Teams ==
 {| class="wikitable"
@@ -182,7 +185,7 @@ Each team is allowed to sign an 15-player squad, including a maximum of 10 playe
 * [[Tayla Vlaeminck]]
 * [[Georgia Wareham]]
 * [[Courtney Webb]]
-* [[Lucy Wilson]]
+* [[Lucy Wilson (cricketer)|Lucy Wilson]]
 * [[Annie Wikman]]
 | valign="top" |
 * [[Meg Lanning]] ([[Captain (cricket)|c]])
@@ -321,7 +324,7 @@ Eight venues were selected to host the tournament.<ref>{{Cite web |date=2 July 2
 |show_tie=no
 |col_F=#cfc
 |col_C=#ffc
-|col_K=blue1
+|col_K=#CFCFFF
 |showteam={{{team|}}}
 |update=complete
 
@@ -332,8 +335,8 @@ Eight venues were selected to host the tournament.<ref>{{Cite web |date=2 July 2
 |win_HH=2 |loss_HH=8 |nr_HH=0 |nrr_HH=-1.290
 |win_MR=5 |loss_MR=4 |nr_MR=1 |nrr_MR=-0.283
 |win_MS=2 |loss_MS=7 |nr_MS=1 |nrr_MS=-0.445
-|win_PS=7 |loss_PS=3 |nr_PS=0 |nrr_PS=0.586
-|win_SS=9 |loss_SS=1 |nr_SS=0 |nrr_SS=0.893
+|win_PS=7 |loss_PS=3 |nr_PS=0 |nrr_PS=0.586|status_PS=R
+|win_SS=9 |loss_SS=1 |nr_SS=0 |nrr_SS=0.893|status_SS=C
 |win_ST=4 |loss_ST=6 |nr_ST=0 |nrr_ST=-0.097
 
 |result1=F
@@ -408,12 +411,12 @@ Eight venues were selected to host the tournament.<ref>{{Cite web |date=2 July 2
 |BRH|PRS|H|8W|
 |ADS|HBH|A|2W|
 
-|P1W=
-|P1L=
-|P2W=
-|P2L=
-|P3W=
-|P3L=
+|P1W=BRH
+|P1L=MLR
+|P2W=PRS
+|P2L=BRH
+|P3W=SYS
+|P3L=PRS
 }}
 
 === Win–loss table ===
@@ -464,10 +467,10 @@ Below is a summary of results for each team's ten regular season matches, plus f
 |style="background:#FFCFCF;"|ADS<br>[[#match31|37 runs]]
 |style="background:#FFCFCF;"|MLR<br>[[#match33|3 wickets]]
 |style="background:#cfc;"|'''PRS<br>[[#match39|8 wickets]]'''
-|
-|
-|
-|4th
+|style="background:#cfc;"|'''MLR<br>[[#match41|Super Over]]'''
+|style="background:#FFCFCF;"|PRS<br>[[#match42|Super Over]]
+|X
+|4th ({{Abbr|3rd|Lost Challenger}})
 |-
 |align="left"| [[2026–27 Hobart Hurricanes (WBBL) season|Hobart<br>Hurricanes (HBH)]]
 |style="background:#FFCFCF;"|MLS<br>[[#match2|18 runs]]
@@ -496,10 +499,10 @@ Below is a summary of results for each team's ten regular season matches, plus f
 |style="background:#cfcfff;"|''MLS<br>[[#match32|N/R]]''
 |style="background:#cfc;"|'''BRH<br>{{nobr|[[#match33|3 wickets]]}}'''
 |style="background:#cfc;"|'''MLS<br>{{nobr|[[#match37|5 wickets]]}}'''<br>([[Duckworth–Lewis–Stern method|DLS]])
-|
-|
-|
-|3rd
+|style="background:#FFCFCF;"|BRH<br>[[#match41|Super Over]]
+|X
+|X
+|3rd ({{Abbr|4th|Lost Knockout}})
 |-
 |align="left"| [[2026–27 Melbourne Stars (WBBL) season|Melbourne<br>Stars (MLS)]]
 |style="background:#cfc;"|'''HBH<br>[[#match2|18 runs]]'''
@@ -529,9 +532,9 @@ Below is a summary of results for each team's ten regular season matches, plus f
 |style="background:#cfc;"|'''HBH<br>[[#match36|17 runs]]'''
 |style="background:#FFCFCF;"|BRH<br>[[#match39|8 wickets]]
 |→
-|
-|
-|2nd
+|style="background:#cfc;"|'''BRH<br>[[#match42|Super Over]]'''
+|style="background:#FFCFCF;"|SYS<br>[[#match43|1 wicket]]
+|2nd '''({{Abbr|RU|Runners-up}})'''
 |-
 |align="left"| [[2026–27 Sydney Sixers (WBBL) season|Sydney<br>Sixers (SYS)]]
 |style="background:#cfc;"|'''BRH<br>[[#match3|4 wickets]]'''
@@ -546,8 +549,8 @@ Below is a summary of results for each team's ten regular season matches, plus f
 |style="background:#cfc;"|'''SYT<br>[[#match38|2 runs]]'''
 |→
 |→
-|
-|1st
+|style="background:#cfc;"|'''PRS<br>{{nobr|[[#match43|1 wicket]]}}'''
+|1st '''({{Abbr|C|Champions}})'''
 |-
 |align="left"| [[2026–27 Sydney Thunder (WBBL) season|Sydney<br>Thunder (SYT)]]
 |style="background:#cfc;"|'''MLR<br>[[#match1|6 wickets]]'''
@@ -1571,26 +1574,26 @@ On 2 July 2026, [[Cricket Australia]] confirmed the full schedule for the tourna
 | team-width=150px
 | score-width=150px
 
-| RD1-seed1=3
-| RD1-team1={{color box|red}} [[Melbourne Renegades (WBBL)|Melbourne Renegades]]
-| RD1-score1=
-| RD1-seed2=4
-| RD1-team2={{color box|#00B3C4}}  [[Brisbane Heat (WBBL)|Brisbane Heat]]
-| RD1-score2=
+| RD1-seed1= 3
+| RD1-team1= {{color box|red}} [[Melbourne Renegades (WBBL)|Melbourne Renegades]]
+| RD1-score1= 133 (19.4 overs) & 1/2 ([[Super Over]])
+| RD1-seed2= '''4'''
+| RD1-team2= '''{{color box|#00B3C4}} [[Brisbane Heat (WBBL)|Brisbane Heat]]'''
+| RD1-score2= '''7/133 (20 overs) & 3/8 ([[Super Over]])'''
 
-| RD2-seed1=2
-| RD2-team1={{color box|#ff8000}} [[Perth Scorchers (WBBL)|Perth Scorchers]] 
-| RD2-score1= 
+| RD2-seed1= '''2'''
+| RD2-team1= '''{{color box|#ff8000}} [[Perth Scorchers (WBBL)|Perth Scorchers]]''' 
+| RD2-score1= '''2/199 (20 overs) & 2/14 ([[Super Over]])'''
 | RD2-seed2=KW
-| RD2-team2=Winner of Knockout
-| RD2-score2=
+| RD2-team2={{color box|#00B3C4}}  [[Brisbane Heat (WBBL)|Brisbane Heat]]
+| RD2-score2= 6/199 (20 overs) & 2/10 ([[Super Over]])
 
-| RD3-seed1=1
-| RD3-team1={{color box|#FF0090}} [[Sydney Sixers (WBBL)|Sydney Sixers]]
-| RD3-score1= 
+| RD3-seed1= '''1'''
+| RD3-team1= '''{{color box|#FF0090}} [[Sydney Sixers (WBBL)|Sydney Sixers]]'''
+| RD3-score1= '''9/124 (19.5 overs)'''
 | RD3-seed2=CW
-| RD3-team2=Winner of Challenger
-| RD3-score2= 
+| RD3-team2={{color box|#ff8000}} [[Perth Scorchers (WBBL)|Perth Scorchers]] 
+| RD3-score2= 9/123 (20 overs)
 }}
 
 ===Knockout===
@@ -1602,20 +1605,20 @@ On 2 July 2026, [[Cricket Australia]] confirmed the full schedule for the tourna
 | night = 
 | team1 = [[Melbourne Renegades (WBBL)|Melbourne Renegades]]
 | team2 = [[Brisbane Heat (WBBL)|Brisbane Heat]]
-| score1 =
-| runs1 =
-| wickets1 =
-| score2 =
-| runs2 =
-| wickets2 =
-| result =
+| score1 = 133 (19.4 overs)
+| runs1 = [[Tess Flintoff]] 31 (26)
+| wickets1 = Ayaka Kato-Stafford 4/19 (4 overs)
+| score2 = 7/133 (20 overs)
+| runs2 = [[Charli Knott]] 44 (46)
+| wickets2 = [[Chloe Tyron]] 2/17 (4 overs)
+| result = Match tied (Brisbane Heat won the [[Super Over]])
 | report = [https://www.cricinfo.com/ci/engine/match/1543984.html Scorecard]
 | venue = [[Junction Oval]], [[Melbourne]]
-| umpires =
-| motm =
-| toss =
+| umpires = Andrew Crozier and [[Eloise Sheridan]]
+| motm = [[Lucy Hamilton (cricketer)|Lucy Hamilton]] (Brisbane Heat)
+| toss = Melbourne Renegades won the toss and elected to bat.
 | rain =
-| notes = 
+| notes = Super Over: Brisbane Heat 3/8, Melbourne Renegades 1/2.
 }}<section end=match41/>
 
 ===Challenger===
@@ -1623,23 +1626,23 @@ On 2 July 2026, [[Cricket Australia]] confirmed the full schedule for the tourna
 {{Single-innings cricket match
 | round = {{anchor|match42}}
 | date = 3 December 2026
-| time = 
+| time = 19:10
 | team1 = [[Perth Scorchers (WBBL)|Perth Scorchers]] 
-| team2 = Winner of Knockout
-| score1 =
-| runs1 =
-| wickets1 =
-| score2 =
-| runs2 =
-| wickets2 =
-| result =
+| team2 = [[Brisbane Heat (WBBL)|Brisbane Heat]]
+| score1 = 2/199 (20 overs)
+| runs1 = [[Beth Mooney]] 100[[not out|*]] (55)
+| wickets1 = [[Charli Knott]] 1/13 (2 overs)
+| score2 =6/199 (20 overs)
+| runs2 = [[Annie O'Neil]] 60[[not out|*]] (27)
+| wickets2 = [[Chloe Ainsworth]] 2/26 (4 overs)
+| result = Match tied (Perth Scorchers won the [[Super Over]])
 | report = [https://www.cricinfo.com/ci/engine/match/1543985.html Scorecard]
 | venue = [[WACA Ground]], [[Perth]]
-| umpires =
-| motm =
-| toss =
+| umpires = Andrew Crozier and [[Eloise Sheridan]]
+| motm = [[Beth Mooney]] (Perth Scorchers)
+| toss = Brisbane Heat won the toss and elected to field.
 | rain =
-| notes = 
+| notes = Super Over: Brisbane Heat 2/10, Perth Scorchers 2/14.
 }}<section end=match42/>
 
 ===The Final===
@@ -1648,27 +1651,28 @@ On 2 July 2026, [[Cricket Australia]] confirmed the full schedule for the tourna
 {{Single-innings cricket match
 | round = {{anchor|match43}}
 | date = 5 December 2026
-| time = 15:30
-| team1 = [[Sydney Sixers (WBBL)|Sydney Sixers]]
-| team2 = Winner of Challenger
-| score1 =
-| runs1 =
-| wickets1 =
-| score2 =
-| runs2 =
-| wickets2 =
-| result =
+| time = 19:20
+| team1 = [[Perth Scorchers (WBBL)|Perth Scorchers]]
+| team2 = [[Sydney Sixers (WBBL)|Sydney Sixers]]
+| score1 = 9/123 (20 overs)
+| runs1 = [[Alana King]] 29 (30)
+| wickets1 = [[Ashleigh Gardner]] 3/15 (4 overs)
+| score2 = 9/124 (19.5 overs)
+| runs2 = [[Ashleigh Gardner]] 40 (34)
+| wickets2 = [[Lilly Mills]] 3/23 (4 overs)
+| result = Sydney Sixers won by 1 wicket
 | report = [https://www.cricinfo.com/ci/engine/match/1543986.html Scorecard]
 | venue = [[North Sydney Oval]], [[Sydney]]
-| umpires =
-| motm =
-| toss =
+| umpires =[[Claire Polosak]] and 
+[[Eloise Sheridan]]
+| motm =[[Ashleigh Gardner]] (Sydney Sixers)
+| toss =Sydney Sixers won the toss and elected to field.
 | rain =
 | notes = 
 }}<section end=match43/>
 
 == Statistics ==
-{{Updated|22 November 2026}}
+{{Updated|6 December 2026}}
 
 {| class="wikitable"
 |+ Most runs<ref>{{cite web|title=Women's Big Bash League 2026 – Most runs|url=https://www.cricinfo.com/records/tournament/batting-most-runs-career/women-s-big-bash-league-2026-27-18345|website=Cricinfo|access-date=2026-10-29}}</ref>
@@ -1676,24 +1680,24 @@ On 2 July 2026, [[Cricket Australia]] confirmed the full schedule for the tourna
 ! scope=col | Player
 ! scope=col | Team
 |-
-!439
+!592
 |[[Laura Wolvaardt]]
 |{{color box|#009FDF}} [[Adelaide Strikers (WBBL)|Adelaide Strikers]]
 |-
-!331
-|[[Charli Knott]]
-|{{Colour box|#00c1c1}} [[Brisbane Heat (WBBL)|Brisbane Heat]]
-|-
-!326
-|[[Meg Lanning]]
-|{{color box|#00B13F}} [[Melbourne Stars (WBBL)|Melbourne Stars]]
-|-
-!321
-|[[Ashleigh Gardner]]
+!434
+|[[Ellyse Perry]]
 |{{color box|#ff0090}} [[Sydney Sixers (WBBL)|Sydney Sixers]] 
 |-
-!293
+!432
+|[[Ashleigh Gardner]]
+|{{color box|#ff0090}} [[Sydney Sixers (WBBL)|Sydney Sixers]]
+|-
+!415
 |[[Grace Harris]]
+|{{Colour box|#00c1c1}} [[Brisbane Heat (WBBL)|Brisbane Heat]]
+|-
+!402
+|[[Charli Knott]]
 |{{Colour box|#00c1c1}} [[Brisbane Heat (WBBL)|Brisbane Heat]]
 |}
 
@@ -1703,27 +1707,60 @@ On 2 July 2026, [[Cricket Australia]] confirmed the full schedule for the tourna
 ! scope=col | Player
 ! scope=col | Team
 |-
-!20
+!29
 |[[Ashleigh Gardner]]
 |{{color box|#ff0090}} [[Sydney Sixers (WBBL)|Sydney Sixers]] 
 |-
-!14
+! rowspan=2 |18
 |[[Sophie Devine]]
 |{{color box|#ff8000}} [[Perth Scorchers (WBBL)|Perth Scorchers]]
 |-
-! rowspan=2 |12
-|[[Alana King]]
+|[[Lucy Hamilton (cricketer)|Lucy Hamilton]]
+|{{Colour box|#00c1c1}} [[Brisbane Heat (WBBL)|Brisbane Heat]]
+|-
+! rowspan=2 |16
+|[[Chloe Ainsworth]]
 |{{color box|#ff8000}} [[Perth Scorchers (WBBL)|Perth Scorchers]]
 |-
 |[[Melie Kerr]]
 |{{color box|#ff0090}} [[Sydney Sixers (WBBL)|Sydney Sixers]] 
 |-
-!11
-|[[Chloe Ainsworth]]
-|{{color box|#ff8000}} [[Perth Scorchers (WBBL)|Perth Scorchers]]
-|-
 |}
+
 == Awards ==
+=== Player of the tournament ===
+Player of the Tournament votes are awarded on a 3–2–1 basis by the two standing umpires at the conclusion of every match.<ref>{{cite news|title=Gardner finds her T20 identity in WBBL MVP season|url=https://www.cricket.com.au/news/4618440/ashleigh-gardner-wbbl12-womens-big-bash-league-sydney-sixers-player-of-the-tournament-highlights?tags=9037 |work=Cricket Australia |access-date=4 December 2026}}</ref>
+{| class="wikitable"
+!{{tooltip|Pos.|Position}}
+!Player
+!Team
+!Votes
+|-
+!1
+| [[Ashleigh Gardner]]
+| [[Sydney Sixers (WBBL)|Sydney Sixers]]
+|style="text-align:center;"|40
+|-
+!2
+| [[Laura Wolvaardt]]
+| [[Adelaide Strikers (WBBL)|Adelaide Strikers]]
+|style="text-align:center;"|24
+|-
+!3
+| [[Ellyse Perry]]
+| [[Sydney Sixers (WBBL)|Sydney Sixers]]
+|style="text-align:center;"|23
+|-
+!=4
+| [[Sophie Devine]]
+| [[Perth Scorchers (WBBL)|Perth Scorchers]]
+|style="text-align:center;"|18
+|-
+!=4
+| [[Georgia Wareham]]
+| [[Melbourne Renegades (WBBL)|Melbourne Renegades]]
+|style="text-align:center;"|18
+|}
 {| class="wikitable"
 ! Award
 ! Player
@@ -1748,7 +1785,19 @@ On 2 July 2026, [[Cricket Australia]] confirmed the full schedule for the tourna
 !colspan="4"|{{small|Source:<ref>{{cite news|title=Sixers' rising star Bray claims WBBL{{!}}12 young gun award |url=https://www.cricket.com.au/news/4616407/caoimhe-bray-young-gun-wbbl12-player-of-the-season-sydney-sixers?tags=9037 |work=Cricket Australia |access-date=30 November 2026}}</ref>}}
 |}
 === Team of the tournament ===
-The team of the tournament was announce on 2 December 2026.
+The team of the tournament was announce on 2 December 2026.<ref>{{Cite web|url=https://www.cricket.com.au/news/4615790/wbbl12-womens-big-bash-league-team-of-the-tournament-knott-wolvaardt-jones-devine-ainsworth-bray-knight-penna-gardner?tags=9037&|title=Cricket.com.au names our best XI from the WBBL 12 season|access-date=1 December 2026|work=Cricket Australia}}</ref> as selected by the eight head coaches of the participating teams.<ref>{{Cite web |date=11 December 2025 |title=Gardner to captain official WBBL 12 Team of the Tournament|url=https://www.cricket.com.au/news/4617105/official-weber-wbbl12-team-of-the-tournament-womens-big-bash-league-perry-knott-wolvaardt-gardner-redmayne-penna-wareham-devine-hamilton-ainsworth-bray?tags=9037 |work=Cricket Australia |access-date=3 December 2026}}</ref>
+*[[Ashleigh Gardner]] (Sydney Sixers) ([[Captain (cricket)|c]])
+*[[Ellyse Perry]] (Sydney Sixers)
+*[[Laura Wolvaardt]] (Adelaide Strikers) ✈
+*[[Charli Knott]] (Brisbane Heat)
+*[[Georgia Redmayne]] (Brisbane Heat) ([[wicket-keeper|wk]])
+*[[Madeline Penna]] (Adelaide Strikers)
+*[[Georgia Wareham]] (Melbourne Renegades)
+* [[Sophie Devine]] (Perth Scorchers) ✈
+*[[Lucy Hamilton]] (Brisbane Heat)
+*[[Chloe Ainsworth]] (Perth Scorchers) 
+*[[Caoimhe Bray]] (Sydney Sixers)
+*12th: [[Laura Harris]] (Sydney Thunder)
 
 ==Media coverage==
 All 43 matches of WBBL|12 will be broadcast on [[Kayo Sports]] and [[Foxtel]], with 20 matches exclusive to [[Fox Cricket]].<ref>{{Cite web|url=https://www.foxsports.com.au/cricket/domestic-cricket/wbbl/wbbl-2026-cricket-news-season-preview-how-to-watch-and-stream-fixtures-which-players-are-still-playing-from-inaugural-season-in-2016/news-story/8794eedf05ddf6f0c23fe900ed7df158|title=Stars who have featured in every WBBL as new season starts with big rules twist — Guide|access-date=29 October 2026|work=Fox Sports}}</ref> In addition, 20 regular-season matches and all finals will be broadcast live and free-to-air on [[Seven Network]] and streamed on [[7plus]].<ref name="WBBL"/>
@@ -2008,7 +2057,21 @@ The broadcasting rights for the [[Women's Big Bash League]] were held by [[Foxte
 | [[Adelaide Strikers (WBBL)|Adelaide Strikers]] vs [[Hobart Hurricanes (WBBL)|Hobart Hurricanes]]
 | [https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/adelaide-strikers-women-vs-hobart-hurricanes-women-40th-match-1543983/match-report Adelaide Strikers knocked out off last ball after Lee's 98]
 | [https://www.cricket.com.au/news/4611901/adelaide-strikers-melbourne-renegades-wbbl12-adelaide-oval-wolvaardt-dottin-molineux Strikers knocked out of WBBL12 after dramatic final-ball finish]
-|-
+|-style="background-color:#CFCFFF"
+| [[#match41|Knockout]]
+| [[Melbourne Renegades (WBBL)|Melbourne Renegades]] vs [[Brisbane Heat (WBBL)|Brisbane Heat]]
+|[https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/melbourne-renegades-women-vs-brisbane-heat-women-knockout-1543984/match-report Ice-cool Hamilton knocks Renegades out in Heat's Super Over win]
+|[https://www.cricket.com.au/news/4617125/match-report-melbourne-renegades-brisbane-heat-wbbl-12-finals-aya-stafford-lucy-hamilton-super-over-highlights-stats-latest-news?tags=9037 Ice-cold Hamilton leads Heat to famous Super Over victory]
+|-style="background-color:#ffc"
+| [[#match42|Challenger]]
+| [[Perth Scorchers (WBBL)|Perth Scorchers]] vs [[Brisbane Heat (WBBL)|Brisbane Heat]]
+|[https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/perth-scorchers-women-vs-brisbane-heat-women-challenger-1543985/match-report Mooney stars as Scorchers overcome O'Neil scare in Super Over win]
+|[https://www.cricket.com.au/news/4618160/match-report-perth-scorchers-brisbane-heat-super-over-wbbl-12-finals-highlights-stats-latest-news-beth-mooney-century-sophie-devine Scorchers seal Super Over thriller to soar into WBBL final]
+|-style="background-color:#D0F0C0"
+| [[#match43|Final]]
+|[[Sydney Sixers (WBBL)|Sydney Sixers]] vs [[Perth Scorchers (WBBL)|Perth Scorchers]]
+|[https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/sydney-sixers-women-vs-perth-scorchers-women-final-1543986/match-report Gardner brilliance ends Sixers' title drought in dramatic final]
+|[https://www.cricket.com.au/news/4619259/wbbl-12-coin-toss-sydney-sixers-perth-scorchers-final-ash-gardner-beth-mooney-final-thrilling-finish Sixers secure third WBBL title after final-over thriller]
 |}
 
 == See also ==

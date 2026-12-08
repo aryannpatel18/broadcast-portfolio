@@ -1,6 +1,6 @@
 # Verify: India v Sri Lanka, 3rd ODI (2026-12-19)
 
-Data through 2026-11-25. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2026-12-19-india-v-sri-lanka-3rd-odi` in data/published_packs.csv; the pack then shows "verified".
+Data through 2026-12-07. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2026-12-19-india-v-sri-lanka-3rd-odi` in data/published_packs.csv; the pack then shows "verified".
 
 ## Milestones (official total + later matches in the data)
 

@@ -1,6 +1,6 @@
 # Verify: Sunrisers Eastern Cape v Joburg Super Kings, Match 12 (2027-01-28)
 
-Data through 2026-11-25. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-01-28-sunrisers-eastern-cape-v-joburg-super-kings-match-12` in data/published_packs.csv; the pack then shows "verified".
+Data through 2026-12-07. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-01-28-sunrisers-eastern-cape-v-joburg-super-kings-match-12` in data/published_packs.csv; the pack then shows "verified".
 
 ## Milestones (official total + later matches in the data)
 

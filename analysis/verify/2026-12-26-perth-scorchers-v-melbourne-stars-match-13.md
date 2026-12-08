@@ -1,6 +1,6 @@
 # Verify: Perth Scorchers v Melbourne Stars, Match 13 (2026-12-26)
 
-Data through 2026-11-25. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2026-12-26-perth-scorchers-v-melbourne-stars-match-13` in data/published_packs.csv; the pack then shows "verified".
+Data through 2026-12-07. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2026-12-26-perth-scorchers-v-melbourne-stars-match-13` in data/published_packs.csv; the pack then shows "verified".
 
 ## Milestones (official total + later matches in the data)
 

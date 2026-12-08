@@ -1565,6 +1565,9 @@ t20i_m,1562229,Costa Rica,2.0,5.1,Falkland Islands,0.9021941197313659,31.0,1.0,,
 t20i_m,1562231,Costa Rica,2.0,17.2,Falkland Islands,0.9101311149097371,140.0,4.0,,,,,,,,,,,,,,,,True
 t20i_m,1562233,Costa Rica,2.0,19.3,Falkland Islands,0.04343719629024301,141.0,4.0,19.2,P Stroud,O Sam Arthur,Falkland Islands,6.0,6.0,False,,,134.0,4.0,25.0,5.0,0.006375187193962795,0.11879904279554099,False
 t20i_m,1562234,Costa Rica,2.0,15.6,Falkland Islands,0.9112178975336926,114.0,3.0,,,,,,,,,,,,,,,,True
+t20i_m,1565442,Maldives,1.0,12.2,Maldives,0.032350826472306256,62.0,9.0,,,,,,,,,,,,,,,,False
+t20i_m,1565443,Bhutan,1.0,19.1,Bhutan,0.08538180356208003,93.0,10.0,,,,,,,,,,,,,,,,False
+t20i_m,1565446,Bhutan,2.0,11.5,Thailand,0.9378395343217688,68.0,6.0,,,,,,,,,,,,,,,,True
 ipl,1359475,Chennai Super Kings,2.0,19.1,Gujarat Titans,0.9280756505194453,172.0,5.0,18.4,Rashid Khan,DL Chahar,Gujarat Titans,6.0,6.0,False,,,161.0,5.0,18.0,9.0,0.593906952622964,0.7716810371562383,True
 ipl,1359477,Lucknow Super Giants,2.0,6.1,Delhi Capitals,0.08473085647201362,47.0,2.0,,,,,,,,,,,,,,,,True
 ipl,1359478,Rajasthan Royals,2.0,3.6,Sunrisers Hyderabad,0.08286844931093418,17.0,2.0,,,,,,,,,,,,,,,,True
@@ -3289,6 +3292,8 @@ t20i_m_full,1528548,Ireland,2.0,15.7,India,0.08188281770693961,135.0,7.0,,,,,,,,
 t20i_m_full,1528549,Ireland,2.0,19.8,India,0.0,147.0,9.0,,,,,,,,,,,,,,,,True
 t20i_m_full,1528706,England,2.0,19.4,Australia,0.9814979726334344,187.0,7.0,19.1,J Edwards,SM Curran,Australia,6.0,6.0,False,,,177.0,7.0,11.0,6.0,0.40870640735993846,0.8454128502037358,True
 t20i_m_full,1528707,Australia,2.0,5.5,England,0.9022468929518317,78.0,0.0,,,,,,,,,,,,,,,,True
+t20i_m_full,1528709,England,2.0,19.4,Australia,0.08233155729544084,173.0,6.0,19.4,MR Marsh,HT Crocombe,Australia,0.0,0.0,True,MR Marsh,caught,173.0,5.0,9.0,3.0,0.5161594882709648,0.08233155729544084,True
+t20i_m_full,1528710,Australia,2.0,15.1,England,0.06997621636882478,104.0,7.0,,,,,,,,,,,,,,,,True
 t20i_m_full,1529230,West Indies,2.0,9.1,India,0.9251108953284,98.0,2.0,,,,,,,,,,,,,,,,True
 t20i_m_full,1529231,India,2.0,17.5,West Indies,0.9260720306073188,236.0,4.0,,,,,,,,,,,,,,,,True
 t20i_m_full,1529232,India,2.0,16.1,West Indies,0.09168727189634174,160.0,5.0,,,,,,,,,,,,,,,,True
@@ -3898,3 +3903,11 @@ wbbl,1543971,Melbourne Renegades,2.0,19.5,Adelaide Strikers,1.0,168.0,5.0,19.5,E
 wbbl,1543972,Sydney Thunder,2.0,11.1,Hobart Hurricanes,0.9087803647346281,97.0,2.0,,,,,,,,,,,,,,,,True
 wbbl,1543974,Adelaide Strikers,2.0,11.6,Brisbane Heat,0.09354320326998555,91.0,4.0,,,,,,,,,,,,,,,,True
 wbbl,1543976,Brisbane Heat,2.0,19.6,Melbourne Renegades,1.0,138.0,7.0,19.1,AS Wikman,LK Hamilton,Melbourne Renegades,4.0,4.0,False,,,129.0,7.0,9.0,6.0,0.46604759089500314,0.7311312932751548,True
+wbbl,1543977,Sydney Thunder,2.0,19.1,Adelaide Strikers,0.06525545282940359,223.0,3.0,,,,,,,,,,,,,,,,False
+wbbl,1543978,Melbourne Stars,2.0,19.1,Sydney Sixers,0.9525716601292301,155.0,4.0,18.5,EA Perry,DR Gibson,Sydney Sixers,4.0,4.0,False,,,150.0,4.0,11.0,8.0,0.7753346711994702,0.9282628003775777,True
+wbbl,1543979,Perth Scorchers,2.0,7.4,Hobart Hurricanes,0.09139242408131187,43.0,3.0,,,,,,,,,,,,,,,,True
+wbbl,1543982,Perth Scorchers,2.0,16.4,Brisbane Heat,0.9314043604949958,141.0,2.0,,,,,,,,,,,,,,,,True
+wbbl,1543983,Adelaide Strikers,2.0,19.6,Hobart Hurricanes,1.0,217.0,8.0,19.5,M Strano,TM McGrath,Hobart Hurricanes,4.0,4.0,False,,,212.0,8.0,5.0,2.0,0.18573734716944856,0.771144818779566,True
+wbbl,1543984,Melbourne Renegades,,,,,,,19.5,LK Hamilton,HK Matthews,Brisbane Heat,0.0,0.0,True,LK Hamilton,caught,132.0,5.0,2.0,2.0,0.8783458139850796,0.6816021606105933,True
+wbbl,1543985,Perth Scorchers,,,,,,,,,,,,,,,,,,,,,,True
+wbbl,1543986,Perth Scorchers,2.0,19.6,Sydney Sixers,1.0,124.0,9.0,19.2,CG Sippel,CC Ainsworth,Sydney Sixers,4.0,4.0,False,,,118.0,8.0,6.0,5.0,0.49193542776165766,0.8935523522184401,True

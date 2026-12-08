@@ -1,6 +1,6 @@
 # Verify: UP Warriorz v Royal Challengers Bengaluru, Match 17 (2027-01-31)
 
-Data through 2026-11-25. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-01-31-up-warriorz-v-royal-challengers-bengaluru-match-17` in data/published_packs.csv; the pack then shows "verified".
+Data through 2026-12-07. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-01-31-up-warriorz-v-royal-challengers-bengaluru-match-17` in data/published_packs.csv; the pack then shows "verified".
 
 ## Milestones (official total + later matches in the data)
 

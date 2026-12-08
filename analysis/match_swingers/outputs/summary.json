@@ -11,17 +11,17 @@
     "t20i_m"
    ],
    "team_bucket": {
-    "not_credited_wickets_wins": -58.88,
-    "not_credited_wickets_n": 1870,
-    "byes_legbyes_penalty_wins": 84.47,
+    "not_credited_wickets_wins": -58.93,
+    "not_credited_wickets_n": 1876,
+    "byes_legbyes_penalty_wins": 84.69,
     "per_match_not_credited_wickets": 0.034
    },
-   "history_matches": 3348,
-   "scored_matches": 1876,
+   "history_matches": 3353,
+   "scored_matches": 1881,
    "left_out_thin": 5,
-   "matches_in_tables": 1871,
-   "balls": 428480,
-   "brier": 0.1572,
+   "matches_in_tables": 1876,
+   "balls": 429558,
+   "brier": 0.1571,
    "brier_coin_flip": 0.2471,
    "dots_raising_chance_pct": 0.9,
    "max_abs_swing_1st_inns": 0.304,
@@ -29,8 +29,8 @@
    "p99_abs_swing_2nd_inns": 0.123,
    "median_abs_swing_six": 0.037,
    "p95_abs_swing_six_1st_inns": 0.072,
-   "median_past_matches_per_lookup": 920.6740330721284,
-   "seconds": 184
+   "median_past_matches_per_lookup": 920.9570067534494,
+   "seconds": 206
   },
   "ipl": {
    "label": "IPL",
@@ -57,7 +57,7 @@
    "median_abs_swing_six": 0.03,
    "p95_abs_swing_six_1st_inns": 0.104,
    "median_past_matches_per_lookup": 158.89969952718786,
-   "seconds": 58
+   "seconds": 65
   },
   "wpl": {
    "label": "WPL",
@@ -71,7 +71,7 @@
     "byes_legbyes_penalty_wins": 3.36,
     "per_match_not_credited_wickets": 0.036
    },
-   "history_matches": 581,
+   "history_matches": 589,
    "scored_matches": 88,
    "left_out_thin": 2,
    "matches_in_tables": 86,
@@ -85,7 +85,7 @@
    "median_abs_swing_six": 0.032,
    "p95_abs_swing_six_1st_inns": 0.102,
    "median_past_matches_per_lookup": 206.33649379295557,
-   "seconds": 28
+   "seconds": 29
   },
   "t20i_w": {
    "label": "Women's T20Is",
@@ -112,7 +112,7 @@
    "median_abs_swing_six": 0.043,
    "p95_abs_swing_six_1st_inns": 0.094,
    "median_past_matches_per_lookup": 531.3670727317163,
-   "seconds": 196
+   "seconds": 207
   },
   "t20i_m_full": {
    "label": "Men's T20Is between full members",
@@ -120,26 +120,26 @@
     "t20i_m"
    ],
    "team_bucket": {
-    "not_credited_wickets_wins": -6.47,
-    "not_credited_wickets_n": 212,
-    "byes_legbyes_penalty_wins": 13.02,
+    "not_credited_wickets_wins": -6.54,
+    "not_credited_wickets_n": 215,
+    "byes_legbyes_penalty_wins": 13.03,
     "per_match_not_credited_wickets": 0.026
    },
-   "history_matches": 1038,
-   "scored_matches": 307,
+   "history_matches": 1040,
+   "scored_matches": 309,
    "left_out_thin": 2,
-   "matches_in_tables": 305,
-   "balls": 71980,
-   "brier": 0.1762,
+   "matches_in_tables": 307,
+   "balls": 72468,
+   "brier": 0.1765,
    "brier_coin_flip": 0.2474,
    "dots_raising_chance_pct": 5.7,
    "max_abs_swing_1st_inns": 0.323,
    "p99_abs_swing_1st_inns": 0.085,
-   "p99_abs_swing_2nd_inns": 0.137,
+   "p99_abs_swing_2nd_inns": 0.138,
    "median_abs_swing_six": 0.026,
    "p95_abs_swing_six_1st_inns": 0.089,
-   "median_past_matches_per_lookup": 262.3503940600835,
-   "seconds": 184
+   "median_past_matches_per_lookup": 263.05060970362877,
+   "seconds": 168
   },
   "t20i_w_full": {
    "label": "Women's T20Is between full members",
@@ -166,7 +166,7 @@
    "median_abs_swing_six": 0.045,
    "p95_abs_swing_six_1st_inns": 0.116,
    "median_past_matches_per_lookup": 194.7010570290961,
-   "seconds": 128
+   "seconds": 160
   }
  }
 }

@@ -1,6 +1,6 @@
 # Verify: Royal Challengers Bengaluru v Mumbai Indians, Match 1 (2027-01-14)
 
-Data through 2026-11-25. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-01-14-royal-challengers-bengaluru-v-mumbai-indians-match-1` in data/published_packs.csv; the pack then shows "verified".
+Data through 2026-12-07. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-01-14-royal-challengers-bengaluru-v-mumbai-indians-match-1` in data/published_packs.csv; the pack then shows "verified".
 
 ## Milestones (official total + later matches in the data)
 

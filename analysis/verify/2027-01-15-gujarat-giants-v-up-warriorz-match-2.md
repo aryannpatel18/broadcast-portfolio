@@ -1,6 +1,6 @@
 # Verify: Gujarat Giants v UP Warriorz, Match 2 (2027-01-15)
 
-Data through 2026-11-25. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-01-15-gujarat-giants-v-up-warriorz-match-2` in data/published_packs.csv; the pack then shows "verified".
+Data through 2026-12-07. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-01-15-gujarat-giants-v-up-warriorz-match-2` in data/published_packs.csv; the pack then shows "verified".
 
 ## Milestones (official total + later matches in the data)
 

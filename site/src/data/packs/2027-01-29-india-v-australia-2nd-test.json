@@ -21,12 +21,12 @@
   "slug": "2027-01-29-india-v-australia-2nd-test",
   "venue_full": "MA Chidambaram Stadium"
  },
- "dataThrough": "2026-11-25",
+ "dataThrough": "2026-12-07",
  "scope": "in Tests",
  "squads": {
   "India": {
-   "source": "players from the last 2 matches: 23 Aug 2026, 19 Nov 2026",
-   "n": 15
+   "source": "players from the last 2 matches: 19 Nov 2026, 27 Nov 2026",
+   "n": 12
   },
   "Australia": {
    "source": "players from the last 2 matches: 18 Oct 2026, 27 Oct 2026",
@@ -35,13 +35,12 @@
  },
  "dataGap": {
   "India": {
-   "n": 1,
-   "covered": 1,
+   "n": 0,
+   "covered": 0,
    "pending": 0,
-   "last": "2026-12-01",
-   "total": 2,
+   "last": null,
+   "total": 1,
    "by": {
-    "test_m": 1,
     "odi_m": 1
    }
   },
@@ -50,10 +49,8 @@
    "covered": 0,
    "pending": 0,
    "last": null,
-   "total": 2,
-   "by": {
-    "t20i_m": 2
-   }
+   "total": 0,
+   "by": {}
   }
  },
  "h2h": {
@@ -113,7 +110,7 @@
     "opp": "New Zealand",
     "res": "D",
     "result": "Match drawn",
-    "supplement": true
+    "supplement": false
    },
    {
     "date": "2026-11-19",
@@ -276,18 +273,18 @@
   "India": {
    "matches": 10,
    "pace": {
-    "runs": 2484,
-    "balls": 4851,
-    "outs": 77,
-    "sr": 51.21,
-    "avg": 32.26
+    "runs": 2405,
+    "balls": 4735,
+    "outs": 71,
+    "sr": 50.79,
+    "avg": 33.87
    },
    "spin": {
-    "runs": 1150,
-    "balls": 2219,
-    "outs": 38,
-    "sr": 51.83,
-    "avg": 30.26
+    "runs": 1072,
+    "balls": 2082,
+    "outs": 36,
+    "sr": 51.49,
+    "avg": 29.78
    },
    "unknown": {
     "runs": 1634,
@@ -324,24 +321,6 @@
  },
  "matchups": [
   {
-   "batter": "Steve Smith",
-   "bowler": "Ravindra Jadeja",
-   "team": "Australia",
-   "balls": 806,
-   "runs": 322,
-   "outs": 8,
-   "sr": 39.95
-  },
-  {
-   "batter": "Ravindra Jadeja",
-   "bowler": "Nathan Lyon",
-   "team": "India",
-   "balls": 431,
-   "runs": 214,
-   "outs": 7,
-   "sr": 49.65
-  },
-  {
    "batter": "Rishabh Pant",
    "bowler": "Nathan Lyon",
    "team": "India",
@@ -349,15 +328,6 @@
    "runs": 258,
    "outs": 6,
    "sr": 63.86
-  },
-  {
-   "batter": "Marnus Labuschagne",
-   "bowler": "Mohammed Siraj",
-   "team": "Australia",
-   "balls": 388,
-   "runs": 189,
-   "outs": 4,
-   "sr": 48.71
   },
   {
    "batter": "KL Rahul",
@@ -378,13 +348,13 @@
    "sr": 55.75
   },
   {
-   "batter": "Marnus Labuschagne",
-   "bowler": "Ravindra Jadeja",
-   "team": "Australia",
-   "balls": 345,
-   "runs": 130,
+   "batter": "KL Rahul",
+   "bowler": "Pat Cummins",
+   "team": "India",
+   "balls": 340,
+   "runs": 165,
    "outs": 5,
-   "sr": 37.68
+   "sr": 48.53
   },
   {
    "batter": "Marnus Labuschagne",
@@ -397,39 +367,12 @@
   },
   {
    "batter": "KL Rahul",
-   "bowler": "Pat Cummins",
-   "team": "India",
-   "balls": 340,
-   "runs": 165,
-   "outs": 5,
-   "sr": 48.53
-  },
-  {
-   "batter": "Steve Smith",
-   "bowler": "Mohammed Siraj",
-   "team": "Australia",
-   "balls": 310,
-   "runs": 145,
-   "outs": 4,
-   "sr": 46.77
-  },
-  {
-   "batter": "KL Rahul",
    "bowler": "Josh Hazlewood",
    "team": "India",
    "balls": 299,
    "runs": 153,
    "outs": 4,
    "sr": 51.17
-  },
-  {
-   "batter": "Travis Head",
-   "bowler": "Ravindra Jadeja",
-   "team": "Australia",
-   "balls": 293,
-   "runs": 151,
-   "outs": 2,
-   "sr": 51.54
   },
   {
    "batter": "Rishabh Pant",
@@ -441,15 +384,6 @@
    "sr": 56.63
   },
   {
-   "batter": "Nathan Lyon",
-   "bowler": "Ravindra Jadeja",
-   "team": "Australia",
-   "balls": 234,
-   "runs": 45,
-   "outs": 6,
-   "sr": 19.23
-  },
-  {
    "batter": "Rishabh Pant",
    "bowler": "Mitchell Starc",
    "team": "India",
@@ -457,55 +391,89 @@
    "runs": 173,
    "outs": 3,
    "sr": 74.25
+  },
+  {
+   "batter": "Steve Smith",
+   "bowler": "Jasprit Bumrah",
+   "team": "Australia",
+   "balls": 227,
+   "runs": 95,
+   "outs": 4,
+   "sr": 41.85
+  },
+  {
+   "batter": "Travis Head",
+   "bowler": "Jasprit Bumrah",
+   "team": "Australia",
+   "balls": 220,
+   "runs": 133,
+   "outs": 6,
+   "sr": 60.45
+  },
+  {
+   "batter": "Yashasvi Jaiswal",
+   "bowler": "Mitchell Starc",
+   "team": "India",
+   "balls": 203,
+   "runs": 133,
+   "outs": 3,
+   "sr": 65.52
+  },
+  {
+   "batter": "Shubman Gill",
+   "bowler": "Pat Cummins",
+   "team": "India",
+   "balls": 195,
+   "runs": 117,
+   "outs": 3,
+   "sr": 60.0
+  },
+  {
+   "batter": "Shubman Gill",
+   "bowler": "Mitchell Starc",
+   "team": "India",
+   "balls": 189,
+   "runs": 170,
+   "outs": 2,
+   "sr": 89.95
+  },
+  {
+   "batter": "Shubman Gill",
+   "bowler": "Nathan Lyon",
+   "team": "India",
+   "balls": 189,
+   "runs": 73,
+   "outs": 4,
+   "sr": 38.62
+  },
+  {
+   "batter": "Washington Sundar",
+   "bowler": "Nathan Lyon",
+   "team": "India",
+   "balls": 181,
+   "runs": 57,
+   "outs": 3,
+   "sr": 31.49
   }
  ],
  "players": {
   "India": [
    {
-    "player": "Ravindra Jadeja",
-    "official": {
-     "format": "Test",
-     "as_of": "2026-01-18",
-     "gap_checked_to": "",
-     "source": "https://en.wikipedia.org/wiki/Ravindra_Jadeja",
-     "matches": 91,
-     "runs": 4160,
-     "wickets": 356,
-     "added_matches": 2,
-     "added_runs": 65,
-     "added_wickets": 8
-    },
-    "data_since": "2012",
-    "matches": 90,
-    "runs": 4140,
-    "balls": 7485,
-    "outs": 109,
-    "sr": 55.31,
-    "wkts": 350,
-    "balls_bowled": 20779,
-    "econ": 2.59,
-    "last10": {
-     "inns": 10,
-     "runs": 790,
-     "balls": 1416
-    }
-   },
-   {
     "player": "Jasprit Bumrah",
     "official": null,
     "data_since": "2018",
-    "matches": 53,
-    "runs": 355,
-    "balls": 848,
+    "matches": 54,
+    "runs": 359,
+    "balls": 865,
     "outs": 53,
-    "sr": 41.86,
-    "wkts": 239,
-    "balls_bowled": 10325,
-    "econ": 2.77,
+    "sr": 41.5,
+    "wkts": 241,
+    "balls_bowled": 10577,
+    "econ": 2.76,
     "last10": {
      "inns": 10,
-     "runs": 57,
-     "balls": 189
+     "runs": 59,
+     "balls": 193
     }
    },
    {
@@ -515,26 +483,26 @@
      "as_of": "2026-01-18",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/KL_Rahul",
-     "matches": 73,
-     "runs": 4559,
+     "matches": 74,
+     "runs": 4646,
      "wickets": null,
-     "added_matches": 3,
-     "added_runs": 271,
+     "added_matches": 4,
+     "added_runs": 358,
      "added_wickets": 0
     },
     "data_since": "2014",
-    "matches": 68,
-    "runs": 4270,
-    "balls": 8291,
-    "outs": 116,
-    "sr": 51.5,
+    "matches": 69,
+    "runs": 4357,
+    "balls": 8556,
+    "outs": 117,
+    "sr": 50.92,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 831,
-     "balls": 1752
+     "runs": 779,
+     "balls": 1782
     }
    },
    {
@@ -544,55 +512,26 @@
      "as_of": "2025-11-08",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Rishabh_Pant",
-     "matches": 53,
-     "runs": 4007,
+     "matches": 54,
+     "runs": 4030,
      "wickets": null,
-     "added_matches": 5,
-     "added_runs": 345,
+     "added_matches": 6,
+     "added_runs": 368,
      "added_wickets": 0
     },
     "data_since": "2018",
-    "matches": 52,
-    "runs": 3772,
-    "balls": 5055,
-    "outs": 85,
-    "sr": 74.62,
+    "matches": 53,
+    "runs": 3795,
+    "balls": 5094,
+    "outs": 86,
+    "sr": 74.5,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 925,
-     "balls": 1182
-    }
-   },
-   {
-    "player": "Mohammed Siraj",
-    "official": {
-     "format": "Test",
-     "as_of": "2026-06-08",
-     "gap_checked_to": "",
-     "source": "https://en.wikipedia.org/wiki/Mohammed_Siraj",
-     "matches": 48,
-     "runs": 192,
-     "wickets": 144,
-     "added_matches": 2,
-     "added_runs": 16,
-     "added_wickets": 4
-    },
-    "data_since": "2020",
-    "matches": 47,
-    "runs": 170,
-    "balls": 503,
-    "outs": 37,
-    "sr": 33.8,
-    "wkts": 143,
-    "balls_bowled": 7271,
-    "econ": 3.49,
-    "last10": {
-     "inns": 10,
-     "runs": 46,
-     "balls": 174
+     "runs": 847,
+     "balls": 1090
     }
    },
    {
@@ -602,26 +541,26 @@
      "as_of": "2026-06-23",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Shubman_Gill",
-     "matches": 46,
-     "runs": 3215,
+     "matches": 47,
+     "runs": 3232,
      "wickets": null,
-     "added_matches": 3,
-     "added_runs": 172,
+     "added_matches": 4,
+     "added_runs": 189,
      "added_wickets": 0
     },
     "data_since": "2020",
-    "matches": 43,
-    "runs": 3015,
-    "balls": 4925,
-    "outs": 71,
-    "sr": 61.22,
+    "matches": 44,
+    "runs": 3032,
+    "balls": 4954,
+    "outs": 72,
+    "sr": 61.2,
     "wkts": 0,
     "balls_bowled": 19,
     "econ": 2.84,
     "last10": {
      "inns": 10,
-     "runs": 967,
-     "balls": 1523
+     "runs": 554,
+     "balls": 1003
     }
    },
    {
@@ -631,62 +570,62 @@
      "as_of": "2026-11-23",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Yashasvi_Jaiswal",
-     "matches": 32,
-     "runs": 2697,
+     "matches": 33,
+     "runs": 2719,
      "wickets": null,
-     "added_matches": 0,
-     "added_runs": 0,
+     "added_matches": 1,
+     "added_runs": 22,
      "added_wickets": 0
     },
     "data_since": "2023",
-    "matches": 31,
-    "runs": 2673,
-    "balls": 3985,
-    "outs": 55,
-    "sr": 67.08,
+    "matches": 32,
+    "runs": 2695,
+    "balls": 4046,
+    "outs": 57,
+    "sr": 66.61,
     "wkts": 0,
     "balls_bowled": 36,
     "econ": 5.17,
     "last10": {
      "inns": 10,
-     "runs": 655,
-     "balls": 948
+     "runs": 664,
+     "balls": 994
     }
    },
    {
     "player": "Washington Sundar",
     "official": null,
     "data_since": "2021",
-    "matches": 18,
-    "runs": 909,
-    "balls": 1956,
-    "outs": 22,
-    "sr": 46.47,
-    "wkts": 37,
-    "balls_bowled": 2518,
-    "econ": 3.09,
+    "matches": 19,
+    "runs": 919,
+    "balls": 2016,
+    "outs": 23,
+    "sr": 45.59,
+    "wkts": 40,
+    "balls_bowled": 2680,
+    "econ": 3.13,
     "last10": {
      "inns": 10,
-     "runs": 522,
-     "balls": 1216
+     "runs": 477,
+     "balls": 1069
     }
    },
    {
     "player": "Akash Deep",
     "official": null,
     "data_since": "2024",
-    "matches": 11,
-    "runs": 176,
-    "balls": 308,
-    "outs": 15,
-    "sr": 57.14,
-    "wkts": 31,
-    "balls_bowled": 1794,
-    "econ": 3.69,
+    "matches": 12,
+    "runs": 205,
+    "balls": 360,
+    "outs": 16,
+    "sr": 56.94,
+    "wkts": 36,
+    "balls_bowled": 1983,
+    "econ": 3.63,
     "last10": {
      "inns": 10,
-     "runs": 167,
-     "balls": 279
+     "runs": 179,
+     "balls": 301
     }
    },
    {
@@ -696,22 +635,22 @@
      "as_of": "2026-07-28",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Prasidh_Krishna",
-     "matches": 10,
+     "matches": 11,
      "runs": 18,
      "wickets": 35,
-     "added_matches": 3,
+     "added_matches": 4,
      "added_runs": 8,
      "added_wickets": 10
     },
     "data_since": "2023",
-    "matches": 9,
+    "matches": 10,
     "runs": 18,
     "balls": 86,
     "outs": 7,
     "sr": 20.93,
     "wkts": 32,
-    "balls_bowled": 1581,
-    "econ": 3.99,
+    "balls_bowled": 1677,
+    "econ": 3.96,
     "last10": {
      "inns": 8,
      "runs": 18,
@@ -725,26 +664,26 @@
      "as_of": "2026-11-23",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Dhruv_Jurel",
-     "matches": 13,
-     "runs": 729,
+     "matches": 14,
+     "runs": 817,
      "wickets": null,
-     "added_matches": 0,
-     "added_runs": 0,
+     "added_matches": 1,
+     "added_runs": 88,
      "added_wickets": 0
     },
     "data_since": "2024",
-    "matches": 12,
-    "runs": 710,
-    "balls": 1162,
-    "outs": 16,
-    "sr": 61.1,
+    "matches": 13,
+    "runs": 798,
+    "balls": 1332,
+    "outs": 17,
+    "sr": 59.91,
     "wkts": 0,
     "balls_bowled": 12,
     "econ": 1.0,
     "last10": {
      "inns": 10,
-     "runs": 535,
-     "balls": 832
+     "runs": 608,
+     "balls": 978
     }
    },
    {
@@ -754,91 +693,62 @@
      "as_of": "2026-08-19",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Devdutt_Padikkal",
-     "matches": 6,
-     "runs": 615,
+     "matches": 7,
+     "runs": 695,
      "wickets": null,
-     "added_matches": 2,
-     "added_runs": 197,
+     "added_matches": 3,
+     "added_runs": 277,
      "added_wickets": 0
     },
     "data_since": "2024",
-    "matches": 5,
-    "runs": 498,
-    "balls": 870,
-    "outs": 7,
-    "sr": 57.24,
+    "matches": 6,
+    "runs": 578,
+    "balls": 1046,
+    "outs": 8,
+    "sr": 55.26,
     "wkts": 0,
     "balls_bowled": 12,
     "econ": 3.5,
     "last10": {
-     "inns": 5,
-     "runs": 498,
-     "balls": 870
-    }
-   },
-   {
-    "player": "Manav Suthar",
-    "official": {
-     "format": "Test",
-     "as_of": "2026-09-26",
-     "gap_checked_to": "",
-     "source": "https://en.wikipedia.org/wiki/Manav_Suthar",
-     "matches": 3,
-     "runs": 79,
-     "wickets": 23,
-     "added_matches": 0,
-     "added_runs": 0,
-     "added_wickets": 0
-    },
-    "data_since": "2026",
-    "matches": 2,
-    "runs": 51,
-    "balls": 119,
-    "outs": 3,
-    "sr": 42.86,
-    "wkts": 16,
-    "balls_bowled": 650,
-    "econ": 3.11,
-    "last10": {
-     "inns": 2,
-     "runs": 51,
-     "balls": 119
+     "inns": 6,
+     "runs": 578,
+     "balls": 1046
     }
    },
    {
     "player": "Anshul Kamboj",
     "official": null,
     "data_since": "2025",
-    "matches": 2,
+    "matches": 3,
     "runs": 38,
-    "balls": 45,
-    "outs": 2,
-    "sr": 84.44,
-    "wkts": 4,
-    "balls_bowled": 378,
-    "econ": 3.22,
+    "balls": 50,
+    "outs": 3,
+    "sr": 76.0,
+    "wkts": 7,
+    "balls_bowled": 576,
+    "econ": 3.58,
     "last10": {
-     "inns": 2,
+     "inns": 3,
      "runs": 38,
-     "balls": 45
+     "balls": 50
     }
    },
    {
-    "player": "Saransh Jain",
+    "player": "Gurnoor Brar",
     "official": null,
     "data_since": "2026",
     "matches": 1,
-    "runs": 6,
-    "balls": 8,
+    "runs": 10,
+    "balls": 46,
     "outs": 1,
-    "sr": 75.0,
-    "wkts": 3,
-    "balls_bowled": 346,
-    "econ": 2.9,
+    "sr": 21.74,
+    "wkts": 2,
+    "balls_bowled": 252,
+    "econ": 3.69,
     "last10": {
      "inns": 1,
-     "runs": 6,
-     "balls": 8
+     "runs": 10,
+     "balls": 46
     }
    }
   ],
@@ -1079,7 +989,7 @@
     "player": "Alex Carey",
     "official": {
      "format": "Test",
-     "as_of": "2026-11-01",
+     "as_of": "2026-12-02",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Alex_Carey",
      "matches": 53,
@@ -1224,7 +1134,7 @@
     "player": "Nic Maddinson",
     "official": {
      "format": "Test",
-     "as_of": "2026-10-18",
+     "as_of": "2026-12-05",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Nic_Maddinson",
      "matches": 5,
@@ -1253,7 +1163,7 @@
     "player": "Cooper Connolly",
     "official": {
      "format": "Test",
-     "as_of": "2026-11-01",
+     "as_of": "2026-12-05",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Cooper_Connolly",
      "matches": 2,
@@ -1295,13 +1205,13 @@
  ],
  "officialCoverage": {
   "format": "Test",
-  "with_official": 25,
+  "with_official": 22,
   "missing": [
-   "Saransh Jain",
    "Anshul Kamboj",
    "Washington Sundar",
    "Akash Deep",
-   "Jasprit Bumrah"
+   "Jasprit Bumrah",
+   "Gurnoor Brar"
   ]
  },
  "milestonesDropped": [],
@@ -1320,16 +1230,16 @@
     "period_from": "2018-12-14"
    },
    {
-    "id": "7672887a3579",
+    "id": "572f115da81c",
     "kind": "bowler v batter",
-    "text": "Ravindra Jadeja has dismissed Pat Cummins 9 times in Tests (data since 2001), in 197 balls.",
-    "sample": "197 balls",
-    "score": 2.23,
+    "text": "Jasprit Bumrah has dismissed Pat Cummins 8 times in Tests (data since 2001), in 165 balls.",
+    "sample": "165 balls",
+    "score": 2.19,
     "scope": "in Cricsheet data",
     "to_verify": true,
     "coverage": "unchecked",
     "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
-    "period_from": "2017-03-16"
+    "period_from": "2018-12-06"
    },
    {
     "id": "a7796c906c64",
@@ -1354,6 +1264,18 @@
     "coverage": "unchecked",
     "coverage_note": "no official match list checked for this team",
     "period_from": "2026-08-13"
+   },
+   {
+    "id": "56b05dc7cc4d",
+    "kind": "type drought",
+    "text": "KL Rahul has faced 171 balls of pace in a row without being out to it, scoring 56 in Tests (data since 2001).",
+    "sample": "4106 balls v pace (known types only)",
+    "score": 1.44,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
+    "period_from": "2026-11-27"
    },
    {
     "id": "e1b03ad43366",
@@ -1392,12 +1314,12 @@
     "period_from": "2003-12-04"
    }
   ],
-  "all_count": 10,
+  "all_count": 9,
   "dropped": [
    {
     "kind": "six drought",
-    "text": "Jasprit Bumrah has bowled 1938 balls in a row without conceding a six in Tests (data since 2001).",
-    "why": "data gap: 1 match since the data ends"
+    "text": "Jasprit Bumrah has bowled 2190 balls in a row without conceding a six in Tests (data since 2001).",
+    "why": "coverage gap: India v Afghanistan 06 Jun 2026 (Afghanistan match: withheld by Cricsheet)"
    }
   ]
  },

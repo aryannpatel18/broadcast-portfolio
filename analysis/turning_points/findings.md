@@ -1,9 +1,9 @@
 # Turning points v3: findings
 
-- Matches scored: 3899 (1247 major); with a turning point: 3236; decided early: 663.
-- Matches with a 'finish' box: 766.
-- Turning point by kind: tight over 1497, big over 1024, boundary cluster 455, wicket 260.
-- By innings: 1 1642, 2 1594; by phase: middle 1380, powerplay 1273, death 550, power surge 33.
+- Matches scored: 3912 (1257 major); with a turning point: 3246; decided early: 666.
+- Matches with a 'finish' box: 771.
+- Turning point by kind: tight over 1499, big over 1030, boundary cluster 456, wicket 261.
+- By innings: 1 1644, 2 1602; by phase: middle 1386, powerplay 1274, death 553, power surge 33.
 
 ## Top 10 of 2026, major cricket (IPL, WPL indicative, full-member T20Is)
 
@@ -51,18 +51,18 @@ Largest gap: 6.1 pts.
 
 | Predicted | Actual | Balls | Matches |
 |---|---|---|---|
-| 3% | 5% | 4222 | 88 |
-| 15% | 16% | 2063 | 102 |
-| 26% | 23% | 3336 | 123 |
-| 35% | 36% | 3436 | 131 |
-| 46% | 47% | 5406 | 151 |
-| 55% | 55% | 5328 | 146 |
-| 65% | 71% | 5014 | 142 |
-| 74% | 78% | 3328 | 133 |
-| 84% | 82% | 1725 | 105 |
-| 97% | 95% | 2309 | 91 |
+| 3% | 6% | 4550 | 92 |
+| 15% | 17% | 2134 | 107 |
+| 26% | 24% | 3408 | 129 |
+| 35% | 38% | 3616 | 137 |
+| 46% | 47% | 5723 | 159 |
+| 55% | 55% | 5617 | 154 |
+| 65% | 70% | 5189 | 150 |
+| 74% | 78% | 3558 | 140 |
+| 84% | 81% | 1866 | 112 |
+| 97% | 93% | 2486 | 98 |
 
-Largest gap: 6.5 pts.
+Largest gap: 5.6 pts.
 
 ## WBBL top 5 (all scored seasons)
 

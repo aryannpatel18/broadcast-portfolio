@@ -28,7 +28,12 @@ EVID = {"clear": 3, "may be incomplete": 2, "labelled model": 2, "not checked": 
 
 
 def fact(pack, needle):
-    return next(f for f in pack["facts"]["top"] if needle in f["text"])
+    return next((f for f in pack["facts"]["top"] if needle in f["text"]), None)
+
+
+# Stories whose source line is no longer in the current pack (e.g. the player is not in the squad the pack uses) are left
+# out and listed in findings.md; they come back by themselves when the pack carries the line again.
+GONE = []
 
 
 S = []
@@ -100,19 +105,22 @@ S.append(dict(
     why="A clean example of a broadcast 'what if' that stays honest: expected values, a margin, a stated reason.",
     surprise=2, relevance=1, rel_note=f"IPL {c['date'][:4]}, not upcoming", sur_note="captain picked a bowler outside his usual role"))
 
-# 6 Jadeja v Cummins
-f = fact(test, "Pat Cummins")
+# 6 Jadeja v Cummins (the exact fact only: never another line that mentions Cummins)
+f = fact(test, "Ravindra Jadeja has dismissed Pat Cummins")
 import re
-jw, jb = (int(x) for x in re.search(r"(\d+) times .* in (\d+) balls", f["text"]).groups())
-S.append(dict(
-    key="jadeja_cummins", page=f"/matches/upcoming/{test['slug']}", graphic="Matchup",
-    headline=f"Jadeja has Cummins' number: {jw} Test dismissals",
-    onair=(f"{f['text'].replace(' (data since 2001)', '')} That's a wicket roughly every {jb // jw} balls. "
-           f"When Cummins walks out in Nagpur, expect Jadeja to be on."),
-    numbers=f"{f['text']}", sample=f"{f['sample']} since {f['period_from'][:4]}",
-    coverage="unchecked, to verify", cov_note=f"{f['coverage_note']}; check every dismissal on the scorecards before air",
-    why="Border-Gavaskar 1st Test, Nagpur, 21 Jan 2027: the matchup to cut to when Cummins bats.",
-    surprise=2, relevance=3, rel_note="India v Australia Tests (Jan)", sur_note=f"{jw} dismissals of one batter by one spinner"))
+if not f:
+    GONE.append("Jadeja has Cummins' number: the Jadeja v Cummins fact is not in the current India v Australia pack")
+else:
+    jw, jb = (int(x) for x in re.search(r"(\d+) times .* in (\d+) balls", f["text"]).groups())
+    S.append(dict(
+        key="jadeja_cummins", page=f"/matches/upcoming/{test['slug']}", graphic="Matchup",
+        headline=f"Jadeja has Cummins' number: {jw} Test dismissals",
+        onair=(f"{f['text'].replace(' (data since 2001)', '')} That's a wicket roughly every {jb // jw} balls. "
+               f"When Cummins walks out in Nagpur, expect Jadeja to be on."),
+        numbers=f"{f['text']}", sample=f"{f['sample']} since {f['period_from'][:4]}",
+        coverage="unchecked, to verify", cov_note=f"{f['coverage_note']}; check every dismissal on the scorecards before air",
+        why="Border-Gavaskar 1st Test, Nagpur, 21 Jan 2027: the matchup to cut to when Cummins bats.",
+        surprise=2, relevance=3, rel_note="India v Australia Tests (Jan)", sur_note=f"{jw} dismissals of one batter by one spinner"))
 
 # 7 biggest turning point of 2026
 t26 = [x for x in tu["matches"] if x["date"].startswith("2026")]
@@ -163,8 +171,10 @@ S.append(dict(
     surprise=2, relevance=3, rel_note="India v Sri Lanka ODIs (Dec)", sur_note=f"average {m['runs'] / m['outs']:.1f} against one bowler"))
 
 # order of the first 10 is the approved ranking; Smith v Jadeja added as #11 (Aryan, 22 Nov)
-sm = next(x for x in test["matchups"] if x["batter"] == "Steve Smith" and x["bowler"] == "Ravindra Jadeja")
-SMITH = dict(
+sm = next((x for x in test["matchups"] if x["batter"] == "Steve Smith" and x["bowler"] == "Ravindra Jadeja"), None)
+if not sm:
+    GONE.append("Jadeja v Steve Smith: the matchup is not in the current India v Australia pack")
+SMITH = None if not sm else dict(
     key="smith_jadeja", page=f"/matches/upcoming/{test['slug']}", graphic="Matchup", new=True,
     headline=f"Jadeja v Steve Smith: {sm['outs']} dismissals in {sm['balls']} Test balls",
     onair=(f"Steve Smith has faced {sm['balls']} balls from Ravindra Jadeja in Tests. He's scored {sm['runs']} off them, at a strike rate of {sm['sr']:.0f}, "
@@ -195,11 +205,12 @@ def outs(comp, bowler, batter):
 VER = {"jadeja_cummins": ("test_m", "RA Jadeja", "PJ Cummins"), "siraj_mendis": ("odi_m", "Mohammed Siraj", "BKG Mendis"),
        "smith_jadeja": ("test_m", "RA Jadeja", "SPD Smith")}
 
-for s in S + [SMITH]:
+for s in S + ([SMITH] if SMITH else []):
     s["evidence"] = EVID[s["coverage"]]
     s["score"] = s["surprise"] + s["relevance"] + s["evidence"]
 S.sort(key=lambda s: (-s["score"], -s["evidence"], -s["relevance"]))
-S.append(SMITH)
+if SMITH:
+    S.append(SMITH)
 for i, s in enumerate(S, 1):
     s["rank"] = i
     s["audience"] = AUD[s["key"]]
@@ -215,12 +226,13 @@ for i, s in enumerate(S, 1):
         s["milestone"] = {"pack": t20["slug"], "player": ms["player"], "what": ms["what"], "now": ms["now"], "needs": ms["needs"], "asOf": ms["as_of"],
                           "source": ms["basis"]}
 for k in ("jadeja_cummins", "siraj_mendis", "smith_jadeja"):
-    x = next(s for s in S if s["key"] == k)
+    x = next((s for s in S if s["key"] == k), None)
+    if not x:
+        continue
     n = len(x["dismissals"])
     print(k, "dismissals listed:", n)
 (O / "stories.json").write_text(json.dumps({"dataThrough": meta["dataThrough"], "stories": S}, indent=1, ensure_ascii=False), encoding="utf-8")
 
-sm = next(x for x in test["matchups"] if x["batter"] == "Steve Smith" and x["bowler"] == "Ravindra Jadeja")
 tz = wpl["toss"]
 lab = fact(test, "Labuschagne")
 # ------------------------------------------------------------------ findings.md
@@ -250,10 +262,13 @@ out += ["## Notes and open questions\n",
         "- **Not used, and why:** Sri Lanka's T20I winless run v India (a streak, unchecked: can be broken by a missing match);",
         f"  {lab['text']} (official total to {lab['sample'].split('to ')[1][:10]}; Australia may play before 21 Jan, so it can go stale);",
         "  Kohli at Visakhapatnam (coverage gap in that period).",
-        f"- **Proposed alternatives:** Steve Smith v Jadeja in Tests ({sm['outs']} outs in {sm['balls']} balls, SR {sm['sr']:.0f}; unchecked) as a Border-Gavaskar back-up;",
+        (f"- **Proposed alternatives:** Steve Smith v Jadeja in Tests ({sm['outs']} outs in {sm['balls']} balls, SR {sm['sr']:.0f}; unchecked) as a Border-Gavaskar back-up;"
+         if sm else "- **Proposed alternatives:**"),
         f"  WPL toss trend (toss winners who bowled won {tz['won_after_fielding']} of {tz['field_first']}, {round(100 * tz['won_after_fielding'] / tz['field_first'])}%) if a WPL slot needs a second story.",
         "- **Low relevance, kept for strength:** the Captain's Call and the 2026 turning point are IPL stories with no fixture",
         "  in the next three months; they rank low on relevance but are the site's cleanest examples of the method.",
         "- **Graphics:** all reuse existing templates. The spinner story has no dedicated template; the DidYouKnow card fits."]
+if GONE:
+    out += ["", "## Hidden this refresh (source line not in the current pack)\n"] + [f"- {g}" for g in GONE]
 (Path(__file__).parent / "findings.md").write_text("\n".join(out) + "\n", encoding="utf-8")
 print("\n".join(f"{s['score']} {s['key']}: {s['headline']}" for s in S))

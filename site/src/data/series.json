@@ -1,5 +1,5 @@
 {
- "dataThrough": "2026-11-25",
+ "dataThrough": "2026-12-07",
  "series": [
   {
    "key": "bgt",
@@ -89,8 +89,8 @@
      "to_verify": true
     },
     {
-     "text": "Ravindra Jadeja has dismissed Pat Cummins 9 times in Tests (data since 2001), in 197 balls.",
-     "sample": "197 balls",
+     "text": "Jasprit Bumrah has dismissed Pat Cummins 8 times in Tests (data since 2001), in 165 balls.",
+     "sample": "165 balls",
      "coverage": "unchecked",
      "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
      "to_verify": true
@@ -348,6 +348,195 @@
       }
      ],
      "forms": [
+      {
+       "id": "bgt-bgt-test-form-ravindra-jadeja",
+       "template": "form",
+       "title": "Ravindra Jadeja: last 5 Test innings",
+       "items": [
+        {
+         "date": "2025-11-22",
+         "comp": "Test",
+         "opp": "South Africa",
+         "runs": 6,
+         "balls": 18,
+         "out": true
+        },
+        {
+         "date": "2025-11-22",
+         "comp": "Test",
+         "opp": "South Africa",
+         "runs": 54,
+         "balls": 87,
+         "out": true
+        },
+        {
+         "date": "2026-08-15",
+         "comp": "Test",
+         "opp": "Sri Lanka",
+         "runs": 13,
+         "balls": 25,
+         "out": true
+        },
+        {
+         "date": "2026-08-15",
+         "comp": "Test",
+         "opp": "Sri Lanka",
+         "runs": 9,
+         "balls": 19,
+         "out": true
+        },
+        {
+         "date": "2026-08-23",
+         "comp": "Test",
+         "opp": "Sri Lanka",
+         "runs": 43,
+         "balls": 83,
+         "out": true
+        }
+       ],
+       "totals": {
+        "runs": 125,
+        "balls": 232,
+        "sr": 53.88
+       },
+       "team": "India",
+       "flag": false,
+       "captain": false,
+       "player": "Ravindra Jadeja",
+       "color": null,
+       "cov": "gap",
+       "covNote": "India v Afghanistan 06 Jun 2026 (Afghanistan match: withheld by Cricsheet)",
+       "footer": {
+        "sample": "5 innings, 2025-11-22 to 2026-08-23",
+        "coverage": "may be incomplete"
+       }
+      },
+      {
+       "id": "bgt-bgt-test-form-kl-rahul",
+       "template": "form",
+       "title": "KL Rahul: last 5 Test innings",
+       "items": [
+        {
+         "date": "2026-08-15",
+         "comp": "Test",
+         "opp": "Sri Lanka",
+         "runs": 35,
+         "balls": 47,
+         "out": true
+        },
+        {
+         "date": "2026-08-23",
+         "comp": "Test",
+         "opp": "Sri Lanka",
+         "runs": 18,
+         "balls": 33,
+         "out": true
+        },
+        {
+         "date": "2026-11-19",
+         "comp": "Test",
+         "opp": "New Zealand",
+         "runs": 136,
+         "balls": 290,
+         "out": true
+        },
+        {
+         "date": "2026-11-27",
+         "comp": "Test",
+         "opp": "New Zealand",
+         "runs": 25,
+         "balls": 80,
+         "out": true
+        },
+        {
+         "date": "2026-11-27",
+         "comp": "Test",
+         "opp": "New Zealand",
+         "runs": 62,
+         "balls": 185,
+         "out": false
+        }
+       ],
+       "totals": {
+        "runs": 276,
+        "balls": 635,
+        "sr": 43.46
+       },
+       "team": "India",
+       "flag": false,
+       "captain": false,
+       "player": "KL Rahul",
+       "color": null,
+       "cov": "unchecked",
+       "covNote": "official match list checked only Oct 2025 to Aug 2026",
+       "footer": {
+        "sample": "5 innings, 2026-08-15 to 2026-11-27",
+        "coverage": "not checked"
+       }
+      },
+      {
+       "id": "bgt-bgt-test-form-jasprit-bumrah",
+       "template": "spells",
+       "title": "Jasprit Bumrah: last 5 Test spells",
+       "items": [
+        {
+         "date": "2025-11-22",
+         "comp": "Test",
+         "opp": "South Africa",
+         "wkts": 0,
+         "runs": 22,
+         "overs": "6"
+        },
+        {
+         "date": "2026-11-19",
+         "comp": "Test",
+         "opp": "New Zealand",
+         "wkts": 4,
+         "runs": 92,
+         "overs": "29"
+        },
+        {
+         "date": "2026-11-19",
+         "comp": "Test",
+         "opp": "New Zealand",
+         "wkts": 1,
+         "runs": 42,
+         "overs": "20"
+        },
+        {
+         "date": "2026-11-27",
+         "comp": "Test",
+         "opp": "New Zealand",
+         "wkts": 0,
+         "runs": 49,
+         "overs": "26"
+        },
+        {
+         "date": "2026-11-27",
+         "comp": "Test",
+         "opp": "New Zealand",
+         "wkts": 2,
+         "runs": 49,
+         "overs": "16"
+        }
+       ],
+       "totals": {
+        "wkts": 7,
+        "runs": 254,
+        "econ": 2.62
+       },
+       "team": "India",
+       "flag": false,
+       "captain": false,
+       "player": "Jasprit Bumrah",
+       "color": null,
+       "cov": "gap",
+       "covNote": "India v Afghanistan 06 Jun 2026 (Afghanistan match: withheld by Cricsheet)",
+       "footer": {
+        "sample": "5 spells, 2025-11-22 to 2026-11-27",
+        "coverage": "may be incomplete"
+       }
+      },
       {
        "id": "bgt-bgt-test-form-mitchell-starc",
        "template": "spells",
@@ -632,8 +821,7 @@
       "covNote": "official match list checked only Oct 2025 to Aug 2026",
       "footer": {
        "sample": "48 meetings, 7 matches at the ground",
-       "coverage": "not checked",
-       "note": "India have played 1 since the data ends: results included, ground numbers may be out of date."
+       "coverage": "not checked"
       }
      },
      "milestones": {
@@ -664,16 +852,7 @@
      }
     }
    ],
-   "held": [
-    "Ravindra Jadeja form: 1 Test match for India since the data ends",
-    "KL Rahul form: 1 Test match for India since the data ends",
-    "Jasprit Bumrah form: 1 Test match for India since the data ends",
-    "Mohammed Siraj form: 1 Test match for India since the data ends",
-    "Rishabh Pant form: 1 Test match for India since the data ends",
-    "Shubman Gill form: 1 Test match for India since the data ends",
-    "Yashasvi Jaiswal form: 1 Test match for India since the data ends",
-    "Prasidh Krishna form: 1 Test match for India since the data ends"
-   ],
+   "held": [],
    "heldMatchups": 0,
    "flagged": []
   },
@@ -782,8 +961,8 @@
      "to_verify": true
     },
     {
-     "text": "The highest individual score in India v Sri Lanka matches in ODIs (data since 2002) is 264 off 173 by Rohit Sharma (2014).",
-     "sample": "90 meetings",
+     "text": "Mohammed Siraj has dismissed Kusal Mendis 4 times in ODIs (data since 2002), in 64 balls.",
+     "sample": "64 balls",
      "coverage": "unchecked",
      "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
      "to_verify": true
@@ -1879,13 +2058,13 @@
     "Sydney Thunder"
    ],
    "captains": [],
-   "star": "bbl-mu-chris-jordan-glenn-maxwell",
+   "star": "bbl-mu-chris-jordan-marcus-stoinis",
    "starGraphic": {
-    "id": "bbl-mu-chris-jordan-glenn-maxwell",
+    "id": "bbl-mu-chris-jordan-marcus-stoinis",
     "template": "star",
-    "title": "Chris Jordan v Glenn Maxwell",
+    "title": "Chris Jordan v Marcus Stoinis",
     "bowler": "Chris Jordan",
-    "batter": "Glenn Maxwell",
+    "batter": "Marcus Stoinis",
     "teams": [
      "Sydney Sixers",
      "Melbourne Stars"
@@ -1893,23 +2072,24 @@
     "flag": false,
     "lines": {
      "All T20 in the data": {
-      "balls": 84,
-      "runs": 149,
-      "outs": 4,
-      "sr": 177.38,
-      "dots": 27.4,
-      "since": 2018,
+      "balls": 93,
+      "runs": 212,
+      "outs": 2,
+      "sr": 227.96,
+      "dots": 20.4,
+      "since": 2016,
       "comps": [
        "T20I",
        "IPL",
-       "BBL"
+       "BBL",
+       "ILT20"
       ],
-      "matches": 12
+      "matches": 14
      }
     },
     "fact": {
-     "text": "Chris Jordan has dismissed Glenn Maxwell 4 times in all T20 (data since 2005), in 84 balls.",
-     "sample": "84 balls, 12 matches",
+     "text": "Chris Jordan has dismissed Marcus Stoinis 2 times in all T20 (data since 2005), in 93 balls.",
+     "sample": "93 balls, 14 matches",
      "coverage": "unchecked",
      "coverage_note": "league matches not audited",
      "to_verify": false
@@ -1917,12 +2097,19 @@
     "cov": "unchecked",
     "covNote": "league matches not audited",
     "footer": {
-     "sample": "84 balls, 12 matches",
+     "sample": "93 balls, 14 matches",
      "coverage": "not checked",
-     "note": "All T20 = T20I, IPL, BBL. The Hundred left out (100-ball format)."
+     "note": "All T20 = T20I, IPL, BBL, ILT20. The Hundred left out (100-ball format)."
     }
    },
    "facts": [
+    {
+     "text": "Chris Jordan has dismissed Glenn Maxwell 4 times in all T20 (data since 2005), in 84 balls.",
+     "sample": "84 balls, 12 matches",
+     "coverage": "unchecked",
+     "coverage_note": "league matches not audited",
+     "to_verify": false
+    },
     {
      "text": "Chris Green has dismissed Shai Hope 3 times in all T20 (data since 2005), in 82 balls.",
      "sample": "82 balls, 15 matches",
@@ -1933,13 +2120,6 @@
     {
      "text": "Ben Dwarshuis has dismissed Glenn Maxwell 4 times in all T20 (data since 2005), in 80 balls.",
      "sample": "80 balls, 13 matches",
-     "coverage": "unchecked",
-     "coverage_note": "league matches not audited",
-     "to_verify": false
-    },
-    {
-     "text": "Daniel Sams has dismissed Josh Philippe 3 times in all T20 (data since 2005), in 72 balls.",
-     "sample": "72 balls, 11 matches",
      "coverage": "unchecked",
      "coverage_note": "league matches not audited",
      "to_verify": false
@@ -1954,6 +2134,49 @@
      "team1": "Melbourne Renegades",
      "team2": "Perth Scorchers",
      "matchups": [
+      {
+       "id": "bbl-mu-chris-jordan-marcus-stoinis",
+       "template": "star",
+       "title": "Chris Jordan v Marcus Stoinis",
+       "bowler": "Chris Jordan",
+       "batter": "Marcus Stoinis",
+       "teams": [
+        "Sydney Sixers",
+        "Melbourne Stars"
+       ],
+       "flag": false,
+       "lines": {
+        "All T20 in the data": {
+         "balls": 93,
+         "runs": 212,
+         "outs": 2,
+         "sr": 227.96,
+         "dots": 20.4,
+         "since": 2016,
+         "comps": [
+          "T20I",
+          "IPL",
+          "BBL",
+          "ILT20"
+         ],
+         "matches": 14
+        }
+       },
+       "fact": {
+        "text": "Chris Jordan has dismissed Marcus Stoinis 2 times in all T20 (data since 2005), in 93 balls.",
+        "sample": "93 balls, 14 matches",
+        "coverage": "unchecked",
+        "coverage_note": "league matches not audited",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "93 balls, 14 matches",
+        "coverage": "not checked",
+        "note": "All T20 = T20I, IPL, BBL, ILT20. The Hundred left out (100-ball format)."
+       }
+      },
       {
        "id": "bbl-mu-chris-jordan-glenn-maxwell",
        "template": "star",
@@ -2156,436 +2379,459 @@
         "coverage": "not checked",
         "note": "All T20 = BBL. The Hundred left out (100-ball format)."
        }
-      },
-      {
-       "id": "bbl-mu-trent-boult-jonny-bairstow",
-       "template": "star",
-       "title": "Trent Boult v Jonny Bairstow",
-       "bowler": "Trent Boult",
-       "batter": "Jonny Bairstow",
-       "teams": [
-        "Sydney Thunder",
-        "Melbourne Renegades"
-       ],
-       "flag": false,
-       "lines": {
-        "All T20 in the data": {
-         "balls": 65,
-         "runs": 116,
-         "outs": 2,
-         "sr": 178.46,
-         "dots": 40.0,
-         "since": 2013,
-         "comps": [
-          "T20I",
-          "IPL",
-          "SA20"
-         ],
-         "matches": 13
-        }
-       },
-       "fact": {
-        "text": "Trent Boult has dismissed Jonny Bairstow 2 times in all T20 (data since 2005), in 65 balls.",
-        "sample": "65 balls, 13 matches",
-        "coverage": "unchecked",
-        "coverage_note": "league matches not audited",
-        "to_verify": false
-       },
-       "cov": "unchecked",
-       "covNote": "league matches not audited",
-       "footer": {
-        "sample": "65 balls, 13 matches",
-        "coverage": "not checked",
-        "note": "All T20 = T20I, IPL, SA20. The Hundred left out (100-ball format)."
-       }
       }
      ],
      "forms": [
       {
-       "id": "bbl-bbl-form-haris-rauf",
-       "template": "spells",
-       "title": "Haris Rauf: last 5 T20 spells",
+       "id": "bbl-bbl-form-matt-short",
+       "template": "form",
+       "title": "Matt Short: last 5 T20 innings",
        "items": [
-        {
-         "date": "2026-07-05",
-         "comp": "MLC",
-         "opp": "MI New York",
-         "wkts": 1,
-         "runs": 13,
-         "overs": "4"
-        },
         {
          "date": "2026-07-08",
          "comp": "MLC",
          "opp": "MI New York",
-         "wkts": 2,
-         "runs": 24,
+         "runs": 19,
+         "balls": 25,
+         "out": false
+        },
+        {
+         "date": "2026-07-10",
+         "comp": "MLC",
+         "opp": "Los Angeles Knight Riders",
+         "runs": 43,
+         "balls": 30,
+         "out": true
+        },
+        {
+         "date": "2026-07-11",
+         "comp": "MLC",
+         "opp": "Seattle Orcas",
+         "runs": 43,
+         "balls": 36,
+         "out": true
+        },
+        {
+         "date": "2026-07-15",
+         "comp": "MLC",
+         "opp": "Los Angeles Knight Riders",
+         "runs": 94,
+         "balls": 62,
+         "out": false
+        },
+        {
+         "date": "2026-07-16",
+         "comp": "MLC",
+         "opp": "Washington Freedom",
+         "runs": 121,
+         "balls": 56,
+         "out": false
+        }
+       ],
+       "totals": {
+        "runs": 320,
+        "balls": 209,
+        "sr": 153.11
+       },
+       "team": "Adelaide Strikers",
+       "flag": false,
+       "captain": false,
+       "player": "Matt Short",
+       "color": "#0072CE",
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "5 innings, 2026-07-08 to 2026-07-16",
+        "coverage": "not checked",
+        "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
+       },
+       "lead": true
+      },
+      {
+       "id": "bbl-bbl-form-xavier-bartlett",
+       "template": "spells",
+       "title": "Xavier Bartlett: last 5 T20 spells",
+       "items": [
+        {
+         "date": "2026-07-08",
+         "comp": "MLC",
+         "opp": "MI New York",
+         "wkts": 0,
+         "runs": 29,
          "overs": "4"
         },
         {
          "date": "2026-07-10",
          "comp": "MLC",
          "opp": "Los Angeles Knight Riders",
-         "wkts": 3,
-         "runs": 25,
-         "overs": "3"
-        },
-        {
-         "date": "2026-07-15",
-         "comp": "MLC",
-         "opp": "Los Angeles Knight Riders",
-         "wkts": 0,
-         "runs": 53,
-         "overs": "4"
-        },
-        {
-         "date": "2026-07-16",
-         "comp": "MLC",
-         "opp": "Washington Freedom",
-         "wkts": 0,
-         "runs": 52,
-         "overs": "4"
-        }
-       ],
-       "totals": {
-        "wkts": 6,
-        "runs": 167,
-        "econ": 8.79
-       },
-       "team": "Adelaide Strikers",
-       "flag": false,
-       "captain": false,
-       "player": "Haris Rauf",
-       "color": "#0072CE",
-       "cov": "unchecked",
-       "covNote": "league matches not audited",
-       "footer": {
-        "sample": "5 spells, 2026-07-05 to 2026-07-16",
-        "coverage": "not checked",
-        "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
-       },
-       "lead": true
-      },
-      {
-       "id": "bbl-bbl-form-jimmy-peirson",
-       "template": "form",
-       "title": "Jimmy Peirson: last 5 T20 innings",
-       "items": [
-        {
-         "date": "2025-12-31",
-         "comp": "BBL",
-         "opp": "Adelaide Strikers",
-         "runs": 13,
-         "balls": 12,
-         "out": true
-        },
-        {
-         "date": "2026-01-02",
-         "comp": "BBL",
-         "opp": "Melbourne Stars",
-         "runs": 14,
-         "balls": 8,
-         "out": true
-        },
-        {
-         "date": "2026-01-05",
-         "comp": "BBL",
-         "opp": "Sydney Sixers",
-         "runs": 10,
-         "balls": 10,
-         "out": true
-        },
-        {
-         "date": "2026-01-14",
-         "comp": "BBL",
-         "opp": "Hobart Hurricanes",
-         "runs": 8,
-         "balls": 8,
-         "out": true
-        },
-        {
-         "date": "2026-01-18",
-         "comp": "BBL",
-         "opp": "Sydney Sixers",
-         "runs": 1,
-         "balls": 2,
-         "out": true
-        }
-       ],
-       "totals": {
-        "runs": 46,
-        "balls": 40,
-        "sr": 115.0
-       },
-       "team": "Brisbane Heat",
-       "flag": false,
-       "captain": false,
-       "player": "Jimmy Peirson",
-       "color": "#00A3AD",
-       "cov": "unchecked",
-       "covNote": "league matches not audited",
-       "footer": {
-        "sample": "5 innings, 2025-12-31 to 2026-01-18",
-        "coverage": "not checked",
-        "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
-       },
-       "lead": true
-      },
-      {
-       "id": "bbl-bbl-form-ben-mcdermott",
-       "template": "form",
-       "title": "Ben McDermott: last 5 T20 innings",
-       "items": [
-        {
-         "date": "2026-01-03",
-         "comp": "BBL",
-         "opp": "Sydney Thunder",
-         "runs": 10,
-         "balls": 7,
-         "out": true
-        },
-        {
-         "date": "2026-01-09",
-         "comp": "BBL",
-         "opp": "Adelaide Strikers",
-         "runs": 18,
-         "balls": 23,
-         "out": true
-        },
-        {
-         "date": "2026-01-14",
-         "comp": "BBL",
-         "opp": "Brisbane Heat",
-         "runs": 59,
-         "balls": 36,
-         "out": true
-        },
-        {
-         "date": "2026-01-21",
-         "comp": "BBL",
-         "opp": "Melbourne Stars",
-         "runs": 12,
-         "balls": 7,
-         "out": true
-        },
-        {
-         "date": "2026-01-23",
-         "comp": "BBL",
-         "opp": "Sydney Sixers",
-         "runs": 40,
-         "balls": 26,
-         "out": true
-        }
-       ],
-       "totals": {
-        "runs": 139,
-        "balls": 99,
-        "sr": 140.4
-       },
-       "team": "Hobart Hurricanes",
-       "flag": false,
-       "captain": false,
-       "player": "Ben McDermott",
-       "color": "#6F2C91",
-       "cov": "unchecked",
-       "covNote": "league matches not audited",
-       "footer": {
-        "sample": "5 innings, 2026-01-03 to 2026-01-23",
-        "coverage": "not checked",
-        "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
-       },
-       "lead": true
-      },
-      {
-       "id": "bbl-bbl-form-michael-bracewell",
-       "template": "form",
-       "title": "Michael Bracewell: last 5 T20 innings",
-       "items": [
-        {
-         "date": "2025-11-06",
-         "comp": "T20I",
-         "opp": "West Indies",
-         "runs": 5,
-         "balls": 6,
-         "out": true
-        },
-        {
-         "date": "2025-11-09",
-         "comp": "T20I",
-         "opp": "West Indies",
-         "runs": 11,
-         "balls": 10,
-         "out": true
-        },
-        {
-         "date": "2026-10-22",
-         "comp": "T20I",
-         "opp": "India",
-         "runs": 7,
-         "balls": 6,
-         "out": false
-        },
-        {
-         "date": "2026-10-24",
-         "comp": "T20I",
-         "opp": "India",
-         "runs": 10,
-         "balls": 2,
-         "out": false
-        },
-        {
-         "date": "2026-10-30",
-         "comp": "T20I",
-         "opp": "India",
-         "runs": 65,
-         "balls": 25,
-         "out": true
-        }
-       ],
-       "totals": {
-        "runs": 98,
-        "balls": 49,
-        "sr": 200.0
-       },
-       "team": "Melbourne Renegades",
-       "flag": false,
-       "captain": false,
-       "player": "Michael Bracewell",
-       "color": "#E4002B",
-       "cov": "unchecked",
-       "covNote": "league matches not audited",
-       "footer": {
-        "sample": "5 innings, 2025-11-06 to 2026-10-30",
-        "coverage": "not checked",
-        "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
-       },
-       "lead": true
-      },
-      {
-       "id": "bbl-bbl-form-peter-siddle",
-       "template": "spells",
-       "title": "Peter Siddle: last 5 T20 spells",
-       "items": [
-        {
-         "date": "2026-01-21",
-         "comp": "BBL",
-         "opp": "Hobart Hurricanes",
-         "wkts": 0,
-         "runs": 19,
-         "overs": "2"
-        },
-        {
-         "date": "2026-06-19",
-         "comp": "MLC",
-         "opp": "Los Angeles Knight Riders",
          "wkts": 2,
-         "runs": 27,
-         "overs": "3"
-        },
-        {
-         "date": "2026-06-20",
-         "comp": "MLC",
-         "opp": "Texas Super Kings",
-         "wkts": 3,
-         "runs": 36,
-         "overs": "4"
-        },
-        {
-         "date": "2026-06-24",
-         "comp": "MLC",
-         "opp": "Texas Super Kings",
-         "wkts": 1,
-         "runs": 34,
+         "runs": 24,
          "overs": "4"
         },
         {
          "date": "2026-07-11",
          "comp": "MLC",
          "opp": "Seattle Orcas",
-         "wkts": 1,
-         "runs": 31,
+         "wkts": 2,
+         "runs": 36,
+         "overs": "4"
+        },
+        {
+         "date": "2026-07-15",
+         "comp": "MLC",
+         "opp": "Los Angeles Knight Riders",
+         "wkts": 0,
+         "runs": 39,
+         "overs": "4"
+        },
+        {
+         "date": "2026-07-16",
+         "comp": "MLC",
+         "opp": "Washington Freedom",
+         "wkts": 3,
+         "runs": 36,
          "overs": "4"
         }
        ],
        "totals": {
         "wkts": 7,
-        "runs": 147,
-        "econ": 8.65
+        "runs": 164,
+        "econ": 8.2
        },
-       "team": "Melbourne Stars",
+       "team": "Brisbane Heat",
        "flag": false,
        "captain": false,
-       "player": "Peter Siddle",
-       "color": "#00A651",
+       "player": "Xavier Bartlett",
+       "color": "#00A3AD",
        "cov": "unchecked",
        "covNote": "league matches not audited",
        "footer": {
-        "sample": "5 spells, 2026-01-21 to 2026-07-11",
+        "sample": "5 spells, 2026-07-08 to 2026-07-16",
         "coverage": "not checked",
         "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
        },
        "lead": true
       },
       {
-       "id": "bbl-bbl-form-ashton-turner",
-       "template": "form",
-       "title": "Ashton Turner: last 5 T20 innings",
+       "id": "bbl-bbl-form-adam-zampa",
+       "template": "spells",
+       "title": "Adam Zampa: last 5 T20 spells",
        "items": [
         {
-         "date": "2026-01-11",
-         "comp": "BBL",
-         "opp": "Adelaide Strikers",
-         "runs": 20,
-         "balls": 8,
-         "out": false
+         "date": "2026-06-21",
+         "comp": "T20I",
+         "opp": "Bangladesh",
+         "wkts": 2,
+         "runs": 22,
+         "overs": "4"
         },
         {
-         "date": "2026-01-15",
-         "comp": "BBL",
-         "opp": "Melbourne Renegades",
-         "runs": 13,
-         "balls": 6,
+         "date": "2026-11-21",
+         "comp": "T20I",
+         "opp": "England",
+         "wkts": 1,
+         "runs": 43,
+         "overs": "4"
+        },
+        {
+         "date": "2026-11-24",
+         "comp": "T20I",
+         "opp": "England",
+         "wkts": 0,
+         "runs": 43,
+         "overs": "3"
+        },
+        {
+         "date": "2026-11-29",
+         "comp": "T20I",
+         "opp": "England",
+         "wkts": 1,
+         "runs": 27,
+         "overs": "4"
+        },
+        {
+         "date": "2026-12-02",
+         "comp": "T20I",
+         "opp": "England",
+         "wkts": 2,
+         "runs": 26,
+         "overs": "4"
+        }
+       ],
+       "totals": {
+        "wkts": 6,
+        "runs": 161,
+        "econ": 8.47
+       },
+       "team": "Hobart Hurricanes",
+       "flag": false,
+       "captain": false,
+       "player": "Adam Zampa",
+       "color": "#6F2C91",
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "5 spells, 2026-06-21 to 2026-12-02",
+        "coverage": "not checked",
+        "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
+       },
+       "lead": true
+      },
+      {
+       "id": "bbl-bbl-form-mustafizur-rahman",
+       "template": "spells",
+       "title": "Mustafizur Rahman: last 5 T20 spells",
+       "items": [
+        {
+         "date": "2026-06-19",
+         "comp": "T20I",
+         "opp": "Australia",
+         "wkts": 1,
+         "runs": 34,
+         "overs": "4"
+        },
+        {
+         "date": "2026-10-01",
+         "comp": "T20I",
+         "opp": "Pakistan",
+         "wkts": 1,
+         "runs": 41,
+         "overs": "2"
+        },
+        {
+         "date": "2026-10-03",
+         "comp": "T20I",
+         "opp": "Sri Lanka",
+         "wkts": 2,
+         "runs": 43,
+         "overs": "3"
+        },
+        {
+         "date": "2026-11-22",
+         "comp": "ILT20",
+         "opp": "Abu Dhabi Knight Riders",
+         "wkts": 0,
+         "runs": 37,
+         "overs": "4"
+        },
+        {
+         "date": "2026-11-25",
+         "comp": "ILT20",
+         "opp": "Desert Vipers",
+         "wkts": 2,
+         "runs": 12,
+         "overs": "2.5"
+        }
+       ],
+       "totals": {
+        "wkts": 6,
+        "runs": 167,
+        "econ": 10.55
+       },
+       "team": "Melbourne Renegades",
+       "flag": false,
+       "captain": false,
+       "player": "Mustafizur Rahman",
+       "color": "#E4002B",
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "5 spells, 2026-06-19 to 2026-11-25",
+        "coverage": "not checked",
+        "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
+       },
+       "lead": true
+      },
+      {
+       "id": "bbl-bbl-form-marcus-stoinis",
+       "template": "form",
+       "title": "Marcus Stoinis: last 5 T20 innings",
+       "items": [
+        {
+         "date": "2026-11-25",
+         "comp": "ILT20",
+         "opp": "Desert Vipers",
+         "runs": 27,
+         "balls": 24,
          "out": true
         },
         {
-         "date": "2026-01-17",
-         "comp": "BBL",
-         "opp": "Melbourne Stars",
-         "runs": 3,
-         "balls": 6,
-         "out": false
-        },
-        {
-         "date": "2026-01-20",
-         "comp": "BBL",
-         "opp": "Sydney Sixers",
-         "runs": 29,
-         "balls": 21,
+         "date": "2026-11-27",
+         "comp": "ILT20",
+         "opp": "Sharjah Warriorz",
+         "runs": 23,
+         "balls": 13,
          "out": true
         },
         {
-         "date": "2026-01-25",
-         "comp": "BBL",
-         "opp": "Sydney Sixers",
-         "runs": 2,
-         "balls": 6,
+         "date": "2026-11-28",
+         "comp": "ILT20",
+         "opp": "Gulf Giants",
+         "runs": 47,
+         "balls": 27,
+         "out": true
+        },
+        {
+         "date": "2026-12-02",
+         "comp": "ILT20",
+         "opp": "MI Emirates",
+         "runs": 36,
+         "balls": 26,
+         "out": true
+        },
+        {
+         "date": "2026-12-06",
+         "comp": "ILT20",
+         "opp": "Desert Vipers",
+         "runs": 1,
+         "balls": 3,
          "out": true
         }
        ],
        "totals": {
-        "runs": 67,
-        "balls": 47,
-        "sr": 142.55
+        "runs": 134,
+        "balls": 93,
+        "sr": 144.09
+       },
+       "team": "Melbourne Stars",
+       "flag": false,
+       "captain": false,
+       "player": "Marcus Stoinis",
+       "color": "#00A651",
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "5 innings, 2026-11-25 to 2026-12-06",
+        "coverage": "not checked",
+        "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
+       },
+       "lead": true
+      },
+      {
+       "id": "bbl-bbl-form-mitch-marsh",
+       "template": "form",
+       "title": "Mitch Marsh: last 5 T20 innings",
+       "items": [
+        {
+         "date": "2026-11-21",
+         "comp": "T20I",
+         "opp": "England",
+         "runs": 37,
+         "balls": 32,
+         "out": true
+        },
+        {
+         "date": "2026-11-24",
+         "comp": "T20I",
+         "opp": "England",
+         "runs": 15,
+         "balls": 9,
+         "out": true
+        },
+        {
+         "date": "2026-11-27",
+         "comp": "T20I",
+         "opp": "England",
+         "runs": 11,
+         "balls": 8,
+         "out": true
+        },
+        {
+         "date": "2026-11-29",
+         "comp": "T20I",
+         "opp": "England",
+         "runs": 119,
+         "balls": 57,
+         "out": true
+        },
+        {
+         "date": "2026-12-02",
+         "comp": "T20I",
+         "opp": "England",
+         "runs": 105,
+         "balls": 58,
+         "out": true
+        }
+       ],
+       "totals": {
+        "runs": 287,
+        "balls": 164,
+        "sr": 175.0
        },
        "team": "Perth Scorchers",
        "flag": false,
        "captain": false,
-       "player": "Ashton Turner",
+       "player": "Mitch Marsh",
        "color": "#F26522",
        "cov": "unchecked",
        "covNote": "league matches not audited",
        "footer": {
-        "sample": "5 innings, 2026-01-11 to 2026-01-25",
+        "sample": "5 innings, 2026-11-21 to 2026-12-02",
+        "coverage": "not checked",
+        "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
+       },
+       "lead": true
+      },
+      {
+       "id": "bbl-bbl-form-tim-seifert",
+       "template": "form",
+       "title": "Tim Seifert: last 5 T20 innings",
+       "items": [
+        {
+         "date": "2026-11-27",
+         "comp": "ILT20",
+         "opp": "Dubai Capitals",
+         "runs": 41,
+         "balls": 20,
+         "out": true
+        },
+        {
+         "date": "2026-11-29",
+         "comp": "ILT20",
+         "opp": "Abu Dhabi Knight Riders",
+         "runs": 49,
+         "balls": 37,
+         "out": true
+        },
+        {
+         "date": "2026-12-01",
+         "comp": "ILT20",
+         "opp": "Gulf Giants",
+         "runs": 11,
+         "balls": 9,
+         "out": true
+        },
+        {
+         "date": "2026-12-04",
+         "comp": "ILT20",
+         "opp": "Desert Vipers",
+         "runs": 1,
+         "balls": 2,
+         "out": true
+        },
+        {
+         "date": "2026-12-06",
+         "comp": "ILT20",
+         "opp": "MI Emirates",
+         "runs": 67,
+         "balls": 49,
+         "out": true
+        }
+       ],
+       "totals": {
+        "runs": 169,
+        "balls": 117,
+        "sr": 144.44
+       },
+       "team": "Sydney Sixers",
+       "flag": false,
+       "captain": false,
+       "player": "Tim Seifert",
+       "color": "#E6007E",
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "5 innings, 2026-11-27 to 2026-12-06",
         "coverage": "not checked",
         "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
        },
@@ -2696,28 +2942,8 @@
      "milestones": null
     }
    ],
-   "held": [
-    "Matt Short form: 2 T20I matches for Australia since the data ends",
-    "Xavier Bartlett form: 2 T20I matches for Australia since the data ends",
-    "Tom Curran form: ILT20 matches since the data ends",
-    "Adam Zampa form: ILT20 matches since the data ends",
-    "Shai Hope form: ILT20 matches since the data ends",
-    "Tim David form: ILT20 matches since the data ends",
-    "Nathan Ellis form: 2 T20I matches for Australia since the data ends",
-    "Mustafizur Rahman form: ILT20 matches since the data ends",
-    "Jonny Bairstow form: ILT20 matches since the data ends",
-    "Jake Fraser-McGurk form: 2 T20I matches for Australia since the data ends",
-    "Marcus Stoinis form: ILT20 matches since the data ends",
-    "Glenn Maxwell form: 2 T20I matches for Australia since the data ends",
-    "Finn Allen form: ILT20 matches since the data ends",
-    "Mitch Marsh form: 2 T20I matches for Australia since the data ends",
-    "Tim Seifert form: ILT20 matches since the data ends",
-    "Ben Dwarshuis form: 2 T20I matches for Australia since the data ends",
-    "Chris Jordan form: ILT20 matches since the data ends",
-    "Sean Abbott form: 2 T20I matches for Australia since the data ends",
-    "Josh Philippe form: 2 T20I matches for Australia since the data ends"
-   ],
-   "heldMatchups": 8,
+   "held": [],
+   "heldMatchups": 0,
    "flagged": [
     "Alex Carey (Adelaide Strikers)",
     "Matt Renshaw (Brisbane Heat)",
@@ -2758,37 +2984,38 @@
     "UP Warriorz"
    ],
    "captains": [],
-   "star": "wpl-mu-deepti-sharma-beth-mooney",
+   "star": "wpl-mu-marizanne-kapp-hayley-matthews",
    "starGraphic": {
-    "id": "wpl-mu-deepti-sharma-beth-mooney",
+    "id": "wpl-mu-marizanne-kapp-hayley-matthews",
     "template": "star",
-    "title": "Deepti Sharma v Beth Mooney",
-    "bowler": "Deepti Sharma",
-    "batter": "Beth Mooney",
+    "title": "Marizanne Kapp v Hayley Matthews",
+    "bowler": "Marizanne Kapp",
+    "batter": "Hayley Matthews",
     "teams": [
-     "UP Warriorz",
-     "Gujarat Giants"
+     "Delhi Capitals",
+     "Mumbai Indians"
     ],
     "flag": false,
     "lines": {
      "All T20 in the data": {
-      "balls": 194,
-      "runs": 232,
-      "outs": 6,
-      "sr": 119.59,
-      "dots": 35.1,
+      "balls": 201,
+      "runs": 206,
+      "outs": 11,
+      "sr": 102.49,
+      "dots": 54.2,
       "since": 2016,
       "comps": [
        "T20I",
        "WPL",
-       "WBBL"
+       "WBBL",
+       "WCPL"
       ],
-      "matches": 26
+      "matches": 31
      }
     },
     "fact": {
-     "text": "Deepti Sharma has dismissed Beth Mooney 6 times in all T20 (data since 2009), in 194 balls.",
-     "sample": "194 balls, 26 matches",
+     "text": "Marizanne Kapp has dismissed Hayley Matthews 11 times in all T20 (data since 2009), in 201 balls.",
+     "sample": "201 balls, 31 matches",
      "coverage": "unchecked",
      "coverage_note": "league matches not audited",
      "to_verify": false
@@ -2796,9 +3023,9 @@
     "cov": "unchecked",
     "covNote": "league matches not audited",
     "footer": {
-     "sample": "194 balls, 26 matches",
+     "sample": "201 balls, 31 matches",
      "coverage": "not checked",
-     "note": "All T20 = T20I, WPL, WBBL. The Hundred left out (100-ball format)."
+     "note": "All T20 = T20I, WPL, WBBL, WCPL. The Hundred left out (100-ball format)."
     }
    },
    "facts": [
@@ -2833,6 +3060,49 @@
      "team1": "Royal Challengers Bengaluru",
      "team2": "Mumbai Indians",
      "matchups": [
+      {
+       "id": "wpl-mu-marizanne-kapp-hayley-matthews",
+       "template": "star",
+       "title": "Marizanne Kapp v Hayley Matthews",
+       "bowler": "Marizanne Kapp",
+       "batter": "Hayley Matthews",
+       "teams": [
+        "Delhi Capitals",
+        "Mumbai Indians"
+       ],
+       "flag": false,
+       "lines": {
+        "All T20 in the data": {
+         "balls": 201,
+         "runs": 206,
+         "outs": 11,
+         "sr": 102.49,
+         "dots": 54.2,
+         "since": 2016,
+         "comps": [
+          "T20I",
+          "WPL",
+          "WBBL",
+          "WCPL"
+         ],
+         "matches": 31
+        }
+       },
+       "fact": {
+        "text": "Marizanne Kapp has dismissed Hayley Matthews 11 times in all T20 (data since 2009), in 201 balls.",
+        "sample": "201 balls, 31 matches",
+        "coverage": "unchecked",
+        "coverage_note": "league matches not audited",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "201 balls, 31 matches",
+        "coverage": "not checked",
+        "note": "All T20 = T20I, WPL, WBBL, WCPL. The Hundred left out (100-ball format)."
+       }
+      },
       {
        "id": "wpl-mu-deepti-sharma-beth-mooney",
        "template": "star",
@@ -3043,48 +3313,6 @@
         "coverage": "not checked",
         "note": "All T20 = T20I, WPL, WBBL, WCPL. The Hundred left out (100-ball format)."
        }
-      },
-      {
-       "id": "wpl-mu-marizanne-kapp-smriti-mandhana",
-       "template": "star",
-       "title": "Marizanne Kapp v Smriti Mandhana",
-       "bowler": "Marizanne Kapp",
-       "batter": "Smriti Mandhana",
-       "teams": [
-        "Delhi Capitals",
-        "Royal Challengers Bengaluru"
-       ],
-       "flag": false,
-       "lines": {
-        "All T20 in the data": {
-         "balls": 142,
-         "runs": 160,
-         "outs": 5,
-         "sr": 112.68,
-         "dots": 51.4,
-         "since": 2018,
-         "comps": [
-          "T20I",
-          "WPL",
-          "WBBL"
-         ],
-         "matches": 20
-        }
-       },
-       "fact": {
-        "text": "Marizanne Kapp has dismissed Smriti Mandhana 5 times in all T20 (data since 2009), in 142 balls.",
-        "sample": "142 balls, 20 matches",
-        "coverage": "unchecked",
-        "coverage_note": "league matches not audited",
-        "to_verify": false
-       },
-       "cov": "unchecked",
-       "covNote": "league matches not audited",
-       "footer": {
-        "sample": "142 balls, 20 matches",
-        "coverage": "not checked",
-        "note": "All T20 = T20I, WPL, WBBL. The Hundred left out (100-ball format)."
-       }
       }
      ],
      "forms": [
@@ -3154,130 +3382,195 @@
        "lead": true
       },
       {
-       "id": "wpl-wpl-form-harmanpreet-kaur",
-       "template": "form",
-       "title": "Harmanpreet Kaur: last 5 T20 innings",
+       "id": "wpl-wpl-form-sophie-devine",
+       "template": "spells",
+       "title": "Sophie Devine: last 5 T20 spells",
        "items": [
         {
-         "date": "2026-09-13",
-         "comp": "T20I",
-         "opp": "Sri Lanka",
-         "runs": 14,
-         "balls": 14,
-         "out": true
+         "date": "2026-11-21",
+         "comp": "WBBL",
+         "opp": "Sydney Sixers",
+         "wkts": 2,
+         "runs": 22,
+         "overs": "2.5"
         },
         {
-         "date": "2026-09-20",
-         "comp": "T20I",
-         "opp": "Bangladesh",
-         "runs": 40,
-         "balls": 33,
-         "out": true
+         "date": "2026-11-27",
+         "comp": "WBBL",
+         "opp": "Hobart Hurricanes",
+         "wkts": 1,
+         "runs": 23,
+         "overs": "3"
         },
         {
-         "date": "2026-09-22",
-         "comp": "T20I",
-         "opp": "Sri Lanka",
-         "runs": 19,
-         "balls": 17,
-         "out": true
+         "date": "2026-11-29",
+         "comp": "WBBL",
+         "opp": "Brisbane Heat",
+         "wkts": 1,
+         "runs": 27,
+         "overs": "3.4"
         },
         {
-         "date": "2026-10-16",
-         "comp": "T20I",
-         "opp": "Zimbabwe",
-         "runs": 1,
-         "balls": 4,
-         "out": true
+         "date": "2026-12-03",
+         "comp": "WBBL",
+         "opp": "Brisbane Heat",
+         "wkts": 2,
+         "runs": 47,
+         "overs": "4"
         },
         {
-         "date": "2026-10-20",
-         "comp": "T20I",
-         "opp": "Zimbabwe",
-         "runs": 91,
-         "balls": 41,
-         "out": false
+         "date": "2026-12-05",
+         "comp": "WBBL",
+         "opp": "Sydney Sixers",
+         "wkts": 0,
+         "runs": 32,
+         "overs": "3"
         }
        ],
        "totals": {
-        "runs": 165,
-        "balls": 109,
-        "sr": 151.38
+        "wkts": 6,
+        "runs": 151,
+        "econ": 9.15
        },
-       "team": "Mumbai Indians",
+       "team": "Gujarat Giants",
        "flag": false,
        "captain": false,
-       "player": "Harmanpreet Kaur",
-       "color": "#004BA0",
+       "player": "Sophie Devine",
+       "color": "#F26722",
        "cov": "unchecked",
        "covNote": "league matches not audited",
        "footer": {
-        "sample": "5 innings, 2026-09-13 to 2026-10-20",
+        "sample": "5 spells, 2026-11-21 to 2026-12-05",
         "coverage": "not checked",
         "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
        },
        "lead": true
       },
       {
-       "id": "wpl-wpl-form-smriti-mandhana",
+       "id": "wpl-wpl-form-hayley-matthews",
        "template": "form",
-       "title": "Smriti Mandhana: last 5 T20 innings",
+       "title": "Hayley Matthews: last 5 T20 innings",
        "items": [
         {
-         "date": "2026-09-13",
-         "comp": "T20I",
-         "opp": "Sri Lanka",
-         "runs": 59,
-         "balls": 39,
+         "date": "2026-11-20",
+         "comp": "WBBL",
+         "opp": "Adelaide Strikers",
+         "runs": 16,
+         "balls": 16,
          "out": true
         },
         {
-         "date": "2026-09-20",
-         "comp": "T20I",
-         "opp": "Bangladesh",
-         "runs": 37,
-         "balls": 19,
+         "date": "2026-11-22",
+         "comp": "WBBL",
+         "opp": "Melbourne Stars",
+         "runs": 8,
+         "balls": 9,
+         "out": false
+        },
+        {
+         "date": "2026-11-25",
+         "comp": "WBBL",
+         "opp": "Brisbane Heat",
+         "runs": 10,
+         "balls": 8,
          "out": true
         },
         {
-         "date": "2026-09-22",
-         "comp": "T20I",
-         "opp": "Sri Lanka",
-         "runs": 79,
-         "balls": 45,
+         "date": "2026-11-28",
+         "comp": "WBBL",
+         "opp": "Melbourne Stars",
+         "runs": 18,
+         "balls": 12,
          "out": true
         },
         {
-         "date": "2026-10-16",
-         "comp": "T20I",
-         "opp": "Zimbabwe",
+         "date": "2026-12-01",
+         "comp": "WBBL",
+         "opp": "Brisbane Heat",
+         "runs": 23,
+         "balls": 22,
+         "out": true
+        }
+       ],
+       "totals": {
+        "runs": 75,
+        "balls": 67,
+        "sr": 111.94
+       },
+       "team": "Mumbai Indians",
+       "flag": false,
+       "captain": false,
+       "player": "Hayley Matthews",
+       "color": "#004BA0",
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "5 innings, 2026-11-20 to 2026-12-01",
+        "coverage": "not checked",
+        "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
+       },
+       "lead": true
+      },
+      {
+       "id": "wpl-wpl-form-ellyse-perry",
+       "template": "form",
+       "title": "Ellyse Perry: last 5 T20 innings",
+       "items": [
+        {
+         "date": "2026-11-17",
+         "comp": "WBBL",
+         "opp": "Adelaide Strikers",
+         "runs": 45,
+         "balls": 41,
+         "out": false
+        },
+        {
+         "date": "2026-11-21",
+         "comp": "WBBL",
+         "opp": "Perth Scorchers",
          "runs": 9,
          "balls": 6,
          "out": true
         },
         {
-         "date": "2026-10-18",
-         "comp": "T20I",
-         "opp": "Zimbabwe",
-         "runs": 47,
-         "balls": 25,
+         "date": "2026-11-26",
+         "comp": "WBBL",
+         "opp": "Melbourne Stars",
+         "runs": 84,
+         "balls": 60,
          "out": false
+        },
+        {
+         "date": "2026-11-28",
+         "comp": "WBBL",
+         "opp": "Sydney Thunder",
+         "runs": 58,
+         "balls": 43,
+         "out": true
+        },
+        {
+         "date": "2026-12-05",
+         "comp": "WBBL",
+         "opp": "Perth Scorchers",
+         "runs": 1,
+         "balls": 3,
+         "out": true
         }
        ],
        "totals": {
-        "runs": 231,
-        "balls": 134,
-        "sr": 172.39
+        "runs": 197,
+        "balls": 153,
+        "sr": 128.76
        },
        "team": "Royal Challengers Bengaluru",
        "flag": false,
        "captain": false,
-       "player": "Smriti Mandhana",
+       "player": "Ellyse Perry",
        "color": "#D1171B",
        "cov": "unchecked",
        "covNote": "league matches not audited",
        "footer": {
-        "sample": "5 innings, 2026-09-13 to 2026-10-18",
+        "sample": "5 innings, 2026-11-17 to 2026-12-05",
         "coverage": "not checked",
         "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
        },
@@ -3433,17 +3726,8 @@
      "milestones": null
     }
    ],
-   "held": [
-    "Sophie Devine form: 2 WBBL matches for Perth Scorchers since the data ends",
-    "Beth Mooney form: 2 WBBL matches for Perth Scorchers since the data ends",
-    "Ashleigh Gardner form: 2 WBBL matches for Sydney Sixers since the data ends",
-    "Georgia Wareham form: 1 WBBL match for Melbourne Renegades since the data ends",
-    "Orla Prendergast form: 1 WBBL match for Brisbane Heat since the data ends",
-    "Yastika Bhatia form: 1 WBBL match for Brisbane Heat since the data ends",
-    "Hayley Matthews form: 1 WBBL match for Melbourne Renegades since the data ends",
-    "Ellyse Perry form: 2 WBBL matches for Sydney Sixers since the data ends"
-   ],
-   "heldMatchups": 51,
+   "held": [],
+   "heldMatchups": 0,
    "flagged": []
   }
  ],

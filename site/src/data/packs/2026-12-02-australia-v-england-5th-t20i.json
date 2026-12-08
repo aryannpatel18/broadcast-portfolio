@@ -102,7 +102,50 @@
    }
   ],
   "last_turning": {
-   "none": "The last meeting is outside the scored matches (2023-26, full-length, full-member)."
+   "id": 1528709,
+   "comp": "Men's T20I",
+   "compKey": "t20i_m_full",
+   "date": "2026-11-29",
+   "teams": [
+    "England",
+    "Australia"
+   ],
+   "series": "England tour of Australia",
+   "matchNo": 4,
+   "venue": "SCG, Sydney",
+   "result": "England won by 7 runs",
+   "indicative": false,
+   "finish": {
+    "ball": "19.4",
+    "what": "Mitch Marsh caught, bowled by HT Crocombe",
+    "battingTeam": "Australia",
+    "situation": "Australia 173/5, needing 9 off 3 balls",
+    "before": 52,
+    "after": 8,
+    "swing": -43.4
+   },
+   "decided": null,
+   "major": true,
+   "audience": true,
+   "kind": "tight over",
+   "title": "Sam Curran's 3-run over",
+   "what": "over 18: Sam Curran gave 3 runs and took 1 wicket",
+   "innings": 2,
+   "over": 18,
+   "ball": "17.1",
+   "ballEnd": "17.6",
+   "batter": "Mitch Marsh",
+   "bowler": "Sam Curran",
+   "battingTeam": "Australia",
+   "bowlingTeam": "England",
+   "situation": "Australia 149/4, needing 33 off 18 balls",
+   "before": 62,
+   "after": 34,
+   "later": 0,
+   "swing": -28.4,
+   "nextBalls": 12,
+   "phase": "death",
+   "laterLabel": "12 legal balls later"
   }
  },
  "form": {

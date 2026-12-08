@@ -1,6 +1,6 @@
 # Verify: Hobart Hurricanes v Brisbane Heat, Match 4 (2026-12-17)
 
-Data through 2026-11-25. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2026-12-17-hobart-hurricanes-v-brisbane-heat-match-4` in data/published_packs.csv; the pack then shows "verified".
+Data through 2026-12-07. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2026-12-17-hobart-hurricanes-v-brisbane-heat-match-4` in data/published_packs.csv; the pack then shows "verified".
 
 ## Milestones (official total + later matches in the data)
 

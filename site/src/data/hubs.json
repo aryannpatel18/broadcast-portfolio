@@ -20,10 +20,10 @@
     "New Zealand",
     "India"
    ],
-   "venue": "Hagley Oval",
+   "venue": "Hagley Oval, Christchurch",
    "result": "Match drawn",
-   "event": "",
-   "basic": true
+   "event": "India tour of New Zealand",
+   "basic": false
   }
  },
  {
@@ -53,25 +53,25 @@
   "kicker": "Tests, ODIs and T20Is",
   "kind": "national",
   "next": {
-   "date": "2026-12-02",
+   "date": "2026-12-09",
    "team1": "Australia",
-   "team2": "England",
-   "matchNo": "5th T20I",
-   "venue": "Manuka Oval, Canberra"
+   "team2": "New Zealand",
+   "matchNo": "1st Test",
+   "venue": "Perth Stadium"
   },
-  "fixtures": 10,
+  "fixtures": 9,
   "last": {
-   "id": 1528709,
-   "date": "2026-11-29",
+   "id": 1528710,
+   "date": "2026-12-02",
    "comp": "T20Is",
    "teams": [
-    "England",
-    "Australia"
+    "Australia",
+    "England"
    ],
-   "venue": "Sydney Cricket Ground",
-   "result": "England won by 7 runs",
-   "event": "",
-   "basic": true
+   "venue": "Manuka Oval, Canberra",
+   "result": "Australia won by 33 runs",
+   "event": "England tour of Australia",
+   "basic": false
   }
  },
  {
@@ -128,25 +128,25 @@
   "kicker": "International League T20 (UAE)",
   "kind": "league",
   "next": {
-   "date": "2026-12-01",
-   "team1": "Gulf Giants",
+   "date": "2026-12-08",
+   "team1": "Dubai Capitals",
    "team2": "Sharjah Warriorz",
-   "matchNo": "Match 14",
-   "venue": "Sharjah Stadium"
+   "matchNo": "Match 23",
+   "venue": "Dubai International Stadium"
   },
-  "fixtures": 21,
+  "fixtures": 12,
   "last": {
-   "id": 1557455,
-   "date": "2026-11-30",
+   "id": 1557464,
+   "date": "2026-12-07",
    "comp": "ILT20",
    "teams": [
-    "Abu Dhabi Knight Riders",
-    "MI Emirates"
+    "MI Emirates",
+    "Gulf Giants"
    ],
-   "venue": "Sheikh Zayed Cricket Stadium",
-   "result": "MI Emirates won by 4 wickets",
-   "event": "",
-   "basic": true
+   "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+   "result": "Gulf Giants won by 8 wickets",
+   "event": "International League T20",
+   "basic": false
   }
  },
  {

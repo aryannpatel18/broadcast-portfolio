@@ -70,16 +70,22 @@
    "key": "australia-men",
    "label": "Australia men",
    "pack": {
-    "slug": "2026-12-02-australia-v-england-5th-t20i",
-    "date": "2026-12-02",
-    "teams": "Australia v England",
-    "match": "5th T20I",
-    "series": "England tour of Australia",
-    "venue": "Manuka Oval, Canberra",
-    "venueFull": "Manuka Oval",
+    "slug": "2026-12-09-australia-v-new-zealand-1st-test",
+    "date": "2026-12-09",
+    "teams": "Australia v New Zealand",
+    "match": "1st Test",
+    "series": "New Zealand tour of Australia",
+    "venue": "Perth Stadium",
+    "venueFull": "Perth Stadium",
     "badge": "auto-checked",
-    "competition": "t20i_m",
-    "fact": null
+    "competition": "test_m",
+    "fact": {
+     "text": "New Zealand have not beaten Australia in Tests (data since 2001) since December 2011: 10 matches without a win.",
+     "coverage": "unchecked",
+     "note": "no official match list checked for this team",
+     "sample": "20 meetings",
+     "toVerify": true
+    }
    }
   }
  ],
@@ -109,8 +115,8 @@
    "id": "matchups",
    "title": "Key matchups",
    "what": "Batter v bowler across the two squads: balls, runs, dismissals, strike rate.",
-   "example": "Ravindra Jadeja has dismissed Steve Smith 8 times in 806 balls; Steve Smith has scored 322 off him.",
-   "note": "Strike rate 39.95. All Tests in the data; balls faced exclude wides; dismissals credited to the bowler."
+   "example": "Nathan Lyon has dismissed Rishabh Pant 6 times in 404 balls; Rishabh Pant has scored 258 off him.",
+   "note": "Strike rate 63.86. All Tests in the data; balls faced exclude wides; dismissals credited to the bowler."
   },
   {
    "id": "milestones",
@@ -136,12 +142,12 @@
    "id": "facts",
    "title": "On-air lines",
    "what": "Every fact is written as a line a commentator can read as it stands; anything not yet checked says so.",
-   "example": "Ravindra Jadeja has dismissed Pat Cummins 9 times in Tests (data since 2001), in 197 balls.",
+   "example": "Jasprit Bumrah has dismissed Pat Cummins 8 times in Tests (data since 2001), in 165 balls.",
    "fact": {
-    "text": "Ravindra Jadeja has dismissed Pat Cummins 9 times in Tests (data since 2001), in 197 balls.",
+    "text": "Jasprit Bumrah has dismissed Pat Cummins 8 times in Tests (data since 2001), in 165 balls.",
     "coverage": "unchecked",
     "note": "official match list checked only Oct 2025 to Aug 2026",
-    "sample": "197 balls",
+    "sample": "165 balls",
     "toVerify": true
    }
   }
@@ -155,7 +161,7 @@
   "venue": "VCA Stadium, Nagpur",
   "badge": "auto-checked",
   "pdf": "/downloads/2027-01-21-india-v-australia-1st-test.pdf",
-  "dataThrough": "2026-11-25"
+  "dataThrough": "2026-12-07"
  },
  "archive": {
   "id": 1539436,

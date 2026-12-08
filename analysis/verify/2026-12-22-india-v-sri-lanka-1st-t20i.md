@@ -1,6 +1,6 @@
 # Verify: India v Sri Lanka, 1st T20I (2026-12-22)
 
-Data through 2026-11-25. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2026-12-22-india-v-sri-lanka-1st-t20i` in data/published_packs.csv; the pack then shows "verified".
+Data through 2026-12-07. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2026-12-22-india-v-sri-lanka-1st-t20i` in data/published_packs.csv; the pack then shows "verified".
 
 ## Milestones (official total + later matches in the data)
 

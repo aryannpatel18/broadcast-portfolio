@@ -1,6 +1,6 @@
 # Verify: MI Cape Town v Durban's Super Giants, Match 17 (2027-02-02)
 
-Data through 2026-11-25. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-02-02-mi-cape-town-v-durban-s-super-giants-match-17` in data/published_packs.csv; the pack then shows "verified".
+Data through 2026-12-07. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-02-02-mi-cape-town-v-durban-s-super-giants-match-17` in data/published_packs.csv; the pack then shows "verified".
 
 ## Milestones (official total + later matches in the data)
 

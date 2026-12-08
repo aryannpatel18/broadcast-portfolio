@@ -20,12 +20,12 @@
   "notes": null,
   "slug": "2027-01-13-south-africa-v-england-2nd-odi"
  },
- "dataThrough": "2026-11-25",
+ "dataThrough": "2026-12-07",
  "scope": "in ODIs",
  "squads": {
   "South Africa": {
-   "source": "players from the last 2 matches: 27 Sep 2026, 30 Sep 2026",
-   "n": 16
+   "source": "players from the last 2 matches: 04 Dec 2026, 07 Dec 2026",
+   "n": 15
   },
   "England": {
    "source": "players from the last 2 matches: 15 Nov 2026, 18 Nov 2026",
@@ -46,10 +46,8 @@
    "covered": 0,
    "pending": 0,
    "last": null,
-   "total": 2,
-   "by": {
-    "t20i_m": 2
-   }
+   "total": 0,
+   "by": {}
   }
  },
  "h2h": {
@@ -102,6 +100,27 @@
  "form": {
   "South Africa": [
    {
+    "date": "2026-12-07",
+    "opp": "Bangladesh",
+    "res": "W",
+    "result": "South Africa won by 3 wickets",
+    "supplement": false
+   },
+   {
+    "date": "2026-12-04",
+    "opp": "Bangladesh",
+    "res": "W",
+    "result": "South Africa won by 123 runs",
+    "supplement": false
+   },
+   {
+    "date": "2026-12-01",
+    "opp": "Bangladesh",
+    "res": "W",
+    "result": "South Africa won by 6 wickets",
+    "supplement": false
+   },
+   {
     "date": "2026-09-30",
     "opp": "Australia",
     "res": "L",
@@ -113,27 +132,6 @@
     "opp": "Australia",
     "res": "W",
     "result": "South Africa won by 32 runs",
-    "supplement": false
-   },
-   {
-    "date": "2026-09-24",
-    "opp": "Australia",
-    "res": "W",
-    "result": "South Africa won by 67 runs",
-    "supplement": false
-   },
-   {
-    "date": "2026-09-13",
-    "opp": "Namibia",
-    "res": "W",
-    "result": "South Africa won by 9 wickets",
-    "supplement": false
-   },
-   {
-    "date": "2026-09-11",
-    "opp": "Namibia",
-    "res": "W",
-    "result": "South Africa won by 157 runs",
     "supplement": false
    }
   ],
@@ -250,35 +248,35 @@
    "South Africa": {
     "batting": {
      "death": {
-      "rr": 8.02,
+      "rr": 8.98,
       "wkts": 24,
-      "balls": 399
+      "balls": 395
      },
      "middle": {
-      "rr": 6.54,
-      "wkts": 36,
-      "balls": 1604
+      "rr": 6.26,
+      "wkts": 26,
+      "balls": 1598
      },
      "powerplay": {
-      "rr": 4.72,
-      "wkts": 13,
+      "rr": 5.39,
+      "wkts": 16,
       "balls": 600
      }
     },
     "bowling": {
      "death": {
-      "rr": 7.49,
-      "wkts": 18,
-      "balls": 258
+      "rr": 7.13,
+      "wkts": 23,
+      "balls": 255
      },
      "middle": {
-      "rr": 5.79,
-      "wkts": 44,
-      "balls": 1634
+      "rr": 5.47,
+      "wkts": 49,
+      "balls": 1721
      },
      "powerplay": {
-      "rr": 6.03,
-      "wkts": 12,
+      "rr": 5.29,
+      "wkts": 14,
       "balls": 600
      }
     },
@@ -327,25 +325,25 @@
   "South Africa": {
    "matches": 10,
    "pace": {
-    "runs": 1476,
-    "balls": 1484,
-    "outs": 44,
-    "sr": 99.46,
-    "avg": 33.55
+    "runs": 1280,
+    "balls": 1268,
+    "outs": 36,
+    "sr": 100.95,
+    "avg": 35.56
    },
    "spin": {
-    "runs": 878,
-    "balls": 871,
-    "outs": 21,
-    "sr": 100.8,
-    "avg": 41.81
+    "runs": 824,
+    "balls": 804,
+    "outs": 16,
+    "sr": 102.49,
+    "avg": 51.5
    },
    "unknown": {
-    "runs": 290,
-    "balls": 252,
-    "outs": 6,
-    "sr": 115.08,
-    "avg": 48.33
+    "runs": 572,
+    "balls": 528,
+    "outs": 10,
+    "sr": 108.33,
+    "avg": 57.2
    }
   },
   "England": {
@@ -376,21 +374,21 @@
  "matchups": [
   {
    "batter": "JE Root",
+   "bowler": "L Ngidi",
+   "team": "England",
+   "balls": 71,
+   "runs": 65,
+   "outs": 1,
+   "sr": 91.55
+  },
+  {
+   "batter": "JE Root",
    "bowler": "KA Maharaj",
    "team": "England",
    "balls": 70,
    "runs": 56,
    "outs": 1,
    "sr": 80.0
-  },
-  {
-   "batter": "AK Markram",
-   "bowler": "JC Archer",
-   "team": "South Africa",
-   "balls": 51,
-   "runs": 55,
-   "outs": 3,
-   "sr": 107.84
   },
   {
    "batter": "Q de Kock",
@@ -400,24 +398,6 @@
    "runs": 37,
    "outs": 2,
    "sr": 80.43
-  },
-  {
-   "batter": "AK Markram",
-   "bowler": "SM Curran",
-   "team": "South Africa",
-   "balls": 42,
-   "runs": 32,
-   "outs": 0,
-   "sr": 76.19
-  },
-  {
-   "batter": "RD Rickelton",
-   "bowler": "JC Archer",
-   "team": "South Africa",
-   "balls": 42,
-   "runs": 16,
-   "outs": 3,
-   "sr": 38.1
   }
  ],
  "players": {
@@ -426,288 +406,270 @@
     "player": "Q de Kock",
     "official": null,
     "data_since": "2013",
-    "matches": 162,
-    "runs": 7043,
-    "balls": 7284,
-    "outs": 154,
-    "sr": 96.69,
+    "matches": 164,
+    "runs": 7140,
+    "balls": 7347,
+    "outs": 156,
+    "sr": 97.18,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 385,
-     "balls": 412
+     "runs": 416,
+     "balls": 390
     }
    },
    {
-    "player": "DA Miller",
+    "player": "L Ngidi",
     "official": null,
-    "data_since": "2010",
-    "matches": 154,
-    "runs": 4724,
-    "balls": 4514,
-    "outs": 109,
-    "sr": 104.65,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
+    "data_since": "2018",
+    "matches": 71,
+    "runs": 123,
+    "balls": 247,
+    "outs": 12,
+    "sr": 49.8,
+    "wkts": 109,
+    "balls_bowled": 3334,
+    "econ": 5.8,
     "last10": {
      "inns": 10,
-     "runs": 414,
-     "balls": 386
-    }
-   },
-   {
-    "player": "AK Markram",
-    "official": null,
-    "data_since": "2017",
-    "matches": 79,
-    "runs": 2554,
-    "balls": 2613,
-    "outs": 72,
-    "sr": 97.74,
-    "wkts": 19,
-    "balls_bowled": 1250,
-    "econ": 5.84,
-    "last10": {
-     "inns": 10,
-     "runs": 270,
-     "balls": 266
+     "runs": 43,
+     "balls": 103
     }
    },
    {
     "player": "KA Maharaj",
     "official": null,
     "data_since": "2017",
-    "matches": 55,
-    "runs": 328,
-    "balls": 405,
+    "matches": 58,
+    "runs": 354,
+    "balls": 417,
     "outs": 24,
-    "sr": 80.99,
-    "wkts": 76,
-    "balls_bowled": 2881,
-    "econ": 4.74,
+    "sr": 84.89,
+    "wkts": 80,
+    "balls_bowled": 3037,
+    "econ": 4.76,
     "last10": {
      "inns": 10,
-     "runs": 104,
-     "balls": 144
+     "runs": 115,
+     "balls": 125
     }
    },
    {
-    "player": "T Bavuma",
+    "player": "A Nortje",
     "official": null,
-    "data_since": "2016",
-    "matches": 51,
-    "runs": 2027,
-    "balls": 2305,
-    "outs": 48,
-    "sr": 87.94,
-    "wkts": 0,
-    "balls_bowled": 37,
-    "econ": 3.57,
+    "data_since": "2019",
+    "matches": 22,
+    "runs": 40,
+    "balls": 59,
+    "outs": 6,
+    "sr": 67.8,
+    "wkts": 39,
+    "balls_bowled": 1048,
+    "econ": 5.8,
     "last10": {
-     "inns": 10,
-     "runs": 459,
-     "balls": 546
-    }
-   },
-   {
-    "player": "M Jansen",
-    "official": null,
-    "data_since": "2022",
-    "matches": 33,
-    "runs": 647,
-    "balls": 565,
-    "outs": 23,
-    "sr": 114.51,
-    "wkts": 51,
-    "balls_bowled": 1602,
-    "econ": 6.46,
-    "last10": {
-     "inns": 10,
-     "runs": 225,
-     "balls": 193
-    }
-   },
-   {
-    "player": "MP Breetzke",
-    "official": null,
-    "data_since": "2025",
-    "matches": 16,
-    "runs": 881,
-    "balls": 898,
-    "outs": 15,
-    "sr": 98.11,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 10,
-     "runs": 414,
-     "balls": 445
-    }
-   },
-   {
-    "player": "G Coetzee",
-    "official": null,
-    "data_since": "2023",
-    "matches": 15,
-    "runs": 63,
-    "balls": 94,
-    "outs": 8,
-    "sr": 67.02,
-    "wkts": 30,
-    "balls_bowled": 708,
-    "econ": 6.58,
-    "last10": {
-     "inns": 8,
-     "runs": 63,
-     "balls": 94
+     "inns": 7,
+     "runs": 40,
+     "balls": 59
     }
    },
    {
     "player": "C Bosch",
     "official": null,
     "data_since": "2024",
-    "matches": 16,
-    "runs": 331,
-    "balls": 298,
-    "outs": 6,
+    "matches": 18,
+    "runs": 341,
+    "balls": 307,
+    "outs": 7,
     "sr": 111.07,
-    "wkts": 19,
-    "balls_bowled": 748,
+    "wkts": 21,
+    "balls_bowled": 824,
     "econ": 6.76,
     "last10": {
      "inns": 10,
-     "runs": 259,
-     "balls": 230
+     "runs": 237,
+     "balls": 210
     }
    },
    {
     "player": "T de Zorzi",
     "official": null,
     "data_since": "2023",
-    "matches": 20,
-    "runs": 777,
-    "balls": 789,
-    "outs": 19,
-    "sr": 98.48,
+    "matches": 22,
+    "runs": 844,
+    "balls": 874,
+    "outs": 20,
+    "sr": 96.57,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 374,
-     "balls": 390
+     "runs": 370,
+     "balls": 406
     }
    },
    {
     "player": "BC Fortuin",
     "official": null,
     "data_since": "2022",
-    "matches": 17,
-    "runs": 67,
-    "balls": 102,
-    "outs": 9,
-    "sr": 65.69,
-    "wkts": 24,
-    "balls_bowled": 843,
-    "econ": 5.26,
+    "matches": 20,
+    "runs": 109,
+    "balls": 164,
+    "outs": 10,
+    "sr": 66.46,
+    "wkts": 26,
+    "balls_bowled": 1005,
+    "econ": 5.22,
     "last10": {
      "inns": 10,
-     "runs": 67,
-     "balls": 101
-    }
-   },
-   {
-    "player": "LB Williams",
-    "official": null,
-    "data_since": "2021",
-    "matches": 10,
-    "runs": 19,
-    "balls": 27,
-    "outs": 4,
-    "sr": 70.37,
-    "wkts": 21,
-    "balls_bowled": 489,
-    "econ": 6.13,
-    "last10": {
-     "inns": 5,
-     "runs": 19,
-     "balls": 27
-    }
-   },
-   {
-    "player": "RD Rickelton",
-    "official": null,
-    "data_since": "2023",
-    "matches": 18,
-    "runs": 449,
-    "balls": 528,
-    "outs": 16,
-    "sr": 85.04,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 10,
-     "runs": 217,
-     "balls": 281
+     "runs": 107,
+     "balls": 156
     }
    },
    {
     "player": "T Stubbs",
     "official": null,
     "data_since": "2023",
-    "matches": 14,
-    "runs": 381,
-    "balls": 434,
-    "outs": 13,
-    "sr": 87.79,
-    "wkts": 0,
-    "balls_bowled": 24,
-    "econ": 6.25,
+    "matches": 17,
+    "runs": 594,
+    "balls": 639,
+    "outs": 15,
+    "sr": 92.96,
+    "wkts": 4,
+    "balls_bowled": 132,
+    "econ": 5.64,
     "last10": {
      "inns": 10,
-     "runs": 164,
-     "balls": 212
+     "runs": 376,
+     "balls": 408
+    }
+   },
+   {
+    "player": "LG Pretorius",
+    "official": null,
+    "data_since": "2025",
+    "matches": 5,
+    "runs": 323,
+    "balls": 296,
+    "outs": 5,
+    "sr": 109.12,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 5,
+     "runs": 323,
+     "balls": 296
+    }
+   },
+   {
+    "player": "D Brevis",
+    "official": null,
+    "data_since": "2025",
+    "matches": 15,
+    "runs": 318,
+    "balls": 239,
+    "outs": 13,
+    "sr": 133.05,
+    "wkts": 0,
+    "balls_bowled": 24,
+    "econ": 7.0,
+    "last10": {
+     "inns": 10,
+     "runs": 214,
+     "balls": 182
     }
    },
    {
     "player": "D Jansen",
     "official": null,
     "data_since": "2026",
-    "matches": 3,
+    "matches": 5,
     "runs": 30,
-    "balls": 21,
-    "outs": 1,
-    "sr": 142.86,
-    "wkts": 5,
-    "balls_bowled": 120,
-    "econ": 4.4,
+    "balls": 22,
+    "outs": 2,
+    "sr": 136.36,
+    "wkts": 10,
+    "balls_bowled": 231,
+    "econ": 4.7,
     "last10": {
-     "inns": 3,
+     "inns": 4,
      "runs": 30,
-     "balls": 21
+     "balls": 22
+    }
+   },
+   {
+    "player": "J Hermann",
+    "official": null,
+    "data_since": "2026",
+    "matches": 5,
+    "runs": 270,
+    "balls": 225,
+    "outs": 5,
+    "sr": 120.0,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 5,
+     "runs": 270,
+     "balls": 225
+    }
+   },
+   {
+    "player": "S Qeshile",
+    "official": null,
+    "data_since": "2025",
+    "matches": 4,
+    "runs": 150,
+    "balls": 180,
+    "outs": 4,
+    "sr": 83.33,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 4,
+     "runs": 150,
+     "balls": 180
     }
    },
    {
     "player": "N Mokoena",
     "official": null,
     "data_since": "2026",
-    "matches": 3,
-    "runs": 7,
-    "balls": 3,
+    "matches": 4,
+    "runs": 19,
+    "balls": 9,
+    "outs": 1,
+    "sr": 211.11,
+    "wkts": 4,
+    "balls_bowled": 156,
+    "econ": 5.04,
+    "last10": {
+     "inns": 2,
+     "runs": 19,
+     "balls": 9
+    }
+   },
+   {
+    "player": "T van Vuuren",
+    "official": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 31,
+    "balls": 27,
     "outs": 0,
-    "sr": 233.33,
-    "wkts": 1,
-    "balls_bowled": 114,
-    "econ": 4.63,
+    "sr": 114.81,
+    "wkts": 0,
+    "balls_bowled": 46,
+    "econ": 5.61,
     "last10": {
      "inns": 1,
-     "runs": 7,
-     "balls": 3
+     "runs": 31,
+     "balls": 27
     }
    }
   ],
@@ -917,22 +879,21 @@
   "format": "ODI",
   "with_official": 0,
   "missing": [
-   "AK Markram",
+   "J Hermann",
    "Q de Kock",
-   "T Bavuma",
-   "MP Breetzke",
-   "DA Miller",
+   "S Qeshile",
+   "D Brevis",
+   "LG Pretorius",
    "T Stubbs",
-   "M Jansen",
-   "D Jansen",
+   "C Bosch",
+   "N Mokoena",
    "BC Fortuin",
    "KA Maharaj",
-   "LB Williams",
-   "RD Rickelton",
-   "C Bosch",
+   "A Nortje",
    "T de Zorzi",
-   "G Coetzee",
-   "N Mokoena",
+   "D Jansen",
+   "T van Vuuren",
+   "L Ngidi",
    "T Banton",
    "BM Duckett",
    "JE Root",
@@ -949,18 +910,6 @@
  "milestonesDropped": [],
  "facts": {
   "top": [
-   {
-    "id": "b1906bc691a2",
-    "kind": "bowler v batter",
-    "text": "JC Archer has dismissed RD Rickelton 3 times in ODIs (data since 2002), in 42 balls.",
-    "sample": "42 balls",
-    "score": 1.01,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "no official match list checked for this team",
-    "period_from": "2025-03-01"
-   },
    {
     "id": "c499c97ef04a",
     "kind": "fixture record",
@@ -986,7 +935,7 @@
     "period_from": "2003-06-28"
    }
   ],
-  "all_count": 4,
+  "all_count": 3,
   "dropped": []
  },
  "checks": [

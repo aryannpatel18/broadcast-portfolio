@@ -1,6 +1,6 @@
 # Verify: Mumbai Indians v Delhi Capitals, Match 18 (2027-02-01)
 
-Data through 2026-11-25. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-02-01-mumbai-indians-v-delhi-capitals-match-18` in data/published_packs.csv; the pack then shows "verified".
+Data through 2026-12-07. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-02-01-mumbai-indians-v-delhi-capitals-match-18` in data/published_packs.csv; the pack then shows "verified".
 
 ## Milestones (official total + later matches in the data)
 

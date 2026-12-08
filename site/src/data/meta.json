@@ -1,25 +1,25 @@
 {
- "dataThrough": "2026-11-25",
- "nMatches": 13873,
- "nPlayers": 11157,
+ "dataThrough": "2026-12-07",
+ "nMatches": 13919,
+ "nPlayers": 11173,
  "competitions": [
   {
    "key": "t20i_m",
    "name": "Men's T20Is",
-   "matches": 3657,
-   "latest": "2026-11-24"
+   "matches": 3664,
+   "latest": "2026-12-07"
   },
   {
    "key": "t20i_w",
    "name": "Women's T20Is",
-   "matches": 2250,
-   "latest": "2026-11-25"
+   "matches": 2251,
+   "latest": "2026-11-27"
   },
   {
    "key": "odi_m",
    "name": "Men's ODIs",
-   "matches": 2626,
-   "latest": "2026-11-22"
+   "matches": 2637,
+   "latest": "2026-12-07"
   },
   {
    "key": "odi_w",
@@ -30,8 +30,8 @@
   {
    "key": "test_m",
    "name": "Men's Tests",
-   "matches": 905,
-   "latest": "2026-11-23"
+   "matches": 906,
+   "latest": "2026-11-27"
   },
   {
    "key": "test_w",
@@ -60,8 +60,8 @@
   {
    "key": "wbbl",
    "name": "WBBL",
-   "matches": 552,
-   "latest": "2026-11-25"
+   "matches": 562,
+   "latest": "2026-12-05"
   },
   {
    "key": "sa20",
@@ -102,82 +102,82 @@
   {
    "key": "ilt20",
    "name": "ILT20",
-   "matches": 140,
-   "latest": "2026-11-25"
+   "matches": 156,
+   "latest": "2026-12-07"
   }
  ],
  "ticker": [
   {
-   "date": "2026-11-25",
-   "comp": "Women's T20Is",
-   "teams": "Malaysia v China",
-   "result": "Malaysia won by 11 runs"
+   "date": "2026-12-07",
+   "comp": "Men's T20Is",
+   "teams": "Bhutan v Thailand",
+   "result": "Thailand won by 4 wickets"
   },
   {
-   "date": "2026-11-25",
-   "comp": "Women's T20Is",
-   "teams": "Ireland v Sri Lanka",
-   "result": "Sri Lanka won by 6 wickets"
+   "date": "2026-12-07",
+   "comp": "Men's T20Is",
+   "teams": "Maldives v Bahrain",
+   "result": "Bahrain won by 10 wickets"
   },
   {
-   "date": "2026-11-25",
-   "comp": "ILT20",
-   "teams": "Dubai Capitals v Desert Vipers",
-   "result": "Dubai Capitals won by 45 runs"
+   "date": "2026-12-07",
+   "comp": "Men's ODIs",
+   "teams": "United Arab Emirates v Canada",
+   "result": "Canada won by 2 wickets"
   },
   {
-   "date": "2026-11-25",
-   "comp": "WBBL",
-   "teams": "Brisbane Heat v Melbourne Renegades",
-   "result": "Melbourne Renegades won by 3 wickets"
+   "date": "2026-12-07",
+   "comp": "Men's ODIs",
+   "teams": "Kuwait v Jersey",
+   "result": "Jersey won by 4 wickets"
   },
   {
-   "date": "2026-11-24",
-   "comp": "Women's T20Is",
-   "teams": "Indonesia v China",
-   "result": "Indonesia won by 91 runs"
-  },
-  {
-   "date": "2026-11-24",
+   "date": "2026-12-07",
    "comp": "ILT20",
    "teams": "MI Emirates v Gulf Giants",
-   "result": "Gulf Giants won by 6 wickets"
+   "result": "Gulf Giants won by 8 wickets"
   },
   {
-   "date": "2026-11-24",
-   "comp": "Men's T20Is",
-   "teams": "Australia v England",
-   "result": "England won by 8 wickets"
+   "date": "2026-12-07",
+   "comp": "Men's ODIs",
+   "teams": "Bangladesh v South Africa",
+   "result": "South Africa won by 3 wickets"
   },
   {
-   "date": "2026-11-23",
-   "comp": "Women's T20Is",
-   "teams": "Malaysia v Indonesia",
-   "result": "Indonesia won by 6 wickets"
+   "date": "2026-12-06",
+   "comp": "Men's ODIs",
+   "teams": "Namibia v Italy",
+   "result": "Namibia won by 159 runs"
   },
   {
-   "date": "2026-11-23",
-   "comp": "Women's T20Is",
-   "teams": "Ireland v Netherlands",
-   "result": "Ireland won by 44 runs"
+   "date": "2026-12-06",
+   "comp": "Men's ODIs",
+   "teams": "Nepal v Uganda",
+   "result": "Nepal won by 66 runs"
   },
   {
-   "date": "2026-11-23",
-   "comp": "Women's T20Is",
-   "teams": "Scotland v Zimbabwe",
-   "result": "Scotland won by 74 runs"
-  },
-  {
-   "date": "2026-11-23",
-   "comp": "Women's T20Is",
-   "teams": "Sri Lanka v Pakistan",
-   "result": "Sri Lanka won by 4 runs"
-  },
-  {
-   "date": "2026-11-23",
+   "date": "2026-12-06",
    "comp": "ILT20",
-   "teams": "Sharjah Warriorz v Desert Vipers",
-   "result": "Desert Vipers won by 6 wickets"
+   "teams": "Dubai Capitals v Desert Vipers",
+   "result": "Dubai Capitals won by 4 runs"
+  },
+  {
+   "date": "2026-12-06",
+   "comp": "ILT20",
+   "teams": "Sharjah Warriorz v MI Emirates",
+   "result": "MI Emirates won by 6 wickets"
+  },
+  {
+   "date": "2026-12-05",
+   "comp": "Men's T20Is",
+   "teams": "Bhutan v Bahrain",
+   "result": "Bahrain won by 8 wickets"
+  },
+  {
+   "date": "2026-12-05",
+   "comp": "Men's ODIs",
+   "teams": "Canada v Kuwait",
+   "result": "Kuwait won by 3 wickets"
   }
  ]
 }

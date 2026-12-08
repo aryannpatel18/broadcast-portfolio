@@ -9,7 +9,7 @@
 | from_date                    = 13 November 2026
 | to_date                      = 15 March 2027
 | team1_captain                = [[Mitchell Marsh]]
-| team2_captain                = [[Harry Brook]]
+| team2_captain                = [[Harry Brook]]{{Efn|[[Tom Banton]] captained England in the 5th T20I}}
 | no_of_tests                  = 1
 | team1_tests_won              = 
 | team2_tests_won              = 
@@ -27,20 +27,20 @@
 | team2_ODIs_most_wickets      = [[Gus Atkinson]] (6)
 | player_of_ODI_series         = [[Tom Banton]] (Eng)
 | no_of_twenty20s              = 5
-| team1_twenty20s_won          = 
-| team2_twenty20s_won          = 
-| team1_twenty20s_most_runs    = 
-| team2_twenty20s_most_runs    = 
-| team1_twenty20s_most_wickets = 
-| team2_twenty20s_most_wickets = 
-| player_of_twenty20_series    = 
+| team1_twenty20s_won          = 2
+| team2_twenty20s_won          = 3
+| team1_twenty20s_most_runs    = [[Mitchell Marsh]] (287)
+| team2_twenty20s_most_runs    = [[Aneurin Donald]] (134)
+| team1_twenty20s_most_wickets = [[Riley Meredith]] (8)
+| team2_twenty20s_most_wickets = [[Jamie Overton]] (10)
+| player_of_twenty20_series    = [[Mitchell Marsh]] (Aus)
 }}
 
-The [[England cricket team]] is touring Australia in November 2026 to play three [[One Day International]] (ODI) and five [[Twenty20 International]] (T20I) matches.<ref>{{cite web |title=Men's Future Tours Program |url=https://resources.pulse.icc-cricket.com/ICC/document/2022/08/17/9ecd5af8-4657-475f-ae1e-733b04f69750/Men-s-FTP-upto-2027.pdf |access-date=8 July 2025 |work=[[International Cricket Council]]}}</ref> They will return in March 2027 to play one-off [[Day/night cricket|day/night]] [[Test cricket|Test]] match against [[Australia national cricket team|Australia cricket team]].<ref>{{cite web|url=https://www.icc-cricket.com/news/australia-to-host-england-in-one-off-match-in-2027-to-celebrate-150-years-of-test-cricket |title=Australia to host England in one-off match in 2027 to celebrate 150 years of Test cricket |work=[[International Cricket Council]] |date=18 August 2024 |accessdate=30 April 2025}}</ref><ref>{{cite web|url=https://www.espncricinfo.com/story/australia-england-test-to-celebrate-150-years-of-tests-scheduled-for-march-11-in-2027-1461069 |title=Australia-England Test to mark 150 years of Tests scheduled for March 11 in 2027 |work=[[Cricinfo]] |accessdate=30 April 2025}}</ref> The match will be a part of celebration of [[150th Anniversary Test match|150th anniversary]] of Test cricket and will be a day-night Test match.<ref>{{cite web|url=https://www.cricbuzz.com/cricket-news/131339/australia-england-to-play-one-off-match-at-mcg-for-150th-test-anniversary-in-2027 |title=Australia, England to play one-off match at MCG for 150th Test anniversary in 2027 |work=[[Cricbuzz]] |accessdate=30 April 2025}}</ref><ref>{{cite web|url=https://www.espncricinfo.com/story/australia-england-150th-anniversary-test-in-2027-to-be-a-pink-ball-day-night-match-at-mcg-1476705 |title=Australia-England 150th anniversary Test in 2027 will be a pink-ball day-night match |work=[[Cricinfo]] |accessdate=30 April 2025}}</ref> The match will be played at the [[Melbourne Cricket Ground]].<ref>{{cite web|url=https://www.thehindu.com/sport/cricket/mcg-to-host-a-night-match-between-australia-and-england-to-mark-150-years-of-test-cricket/article69316607.ece |archive-url=https://web.archive.org/web/20250311091149/https://www.thehindu.com/sport/cricket/mcg-to-host-a-night-match-between-australia-and-england-to-mark-150-years-of-test-cricket/article69316607.ece |url-status=live |archive-date=11 March 2025 |title=MCG to host a night match between Australia and England to mark 150 years of Test cricket |work=[[The Hindu]] |date=11 March 2025 |url-access=limited |accessdate=30 April 2025}}</ref><ref>{{cite web|url=https://www.bbc.co.uk/sport/cricket/articles/cx2leg1w08ro |title=MCG to host Australia v England 150th anniversary Test |work=[[BBC Sport]] |date=18 August 2024 |accessdate=30 April 2025}}</ref>
+The [[England cricket team]] toured Australia in November 2026 to play three [[One Day International]] (ODI) and five [[Twenty20 International]] (T20I) matches.<ref>{{cite web |title=Men's Future Tours Program |url=https://resources.pulse.icc-cricket.com/ICC/document/2022/08/17/9ecd5af8-4657-475f-ae1e-733b04f69750/Men-s-FTP-upto-2027.pdf |access-date=8 July 2025 |work=[[International Cricket Council]]}}</ref> They will return in March 2027 to play one-off [[Day/night cricket|day/night]] [[Test cricket|Test]] match against [[Australia national cricket team|Australia cricket team]].<ref>{{cite web|url=https://www.icc-cricket.com/news/australia-to-host-england-in-one-off-match-in-2027-to-celebrate-150-years-of-test-cricket |title=Australia to host England in one-off match in 2027 to celebrate 150 years of Test cricket |work=[[International Cricket Council]] |date=18 August 2024 |accessdate=30 April 2025}}</ref><ref>{{cite web|url=https://www.espncricinfo.com/story/australia-england-test-to-celebrate-150-years-of-tests-scheduled-for-march-11-in-2027-1461069 |title=Australia-England Test to mark 150 years of Tests scheduled for March 11 in 2027 |work=[[Cricinfo]] |accessdate=30 April 2025}}</ref> The match will be a part of celebration of [[150th Anniversary Test match|150th anniversary]] of Test cricket and will be a day-night Test match.<ref>{{cite web|url=https://www.cricbuzz.com/cricket-news/131339/australia-england-to-play-one-off-match-at-mcg-for-150th-test-anniversary-in-2027 |title=Australia, England to play one-off match at MCG for 150th Test anniversary in 2027 |work=[[Cricbuzz]] |accessdate=30 April 2025}}</ref><ref>{{cite web|url=https://www.espncricinfo.com/story/australia-england-150th-anniversary-test-in-2027-to-be-a-pink-ball-day-night-match-at-mcg-1476705 |title=Australia-England 150th anniversary Test in 2027 will be a pink-ball day-night match |work=[[Cricinfo]] |accessdate=30 April 2025}}</ref> The match will be played at the [[Melbourne Cricket Ground]].<ref>{{cite web|url=https://www.thehindu.com/sport/cricket/mcg-to-host-a-night-match-between-australia-and-england-to-mark-150-years-of-test-cricket/article69316607.ece |archive-url=https://web.archive.org/web/20250311091149/https://www.thehindu.com/sport/cricket/mcg-to-host-a-night-match-between-australia-and-england-to-mark-150-years-of-test-cricket/article69316607.ece |url-status=live |archive-date=11 March 2025 |title=MCG to host a night match between Australia and England to mark 150 years of Test cricket |work=[[The Hindu]] |date=11 March 2025 |url-access=limited |accessdate=30 April 2025}}</ref><ref>{{cite web|url=https://www.bbc.co.uk/sport/cricket/articles/cx2leg1w08ro |title=MCG to host Australia v England 150th anniversary Test |work=[[BBC Sport]] |date=18 August 2024 |accessdate=30 April 2025}}</ref>
 
 Following criticism over their preparation for the [[2025–26 Ashes series|previous Ashes series]] in Australia, England also currently intend to play warm-up matches against local teams ahead of 150th Anniversary Test though any opponents have not yet been confirmed.<ref>{{cite web |last=Henry |first=Matt |date=12 February 2026 |url=https://www.bbc.co.uk/sport/cricket/articles/cg5n7nzl7lgo |title=England planning warm-up before anniversary Test |work=BBC Sport |access-date=12 February 2026}}</ref>
 
-England won the 3-match ODI series by 2–1, making a comeback after losing the 1st ODI.<ref>{{cite web |access-date=18 November 2026 |title=Duckett century, Baker four-for seal series win for England |url=https://www.cricinfo.com/series/england-in-australia-2026-27-1528677/australia-vs-england-3rd-odi-1528705/match-report |work=[[Cricinfo]]}}</ref>
+England won the 3-match ODI series by 2–1, making a comeback after losing the 1st ODI.<ref>{{cite web |access-date=18 November 2026 |title=Duckett century, Baker four-for seal series win for England |url=https://www.cricinfo.com/series/england-in-australia-2026-27-1528677/australia-vs-england-3rd-odi-1528705/match-report |work=[[Cricinfo]]}}</ref> England also won the T20I series by 3–2.<ref>{{cite web |access-date=2 December 2026 |title=McCullum targets long-term success after faltering finish to triumphant tour |url=https://www.cricinfo.com/story/mccullum-targets-long-term-success-after-faltering-finish-to-triumphant-tour-1565483 |work=Cricinfo}}</ref>
 
 ==Squads==
 {| class="wikitable" style="text-align:center ;white-space:nowrap ;margin:auto"
@@ -109,7 +109,7 @@ England won the 3-match ODI series by 2–1, making a comeback after losing the 
 * <s>[[Josh Tongue]]</s>
 |
 * [[Harry Brook]] ([[Captain (cricket)|c]])
-* [[Rehan Ahmed]]
+* [[Rehan Ahmed]]{{Efn|name=T20I4&5|Only for 4th and 5th T20Is}}
 * [[Tom Banton]]
 * <s>[[Jacob Bethell]]</s>
 * [[James Coles]]
@@ -125,11 +125,11 @@ England won the 3-match ODI series by 2–1, making a comeback after losing the 
 * [[Adil Rashid]]
 * [[Thomas Rew (cricketer)|Thomas Rew]]
 * [[Phil Salt]]
-* [[Asa Tribe]]
+* [[Asa Tribe]]{{Efn|name=T20I4&5}}
 * [[Luke Wood (cricketer)|Luke Wood]]
 |}
 
-On 7 November 2026, [[Josh Tongue]] was ruled out of the ODI series due to toe injury.<ref>{{cite web |date=7 November 2026 |access-date=8 November 2026 |title=Injured Josh Tongue out of Australia ODIs |url=https://www.cricinfo.com/story/eng-in-aus-injured-josh-tongue-out-of-australia-odis-1561802?platform=amp |work=[[Cricinfo]]}}</ref> On 11 November, [[Jacob Bethell]] was ruled out of the tour due to a reoccurrence of a knee injury, with [[James Coles]] and [[Eddie Jack]] added to the ODI squad.<ref>{{cite web |date=11 November 2026 |access-date=11 November 2026 |title=Bethell out of Australia white-ball tour with knee injury 'setback' |url=https://www.cricinfo.com/story/england-in-australia-bethell-out-of-australia-white-ball-tour-with-recurrence-of-knee-injury-1562238 |work=[[Cricinfo]]}}</ref> On 15 November, [[Riley Meredith]] was added to the ODI squad ahead of the second match.<ref>{{cite web |date=14 November 2026 |title=Riley Meredith Added To Australia's ODI Squad For Last 2 Matches vs England |url=https://crex.com/cricket-news/riley-meredith-added-to-australias-odi-squad-for-last-2-matches-vs-england-6af7f5d4525603a2aa21c870 |website=CREX |access-date=14 November 2026}}</ref> [[Nathan Ellis]] was ruled out of the T20I series due to side strain injury and was replaced by [[Ben Dwarshuis]].<ref>{{cite web |last=Paynter |first=Jack |date=15 November 2026 |title=Beardman to sit out second ODI amid Aussie pace changes |url=https://www.cricket.com.au/news/4609268/australia-v-england-second-odi-news-adelaide-oval-mahli-beardman-ben-dwarshuis-nathan-ellis-injury-side-strain-riley-meredith? |website=Cricket Australia |location=Adelaide, South Australia |access-date=15 November 2026}}</ref> [[Riley Meredith]] and [[Henry Thornton (cricketer)|Henry Thornton]] were added to the T20I squad on 19 November.<ref>{{cite web |date=19 November 2026 |title=Thornton in line for T20I debut as Australia add pace options |url=https://www.cricinfo.com/story/henry-thornton-in-line-for-t20i-debut-as-australia-add-pace-options-1563177 |website=Cricinfo |access-date=19 November 2026}}</ref> [[Xavier Bartlett]] and [[Mahli Beardman]] were then ruled out of the T20I series due to a knee and quad injury, respectively, with [[Billy Stanlake]] added on 20 November.<ref>{{cite web |last=Cameron |first=Louis |date=20 November 2026 |title=Beardman, Bartlett out of T20I series with injury, Stanlake recalled |url=https://www.cricket.com.au/news/4611842 |website=Cricket Australia |access-date=20 November 2026}}</ref> [[Scott Currie]] was added to England's squad for the fifth T20I.<ref>{{cite web |date=21 November 2026 |title=Hampshire seamer earns callup for fifth T20I |url=https://www.thecricketer.com/Topics/oscar-ress/hampshire_seamer_earns_callup_for_fifth_t20i.html |work=[[The Cricketer]]}}</ref> [[Will Jacks]] fractured his hand during the first T20I and was ruled out of the remainder of the series.<ref>{{cite web |date=22 November 2026 |title=Injured Jacks out of T20 Australia tour |url=https://www.bbc.co.uk/sport/cricket/articles/c8p3v1p45360o |work=BBC Sport}}</ref>
+On 7 November 2026, [[Josh Tongue]] was ruled out of the ODI series due to toe injury.<ref>{{cite web |date=7 November 2026 |access-date=8 November 2026 |title=Injured Josh Tongue out of Australia ODIs |url=https://www.cricinfo.com/story/eng-in-aus-injured-josh-tongue-out-of-australia-odis-1561802?platform=amp |work=[[Cricinfo]]}}</ref> On 11 November, [[Jacob Bethell]] was ruled out of the tour due to a reoccurrence of a knee injury, with [[James Coles]] and [[Eddie Jack]] added to the ODI squad.<ref>{{cite web |date=11 November 2026 |access-date=11 November 2026 |title=Bethell out of Australia white-ball tour with knee injury 'setback' |url=https://www.cricinfo.com/story/england-in-australia-bethell-out-of-australia-white-ball-tour-with-recurrence-of-knee-injury-1562238 |work=[[Cricinfo]]}}</ref> On 15 November, [[Riley Meredith]] was added to the ODI squad ahead of the second match.<ref>{{cite web |date=14 November 2026 |title=Riley Meredith Added To Australia's ODI Squad For Last 2 Matches vs England |url=https://crex.com/cricket-news/riley-meredith-added-to-australias-odi-squad-for-last-2-matches-vs-england-6af7f5d4525603a2aa21c870 |website=CREX |access-date=14 November 2026}}</ref> [[Nathan Ellis]] was ruled out of the T20I series due to side strain injury and was replaced by [[Ben Dwarshuis]].<ref>{{cite web |last=Paynter |first=Jack |date=15 November 2026 |title=Beardman to sit out second ODI amid Aussie pace changes |url=https://www.cricket.com.au/news/4609268/australia-v-england-second-odi-news-adelaide-oval-mahli-beardman-ben-dwarshuis-nathan-ellis-injury-side-strain-riley-meredith? |website=Cricket Australia |location=Adelaide, South Australia |access-date=15 November 2026}}</ref> [[Riley Meredith]] and [[Henry Thornton (cricketer)|Henry Thornton]] were added to the T20I squad on 19 November.<ref>{{cite web |date=19 November 2026 |title=Thornton in line for T20I debut as Australia add pace options |url=https://www.cricinfo.com/story/henry-thornton-in-line-for-t20i-debut-as-australia-add-pace-options-1563177 |website=Cricinfo |access-date=19 November 2026}}</ref> [[Xavier Bartlett]] and [[Mahli Beardman]] were then ruled out of the T20I series due to a knee and quad injury, respectively, with [[Billy Stanlake]] added on 20 November.<ref>{{cite web |last=Cameron |first=Louis |date=20 November 2026 |title=Beardman, Bartlett out of T20I series with injury, Stanlake recalled |url=https://www.cricket.com.au/news/4611842 |website=Cricket Australia |access-date=20 November 2026}}</ref> [[Scott Currie]] was added to England's squad for the fifth T20I.<ref>{{cite web |date=21 November 2026 |title=Hampshire seamer earns callup for fifth T20I |url=https://www.thecricketer.com/Topics/oscar-ress/hampshire_seamer_earns_callup_for_fifth_t20i.html |work=[[The Cricketer]]}}</ref> [[Will Jacks]] fractured his hand during the first T20I and was ruled out of the remainder of the series.<ref>{{cite web |date=22 November 2026 |title=Injured Jacks out of T20 Australia tour |url=https://www.bbc.co.uk/sport/cricket/articles/c8p3v1p45360o |work=BBC Sport}}</ref> [[Rehan Ahmed]] and [[Asa Tribe]] were added to the squad for 4th and 5th T20I after both [[Harry Brook]] and [[Jordan Cox (cricketer)|Jordan Cox]] left the squad for [[English cricket team in South Africa in 2026–27|South Africa tour]] following the completion of 4th T20I.<ref>{{cite web |date=27 November 2026 |title=England Update Squad For Final 2 T20Is vs Australia |url=https://crex.com/cricket-news/england-update-squad-for-final-2-t20is-vs-australia-6b098fb0525603a2aa220044 |work=CREX}}</ref>
 
 == Tour matches ==
 ===Western Australia v England===
@@ -325,20 +325,21 @@ On 7 November 2026, [[Josh Tongue]] was ruled out of the ODI series due to toe i
 | night = y
 | team1 = {{cr-rt|AUS}}
 | team2 = {{cr|ENG}}
-| score1 = 
-| runs1 = 
-| wickets1 = 
-| score2 = 
-| runs2 = 
-| wickets2 = 
-| result = 
+| score1 = 164 (19.4 overs)
+| runs1 = [[Mitchell Marsh]] 105 (58)
+| wickets1 = [[Jamie Overton]] 2/21 (2 overs)
+| score2 = 131 (19.2 overs)
+| runs2 = [[Sam Curran]] 44 (29)
+| wickets2 = [[Joel Davies]] 3/12 (3 overs)
+| result = Australia won by 33 runs
 | report = [https://www.espncricinfo.com/ci/engine/match/1528710.html Scorecard]
 | venue = [[Manuka Oval]], [[Canberra]]
-| umpires = 
-| motm = 
-| toss = 
-| rain = 
-| notes = 
+| umpires = [[Donovan Koch]] (Aus) and [[Sam Nogajski]] (Aus)
+| motm = [[Mitchell Marsh]] (Aus)
+| toss = Australia won the toss and elected to bat.
+| rain =
+| notes = [[Thomas Rew (cricketer)|Thomas Rew]] (Eng) made his T20I debut.
+* [[Asa Tribe]] played his first T20I for England after having previously played 26 T20Is for Jersey, becoming the 28th cricketer to [[List of cricketers who have played for two international teams#Twenty20 International cricket|represent two international teams in men's T20Is]].<ref>{{cite web |access-date=2 December 2026 |title=Jersey can cope with loss of Tribe for qualifiers |url=https://www.bbc.com/sport/cricket/articles/cqr7gljrnnrgo |work=BBC Sport}}</ref>
 }}
 
 ==Only Test==
@@ -394,4 +395,3 @@ On 7 November 2026, [[Josh Tongue]] was ruled out of the ODI series due to toe i
 [[Category:International cricket competitions in 2026–27]]
 [[Category:English cricket tours of Australia]]
 [[Category:2026–27 Australian cricket season]]
-[[Category:Current cricket tours]]

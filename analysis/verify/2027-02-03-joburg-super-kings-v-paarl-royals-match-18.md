@@ -1,6 +1,6 @@
 # Verify: Joburg Super Kings v Paarl Royals, Match 18 (2027-02-03)
 
-Data through 2026-11-25. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-02-03-joburg-super-kings-v-paarl-royals-match-18` in data/published_packs.csv; the pack then shows "verified".
+Data through 2026-12-07. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-02-03-joburg-super-kings-v-paarl-royals-match-18` in data/published_packs.csv; the pack then shows "verified".
 
 ## Milestones (official total + later matches in the data)
 

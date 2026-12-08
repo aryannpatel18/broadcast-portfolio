@@ -1,5 +1,5 @@
 {
- "dataThrough": "2026-11-25",
+ "dataThrough": "2026-12-07",
  "audiences": {
   "australia": "Australia",
   "india": "India",
@@ -116,7 +116,7 @@
    "graphic": "SwingerCard (Match Swingers)",
    "headline": "Washington Sundar: 55th for wickets, 11th for winning matches",
    "onair": "Washington Sundar doesn't top the wickets charts: he's 55th of 90 bowlers in Men's T20Is since 2023. But measure what his overs did to India's chances of winning and he jumps to 11th. He bowls the overs that hold a game.",
-   "numbers": "swing +1.01 wins ± 0.79 (role-adjusted, clearly positive); 25 wickets; 21 matches; rank 11 v 55 of 90",
+   "numbers": "swing +1.00 wins ± 0.79 (role-adjusted, clearly positive); 25 wickets; 21 matches; rank 11 v 55 of 90",
    "sample": "21 matches, 90 bowlers ranked, full members Men's T20Is 2023-26",
    "coverage": "may be incomplete",
    "cov_note": "T20Is: Cricsheet withholds Afghanistan matches",
@@ -129,129 +129,6 @@
    "score": 7,
    "rank": 5,
    "audience": "india"
-  },
-  {
-   "key": "jadeja_cummins",
-   "page": "/matches/upcoming/2027-01-21-india-v-australia-1st-test",
-   "graphic": "Matchup",
-   "headline": "Jadeja has Cummins' number: 5 Test dismissals",
-   "onair": "Pat Cummins has dismissed Jasprit Bumrah 5 times in Tests, in 49 balls. That's a wicket roughly every 9 balls. When Cummins walks out in Nagpur, expect Jadeja to be on.",
-   "numbers": "Pat Cummins has dismissed Jasprit Bumrah 5 times in Tests (data since 2001), in 49 balls.",
-   "sample": "49 balls since 2018",
-   "coverage": "unchecked, to verify",
-   "cov_note": "official match list checked only Oct 2025 to Aug 2026; check every dismissal on the scorecards before air",
-   "why": "Border-Gavaskar 1st Test, Nagpur, 21 Jan 2027: the matchup to cut to when Cummins bats.",
-   "surprise": 2,
-   "relevance": 3,
-   "rel_note": "India v Australia Tests (Jan)",
-   "sur_note": "5 dismissals of one batter by one spinner",
-   "evidence": 1,
-   "score": 6,
-   "rank": 6,
-   "audience": "australia",
-   "dismissals": [
-    {
-     "match_id": "1062575",
-     "date": "2017-03-16",
-     "how": "bowled",
-     "innings": 1,
-     "ball": "115.6",
-     "url": "https://www.espncricinfo.com/ci/engine/match/1062575.html"
-    },
-    {
-     "match_id": "1062576",
-     "date": "2017-03-25",
-     "how": "caught",
-     "innings": 3,
-     "ball": "47.4",
-     "url": "https://www.espncricinfo.com/ci/engine/match/1062576.html"
-    },
-    {
-     "match_id": "1223870",
-     "date": "2020-12-26",
-     "how": "caught",
-     "innings": 1,
-     "ball": "72.3",
-     "url": "https://www.espncricinfo.com/ci/engine/match/1223870.html"
-    },
-    {
-     "match_id": "1223871",
-     "date": "2021-01-07",
-     "how": "bowled",
-     "innings": 1,
-     "ball": "94.5",
-     "url": "https://www.espncricinfo.com/ci/engine/match/1223871.html"
-    },
-    {
-     "match_id": "1348652",
-     "date": "2023-02-09",
-     "how": "caught",
-     "innings": 3,
-     "ball": "22.4",
-     "url": "https://www.espncricinfo.com/ci/engine/match/1348652.html"
-    },
-    {
-     "match_id": "1348653",
-     "date": "2023-02-17",
-     "how": "lbw",
-     "innings": 1,
-     "ball": "67.2",
-     "url": "https://www.espncricinfo.com/ci/engine/match/1348653.html"
-    },
-    {
-     "match_id": "1348653",
-     "date": "2023-02-17",
-     "how": "bowled",
-     "innings": 3,
-     "ball": "23.2",
-     "url": "https://www.espncricinfo.com/ci/engine/match/1348653.html"
-    },
-    {
-     "match_id": "1426558",
-     "date": "2024-12-26",
-     "how": "caught",
-     "innings": 1,
-     "ball": "104.1",
-     "url": "https://www.espncricinfo.com/ci/engine/match/1426558.html"
-    },
-    {
-     "match_id": "1426558",
-     "date": "2024-12-26",
-     "how": "caught",
-     "innings": 3,
-     "ball": "64.1",
-     "url": "https://www.espncricinfo.com/ci/engine/match/1426558.html"
-    }
-   ],
-   "duel": {
-    "balls": 197,
-    "runs": 81,
-    "outs": 9,
-    "since": "2017",
-    "format": "Tests"
-   },
-   "verify": {
-    "lines": 9,
-    "ticked": 0,
-    "verified": false
-   },
-   "g": {
-    "bowler": "Ravindra Jadeja",
-    "batter": "Pat Cummins",
-    "lines": {
-     "Tests": {
-      "balls": 197,
-      "runs": 81,
-      "outs": 9,
-      "sr": 41.1,
-      "dots": null,
-      "comps": [
-       "Tests"
-      ],
-      "since": "2017"
-     }
-    }
-   }
   },
   {
    "key": "siraj_mendis",
@@ -271,7 +148,7 @@
    "sur_note": "average 5.8 against one bowler",
    "evidence": 1,
    "score": 6,
-   "rank": 7,
+   "rank": 6,
    "audience": "india",
    "dismissals": [
     {
@@ -355,7 +232,7 @@
    "caveat": "Men's T20Is (full members): spinners 12.0 v pace 12.0: no difference.",
    "evidence": 2,
    "score": 5,
-   "rank": 8,
+   "rank": 7,
    "audience": "india",
    "g": {
     "fixture": "IPL 2023-26 · death overs in chases",
@@ -379,7 +256,7 @@
    "sur_note": "captain picked a bowler outside his usual role",
    "evidence": 2,
    "score": 5,
-   "rank": 9,
+   "rank": 8,
    "audience": "india"
   },
   {
@@ -399,124 +276,8 @@
    "sur_note": "big over, 33% to 76%",
    "evidence": 2,
    "score": 5,
-   "rank": 10,
+   "rank": 9,
    "audience": "india"
-  },
-  {
-   "key": "smith_jadeja",
-   "page": "/matches/upcoming/2027-01-21-india-v-australia-1st-test",
-   "graphic": "Matchup",
-   "new": true,
-   "headline": "Jadeja v Steve Smith: 8 dismissals in 806 Test balls",
-   "onair": "Steve Smith has faced 806 balls from Ravindra Jadeja in Tests. He's scored 322 off them, at a strike rate of 40, and Jadeja has had him out 8 times. Smith survives, but he doesn't score.",
-   "numbers": "322 runs off 806 balls, 8 outs, SR 40.0, average 40.2",
-   "sample": "806 balls, Tests (data since 2001)",
-   "coverage": "unchecked, to verify",
-   "cov_note": "Test coverage audited only for part of this period; check every dismissal on the scorecards before air",
-   "why": "Border-Gavaskar back-up to Jadeja v Cummins: the long duel, not the quick wicket.",
-   "surprise": 2,
-   "relevance": 3,
-   "rel_note": "India v Australia Tests (Jan)",
-   "sur_note": "strike rate 40 for a batter who usually scores freely",
-   "evidence": 1,
-   "score": 6,
-   "rank": 11,
-   "audience": "australia",
-   "dismissals": [
-    {
-     "match_id": "598815",
-     "date": "2013-03-22",
-     "how": "bowled",
-     "innings": 3,
-     "ball": "32.1",
-     "url": "https://www.espncricinfo.com/ci/engine/match/598815.html"
-    },
-    {
-     "match_id": "1062573",
-     "date": "2017-02-23",
-     "how": "lbw",
-     "innings": 3,
-     "ball": "74.5",
-     "url": "https://www.espncricinfo.com/ci/engine/match/1062573.html"
-    },
-    {
-     "match_id": "1062574",
-     "date": "2017-03-04",
-     "how": "caught",
-     "innings": 2,
-     "ball": "41.2",
-     "url": "https://www.espncricinfo.com/ci/engine/match/1062574.html"
-    },
-    {
-     "match_id": "1062575",
-     "date": "2017-03-16",
-     "how": "bowled",
-     "innings": 3,
-     "ball": "29.1",
-     "url": "https://www.espncricinfo.com/ci/engine/match/1062575.html"
-    },
-    {
-     "match_id": "1348652",
-     "date": "2023-02-09",
-     "how": "bowled",
-     "innings": 1,
-     "ball": "41.7",
-     "url": "https://www.espncricinfo.com/ci/engine/match/1348652.html"
-    },
-    {
-     "match_id": "1348654",
-     "date": "2023-03-01",
-     "how": "caught",
-     "innings": 2,
-     "ball": "48.5",
-     "url": "https://www.espncricinfo.com/ci/engine/match/1348654.html"
-    },
-    {
-     "match_id": "1348655",
-     "date": "2023-03-09",
-     "how": "bowled",
-     "innings": 1,
-     "ball": "63.4",
-     "url": "https://www.espncricinfo.com/ci/engine/match/1348655.html"
-    },
-    {
-     "match_id": "1358412",
-     "date": "2023-06-07",
-     "how": "caught",
-     "innings": 3,
-     "ball": "30.1",
-     "url": "https://www.espncricinfo.com/ci/engine/match/1358412.html"
-    }
-   ],
-   "duel": {
-    "balls": 806,
-    "runs": 322,
-    "outs": 8,
-    "since": "2013",
-    "format": "Tests"
-   },
-   "verify": {
-    "lines": 8,
-    "ticked": 0,
-    "verified": false
-   },
-   "g": {
-    "bowler": "Ravindra Jadeja",
-    "batter": "Steve Smith",
-    "lines": {
-     "Tests": {
-      "balls": 806,
-      "runs": 322,
-      "outs": 8,
-      "sr": 40.0,
-      "dots": null,
-      "comps": [
-       "Tests"
-      ],
-      "since": "2013"
-     }
-    }
-   }
   }
  ],
  "_display": true,

@@ -1,6 +1,6 @@
 # Verify: Durban's Super Giants v Joburg Super Kings, Match 28 (2027-02-13)
 
-Data through 2026-11-25. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-02-13-durban-s-super-giants-v-joburg-super-kings-match-28` in data/published_packs.csv; the pack then shows "verified".
+Data through 2026-12-07. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2027-02-13-durban-s-super-giants-v-joburg-super-kings-match-28` in data/published_packs.csv; the pack then shows "verified".
 
 ## Milestones (official total + later matches in the data)
 

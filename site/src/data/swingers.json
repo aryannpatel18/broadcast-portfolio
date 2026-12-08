@@ -1,5 +1,5 @@
 {
- "dataThrough": "2026-11-25",
+ "dataThrough": "2026-12-07",
  "since": "2023",
  "comps": [
   {
@@ -8,68 +8,68 @@
    "view": "Full members",
    "alt": "t20i_m",
    "group": "Men's T20Is",
-   "matches": 305,
-   "scored": 307,
+   "matches": 307,
+   "scored": 309,
    "leftOut": 2,
    "history": [
     "t20i_m"
    ],
-   "brier": 0.1762,
+   "brier": 0.1765,
    "coinFlip": 0.2474,
    "bucket": {
-    "not_credited_wickets_wins": -6.47,
-    "not_credited_wickets_n": 212,
-    "byes_legbyes_penalty_wins": 13.02,
+    "not_credited_wickets_wins": -6.54,
+    "not_credited_wickets_n": 215,
+    "byes_legbyes_penalty_wins": 13.03,
     "per_match_not_credited_wickets": 0.026
    },
    "calibration": [
     {
      "bin": 0,
-     "said": 2.2,
+     "said": 2.3,
      "won": 3.5,
-     "matches": 175
+     "matches": 177
     },
     {
      "bin": 1,
      "said": 15.1,
-     "won": 17.9,
-     "matches": 217
+     "won": 17.7,
+     "matches": 218
     },
     {
      "bin": 2,
      "said": 25.8,
      "won": 26.3,
-     "matches": 260
+     "matches": 262
     },
     {
      "bin": 3,
      "said": 35.2,
-     "won": 33.5,
-     "matches": 266
+     "won": 34.0,
+     "matches": 268
     },
     {
      "bin": 4,
      "said": 45.9,
-     "won": 45.2,
-     "matches": 301
+     "won": 45.3,
+     "matches": 303
     },
     {
      "bin": 5,
      "said": 54.5,
-     "won": 54.6,
-     "matches": 292
+     "won": 54.7,
+     "matches": 294
     },
     {
      "bin": 6,
      "said": 64.8,
-     "won": 64.6,
-     "matches": 258
+     "won": 64.4,
+     "matches": 260
     },
     {
      "bin": 7,
      "said": 74.7,
      "won": 70.3,
-     "matches": 268
+     "matches": 270
     },
     {
      "bin": 8,
@@ -87,7 +87,7 @@
    "tables": {
     "2023-26": {
      "bat": {
-      "n": 118,
+      "n": 119,
       "min": 15,
       "best": [
        {
@@ -95,7 +95,7 @@
         "team": "India",
         "role": "opener",
         "matches": 58,
-        "adj": 3.3,
+        "adj": 3.28,
         "adjMargin": 1.8,
         "raw": 4.56,
         "rawMargin": 1.99,
@@ -110,17 +110,33 @@
         "name": "Harry Brook",
         "team": "England",
         "role": "middle order",
-        "matches": 39,
-        "adj": 2.71,
+        "matches": 40,
+        "adj": 2.75,
         "adjMargin": 2.79,
-        "raw": 2.44,
+        "raw": 2.46,
         "rawMargin": 2.78,
         "perMatch": 0.069,
         "verdict": "within margin",
         "rawVerdict": "within margin",
-        "stat": 1287,
-        "statRank": 12,
+        "stat": 1305,
+        "statRank": 13,
         "rank": 2
+       },
+       {
+        "name": "Mitch Marsh",
+        "team": "Australia",
+        "role": "opener",
+        "matches": 34,
+        "adj": 2.34,
+        "adjMargin": 2.52,
+        "raw": 2.99,
+        "rawMargin": 2.63,
+        "perMatch": 0.069,
+        "verdict": "within margin",
+        "rawVerdict": "clearly positive",
+        "stat": 1328,
+        "statRank": 12,
+        "rank": 3
        },
        {
         "name": "Glenn Maxwell",
@@ -131,19 +147,19 @@
         "adjMargin": 3.14,
         "raw": 1.64,
         "rawMargin": 3.07,
-        "perMatch": 0.081,
+        "perMatch": 0.082,
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 668,
         "statRank": 55,
-        "rank": 3
+        "rank": 4
        },
        {
         "name": "Tilak Varma",
         "team": "India",
         "role": "middle order",
         "matches": 57,
-        "adj": 1.7,
+        "adj": 1.72,
         "adjMargin": 1.87,
         "raw": 1.11,
         "rawMargin": 1.82,
@@ -152,78 +168,46 @@
         "rawVerdict": "within margin",
         "stat": 1781,
         "statRank": 2,
-        "rank": 4
-       },
-       {
-        "name": "Mitch Marsh",
-        "team": "Australia",
-        "role": "opener",
-        "matches": 32,
-        "adj": 1.69,
-        "adjMargin": 2.24,
-        "raw": 2.2,
-        "rawMargin": 2.31,
-        "perMatch": 0.053,
-        "verdict": "within margin",
-        "rawVerdict": "within margin",
-        "stat": 1093,
-        "statRank": 23,
         "rank": 5
-       },
-       {
-        "name": "Philip Salt",
-        "team": "England",
-        "role": "opener",
-        "matches": 40,
-        "adj": 1.65,
-        "adjMargin": 1.63,
-        "raw": 2.85,
-        "rawMargin": 1.83,
-        "perMatch": 0.041,
-        "verdict": "clearly positive",
-        "rawVerdict": "clearly positive",
-        "stat": 1586,
-        "statRank": 6,
-        "rank": 6
        },
        {
         "name": "Suryakumar Yadav",
         "team": "India",
         "role": "middle order",
         "matches": 57,
-        "adj": 1.61,
+        "adj": 1.64,
         "adjMargin": 2.12,
         "raw": 1.24,
         "rawMargin": 2.07,
-        "perMatch": 0.028,
+        "perMatch": 0.029,
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 1624,
         "statRank": 4,
-        "rank": 7
+        "rank": 6
        },
        {
-        "name": "Tim David",
-        "team": "Australia",
-        "role": "middle order",
-        "matches": 35,
-        "adj": 1.49,
-        "adjMargin": 2.03,
-        "raw": 1.13,
-        "rawMargin": 2.0,
-        "perMatch": 0.043,
+        "name": "Philip Salt",
+        "team": "England",
+        "role": "opener",
+        "matches": 42,
+        "adj": 1.53,
+        "adjMargin": 1.64,
+        "raw": 2.76,
+        "rawMargin": 1.86,
+        "perMatch": 0.036,
         "verdict": "within margin",
-        "rawVerdict": "within margin",
-        "stat": 888,
-        "statRank": 32,
-        "rank": 8
+        "rawVerdict": "clearly positive",
+        "stat": 1599,
+        "statRank": 5,
+        "rank": 7
        },
        {
         "name": "Rovman Powell",
         "team": "West Indies",
         "role": "middle order",
         "matches": 55,
-        "adj": 1.41,
+        "adj": 1.43,
         "adjMargin": 1.54,
         "raw": 0.72,
         "rawMargin": 1.49,
@@ -232,14 +216,14 @@
         "rawVerdict": "within margin",
         "stat": 1413,
         "statRank": 10,
-        "rank": 9
+        "rank": 8
        },
        {
         "name": "Travis Head",
         "team": "Australia",
         "role": "opener",
         "matches": 24,
-        "adj": 1.37,
+        "adj": 1.36,
         "adjMargin": 1.25,
         "raw": 1.89,
         "rawMargin": 1.35,
@@ -248,6 +232,22 @@
         "rawVerdict": "clearly positive",
         "stat": 752,
         "statRank": 41,
+        "rank": 9
+       },
+       {
+        "name": "Shivam Dube",
+        "team": "India",
+        "role": "finisher",
+        "matches": 39,
+        "adj": 1.29,
+        "adjMargin": 1.02,
+        "raw": 0.83,
+        "rawMargin": 0.97,
+        "perMatch": 0.033,
+        "verdict": "clearly positive",
+        "rawVerdict": "within margin",
+        "stat": 775,
+        "statRank": 40,
         "rank": 10
        }
       ],
@@ -266,7 +266,7 @@
         "rawVerdict": "clearly negative",
         "stat": 313,
         "statRank": 94,
-        "rank": 118
+        "rank": 119
        },
        {
         "name": "Dion Myers",
@@ -277,19 +277,19 @@
         "adjMargin": 0.5,
         "raw": -1.2,
         "rawMargin": 0.52,
-        "perMatch": -0.056,
+        "perMatch": -0.055,
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 380,
         "statRank": 86,
-        "rank": 117
+        "rank": 118
        },
        {
         "name": "Rishad Hossain",
         "team": "Bangladesh",
         "role": "finisher",
         "matches": 25,
-        "adj": -1.07,
+        "adj": -1.06,
         "adjMargin": 0.77,
         "raw": -1.25,
         "rawMargin": 0.75,
@@ -298,30 +298,14 @@
         "rawVerdict": "clearly negative",
         "stat": 209,
         "statRank": 104,
-        "rank": 116
-       },
-       {
-        "name": "Roston Chase",
-        "team": "West Indies",
-        "role": "middle order",
-        "matches": 37,
-        "adj": -1.01,
-        "adjMargin": 1.09,
-        "raw": -1.25,
-        "rawMargin": 1.08,
-        "perMatch": -0.027,
-        "verdict": "within margin",
-        "rawVerdict": "clearly negative",
-        "stat": 726,
-        "statRank": 47,
-        "rank": 115
+        "rank": 117
        },
        {
         "name": "Brian Bennett",
         "team": "Zimbabwe",
         "role": "opener",
         "matches": 45,
-        "adj": -1.0,
+        "adj": -1.01,
         "adjMargin": 0.92,
         "raw": -0.13,
         "rawMargin": 1.04,
@@ -329,15 +313,15 @@
         "verdict": "clearly negative",
         "rawVerdict": "within margin",
         "stat": 1198,
-        "statRank": 15,
-        "rank": 114
+        "statRank": 16,
+        "rank": 116
        },
        {
         "name": "T Marumani",
         "team": "Zimbabwe",
         "role": "opener",
         "matches": 37,
-        "adj": -0.99,
+        "adj": -1.0,
         "adjMargin": 0.73,
         "raw": -0.57,
         "rawMargin": 0.71,
@@ -346,14 +330,30 @@
         "rawVerdict": "within margin",
         "stat": 545,
         "statRank": 67,
-        "rank": 113
+        "rank": 115
+       },
+       {
+        "name": "Roston Chase",
+        "team": "West Indies",
+        "role": "middle order",
+        "matches": 37,
+        "adj": -0.99,
+        "adjMargin": 1.09,
+        "raw": -1.25,
+        "rawMargin": 1.08,
+        "perMatch": -0.027,
+        "verdict": "within margin",
+        "rawVerdict": "clearly negative",
+        "stat": 726,
+        "statRank": 47,
+        "rank": 114
        },
        {
         "name": "Ryan Burl",
         "team": "Zimbabwe",
         "role": "middle order",
         "matches": 39,
-        "adj": -0.94,
+        "adj": -0.93,
         "adjMargin": 1.1,
         "raw": -1.32,
         "rawMargin": 1.1,
@@ -362,7 +362,7 @@
         "rawVerdict": "clearly negative",
         "stat": 788,
         "statRank": 37,
-        "rank": 112
+        "rank": 113
        },
        {
         "name": "Axar Patel",
@@ -373,19 +373,19 @@
         "adjMargin": 1.15,
         "raw": -1.38,
         "rawMargin": 1.14,
-        "perMatch": -0.021,
+        "perMatch": -0.02,
         "verdict": "within margin",
         "rawVerdict": "clearly negative",
         "stat": 601,
-        "statRank": 60,
-        "rank": 111
+        "statRank": 61,
+        "rank": 112
        },
        {
         "name": "Maheesh Theekshana",
         "team": "Sri Lanka",
         "role": "finisher",
         "matches": 27,
-        "adj": -0.87,
+        "adj": -0.86,
         "adjMargin": 0.89,
         "raw": -1.08,
         "rawMargin": 0.88,
@@ -394,7 +394,7 @@
         "rawVerdict": "clearly negative",
         "stat": 116,
         "statRank": 112,
-        "rank": 110
+        "rank": 111
        },
        {
         "name": "T Musekiwa",
@@ -410,11 +410,11 @@
         "rawVerdict": "clearly negative",
         "stat": 189,
         "statRank": 105,
-        "rank": 109
+        "rank": 110
        }
       ],
-      "changes": 17,
-      "clear": 13
+      "changes": 18,
+      "clear": 12
      },
      "bowl": {
       "n": 90,
@@ -441,11 +441,11 @@
         "team": "India",
         "role": "mostly powerplay",
         "matches": 29,
-        "adj": 2.49,
+        "adj": 2.48,
         "adjMargin": 1.39,
         "raw": 2.21,
         "rawMargin": 1.4,
-        "perMatch": 0.086,
+        "perMatch": 0.085,
         "verdict": "clearly positive",
         "rawVerdict": "clearly positive",
         "stat": 47,
@@ -458,14 +458,14 @@
         "role": "mostly middle",
         "matches": 39,
         "adj": 2.13,
-        "adjMargin": 1.45,
+        "adjMargin": 1.44,
         "raw": 1.96,
         "rawMargin": 1.45,
         "perMatch": 0.055,
         "verdict": "clearly positive",
         "rawVerdict": "clearly positive",
         "stat": 70,
-        "statRank": 2,
+        "statRank": 3,
         "rank": 3
        },
        {
@@ -473,7 +473,7 @@
         "team": "India",
         "role": "mostly middle",
         "matches": 59,
-        "adj": 1.99,
+        "adj": 1.98,
         "adjMargin": 1.94,
         "raw": 1.63,
         "rawMargin": 1.93,
@@ -485,19 +485,19 @@
         "rank": 4
        },
        {
-        "name": "Mustafizur Rahman",
-        "team": "Bangladesh",
-        "role": "mostly death",
-        "matches": 30,
-        "adj": 1.81,
-        "adjMargin": 1.75,
-        "raw": 1.59,
-        "rawMargin": 1.75,
-        "perMatch": 0.06,
+        "name": "Adil Rashid",
+        "team": "England",
+        "role": "mostly middle",
+        "matches": 51,
+        "adj": 1.97,
+        "adjMargin": 1.59,
+        "raw": 1.75,
+        "rawMargin": 1.59,
+        "perMatch": 0.039,
         "verdict": "clearly positive",
-        "rawVerdict": "within margin",
-        "stat": 39,
-        "statRank": 30,
+        "rawVerdict": "clearly positive",
+        "stat": 72,
+        "statRank": 2,
         "rank": 5
        },
        {
@@ -517,35 +517,35 @@
         "rank": 6
        },
        {
+        "name": "Mustafizur Rahman",
+        "team": "Bangladesh",
+        "role": "mostly death",
+        "matches": 30,
+        "adj": 1.8,
+        "adjMargin": 1.75,
+        "raw": 1.59,
+        "rawMargin": 1.75,
+        "perMatch": 0.06,
+        "verdict": "clearly positive",
+        "rawVerdict": "within margin",
+        "stat": 39,
+        "statRank": 30,
+        "rank": 7
+       },
+       {
         "name": "Mahedi Hasan",
         "team": "Bangladesh",
         "role": "mostly middle",
         "matches": 28,
-        "adj": 1.76,
+        "adj": 1.75,
         "adjMargin": 1.75,
         "raw": 1.49,
         "rawMargin": 1.74,
         "perMatch": 0.063,
-        "verdict": "clearly positive",
+        "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 45,
         "statRank": 22,
-        "rank": 7
-       },
-       {
-        "name": "Adil Rashid",
-        "team": "England",
-        "role": "mostly middle",
-        "matches": 49,
-        "adj": 1.67,
-        "adjMargin": 1.49,
-        "raw": 1.45,
-        "rawMargin": 1.49,
-        "perMatch": 0.034,
-        "verdict": "clearly positive",
-        "rawVerdict": "within margin",
-        "stat": 70,
-        "statRank": 2,
         "rank": 8
        },
        {
@@ -557,7 +557,7 @@
         "adjMargin": 1.63,
         "raw": 1.23,
         "rawMargin": 1.63,
-        "perMatch": 0.054,
+        "perMatch": 0.053,
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 46,
@@ -569,7 +569,7 @@
         "team": "Bangladesh",
         "role": "mostly powerplay",
         "matches": 30,
-        "adj": 1.2,
+        "adj": 1.19,
         "adjMargin": 1.45,
         "raw": 0.91,
         "rawMargin": 1.44,
@@ -583,43 +583,27 @@
       ],
       "worst": [
        {
-        "name": "Sam Curran",
-        "team": "England",
-        "role": "mostly powerplay",
-        "matches": 33,
-        "adj": -1.64,
-        "adjMargin": 1.31,
-        "raw": -1.86,
-        "rawMargin": 1.31,
-        "perMatch": -0.05,
-        "verdict": "clearly negative",
-        "rawVerdict": "clearly negative",
-        "stat": 28,
-        "statRank": 48,
-        "rank": 90
-       },
-       {
         "name": "Shamar Joseph",
         "team": "West Indies",
         "role": "mostly death",
         "matches": 23,
-        "adj": -1.59,
+        "adj": -1.6,
         "adjMargin": 1.37,
         "raw": -1.76,
         "rawMargin": 1.36,
-        "perMatch": -0.069,
+        "perMatch": -0.07,
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 33,
-        "statRank": 40,
-        "rank": 89
+        "statRank": 42,
+        "rank": 90
        },
        {
         "name": "Romario Shepherd",
         "team": "West Indies",
         "role": "mostly middle",
         "matches": 51,
-        "adj": -1.56,
+        "adj": -1.57,
         "adjMargin": 2.12,
         "raw": -1.84,
         "rawMargin": 2.11,
@@ -628,14 +612,14 @@
         "rawVerdict": "within margin",
         "stat": 54,
         "statRank": 11,
-        "rank": 88
+        "rank": 89
        },
        {
         "name": "Marcus Stoinis",
         "team": "Australia",
         "role": "mostly middle",
         "matches": 19,
-        "adj": -1.19,
+        "adj": -1.2,
         "adjMargin": 1.13,
         "raw": -1.31,
         "rawMargin": 1.13,
@@ -644,6 +628,22 @@
         "rawVerdict": "clearly negative",
         "stat": 23,
         "statRank": 61,
+        "rank": 88
+       },
+       {
+        "name": "Sam Curran",
+        "team": "England",
+        "role": "mostly powerplay",
+        "matches": 35,
+        "adj": -1.19,
+        "adjMargin": 1.57,
+        "raw": -1.42,
+        "rawMargin": 1.57,
+        "perMatch": -0.034,
+        "verdict": "within margin",
+        "rawVerdict": "within margin",
+        "stat": 32,
+        "statRank": 43,
         "rank": 87
        },
        {
@@ -671,7 +671,7 @@
         "adjMargin": 1.6,
         "raw": -1.17,
         "rawMargin": 1.61,
-        "perMatch": -0.069,
+        "perMatch": -0.07,
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 17,
@@ -683,8 +683,8 @@
         "team": "Sri Lanka",
         "role": "mostly powerplay",
         "matches": 16,
-        "adj": -1.01,
-        "adjMargin": 1.05,
+        "adj": -1.02,
+        "adjMargin": 1.04,
         "raw": -1.16,
         "rawMargin": 1.05,
         "perMatch": -0.063,
@@ -699,8 +699,8 @@
         "team": "Pakistan",
         "role": "mostly middle",
         "matches": 29,
-        "adj": -0.93,
-        "adjMargin": 1.93,
+        "adj": -0.94,
+        "adjMargin": 1.94,
         "raw": -1.15,
         "rawMargin": 1.93,
         "perMatch": -0.032,
@@ -743,28 +743,28 @@
         "rank": 81
        }
       ],
-      "changes": 6,
-      "clear": 15
+      "changes": 4,
+      "clear": 13
      }
     },
     "2026": {
      "bat": {
-      "n": 62,
+      "n": 64,
       "min": 8,
       "best": [
        {
         "name": "Harry Brook",
         "team": "England",
         "role": "top order",
-        "matches": 15,
-        "adj": 1.52,
-        "adjMargin": 1.72,
-        "raw": 1.64,
-        "rawMargin": 1.77,
-        "perMatch": 0.101,
+        "matches": 16,
+        "adj": 1.56,
+        "adjMargin": 1.73,
+        "raw": 1.66,
+        "rawMargin": 1.78,
+        "perMatch": 0.097,
         "verdict": "within margin",
         "rawVerdict": "within margin",
-        "stat": 694,
+        "stat": 712,
         "statRank": 3,
         "rank": 1
        },
@@ -773,7 +773,7 @@
         "team": "India",
         "role": "opener",
         "matches": 31,
-        "adj": 1.29,
+        "adj": 1.26,
         "adjMargin": 1.52,
         "raw": 2.06,
         "rawMargin": 1.68,
@@ -789,11 +789,11 @@
         "team": "West Indies",
         "role": "top order",
         "matches": 13,
-        "adj": 0.91,
-        "adjMargin": 0.9,
+        "adj": 0.93,
+        "adjMargin": 0.91,
         "raw": 0.99,
         "rawMargin": 0.92,
-        "perMatch": 0.07,
+        "perMatch": 0.071,
         "verdict": "clearly positive",
         "rawVerdict": "clearly positive",
         "stat": 474,
@@ -805,11 +805,11 @@
         "team": "New Zealand",
         "role": "middle order",
         "matches": 14,
-        "adj": 0.76,
-        "adjMargin": 0.75,
+        "adj": 0.81,
+        "adjMargin": 0.76,
         "raw": 0.62,
         "rawMargin": 0.72,
-        "perMatch": 0.055,
+        "perMatch": 0.058,
         "verdict": "clearly positive",
         "rawVerdict": "within margin",
         "stat": 580,
@@ -821,7 +821,7 @@
         "team": "India",
         "role": "finisher",
         "matches": 8,
-        "adj": 0.7,
+        "adj": 0.71,
         "adjMargin": 1.78,
         "raw": 0.69,
         "rawMargin": 1.78,
@@ -837,11 +837,11 @@
         "team": "India",
         "role": "top order",
         "matches": 28,
-        "adj": 0.62,
-        "adjMargin": 1.31,
+        "adj": 0.67,
+        "adjMargin": 1.32,
         "raw": 0.87,
         "rawMargin": 1.33,
-        "perMatch": 0.022,
+        "perMatch": 0.024,
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 1028,
@@ -853,11 +853,11 @@
         "team": "West Indies",
         "role": "middle order",
         "matches": 12,
-        "adj": 0.59,
-        "adjMargin": 0.79,
+        "adj": 0.62,
+        "adjMargin": 0.8,
         "raw": 0.49,
         "rawMargin": 0.75,
-        "perMatch": 0.049,
+        "perMatch": 0.051,
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 485,
@@ -869,47 +869,47 @@
         "team": "India",
         "role": "middle order",
         "matches": 11,
-        "adj": 0.58,
+        "adj": 0.6,
         "adjMargin": 1.21,
         "raw": 0.5,
         "rawMargin": 1.18,
-        "perMatch": 0.052,
+        "perMatch": 0.055,
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 354,
-        "statRank": 20,
+        "statRank": 21,
         "rank": 8
+       },
+       {
+        "name": "Mitch Marsh",
+        "team": "Australia",
+        "role": "opener",
+        "matches": 10,
+        "adj": 0.54,
+        "adjMargin": 1.27,
+        "raw": 0.99,
+        "rawMargin": 1.39,
+        "perMatch": 0.054,
+        "verdict": "within margin",
+        "rawVerdict": "within margin",
+        "stat": 453,
+        "statRank": 12,
+        "rank": 9
        },
        {
         "name": "Tim Seifert",
         "team": "New Zealand",
         "role": "opener",
         "matches": 14,
-        "adj": 0.5,
-        "adjMargin": 1.06,
+        "adj": 0.49,
+        "adjMargin": 1.05,
         "raw": 0.91,
         "rawMargin": 1.19,
-        "perMatch": 0.036,
+        "perMatch": 0.035,
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 398,
-        "statRank": 18,
-        "rank": 9
-       },
-       {
-        "name": "Sahibzada Farhan",
-        "team": "Pakistan",
-        "role": "opener",
-        "matches": 10,
-        "adj": 0.47,
-        "adjMargin": 0.73,
-        "raw": 0.97,
-        "rawMargin": 0.88,
-        "perMatch": 0.047,
-        "verdict": "within margin",
-        "rawVerdict": "clearly positive",
-        "stat": 477,
-        "statRank": 10,
+        "statRank": 19,
         "rank": 10
        }
       ],
@@ -919,128 +919,144 @@
         "team": "Sri Lanka",
         "role": "opener",
         "matches": 11,
-        "adj": -0.76,
+        "adj": -0.75,
         "adjMargin": 0.34,
         "raw": -0.63,
         "rawMargin": 0.33,
-        "perMatch": -0.069,
+        "perMatch": -0.068,
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 225,
-        "statRank": 36,
-        "rank": 62
+        "statRank": 37,
+        "rank": 64
        },
        {
         "name": "Jos Buttler",
         "team": "England",
         "role": "opener",
         "matches": 13,
-        "adj": -0.68,
+        "adj": -0.7,
         "adjMargin": 0.47,
         "raw": -0.24,
         "rawMargin": 0.56,
-        "perMatch": -0.052,
+        "perMatch": -0.054,
         "verdict": "clearly negative",
         "rawVerdict": "within margin",
         "stat": 483,
         "statRank": 9,
-        "rank": 61
+        "rank": 63
        },
        {
         "name": "Brian Bennett",
         "team": "Zimbabwe",
         "role": "opener",
         "matches": 14,
-        "adj": -0.58,
+        "adj": -0.6,
         "adjMargin": 0.34,
         "raw": -0.04,
         "rawMargin": 0.38,
-        "perMatch": -0.042,
+        "perMatch": -0.043,
         "verdict": "clearly negative",
         "rawVerdict": "within margin",
         "stat": 431,
-        "statRank": 15,
-        "rank": 60
+        "statRank": 16,
+        "rank": 62
        },
        {
         "name": "Tanzid Hasan",
         "team": "Bangladesh",
         "role": "opener",
         "matches": 8,
-        "adj": -0.51,
+        "adj": -0.52,
         "adjMargin": 0.61,
         "raw": -0.24,
         "rawMargin": 0.6,
-        "perMatch": -0.064,
+        "perMatch": -0.065,
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 218,
-        "statRank": 38,
-        "rank": 59
-       },
-       {
-        "name": "Dion Myers",
-        "team": "Zimbabwe",
-        "role": "top order",
-        "matches": 10,
-        "adj": -0.45,
-        "adjMargin": 0.24,
-        "raw": -0.38,
-        "rawMargin": 0.26,
-        "perMatch": -0.045,
-        "verdict": "clearly negative",
-        "rawVerdict": "clearly negative",
-        "stat": 196,
-        "statRank": 43,
-        "rank": 58
+        "statRank": 39,
+        "rank": 61
        },
        {
         "name": "Saif Hassan",
         "team": "Bangladesh",
         "role": "opener",
         "matches": 8,
-        "adj": -0.45,
+        "adj": -0.46,
         "adjMargin": 0.31,
         "raw": -0.2,
         "rawMargin": 0.36,
-        "perMatch": -0.056,
+        "perMatch": -0.057,
         "verdict": "clearly negative",
         "rawVerdict": "within margin",
         "stat": 186,
         "statRank": 46,
-        "rank": 57
+        "rank": 60
+       },
+       {
+        "name": "Dion Myers",
+        "team": "Zimbabwe",
+        "role": "top order",
+        "matches": 10,
+        "adj": -0.44,
+        "adjMargin": 0.25,
+        "raw": -0.38,
+        "rawMargin": 0.26,
+        "perMatch": -0.044,
+        "verdict": "clearly negative",
+        "rawVerdict": "clearly negative",
+        "stat": 196,
+        "statRank": 43,
+        "rank": 59
        },
        {
         "name": "Axar Patel",
         "team": "India",
         "role": "finisher",
         "matches": 16,
-        "adj": -0.43,
-        "adjMargin": 0.68,
+        "adj": -0.42,
+        "adjMargin": 0.67,
         "raw": -0.45,
         "rawMargin": 0.68,
-        "perMatch": -0.027,
+        "perMatch": -0.026,
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 129,
         "statRank": 57,
-        "rank": 56
+        "rank": 58
+       },
+       {
+        "name": "Tim David",
+        "team": "Australia",
+        "role": "middle order",
+        "matches": 9,
+        "adj": -0.41,
+        "adjMargin": 0.47,
+        "raw": -0.46,
+        "rawMargin": 0.46,
+        "perMatch": -0.046,
+        "verdict": "within margin",
+        "rawVerdict": "clearly negative",
+        "stat": 127,
+        "statRank": 58,
+        "rank": 57
        },
        {
         "name": "Roston Chase",
         "team": "West Indies",
         "role": "middle order",
         "matches": 8,
-        "adj": -0.38,
+        "adj": -0.37,
         "adjMargin": 0.25,
         "raw": -0.36,
         "rawMargin": 0.31,
-        "perMatch": -0.047,
+        "perMatch": -0.046,
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 141,
         "statRank": 54,
-        "rank": 55
+        "rank": 56
        },
        {
         "name": "T Marumani",
@@ -1056,26 +1072,10 @@
         "rawVerdict": "within margin",
         "stat": 217,
         "statRank": 40,
-        "rank": 54
-       },
-       {
-        "name": "Ryan Burl",
-        "team": "Zimbabwe",
-        "role": "middle order",
-        "matches": 14,
-        "adj": -0.33,
-        "adjMargin": 0.45,
-        "raw": -0.37,
-        "rawMargin": 0.45,
-        "perMatch": -0.023,
-        "verdict": "within margin",
-        "rawVerdict": "within margin",
-        "stat": 247,
-        "statRank": 34,
-        "rank": 53
+        "rank": 55
        }
       ],
-      "changes": 10,
+      "changes": 11,
       "clear": 11
      },
      "bowl": {
@@ -1087,15 +1087,15 @@
         "team": "India",
         "role": "mostly powerplay",
         "matches": 12,
-        "adj": 1.27,
+        "adj": 1.25,
         "adjMargin": 0.64,
         "raw": 1.03,
         "rawMargin": 0.64,
-        "perMatch": 0.106,
+        "perMatch": 0.104,
         "verdict": "clearly positive",
         "rawVerdict": "clearly positive",
         "stat": 18,
-        "statRank": 11,
+        "statRank": 13,
         "rank": 1
        },
        {
@@ -1103,11 +1103,11 @@
         "team": "Pakistan",
         "role": "mostly middle",
         "matches": 9,
-        "adj": 0.9,
+        "adj": 0.89,
         "adjMargin": 0.97,
         "raw": 0.75,
         "rawMargin": 0.97,
-        "perMatch": 0.1,
+        "perMatch": 0.099,
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 13,
@@ -1119,32 +1119,48 @@
         "team": "Zimbabwe",
         "role": "mostly powerplay",
         "matches": 13,
-        "adj": 0.67,
+        "adj": 0.64,
         "adjMargin": 0.76,
         "raw": 0.37,
         "rawMargin": 0.76,
-        "perMatch": 0.052,
+        "perMatch": 0.049,
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 19,
-        "statRank": 6,
+        "statRank": 8,
         "rank": 3
+       },
+       {
+        "name": "Adam Zampa",
+        "team": "Australia",
+        "role": "mostly middle",
+        "matches": 13,
+        "adj": 0.59,
+        "adjMargin": 0.65,
+        "raw": 0.4,
+        "rawMargin": 0.64,
+        "perMatch": 0.046,
+        "verdict": "within margin",
+        "rawVerdict": "within margin",
+        "stat": 19,
+        "statRank": 8,
+        "rank": 4
        },
        {
         "name": "Maheesh Theekshana",
         "team": "Sri Lanka",
         "role": "mostly middle",
         "matches": 14,
-        "adj": 0.6,
+        "adj": 0.58,
         "adjMargin": 1.37,
         "raw": 0.33,
         "rawMargin": 1.36,
-        "perMatch": 0.043,
+        "perMatch": 0.041,
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 16,
-        "statRank": 14,
-        "rank": 4
+        "statRank": 17,
+        "rank": 5
        },
        {
         "name": "Wanindu Hasaranga",
@@ -1152,70 +1168,70 @@
         "role": "mostly middle",
         "matches": 8,
         "adj": 0.57,
-        "adjMargin": 0.81,
+        "adjMargin": 0.8,
         "raw": 0.47,
         "rawMargin": 0.79,
-        "perMatch": 0.072,
+        "perMatch": 0.071,
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 17,
-        "statRank": 13,
-        "rank": 5
+        "statRank": 16,
+        "rank": 6
        },
        {
         "name": "Hardik Pandya",
         "team": "India",
         "role": "mostly powerplay",
         "matches": 10,
-        "adj": 0.56,
+        "adj": 0.55,
         "adjMargin": 0.61,
         "raw": 0.4,
         "rawMargin": 0.6,
-        "perMatch": 0.056,
+        "perMatch": 0.055,
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 10,
         "statRank": 28,
-        "rank": 6
+        "rank": 7
        },
        {
         "name": "Keshav Maharaj",
         "team": "South Africa",
         "role": "mostly middle",
         "matches": 11,
-        "adj": 0.54,
+        "adj": 0.53,
         "adjMargin": 1.16,
         "raw": 0.4,
         "rawMargin": 1.15,
-        "perMatch": 0.049,
+        "perMatch": 0.048,
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 16,
-        "statRank": 14,
-        "rank": 7
+        "statRank": 17,
+        "rank": 8
        },
        {
-        "name": "Liam Dawson",
+        "name": "Adil Rashid",
         "team": "England",
         "role": "mostly middle",
-        "matches": 13,
-        "adj": 0.48,
-        "adjMargin": 0.75,
-        "raw": 0.3,
-        "rawMargin": 0.72,
-        "perMatch": 0.037,
+        "matches": 17,
+        "adj": 0.5,
+        "adjMargin": 0.88,
+        "raw": 0.27,
+        "rawMargin": 0.88,
+        "perMatch": 0.029,
         "verdict": "within margin",
         "rawVerdict": "within margin",
-        "stat": 19,
-        "statRank": 6,
-        "rank": 8
+        "stat": 26,
+        "statRank": 2,
+        "rank": 9
        },
        {
         "name": "Mitchell Santner",
         "team": "New Zealand",
         "role": "mostly middle",
         "matches": 18,
-        "adj": 0.42,
+        "adj": 0.41,
         "adjMargin": 1.25,
         "raw": 0.18,
         "rawMargin": 1.26,
@@ -1223,23 +1239,7 @@
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 20,
-        "statRank": 5,
-        "rank": 9
-       },
-       {
-        "name": "Adam Zampa",
-        "team": "Australia",
-        "role": "mostly middle",
-        "matches": 11,
-        "adj": 0.38,
-        "adjMargin": 0.59,
-        "raw": 0.21,
-        "rawMargin": 0.58,
-        "perMatch": 0.035,
-        "verdict": "within margin",
-        "rawVerdict": "within margin",
-        "stat": 16,
-        "statRank": 14,
+        "statRank": 7,
         "rank": 10
        }
       ],
@@ -1249,11 +1249,11 @@
         "team": "New Zealand",
         "role": "mostly powerplay",
         "matches": 10,
-        "adj": -1.27,
+        "adj": -1.28,
         "adjMargin": 1.48,
         "raw": -1.44,
         "rawMargin": 1.49,
-        "perMatch": -0.127,
+        "perMatch": -0.128,
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 9,
@@ -1265,15 +1265,15 @@
         "team": "West Indies",
         "role": "mostly death",
         "matches": 11,
-        "adj": -1.0,
+        "adj": -1.02,
         "adjMargin": 1.11,
         "raw": -1.2,
         "rawMargin": 1.09,
-        "perMatch": -0.091,
+        "perMatch": -0.092,
         "verdict": "within margin",
         "rawVerdict": "clearly negative",
         "stat": 18,
-        "statRank": 11,
+        "statRank": 13,
         "rank": 41
        },
        {
@@ -1281,11 +1281,11 @@
         "team": "New Zealand",
         "role": "mostly powerplay",
         "matches": 11,
-        "adj": -0.97,
+        "adj": -0.98,
         "adjMargin": 1.25,
         "raw": -1.18,
         "rawMargin": 1.26,
-        "perMatch": -0.088,
+        "perMatch": -0.089,
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 11,
@@ -1297,15 +1297,15 @@
         "team": "Sri Lanka",
         "role": "mostly powerplay",
         "matches": 13,
-        "adj": -0.96,
-        "adjMargin": 1.74,
+        "adj": -0.98,
+        "adjMargin": 1.75,
         "raw": -1.23,
         "rawMargin": 1.76,
-        "perMatch": -0.074,
+        "perMatch": -0.076,
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 21,
-        "statRank": 4,
+        "statRank": 6,
         "rank": 39
        },
        {
@@ -1313,11 +1313,11 @@
         "team": "West Indies",
         "role": "mostly middle",
         "matches": 10,
-        "adj": -0.85,
+        "adj": -0.86,
         "adjMargin": 0.64,
         "raw": -0.98,
         "rawMargin": 0.65,
-        "perMatch": -0.085,
+        "perMatch": -0.086,
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 2,
@@ -1329,8 +1329,8 @@
         "team": "Zimbabwe",
         "role": "mostly middle",
         "matches": 14,
-        "adj": -0.6,
-        "adjMargin": 0.76,
+        "adj": -0.61,
+        "adjMargin": 0.75,
         "raw": -0.8,
         "rawMargin": 0.75,
         "perMatch": -0.043,
@@ -1349,7 +1349,7 @@
         "adjMargin": 1.89,
         "raw": -0.65,
         "rawMargin": 1.91,
-        "perMatch": -0.066,
+        "perMatch": -0.067,
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 6,
@@ -1357,51 +1357,51 @@
         "rank": 36
        },
        {
-        "name": "Sam Curran",
-        "team": "England",
-        "role": "mostly middle",
-        "matches": 10,
-        "adj": -0.5,
-        "adjMargin": 0.89,
-        "raw": -0.67,
-        "rawMargin": 0.88,
-        "perMatch": -0.05,
-        "verdict": "within margin",
-        "rawVerdict": "within margin",
-        "stat": 14,
-        "statRank": 17,
-        "rank": 35
-       },
-       {
         "name": "Kyle Jamieson",
         "team": "New Zealand",
         "role": "mostly powerplay",
         "matches": 9,
-        "adj": -0.49,
+        "adj": -0.5,
         "adjMargin": 0.31,
         "raw": -0.66,
         "rawMargin": 0.33,
-        "perMatch": -0.054,
+        "perMatch": -0.056,
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 10,
         "statRank": 28,
-        "rank": 34
+        "rank": 35
        },
        {
         "name": "Akeal Hosein",
         "team": "West Indies",
         "role": "mostly powerplay",
         "matches": 10,
-        "adj": -0.48,
+        "adj": -0.49,
         "adjMargin": 0.58,
         "raw": -0.64,
         "rawMargin": 0.58,
-        "perMatch": -0.048,
+        "perMatch": -0.049,
         "verdict": "within margin",
         "rawVerdict": "clearly negative",
         "stat": 10,
         "statRank": 28,
+        "rank": 34
+       },
+       {
+        "name": "MW Forde",
+        "team": "West Indies",
+        "role": "mostly powerplay",
+        "matches": 9,
+        "adj": -0.31,
+        "adjMargin": 0.45,
+        "raw": -0.46,
+        "rawMargin": 0.43,
+        "perMatch": -0.034,
+        "verdict": "within margin",
+        "rawVerdict": "clearly negative",
+        "stat": 6,
+        "statRank": 38,
         "rank": 33
        }
       ],
@@ -1418,18 +1418,18 @@
    "alt": "t20i_m_full",
    "group": "Men's T20Is",
    "hidden": true,
-   "matches": 1871,
-   "scored": 1876,
+   "matches": 1876,
+   "scored": 1881,
    "leftOut": 5,
    "history": [
     "t20i_m"
    ],
-   "brier": 0.1572,
+   "brier": 0.1571,
    "coinFlip": 0.2471,
    "bucket": {
-    "not_credited_wickets_wins": -58.88,
-    "not_credited_wickets_n": 1870,
-    "byes_legbyes_penalty_wins": 84.47,
+    "not_credited_wickets_wins": -58.93,
+    "not_credited_wickets_n": 1876,
+    "byes_legbyes_penalty_wins": 84.69,
     "per_match_not_credited_wickets": 0.034
    },
    "calibration": [
@@ -1437,67 +1437,67 @@
      "bin": 0,
      "said": 2.8,
      "won": 1.7,
-     "matches": 1183
+     "matches": 1187
     },
     {
      "bin": 1,
      "said": 15.1,
      "won": 12.7,
-     "matches": 1331
+     "matches": 1336
     },
     {
      "bin": 2,
      "said": 25.1,
      "won": 22.9,
-     "matches": 1521
+     "matches": 1526
     },
     {
      "bin": 3,
      "said": 35.0,
      "won": 30.2,
-     "matches": 1549
+     "matches": 1554
     },
     {
      "bin": 4,
      "said": 45.7,
      "won": 44.8,
-     "matches": 1871
+     "matches": 1876
     },
     {
      "bin": 5,
      "said": 54.7,
      "won": 55.3,
-     "matches": 1595
+     "matches": 1599
     },
     {
      "bin": 6,
      "said": 64.9,
      "won": 67.6,
-     "matches": 1442
+     "matches": 1445
     },
     {
      "bin": 7,
      "said": 74.7,
-     "won": 76.8,
-     "matches": 1382
+     "won": 76.9,
+     "matches": 1384
     },
     {
      "bin": 8,
      "said": 84.7,
-     "won": 85.2,
-     "matches": 1170
+     "won": 85.3,
+     "matches": 1172
     },
     {
      "bin": 9,
      "said": 97.5,
-     "won": 97.8,
-     "matches": 1093
+     "won": 97.9,
+     "matches": 1096
     }
    ],
    "tables": {
     "2023-26": {
      "bat": {
-      "n": 703,
+      "n": 704,
       "min": 15,
       "best": [
        {
@@ -1505,7 +1505,7 @@
         "team": "Austria",
         "role": "opener",
         "matches": 52,
-        "adj": 5.0,
+        "adj": 4.99,
         "adjMargin": 2.07,
         "raw": 6.03,
         "rawMargin": 2.21,
@@ -1525,7 +1525,7 @@
         "adjMargin": 2.05,
         "raw": 5.3,
         "rawMargin": 2.17,
-        "perMatch": 0.074,
+        "perMatch": 0.073,
         "verdict": "clearly positive",
         "rawVerdict": "clearly positive",
         "stat": 2039,
@@ -1533,11 +1533,27 @@
         "rank": 2
        },
        {
+        "name": "Mitch Marsh",
+        "team": "Australia",
+        "role": "opener",
+        "matches": 40,
+        "adj": 3.98,
+        "adjMargin": 2.93,
+        "raw": 4.19,
+        "rawMargin": 3.0,
+        "perMatch": 0.099,
+        "verdict": "clearly positive",
+        "rawVerdict": "clearly positive",
+        "stat": 1502,
+        "statRank": 27,
+        "rank": 3
+       },
+       {
         "name": "Tilak Varma",
         "team": "India",
         "role": "middle order",
         "matches": 62,
-        "adj": 3.77,
+        "adj": 3.78,
         "adjMargin": 2.42,
         "raw": 2.6,
         "rawMargin": 2.31,
@@ -1546,7 +1562,7 @@
         "rawVerdict": "clearly positive",
         "stat": 1894,
         "statRank": 7,
-        "rank": 3
+        "rank": 4
        },
        {
         "name": "Faisal Khan",
@@ -1561,31 +1577,31 @@
         "verdict": "clearly positive",
         "rawVerdict": "clearly positive",
         "stat": 1276,
-        "statRank": 45,
-        "rank": 4
+        "statRank": 46,
+        "rank": 5
        },
        {
         "name": "Harry Brook",
         "team": "England",
         "role": "middle order",
-        "matches": 42,
+        "matches": 43,
         "adj": 3.63,
         "adjMargin": 2.54,
-        "raw": 3.0,
-        "rawMargin": 2.49,
-        "perMatch": 0.086,
+        "raw": 2.99,
+        "rawMargin": 2.5,
+        "perMatch": 0.084,
         "verdict": "clearly positive",
         "rawVerdict": "clearly positive",
-        "stat": 1405,
+        "stat": 1423,
         "statRank": 35,
-        "rank": 5
+        "rank": 6
        },
        {
         "name": "Bilal Zalmai",
         "team": "Austria",
         "role": "opener",
         "matches": 55,
-        "adj": 3.6,
+        "adj": 3.59,
         "adjMargin": 1.96,
         "raw": 4.09,
         "rawMargin": 2.03,
@@ -1594,7 +1610,7 @@
         "rawVerdict": "clearly positive",
         "stat": 1567,
         "statRank": 23,
-        "rank": 6
+        "rank": 7
        },
        {
         "name": "Sikandar Raza",
@@ -1610,7 +1626,7 @@
         "rawVerdict": "within margin",
         "stat": 1846,
         "statRank": 8,
-        "rank": 7
+        "rank": 8
        },
        {
         "name": "DS Airee",
@@ -1626,22 +1642,6 @@
         "rawVerdict": "clearly positive",
         "stat": 1111,
         "statRank": 67,
-        "rank": 8
-       },
-       {
-        "name": "Mitch Marsh",
-        "team": "Australia",
-        "role": "opener",
-        "matches": 38,
-        "adj": 2.96,
-        "adjMargin": 2.57,
-        "raw": 3.09,
-        "rawMargin": 2.6,
-        "perMatch": 0.078,
-        "verdict": "clearly positive",
-        "rawVerdict": "clearly positive",
-        "stat": 1267,
-        "statRank": 48,
         "rank": 9
        },
        {
@@ -1657,7 +1657,7 @@
         "verdict": "clearly positive",
         "rawVerdict": "clearly positive",
         "stat": 1675,
-        "statRank": 16,
+        "statRank": 17,
         "rank": 10
        }
       ],
@@ -1676,7 +1676,7 @@
         "rawVerdict": "within margin",
         "stat": 1628,
         "statRank": 19,
-        "rank": 703
+        "rank": 704
        },
        {
         "name": "R Coker",
@@ -1691,8 +1691,8 @@
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 344,
-        "statRank": 418,
-        "rank": 702
+        "statRank": 419,
+        "rank": 703
        },
        {
         "name": "O Manishimwe",
@@ -1708,7 +1708,7 @@
         "rawVerdict": "clearly negative",
         "stat": 1108,
         "statRank": 68,
-        "rank": 701
+        "rank": 702
        },
        {
         "name": "Pyae Phyo Wai",
@@ -1724,7 +1724,7 @@
         "rawVerdict": "clearly negative",
         "stat": 431,
         "statRank": 339,
-        "rank": 700
+        "rank": 701
        },
        {
         "name": "Anjar Tadarus",
@@ -1732,15 +1732,15 @@
         "role": "opener",
         "matches": 62,
         "adj": -1.9,
-        "adjMargin": 1.06,
+        "adjMargin": 1.07,
         "raw": -1.97,
         "rawMargin": 1.01,
         "perMatch": -0.031,
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 668,
-        "statRank": 178,
-        "rank": 699
+        "statRank": 179,
+        "rank": 700
        },
        {
         "name": "Khin Aye",
@@ -1755,24 +1755,8 @@
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 175,
-        "statRank": 606,
-        "rank": 698
-       },
-       {
-        "name": "H Lin Aung",
-        "team": "Myanmar",
-        "role": "middle order",
-        "matches": 28,
-        "adj": -1.8,
-        "adjMargin": 0.68,
-        "raw": -2.12,
-        "rawMargin": 0.69,
-        "perMatch": -0.064,
-        "verdict": "clearly negative",
-        "rawVerdict": "clearly negative",
-        "stat": 212,
-        "statRank": 570,
-        "rank": 697
+        "statRank": 607,
+        "rank": 699
        },
        {
         "name": "J Bangura",
@@ -1788,7 +1772,23 @@
         "rawVerdict": "clearly negative",
         "stat": 367,
         "statRank": 398,
-        "rank": 696
+        "rank": 698
+       },
+       {
+        "name": "H Lin Aung",
+        "team": "Myanmar",
+        "role": "middle order",
+        "matches": 28,
+        "adj": -1.8,
+        "adjMargin": 0.68,
+        "raw": -2.12,
+        "rawMargin": 0.69,
+        "perMatch": -0.064,
+        "verdict": "clearly negative",
+        "rawVerdict": "clearly negative",
+        "stat": 212,
+        "statRank": 571,
+        "rank": 697
        },
        {
         "name": "KK Lin Thu",
@@ -1803,8 +1803,8 @@
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 335,
-        "statRank": 426,
-        "rank": 695
+        "statRank": 427,
+        "rank": 696
        },
        {
         "name": "Ahmad Ramdoni",
@@ -1820,14 +1820,14 @@
         "rawVerdict": "clearly negative",
         "stat": 841,
         "statRank": 107,
-        "rank": 694
+        "rank": 695
        }
       ],
-      "changes": 117,
-      "clear": 174
+      "changes": 115,
+      "clear": 171
      },
      "bowl": {
-      "n": 519,
+      "n": 520,
       "min": 15,
       "best": [
        {
@@ -1835,7 +1835,7 @@
         "team": "Rwanda",
         "role": "mostly middle",
         "matches": 66,
-        "adj": 4.45,
+        "adj": 4.44,
         "adjMargin": 1.39,
         "raw": 4.56,
         "rawMargin": 1.39,
@@ -1879,11 +1879,27 @@
         "rank": 3
        },
        {
+        "name": "N Senamontree",
+        "team": "Thailand",
+        "role": "mostly middle",
+        "matches": 53,
+        "adj": 3.87,
+        "adjMargin": 1.69,
+        "raw": 3.97,
+        "rawMargin": 1.69,
+        "perMatch": 0.073,
+        "verdict": "clearly positive",
+        "rawVerdict": "clearly positive",
+        "stat": 86,
+        "statRank": 11,
+        "rank": 4
+       },
+       {
         "name": "Ali Dawood",
         "team": "Bahrain",
         "role": "mostly powerplay",
         "matches": 74,
-        "adj": 3.61,
+        "adj": 3.6,
         "adjMargin": 1.86,
         "raw": 3.49,
         "rawMargin": 1.86,
@@ -1892,22 +1908,6 @@
         "rawVerdict": "clearly positive",
         "stat": 131,
         "statRank": 1,
-        "rank": 4
-       },
-       {
-        "name": "N Senamontree",
-        "team": "Thailand",
-        "role": "mostly middle",
-        "matches": 51,
-        "adj": 3.51,
-        "adjMargin": 1.65,
-        "raw": 3.6,
-        "rawMargin": 1.65,
-        "perMatch": 0.069,
-        "verdict": "clearly positive",
-        "rawVerdict": "clearly positive",
-        "stat": 79,
-        "statRank": 15,
         "rank": 5
        },
        {
@@ -1915,7 +1915,7 @@
         "team": "Bahrain",
         "role": "mostly powerplay",
         "matches": 72,
-        "adj": 3.47,
+        "adj": 3.46,
         "adjMargin": 2.88,
         "raw": 3.46,
         "rawMargin": 2.87,
@@ -1931,7 +1931,7 @@
         "team": "Japan",
         "role": "mostly middle",
         "matches": 41,
-        "adj": 3.45,
+        "adj": 3.44,
         "adjMargin": 1.79,
         "raw": 3.52,
         "rawMargin": 1.79,
@@ -1963,7 +1963,7 @@
         "team": "Hong Kong",
         "role": "mostly middle",
         "matches": 73,
-        "adj": 2.99,
+        "adj": 2.98,
         "adjMargin": 2.16,
         "raw": 3.06,
         "rawMargin": 2.16,
@@ -1983,7 +1983,7 @@
         "adjMargin": 2.02,
         "raw": 2.86,
         "rawMargin": 2.02,
-        "perMatch": 0.073,
+        "perMatch": 0.072,
         "verdict": "clearly positive",
         "rawVerdict": "clearly positive",
         "stat": 58,
@@ -2006,14 +2006,14 @@
         "rawVerdict": "clearly negative",
         "stat": 61,
         "statRank": 41,
-        "rank": 519
+        "rank": 520
        },
        {
         "name": "BJ McCarthy",
         "team": "Ireland",
         "role": "mostly powerplay",
         "matches": 30,
-        "adj": -2.63,
+        "adj": -2.64,
         "adjMargin": 2.56,
         "raw": -2.64,
         "rawMargin": 2.56,
@@ -2021,8 +2021,8 @@
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 38,
-        "statRank": 125,
-        "rank": 518
+        "statRank": 128,
+        "rank": 519
        },
        {
         "name": "Rishad Hossain",
@@ -2037,24 +2037,8 @@
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 72,
-        "statRank": 24,
-        "rank": 517
-       },
-       {
-        "name": "Sam Curran",
-        "team": "England",
-        "role": "mostly death",
-        "matches": 37,
-        "adj": -1.92,
-        "adjMargin": 2.0,
-        "raw": -1.9,
-        "rawMargin": 2.0,
-        "perMatch": -0.052,
-        "verdict": "within margin",
-        "rawVerdict": "within margin",
-        "stat": 35,
-        "statRank": 143,
-        "rank": 516
+        "statRank": 25,
+        "rank": 518
        },
        {
         "name": "Karan KC",
@@ -2069,8 +2053,8 @@
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 52,
-        "statRank": 61,
-        "rank": 515
+        "statRank": 62,
+        "rank": 517
        },
        {
         "name": "Roston Chase",
@@ -2085,8 +2069,8 @@
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 40,
-        "statRank": 116,
-        "rank": 514
+        "statRank": 118,
+        "rank": 516
        },
        {
         "name": "A Shukla",
@@ -2102,7 +2086,7 @@
         "rawVerdict": "within margin",
         "stat": 56,
         "statRank": 51,
-        "rank": 513
+        "rank": 515
        },
        {
         "name": "Lungi Ngidi",
@@ -2117,8 +2101,8 @@
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 29,
-        "statRank": 205,
-        "rank": 512
+        "statRank": 206,
+        "rank": 514
        },
        {
         "name": "Haris Rauf",
@@ -2134,7 +2118,7 @@
         "rawVerdict": "within margin",
         "stat": 57,
         "statRank": 49,
-        "rank": 511
+        "rank": 513
        },
        {
         "name": "Washeem Abbas",
@@ -2149,32 +2133,48 @@
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 29,
-        "statRank": 205,
-        "rank": 510
+        "statRank": 206,
+        "rank": 512
+       },
+       {
+        "name": "Sam Curran",
+        "team": "England",
+        "role": "mostly death",
+        "matches": 39,
+        "adj": -1.54,
+        "adjMargin": 2.13,
+        "raw": -1.53,
+        "rawMargin": 2.14,
+        "perMatch": -0.04,
+        "verdict": "within margin",
+        "rawVerdict": "within margin",
+        "stat": 39,
+        "statRank": 123,
+        "rank": 511
        }
       ],
-      "changes": 6,
+      "changes": 8,
       "clear": 92
      }
     },
     "2026": {
      "bat": {
-      "n": 326,
+      "n": 332,
       "min": 8,
       "best": [
        {
         "name": "Harry Brook",
         "team": "England",
         "role": "top order",
-        "matches": 18,
-        "adj": 2.1,
-        "adjMargin": 1.7,
-        "raw": 1.84,
-        "rawMargin": 1.63,
-        "perMatch": 0.117,
+        "matches": 19,
+        "adj": 2.11,
+        "adjMargin": 1.72,
+        "raw": 1.82,
+        "rawMargin": 1.64,
+        "perMatch": 0.111,
         "verdict": "clearly positive",
         "rawVerdict": "clearly positive",
-        "stat": 765,
+        "stat": 783,
         "statRank": 4,
         "rank": 1
        },
@@ -2183,11 +2183,11 @@
         "team": "India",
         "role": "top order",
         "matches": 31,
-        "adj": 2.06,
-        "adjMargin": 1.31,
+        "adj": 2.07,
+        "adjMargin": 1.32,
         "raw": 1.77,
         "rawMargin": 1.29,
-        "perMatch": 0.066,
+        "perMatch": 0.067,
         "verdict": "clearly positive",
         "rawVerdict": "clearly positive",
         "stat": 1130,
@@ -2235,7 +2235,7 @@
         "adjMargin": 1.27,
         "raw": 1.27,
         "rawMargin": 1.2,
-        "perMatch": 0.106,
+        "perMatch": 0.107,
         "verdict": "clearly positive",
         "rawVerdict": "clearly positive",
         "stat": 656,
@@ -2243,27 +2243,11 @@
         "rank": 5
        },
        {
-        "name": "Sahibzada Farhan",
-        "team": "Pakistan",
-        "role": "opener",
-        "matches": 13,
-        "adj": 1.57,
-        "adjMargin": 0.91,
-        "raw": 1.97,
-        "rawMargin": 1.02,
-        "perMatch": 0.12,
-        "verdict": "clearly positive",
-        "rawVerdict": "clearly positive",
-        "stat": 697,
-        "statRank": 6,
-        "rank": 6
-       },
-       {
         "name": "Shimron Hetmeyer",
         "team": "West Indies",
         "role": "top order",
         "matches": 16,
-        "adj": 1.56,
+        "adj": 1.57,
         "adjMargin": 0.87,
         "raw": 1.34,
         "rawMargin": 0.8,
@@ -2272,6 +2256,22 @@
         "rawVerdict": "clearly positive",
         "stat": 585,
         "statRank": 15,
+        "rank": 6
+       },
+       {
+        "name": "Sahibzada Farhan",
+        "team": "Pakistan",
+        "role": "opener",
+        "matches": 13,
+        "adj": 1.56,
+        "adjMargin": 0.91,
+        "raw": 1.97,
+        "rawMargin": 1.02,
+        "perMatch": 0.12,
+        "verdict": "clearly positive",
+        "rawVerdict": "clearly positive",
+        "stat": 697,
+        "statRank": 6,
         "rank": 7
        },
        {
@@ -2280,7 +2280,7 @@
         "role": "opener",
         "matches": 22,
         "adj": 1.25,
-        "adjMargin": 1.17,
+        "adjMargin": 1.16,
         "raw": 1.69,
         "rawMargin": 1.28,
         "perMatch": 0.057,
@@ -2299,11 +2299,11 @@
         "adjMargin": 1.32,
         "raw": 0.92,
         "rawMargin": 1.26,
-        "perMatch": 0.083,
+        "perMatch": 0.084,
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 484,
-        "statRank": 29,
+        "statRank": 30,
         "rank": 9
        },
        {
@@ -2311,7 +2311,7 @@
         "team": "Kenya",
         "role": "opener",
         "matches": 14,
-        "adj": 1.17,
+        "adj": 1.16,
         "adjMargin": 0.98,
         "raw": 1.5,
         "rawMargin": 1.07,
@@ -2337,8 +2337,24 @@
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 180,
-        "statRank": 176,
-        "rank": 326
+        "statRank": 178,
+        "rank": 332
+       },
+       {
+        "name": "P Kurup",
+        "team": "Bahrain",
+        "role": "opener",
+        "matches": 18,
+        "adj": -1.06,
+        "adjMargin": 0.69,
+        "raw": -0.66,
+        "rawMargin": 0.65,
+        "perMatch": -0.059,
+        "verdict": "clearly negative",
+        "rawVerdict": "clearly negative",
+        "stat": 446,
+        "statRank": 36,
+        "rank": 331
        },
        {
         "name": "C Tlali",
@@ -2353,24 +2369,8 @@
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 111,
-        "statRank": 251,
-        "rank": 325
-       },
-       {
-        "name": "P Kurup",
-        "team": "Bahrain",
-        "role": "opener",
-        "matches": 17,
-        "adj": -1.01,
-        "adjMargin": 0.69,
-        "raw": -0.66,
-        "rawMargin": 0.65,
-        "perMatch": -0.06,
-        "verdict": "clearly negative",
-        "rawVerdict": "clearly negative",
-        "stat": 399,
-        "statRank": 48,
-        "rank": 324
+        "statRank": 254,
+        "rank": 330
        },
        {
         "name": "TV Badri Narayanan",
@@ -2385,8 +2385,8 @@
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 93,
-        "statRank": 274,
-        "rank": 323
+        "statRank": 279,
+        "rank": 329
        },
        {
         "name": "J Bulele",
@@ -2401,24 +2401,24 @@
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 151,
-        "statRank": 215,
-        "rank": 322
+        "statRank": 217,
+        "rank": 328
        },
        {
         "name": "AA Senn",
         "team": "Cyprus",
         "role": "top order",
         "matches": 10,
-        "adj": -0.98,
+        "adj": -0.97,
         "adjMargin": 0.86,
         "raw": -1.02,
         "rawMargin": 0.75,
-        "perMatch": -0.098,
+        "perMatch": -0.097,
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 241,
         "statRank": 117,
-        "rank": 321
+        "rank": 327
        },
        {
         "name": "GA Priandana",
@@ -2433,8 +2433,40 @@
         "verdict": "clearly negative",
         "rawVerdict": "within margin",
         "stat": 451,
-        "statRank": 34,
-        "rank": 320
+        "statRank": 35,
+        "rank": 326
+       },
+       {
+        "name": "P Suanchuai",
+        "team": "Thailand",
+        "role": "top order",
+        "matches": 12,
+        "adj": -0.82,
+        "adjMargin": 0.42,
+        "raw": -0.86,
+        "rawMargin": 0.46,
+        "perMatch": -0.069,
+        "verdict": "clearly negative",
+        "rawVerdict": "clearly negative",
+        "stat": 87,
+        "statRank": 288,
+        "rank": 325
+       },
+       {
+        "name": "P Thongsa",
+        "team": "Thailand",
+        "role": "finisher",
+        "matches": 11,
+        "adj": -0.82,
+        "adjMargin": 0.56,
+        "raw": -0.97,
+        "rawMargin": 0.54,
+        "perMatch": -0.074,
+        "verdict": "clearly negative",
+        "rawVerdict": "clearly negative",
+        "stat": 96,
+        "statRank": 275,
+        "rank": 324
        },
        {
         "name": "A Turay",
@@ -2442,7 +2474,7 @@
         "role": "opener",
         "matches": 16,
         "adj": -0.8,
-        "adjMargin": 0.35,
+        "adjMargin": 0.36,
         "raw": -0.64,
         "rawMargin": 0.35,
         "perMatch": -0.05,
@@ -2450,46 +2482,14 @@
         "rawVerdict": "clearly negative",
         "stat": 239,
         "statRank": 121,
-        "rank": 319
-       },
-       {
-        "name": "P Suanchuai",
-        "team": "Thailand",
-        "role": "top order",
-        "matches": 10,
-        "adj": -0.79,
-        "adjMargin": 0.4,
-        "raw": -0.84,
-        "rawMargin": 0.42,
-        "perMatch": -0.079,
-        "verdict": "clearly negative",
-        "rawVerdict": "clearly negative",
-        "stat": 68,
-        "statRank": 304,
-        "rank": 318
-       },
-       {
-        "name": "KD Kesuma",
-        "team": "Indonesia",
-        "role": "finisher",
-        "matches": 18,
-        "adj": -0.75,
-        "adjMargin": 0.48,
-        "raw": -0.84,
-        "rawMargin": 0.48,
-        "perMatch": -0.042,
-        "verdict": "clearly negative",
-        "rawVerdict": "clearly negative",
-        "stat": 108,
-        "statRank": 258,
-        "rank": 317
+        "rank": 323
        }
       ],
       "changes": 40,
-      "clear": 73
+      "clear": 74
      },
      "bowl": {
-      "n": 249,
+      "n": 253,
       "min": 8,
       "best": [
        {
@@ -2497,7 +2497,7 @@
         "team": "Malaysia",
         "role": "mostly middle",
         "matches": 18,
-        "adj": 2.0,
+        "adj": 1.99,
         "adjMargin": 0.85,
         "raw": 2.01,
         "rawMargin": 0.85,
@@ -2513,7 +2513,7 @@
         "team": "Rwanda",
         "role": "mostly middle",
         "matches": 18,
-        "adj": 1.7,
+        "adj": 1.69,
         "adjMargin": 0.61,
         "raw": 1.67,
         "rawMargin": 0.61,
@@ -2529,7 +2529,7 @@
         "team": "Kenya",
         "role": "mostly powerplay",
         "matches": 16,
-        "adj": 1.51,
+        "adj": 1.5,
         "adjMargin": 0.78,
         "raw": 1.41,
         "rawMargin": 0.78,
@@ -2541,11 +2541,27 @@
         "rank": 3
        },
        {
+        "name": "N Senamontree",
+        "team": "Thailand",
+        "role": "mostly middle",
+        "matches": 13,
+        "adj": 1.49,
+        "adjMargin": 1.14,
+        "raw": 1.48,
+        "rawMargin": 1.15,
+        "perMatch": 0.114,
+        "verdict": "clearly positive",
+        "rawVerdict": "clearly positive",
+        "stat": 27,
+        "statRank": 12,
+        "rank": 4
+       },
+       {
         "name": "Ali Dawood",
         "team": "Bahrain",
         "role": "mostly powerplay",
         "matches": 18,
-        "adj": 1.39,
+        "adj": 1.38,
         "adjMargin": 1.35,
         "raw": 1.28,
         "rawMargin": 1.35,
@@ -2554,14 +2570,14 @@
         "rawVerdict": "within margin",
         "stat": 34,
         "statRank": 2,
-        "rank": 4
+        "rank": 5
        },
        {
         "name": "M Mooketsi",
         "team": "Botswana",
         "role": "mostly powerplay",
         "matches": 12,
-        "adj": 1.19,
+        "adj": 1.18,
         "adjMargin": 0.79,
         "raw": 1.14,
         "rawMargin": 0.79,
@@ -2570,7 +2586,7 @@
         "rawVerdict": "clearly positive",
         "stat": 17,
         "statRank": 59,
-        "rank": 5
+        "rank": 6
        },
        {
         "name": "I Takahashi",
@@ -2586,22 +2602,6 @@
         "rawVerdict": "clearly positive",
         "stat": 17,
         "statRank": 59,
-        "rank": 6
-       },
-       {
-        "name": "N Senamontree",
-        "team": "Thailand",
-        "role": "mostly middle",
-        "matches": 11,
-        "adj": 1.12,
-        "adjMargin": 1.11,
-        "raw": 1.11,
-        "rawMargin": 1.11,
-        "perMatch": 0.101,
-        "verdict": "clearly positive",
-        "rawVerdict": "within margin",
-        "stat": 20,
-        "statRank": 36,
         "rank": 7
        },
        {
@@ -2617,7 +2617,7 @@
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 20,
-        "statRank": 36,
+        "statRank": 41,
         "rank": 8
        },
        {
@@ -2629,7 +2629,7 @@
         "adjMargin": 0.73,
         "raw": 1.04,
         "rawMargin": 0.73,
-        "perMatch": 0.063,
+        "perMatch": 0.062,
         "verdict": "clearly positive",
         "rawVerdict": "clearly positive",
         "stat": 33,
@@ -2659,7 +2659,7 @@
         "team": "New Zealand",
         "role": "mostly powerplay",
         "matches": 13,
-        "adj": -1.63,
+        "adj": -1.64,
         "adjMargin": 1.26,
         "raw": -1.7,
         "rawMargin": 1.27,
@@ -2668,14 +2668,14 @@
         "rawVerdict": "clearly negative",
         "stat": 13,
         "statRank": 101,
-        "rank": 249
+        "rank": 253
        },
        {
         "name": "Dushmantha Chameera",
         "team": "Sri Lanka",
         "role": "mostly powerplay",
         "matches": 14,
-        "adj": -1.39,
+        "adj": -1.4,
         "adjMargin": 1.7,
         "raw": -1.44,
         "rawMargin": 1.7,
@@ -2683,8 +2683,8 @@
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 23,
-        "statRank": 21,
-        "rank": 248
+        "statRank": 24,
+        "rank": 252
        },
        {
         "name": "Matt Henry",
@@ -2699,15 +2699,15 @@
         "verdict": "within margin",
         "rawVerdict": "clearly negative",
         "stat": 12,
-        "statRank": 120,
-        "rank": 247
+        "statRank": 121,
+        "rank": 251
        },
        {
         "name": "Arshdeep Singh",
         "team": "India",
         "role": "mostly powerplay",
         "matches": 27,
-        "adj": -1.12,
+        "adj": -1.13,
         "adjMargin": 0.88,
         "raw": -1.28,
         "rawMargin": 0.88,
@@ -2716,14 +2716,14 @@
         "rawVerdict": "clearly negative",
         "stat": 36,
         "statRank": 1,
-        "rank": 246
+        "rank": 250
        },
        {
         "name": "DJ Hawoe",
         "team": "Indonesia",
         "role": "mostly powerplay",
         "matches": 20,
-        "adj": -1.06,
+        "adj": -1.07,
         "adjMargin": 1.02,
         "raw": -1.16,
         "rawMargin": 1.01,
@@ -2731,15 +2731,15 @@
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 20,
-        "statRank": 36,
-        "rank": 245
+        "statRank": 41,
+        "rank": 249
        },
        {
         "name": "BJ McCarthy",
         "team": "Ireland",
         "role": "mostly powerplay",
         "matches": 8,
-        "adj": -0.98,
+        "adj": -0.99,
         "adjMargin": 1.69,
         "raw": -1.02,
         "rawMargin": 1.69,
@@ -2747,8 +2747,8 @@
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 12,
-        "statRank": 120,
-        "rank": 244
+        "statRank": 121,
+        "rank": 248
        },
        {
         "name": "R Trumpelmann",
@@ -2763,8 +2763,8 @@
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 11,
-        "statRank": 141,
-        "rank": 243
+        "statRank": 143,
+        "rank": 247
        },
        {
         "name": "Shahid Afridi",
@@ -2779,8 +2779,8 @@
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 21,
-        "statRank": 31,
-        "rank": 242
+        "statRank": 36,
+        "rank": 246
        },
        {
         "name": "Kyle Jamieson",
@@ -2795,8 +2795,8 @@
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 11,
-        "statRank": 141,
-        "rank": 241
+        "statRank": 143,
+        "rank": 245
        },
        {
         "name": "Romario Shepherd",
@@ -2811,11 +2811,11 @@
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 7,
-        "statRank": 198,
-        "rank": 240
+        "statRank": 201,
+        "rank": 244
        }
       ],
-      "changes": 7,
+      "changes": 5,
       "clear": 46
      }
     }
@@ -7342,7 +7342,7 @@
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 804,
-        "statRank": 71,
+        "statRank": 72,
         "rank": 467
        },
        {
@@ -7389,8 +7389,8 @@
         "perMatch": -0.034,
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
-        "stat": 718,
-        "statRank": 89,
+        "stat": 723,
+        "statRank": 86,
         "rank": 464
        },
        {
@@ -7606,7 +7606,7 @@
         "verdict": "clearly positive",
         "rawVerdict": "clearly positive",
         "stat": 42,
-        "statRank": 68,
+        "statRank": 69,
         "rank": 9
        },
        {
@@ -7720,7 +7720,7 @@
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 22,
-        "statRank": 201,
+        "statRank": 202,
         "rank": 381
        },
        {
@@ -7971,8 +7971,8 @@
         "perMatch": -0.058,
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
-        "stat": 309,
-        "statRank": 73,
+        "stat": 314,
+        "statRank": 71,
         "rank": 274
        },
        {
@@ -8020,7 +8020,7 @@
         "verdict": "within margin",
         "rawVerdict": "clearly negative",
         "stat": 87,
-        "statRank": 226,
+        "statRank": 228,
         "rank": 271
        },
        {
@@ -8084,7 +8084,7 @@
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 170,
-        "statRank": 151,
+        "statRank": 152,
         "rank": 267
        },
        {
@@ -8100,7 +8100,7 @@
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 84,
-        "statRank": 230,
+        "statRank": 231,
         "rank": 266
        },
        {
@@ -8116,7 +8116,7 @@
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 80,
-        "statRank": 233,
+        "statRank": 234,
         "rank": 265
        }
       ],
@@ -8204,7 +8204,7 @@
         "verdict": "clearly positive",
         "rawVerdict": "clearly positive",
         "stat": 18,
-        "statRank": 54,
+        "statRank": 55,
         "rank": 5
        },
        {
@@ -8251,8 +8251,8 @@
         "perMatch": 0.074,
         "verdict": "within margin",
         "rawVerdict": "within margin",
-        "stat": 17,
-        "statRank": 61,
+        "stat": 19,
+        "statRank": 47,
         "rank": 8
        },
        {
@@ -8302,7 +8302,7 @@
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 8,
-        "statRank": 165,
+        "statRank": 166,
         "rank": 222
        },
        {
@@ -8334,7 +8334,7 @@
         "verdict": "clearly negative",
         "rawVerdict": "clearly negative",
         "stat": 12,
-        "statRank": 112,
+        "statRank": 113,
         "rank": 220
        },
        {
@@ -8350,7 +8350,7 @@
         "verdict": "within margin",
         "rawVerdict": "within margin",
         "stat": 18,
-        "statRank": 54,
+        "statRank": 55,
         "rank": 219
        },
        {
@@ -8462,7 +8462,7 @@
   "team": "India",
   "role": "mostly middle",
   "matches": 21,
-  "adj": 1.01,
+  "adj": 1.0,
   "adjMargin": 0.79,
   "raw": 0.89,
   "rawMargin": 0.77,

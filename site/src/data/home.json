@@ -1,5 +1,5 @@
 {
- "dataThrough": "2026-11-25",
+ "dataThrough": "2026-12-07",
  "hero": {
   "key": "bgt",
   "title": "Border-Gavaskar Trophy",
@@ -24,7 +24,7 @@
    "Australia"
   ],
   "star": "Ravindra Jadeja v Steve Smith",
-  "cards": 11,
+  "cards": 14,
   "graphic": {
    "id": "bgt-test-mu-ravindra-jadeja-steve-smith",
    "template": "star",
@@ -73,8 +73,8 @@
     "to_verify": true
    },
    {
-    "text": "Ravindra Jadeja has dismissed Pat Cummins 9 times in Tests (data since 2001), in 197 balls.",
-    "sample": "197 balls",
+    "text": "Jasprit Bumrah has dismissed Pat Cummins 8 times in Tests (data since 2001), in 165 balls.",
+    "sample": "165 balls",
     "coverage": "unchecked",
     "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
     "to_verify": true
@@ -131,8 +131,8 @@
     "Sydney Sixers",
     "Sydney Thunder"
    ],
-   "star": "Chris Jordan v Glenn Maxwell",
-   "cards": 14
+   "star": "Chris Jordan v Marcus Stoinis",
+   "cards": 15
   },
   {
    "key": "slind",
@@ -186,8 +186,8 @@
     "Royal Challengers Bengaluru",
     "UP Warriorz"
    ],
-   "star": "Deepti Sharma v Beth Mooney",
-   "cards": 11
+   "star": "Marizanne Kapp v Hayley Matthews",
+   "cards": 12
   }
  ],
  "next": [

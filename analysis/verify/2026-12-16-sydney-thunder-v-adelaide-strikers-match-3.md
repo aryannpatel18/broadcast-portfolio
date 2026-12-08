@@ -1,6 +1,6 @@
 # Verify: Sydney Thunder v Adelaide Strikers, Match 3 (2026-12-16)
 
-Data through 2026-11-25. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2026-12-16-sydney-thunder-v-adelaide-strikers-match-3` in data/published_packs.csv; the pack then shows "verified".
+Data through 2026-12-07. Tick each line on ESPNcricinfo. When all are done, set `verified` to `yes` for `2026-12-16-sydney-thunder-v-adelaide-strikers-match-3` in data/published_packs.csv; the pack then shows "verified".
 
 ## Milestones (official total + later matches in the data)
 

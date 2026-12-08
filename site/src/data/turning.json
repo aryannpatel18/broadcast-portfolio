@@ -1,11 +1,11 @@
 {
  "since": "2023",
- "count": 3899,
+ "count": 3912,
  "method": "A turning point is a moment with time left (a wicket, a 15+ run over, a tight over of 4 or fewer, or 2+ boundaries in an over), in either innings, that came while the match was open (batting side 25-75%). It is ranked by its own swing: the batting side's win chance just before the moment v just after it (the wicket ball, or the whole over), 10 points or more. It must last: 12 legal balls later the chance may have given back no more than half of that swing. The last over of the first innings and the last 2 overs of the chase are left out: what happens there is the finish, shown separately.",
- "majorCount": 1247,
- "turningCount": 3236,
- "decidedCount": 663,
- "finishCount": 766,
+ "majorCount": 1257,
+ "turningCount": 3246,
+ "decidedCount": 666,
+ "finishCount": 771,
  "lead": [
   1529231
  ],

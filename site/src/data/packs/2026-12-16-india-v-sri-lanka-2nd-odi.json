@@ -21,7 +21,7 @@
   "slug": "2026-12-16-india-v-sri-lanka-2nd-odi",
   "venue_full": "M Chinnaswamy Stadium"
  },
- "dataThrough": "2026-11-25",
+ "dataThrough": "2026-12-07",
  "scope": "in ODIs",
  "squads": {
   "India": {
@@ -39,9 +39,8 @@
    "covered": 1,
    "pending": 0,
    "last": "2026-11-10",
-   "total": 2,
+   "total": 1,
    "by": {
-    "test_m": 1,
     "odi_m": 1
    }
   },

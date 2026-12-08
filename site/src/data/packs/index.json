@@ -2721,8 +2721,8 @@
   "venue": "Zayed Stadium, Abu Dhabi",
   "venueFull": "Sheikh Zayed Stadium",
   "city": "Abu Dhabi",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557464
  },
  {
   "slug": "2026-12-07-south-africa-v-bangladesh-3rd-odi",
@@ -2741,8 +2741,8 @@
   "venue": "Newlands, Cape Town",
   "venueFull": "Newlands",
   "city": "Cape Town",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1525666
  },
  {
   "slug": "2026-12-06-mi-emirates-v-sharjah-warriorz-match-20",
@@ -2759,8 +2759,8 @@
   "venue": "Zayed Stadium, Abu Dhabi",
   "venueFull": "Sheikh Zayed Stadium",
   "city": "Abu Dhabi",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557462
  },
  {
   "slug": "2026-12-06-desert-vipers-v-dubai-capitals-match-21",
@@ -2777,8 +2777,8 @@
   "venue": "Dubai International Stadium",
   "venueFull": "Dubai International Cricket Stadium",
   "city": "Dubai",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557463
  },
  {
   "slug": "2026-12-05-abu-dhabi-knight-riders-v-gulf-giants-match-19",
@@ -2795,8 +2795,8 @@
   "venue": "Zayed Stadium, Abu Dhabi",
   "venueFull": "Sheikh Zayed Stadium",
   "city": "Abu Dhabi",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557461
  },
  {
   "slug": "2026-12-04-desert-vipers-v-sharjah-warriorz-match-18",
@@ -2813,8 +2813,8 @@
   "venue": "Sharjah Stadium",
   "venueFull": "Sharjah Cricket Stadium",
   "city": "Sharjah",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557460
  },
  {
   "slug": "2026-12-04-south-africa-v-bangladesh-2nd-odi",
@@ -2833,8 +2833,8 @@
   "venue": "St George's Park, Gqeberha",
   "venueFull": "St George's Park",
   "city": "Gqeberha",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1525665
  },
  {
   "slug": "2026-12-03-gulf-giants-v-abu-dhabi-knight-riders-match-17",
@@ -2851,8 +2851,8 @@
   "venue": "Dubai International Stadium",
   "venueFull": "Dubai International Cricket Stadium",
   "city": "Dubai",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557459
  },
  {
   "slug": "2026-12-02-abu-dhabi-knight-riders-v-desert-vipers-match-15",
@@ -2869,8 +2869,8 @@
   "venue": "Zayed Stadium, Abu Dhabi",
   "venueFull": "Sheikh Zayed Stadium",
   "city": "Abu Dhabi",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557457
  },
  {
   "slug": "2026-12-02-dubai-capitals-v-mi-emirates-match-16",
@@ -2887,8 +2887,8 @@
   "venue": "Dubai International Stadium",
   "venueFull": "Dubai International Cricket Stadium",
   "city": "Dubai",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557458
  },
  {
   "slug": "2026-12-02-australia-v-england-5th-t20i",
@@ -2905,8 +2905,8 @@
   "venue": "Manuka Oval, Canberra",
   "venueFull": "Manuka Oval",
   "city": "Canberra",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1528710
  },
  {
   "slug": "2026-12-01-gulf-giants-v-sharjah-warriorz-match-14",
@@ -2923,8 +2923,8 @@
   "venue": "Sharjah Stadium",
   "venueFull": "Sharjah Cricket Stadium",
   "city": "Sharjah",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557456
  },
  {
   "slug": "2026-12-01-south-africa-v-bangladesh-1st-odi",
@@ -2943,8 +2943,8 @@
   "venue": "Buffalo Park, East London",
   "venueFull": "Buffalo Park",
   "city": "East London",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1525664
  },
  {
   "slug": "2026-11-30-mi-emirates-v-abu-dhabi-knight-riders-match-13",
@@ -3033,8 +3033,8 @@
   "venue": "Zayed Stadium, Abu Dhabi",
   "venueFull": "Sheikh Zayed Stadium",
   "city": "Abu Dhabi",
-  "state": "awaiting",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557451
  },
  {
   "slug": "2026-11-28-gulf-giants-v-dubai-capitals-match-10",
@@ -3107,8 +3107,8 @@
   "venue": "Hagley Oval, Christchurch",
   "venueFull": "Hagley Oval",
   "city": "Christchurch",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1539443
  },
  {
   "slug": "2026-11-26-abu-dhabi-knight-riders-v-mi-emirates-match-7",
