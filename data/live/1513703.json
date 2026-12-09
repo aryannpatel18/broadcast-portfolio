@@ -1,0 +1,2642 @@
+{
+ "meta": {
+  "match": 1513703,
+  "teams": [
+   "Delhi Capitals",
+   "Royal Challengers Bengaluru"
+  ],
+  "venue": "Kotambi Stadium, Vadodara",
+  "date": "2026-02-05",
+  "event": "Women's Premier League",
+  "match_no": null,
+  "comp": "wpl",
+  "result": "Royal Challengers Bengaluru won by 6 wickets",
+  "data_through": "2026-12-07",
+  "history_matches_used": 87,
+  "history_through": "2026-02-03",
+  "par_method": "Headline par: average score at the end of each over in WPL since 2019 (87 matches). Second line: the same at this ground (16 matches).",
+  "chase_method": "Past WPL chases since 2019 (87 with no D/L or reduced overs) at the same over, needing within +-8 runs (+-16 if fewer than 25 match) with wickets lost within +-1. A count of what happened before, not a prediction.",
+  "comp_label": "WPL",
+  "tag": "WPL 2026 final",
+  "colours": {
+   "Delhi Capitals": "#17449B",
+   "Royal Challengers Bengaluru": "#D1171B"
+  },
+  "win_note": "Win chance from past matches in the same state (score, wickets, balls left), built only from matches before this one; the same look-up as Turning Points.",
+  "turning": {
+   "id": 1513703,
+   "comp": "WPL",
+   "compKey": "wpl",
+   "date": "2026-02-05",
+   "teams": [
+    "Delhi Capitals",
+    "Royal Challengers Bengaluru"
+   ],
+   "series": "Women's Premier League",
+   "matchNo": null,
+   "venue": "Kotambi Stadium, Vadodara",
+   "result": "Royal Challengers Bengaluru won by 6 wickets",
+   "indicative": true,
+   "finish": {
+    "ball": "19.4",
+    "what": "Radha Yadav four off N Sree Charani",
+    "battingTeam": "Royal Challengers Bengaluru",
+    "situation": "Royal Challengers Bengaluru 200/4, needing 4 off 3 balls",
+    "before": 71,
+    "after": 100,
+    "swing": 28.8
+   },
+   "decided": null,
+   "major": true,
+   "audience": true,
+   "kind": "big over",
+   "title": "15 off N Sree Charani's over",
+   "what": "over 14: 15 runs off N Sree Charani (3 fours, 0 sixes; Smriti Mandhana top scorer)",
+   "innings": 2,
+   "over": 14,
+   "ball": "13.1",
+   "ballEnd": "13.6",
+   "batter": "Smriti Mandhana",
+   "bowler": "N Sree Charani",
+   "battingTeam": "Royal Challengers Bengaluru",
+   "bowlingTeam": "Delhi Capitals",
+   "situation": "Royal Challengers Bengaluru 135/1, needing 69 off 42 balls",
+   "before": 56,
+   "after": 80,
+   "later": 87,
+   "swing": 24.3,
+   "nextBalls": 12,
+   "phase": "middle",
+   "laterLabel": "12 legal balls later"
+  }
+ },
+ "overs": [
+  {
+   "innings": 1,
+   "over": 1,
+   "team": "Delhi Capitals",
+   "score": "5/0",
+   "runs": 5,
+   "wkts": 0,
+   "run_rate": 5.0,
+   "par": {
+    "full_members": {
+     "avg": 5.4,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 5.8,
+     "n": 16
+    }
+   },
+   "note": {
+    "text": "Delhi Capitals 5/0 after 1: 0 below par (5.4).",
+    "sample": "par: 87 WPL innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   },
+   "balls": [
+    "0",
+    "0",
+    "1",
+    "0",
+    "0",
+    "4"
+   ],
+   "n_del": 6,
+   "bowler": "Lauren Bell",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Delhi Capitals 5/0 after 1: 0 below par (5.4).",
+     "sample": "par: 87 WPL innings since 2019"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 51
+   }
+  },
+  {
+   "innings": 1,
+   "over": 2,
+   "team": "Delhi Capitals",
+   "score": "8/0",
+   "runs": 8,
+   "wkts": 0,
+   "run_rate": 4.0,
+   "par": {
+    "full_members": {
+     "avg": 13.4,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 15.1,
+     "n": 16
+    }
+   },
+   "note": {
+    "text": "Delhi Capitals 8/0 after 2: 5 below par (13.4).",
+    "sample": "par: 87 WPL innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   },
+   "balls": [
+    "1",
+    "1",
+    "0",
+    "0",
+    "0",
+    "1"
+   ],
+   "n_del": 12,
+   "bowler": "Sayali Satghare",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: Lauren Bell v Shafali Verma. 2 outs in 68 balls, 72 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 51
+   }
+  },
+  {
+   "innings": 1,
+   "over": 3,
+   "team": "Delhi Capitals",
+   "score": "9/0",
+   "runs": 9,
+   "wkts": 0,
+   "run_rate": 3.0,
+   "par": {
+    "full_members": {
+     "avg": 19.7,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 19.7,
+     "n": 16
+    }
+   },
+   "note": {
+    "text": "Lauren Bell: 75% dot balls in this spell (12 balls), against 58% in the season.",
+    "sample": "192 season balls",
+    "priority": 4,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false
+   },
+   "balls": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1"
+   ],
+   "n_del": 18,
+   "bowler": "Lauren Bell",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Lauren Bell: 75% dot balls in this spell (12 balls), against 58% in the season.",
+     "sample": "192 season balls"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 47
+   }
+  },
+  {
+   "innings": 1,
+   "over": 4,
+   "team": "Delhi Capitals",
+   "score": "29/0",
+   "runs": 29,
+   "wkts": 0,
+   "run_rate": 7.25,
+   "par": {
+    "full_members": {
+     "avg": 28.2,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 28.7,
+     "n": 16
+    }
+   },
+   "note": {
+    "text": "Delhi Capitals 29/0 after 4: 1 above par (28.2).",
+    "sample": "par: 87 WPL innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   },
+   "balls": [
+    "6",
+    "6",
+    "5wd",
+    "wd",
+    "0",
+    "1",
+    "0",
+    "1"
+   ],
+   "n_del": 26,
+   "bowler": "Sayali Satghare",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: Lauren Bell v Shafali Verma. 2 outs in 68 balls, 72 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "partnership",
+     "text": "Shafali Verma and Lizelle Lee: 29 off 24 balls for the 1st wicket.",
+     "sample": "this match"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 57
+   }
+  },
+  {
+   "innings": 1,
+   "over": 5,
+   "team": "Delhi Capitals",
+   "score": "36/0",
+   "runs": 36,
+   "wkts": 0,
+   "run_rate": 7.2,
+   "par": {
+    "full_members": {
+     "avg": 35.9,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 36.1,
+     "n": 16
+    }
+   },
+   "note": {
+    "text": "Delhi Capitals 36/0 after 5: 0 above par (35.9).",
+    "sample": "par: 87 WPL innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   },
+   "balls": [
+    "1",
+    "0",
+    "4",
+    "1",
+    "1",
+    "0"
+   ],
+   "n_del": 32,
+   "bowler": "Lauren Bell",
+   "cards": [
+    {
+     "type": "partnership",
+     "text": "Shafali Verma and Lizelle Lee: 36 off 30 balls for the 1st wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 144 at 7.2 an over (current rate), 159 at 8.2, 174 at 9.2.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 59
+   }
+  },
+  {
+   "innings": 1,
+   "over": 6,
+   "team": "Delhi Capitals",
+   "score": "53/1",
+   "runs": 53,
+   "wkts": 1,
+   "run_rate": 8.83,
+   "par": {
+    "full_members": {
+     "avg": 43.5,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 43.4,
+     "n": 16
+    }
+   },
+   "note": {
+    "text": "Powerplay: 53/1, against an average of 46.7 in the 42 powerplays of this season.",
+    "sample": "42 innings",
+    "priority": 5,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false
+   },
+   "balls": [
+    "2",
+    "4",
+    "wd",
+    "4",
+    "2",
+    "W",
+    "4"
+   ],
+   "n_del": 39,
+   "bowler": "Arundhati Reddy",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Powerplay: 53/1, against an average of 46.7 in the 42 powerplays of this season.",
+     "sample": "42 innings"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 177 at 8.8 an over (current rate), 191 at 9.8, 205 at 10.8.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 68
+   }
+  },
+  {
+   "innings": 1,
+   "over": 7,
+   "team": "Delhi Capitals",
+   "score": "72/1",
+   "runs": 72,
+   "wkts": 1,
+   "run_rate": 10.29,
+   "par": {
+    "full_members": {
+     "avg": 49.8,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 49.9,
+     "n": 16
+    }
+   },
+   "note": {
+    "text": "Lizelle Lee hits Shreyanka Patil for six: the first six Shreyanka Patil has conceded in 86 balls this season.",
+    "sample": "86 balls in the season",
+    "priority": 8,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false
+   },
+   "balls": [
+    "0",
+    "4",
+    "4",
+    "6",
+    "1",
+    "4"
+   ],
+   "n_del": 45,
+   "bowler": "Shreyanka Patil",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Lizelle Lee hits Shreyanka Patil for six: the first six Shreyanka Patil has conceded in 86 balls this season.",
+     "sample": "86 balls in the season"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Nadine de Klerk v Laura Wolvaardt. 0 outs in 21 balls, 32 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 206 at 10.3 an over (current rate), 219 at 11.3, 232 at 12.3.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 74
+   }
+  },
+  {
+   "innings": 1,
+   "over": 8,
+   "team": "Delhi Capitals",
+   "score": "74/2",
+   "runs": 74,
+   "wkts": 2,
+   "run_rate": 9.25,
+   "par": {
+    "full_members": {
+     "avg": 57.0,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 57.2,
+     "n": 16
+    }
+   },
+   "note": {
+    "text": "Delhi Capitals 74/2 after 8: 17 above par (57.0).",
+    "sample": "par: 87 WPL innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   },
+   "balls": [
+    "0",
+    "0",
+    "W",
+    "1",
+    "1",
+    "0"
+   ],
+   "n_del": 51,
+   "bowler": "Nadine de Klerk",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: Radha Yadav v Laura Wolvaardt. 1 out in 18 balls, 14 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 185 at 9.2 an over (current rate), 197 at 10.2, 209 at 11.2.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 70
+   }
+  },
+  {
+   "innings": 1,
+   "over": 9,
+   "team": "Delhi Capitals",
+   "score": "83/2",
+   "runs": 83,
+   "wkts": 2,
+   "run_rate": 9.22,
+   "par": {
+    "full_members": {
+     "avg": 64.3,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 63.6,
+     "n": 16
+    }
+   },
+   "note": {
+    "text": "Delhi Capitals 83/2 after 9: 19 above par (64.3).",
+    "sample": "par: 87 WPL innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   },
+   "balls": [
+    "1",
+    "2",
+    "0",
+    "4",
+    "1",
+    "1"
+   ],
+   "n_del": 57,
+   "bowler": "Radha Yadav",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: Nadine de Klerk v Laura Wolvaardt. 0 outs in 21 balls, 32 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Nadine de Klerk v Jemimah Rodrigues. 1 out in 22 balls, 18 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 184 at 9.2 an over (current rate), 195 at 10.2, 206 at 11.2.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 69
+   }
+  },
+  {
+   "innings": 1,
+   "over": 10,
+   "team": "Delhi Capitals",
+   "score": "94/2",
+   "runs": 94,
+   "wkts": 2,
+   "run_rate": 9.4,
+   "par": {
+    "full_members": {
+     "avg": 72.3,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 71.4,
+     "n": 16
+    }
+   },
+   "note": {
+    "text": "Nadine de Klerk: 50% dot balls in this spell (12 balls), against 34% in the season.",
+    "sample": "169 season balls",
+    "priority": 4,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false
+   },
+   "balls": [
+    "1",
+    "4",
+    "0",
+    "2",
+    "0",
+    "4"
+   ],
+   "n_del": 63,
+   "bowler": "Nadine de Klerk",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Nadine de Klerk: 50% dot balls in this spell (12 balls), against 34% in the season.",
+     "sample": "169 season balls"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Arundhati Reddy v Laura Wolvaardt. 1 out in 16 balls, 24 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 188 at 9.4 an over (current rate), 198 at 10.4, 208 at 11.4.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 77
+   }
+  },
+  {
+   "innings": 1,
+   "over": 11,
+   "team": "Delhi Capitals",
+   "score": "100/2",
+   "runs": 100,
+   "wkts": 2,
+   "run_rate": 9.09,
+   "par": {
+    "full_members": {
+     "avg": 80.1,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 79.6,
+     "n": 16
+    }
+   },
+   "note": {
+    "text": "Delhi Capitals 100/2 after 11: 20 above par (80.1).",
+    "sample": "par: 87 WPL innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   },
+   "balls": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "n_del": 69,
+   "bowler": "Arundhati Reddy",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: Shreyanka Patil v Jemimah Rodrigues. 1 out in 19 balls, 14 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "partnership",
+     "text": "Jemimah Rodrigues and Laura Wolvaardt: 28 off 21 balls for the 3rd wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 182 at 9.1 an over (current rate), 191 at 10.1, 200 at 11.1.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 82
+   }
+  },
+  {
+   "innings": 1,
+   "over": 12,
+   "team": "Delhi Capitals",
+   "score": "113/2",
+   "runs": 113,
+   "wkts": 2,
+   "run_rate": 9.42,
+   "par": {
+    "full_members": {
+     "avg": 89.1,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 88.2,
+     "n": 16
+    }
+   },
+   "note": {
+    "text": "Delhi Capitals have hit 17 boundaries after 12 overs, against a season average of 13.5 at this point.",
+    "sample": "42 season innings that reached over 12",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false
+   },
+   "balls": [
+    "4",
+    "0",
+    "4",
+    "0",
+    "4",
+    "1"
+   ],
+   "n_del": 75,
+   "bowler": "Shreyanka Patil",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Delhi Capitals have hit 17 boundaries after 12 overs, against a season average of 13.5 at this point.",
+     "sample": "42 season innings that reached over 12"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Arundhati Reddy v Laura Wolvaardt. 1 out in 16 balls, 24 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "partnership",
+     "text": "Jemimah Rodrigues and Laura Wolvaardt: 41 off 27 balls for the 3rd wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 188 at 9.4 an over (current rate), 196 at 10.4, 204 at 11.4.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 83
+   }
+  },
+  {
+   "innings": 1,
+   "over": 13,
+   "team": "Delhi Capitals",
+   "score": "120/2",
+   "runs": 120,
+   "wkts": 2,
+   "run_rate": 9.23,
+   "par": {
+    "full_members": {
+     "avg": 97.1,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 96.9,
+     "n": 16
+    }
+   },
+   "note": {
+    "text": "Delhi Capitals 120/2 after 13: 23 above par (97.1).",
+    "sample": "par: 87 WPL innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   },
+   "balls": [
+    "2",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "n_del": 81,
+   "bowler": "Arundhati Reddy",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: Radha Yadav v Laura Wolvaardt. 1 out in 18 balls, 14 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "partnership",
+     "text": "Jemimah Rodrigues and Laura Wolvaardt: 48 off 33 balls for the 3rd wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 185 at 9.2 an over (current rate), 192 at 10.2, 199 at 11.2.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 83
+   }
+  },
+  {
+   "innings": 1,
+   "over": 14,
+   "team": "Delhi Capitals",
+   "score": "129/2",
+   "runs": 129,
+   "wkts": 2,
+   "run_rate": 9.21,
+   "par": {
+    "full_members": {
+     "avg": 105.1,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 104.4,
+     "n": 16
+    }
+   },
+   "note": {
+    "text": "50 partnership for the 3rd wicket off 34 balls. Best 3rd-wicket stand in the season before today: 103.",
+    "sample": "21 season games",
+    "priority": 7,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false
+   },
+   "balls": [
+    "4",
+    "1",
+    "1",
+    "0",
+    "2",
+    "1"
+   ],
+   "n_del": 87,
+   "bowler": "Radha Yadav",
+   "cards": [
+    {
+     "type": "partnership",
+     "text": "50 partnership for the 3rd wicket off 34 balls. Best 3rd-wicket stand in the season before today: 103.",
+     "sample": "21 season games"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Nadine de Klerk v Jemimah Rodrigues. 1 out in 22 balls, 18 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Nadine de Klerk v Laura Wolvaardt. 0 outs in 21 balls, 32 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "milestone",
+     "text": "Jemimah Rodrigues is 3 short of 50 (47 off 29).",
+     "sample": "this match"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 81
+   }
+  },
+  {
+   "innings": 1,
+   "over": 15,
+   "team": "Delhi Capitals",
+   "score": "140/2",
+   "runs": 140,
+   "wkts": 2,
+   "run_rate": 9.33,
+   "par": {
+    "full_members": {
+     "avg": 113.4,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 111.9,
+     "n": 16
+    }
+   },
+   "note": {
+    "text": "Laura Wolvaardt hits Nadine de Klerk for six: the first six Nadine de Klerk has conceded in 57 balls this season.",
+    "sample": "57 balls in the season",
+    "priority": 8,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false
+   },
+   "balls": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "6"
+   ],
+   "n_del": 93,
+   "bowler": "Nadine de Klerk",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Laura Wolvaardt hits Nadine de Klerk for six: the first six Nadine de Klerk has conceded in 57 balls this season.",
+     "sample": "57 balls in the season"
+    },
+    {
+     "type": "stats",
+     "text": "Jemimah Rodrigues reaches 50 off 32 balls (season best: 22).",
+     "sample": "35 fifties in the season"
+    },
+    {
+     "type": "partnership",
+     "text": "Jemimah Rodrigues and Laura Wolvaardt: 68 off 45 balls for the 3rd wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 187 at 9.3 an over (current rate), 192 at 10.3, 197 at 11.3.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 86
+   }
+  },
+  {
+   "innings": 1,
+   "over": 16,
+   "team": "Delhi Capitals",
+   "score": "148/3",
+   "runs": 148,
+   "wkts": 3,
+   "run_rate": 9.25,
+   "par": {
+    "full_members": {
+     "avg": 122.9,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 121.8,
+     "n": 16
+    }
+   },
+   "note": {
+    "text": "Delhi Capitals 148/3 after 16: 25 above par (122.9).",
+    "sample": "par: 87 WPL innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   },
+   "balls": [
+    "4",
+    "1",
+    "1",
+    "0",
+    "2",
+    "W"
+   ],
+   "n_del": 99,
+   "bowler": "Sayali Satghare",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: Lauren Bell v Laura Wolvaardt. 1 out in 19 balls, 24 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 185 at 9.2 an over (current rate), 189 at 10.2, 193 at 11.2.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 78
+   }
+  },
+  {
+   "innings": 1,
+   "over": 17,
+   "team": "Delhi Capitals",
+   "score": "154/3",
+   "runs": 154,
+   "wkts": 3,
+   "run_rate": 9.06,
+   "par": {
+    "full_members": {
+     "avg": 131.8,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 129.6,
+     "n": 16
+    }
+   },
+   "note": {
+    "text": "Delhi Capitals 154/3 after 17: 22 above par (131.8).",
+    "sample": "par: 87 WPL innings since 2019",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   },
+   "balls": [
+    "1",
+    "wd",
+    "1",
+    "1",
+    "1",
+    "1",
+    "0"
+   ],
+   "n_del": 106,
+   "bowler": "Lauren Bell",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: Arundhati Reddy v Laura Wolvaardt. 1 out in 16 balls, 24 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 181 at 9.1 an over (current rate), 184 at 10.1, 187 at 11.1.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 81
+   }
+  },
+  {
+   "innings": 1,
+   "over": 18,
+   "team": "Delhi Capitals",
+   "score": "164/3",
+   "runs": 164,
+   "wkts": 3,
+   "run_rate": 9.11,
+   "par": {
+    "full_members": {
+     "avg": 140.7,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 137.6,
+     "n": 16
+    }
+   },
+   "note": {
+    "text": "Laura Wolvaardt hits Arundhati Reddy for six: the first six Arundhati Reddy has conceded in 67 balls this season.",
+    "sample": "67 balls in the season",
+    "priority": 8,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false
+   },
+   "balls": [
+    "1",
+    "1",
+    "1",
+    "0",
+    "1",
+    "6"
+   ],
+   "n_del": 112,
+   "bowler": "Arundhati Reddy",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Laura Wolvaardt hits Arundhati Reddy for six: the first six Arundhati Reddy has conceded in 67 balls this season.",
+     "sample": "67 balls in the season"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Nadine de Klerk v Laura Wolvaardt. 0 outs in 21 balls, 32 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "projected",
+     "text": "Projected score: 182 at 9.1 an over (current rate), 184 at 10.1, 186 at 11.1.",
+     "sample": "this match; simple arithmetic, not a model"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 80
+   }
+  },
+  {
+   "innings": 1,
+   "over": 19,
+   "team": "Delhi Capitals",
+   "score": "188/3",
+   "runs": 188,
+   "wkts": 3,
+   "run_rate": 9.89,
+   "par": {
+    "full_members": {
+     "avg": 150.9,
+     "n": 86,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 146.8,
+     "n": 16
+    }
+   },
+   "note": {
+    "text": "Delhi Capitals have hit 26 boundaries after 19 overs, against a season average of 21.7 at this point.",
+    "sample": "37 season innings that reached over 19",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false
+   },
+   "balls": [
+    "4",
+    "wd",
+    "4",
+    "4",
+    "4",
+    "6",
+    "1"
+   ],
+   "n_del": 119,
+   "bowler": "Nadine de Klerk",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Delhi Capitals have hit 26 boundaries after 19 overs, against a season average of 21.7 at this point.",
+     "sample": "37 season innings that reached over 19"
+    },
+    {
+     "type": "partnership",
+     "text": "Chinelle Henry and Laura Wolvaardt: 40 off 18 balls for the 4th wicket.",
+     "sample": "this match"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 94
+   }
+  },
+  {
+   "innings": 1,
+   "over": 20,
+   "team": "Delhi Capitals",
+   "score": "203/4",
+   "runs": 203,
+   "wkts": 4,
+   "run_rate": 10.15,
+   "par": {
+    "full_members": {
+     "avg": 162.0,
+     "n": 83,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 156.4,
+     "n": 16
+    }
+   },
+   "note": {
+    "text": "50 partnership for the 4th wicket off 22 balls. Best 4th-wicket stand in the season before today: 85.",
+    "sample": "21 season games",
+    "priority": 7,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false
+   },
+   "balls": [
+    "wd",
+    "1",
+    "1",
+    "6",
+    "1",
+    "4",
+    "W"
+   ],
+   "n_del": 126,
+   "bowler": "Sayali Satghare",
+   "cards": [
+    {
+     "type": "partnership",
+     "text": "50 partnership for the 4th wicket off 22 balls. Best 4th-wicket stand in the season before today: 85.",
+     "sample": "21 season games"
+    },
+    {
+     "type": "stats",
+     "text": "Delhi Capitals have hit 28 boundaries after 20 overs, against a season average of 23.4 at this point.",
+     "sample": "31 season innings that reached over 20"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 91
+   }
+  },
+  {
+   "innings": 2,
+   "over": 1,
+   "team": "Royal Challengers Bengaluru",
+   "score": "9/0",
+   "runs": 9,
+   "wkts": 0,
+   "run_rate": 9.0,
+   "par": {
+    "full_members": {
+     "avg": 6.4,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 7.5,
+     "n": 16
+    }
+   },
+   "target": 204,
+   "required": 195,
+   "balls_left": 114,
+   "req_rate": 10.26,
+   "chase": {
+    "n": 17,
+    "won": 3,
+    "pct": 18,
+    "line": "Teams in this spot have won 3 of 17 chases (18%).",
+    "method": "Past WPL chases since 2019 (no D/L) after 1 overs, needing 179-211, 0-1 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Teams in this spot have won 3 of 17 chases (18%).",
+    "sample": "Past WPL chases since 2019 (no D/L) after 1 overs, needing 179-211, 0-1 down. A count of past results, not a prediction.",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   },
+   "balls": [
+    "0",
+    "4",
+    "0",
+    "4",
+    "0",
+    "1"
+   ],
+   "n_del": 132,
+   "bowler": "Marizanne Kapp",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: Chinelle Henry v Smriti Mandhana. 1 out in 43 balls, 59 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 3 of 17 chases (18%).",
+     "sample": "Past WPL chases since 2019 (no D/L) after 1 overs, needing 179-211, 0-1 down. A count of past results, not a prediction."
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 89
+   }
+  },
+  {
+   "innings": 2,
+   "over": 2,
+   "team": "Royal Challengers Bengaluru",
+   "score": "17/1",
+   "runs": 17,
+   "wkts": 1,
+   "run_rate": 8.5,
+   "par": {
+    "full_members": {
+     "avg": 14.5,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 14.7,
+     "n": 16
+    }
+   },
+   "target": 204,
+   "required": 187,
+   "balls_left": 108,
+   "req_rate": 10.39,
+   "chase": {
+    "n": 23,
+    "won": 4,
+    "pct": 17,
+    "line": "Teams in this spot have won 4 of 23 chases (17%).",
+    "method": "Past WPL chases since 2019 (no D/L) after 2 overs, needing 171-203, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Teams in this spot have won 4 of 23 chases (17%).",
+    "sample": "Past WPL chases since 2019 (no D/L) after 2 overs, needing 171-203, 0-2 down. A count of past results, not a prediction.",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   },
+   "balls": [
+    "W",
+    "0",
+    "1",
+    "wd",
+    "2b",
+    "4",
+    "0"
+   ],
+   "n_del": 139,
+   "bowler": "Chinelle Henry",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: Marizanne Kapp v Georgia Voll. 3 outs in 17 balls, 13 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Marizanne Kapp v Smriti Mandhana. 1 out in 86 balls, 92 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 4 of 23 chases (17%).",
+     "sample": "Past WPL chases since 2019 (no D/L) after 2 overs, needing 171-203, 0-2 down. A count of past results, not a prediction."
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 89
+   }
+  },
+  {
+   "innings": 2,
+   "over": 3,
+   "team": "Royal Challengers Bengaluru",
+   "score": "25/1",
+   "runs": 25,
+   "wkts": 1,
+   "run_rate": 8.33,
+   "par": {
+    "full_members": {
+     "avg": 22.3,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 22.2,
+     "n": 16
+    }
+   },
+   "target": 204,
+   "required": 179,
+   "balls_left": 102,
+   "req_rate": 10.53,
+   "chase": {
+    "n": 22,
+    "won": 4,
+    "pct": 18,
+    "line": "Teams in this spot have won 4 of 22 chases (18%).",
+    "method": "Past WPL chases since 2019 (no D/L) after 3 overs, needing 163-195, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Teams in this spot have won 4 of 22 chases (18%).",
+    "sample": "Past WPL chases since 2019 (no D/L) after 3 overs, needing 163-195, 0-2 down. A count of past results, not a prediction.",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   },
+   "balls": [
+    "0",
+    "0",
+    "4",
+    "0",
+    "4",
+    "0"
+   ],
+   "n_del": 145,
+   "bowler": "Marizanne Kapp",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: Chinelle Henry v Smriti Mandhana. 1 out in 43 balls, 59 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 4 of 22 chases (18%).",
+     "sample": "Past WPL chases since 2019 (no D/L) after 3 overs, needing 163-195, 0-2 down. A count of past results, not a prediction."
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 87
+   }
+  },
+  {
+   "innings": 2,
+   "over": 4,
+   "team": "Royal Challengers Bengaluru",
+   "score": "34/1",
+   "runs": 34,
+   "wkts": 1,
+   "run_rate": 8.5,
+   "par": {
+    "full_members": {
+     "avg": 30.3,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 30.8,
+     "n": 16
+    }
+   },
+   "target": 204,
+   "required": 170,
+   "balls_left": 96,
+   "req_rate": 10.62,
+   "chase": {
+    "n": 19,
+    "won": 4,
+    "pct": 21,
+    "line": "Teams in this spot have won 4 of 19 chases (21%).",
+    "method": "Past WPL chases since 2019 (no D/L) after 4 overs, needing 154-186, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Teams in this spot have won 4 of 19 chases (21%).",
+    "sample": "Past WPL chases since 2019 (no D/L) after 4 overs, needing 154-186, 0-2 down. A count of past results, not a prediction.",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   },
+   "balls": [
+    "1",
+    "0",
+    "4",
+    "0",
+    "4",
+    "0"
+   ],
+   "n_del": 151,
+   "bowler": "Chinelle Henry",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: Marizanne Kapp v Smriti Mandhana. 1 out in 86 balls, 92 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Marizanne Kapp v Georgia Voll. 3 outs in 17 balls, 13 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "partnership",
+     "text": "Smriti Mandhana and Georgia Voll: 25 off 17 balls for the 2nd wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 4 of 19 chases (21%).",
+     "sample": "Past WPL chases since 2019 (no D/L) after 4 overs, needing 154-186, 0-2 down. A count of past results, not a prediction."
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 83
+   }
+  },
+  {
+   "innings": 2,
+   "over": 5,
+   "team": "Royal Challengers Bengaluru",
+   "score": "43/1",
+   "runs": 43,
+   "wkts": 1,
+   "run_rate": 8.6,
+   "par": {
+    "full_members": {
+     "avg": 38.1,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 39.9,
+     "n": 16
+    }
+   },
+   "target": 204,
+   "required": 161,
+   "balls_left": 90,
+   "req_rate": 10.73,
+   "chase": {
+    "n": 19,
+    "won": 4,
+    "pct": 21,
+    "line": "Teams in this spot have won 4 of 19 chases (21%).",
+    "method": "Past WPL chases since 2019 (no D/L) after 5 overs, needing 145-177, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Teams in this spot have won 4 of 19 chases (21%).",
+    "sample": "Past WPL chases since 2019 (no D/L) after 5 overs, needing 145-177, 0-2 down. A count of past results, not a prediction.",
+    "priority": 1,
+    "coverage": "par",
+    "coverage_note": "par and chase look-ups are averages/counts over many matches, shown with their sample",
+    "to_verify": false
+   },
+   "balls": [
+    "1",
+    "0",
+    "0",
+    "4",
+    "4",
+    "0"
+   ],
+   "n_del": 157,
+   "bowler": "Marizanne Kapp",
+   "cards": [
+    {
+     "type": "matchup",
+     "text": "Next over: Nandani Sharma v Smriti Mandhana. 1 out in 19 balls, 24 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Nandani Sharma v Georgia Voll. 0 outs in 14 balls, 18 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "partnership",
+     "text": "Smriti Mandhana and Georgia Voll: 34 off 23 balls for the 2nd wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 4 of 19 chases (21%).",
+     "sample": "Past WPL chases since 2019 (no D/L) after 5 overs, needing 145-177, 0-2 down. A count of past results, not a prediction."
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 83
+   }
+  },
+  {
+   "innings": 2,
+   "over": 6,
+   "team": "Royal Challengers Bengaluru",
+   "score": "59/1",
+   "runs": 59,
+   "wkts": 1,
+   "run_rate": 9.83,
+   "par": {
+    "full_members": {
+     "avg": 46.8,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 48.4,
+     "n": 16
+    }
+   },
+   "target": 204,
+   "required": 145,
+   "balls_left": 84,
+   "req_rate": 10.36,
+   "chase": {
+    "n": 17,
+    "won": 5,
+    "pct": 29,
+    "line": "Teams in this spot have won 5 of 17 chases (29%).",
+    "method": "Past WPL chases since 2019 (no D/L) after 6 overs, needing 129-161, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Smriti Mandhana hits Nandani Sharma for six: the first six Nandani Sharma has conceded in 107 balls this season.",
+    "sample": "107 balls in the season",
+    "priority": 8,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false
+   },
+   "balls": [
+    "1",
+    "0",
+    "4",
+    "1",
+    "4",
+    "6"
+   ],
+   "n_del": 163,
+   "bowler": "Nandani Sharma",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Smriti Mandhana hits Nandani Sharma for six: the first six Nandani Sharma has conceded in 107 balls this season.",
+     "sample": "107 balls in the season"
+    },
+    {
+     "type": "partnership",
+     "text": "50 partnership for the 2nd wicket off 29 balls. Best 2nd-wicket stand in the season before today: 142.",
+     "sample": "21 season games"
+    },
+    {
+     "type": "stats",
+     "text": "Powerplay: 59/1, against an average of 46.7 in the 42 powerplays of this season.",
+     "sample": "42 innings"
+    },
+    {
+     "type": "stats",
+     "text": "Royal Challengers Bengaluru have hit 12 boundaries after 6 overs, against a season average of 7.6 at this point.",
+     "sample": "42 season innings that reached over 6"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 78
+   }
+  },
+  {
+   "innings": 2,
+   "over": 7,
+   "team": "Royal Challengers Bengaluru",
+   "score": "71/1",
+   "runs": 71,
+   "wkts": 1,
+   "run_rate": 10.14,
+   "par": {
+    "full_members": {
+     "avg": 54.2,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 55.7,
+     "n": 16
+    }
+   },
+   "target": 204,
+   "required": 133,
+   "balls_left": 78,
+   "req_rate": 10.23,
+   "chase": {
+    "n": 13,
+    "won": 6,
+    "pct": 46,
+    "line": "Teams in this spot have won 6 of 13 chases (46%).",
+    "method": "Past WPL chases since 2019 (no D/L) after 7 overs, needing 117-149, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Royal Challengers Bengaluru have hit 14 boundaries after 7 overs, against a season average of 8.5 at this point.",
+    "sample": "42 season innings that reached over 7",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false
+   },
+   "balls": [
+    "4",
+    "1",
+    "4",
+    "1",
+    "1",
+    "1"
+   ],
+   "n_del": 169,
+   "bowler": "N Sree Charani",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Royal Challengers Bengaluru have hit 14 boundaries after 7 overs, against a season average of 8.5 at this point.",
+     "sample": "42 season innings that reached over 7"
+    },
+    {
+     "type": "partnership",
+     "text": "Smriti Mandhana and Georgia Voll: 62 off 35 balls for the 2nd wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 6 of 13 chases (46%).",
+     "sample": "Past WPL chases since 2019 (no D/L) after 7 overs, needing 117-149, 0-2 down. A count of past results, not a prediction."
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 76
+   }
+  },
+  {
+   "innings": 2,
+   "over": 8,
+   "team": "Royal Challengers Bengaluru",
+   "score": "80/1",
+   "runs": 80,
+   "wkts": 1,
+   "run_rate": 10.0,
+   "par": {
+    "full_members": {
+     "avg": 61.7,
+     "n": 87,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 63.0,
+     "n": 16
+    }
+   },
+   "target": 204,
+   "required": 124,
+   "balls_left": 72,
+   "req_rate": 10.33,
+   "chase": {
+    "n": 13,
+    "won": 4,
+    "pct": 31,
+    "line": "Teams in this spot have won 4 of 13 chases (31%).",
+    "method": "Past WPL chases since 2019 (no D/L) after 8 overs, needing 108-140, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Royal Challengers Bengaluru have hit 15 boundaries after 8 overs, against a season average of 9.7 at this point.",
+    "sample": "42 season innings that reached over 8",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false
+   },
+   "balls": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "4",
+    "1"
+   ],
+   "n_del": 175,
+   "bowler": "Shafali Verma",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Royal Challengers Bengaluru have hit 15 boundaries after 8 overs, against a season average of 9.7 at this point.",
+     "sample": "42 season innings that reached over 8"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Minnu Mani v Smriti Mandhana. 2 outs in 24 balls, 34 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "partnership",
+     "text": "Smriti Mandhana and Georgia Voll: 71 off 41 balls for the 2nd wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 4 of 13 chases (31%).",
+     "sample": "Past WPL chases since 2019 (no D/L) after 8 overs, needing 108-140, 0-2 down. A count of past results, not a prediction."
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 73
+   }
+  },
+  {
+   "innings": 2,
+   "over": 9,
+   "team": "Royal Challengers Bengaluru",
+   "score": "91/1",
+   "runs": 91,
+   "wkts": 1,
+   "run_rate": 10.11,
+   "par": {
+    "full_members": {
+     "avg": 69.8,
+     "n": 86,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 71.4,
+     "n": 16
+    }
+   },
+   "target": 204,
+   "required": 113,
+   "balls_left": 66,
+   "req_rate": 10.27,
+   "chase": {
+    "n": 12,
+    "won": 6,
+    "pct": 50,
+    "line": "Teams in this spot have won 6 of 12 chases (50%).",
+    "method": "Past WPL chases since 2019 (no D/L) after 9 overs, needing 97-129, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Royal Challengers Bengaluru have hit 16 boundaries after 9 overs, against a season average of 10.9 at this point.",
+    "sample": "42 season innings that reached over 9",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false
+   },
+   "balls": [
+    "wd",
+    "1",
+    "4",
+    "1",
+    "1",
+    "2",
+    "1"
+   ],
+   "n_del": 182,
+   "bowler": "Minnu Mani",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Royal Challengers Bengaluru have hit 16 boundaries after 9 overs, against a season average of 10.9 at this point.",
+     "sample": "42 season innings that reached over 9"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Nandani Sharma v Georgia Voll. 0 outs in 14 balls, 18 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Nandani Sharma v Smriti Mandhana. 1 out in 19 balls, 24 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "milestone",
+     "text": "Georgia Voll is 4 short of 50 (46 off 30).",
+     "sample": "this match"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 70
+   }
+  },
+  {
+   "innings": 2,
+   "over": 10,
+   "team": "Royal Challengers Bengaluru",
+   "score": "100/1",
+   "runs": 100,
+   "wkts": 1,
+   "run_rate": 10.0,
+   "par": {
+    "full_members": {
+     "avg": 76.9,
+     "n": 85,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 77.8,
+     "n": 16
+    }
+   },
+   "target": 204,
+   "required": 104,
+   "balls_left": 60,
+   "req_rate": 10.4,
+   "chase": {
+    "n": 12,
+    "won": 6,
+    "pct": 50,
+    "line": "Teams in this spot have won 6 of 12 chases (50%).",
+    "method": "Past WPL chases since 2019 (no D/L) after 10 overs, needing 88-120, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Royal Challengers Bengaluru have hit 17 boundaries after 10 overs, against a season average of 11.6 at this point.",
+    "sample": "42 season innings that reached over 10",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false
+   },
+   "balls": [
+    "0",
+    "1",
+    "1",
+    "0",
+    "1",
+    "6"
+   ],
+   "n_del": 188,
+   "bowler": "Nandani Sharma",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Royal Challengers Bengaluru have hit 17 boundaries after 10 overs, against a season average of 11.6 at this point.",
+     "sample": "42 season innings that reached over 10"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: N Sree Charani v Smriti Mandhana. 0 outs in 14 balls, 19 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "milestone",
+     "text": "Georgia Voll is 2 short of 50 (48 off 34).",
+     "sample": "this match"
+    },
+    {
+     "type": "partnership",
+     "text": "Georgia Voll and Smriti Mandhana: 91 off 53 balls for the 2nd wicket.",
+     "sample": "this match"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 69
+   }
+  },
+  {
+   "innings": 2,
+   "over": 11,
+   "team": "Royal Challengers Bengaluru",
+   "score": "109/1",
+   "runs": 109,
+   "wkts": 1,
+   "run_rate": 9.91,
+   "par": {
+    "full_members": {
+     "avg": 84.8,
+     "n": 85,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 85.7,
+     "n": 16
+    }
+   },
+   "target": 204,
+   "required": 95,
+   "balls_left": 54,
+   "req_rate": 10.56,
+   "chase": {
+    "n": 7,
+    "won": 5,
+    "pct": 71,
+    "line": "Teams in this spot have won 5 of 7 chases (71%).",
+    "method": "Past WPL chases since 2019 (no D/L) after 11 overs, needing 79-111, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "100 partnership for the 2nd wicket off 58 balls. Best 2nd-wicket stand in the season before today: 142.",
+    "sample": "21 season games",
+    "priority": 7,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false
+   },
+   "balls": [
+    "0",
+    "1",
+    "6",
+    "1",
+    "1",
+    "0"
+   ],
+   "n_del": 194,
+   "bowler": "N Sree Charani",
+   "cards": [
+    {
+     "type": "partnership",
+     "text": "100 partnership for the 2nd wicket off 58 balls. Best 2nd-wicket stand in the season before today: 142.",
+     "sample": "21 season games"
+    },
+    {
+     "type": "stats",
+     "text": "Georgia Voll reaches 50 off 37 balls (season best: 22).",
+     "sample": "36 fifties in the season"
+    },
+    {
+     "type": "stats",
+     "text": "Royal Challengers Bengaluru have hit 18 boundaries after 11 overs, against a season average of 12.4 at this point.",
+     "sample": "42 season innings that reached over 11"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: S Rana v Smriti Mandhana. 1 out in 22 balls, 29 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 69
+   }
+  },
+  {
+   "innings": 2,
+   "over": 12,
+   "team": "Royal Challengers Bengaluru",
+   "score": "124/1",
+   "runs": 124,
+   "wkts": 1,
+   "run_rate": 10.33,
+   "par": {
+    "full_members": {
+     "avg": 92.9,
+     "n": 85,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 92.1,
+     "n": 16
+    }
+   },
+   "target": 204,
+   "required": 80,
+   "balls_left": 48,
+   "req_rate": 10.0,
+   "chase": {
+    "n": 8,
+    "won": 7,
+    "pct": 88,
+    "line": "Teams in this spot have won 7 of 8 chases (88%).",
+    "method": "Past WPL chases since 2019 (no D/L) after 12 overs, needing 64-96, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Smriti Mandhana reaches 50 off 23 balls (season best: 22).",
+    "sample": "37 fifties in the season",
+    "priority": 6,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false
+   },
+   "balls": [
+    "1",
+    "4",
+    "1",
+    "4",
+    "4",
+    "1"
+   ],
+   "n_del": 200,
+   "bowler": "S Rana",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Smriti Mandhana reaches 50 off 23 balls (season best: 22).",
+     "sample": "37 fifties in the season"
+    },
+    {
+     "type": "stats",
+     "text": "Royal Challengers Bengaluru have hit 21 boundaries after 12 overs, against a season average of 13.5 at this point.",
+     "sample": "42 season innings that reached over 12"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Chinelle Henry v Smriti Mandhana. 1 out in 43 balls, 59 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "partnership",
+     "text": "Georgia Voll and Smriti Mandhana: 115 off 65 balls for the 2nd wicket.",
+     "sample": "this match"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 54
+   }
+  },
+  {
+   "innings": 2,
+   "over": 13,
+   "team": "Royal Challengers Bengaluru",
+   "score": "135/1",
+   "runs": 135,
+   "wkts": 1,
+   "run_rate": 10.38,
+   "par": {
+    "full_members": {
+     "avg": 101.1,
+     "n": 85,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 99.2,
+     "n": 16
+    }
+   },
+   "target": 204,
+   "required": 69,
+   "balls_left": 42,
+   "req_rate": 9.86,
+   "chase": {
+    "n": 9,
+    "won": 8,
+    "pct": 89,
+    "line": "Teams in this spot have won 8 of 9 chases (89%).",
+    "method": "Past WPL chases since 2019 (no D/L) after 13 overs, needing 53-85, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Royal Challengers Bengaluru have hit 23 boundaries after 13 overs, against a season average of 14.5 at this point.",
+    "sample": "42 season innings that reached over 13",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false
+   },
+   "balls": [
+    "0",
+    "1",
+    "4",
+    "1",
+    "4",
+    "1"
+   ],
+   "n_del": 206,
+   "bowler": "Chinelle Henry",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Royal Challengers Bengaluru have hit 23 boundaries after 13 overs, against a season average of 14.5 at this point.",
+     "sample": "42 season innings that reached over 13"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: N Sree Charani v Smriti Mandhana. 0 outs in 14 balls, 19 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "partnership",
+     "text": "Georgia Voll and Smriti Mandhana: 126 off 71 balls for the 2nd wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 8 of 9 chases (89%).",
+     "sample": "Past WPL chases since 2019 (no D/L) after 13 overs, needing 53-85, 0-2 down. A count of past results, not a prediction."
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 44
+   }
+  },
+  {
+   "innings": 2,
+   "over": 14,
+   "team": "Royal Challengers Bengaluru",
+   "score": "150/1",
+   "runs": 150,
+   "wkts": 1,
+   "run_rate": 10.71,
+   "par": {
+    "full_members": {
+     "avg": 108.1,
+     "n": 82,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 108.0,
+     "n": 16
+    }
+   },
+   "target": 204,
+   "required": 54,
+   "balls_left": 36,
+   "req_rate": 9.0,
+   "chase": {
+    "n": 9,
+    "won": 9,
+    "pct": 100,
+    "line": "Teams in this spot have won 9 of 9 chases (100%).",
+    "method": "Past WPL chases since 2019 (no D/L) after 14 overs, needing 38-70, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Royal Challengers Bengaluru have hit 26 boundaries after 14 overs, against a season average of 15.4 at this point.",
+    "sample": "41 season innings that reached over 14",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false
+   },
+   "balls": [
+    "1",
+    "4",
+    "1",
+    "4",
+    "1",
+    "4"
+   ],
+   "n_del": 212,
+   "bowler": "N Sree Charani",
+   "cards": [
+    {
+     "type": "turning",
+     "text": "Turning point: 15 off N Sree Charani's over. Royal Challengers Bengaluru 56% before, 80% after.",
+     "sample": "win chance from past matches in the same state"
+    },
+    {
+     "type": "stats",
+     "text": "Royal Challengers Bengaluru have hit 26 boundaries after 14 overs, against a season average of 15.4 at this point.",
+     "sample": "41 season innings that reached over 14"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Marizanne Kapp v Georgia Voll. 3 outs in 17 balls, 13 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Marizanne Kapp v Smriti Mandhana. 1 out in 86 balls, 92 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 20
+   }
+  },
+  {
+   "innings": 2,
+   "over": 15,
+   "team": "Royal Challengers Bengaluru",
+   "score": "162/1",
+   "runs": 162,
+   "wkts": 1,
+   "run_rate": 10.8,
+   "par": {
+    "full_members": {
+     "avg": 116.3,
+     "n": 80,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 113.0,
+     "n": 15
+    }
+   },
+   "target": 204,
+   "required": 42,
+   "balls_left": 30,
+   "req_rate": 8.4,
+   "chase": {
+    "n": 9,
+    "won": 8,
+    "pct": 89,
+    "line": "Teams in this spot have won 8 of 9 chases (89%).",
+    "method": "Past WPL chases since 2019 (no D/L) after 15 overs, needing 26-58, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Royal Challengers Bengaluru have hit 28 boundaries after 15 overs, against a season average of 16.3 at this point.",
+    "sample": "40 season innings that reached over 15",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false
+   },
+   "balls": [
+    "1",
+    "4",
+    "1",
+    "1",
+    "4",
+    "1"
+   ],
+   "n_del": 218,
+   "bowler": "Marizanne Kapp",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Royal Challengers Bengaluru have hit 28 boundaries after 15 overs, against a season average of 16.3 at this point.",
+     "sample": "40 season innings that reached over 15"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Nandani Sharma v Smriti Mandhana. 1 out in 19 balls, 24 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Nandani Sharma v Georgia Voll. 0 outs in 14 balls, 18 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "partnership",
+     "text": "Smriti Mandhana and Georgia Voll: 153 off 83 balls for the 2nd wicket.",
+     "sample": "this match"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 11
+   }
+  },
+  {
+   "innings": 2,
+   "over": 16,
+   "team": "Royal Challengers Bengaluru",
+   "score": "169/1",
+   "runs": 169,
+   "wkts": 1,
+   "run_rate": 10.56,
+   "par": {
+    "full_members": {
+     "avg": 124.9,
+     "n": 75,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 121.9,
+     "n": 15
+    }
+   },
+   "target": 204,
+   "required": 35,
+   "balls_left": 24,
+   "req_rate": 8.75,
+   "chase": {
+    "n": 5,
+    "won": 5,
+    "pct": 100,
+    "line": "Teams in this spot have won 5 of 5 chases (100%).",
+    "method": "Past WPL chases since 2019 (no D/L) after 16 overs, needing 19-51, 0-2 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Royal Challengers Bengaluru have hit 29 boundaries after 16 overs, against a season average of 17.8 at this point.",
+    "sample": "40 season innings that reached over 16",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false
+   },
+   "balls": [
+    "0",
+    "1",
+    "0",
+    "1",
+    "1",
+    "4"
+   ],
+   "n_del": 224,
+   "bowler": "Nandani Sharma",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Royal Challengers Bengaluru have hit 29 boundaries after 16 overs, against a season average of 17.8 at this point.",
+     "sample": "40 season innings that reached over 16"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Minnu Mani v Smriti Mandhana. 2 outs in 24 balls, 34 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "partnership",
+     "text": "Smriti Mandhana and Georgia Voll: 160 off 89 balls for the 2nd wicket.",
+     "sample": "this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 5 of 5 chases (100%).",
+     "sample": "Past WPL chases since 2019 (no D/L) after 16 overs, needing 19-51, 0-2 down. A count of past results, not a prediction."
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 13
+   }
+  },
+  {
+   "innings": 2,
+   "over": 17,
+   "team": "Royal Challengers Bengaluru",
+   "score": "177/2",
+   "runs": 177,
+   "wkts": 2,
+   "run_rate": 10.41,
+   "par": {
+    "full_members": {
+     "avg": 132.7,
+     "n": 67,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 129.3,
+     "n": 13
+    }
+   },
+   "target": 204,
+   "required": 27,
+   "balls_left": 18,
+   "req_rate": 9.0,
+   "chase": {
+    "n": 13,
+    "won": 10,
+    "pct": 77,
+    "line": "Teams in this spot have won 10 of 13 chases (77%).",
+    "method": "Past WPL chases since 2019 (no D/L) after 17 overs, needing 11-43, 1-3 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Royal Challengers Bengaluru have hit 30 boundaries after 17 overs, against a season average of 18.9 at this point.",
+    "sample": "38 season innings that reached over 17",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false
+   },
+   "balls": [
+    "4",
+    "1",
+    "W",
+    "1",
+    "1",
+    "1"
+   ],
+   "n_del": 230,
+   "bowler": "Minnu Mani",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Royal Challengers Bengaluru have hit 30 boundaries after 17 overs, against a season average of 18.9 at this point.",
+     "sample": "38 season innings that reached over 17"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Nandani Sharma v Smriti Mandhana. 1 out in 19 balls, 24 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match; small sample"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 10 of 13 chases (77%).",
+     "sample": "Past WPL chases since 2019 (no D/L) after 17 overs, needing 11-43, 1-3 down. A count of past results, not a prediction."
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 14
+   }
+  },
+  {
+   "innings": 2,
+   "over": 18,
+   "team": "Royal Challengers Bengaluru",
+   "score": "186/3",
+   "runs": 186,
+   "wkts": 3,
+   "run_rate": 10.33,
+   "par": {
+    "full_members": {
+     "avg": 141.4,
+     "n": 61,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 137.7,
+     "n": 11
+    }
+   },
+   "target": 204,
+   "required": 18,
+   "balls_left": 12,
+   "req_rate": 9.0,
+   "chase": {
+    "n": 18,
+    "won": 13,
+    "pct": 72,
+    "line": "Teams in this spot have won 13 of 18 chases (72%).",
+    "method": "Past WPL chases since 2019 (no D/L) after 18 overs, needing 2-34, 2-4 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Royal Challengers Bengaluru have hit 32 boundaries after 18 overs, against a season average of 20.0 at this point.",
+    "sample": "38 season innings that reached over 18",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false
+   },
+   "balls": [
+    "4",
+    "0",
+    "0",
+    "W",
+    "1",
+    "4"
+   ],
+   "n_del": 236,
+   "bowler": "Nandani Sharma",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Royal Challengers Bengaluru have hit 32 boundaries after 18 overs, against a season average of 20.0 at this point.",
+     "sample": "38 season innings that reached over 18"
+    },
+    {
+     "type": "matchup",
+     "text": "Next over: Chinelle Henry v Smriti Mandhana. 1 out in 43 balls, 59 runs.",
+     "sample": "T20s since 2022 (T20Is and leagues), before this match"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 13 of 18 chases (72%).",
+     "sample": "Past WPL chases since 2019 (no D/L) after 18 overs, needing 2-34, 2-4 down. A count of past results, not a prediction."
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 15
+   }
+  },
+  {
+   "innings": 2,
+   "over": 19,
+   "team": "Royal Challengers Bengaluru",
+   "score": "194/4",
+   "runs": 194,
+   "wkts": 4,
+   "run_rate": 10.21,
+   "par": {
+    "full_members": {
+     "avg": 153.2,
+     "n": 54,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 153.8,
+     "n": 9
+    }
+   },
+   "target": 204,
+   "required": 10,
+   "balls_left": 6,
+   "req_rate": 10.0,
+   "chase": {
+    "n": 20,
+    "won": 15,
+    "pct": 75,
+    "line": "Teams in this spot have won 15 of 20 chases (75%).",
+    "method": "Past WPL chases since 2019 (no D/L) after 19 overs, needing 0-26, 3-5 down. A count of past results, not a prediction."
+   },
+   "note": {
+    "text": "Royal Challengers Bengaluru have hit 33 boundaries after 19 overs, against a season average of 21.7 at this point.",
+    "sample": "37 season innings that reached over 19",
+    "priority": 3,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false
+   },
+   "balls": [
+    "0",
+    "4",
+    "1",
+    "W",
+    "2",
+    "1"
+   ],
+   "n_del": 242,
+   "bowler": "Chinelle Henry",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Royal Challengers Bengaluru have hit 33 boundaries after 19 overs, against a season average of 21.7 at this point.",
+     "sample": "37 season innings that reached over 19"
+    },
+    {
+     "type": "chase",
+     "text": "Teams in this spot have won 15 of 20 chases (75%).",
+     "sample": "Past WPL chases since 2019 (no D/L) after 19 overs, needing 0-26, 3-5 down. A count of past results, not a prediction."
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 21
+   }
+  },
+  {
+   "innings": 2,
+   "over": 20,
+   "team": "Royal Challengers Bengaluru",
+   "score": "204/4",
+   "runs": 204,
+   "wkts": 4,
+   "run_rate": 10.37,
+   "par": {
+    "full_members": {
+     "avg": 162.6,
+     "n": 44,
+     "since": "2019"
+    },
+    "venue": {
+     "avg": 160.0,
+     "n": 6
+    }
+   },
+   "target": 204,
+   "required": 0,
+   "balls_left": 2,
+   "req_rate": null,
+   "chase": null,
+   "note": {
+    "text": "Royal Challengers Bengaluru win with 2 balls to spare: 204/4 chasing 204.",
+    "sample": "this match",
+    "priority": 10,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "to_verify": false
+   },
+   "balls": [
+    "1",
+    "1",
+    "4",
+    "4"
+   ],
+   "n_del": 246,
+   "bowler": "N Sree Charani",
+   "cards": [
+    {
+     "type": "stats",
+     "text": "Royal Challengers Bengaluru win with 2 balls to spare: 204/4 chasing 204.",
+     "sample": "this match"
+    },
+    {
+     "type": "stats",
+     "text": "Royal Challengers Bengaluru have hit 35 boundaries after 20 overs, against a season average of 23.4 at this point.",
+     "sample": "31 season innings that reached over 20"
+    }
+   ],
+   "win": {
+    "bat1": "Delhi Capitals",
+    "p": 0
+   }
+  }
+ ],
+ "_display": true,
+ "_known": "7f3cd893ef"
+}

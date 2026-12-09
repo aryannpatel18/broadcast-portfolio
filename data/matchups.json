@@ -1,0 +1,4232 @@
+{
+ "dataThrough": "2026-12-07",
+ "current": "2023",
+ "since": "2022",
+ "tabs": [
+  {
+   "key": "ind-aus",
+   "label": "India v Australia",
+   "formats": [
+    "Tests",
+    "ODIs",
+    "T20Is"
+   ],
+   "min": {
+    "Tests": 60,
+    "ODIs": 40,
+    "T20Is": 30
+   },
+   "bowler": [
+    {
+     "id": "ind-aus-odi_m-mitchell-starc-shubman-gill",
+     "tab": "ind-aus",
+     "comp": "odi_m",
+     "format": "ODIs",
+     "bowler": "Mitchell Starc",
+     "batter": "Shubman Gill",
+     "teams": [
+      "Australia",
+      "India"
+     ],
+     "colors": [
+      "#00704A",
+      "#0A4DA2"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 57,
+      "runs": 46,
+      "outs": 3,
+      "sr": 80.7,
+      "dots": 64.9,
+      "since": 2022,
+      "matches": 7
+     },
+     "h2h": {
+      "how": {
+       "caught": 3
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 80.7,
+        "b": 102.1
+       },
+       {
+        "label": "Dot balls",
+        "a": 64.9,
+        "b": 49.2,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 19.0,
+        "b": 64.4
+       }
+      ],
+      "verdict": "Mitchell Starc has the edge: a dismissal every 19 balls against Shubman Gill; other bowlers need 64.",
+      "edge": "bowler",
+      "restBalls": 3347,
+      "strength": 3.388
+     },
+     "sample": "57 balls in 7 ODIs since 2022. 'Everyone else' = the batter's other 3,347 balls in ODIs."
+    },
+    {
+     "id": "ind-aus-test_m-pat-cummins-rishabh-pant",
+     "tab": "ind-aus",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Pat Cummins",
+     "batter": "Rishabh Pant",
+     "teams": [
+      "Australia",
+      "India"
+     ],
+     "colors": [
+      "#00704A",
+      "#0A4DA2"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 108,
+      "runs": 51,
+      "outs": 4,
+      "sr": 47.2,
+      "dots": 75.0,
+      "since": 2022,
+      "matches": 5
+     },
+     "h2h": {
+      "how": {
+       "caught": 4
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 47.2,
+        "b": 81.2
+       },
+       {
+        "label": "Dot balls",
+        "a": 75.0,
+        "b": 62.3,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 27.0,
+        "b": 67.9
+       }
+      ],
+      "verdict": "Pat Cummins has the edge: a dismissal every 27 balls against Rishabh Pant; other bowlers need 68.",
+      "edge": "bowler",
+      "restBalls": 2650,
+      "strength": 2.517
+     },
+     "sample": "108 balls in 5 Tests since 2022. 'Everyone else' = the batter's other 2,650 balls in Tests."
+    },
+    {
+     "id": "ind-aus-test_m-jasprit-bumrah-marnus-labuschagne",
+     "tab": "ind-aus",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Jasprit Bumrah",
+     "batter": "Marnus Labuschagne",
+     "teams": [
+      "India",
+      "Australia"
+     ],
+     "colors": [
+      "#0A4DA2",
+      "#00704A"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 178,
+      "runs": 37,
+      "outs": 3,
+      "sr": 20.8,
+      "dots": 88.8,
+      "since": 2022,
+      "matches": 5
+     },
+     "h2h": {
+      "how": {
+       "caught": 2,
+       "lbw": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 20.8,
+        "b": 52.3
+       },
+       {
+        "label": "Dot balls",
+        "a": 88.8,
+        "b": 73.6,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 59.3,
+        "b": 71.0
+       }
+      ],
+      "verdict": "Jasprit Bumrah keeps Marnus Labuschagne quiet: strike rate 21 in this matchup, 52 against everyone else.",
+      "edge": "bowler",
+      "restBalls": 5181,
+      "strength": 2.514
+     },
+     "sample": "178 balls in 5 Tests since 2022. 'Everyone else' = the batter's other 5,181 balls in Tests."
+    },
+    {
+     "id": "ind-aus-test_m-pat-cummins-rohit-sharma",
+     "tab": "ind-aus",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Pat Cummins",
+     "batter": "Rohit Sharma",
+     "teams": [
+      "Australia",
+      "India"
+     ],
+     "colors": [
+      "#00704A",
+      "#0A4DA2"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 135,
+      "runs": 75,
+      "outs": 6,
+      "sr": 55.6,
+      "dots": 76.3,
+      "since": 2022,
+      "matches": 6
+     },
+     "h2h": {
+      "how": {
+       "caught": 3,
+       "bowled": 2,
+       "lbw": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 55.6,
+        "b": 61.7
+       },
+       {
+        "label": "Dot balls",
+        "a": 76.3,
+        "b": 70.5,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 22.5,
+        "b": 56.2
+       }
+      ],
+      "verdict": "Pat Cummins has the edge: a dismissal every 22 balls against Rohit Sharma; other bowlers need 56.",
+      "edge": "bowler",
+      "restBalls": 1910,
+      "strength": 2.497
+     },
+     "sample": "135 balls in 6 Tests since 2022. 'Everyone else' = the batter's other 1,910 balls in Tests."
+    },
+    {
+     "id": "ind-aus-test_m-jasprit-bumrah-steve-smith",
+     "tab": "ind-aus",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Jasprit Bumrah",
+     "batter": "Steve Smith",
+     "teams": [
+      "India",
+      "Australia"
+     ],
+     "colors": [
+      "#0A4DA2",
+      "#00704A"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 113,
+      "runs": 43,
+      "outs": 3,
+      "sr": 38.1,
+      "dots": 77.0,
+      "since": 2022,
+      "matches": 5
+     },
+     "h2h": {
+      "how": {
+       "caught": 2,
+       "lbw": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 38.1,
+        "b": 51.7
+       },
+       {
+        "label": "Dot balls",
+        "a": 77.0,
+        "b": 71.9,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 37.7,
+        "b": 92.2
+       }
+      ],
+      "verdict": "Jasprit Bumrah has the edge: a dismissal every 38 balls against Steve Smith; other bowlers need 92.",
+      "edge": "bowler",
+      "restBalls": 6364,
+      "strength": 2.449
+     },
+     "sample": "113 balls in 5 Tests since 2022. 'Everyone else' = the batter's other 6,364 balls in Tests."
+    },
+    {
+     "id": "ind-aus-test_m-mitchell-starc-virat-kohli",
+     "tab": "ind-aus",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Mitchell Starc",
+     "batter": "Virat Kohli",
+     "teams": [
+      "Australia",
+      "India"
+     ],
+     "colors": [
+      "#00704A",
+      "#0A4DA2"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 127,
+      "runs": 88,
+      "outs": 3,
+      "sr": 69.3,
+      "dots": 70.9,
+      "since": 2022,
+      "matches": 7
+     },
+     "h2h": {
+      "how": {
+       "caught": 3
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 69.3,
+        "b": 51.0
+       },
+       {
+        "label": "Dot balls",
+        "a": 70.9,
+        "b": 71.4,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 42.3,
+        "b": 70.1
+       }
+      ],
+      "verdict": "Mitchell Starc has the edge: a dismissal every 42 balls against Virat Kohli; other bowlers need 70.",
+      "edge": "bowler",
+      "restBalls": 2525,
+      "strength": 1.657
+     },
+     "sample": "127 balls in 7 Tests since 2022. 'Everyone else' = the batter's other 2,525 balls in Tests."
+    }
+   ],
+   "batter": [
+    {
+     "id": "ind-aus-test_m-mitchell-starc-ravindra-jadeja",
+     "tab": "ind-aus",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Mitchell Starc",
+     "batter": "Ravindra Jadeja",
+     "teams": [
+      "Australia",
+      "India"
+     ],
+     "colors": [
+      "#00704A",
+      "#0A4DA2"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 76,
+      "runs": 59,
+      "outs": 1,
+      "sr": 77.6,
+      "dots": 67.1,
+      "since": 2022,
+      "matches": 5
+     },
+     "h2h": {
+      "how": {
+       "lbw": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 77.6,
+        "b": 51.0
+       },
+       {
+        "label": "Dot balls",
+        "a": 67.1,
+        "b": 71.0,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 76.0,
+        "b": 87.0
+       }
+      ],
+      "verdict": "Ravindra Jadeja has the edge: strike rate 78 against Mitchell Starc, 51 against everyone else, and 1 dismissal in 76 balls.",
+      "edge": "batter",
+      "restBalls": 3739,
+      "strength": 1.522
+     },
+     "sample": "76 balls in 5 Tests since 2022. 'Everyone else' = the batter's other 3,739 balls in Tests."
+    },
+    {
+     "id": "ind-aus-test_m-pat-cummins-shubman-gill",
+     "tab": "ind-aus",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Pat Cummins",
+     "batter": "Shubman Gill",
+     "teams": [
+      "Australia",
+      "India"
+     ],
+     "colors": [
+      "#00704A",
+      "#0A4DA2"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 65,
+      "runs": 58,
+      "outs": 0,
+      "sr": 89.2,
+      "dots": 61.5,
+      "since": 2022,
+      "matches": 3
+     },
+     "h2h": {
+      "how": {},
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 89.2,
+        "b": 61.9
+       },
+       {
+        "label": "Dot balls",
+        "a": 61.5,
+        "b": 67.5,
+        "unit": "%"
+       }
+      ],
+      "verdict": "Shubman Gill has the edge: strike rate 89 against Pat Cummins, 62 against everyone else, and 0 dismissals in 65 balls.",
+      "edge": "batter",
+      "restBalls": 3906,
+      "strength": 1.441
+     },
+     "sample": "65 balls in 3 Tests since 2022. 'Everyone else' = the batter's other 3,906 balls in Tests."
+    },
+    {
+     "id": "ind-aus-test_m-mitchell-starc-rohit-sharma",
+     "tab": "ind-aus",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Mitchell Starc",
+     "batter": "Rohit Sharma",
+     "teams": [
+      "Australia",
+      "India"
+     ],
+     "colors": [
+      "#00704A",
+      "#0A4DA2"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 117,
+      "runs": 82,
+      "outs": 0,
+      "sr": 70.1,
+      "dots": 71.8,
+      "since": 2022,
+      "matches": 6
+     },
+     "h2h": {
+      "how": {},
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 70.1,
+        "b": 60.8
+       },
+       {
+        "label": "Dot balls",
+        "a": 71.8,
+        "b": 70.9,
+        "unit": "%"
+       }
+      ],
+      "verdict": "Rohit Sharma has the edge: strike rate 70 against Mitchell Starc, 61 against everyone else, and 0 dismissals in 117 balls.",
+      "edge": "batter",
+      "restBalls": 1928,
+      "strength": 1.153
+     },
+     "sample": "117 balls in 6 Tests since 2022. 'Everyone else' = the batter's other 1,928 balls in Tests."
+    },
+    {
+     "id": "ind-aus-t20i_m-adam-zampa-suryakumar-yadav",
+     "tab": "ind-aus",
+     "comp": "t20i_m",
+     "format": "T20Is",
+     "bowler": "Adam Zampa",
+     "batter": "Suryakumar Yadav",
+     "teams": [
+      "Australia",
+      "India"
+     ],
+     "colors": [
+      "#00704A",
+      "#0A4DA2"
+     ],
+     "marquee": 1,
+     "line": {
+      "balls": 36,
+      "runs": 77,
+      "outs": 1,
+      "sr": 213.9,
+      "dots": 16.7,
+      "since": 2022,
+      "matches": 6
+     },
+     "h2h": {
+      "how": {
+       "lbw": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 213.9,
+        "b": 162.0
+       },
+       {
+        "label": "Dot balls",
+        "a": 16.7,
+        "b": 32.7,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 36.0,
+        "b": 22.9
+       }
+      ],
+      "verdict": "Suryakumar Yadav has the edge: strike rate 214 against Adam Zampa, 162 against everyone else, and 1 dismissal in 36 balls.",
+      "edge": "batter",
+      "restBalls": 1785,
+      "strength": 1.32
+     },
+     "sample": "36 balls in 6 T20Is since 2022. 'Everyone else' = the batter's other 1,785 balls in T20Is."
+    },
+    {
+     "id": "ind-aus-test_m-mohammed-siraj-alex-carey",
+     "tab": "ind-aus",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Mohammed Siraj",
+     "batter": "Alex Carey",
+     "teams": [
+      "India",
+      "Australia"
+     ],
+     "colors": [
+      "#0A4DA2",
+      "#00704A"
+     ],
+     "marquee": 1,
+     "line": {
+      "balls": 130,
+      "runs": 108,
+      "outs": 1,
+      "sr": 83.1,
+      "dots": 60.8,
+      "since": 2022,
+      "matches": 7
+     },
+     "h2h": {
+      "how": {
+       "caught": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 83.1,
+        "b": 63.3
+       },
+       {
+        "label": "Dot balls",
+        "a": 60.8,
+        "b": 66.0,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 130.0,
+        "b": 55.1
+       }
+      ],
+      "verdict": "Alex Carey has the edge: strike rate 83 against Mohammed Siraj, 63 against everyone else, and 1 dismissal in 130 balls.",
+      "edge": "batter",
+      "restBalls": 3694,
+      "strength": 1.313
+     },
+     "sample": "130 balls in 7 Tests since 2022. 'Everyone else' = the batter's other 3,694 balls in Tests."
+    },
+    {
+     "id": "ind-aus-test_m-mohammed-shami-cameron-green",
+     "tab": "ind-aus",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Mohammed Shami",
+     "batter": "Cameron Green",
+     "teams": [
+      "India",
+      "Australia"
+     ],
+     "colors": [
+      "#0A4DA2",
+      "#00704A"
+     ],
+     "marquee": 0,
+     "line": {
+      "balls": 78,
+      "runs": 46,
+      "outs": 1,
+      "sr": 59.0,
+      "dots": 73.1,
+      "since": 2022,
+      "matches": 2
+     },
+     "h2h": {
+      "how": {
+       "caught": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 59.0,
+        "b": 51.1
+       },
+       {
+        "label": "Dot balls",
+        "a": 73.1,
+        "b": 74.0,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 78.0,
+        "b": 71.3
+       }
+      ],
+      "verdict": "Cameron Green has the edge: strike rate 59 against Mohammed Shami, 51 against everyone else, and 1 dismissal in 78 balls.",
+      "edge": "batter",
+      "restBalls": 3281,
+      "strength": 1.155
+     },
+     "sample": "78 balls in 2 Tests since 2022. 'Everyone else' = the batter's other 3,281 balls in Tests."
+    }
+   ],
+   "pairs": 108,
+   "held": [],
+   "note": null,
+   "short": null
+  },
+  {
+   "key": "ind-eng",
+   "label": "India v England",
+   "formats": [
+    "Tests",
+    "ODIs",
+    "T20Is"
+   ],
+   "min": {
+    "Tests": 60,
+    "ODIs": 40,
+    "T20Is": 30
+   },
+   "bowler": [
+    {
+     "id": "ind-eng-odi_m-jasprit-bumrah-joe-root",
+     "tab": "ind-eng",
+     "comp": "odi_m",
+     "format": "ODIs",
+     "bowler": "Jasprit Bumrah",
+     "batter": "Joe Root",
+     "teams": [
+      "India",
+      "England"
+     ],
+     "colors": [
+      "#0A4DA2",
+      "#C8102E"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 52,
+      "runs": 38,
+      "outs": 2,
+      "sr": 73.1,
+      "dots": 53.8,
+      "since": 2022,
+      "matches": 4
+     },
+     "h2h": {
+      "how": {
+       "caught": 1,
+       "lbw": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 73.1,
+        "b": 90.0
+       },
+       {
+        "label": "Dot balls",
+        "a": 53.8,
+        "b": 41.9,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 26.0,
+        "b": 53.3
+       }
+      ],
+      "verdict": "Jasprit Bumrah has the edge: a dismissal every 26 balls against Joe Root; other bowlers need 53.",
+      "edge": "bowler",
+      "restBalls": 2026,
+      "strength": 2.051
+     },
+     "sample": "52 balls in 4 ODIs since 2022. 'Everyone else' = the batter's other 2,026 balls in ODIs."
+    },
+    {
+     "id": "ind-eng-odi_m-hardik-pandya-jos-buttler",
+     "tab": "ind-eng",
+     "comp": "odi_m",
+     "format": "ODIs",
+     "bowler": "Hardik Pandya",
+     "batter": "Jos Buttler",
+     "teams": [
+      "India",
+      "England"
+     ],
+     "colors": [
+      "#0A4DA2",
+      "#C8102E"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 41,
+      "runs": 28,
+      "outs": 2,
+      "sr": 68.3,
+      "dots": 53.7,
+      "since": 2022,
+      "matches": 4
+     },
+     "h2h": {
+      "how": {
+       "caught": 2
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 68.3,
+        "b": 111.6
+       },
+       {
+        "label": "Dot balls",
+        "a": 53.7,
+        "b": 42.9,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 20.5,
+        "b": 38.8
+       }
+      ],
+      "verdict": "Hardik Pandya has the edge: a dismissal every 20 balls against Jos Buttler; other bowlers need 39.",
+      "edge": "bowler",
+      "restBalls": 1551,
+      "strength": 1.891
+     },
+     "sample": "41 balls in 4 ODIs since 2022. 'Everyone else' = the batter's other 1,551 balls in ODIs."
+    },
+    {
+     "id": "ind-eng-test_m-kuldeep-yadav-ben-stokes",
+     "tab": "ind-eng",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Kuldeep Yadav",
+     "batter": "Ben Stokes",
+     "teams": [
+      "India",
+      "England"
+     ],
+     "colors": [
+      "#0A4DA2",
+      "#C8102E"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 97,
+      "runs": 57,
+      "outs": 3,
+      "sr": 58.8,
+      "dots": 69.1,
+      "since": 2022,
+      "matches": 4
+     },
+     "h2h": {
+      "how": {
+       "lbw": 2,
+       "bowled": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 58.8,
+        "b": 61.5
+       },
+       {
+        "label": "Dot balls",
+        "a": 69.1,
+        "b": 69.2,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 32.3,
+        "b": 54.6
+       }
+      ],
+      "verdict": "Kuldeep Yadav has the edge: a dismissal every 32 balls against Ben Stokes; other bowlers need 55.",
+      "edge": "bowler",
+      "restBalls": 4042,
+      "strength": 1.689
+     },
+     "sample": "97 balls in 4 Tests since 2022. 'Everyone else' = the batter's other 4,042 balls in Tests."
+    },
+    {
+     "id": "ind-eng-test_m-jasprit-bumrah-joe-root",
+     "tab": "ind-eng",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Jasprit Bumrah",
+     "batter": "Joe Root",
+     "teams": [
+      "India",
+      "England"
+     ],
+     "colors": [
+      "#0A4DA2",
+      "#C8102E"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 248,
+      "runs": 139,
+      "outs": 5,
+      "sr": 56.0,
+      "dots": 71.0,
+      "since": 2022,
+      "matches": 8
+     },
+     "h2h": {
+      "how": {
+       "caught": 3,
+       "lbw": 1,
+       "bowled": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 56.0,
+        "b": 64.2
+       },
+       {
+        "label": "Dot balls",
+        "a": 71.0,
+        "b": 63.1,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 49.6,
+        "b": 83.4
+       }
+      ],
+      "verdict": "Jasprit Bumrah has the edge: a dismissal every 50 balls against Joe Root; other bowlers need 83.",
+      "edge": "bowler",
+      "restBalls": 7175,
+      "strength": 1.682
+     },
+     "sample": "248 balls in 8 Tests since 2022. 'Everyone else' = the batter's other 7,175 balls in Tests."
+    },
+    {
+     "id": "ind-eng-test_m-jofra-archer-ravindra-jadeja",
+     "tab": "ind-eng",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Jofra Archer",
+     "batter": "Ravindra Jadeja",
+     "teams": [
+      "England",
+      "India"
+     ],
+     "colors": [
+      "#0B2A6F",
+      "#E8701A"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 94,
+      "runs": 40,
+      "outs": 1,
+      "sr": 42.6,
+      "dots": 72.3,
+      "since": 2022,
+      "matches": 2
+     },
+     "h2h": {
+      "how": {
+       "caught": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 42.6,
+        "b": 51.7
+       },
+       {
+        "label": "Dot balls",
+        "a": 72.3,
+        "b": 70.9,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 94.0,
+        "b": 86.5
+       }
+      ],
+      "verdict": "Jofra Archer keeps Ravindra Jadeja quiet: strike rate 43 in this matchup, 52 against everyone else.",
+      "edge": "bowler",
+      "restBalls": 3721,
+      "strength": 1.214
+     },
+     "sample": "94 balls in 2 Tests since 2022. 'Everyone else' = the batter's other 3,721 balls in Tests."
+    },
+    {
+     "id": "ind-eng-test_m-josh-tongue-ravindra-jadeja",
+     "tab": "ind-eng",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Josh Tongue",
+     "batter": "Ravindra Jadeja",
+     "teams": [
+      "England",
+      "India"
+     ],
+     "colors": [
+      "#0B2A6F",
+      "#E8701A"
+     ],
+     "marquee": 1,
+     "line": {
+      "balls": 72,
+      "runs": 55,
+      "outs": 4,
+      "sr": 76.4,
+      "dots": 62.5,
+      "since": 2022,
+      "matches": 3
+     },
+     "h2h": {
+      "how": {
+       "caught": 3,
+       "bowled": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 76.4,
+        "b": 51.0
+       },
+       {
+        "label": "Dot balls",
+        "a": 62.5,
+        "b": 71.1,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 18.0,
+        "b": 93.6
+       }
+      ],
+      "verdict": "Josh Tongue has the edge: a dismissal every 18 balls against Ravindra Jadeja; other bowlers need 94.",
+      "edge": "bowler",
+      "restBalls": 3743,
+      "strength": 5.199
+     },
+     "sample": "72 balls in 3 Tests since 2022. 'Everyone else' = the batter's other 3,743 balls in Tests."
+    }
+   ],
+   "batter": [
+    {
+     "id": "ind-eng-test_m-joe-root-ravindra-jadeja",
+     "tab": "ind-eng",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Joe Root",
+     "batter": "Ravindra Jadeja",
+     "teams": [
+      "England",
+      "India"
+     ],
+     "colors": [
+      "#0B2A6F",
+      "#E8701A"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 272,
+      "runs": 148,
+      "outs": 2,
+      "sr": 54.4,
+      "dots": 72.4,
+      "since": 2022,
+      "matches": 9
+     },
+     "h2h": {
+      "how": {
+       "lbw": 1,
+       "caught and bowled": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 54.4,
+        "b": 51.3
+       },
+       {
+        "label": "Dot balls",
+        "a": 72.4,
+        "b": 70.8,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 136.0,
+        "b": 84.4
+       }
+      ],
+      "verdict": "Ravindra Jadeja has the edge: out every 136 balls against Joe Root, every 84 against everyone else.",
+      "edge": "batter",
+      "restBalls": 3543,
+      "strength": 1.612
+     },
+     "sample": "272 balls in 9 Tests since 2022. 'Everyone else' = the batter's other 3,543 balls in Tests."
+    },
+    {
+     "id": "ind-eng-test_m-joe-root-shubman-gill",
+     "tab": "ind-eng",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Joe Root",
+     "batter": "Shubman Gill",
+     "teams": [
+      "England",
+      "India"
+     ],
+     "colors": [
+      "#0B2A6F",
+      "#E8701A"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 97,
+      "runs": 80,
+      "outs": 0,
+      "sr": 82.5,
+      "dots": 62.9,
+      "since": 2022,
+      "matches": 6
+     },
+     "h2h": {
+      "how": {},
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 82.5,
+        "b": 61.8
+       },
+       {
+        "label": "Dot balls",
+        "a": 62.9,
+        "b": 67.6,
+        "unit": "%"
+       }
+      ],
+      "verdict": "Shubman Gill has the edge: strike rate 82 against Joe Root, 62 against everyone else, and 0 dismissals in 97 balls.",
+      "edge": "batter",
+      "restBalls": 3874,
+      "strength": 1.335
+     },
+     "sample": "97 balls in 6 Tests since 2022. 'Everyone else' = the batter's other 3,874 balls in Tests."
+    },
+    {
+     "id": "ind-eng-test_m-mohammed-siraj-ben-stokes",
+     "tab": "ind-eng",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Mohammed Siraj",
+     "batter": "Ben Stokes",
+     "teams": [
+      "India",
+      "England"
+     ],
+     "colors": [
+      "#0A4DA2",
+      "#C8102E"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 148,
+      "runs": 106,
+      "outs": 2,
+      "sr": 71.6,
+      "dots": 64.9,
+      "since": 2022,
+      "matches": 6
+     },
+     "h2h": {
+      "how": {
+       "caught": 2
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 71.6,
+        "b": 61.0
+       },
+       {
+        "label": "Dot balls",
+        "a": 64.9,
+        "b": 69.4,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 74.0,
+        "b": 53.2
+       }
+      ],
+      "verdict": "Ben Stokes has the edge: strike rate 72 against Mohammed Siraj, 61 against everyone else, out every 74 balls against 53.",
+      "edge": "batter",
+      "restBalls": 3991,
+      "strength": 1.174
+     },
+     "sample": "148 balls in 6 Tests since 2022. 'Everyone else' = the batter's other 3,991 balls in Tests."
+    },
+    {
+     "id": "ind-eng-test_m-tom-hartley-rohit-sharma",
+     "tab": "ind-eng",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Tom Hartley",
+     "batter": "Rohit Sharma",
+     "teams": [
+      "England",
+      "India"
+     ],
+     "colors": [
+      "#0B2A6F",
+      "#E8701A"
+     ],
+     "marquee": 1,
+     "line": {
+      "balls": 207,
+      "runs": 137,
+      "outs": 2,
+      "sr": 66.2,
+      "dots": 70.0,
+      "since": 2022,
+      "matches": 5
+     },
+     "h2h": {
+      "how": {
+       "lbw": 1,
+       "caught": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 66.2,
+        "b": 60.8
+       },
+       {
+        "label": "Dot balls",
+        "a": 70.0,
+        "b": 71.0,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 103.5,
+        "b": 48.4
+       }
+      ],
+      "verdict": "Rohit Sharma has the edge: out every 104 balls against Tom Hartley, every 48 against everyone else.",
+      "edge": "batter",
+      "restBalls": 1838,
+      "strength": 2.14
+     },
+     "sample": "207 balls in 5 Tests since 2022. 'Everyone else' = the batter's other 1,838 balls in Tests."
+    },
+    {
+     "id": "ind-eng-test_m-mohammed-siraj-jonny-bairstow",
+     "tab": "ind-eng",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Mohammed Siraj",
+     "batter": "Jonny Bairstow",
+     "teams": [
+      "India",
+      "England"
+     ],
+     "colors": [
+      "#0A4DA2",
+      "#C8102E"
+     ],
+     "marquee": 1,
+     "line": {
+      "balls": 74,
+      "runs": 99,
+      "outs": 0,
+      "sr": 133.8,
+      "dots": 48.6,
+      "since": 2022,
+      "matches": 3
+     },
+     "h2h": {
+      "how": {},
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 133.8,
+        "b": 75.0
+       },
+       {
+        "label": "Dot balls",
+        "a": 48.6,
+        "b": 65.6,
+        "unit": "%"
+       }
+      ],
+      "verdict": "Jonny Bairstow has the edge: strike rate 134 against Mohammed Siraj, 75 against everyone else, and 0 dismissals in 74 balls.",
+      "edge": "batter",
+      "restBalls": 2030,
+      "strength": 1.784
+     },
+     "sample": "74 balls in 3 Tests since 2022. 'Everyone else' = the batter's other 2,030 balls in Tests."
+    },
+    {
+     "id": "ind-eng-t20i_m-jofra-archer-tilak-varma",
+     "tab": "ind-eng",
+     "comp": "t20i_m",
+     "format": "T20Is",
+     "bowler": "Jofra Archer",
+     "batter": "Tilak Varma",
+     "teams": [
+      "England",
+      "India"
+     ],
+     "colors": [
+      "#0B2A6F",
+      "#E8701A"
+     ],
+     "marquee": 1,
+     "line": {
+      "balls": 35,
+      "runs": 90,
+      "outs": 1,
+      "sr": 257.1,
+      "dots": 28.6,
+      "since": 2022,
+      "matches": 7
+     },
+     "h2h": {
+      "how": {
+       "bowled": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 257.1,
+        "b": 144.2
+       },
+       {
+        "label": "Dot balls",
+        "a": 28.6,
+        "b": 31.7,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 35.0,
+        "b": 31.3
+       }
+      ],
+      "verdict": "Tilak Varma has the edge: strike rate 257 against Jofra Archer, 144 against everyone else, and 1 dismissal in 35 balls.",
+      "edge": "batter",
+      "restBalls": 1251,
+      "strength": 1.783
+     },
+     "sample": "35 balls in 7 T20Is since 2022. 'Everyone else' = the batter's other 1,251 balls in T20Is."
+    }
+   ],
+   "pairs": 136,
+   "held": [],
+   "note": null,
+   "short": null
+  },
+  {
+   "key": "ind-pak",
+   "label": "India v Pakistan",
+   "formats": [
+    "Tests",
+    "ODIs",
+    "T20Is"
+   ],
+   "min": {
+    "Tests": 60,
+    "ODIs": 40,
+    "T20Is": 30
+   },
+   "bowler": [
+    {
+     "id": "ind-pak-odi_m-shaheen-shah-afridi-rohit-sharma",
+     "tab": "ind-pak",
+     "comp": "odi_m",
+     "format": "ODIs",
+     "bowler": "Shaheen Shah Afridi",
+     "batter": "Rohit Sharma",
+     "teams": [
+      "Pakistan",
+      "India"
+     ],
+     "colors": [
+      "#01411C",
+      "#0A4DA2"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 41,
+      "runs": 35,
+      "outs": 3,
+      "sr": 85.4,
+      "dots": 68.3,
+      "since": 2022,
+      "matches": 4
+     },
+     "h2h": {
+      "how": {
+       "bowled": 2,
+       "caught": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 85.4,
+        "b": 108.7
+       },
+       {
+        "label": "Dot balls",
+        "a": 68.3,
+        "b": 56.0,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 13.7,
+        "b": 44.1
+       }
+      ],
+      "verdict": "Shaheen Shah Afridi has the edge: a dismissal every 14 balls against Rohit Sharma; other bowlers need 44.",
+      "edge": "bowler",
+      "restBalls": 2424,
+      "strength": 3.225
+     },
+     "sample": "41 balls in 4 ODIs since 2022. 'Everyone else' = the batter's other 2,424 balls in ODIs."
+    },
+    {
+     "id": "ind-pak-t20i_m-hardik-pandya-mohammad-rizwan",
+     "tab": "ind-pak",
+     "comp": "t20i_m",
+     "format": "T20Is",
+     "bowler": "Hardik Pandya",
+     "batter": "Mohammad Rizwan",
+     "teams": [
+      "India",
+      "Pakistan"
+     ],
+     "colors": [
+      "#0A4DA2",
+      "#01411C"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 30,
+      "runs": 36,
+      "outs": 2,
+      "sr": 120.0,
+      "dots": 40.0,
+      "since": 2022,
+      "matches": 3
+     },
+     "h2h": {
+      "how": {
+       "caught": 2
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 120.0,
+        "b": 123.1
+       },
+       {
+        "label": "Dot balls",
+        "a": 40.0,
+        "b": 33.2,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 15.0,
+        "b": 39.9
+       }
+      ],
+      "verdict": "Hardik Pandya has the edge: a dismissal every 15 balls against Mohammad Rizwan; other bowlers need 40.",
+      "edge": "bowler",
+      "restBalls": 1396,
+      "strength": 2.659
+     },
+     "sample": "30 balls in 3 T20Is since 2022. 'Everyone else' = the batter's other 1,396 balls in T20Is."
+    },
+    {
+     "id": "ind-pak-odi_m-shaheen-shah-afridi-shubman-gill",
+     "tab": "ind-pak",
+     "comp": "odi_m",
+     "format": "ODIs",
+     "bowler": "Shaheen Shah Afridi",
+     "batter": "Shubman Gill",
+     "teams": [
+      "Pakistan",
+      "India"
+     ],
+     "colors": [
+      "#01411C",
+      "#0A4DA2"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 53,
+      "runs": 62,
+      "outs": 2,
+      "sr": 117.0,
+      "dots": 66.0,
+      "since": 2022,
+      "matches": 4
+     },
+     "h2h": {
+      "how": {
+       "caught": 2
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 117.0,
+        "b": 101.5
+       },
+       {
+        "label": "Dot balls",
+        "a": 66.0,
+        "b": 49.2,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 26.5,
+        "b": 63.2
+       }
+      ],
+      "verdict": "Shaheen Shah Afridi has the edge: a dismissal every 26 balls against Shubman Gill; other bowlers need 63.",
+      "edge": "bowler",
+      "restBalls": 3351,
+      "strength": 2.386
+     },
+     "sample": "53 balls in 4 ODIs since 2022. 'Everyone else' = the batter's other 3,351 balls in ODIs."
+    },
+    {
+     "id": "ind-pak-t20i_m-arshdeep-singh-mohammad-rizwan",
+     "tab": "ind-pak",
+     "comp": "t20i_m",
+     "format": "T20Is",
+     "bowler": "Arshdeep Singh",
+     "batter": "Mohammad Rizwan",
+     "teams": [
+      "India",
+      "Pakistan"
+     ],
+     "colors": [
+      "#0A4DA2",
+      "#01411C"
+     ],
+     "marquee": 1,
+     "line": {
+      "balls": 33,
+      "runs": 29,
+      "outs": 1,
+      "sr": 87.9,
+      "dots": 57.6,
+      "since": 2022,
+      "matches": 4
+     },
+     "h2h": {
+      "how": {
+       "caught": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 87.9,
+        "b": 123.9
+       },
+       {
+        "label": "Dot balls",
+        "a": 57.6,
+        "b": 32.7,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 33.0,
+        "b": 38.7
+       }
+      ],
+      "verdict": "Arshdeep Singh keeps Mohammad Rizwan quiet: strike rate 88 in this matchup, 124 against everyone else.",
+      "edge": "bowler",
+      "restBalls": 1393,
+      "strength": 1.41
+     },
+     "sample": "33 balls in 4 T20Is since 2022. 'Everyone else' = the batter's other 1,393 balls in T20Is."
+    }
+   ],
+   "batter": [
+    {
+     "id": "ind-pak-odi_m-shaheen-shah-afridi-virat-kohli",
+     "tab": "ind-pak",
+     "comp": "odi_m",
+     "format": "ODIs",
+     "bowler": "Shaheen Shah Afridi",
+     "batter": "Virat Kohli",
+     "teams": [
+      "Pakistan",
+      "India"
+     ],
+     "colors": [
+      "#01411C",
+      "#0A4DA2"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 43,
+      "runs": 54,
+      "outs": 1,
+      "sr": 125.6,
+      "dots": 32.6,
+      "since": 2022,
+      "matches": 4
+     },
+     "h2h": {
+      "how": {
+       "bowled": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 125.6,
+        "b": 99.9
+       },
+       {
+        "label": "Dot balls",
+        "a": 32.6,
+        "b": 42.6,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 43.0,
+        "b": 54.1
+       }
+      ],
+      "verdict": "Virat Kohli has the edge: strike rate 126 against Shaheen Shah Afridi, 100 against everyone else, and 1 dismissal in 43 balls.",
+      "edge": "batter",
+      "restBalls": 2920,
+      "strength": 1.257
+     },
+     "sample": "43 balls in 4 ODIs since 2022. 'Everyone else' = the batter's other 2,920 balls in ODIs."
+    }
+   ],
+   "pairs": 11,
+   "held": [],
+   "note": null,
+   "short": null
+  },
+  {
+   "key": "ashes",
+   "label": "The Ashes",
+   "formats": [
+    "Tests"
+   ],
+   "min": {
+    "Tests": 60
+   },
+   "bowler": [
+    {
+     "id": "ashes-test_m-pat-cummins-joe-root",
+     "tab": "ashes",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Pat Cummins",
+     "batter": "Joe Root",
+     "teams": [
+      "Australia",
+      "England"
+     ],
+     "colors": [
+      "#00704A",
+      "#C8102E"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 189,
+      "runs": 115,
+      "outs": 6,
+      "sr": 60.8,
+      "dots": 67.7,
+      "since": 2022,
+      "matches": 8
+     },
+     "h2h": {
+      "how": {
+       "caught": 5,
+       "lbw": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 60.8,
+        "b": 64.0
+       },
+       {
+        "label": "Dot balls",
+        "a": 67.7,
+        "b": 63.2,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 31.5,
+        "b": 85.1
+       }
+      ],
+      "verdict": "Pat Cummins has the edge: a dismissal every 32 balls against Joe Root; other bowlers need 85.",
+      "edge": "bowler",
+      "restBalls": 7234,
+      "strength": 2.702
+     },
+     "sample": "189 balls in 8 Tests since 2022. 'Everyone else' = the batter's other 7,234 balls in Tests."
+    },
+    {
+     "id": "ashes-test_m-mitchell-starc-ben-stokes",
+     "tab": "ashes",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Mitchell Starc",
+     "batter": "Ben Stokes",
+     "teams": [
+      "Australia",
+      "England"
+     ],
+     "colors": [
+      "#00704A",
+      "#C8102E"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 265,
+      "runs": 150,
+      "outs": 10,
+      "sr": 56.6,
+      "dots": 71.3,
+      "since": 2022,
+      "matches": 11
+     },
+     "h2h": {
+      "how": {
+       "caught": 7,
+       "bowled": 3
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 56.6,
+        "b": 61.7
+       },
+       {
+        "label": "Dot balls",
+        "a": 71.3,
+        "b": 69.1,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 26.5,
+        "b": 57.8
+       }
+      ],
+      "verdict": "Mitchell Starc has the edge: a dismissal every 26 balls against Ben Stokes; other bowlers need 58.",
+      "edge": "bowler",
+      "restBalls": 3874,
+      "strength": 2.182
+     },
+     "sample": "265 balls in 11 Tests since 2022. 'Everyone else' = the batter's other 3,874 balls in Tests."
+    },
+    {
+     "id": "ashes-test_m-jofra-archer-marnus-labuschagne",
+     "tab": "ashes",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Jofra Archer",
+     "batter": "Marnus Labuschagne",
+     "teams": [
+      "England",
+      "Australia"
+     ],
+     "colors": [
+      "#0B2A6F",
+      "#B8860B"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 70,
+      "runs": 40,
+      "outs": 2,
+      "sr": 57.1,
+      "dots": 71.4,
+      "since": 2022,
+      "matches": 3
+     },
+     "h2h": {
+      "how": {
+       "bowled": 1,
+       "caught": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 57.1,
+        "b": 51.2
+       },
+       {
+        "label": "Dot balls",
+        "a": 71.4,
+        "b": 74.1,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 35.0,
+        "b": 71.5
+       }
+      ],
+      "verdict": "Jofra Archer has the edge: a dismissal every 35 balls against Marnus Labuschagne; other bowlers need 71.",
+      "edge": "bowler",
+      "restBalls": 5289,
+      "strength": 2.042
+     },
+     "sample": "70 balls in 3 Tests since 2022. 'Everyone else' = the batter's other 5,289 balls in Tests."
+    },
+    {
+     "id": "ashes-test_m-ben-stokes-marnus-labuschagne",
+     "tab": "ashes",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Ben Stokes",
+     "batter": "Marnus Labuschagne",
+     "teams": [
+      "England",
+      "Australia"
+     ],
+     "colors": [
+      "#0B2A6F",
+      "#B8860B"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 83,
+      "runs": 54,
+      "outs": 2,
+      "sr": 65.1,
+      "dots": 69.9,
+      "since": 2022,
+      "matches": 7
+     },
+     "h2h": {
+      "how": {
+       "caught": 2
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 65.1,
+        "b": 51.0
+       },
+       {
+        "label": "Dot balls",
+        "a": 69.9,
+        "b": 74.2,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 41.5,
+        "b": 71.3
+       }
+      ],
+      "verdict": "Ben Stokes has the edge: a dismissal every 42 balls against Marnus Labuschagne; other bowlers need 71.",
+      "edge": "bowler",
+      "restBalls": 5276,
+      "strength": 1.718
+     },
+     "sample": "83 balls in 7 Tests since 2022. 'Everyone else' = the batter's other 5,276 balls in Tests."
+    },
+    {
+     "id": "ashes-test_m-josh-hazlewood-joe-root",
+     "tab": "ashes",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Josh Hazlewood",
+     "batter": "Joe Root",
+     "teams": [
+      "Australia",
+      "England"
+     ],
+     "colors": [
+      "#00704A",
+      "#C8102E"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 98,
+      "runs": 54,
+      "outs": 2,
+      "sr": 55.1,
+      "dots": 67.3,
+      "since": 2022,
+      "matches": 4
+     },
+     "h2h": {
+      "how": {
+       "bowled": 2
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 55.1,
+        "b": 64.1
+       },
+       {
+        "label": "Dot balls",
+        "a": 67.3,
+        "b": 63.3,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 49.0,
+        "b": 82.3
+       }
+      ],
+      "verdict": "Josh Hazlewood has the edge: a dismissal every 49 balls against Joe Root; other bowlers need 82.",
+      "edge": "bowler",
+      "restBalls": 7325,
+      "strength": 1.68
+     },
+     "sample": "98 balls in 4 Tests since 2022. 'Everyone else' = the batter's other 7,325 balls in Tests."
+    },
+    {
+     "id": "ashes-test_m-mitchell-starc-harry-brook",
+     "tab": "ashes",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Mitchell Starc",
+     "batter": "Harry Brook",
+     "teams": [
+      "Australia",
+      "England"
+     ],
+     "colors": [
+      "#00704A",
+      "#C8102E"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 176,
+      "runs": 154,
+      "outs": 4,
+      "sr": 87.5,
+      "dots": 54.5,
+      "since": 2022,
+      "matches": 9
+     },
+     "h2h": {
+      "how": {
+       "caught": 4
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 87.5,
+        "b": 86.3
+       },
+       {
+        "label": "Dot balls",
+        "a": 54.5,
+        "b": 56.7,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 44.0,
+        "b": 65.7
+       }
+      ],
+      "verdict": "Mitchell Starc has the edge: a dismissal every 44 balls against Harry Brook; other bowlers need 66.",
+      "edge": "bowler",
+      "restBalls": 4006,
+      "strength": 1.493
+     },
+     "sample": "176 balls in 9 Tests since 2022. 'Everyone else' = the batter's other 4,006 balls in Tests."
+    }
+   ],
+   "batter": [
+    {
+     "id": "ashes-test_m-ben-stokes-travis-head",
+     "tab": "ashes",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Ben Stokes",
+     "batter": "Travis Head",
+     "teams": [
+      "England",
+      "Australia"
+     ],
+     "colors": [
+      "#0B2A6F",
+      "#B8860B"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 88,
+      "runs": 85,
+      "outs": 1,
+      "sr": 96.6,
+      "dots": 56.8,
+      "since": 2022,
+      "matches": 5
+     },
+     "h2h": {
+      "how": {
+       "caught": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 96.6,
+        "b": 78.4
+       },
+       {
+        "label": "Dot balls",
+        "a": 56.8,
+        "b": 61.9,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 88.0,
+        "b": 54.5
+       }
+      ],
+      "verdict": "Travis Head has the edge: strike rate 97 against Ben Stokes, 78 against everyone else, and 1 dismissal in 88 balls.",
+      "edge": "batter",
+      "restBalls": 4307,
+      "strength": 1.232
+     },
+     "sample": "88 balls in 5 Tests since 2022. 'Everyone else' = the batter's other 4,307 balls in Tests."
+    },
+    {
+     "id": "ashes-test_m-joe-root-usman-khawaja",
+     "tab": "ashes",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Joe Root",
+     "batter": "Usman Khawaja",
+     "teams": [
+      "England",
+      "Australia"
+     ],
+     "colors": [
+      "#0B2A6F",
+      "#B8860B"
+     ],
+     "marquee": 1,
+     "line": {
+      "balls": 132,
+      "runs": 90,
+      "outs": 0,
+      "sr": 68.2,
+      "dots": 62.9,
+      "since": 2022,
+      "matches": 5
+     },
+     "h2h": {
+      "how": {},
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 68.2,
+        "b": 47.0
+       },
+       {
+        "label": "Dot balls",
+        "a": 62.9,
+        "b": 73.9,
+        "unit": "%"
+       }
+      ],
+      "verdict": "Usman Khawaja has the edge: strike rate 68 against Joe Root, 47 against everyone else, and 0 dismissals in 132 balls.",
+      "edge": "batter",
+      "restBalls": 6914,
+      "strength": 1.451
+     },
+     "sample": "132 balls in 5 Tests since 2022. 'Everyone else' = the batter's other 6,914 balls in Tests."
+    },
+    {
+     "id": "ashes-test_m-brydon-carse-marnus-labuschagne",
+     "tab": "ashes",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Brydon Carse",
+     "batter": "Marnus Labuschagne",
+     "teams": [
+      "England",
+      "Australia"
+     ],
+     "colors": [
+      "#0B2A6F",
+      "#B8860B"
+     ],
+     "marquee": 1,
+     "line": {
+      "balls": 72,
+      "runs": 52,
+      "outs": 0,
+      "sr": 72.2,
+      "dots": 75.0,
+      "since": 2022,
+      "matches": 5
+     },
+     "h2h": {
+      "how": {},
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 72.2,
+        "b": 51.0
+       },
+       {
+        "label": "Dot balls",
+        "a": 75.0,
+        "b": 74.1,
+        "unit": "%"
+       }
+      ],
+      "verdict": "Marnus Labuschagne has the edge: strike rate 72 against Brydon Carse, 51 against everyone else, and 0 dismissals in 72 balls.",
+      "edge": "batter",
+      "restBalls": 5287,
+      "strength": 1.416
+     },
+     "sample": "72 balls in 5 Tests since 2022. 'Everyone else' = the batter's other 5,287 balls in Tests."
+    },
+    {
+     "id": "ashes-test_m-pat-cummins-moeen-ali",
+     "tab": "ashes",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Pat Cummins",
+     "batter": "Moeen Ali",
+     "teams": [
+      "Australia",
+      "England"
+     ],
+     "colors": [
+      "#00704A",
+      "#C8102E"
+     ],
+     "marquee": 1,
+     "line": {
+      "balls": 84,
+      "runs": 67,
+      "outs": 1,
+      "sr": 79.8,
+      "dots": 67.9,
+      "since": 2022,
+      "matches": 4
+     },
+     "h2h": {
+      "how": {
+       "caught": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 79.8,
+        "b": 58.9
+       },
+       {
+        "label": "Dot balls",
+        "a": 67.9,
+        "b": 65.1,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 84.0,
+        "b": 32.0
+       }
+      ],
+      "verdict": "Moeen Ali has the edge: strike rate 80 against Pat Cummins, 59 against everyone else, and 1 dismissal in 84 balls.",
+      "edge": "batter",
+      "restBalls": 192,
+      "strength": 1.355
+     },
+     "sample": "84 balls in 4 Tests since 2022. 'Everyone else' = the batter's other 192 balls in Tests."
+    },
+    {
+     "id": "ashes-test_m-nathan-lyon-joe-root",
+     "tab": "ashes",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Nathan Lyon",
+     "batter": "Joe Root",
+     "teams": [
+      "Australia",
+      "England"
+     ],
+     "colors": [
+      "#00704A",
+      "#C8102E"
+     ],
+     "marquee": 1,
+     "line": {
+      "balls": 102,
+      "runs": 81,
+      "outs": 1,
+      "sr": 79.4,
+      "dots": 51.0,
+      "since": 2022,
+      "matches": 3
+     },
+     "h2h": {
+      "how": {
+       "stumped": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 79.4,
+        "b": 63.7
+       },
+       {
+        "label": "Dot balls",
+        "a": 51.0,
+        "b": 63.5,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 102.0,
+        "b": 81.3
+       }
+      ],
+      "verdict": "Joe Root has the edge: strike rate 79 against Nathan Lyon, 64 against everyone else, and 1 dismissal in 102 balls.",
+      "edge": "batter",
+      "restBalls": 7321,
+      "strength": 1.246
+     },
+     "sample": "102 balls in 3 Tests since 2022. 'Everyone else' = the batter's other 7,321 balls in Tests."
+    },
+    {
+     "id": "ashes-test_m-josh-hazlewood-zak-crawley",
+     "tab": "ashes",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Josh Hazlewood",
+     "batter": "Zak Crawley",
+     "teams": [
+      "Australia",
+      "England"
+     ],
+     "colors": [
+      "#00704A",
+      "#C8102E"
+     ],
+     "marquee": 1,
+     "line": {
+      "balls": 76,
+      "runs": 65,
+      "outs": 0,
+      "sr": 85.5,
+      "dots": 53.9,
+      "since": 2022,
+      "matches": 4
+     },
+     "h2h": {
+      "how": {},
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 85.5,
+        "b": 69.7
+       },
+       {
+        "label": "Dot balls",
+        "a": 53.9,
+        "b": 68.0,
+        "unit": "%"
+       }
+      ],
+      "verdict": "Zak Crawley has the edge: strike rate 86 against Josh Hazlewood, 70 against everyone else, and 0 dismissals in 76 balls.",
+      "edge": "batter",
+      "restBalls": 3970,
+      "strength": 1.227
+     },
+     "sample": "76 balls in 4 Tests since 2022. 'Everyone else' = the batter's other 3,970 balls in Tests."
+    }
+   ],
+   "pairs": 99,
+   "held": [],
+   "note": null,
+   "short": null
+  },
+  {
+   "key": "ipl",
+   "label": "IPL",
+   "formats": [
+    "IPL"
+   ],
+   "min": {
+    "IPL": 30
+   },
+   "bowler": [
+    {
+     "id": "ipl-ipl-hardik-pandya-jos-buttler",
+     "tab": "ipl",
+     "comp": "ipl",
+     "format": "IPL",
+     "bowler": "Hardik Pandya",
+     "batter": "Jos Buttler",
+     "teams": [
+      "Mumbai Indians",
+      "Gujarat Titans"
+     ],
+     "colors": [
+      "#004BA0",
+      "#1B2133"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 31,
+      "runs": 50,
+      "outs": 3,
+      "sr": 161.3,
+      "dots": 32.3,
+      "since": 2022,
+      "matches": 7
+     },
+     "h2h": {
+      "how": {
+       "caught": 2,
+       "lbw": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 161.3,
+        "b": 149.3
+       },
+       {
+        "label": "Dot balls",
+        "a": 32.3,
+        "b": 35.9,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 10.3,
+        "b": 31.4
+       }
+      ],
+      "verdict": "Hardik Pandya has the edge: a dismissal every 10 balls against Jos Buttler; other bowlers need 31.",
+      "edge": "bowler",
+      "restBalls": 1760,
+      "strength": 3.041
+     },
+     "sample": "31 balls in 7 IPL matches since 2022. 'Everyone else' = the batter's other 1,760 balls in IPL."
+    },
+    {
+     "id": "ipl-ipl-pat-cummins-jos-buttler",
+     "tab": "ipl",
+     "comp": "ipl",
+     "format": "IPL",
+     "bowler": "Pat Cummins",
+     "batter": "Jos Buttler",
+     "teams": [
+      "Sunrisers Hyderabad",
+      "Gujarat Titans"
+     ],
+     "colors": [
+      "#C0461A",
+      "#1B2133"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 31,
+      "runs": 43,
+      "outs": 3,
+      "sr": 138.7,
+      "dots": 41.9,
+      "since": 2022,
+      "matches": 4
+     },
+     "h2h": {
+      "how": {
+       "caught": 3
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 138.7,
+        "b": 149.7
+       },
+       {
+        "label": "Dot balls",
+        "a": 41.9,
+        "b": 35.7,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 10.3,
+        "b": 31.4
+       }
+      ],
+      "verdict": "Pat Cummins has the edge: a dismissal every 10 balls against Jos Buttler; other bowlers need 31.",
+      "edge": "bowler",
+      "restBalls": 1760,
+      "strength": 3.041
+     },
+     "sample": "31 balls in 4 IPL matches since 2022. 'Everyone else' = the batter's other 1,760 balls in IPL."
+    },
+    {
+     "id": "ipl-ipl-kagiso-rabada-suryakumar-yadav",
+     "tab": "ipl",
+     "comp": "ipl",
+     "format": "IPL",
+     "bowler": "Kagiso Rabada",
+     "batter": "Suryakumar Yadav",
+     "teams": [
+      "Gujarat Titans",
+      "Mumbai Indians"
+     ],
+     "colors": [
+      "#1B2133",
+      "#004BA0"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 32,
+      "runs": 59,
+      "outs": 2,
+      "sr": 184.4,
+      "dots": 31.2,
+      "since": 2022,
+      "matches": 4
+     },
+     "h2h": {
+      "how": {
+       "caught": 1,
+       "bowled": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 184.4,
+        "b": 164.5
+       },
+       {
+        "label": "Dot balls",
+        "a": 31.2,
+        "b": 31.7,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 16.0,
+        "b": 25.0
+       }
+      ],
+      "verdict": "Kagiso Rabada has the edge: a dismissal every 16 balls against Suryakumar Yadav; other bowlers need 25.",
+      "edge": "bowler",
+      "restBalls": 1326,
+      "strength": 1.564
+     },
+     "sample": "32 balls in 4 IPL matches since 2022. 'Everyone else' = the batter's other 1,326 balls in IPL."
+    },
+    {
+     "id": "ipl-ipl-kagiso-rabada-virat-kohli",
+     "tab": "ipl",
+     "comp": "ipl",
+     "format": "IPL",
+     "bowler": "Kagiso Rabada",
+     "batter": "Virat Kohli",
+     "teams": [
+      "Gujarat Titans",
+      "Royal Challengers Bengaluru"
+     ],
+     "colors": [
+      "#1B2133",
+      "#C8102E"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 47,
+      "runs": 99,
+      "outs": 2,
+      "sr": 210.6,
+      "dots": 31.9,
+      "since": 2022,
+      "matches": 6
+     },
+     "h2h": {
+      "how": {
+       "caught": 2
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 210.6,
+        "b": 144.5
+       },
+       {
+        "label": "Dot balls",
+        "a": 31.9,
+        "b": 29.6,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 23.5,
+        "b": 34.6
+       }
+      ],
+      "verdict": "Kagiso Rabada has the edge: a dismissal every 24 balls against Virat Kohli; other bowlers need 35.",
+      "edge": "bowler",
+      "restBalls": 2044,
+      "strength": 1.474
+     },
+     "sample": "47 balls in 6 IPL matches since 2022. 'Everyone else' = the batter's other 2,044 balls in IPL."
+    },
+    {
+     "id": "ipl-ipl-rashid-khan-heinrich-klaasen",
+     "tab": "ipl",
+     "comp": "ipl",
+     "format": "IPL",
+     "bowler": "Rashid Khan",
+     "batter": "Heinrich Klaasen",
+     "teams": [
+      "Gujarat Titans",
+      "Sunrisers Hyderabad"
+     ],
+     "colors": [
+      "#1B2133",
+      "#C0461A"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 32,
+      "runs": 46,
+      "outs": 1,
+      "sr": 143.8,
+      "dots": 28.1,
+      "since": 2022,
+      "matches": 4
+     },
+     "h2h": {
+      "how": {
+       "bowled": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 143.8,
+        "b": 169.8
+       },
+       {
+        "label": "Dot balls",
+        "a": 28.1,
+        "b": 24.3,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 32.0,
+        "b": 27.3
+       }
+      ],
+      "verdict": "Rashid Khan keeps Heinrich Klaasen quiet: strike rate 144 in this matchup, 170 against everyone else.",
+      "edge": "bowler",
+      "restBalls": 1173,
+      "strength": 1.181
+     },
+     "sample": "32 balls in 4 IPL matches since 2022. 'Everyone else' = the batter's other 1,173 balls in IPL."
+    },
+    {
+     "id": "ipl-ipl-bhuvneshwar-kumar-shubman-gill",
+     "tab": "ipl",
+     "comp": "ipl",
+     "format": "IPL",
+     "bowler": "Bhuvneshwar Kumar",
+     "batter": "Shubman Gill",
+     "teams": [
+      "Royal Challengers Bengaluru",
+      "Gujarat Titans"
+     ],
+     "colors": [
+      "#C8102E",
+      "#1B2133"
+     ],
+     "marquee": 1,
+     "line": {
+      "balls": 51,
+      "runs": 54,
+      "outs": 5,
+      "sr": 105.9,
+      "dots": 52.9,
+      "since": 2022,
+      "matches": 9
+     },
+     "h2h": {
+      "how": {
+       "caught": 4,
+       "bowled": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 105.9,
+        "b": 153.8
+       },
+       {
+        "label": "Dot balls",
+        "a": 52.9,
+        "b": 28.3,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 10.2,
+        "b": 33.9
+       }
+      ],
+      "verdict": "Bhuvneshwar Kumar has the edge: a dismissal every 10 balls against Shubman Gill; other bowlers need 34.",
+      "edge": "bowler",
+      "restBalls": 2033,
+      "strength": 3.322
+     },
+     "sample": "51 balls in 9 IPL matches since 2022. 'Everyone else' = the batter's other 2,033 balls in IPL."
+    }
+   ],
+   "batter": [
+    {
+     "id": "ipl-ipl-mitchell-starc-virat-kohli",
+     "tab": "ipl",
+     "comp": "ipl",
+     "format": "IPL",
+     "bowler": "Mitchell Starc",
+     "batter": "Virat Kohli",
+     "teams": [
+      "Delhi Capitals",
+      "Royal Challengers Bengaluru"
+     ],
+     "colors": [
+      "#17449B",
+      "#C8102E"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 31,
+      "runs": 59,
+      "outs": 0,
+      "sr": 190.3,
+      "dots": 25.8,
+      "since": 2022,
+      "matches": 4
+     },
+     "h2h": {
+      "how": {},
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 190.3,
+        "b": 145.3
+       },
+       {
+        "label": "Dot balls",
+        "a": 25.8,
+        "b": 29.7,
+        "unit": "%"
+       }
+      ],
+      "verdict": "Virat Kohli has the edge: strike rate 190 against Mitchell Starc, 145 against everyone else, and 0 dismissals in 31 balls.",
+      "edge": "batter",
+      "restBalls": 2060,
+      "strength": 1.31
+     },
+     "sample": "31 balls in 4 IPL matches since 2022. 'Everyone else' = the batter's other 2,060 balls in IPL."
+    },
+    {
+     "id": "ipl-ipl-kuldeep-yadav-shubman-gill",
+     "tab": "ipl",
+     "comp": "ipl",
+     "format": "IPL",
+     "bowler": "Kuldeep Yadav",
+     "batter": "Shubman Gill",
+     "teams": [
+      "Delhi Capitals",
+      "Gujarat Titans"
+     ],
+     "colors": [
+      "#17449B",
+      "#1B2133"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 38,
+      "runs": 73,
+      "outs": 0,
+      "sr": 192.1,
+      "dots": 15.8,
+      "since": 2022,
+      "matches": 3
+     },
+     "h2h": {
+      "how": {},
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 192.1,
+        "b": 151.9
+       },
+       {
+        "label": "Dot balls",
+        "a": 15.8,
+        "b": 29.1,
+        "unit": "%"
+       }
+      ],
+      "verdict": "Shubman Gill has the edge: strike rate 192 against Kuldeep Yadav, 152 against everyone else, and 0 dismissals in 38 balls.",
+      "edge": "batter",
+      "restBalls": 2046,
+      "strength": 1.265
+     },
+     "sample": "38 balls in 3 IPL matches since 2022. 'Everyone else' = the batter's other 2,046 balls in IPL."
+    },
+    {
+     "id": "ipl-ipl-kagiso-rabada-shubman-gill",
+     "tab": "ipl",
+     "comp": "ipl",
+     "format": "IPL",
+     "bowler": "Kagiso Rabada",
+     "batter": "Shubman Gill",
+     "teams": [
+      "Punjab Kings",
+      "Gujarat Titans"
+     ],
+     "colors": [
+      "#B5121B",
+      "#1B2133"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 36,
+      "runs": 66,
+      "outs": 1,
+      "sr": 183.3,
+      "dots": 22.2,
+      "since": 2022,
+      "matches": 5
+     },
+     "h2h": {
+      "how": {
+       "caught": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 183.3,
+        "b": 152.1
+       },
+       {
+        "label": "Dot balls",
+        "a": 22.2,
+        "b": 29.0,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 36.0,
+        "b": 32.0
+       }
+      ],
+      "verdict": "Shubman Gill has the edge: strike rate 183 against Kagiso Rabada, 152 against everyone else, and 1 dismissal in 36 balls.",
+      "edge": "batter",
+      "restBalls": 2048,
+      "strength": 1.205
+     },
+     "sample": "36 balls in 5 IPL matches since 2022. 'Everyone else' = the batter's other 2,048 balls in IPL."
+    },
+    {
+     "id": "ipl-ipl-jofra-archer-virat-kohli",
+     "tab": "ipl",
+     "comp": "ipl",
+     "format": "IPL",
+     "bowler": "Jofra Archer",
+     "batter": "Virat Kohli",
+     "teams": [
+      "Rajasthan Royals",
+      "Royal Challengers Bengaluru"
+     ],
+     "colors": [
+      "#C2186F",
+      "#141414"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 37,
+      "runs": 62,
+      "outs": 1,
+      "sr": 167.6,
+      "dots": 37.8,
+      "since": 2022,
+      "matches": 4
+     },
+     "h2h": {
+      "how": {
+       "caught": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 167.6,
+        "b": 145.6
+       },
+       {
+        "label": "Dot balls",
+        "a": 37.8,
+        "b": 29.5,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 37.0,
+        "b": 34.2
+       }
+      ],
+      "verdict": "Virat Kohli has the edge: strike rate 168 against Jofra Archer, 146 against everyone else, and 1 dismissal in 37 balls.",
+      "edge": "batter",
+      "restBalls": 2054,
+      "strength": 1.151
+     },
+     "sample": "37 balls in 4 IPL matches since 2022. 'Everyone else' = the batter's other 2,054 balls in IPL."
+    },
+    {
+     "id": "ipl-ipl-kagiso-rabada-devdutt-padikkal",
+     "tab": "ipl",
+     "comp": "ipl",
+     "format": "IPL",
+     "bowler": "Kagiso Rabada",
+     "batter": "Devdutt Padikkal",
+     "teams": [
+      "Gujarat Titans",
+      "Royal Challengers Bengaluru"
+     ],
+     "colors": [
+      "#1B2133",
+      "#C8102E"
+     ],
+     "marquee": 1,
+     "line": {
+      "balls": 34,
+      "runs": 77,
+      "outs": 1,
+      "sr": 226.5,
+      "dots": 20.6,
+      "since": 2022,
+      "matches": 7
+     },
+     "h2h": {
+      "how": {
+       "caught": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 226.5,
+        "b": 135.8
+       },
+       {
+        "label": "Dot balls",
+        "a": 20.6,
+        "b": 38.9,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 34.0,
+        "b": 17.2
+       }
+      ],
+      "verdict": "Devdutt Padikkal has the edge: strike rate 226 against Kagiso Rabada, 136 against everyone else, and 1 dismissal in 34 balls.",
+      "edge": "batter",
+      "restBalls": 964,
+      "strength": 1.668
+     },
+     "sample": "34 balls in 7 IPL matches since 2022. 'Everyone else' = the batter's other 964 balls in IPL."
+    },
+    {
+     "id": "ipl-ipl-ravi-ashwin-hardik-pandya",
+     "tab": "ipl",
+     "comp": "ipl",
+     "format": "IPL",
+     "bowler": "Ravi Ashwin",
+     "batter": "Hardik Pandya",
+     "teams": [
+      "Rajasthan Royals",
+      "Mumbai Indians"
+     ],
+     "colors": [
+      "#C2186F",
+      "#004BA0"
+     ],
+     "marquee": 1,
+     "line": {
+      "balls": 36,
+      "runs": 67,
+      "outs": 0,
+      "sr": 186.1,
+      "dots": 13.9,
+      "since": 2022,
+      "matches": 6
+     },
+     "h2h": {
+      "how": {},
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 186.1,
+        "b": 137.8
+       },
+       {
+        "label": "Dot balls",
+        "a": 13.9,
+        "b": 33.0,
+        "unit": "%"
+       }
+      ],
+      "verdict": "Hardik Pandya has the edge: strike rate 186 against Ravi Ashwin, 138 against everyone else, and 0 dismissals in 36 balls.",
+      "edge": "batter",
+      "restBalls": 1025,
+      "strength": 1.351
+     },
+     "sample": "36 balls in 6 IPL matches since 2022. 'Everyone else' = the batter's other 1,025 balls in IPL."
+    }
+   ],
+   "pairs": 234,
+   "held": [],
+   "note": null,
+   "short": null
+  },
+  {
+   "key": "wpl",
+   "label": "WPL",
+   "formats": [
+    "WPL"
+   ],
+   "min": {
+    "WPL": 30
+   },
+   "bowler": [
+    {
+     "id": "wpl-wpl-sophie-ecclestone-laura-wolvaardt",
+     "tab": "wpl",
+     "comp": "wpl",
+     "format": "WPL",
+     "bowler": "Sophie Ecclestone",
+     "batter": "Laura Wolvaardt",
+     "teams": [
+      "UP Warriorz",
+      "Delhi Capitals"
+     ],
+     "colors": [
+      "#7A2E8E",
+      "#17449B"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 30,
+      "runs": 30,
+      "outs": 3,
+      "sr": 100.0,
+      "dots": 50.0,
+      "since": 2022,
+      "matches": 6
+     },
+     "h2h": {
+      "how": {
+       "caught": 1,
+       "stumped": 1,
+       "bowled": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 100.0,
+        "b": 132.1
+       },
+       {
+        "label": "Dot balls",
+        "a": 50.0,
+        "b": 34.2,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 10.0,
+        "b": 34.0
+       }
+      ],
+      "verdict": "Sophie Ecclestone has the edge: a dismissal every 10 balls against Laura Wolvaardt; other bowlers need 34.",
+      "edge": "bowler",
+      "restBalls": 476,
+      "strength": 3.4
+     },
+     "sample": "30 balls in 6 WPL matches since 2022. 'Everyone else' = the batter's other 476 balls in WPL."
+    },
+    {
+     "id": "wpl-wpl-sophie-ecclestone-ellyse-perry",
+     "tab": "wpl",
+     "comp": "wpl",
+     "format": "WPL",
+     "bowler": "Sophie Ecclestone",
+     "batter": "Ellyse Perry",
+     "teams": [
+      "UP Warriorz",
+      "Royal Challengers Bengaluru"
+     ],
+     "colors": [
+      "#7A2E8E",
+      "#D1171B"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 38,
+      "runs": 35,
+      "outs": 2,
+      "sr": 92.1,
+      "dots": 42.1,
+      "since": 2022,
+      "matches": 6
+     },
+     "h2h": {
+      "how": {
+       "caught": 2
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 92.1,
+        "b": 135.2
+       },
+       {
+        "label": "Dot balls",
+        "a": 42.1,
+        "b": 33.8,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 19.0,
+        "b": 63.0
+       }
+      ],
+      "verdict": "Sophie Ecclestone has the edge: a dismissal every 19 balls against Ellyse Perry; other bowlers need 63.",
+      "edge": "bowler",
+      "restBalls": 693,
+      "strength": 3.316
+     },
+     "sample": "38 balls in 6 WPL matches since 2022. 'Everyone else' = the batter's other 693 balls in WPL."
+    },
+    {
+     "id": "wpl-wpl-marizanne-kapp-nat-sciver-brunt",
+     "tab": "wpl",
+     "comp": "wpl",
+     "format": "WPL",
+     "bowler": "Marizanne Kapp",
+     "batter": "Nat Sciver-Brunt",
+     "teams": [
+      "Delhi Capitals",
+      "Mumbai Indians"
+     ],
+     "colors": [
+      "#17449B",
+      "#D1AB3E"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 40,
+      "runs": 32,
+      "outs": 1,
+      "sr": 80.0,
+      "dots": 62.5,
+      "since": 2022,
+      "matches": 8
+     },
+     "h2h": {
+      "how": {
+       "bowled": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 80.0,
+        "b": 146.9
+       },
+       {
+        "label": "Dot balls",
+        "a": 62.5,
+        "b": 32.8,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 40.0,
+        "b": 37.3
+       }
+      ],
+      "verdict": "Marizanne Kapp keeps Nat Sciver-Brunt quiet: strike rate 80 in this matchup, 147 against everyone else.",
+      "edge": "bowler",
+      "restBalls": 896,
+      "strength": 1.836
+     },
+     "sample": "40 balls in 8 WPL matches since 2022. 'Everyone else' = the batter's other 896 balls in WPL."
+    },
+    {
+     "id": "wpl-wpl-hayley-matthews-smriti-mandhana",
+     "tab": "wpl",
+     "comp": "wpl",
+     "format": "WPL",
+     "bowler": "Hayley Matthews",
+     "batter": "Smriti Mandhana",
+     "teams": [
+      "Mumbai Indians",
+      "Royal Challengers Bengaluru"
+     ],
+     "colors": [
+      "#004BA0",
+      "#D1171B"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 35,
+      "runs": 31,
+      "outs": 2,
+      "sr": 88.6,
+      "dots": 57.1,
+      "since": 2022,
+      "matches": 7
+     },
+     "h2h": {
+      "how": {
+       "caught": 2
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 88.6,
+        "b": 139.1
+       },
+       {
+        "label": "Dot balls",
+        "a": 57.1,
+        "b": 42.5,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 17.5,
+        "b": 23.0
+       }
+      ],
+      "verdict": "Hayley Matthews keeps Smriti Mandhana quiet: strike rate 89 in this matchup, 139 against everyone else.",
+      "edge": "bowler",
+      "restBalls": 713,
+      "strength": 1.57
+     },
+     "sample": "35 balls in 7 WPL matches since 2022. 'Everyone else' = the batter's other 713 balls in WPL."
+    },
+    {
+     "id": "wpl-wpl-marizanne-kapp-harmanpreet-kaur",
+     "tab": "wpl",
+     "comp": "wpl",
+     "format": "WPL",
+     "bowler": "Marizanne Kapp",
+     "batter": "Harmanpreet Kaur",
+     "teams": [
+      "Delhi Capitals",
+      "Mumbai Indians"
+     ],
+     "colors": [
+      "#17449B",
+      "#D1AB3E"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 36,
+      "runs": 34,
+      "outs": 1,
+      "sr": 94.4,
+      "dots": 44.4,
+      "since": 2022,
+      "matches": 7
+     },
+     "h2h": {
+      "how": {
+       "caught": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 94.4,
+        "b": 147.8
+       },
+       {
+        "label": "Dot balls",
+        "a": 44.4,
+        "b": 33.5,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 36.0,
+        "b": 34.1
+       }
+      ],
+      "verdict": "Marizanne Kapp keeps Harmanpreet Kaur quiet: strike rate 94 in this matchup, 148 against everyone else.",
+      "edge": "bowler",
+      "restBalls": 784,
+      "strength": 1.566
+     },
+     "sample": "36 balls in 7 WPL matches since 2022. 'Everyone else' = the batter's other 784 balls in WPL."
+    },
+    {
+     "id": "wpl-wpl-nat-sciver-brunt-smriti-mandhana",
+     "tab": "wpl",
+     "comp": "wpl",
+     "format": "WPL",
+     "bowler": "Nat Sciver-Brunt",
+     "batter": "Smriti Mandhana",
+     "teams": [
+      "Mumbai Indians",
+      "Royal Challengers Bengaluru"
+     ],
+     "colors": [
+      "#004BA0",
+      "#D1171B"
+     ],
+     "marquee": 2,
+     "line": {
+      "balls": 35,
+      "runs": 39,
+      "outs": 2,
+      "sr": 111.4,
+      "dots": 57.1,
+      "since": 2022,
+      "matches": 9
+     },
+     "h2h": {
+      "how": {
+       "caught": 2
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 111.4,
+        "b": 138.0
+       },
+       {
+        "label": "Dot balls",
+        "a": 57.1,
+        "b": 42.5,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 17.5,
+        "b": 23.0
+       }
+      ],
+      "verdict": "Nat Sciver-Brunt keeps Smriti Mandhana quiet: strike rate 111 in this matchup, 138 against everyone else.",
+      "edge": "bowler",
+      "restBalls": 713,
+      "strength": 1.239
+     },
+     "sample": "35 balls in 9 WPL matches since 2022. 'Everyone else' = the batter's other 713 balls in WPL."
+    }
+   ],
+   "batter": [
+    {
+     "id": "wpl-wpl-nat-sciver-brunt-jemimah-rodrigues",
+     "tab": "wpl",
+     "comp": "wpl",
+     "format": "WPL",
+     "bowler": "Nat Sciver-Brunt",
+     "batter": "Jemimah Rodrigues",
+     "teams": [
+      "Mumbai Indians",
+      "Delhi Capitals"
+     ],
+     "colors": [
+      "#004BA0",
+      "#EF1B23"
+     ],
+     "marquee": 1,
+     "line": {
+      "balls": 31,
+      "runs": 67,
+      "outs": 1,
+      "sr": 216.1,
+      "dots": 22.6,
+      "since": 2022,
+      "matches": 5
+     },
+     "h2h": {
+      "how": {
+       "caught": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 216.1,
+        "b": 135.9
+       },
+       {
+        "label": "Dot balls",
+        "a": 22.6,
+        "b": 29.9,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 31.0,
+        "b": 20.7
+       }
+      ],
+      "verdict": "Jemimah Rodrigues has the edge: strike rate 216 against Nat Sciver-Brunt, 136 against everyone else, and 1 dismissal in 31 balls.",
+      "edge": "batter",
+      "restBalls": 518,
+      "strength": 1.59
+     },
+     "sample": "31 balls in 5 WPL matches since 2022. 'Everyone else' = the batter's other 518 balls in WPL."
+    },
+    {
+     "id": "wpl-wpl-rajeshwari-gayakwad-harmanpreet-kaur",
+     "tab": "wpl",
+     "comp": "wpl",
+     "format": "WPL",
+     "bowler": "Rajeshwari Gayakwad",
+     "batter": "Harmanpreet Kaur",
+     "teams": [
+      "Gujarat Giants",
+      "Mumbai Indians"
+     ],
+     "colors": [
+      "#F26722",
+      "#004BA0"
+     ],
+     "marquee": 1,
+     "line": {
+      "balls": 34,
+      "runs": 75,
+      "outs": 0,
+      "sr": 220.6,
+      "dots": 17.6,
+      "since": 2022,
+      "matches": 5
+     },
+     "h2h": {
+      "how": {},
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 220.6,
+        "b": 142.2
+       },
+       {
+        "label": "Dot balls",
+        "a": 17.6,
+        "b": 34.7,
+        "unit": "%"
+       }
+      ],
+      "verdict": "Harmanpreet Kaur has the edge: strike rate 221 against Rajeshwari Gayakwad, 142 against everyone else, and 0 dismissals in 34 balls.",
+      "edge": "batter",
+      "restBalls": 786,
+      "strength": 1.551
+     },
+     "sample": "34 balls in 5 WPL matches since 2022. 'Everyone else' = the batter's other 786 balls in WPL."
+    },
+    {
+     "id": "wpl-wpl-deepti-sharma-ellyse-perry",
+     "tab": "wpl",
+     "comp": "wpl",
+     "format": "WPL",
+     "bowler": "Deepti Sharma",
+     "batter": "Ellyse Perry",
+     "teams": [
+      "UP Warriorz",
+      "Royal Challengers Bengaluru"
+     ],
+     "colors": [
+      "#7A2E8E",
+      "#D1171B"
+     ],
+     "marquee": 1,
+     "line": {
+      "balls": 35,
+      "runs": 64,
+      "outs": 1,
+      "sr": 182.9,
+      "dots": 22.9,
+      "since": 2022,
+      "matches": 4
+     },
+     "h2h": {
+      "how": {
+       "caught": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 182.9,
+        "b": 130.5
+       },
+       {
+        "label": "Dot balls",
+        "a": 22.9,
+        "b": 34.8,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 35.0,
+        "b": 58.0
+       }
+      ],
+      "verdict": "Ellyse Perry has the edge: strike rate 183 against Deepti Sharma, 130 against everyone else, and 1 dismissal in 35 balls.",
+      "edge": "batter",
+      "restBalls": 696,
+      "strength": 1.402
+     },
+     "sample": "35 balls in 4 WPL matches since 2022. 'Everyone else' = the batter's other 696 balls in WPL."
+    },
+    {
+     "id": "wpl-wpl-jess-jonassen-ellyse-perry",
+     "tab": "wpl",
+     "comp": "wpl",
+     "format": "WPL",
+     "bowler": "Jess Jonassen",
+     "batter": "Ellyse Perry",
+     "teams": [
+      "Delhi Capitals",
+      "Royal Challengers Bengaluru"
+     ],
+     "colors": [
+      "#17449B",
+      "#D1171B"
+     ],
+     "marquee": 1,
+     "line": {
+      "balls": 38,
+      "runs": 69,
+      "outs": 0,
+      "sr": 181.6,
+      "dots": 26.3,
+      "since": 2022,
+      "matches": 6
+     },
+     "h2h": {
+      "how": {},
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 181.6,
+        "b": 130.3
+       },
+       {
+        "label": "Dot balls",
+        "a": 26.3,
+        "b": 34.6,
+        "unit": "%"
+       }
+      ],
+      "verdict": "Ellyse Perry has the edge: strike rate 182 against Jess Jonassen, 130 against everyone else, and 0 dismissals in 38 balls.",
+      "edge": "batter",
+      "restBalls": 693,
+      "strength": 1.394
+     },
+     "sample": "38 balls in 6 WPL matches since 2022. 'Everyone else' = the batter's other 693 balls in WPL."
+    },
+    {
+     "id": "wpl-wpl-deepti-sharma-hayley-matthews",
+     "tab": "wpl",
+     "comp": "wpl",
+     "format": "WPL",
+     "bowler": "Deepti Sharma",
+     "batter": "Hayley Matthews",
+     "teams": [
+      "UP Warriorz",
+      "Mumbai Indians"
+     ],
+     "colors": [
+      "#7A2E8E",
+      "#004BA0"
+     ],
+     "marquee": 1,
+     "line": {
+      "balls": 34,
+      "runs": 55,
+      "outs": 0,
+      "sr": 161.8,
+      "dots": 29.4,
+      "since": 2022,
+      "matches": 6
+     },
+     "h2h": {
+      "how": {},
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 161.8,
+        "b": 119.9
+       },
+       {
+        "label": "Dot balls",
+        "a": 29.4,
+        "b": 50.1,
+        "unit": "%"
+       }
+      ],
+      "verdict": "Hayley Matthews has the edge: strike rate 162 against Deepti Sharma, 120 against everyone else, and 0 dismissals in 34 balls.",
+      "edge": "batter",
+      "restBalls": 677,
+      "strength": 1.349
+     },
+     "sample": "34 balls in 6 WPL matches since 2022. 'Everyone else' = the batter's other 677 balls in WPL."
+    },
+    {
+     "id": "wpl-wpl-ashleigh-gardner-harmanpreet-kaur",
+     "tab": "wpl",
+     "comp": "wpl",
+     "format": "WPL",
+     "bowler": "Ashleigh Gardner",
+     "batter": "Harmanpreet Kaur",
+     "teams": [
+      "Gujarat Giants",
+      "Mumbai Indians"
+     ],
+     "colors": [
+      "#F26722",
+      "#004BA0"
+     ],
+     "marquee": 1,
+     "line": {
+      "balls": 50,
+      "runs": 91,
+      "outs": 1,
+      "sr": 182.0,
+      "dots": 20.0,
+      "since": 2022,
+      "matches": 7
+     },
+     "h2h": {
+      "how": {
+       "caught": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 182.0,
+        "b": 143.1
+       },
+       {
+        "label": "Dot balls",
+        "a": 20.0,
+        "b": 34.9,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 50.0,
+        "b": 33.5
+       }
+      ],
+      "verdict": "Harmanpreet Kaur has the edge: strike rate 182 against Ashleigh Gardner, 143 against everyone else, and 1 dismissal in 50 balls.",
+      "edge": "batter",
+      "restBalls": 770,
+      "strength": 1.272
+     },
+     "sample": "50 balls in 7 WPL matches since 2022. 'Everyone else' = the batter's other 770 balls in WPL."
+    }
+   ],
+   "pairs": 76,
+   "held": [],
+   "note": "WPL: four seasons, a smaller sample than the IPL.",
+   "short": null
+  },
+  {
+   "key": "bbl",
+   "label": "BBL",
+   "formats": [
+    "BBL"
+   ],
+   "min": {
+    "BBL": 30
+   },
+   "bowler": [
+    {
+     "id": "bbl-bbl-kane-richardson-glenn-maxwell",
+     "tab": "bbl",
+     "comp": "bbl",
+     "format": "BBL",
+     "bowler": "Kane Richardson",
+     "batter": "Glenn Maxwell",
+     "teams": [
+      "Melbourne Renegades",
+      "Melbourne Stars"
+     ],
+     "colors": [
+      "#E4002B",
+      "#00A651"
+     ],
+     "marquee": 1,
+     "line": {
+      "balls": 32,
+      "runs": 42,
+      "outs": 2,
+      "sr": 131.2,
+      "dots": 46.9,
+      "since": 2022,
+      "matches": 4
+     },
+     "h2h": {
+      "how": {
+       "caught": 1,
+       "bowled": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 131.2,
+        "b": 172.4
+       },
+       {
+        "label": "Dot balls",
+        "a": 46.9,
+        "b": 32.0,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 16.0,
+        "b": 24.7
+       }
+      ],
+      "verdict": "Kane Richardson has the edge: a dismissal every 16 balls against Glenn Maxwell; other bowlers need 25.",
+      "edge": "bowler",
+      "restBalls": 518,
+      "strength": 1.542
+     },
+     "sample": "32 balls in 4 BBL matches since 2022. 'Everyone else' = the batter's other 518 balls in BBL."
+    },
+    {
+     "id": "bbl-bbl-sean-abbott-aaron-hardie",
+     "tab": "bbl",
+     "comp": "bbl",
+     "format": "BBL",
+     "bowler": "Sean Abbott",
+     "batter": "Aaron Hardie",
+     "teams": [
+      "Sydney Sixers",
+      "Perth Scorchers"
+     ],
+     "colors": [
+      "#E6007E",
+      "#F26522"
+     ],
+     "marquee": 0,
+     "line": {
+      "balls": 34,
+      "runs": 51,
+      "outs": 4,
+      "sr": 150.0,
+      "dots": 47.1,
+      "since": 2022,
+      "matches": 8
+     },
+     "h2h": {
+      "how": {
+       "caught": 3,
+       "bowled": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 150.0,
+        "b": 134.4
+       },
+       {
+        "label": "Dot balls",
+        "a": 47.1,
+        "b": 34.0,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 8.5,
+        "b": 27.1
+       }
+      ],
+      "verdict": "Sean Abbott has the edge: a dismissal every 8 balls against Aaron Hardie; other bowlers need 27.",
+      "edge": "bowler",
+      "restBalls": 976,
+      "strength": 3.19
+     },
+     "sample": "34 balls in 8 BBL matches since 2022. 'Everyone else' = the batter's other 976 balls in BBL."
+    },
+    {
+     "id": "bbl-bbl-nathan-mcandrew-josh-philippe",
+     "tab": "bbl",
+     "comp": "bbl",
+     "format": "BBL",
+     "bowler": "Nathan McAndrew",
+     "batter": "Josh Philippe",
+     "teams": [
+      "Sydney Thunder",
+      "Sydney Sixers"
+     ],
+     "colors": [
+      "#8DC63F",
+      "#E6007E"
+     ],
+     "marquee": 0,
+     "line": {
+      "balls": 30,
+      "runs": 33,
+      "outs": 3,
+      "sr": 110.0,
+      "dots": 46.7,
+      "since": 2022,
+      "matches": 6
+     },
+     "h2h": {
+      "how": {
+       "caught": 3
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 110.0,
+        "b": 129.5
+       },
+       {
+        "label": "Dot balls",
+        "a": 46.7,
+        "b": 36.7,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 10.0,
+        "b": 17.2
+       }
+      ],
+      "verdict": "Nathan McAndrew has the edge: a dismissal every 10 balls against Josh Philippe; other bowlers need 17.",
+      "edge": "bowler",
+      "restBalls": 858,
+      "strength": 1.716
+     },
+     "sample": "30 balls in 6 BBL matches since 2022. 'Everyone else' = the batter's other 858 balls in BBL."
+    },
+    {
+     "id": "bbl-bbl-matthew-kuhnemann-chris-lynn",
+     "tab": "bbl",
+     "comp": "bbl",
+     "format": "BBL",
+     "bowler": "Matthew Kuhnemann",
+     "batter": "Chris Lynn",
+     "teams": [
+      "Brisbane Heat",
+      "Adelaide Strikers"
+     ],
+     "colors": [
+      "#00A3AD",
+      "#0072CE"
+     ],
+     "marquee": 0,
+     "line": {
+      "balls": 44,
+      "runs": 65,
+      "outs": 3,
+      "sr": 147.7,
+      "dots": 40.9,
+      "since": 2022,
+      "matches": 6
+     },
+     "h2h": {
+      "how": {
+       "lbw": 1,
+       "caught": 1,
+       "bowled": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 147.7,
+        "b": 146.5
+       },
+       {
+        "label": "Dot balls",
+        "a": 40.9,
+        "b": 34.9,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 14.7,
+        "b": 25.0
+       }
+      ],
+      "verdict": "Matthew Kuhnemann has the edge: a dismissal every 15 balls against Chris Lynn; other bowlers need 25.",
+      "edge": "bowler",
+      "restBalls": 776,
+      "strength": 1.707
+     },
+     "sample": "44 balls in 6 BBL matches since 2022. 'Everyone else' = the batter's other 776 balls in BBL."
+    },
+    {
+     "id": "bbl-bbl-steve-o-keefe-josh-brown",
+     "tab": "bbl",
+     "comp": "bbl",
+     "format": "BBL",
+     "bowler": "Steve O'Keefe",
+     "batter": "Josh Brown",
+     "teams": [
+      "Sydney Sixers",
+      "Brisbane Heat"
+     ],
+     "colors": [
+      "#E6007E",
+      "#00A3AD"
+     ],
+     "marquee": 0,
+     "line": {
+      "balls": 32,
+      "runs": 40,
+      "outs": 3,
+      "sr": 125.0,
+      "dots": 50.0,
+      "since": 2022,
+      "matches": 5
+     },
+     "h2h": {
+      "how": {
+       "bowled": 2,
+       "lbw": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 125.0,
+        "b": 151.8
+       },
+       {
+        "label": "Dot balls",
+        "a": 50.0,
+        "b": 47.6,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 10.7,
+        "b": 18.2
+       }
+      ],
+      "verdict": "Steve O'Keefe has the edge: a dismissal every 11 balls against Josh Brown; other bowlers need 18.",
+      "edge": "bowler",
+      "restBalls": 710,
+      "strength": 1.707
+     },
+     "sample": "32 balls in 5 BBL matches since 2022. 'Everyone else' = the batter's other 710 balls in BBL."
+    },
+    {
+     "id": "bbl-bbl-michael-neser-josh-philippe",
+     "tab": "bbl",
+     "comp": "bbl",
+     "format": "BBL",
+     "bowler": "Michael Neser",
+     "batter": "Josh Philippe",
+     "teams": [
+      "Brisbane Heat",
+      "Sydney Sixers"
+     ],
+     "colors": [
+      "#00A3AD",
+      "#E6007E"
+     ],
+     "marquee": 0,
+     "line": {
+      "balls": 34,
+      "runs": 36,
+      "outs": 3,
+      "sr": 105.9,
+      "dots": 44.1,
+      "since": 2022,
+      "matches": 7
+     },
+     "h2h": {
+      "how": {
+       "caught": 3
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 105.9,
+        "b": 129.7
+       },
+       {
+        "label": "Dot balls",
+        "a": 44.1,
+        "b": 36.8,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 11.3,
+        "b": 17.1
+       }
+      ],
+      "verdict": "Michael Neser has the edge: a dismissal every 11 balls against Josh Philippe; other bowlers need 17.",
+      "edge": "bowler",
+      "restBalls": 854,
+      "strength": 1.507
+     },
+     "sample": "34 balls in 7 BBL matches since 2022. 'Everyone else' = the batter's other 854 balls in BBL."
+    }
+   ],
+   "batter": [
+    {
+     "id": "bbl-bbl-lloyd-pope-ben-mcdermott",
+     "tab": "bbl",
+     "comp": "bbl",
+     "format": "BBL",
+     "bowler": "Lloyd Pope",
+     "batter": "Ben McDermott",
+     "teams": [
+      "Adelaide Strikers",
+      "Hobart Hurricanes"
+     ],
+     "colors": [
+      "#0072CE",
+      "#6F2C91"
+     ],
+     "marquee": 0,
+     "line": {
+      "balls": 33,
+      "runs": 68,
+      "outs": 1,
+      "sr": 206.1,
+      "dots": 21.2,
+      "since": 2022,
+      "matches": 4
+     },
+     "h2h": {
+      "how": {
+       "bowled": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 206.1,
+        "b": 133.0
+       },
+       {
+        "label": "Dot balls",
+        "a": 21.2,
+        "b": 36.8,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 33.0,
+        "b": 21.6
+       }
+      ],
+      "verdict": "Ben McDermott has the edge: strike rate 206 against Lloyd Pope, 133 against everyone else, and 1 dismissal in 33 balls.",
+      "edge": "batter",
+      "restBalls": 843,
+      "strength": 1.55
+     },
+     "sample": "33 balls in 4 BBL matches since 2022. 'Everyone else' = the batter's other 843 balls in BBL."
+    },
+    {
+     "id": "bbl-bbl-chris-jordan-marcus-stoinis",
+     "tab": "bbl",
+     "comp": "bbl",
+     "format": "BBL",
+     "bowler": "Chris Jordan",
+     "batter": "Marcus Stoinis",
+     "teams": [
+      "Hobart Hurricanes",
+      "Melbourne Stars"
+     ],
+     "colors": [
+      "#6F2C91",
+      "#00A651"
+     ],
+     "marquee": 0,
+     "line": {
+      "balls": 32,
+      "runs": 66,
+      "outs": 1,
+      "sr": 206.2,
+      "dots": 21.9,
+      "since": 2022,
+      "matches": 3
+     },
+     "h2h": {
+      "how": {
+       "caught": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 206.2,
+        "b": 137.9
+       },
+       {
+        "label": "Dot balls",
+        "a": 21.9,
+        "b": 36.1,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 32.0,
+        "b": 23.7
+       }
+      ],
+      "verdict": "Marcus Stoinis has the edge: strike rate 206 against Chris Jordan, 138 against everyone else, and 1 dismissal in 32 balls.",
+      "edge": "batter",
+      "restBalls": 712,
+      "strength": 1.495
+     },
+     "sample": "32 balls in 3 BBL matches since 2022. 'Everyone else' = the batter's other 712 balls in BBL."
+    },
+    {
+     "id": "bbl-bbl-sean-abbott-david-warner",
+     "tab": "bbl",
+     "comp": "bbl",
+     "format": "BBL",
+     "bowler": "Sean Abbott",
+     "batter": "David Warner",
+     "teams": [
+      "Sydney Sixers",
+      "Sydney Thunder"
+     ],
+     "colors": [
+      "#E6007E",
+      "#8DC63F"
+     ],
+     "marquee": 0,
+     "line": {
+      "balls": 34,
+      "runs": 67,
+      "outs": 1,
+      "sr": 197.1,
+      "dots": 38.2,
+      "since": 2022,
+      "matches": 5
+     },
+     "h2h": {
+      "how": {
+       "caught": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 197.1,
+        "b": 136.7
+       },
+       {
+        "label": "Dot balls",
+        "a": 38.2,
+        "b": 34.8,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 34.0,
+        "b": 35.4
+       }
+      ],
+      "verdict": "David Warner has the edge: strike rate 197 against Sean Abbott, 137 against everyone else, and 1 dismissal in 34 balls.",
+      "edge": "batter",
+      "restBalls": 673,
+      "strength": 1.442
+     },
+     "sample": "34 balls in 5 BBL matches since 2022. 'Everyone else' = the batter's other 673 balls in BBL."
+    },
+    {
+     "id": "bbl-bbl-daniel-sams-matthew-wade",
+     "tab": "bbl",
+     "comp": "bbl",
+     "format": "BBL",
+     "bowler": "Daniel Sams",
+     "batter": "Matthew Wade",
+     "teams": [
+      "Sydney Thunder",
+      "Hobart Hurricanes"
+     ],
+     "colors": [
+      "#8DC63F",
+      "#6F2C91"
+     ],
+     "marquee": 0,
+     "line": {
+      "balls": 32,
+      "runs": 62,
+      "outs": 1,
+      "sr": 193.8,
+      "dots": 28.1,
+      "since": 2022,
+      "matches": 6
+     },
+     "h2h": {
+      "how": {
+       "caught": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 193.8,
+        "b": 136.2
+       },
+       {
+        "label": "Dot balls",
+        "a": 28.1,
+        "b": 32.9,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 32.0,
+        "b": 19.6
+       }
+      ],
+      "verdict": "Matthew Wade has the edge: strike rate 194 against Daniel Sams, 136 against everyone else, and 1 dismissal in 32 balls.",
+      "edge": "batter",
+      "restBalls": 668,
+      "strength": 1.423
+     },
+     "sample": "32 balls in 6 BBL matches since 2022. 'Everyone else' = the batter's other 668 balls in BBL."
+    },
+    {
+     "id": "bbl-bbl-nathan-ellis-david-warner",
+     "tab": "bbl",
+     "comp": "bbl",
+     "format": "BBL",
+     "bowler": "Nathan Ellis",
+     "batter": "David Warner",
+     "teams": [
+      "Hobart Hurricanes",
+      "Sydney Thunder"
+     ],
+     "colors": [
+      "#6F2C91",
+      "#8DC63F"
+     ],
+     "marquee": 0,
+     "line": {
+      "balls": 41,
+      "runs": 77,
+      "outs": 1,
+      "sr": 187.8,
+      "dots": 22.0,
+      "since": 2022,
+      "matches": 3
+     },
+     "h2h": {
+      "how": {
+       "caught": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 187.8,
+        "b": 136.6
+       },
+       {
+        "label": "Dot balls",
+        "a": 22.0,
+        "b": 35.7,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 41.0,
+        "b": 35.1
+       }
+      ],
+      "verdict": "David Warner has the edge: strike rate 188 against Nathan Ellis, 137 against everyone else, and 1 dismissal in 41 balls.",
+      "edge": "batter",
+      "restBalls": 666,
+      "strength": 1.375
+     },
+     "sample": "41 balls in 3 BBL matches since 2022. 'Everyone else' = the batter's other 666 balls in BBL."
+    },
+    {
+     "id": "bbl-bbl-will-sutherland-matt-renshaw",
+     "tab": "bbl",
+     "comp": "bbl",
+     "format": "BBL",
+     "bowler": "Will Sutherland",
+     "batter": "Matt Renshaw",
+     "teams": [
+      "Melbourne Renegades",
+      "Brisbane Heat"
+     ],
+     "colors": [
+      "#E4002B",
+      "#00A3AD"
+     ],
+     "marquee": 0,
+     "line": {
+      "balls": 31,
+      "runs": 61,
+      "outs": 0,
+      "sr": 196.8,
+      "dots": 29.0,
+      "since": 2022,
+      "matches": 5
+     },
+     "h2h": {
+      "how": {},
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 196.8,
+        "b": 143.7
+       },
+       {
+        "label": "Dot balls",
+        "a": 29.0,
+        "b": 29.4,
+        "unit": "%"
+       }
+      ],
+      "verdict": "Matt Renshaw has the edge: strike rate 197 against Will Sutherland, 144 against everyone else, and 0 dismissals in 31 balls.",
+      "edge": "batter",
+      "restBalls": 807,
+      "strength": 1.37
+     },
+     "sample": "31 balls in 5 BBL matches since 2022. 'Everyone else' = the batter's other 807 balls in BBL."
+    }
+   ],
+   "pairs": 72,
+   "held": [],
+   "note": null,
+   "short": null
+  }
+ ],
+ "_display": true,
+ "_known": "7f3cd893ef"
+}
