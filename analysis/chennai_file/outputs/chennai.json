@@ -1,0 +1,603 @@
+{
+ "match": "Melbourne Renegades v Perth Scorchers, BBL|16 Match 1, 12 Dec 2026",
+ "ground": {
+  "venue": "MA Chidambaram Stadium",
+  "city": "Chennai",
+  "comps": "IPL and men's T20Is",
+  "first": "2008",
+  "last": "2026-05-18",
+  "seasons": [
+   {
+    "label": "2026",
+    "matches": 12,
+    "avg_first": 192.5,
+    "n_first": 12,
+    "chases_won": 7,
+    "chases": 12,
+    "thin": false,
+    "rr_pp": 10.0,
+    "rr_death": 10.7,
+    "type_known_pct": 79.6,
+    "spin_wkt_share": 35.8,
+    "econ_pace": 9.7,
+    "wkts_pace": 61,
+    "econ_spin": 8.7,
+    "wkts_spin": 34
+   },
+   {
+    "label": "2025",
+    "matches": 7,
+    "avg_first": 163.7,
+    "n_first": 7,
+    "chases_won": 5,
+    "chases": 7,
+    "thin": false,
+    "rr_pp": 8.4,
+    "rr_death": 9.5,
+    "type_known_pct": 100.0,
+    "spin_wkt_share": 47.4,
+    "econ_pace": 8.5,
+    "wkts_pace": 51,
+    "econ_spin": 8.0,
+    "wkts_spin": 46
+   },
+   {
+    "label": "2024",
+    "matches": 9,
+    "avg_first": 169.9,
+    "n_first": 9,
+    "chases_won": 6,
+    "chases": 9,
+    "thin": false,
+    "rr_pp": 8.9,
+    "rr_death": 10.4,
+    "type_known_pct": 97.8,
+    "spin_wkt_share": 24.0,
+    "econ_pace": 8.8,
+    "wkts_pace": 73,
+    "econ_spin": 7.1,
+    "wkts_spin": 23
+   },
+   {
+    "label": "2023",
+    "matches": 9,
+    "avg_first": 170.0,
+    "n_first": 9,
+    "chases_won": 4,
+    "chases": 9,
+    "thin": false,
+    "rr_pp": 9.0,
+    "rr_death": 9.7,
+    "type_known_pct": 97.6,
+    "spin_wkt_share": 41.3,
+    "econ_pace": 8.5,
+    "wkts_pace": 64,
+    "econ_spin": 7.7,
+    "wkts_spin": 45
+   }
+  ],
+  "recent": {
+   "label": "since 2023",
+   "matches": 37,
+   "avg_first": 176.1,
+   "n_first": 37,
+   "chases_won": 22,
+   "chases": 37,
+   "thin": false,
+   "rr_pp": 9.2,
+   "rr_death": 10.1,
+   "type_known_pct": 92.3,
+   "spin_wkt_share": 37.3,
+   "econ_pace": 9.0,
+   "wkts_pace": 249,
+   "econ_spin": 7.9,
+   "wkts_spin": 148
+  },
+  "earlier": {
+   "label": "2008-2022",
+   "matches": 69,
+   "avg_first": 163.1,
+   "n_first": 67,
+   "chases_won": 27,
+   "chases": 67,
+   "thin": false,
+   "rr_pp": 7.7,
+   "rr_death": 9.4,
+   "type_known_pct": 36.3,
+   "spin_wkt_share": 52.7,
+   "econ_pace": 7.9,
+   "wkts_pace": 132,
+   "econ_spin": 6.7,
+   "wkts_spin": 147
+  },
+  "all": {
+   "label": "all",
+   "matches": 106,
+   "avg_first": 167.7,
+   "n_first": 104,
+   "chases_won": 49,
+   "chases": 104,
+   "thin": false,
+   "rr_pp": 8.2,
+   "rr_death": 9.6,
+   "type_known_pct": 55.7,
+   "spin_wkt_share": 43.6,
+   "econ_pace": 8.6,
+   "wkts_pace": 381,
+   "econ_spin": 7.3,
+   "wkts_spin": 295
+  }
+ },
+ "players": [
+  {
+   "pid": "abb83e27",
+   "name": "JM Bairstow",
+   "team": "Melbourne Renegades",
+   "type": null,
+   "comps": [
+    "IPL",
+    "T20Is"
+   ],
+   "india": {
+    "where": "India",
+    "matches": 47,
+    "runs": 1449,
+    "balls": 963,
+    "outs": 40,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "runs_conceded": 0,
+    "sr": 150.5,
+    "econ": null
+   },
+   "chepauk": {
+    "where": "Chepauk",
+    "matches": 7,
+    "runs": 257,
+    "balls": 181,
+    "outs": 6,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "runs_conceded": 0,
+    "sr": 142.0,
+    "econ": null
+   },
+   "last": "2025-06-01",
+   "thin": false
+  },
+  {
+   "pid": "4933f499",
+   "name": "JP Behrendorff",
+   "team": "Melbourne Renegades",
+   "type": "pace",
+   "comps": [
+    "IPL",
+    "T20Is"
+   ],
+   "india": {
+    "where": "India",
+    "matches": 25,
+    "runs": 8,
+    "balls": 11,
+    "outs": 0,
+    "wkts": 31,
+    "balls_bowled": 528,
+    "runs_conceded": 718,
+    "sr": 72.7,
+    "econ": 8.2
+   },
+   "chepauk": {
+    "where": "Chepauk",
+    "matches": 1,
+    "runs": 0,
+    "balls": 0,
+    "outs": 0,
+    "wkts": 0,
+    "balls_bowled": 18,
+    "runs_conceded": 21,
+    "sr": null,
+    "econ": 7.0
+   },
+   "last": "2023-12-03",
+   "thin": false
+  },
+  {
+   "pid": "9b6e1b3f",
+   "name": "J Fraser-McGurk",
+   "team": "Melbourne Renegades",
+   "type": null,
+   "comps": [
+    "IPL"
+   ],
+   "india": {
+    "where": "India",
+    "matches": 15,
+    "runs": 385,
+    "balls": 193,
+    "outs": 15,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "runs_conceded": 0,
+    "sr": 199.5,
+    "econ": null
+   },
+   "chepauk": {
+    "where": "Chepauk",
+    "matches": 1,
+    "runs": 0,
+    "balls": 5,
+    "outs": 1,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "runs_conceded": 0,
+    "sr": 0.0,
+    "econ": null
+   },
+   "last": "2025-04-16",
+   "thin": false
+  },
+  {
+   "pid": "e38bce7a",
+   "name": "MG Bracewell",
+   "team": "Melbourne Renegades",
+   "type": "spin",
+   "comps": [
+    "IPL",
+    "T20Is"
+   ],
+   "india": {
+    "where": "India",
+    "matches": 8,
+    "runs": 81,
+    "balls": 79,
+    "outs": 5,
+    "wkts": 10,
+    "balls_bowled": 120,
+    "runs_conceded": 147,
+    "sr": 102.5,
+    "econ": 7.3
+   },
+   "chepauk": null,
+   "last": "2023-05-21",
+   "thin": false
+  },
+  {
+   "pid": "ab21795b",
+   "name": "BAD Manenti",
+   "team": "Melbourne Renegades",
+   "type": null,
+   "comps": [
+    "T20Is"
+   ],
+   "india": {
+    "where": "India",
+    "matches": 4,
+    "runs": 138,
+    "balls": 77,
+    "outs": 3,
+    "wkts": 5,
+    "balls_bowled": 84,
+    "runs_conceded": 103,
+    "sr": 179.2,
+    "econ": 7.4
+   },
+   "chepauk": null,
+   "last": "2026-02-19",
+   "thin": false
+  },
+  {
+   "pid": "3d8feaf8",
+   "name": "MR Marsh",
+   "team": "Perth Scorchers",
+   "type": "pace",
+   "comps": [
+    "IPL",
+    "T20Is"
+   ],
+   "india": {
+    "where": "India",
+    "matches": 69,
+    "runs": 1885,
+    "balls": 1277,
+    "outs": 61,
+    "wkts": 38,
+    "balls_bowled": 586,
+    "runs_conceded": 827,
+    "sr": 147.6,
+    "econ": 8.5
+   },
+   "chepauk": {
+    "where": "Chepauk",
+    "matches": 3,
+    "runs": 17,
+    "balls": 18,
+    "outs": 3,
+    "wkts": 5,
+    "balls_bowled": 42,
+    "runs_conceded": 53,
+    "sr": 94.4,
+    "econ": 7.6
+   },
+   "last": "2026-05-19",
+   "thin": false
+  },
+  {
+   "pid": "fe366f34",
+   "name": "C Connolly",
+   "team": "Perth Scorchers",
+   "type": "spin",
+   "comps": [
+    "IPL"
+   ],
+   "india": {
+    "where": "India",
+    "matches": 13,
+    "runs": 491,
+    "balls": 301,
+    "outs": 11,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "runs_conceded": 0,
+    "sr": 163.1,
+    "econ": null
+   },
+   "chepauk": {
+    "where": "Chepauk",
+    "matches": 1,
+    "runs": 36,
+    "balls": 22,
+    "outs": 1,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "runs_conceded": 0,
+    "sr": 163.6,
+    "econ": null
+   },
+   "last": "2026-05-23",
+   "thin": false
+  },
+  {
+   "pid": "ff1e12a0",
+   "name": "AJ Turner",
+   "team": "Perth Scorchers",
+   "type": null,
+   "comps": [
+    "IPL",
+    "T20Is"
+   ],
+   "india": {
+    "where": "India",
+    "matches": 7,
+    "runs": 24,
+    "balls": 33,
+    "outs": 6,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "runs_conceded": 0,
+    "sr": 72.7,
+    "econ": null
+   },
+   "chepauk": null,
+   "last": "2024-05-05",
+   "thin": true
+  },
+  {
+   "pid": "1ee08e9a",
+   "name": "JA Richardson",
+   "team": "Perth Scorchers",
+   "type": "pace",
+   "comps": [
+    "IPL",
+    "T20Is"
+   ],
+   "india": {
+    "where": "India",
+    "matches": 6,
+    "runs": 24,
+    "balls": 29,
+    "outs": 3,
+    "wkts": 3,
+    "balls_bowled": 138,
+    "runs_conceded": 233,
+    "sr": 82.8,
+    "econ": 10.1
+   },
+   "chepauk": null,
+   "last": "2024-04-07",
+   "thin": false
+  },
+  {
+   "pid": "d405c0d5",
+   "name": "AM Hardie",
+   "team": "Perth Scorchers",
+   "type": "pace",
+   "comps": [
+    "T20Is"
+   ],
+   "india": {
+    "where": "India",
+    "matches": 3,
+    "runs": 30,
+    "balls": 31,
+    "outs": 3,
+    "wkts": 3,
+    "balls_bowled": 66,
+    "runs_conceded": 105,
+    "sr": 96.8,
+    "econ": 9.5
+   },
+   "chepauk": null,
+   "last": "2023-12-03",
+   "thin": false
+  },
+  {
+   "pid": "a2421394",
+   "name": "AC Agar",
+   "team": "Perth Scorchers",
+   "type": null,
+   "comps": [
+    "T20Is"
+   ],
+   "india": {
+    "where": "India",
+    "matches": 1,
+    "runs": 9,
+    "balls": 8,
+    "outs": 1,
+    "wkts": 0,
+    "balls_bowled": 6,
+    "runs_conceded": 18,
+    "sr": 112.5,
+    "econ": 18.0
+   },
+   "chepauk": null,
+   "last": "2016-03-18",
+   "thin": true
+  }
+ ],
+ "squads": {
+  "source": "official BBL|16 squad (cricket.com.au)",
+  "n": {
+   "Melbourne Renegades": 11,
+   "Perth Scorchers": 10
+  },
+  "no_id": {
+   "Melbourne Renegades": 6,
+   "Perth Scorchers": 6
+  }
+ },
+ "spin": {
+  "since": "2023",
+  "ground": {
+   "balls": 3143,
+   "econ": 7.9,
+   "dot": 31.3,
+   "wkts": 148
+  },
+  "good": [
+   {
+    "pid": "9d430b40",
+    "name": "SP Narine",
+    "balls": 120,
+    "econ": 4.8,
+    "dot": 35.8,
+    "wkts": 8
+   },
+   {
+    "pid": "fe93fd9d",
+    "name": "RA Jadeja",
+    "balls": 389,
+    "econ": 7.1,
+    "dot": 34.4,
+    "wkts": 18
+   },
+   {
+    "pid": "bb351c23",
+    "name": "MM Ali",
+    "balls": 156,
+    "econ": 7.5,
+    "dot": 34.0,
+    "wkts": 6
+   },
+   {
+    "pid": "5b7ab5a9",
+    "name": "CV Varun",
+    "balls": 150,
+    "econ": 7.7,
+    "dot": 34.7,
+    "wkts": 8
+   }
+  ],
+  "good_n": 4,
+  "good_all": {
+   "balls": 815,
+   "econ": 6.9,
+   "dot": 34.6,
+   "wkts": 40
+  },
+  "sides": [
+   {
+    "pid": "e38bce7a",
+    "name": "MG Bracewell",
+    "team": "Melbourne Renegades",
+    "balls": 738,
+    "econ": 9.0,
+    "dot": 30.5,
+    "wkts": 31,
+    "thin": false
+   },
+   {
+    "pid": "fe366f34",
+    "name": "C Connolly",
+    "team": "Perth Scorchers",
+    "balls": 582,
+    "econ": 7.5,
+    "dot": 36.1,
+    "wkts": 30,
+    "thin": false
+   }
+  ],
+  "untyped": [
+   {
+    "name": "B Doggett",
+    "team": "Melbourne Renegades",
+    "balls": 268
+   },
+   {
+    "name": "BAD Manenti",
+    "team": "Melbourne Renegades",
+    "balls": 465
+   },
+   {
+    "name": "TS Rogers",
+    "team": "Melbourne Renegades",
+    "balls": 662
+   },
+   {
+    "name": "W Sutherland",
+    "team": "Melbourne Renegades",
+    "balls": 726
+   },
+   {
+    "name": "AC Agar",
+    "team": "Perth Scorchers",
+    "balls": 732
+   },
+   {
+    "name": "M Beardman",
+    "team": "Perth Scorchers",
+    "balls": 270
+   },
+   {
+    "name": "LR Morris",
+    "team": "Perth Scorchers",
+    "balls": 494
+   },
+   {
+    "name": "JS Paris",
+    "team": "Perth Scorchers",
+    "balls": 512
+   },
+   {
+    "name": "AJ Turner",
+    "team": "Perth Scorchers",
+    "balls": 99
+   }
+  ]
+ },
+ "lines": [
+  {
+   "text": "At Chepauk since 2023, sides batting first have averaged 176, and chasing sides have won 22 of 37.",
+   "sample": "37 men's T20s at the ground (IPL and T20Is) since 2023"
+  },
+  {
+   "text": "Spin has taken 37% of the wickets here since 2023, going at 7.9 an over against 9.0 for pace.",
+   "sample": "397 wickets; bowler type known for 92.3% of balls"
+  },
+  {
+   "text": "MR Marsh knows these conditions: 69 T20s in India, 1885 runs at a strike rate of 147.6, 3 of them at Chepauk.",
+   "sample": "IPL and T20Is in India in the data, to 2026-05-19"
+  }
+ ],
+ "method": "Men's T20s at the ground in the data: IPL and T20Is (no other men's T20 is played there in the data). Run rates count every ball; economy counts the bowler's runs (wides and no-balls, not byes). Pace v spin uses bowler types from bowler_types.csv; balls without a type are left out and their share is shown. 'In India' = IPL and T20I matches in Indian cities (the IPL's UAE and South Africa seasons left out). Thin samples flagged: a season under 5 matches, a player under 3 matches or 60 balls, a spinner under 120 balls."
+}

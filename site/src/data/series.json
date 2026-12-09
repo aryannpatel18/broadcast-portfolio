@@ -3053,81 +3053,6 @@
      "team2": "Perth Scorchers",
      "matchups": [
       {
-       "id": "bbl-mu-chris-jordan-marcus-stoinis",
-       "h2h": {
-        "how": {
-         "caught": 2
-        },
-        "compare": [
-         {
-          "label": "Strike rate",
-          "a": 228.0,
-          "b": 137.2
-         },
-         {
-          "label": "Dot balls",
-          "a": 20.4,
-          "b": 36.2,
-          "unit": "%"
-         },
-         {
-          "label": "Balls per dismissal",
-          "a": 46.5,
-          "b": 22.2
-         }
-        ],
-        "verdict": "Marcus Stoinis has the edge: strike rate 228 against Chris Jordan, 137 against everyone else, out every 46 balls against 22.",
-        "edge": "batter",
-        "restBalls": 5402,
-        "strength": 1.662,
-        "colors": [
-         null,
-         null
-        ],
-        "sample": "93 balls in 14 matches, T20I/IPL/BBL/ILT20, since 2022. 'Everyone else' = the batter's other 5,402 balls in the same competitions."
-       },
-       "template": "star",
-       "title": "Chris Jordan v Marcus Stoinis",
-       "bowler": "Chris Jordan",
-       "batter": "Marcus Stoinis",
-       "teams": [
-        "Sydney Sixers",
-        "Melbourne Stars"
-       ],
-       "flag": false,
-       "lines": {
-        "All T20 in the data": {
-         "balls": 93,
-         "runs": 212,
-         "outs": 2,
-         "sr": 227.96,
-         "dots": 20.4,
-         "since": 2022,
-         "comps": [
-          "T20I",
-          "IPL",
-          "BBL",
-          "ILT20"
-         ],
-         "matches": 14
-        }
-       },
-       "fact": {
-        "text": "Chris Jordan has dismissed Marcus Stoinis 2 times in all T20 (data since 2005), in 93 balls.",
-        "sample": "93 balls, 14 matches",
-        "coverage": "unchecked",
-        "coverage_note": "league matches not audited",
-        "to_verify": false
-       },
-       "cov": "unchecked",
-       "covNote": "league matches not audited",
-       "footer": {
-        "sample": "93 balls, 14 matches",
-        "coverage": "not checked",
-        "note": "All T20 = T20I, IPL, BBL, ILT20. The Hundred left out (100-ball format)."
-       }
-      },
-      {
        "id": "bbl-mu-chris-jordan-glenn-maxwell",
        "h2h": {
         "how": {
@@ -3492,19 +3417,93 @@
         "coverage": "not checked",
         "note": "All T20 = BBL. The Hundred left out (100-ball format)."
        }
+      },
+      {
+       "id": "bbl-mu-trent-boult-jonny-bairstow",
+       "h2h": {
+        "how": {
+         "caught": 2
+        },
+        "compare": [
+         {
+          "label": "Strike rate",
+          "a": 178.5,
+          "b": 140.8
+         },
+         {
+          "label": "Dot balls",
+          "a": 40.0,
+          "b": 38.6,
+          "unit": "%"
+         },
+         {
+          "label": "Balls per dismissal",
+          "a": 32.5,
+          "b": 22.8
+         }
+        ],
+        "verdict": "Jonny Bairstow has the edge: strike rate 178 against Trent Boult, 141 against everyone else, out every 32 balls against 23.",
+        "edge": "batter",
+        "restBalls": 2808,
+        "strength": 1.268,
+        "colors": [
+         null,
+         null
+        ],
+        "sample": "65 balls in 13 matches, T20I/IPL/SA20, since 2022. 'Everyone else' = the batter's other 2,808 balls in the same competitions."
+       },
+       "template": "star",
+       "title": "Trent Boult v Jonny Bairstow",
+       "bowler": "Trent Boult",
+       "batter": "Jonny Bairstow",
+       "teams": [
+        "Sydney Thunder",
+        "Melbourne Renegades"
+       ],
+       "flag": false,
+       "lines": {
+        "All T20 in the data": {
+         "balls": 65,
+         "runs": 116,
+         "outs": 2,
+         "sr": 178.46,
+         "dots": 40.0,
+         "since": 2022,
+         "comps": [
+          "T20I",
+          "IPL",
+          "SA20"
+         ],
+         "matches": 13
+        }
+       },
+       "fact": {
+        "text": "Trent Boult has dismissed Jonny Bairstow 2 times in all T20 (data since 2005), in 65 balls.",
+        "sample": "65 balls, 13 matches",
+        "coverage": "unchecked",
+        "coverage_note": "league matches not audited",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "65 balls, 13 matches",
+        "coverage": "not checked",
+        "note": "All T20 = T20I, IPL, SA20. The Hundred left out (100-ball format)."
+       }
       }
      ],
      "best": {
       "min": 30,
       "bowler": [
        "bbl-mu-jason-behrendorff-josh-philippe",
-       "bbl-mu-peter-siddle-ben-mcdermott",
-       "bbl-mu-adam-zampa-sam-billings"
+       "bbl-mu-ben-dwarshuis-marcus-stoinis",
+       "bbl-mu-peter-siddle-ben-mcdermott"
       ],
       "batter": [
-       "bbl-mu-chris-jordan-marcus-stoinis",
        "bbl-mu-mitch-owen-matt-short",
-       "bbl-mu-lloyd-pope-ben-mcdermott"
+       "bbl-mu-lloyd-pope-ben-mcdermott",
+       "bbl-mu-jamie-overton-tim-david"
       ],
       "cards": {
        "bbl-mu-jason-behrendorff-josh-philippe": {
@@ -3580,6 +3579,78 @@
          "note": "All T20 = BBL. The Hundred left out (100-ball format)."
         }
        },
+       "bbl-mu-ben-dwarshuis-marcus-stoinis": {
+        "id": "bbl-mu-ben-dwarshuis-marcus-stoinis",
+        "h2h": {
+         "how": {
+          "caught": 5
+         },
+         "compare": [
+          {
+           "label": "Strike rate",
+           "a": 139.6,
+           "b": 138.7
+          },
+          {
+           "label": "Dot balls",
+           "a": 45.3,
+           "b": 35.8,
+           "unit": "%"
+          },
+          {
+           "label": "Balls per dismissal",
+           "a": 10.6,
+           "b": 22.7
+          }
+         ],
+         "verdict": "Ben Dwarshuis has the edge: a dismissal every 11 balls against Marcus Stoinis; other bowlers need 23.",
+         "edge": "bowler",
+         "restBalls": 5442,
+         "strength": 2.139,
+         "colors": [
+          null,
+          null
+         ],
+         "sample": "53 balls in 11 matches, BBL, since 2022. 'Everyone else' = the batter's other 5,442 balls in the same competitions."
+        },
+        "template": "star",
+        "title": "Ben Dwarshuis v Marcus Stoinis",
+        "bowler": "Ben Dwarshuis",
+        "batter": "Marcus Stoinis",
+        "teams": [
+         "Sydney Sixers",
+         "Melbourne Stars"
+        ],
+        "flag": false,
+        "lines": {
+         "All T20 in the data": {
+          "balls": 53,
+          "runs": 74,
+          "outs": 5,
+          "sr": 139.62,
+          "dots": 45.3,
+          "since": 2022,
+          "comps": [
+           "BBL"
+          ],
+          "matches": 11
+         }
+        },
+        "fact": {
+         "text": "Ben Dwarshuis has dismissed Marcus Stoinis 5 times in all T20 (data since 2005), in 53 balls.",
+         "sample": "53 balls, 11 matches",
+         "coverage": "unchecked",
+         "coverage_note": "league matches not audited",
+         "to_verify": false
+        },
+        "cov": "unchecked",
+        "covNote": "league matches not audited",
+        "footer": {
+         "sample": "53 balls, 11 matches",
+         "coverage": "not checked",
+         "note": "All T20 = BBL. The Hundred left out (100-ball format)."
+        }
+       },
        "bbl-mu-peter-siddle-ben-mcdermott": {
         "id": "bbl-mu-peter-siddle-ben-mcdermott",
         "h2h": {
@@ -3651,157 +3722,6 @@
          "sample": "41 balls, 9 matches",
          "coverage": "not checked",
          "note": "All T20 = BBL. The Hundred left out (100-ball format)."
-        }
-       },
-       "bbl-mu-adam-zampa-sam-billings": {
-        "id": "bbl-mu-adam-zampa-sam-billings",
-        "h2h": {
-         "how": {
-          "caught": 3,
-          "lbw": 1
-         },
-         "compare": [
-          {
-           "label": "Strike rate",
-           "a": 106.1,
-           "b": 132.7
-          },
-          {
-           "label": "Dot balls",
-           "a": 24.5,
-           "b": 33.3,
-           "unit": "%"
-          },
-          {
-           "label": "Balls per dismissal",
-           "a": 12.2,
-           "b": 19.4
-          }
-         ],
-         "verdict": "Adam Zampa has the edge: a dismissal every 12 balls against Sam Billings; other bowlers need 19.",
-         "edge": "bowler",
-         "restBalls": 2605,
-         "strength": 1.587,
-         "colors": [
-          null,
-          null
-         ],
-         "sample": "49 balls in 9 matches, T20I/IPL/BBL/ILT20, since 2022. 'Everyone else' = the batter's other 2,605 balls in the same competitions."
-        },
-        "template": "star",
-        "title": "Adam Zampa v Sam Billings",
-        "bowler": "Adam Zampa",
-        "batter": "Sam Billings",
-        "teams": [
-         "Hobart Hurricanes",
-         "Sydney Thunder"
-        ],
-        "flag": false,
-        "lines": {
-         "All T20 in the data": {
-          "balls": 49,
-          "runs": 52,
-          "outs": 4,
-          "sr": 106.12,
-          "dots": 24.5,
-          "since": 2022,
-          "comps": [
-           "T20I",
-           "IPL",
-           "BBL",
-           "ILT20"
-          ],
-          "matches": 9
-         }
-        },
-        "fact": {
-         "text": "Adam Zampa has dismissed Sam Billings 4 times in all T20 (data since 2005), in 49 balls.",
-         "sample": "49 balls, 9 matches",
-         "coverage": "unchecked",
-         "coverage_note": "league matches not audited",
-         "to_verify": false
-        },
-        "cov": "unchecked",
-        "covNote": "league matches not audited",
-        "footer": {
-         "sample": "49 balls, 9 matches",
-         "coverage": "not checked",
-         "note": "All T20 = T20I, IPL, BBL, ILT20. The Hundred left out (100-ball format)."
-        }
-       },
-       "bbl-mu-chris-jordan-marcus-stoinis": {
-        "id": "bbl-mu-chris-jordan-marcus-stoinis",
-        "h2h": {
-         "how": {
-          "caught": 2
-         },
-         "compare": [
-          {
-           "label": "Strike rate",
-           "a": 228.0,
-           "b": 137.2
-          },
-          {
-           "label": "Dot balls",
-           "a": 20.4,
-           "b": 36.2,
-           "unit": "%"
-          },
-          {
-           "label": "Balls per dismissal",
-           "a": 46.5,
-           "b": 22.2
-          }
-         ],
-         "verdict": "Marcus Stoinis has the edge: strike rate 228 against Chris Jordan, 137 against everyone else, out every 46 balls against 22.",
-         "edge": "batter",
-         "restBalls": 5402,
-         "strength": 1.662,
-         "colors": [
-          null,
-          null
-         ],
-         "sample": "93 balls in 14 matches, T20I/IPL/BBL/ILT20, since 2022. 'Everyone else' = the batter's other 5,402 balls in the same competitions."
-        },
-        "template": "star",
-        "title": "Chris Jordan v Marcus Stoinis",
-        "bowler": "Chris Jordan",
-        "batter": "Marcus Stoinis",
-        "teams": [
-         "Sydney Sixers",
-         "Melbourne Stars"
-        ],
-        "flag": false,
-        "lines": {
-         "All T20 in the data": {
-          "balls": 93,
-          "runs": 212,
-          "outs": 2,
-          "sr": 227.96,
-          "dots": 20.4,
-          "since": 2022,
-          "comps": [
-           "T20I",
-           "IPL",
-           "BBL",
-           "ILT20"
-          ],
-          "matches": 14
-         }
-        },
-        "fact": {
-         "text": "Chris Jordan has dismissed Marcus Stoinis 2 times in all T20 (data since 2005), in 93 balls.",
-         "sample": "93 balls, 14 matches",
-         "coverage": "unchecked",
-         "coverage_note": "league matches not audited",
-         "to_verify": false
-        },
-        "cov": "unchecked",
-        "covNote": "league matches not audited",
-        "footer": {
-         "sample": "93 balls, 14 matches",
-         "coverage": "not checked",
-         "note": "All T20 = T20I, IPL, BBL, ILT20. The Hundred left out (100-ball format)."
         }
        },
        "bbl-mu-mitch-owen-matt-short": {
@@ -3948,6 +3868,81 @@
          "coverage": "not checked",
          "note": "All T20 = BBL. The Hundred left out (100-ball format)."
         }
+       },
+       "bbl-mu-jamie-overton-tim-david": {
+        "id": "bbl-mu-jamie-overton-tim-david",
+        "h2h": {
+         "how": {
+          "caught": 2
+         },
+         "compare": [
+          {
+           "label": "Strike rate",
+           "a": 173.8,
+           "b": 160.7
+          },
+          {
+           "label": "Dot balls",
+           "a": 44.3,
+           "b": 32.0,
+           "unit": "%"
+          },
+          {
+           "label": "Balls per dismissal",
+           "a": 30.5,
+           "b": 20.0
+          }
+         ],
+         "verdict": "Tim David has the edge: out every 30 balls against Jamie Overton, every 20 against everyone else.",
+         "edge": "batter",
+         "restBalls": 3367,
+         "strength": 1.522,
+         "colors": [
+          null,
+          null
+         ],
+         "sample": "61 balls in 11 matches, T20I/IPL/BBL/ILT20, since 2022. 'Everyone else' = the batter's other 3,367 balls in the same competitions."
+        },
+        "template": "star",
+        "title": "Jamie Overton v Tim David",
+        "bowler": "Jamie Overton",
+        "batter": "Tim David",
+        "teams": [
+         "Melbourne Stars",
+         "Hobart Hurricanes"
+        ],
+        "flag": false,
+        "lines": {
+         "All T20 in the data": {
+          "balls": 61,
+          "runs": 106,
+          "outs": 2,
+          "sr": 173.77,
+          "dots": 44.3,
+          "since": 2022,
+          "comps": [
+           "T20I",
+           "IPL",
+           "BBL",
+           "ILT20"
+          ],
+          "matches": 11
+         }
+        },
+        "fact": {
+         "text": "Jamie Overton has dismissed Tim David 2 times in all T20 (data since 2005), in 61 balls.",
+         "sample": "61 balls, 11 matches",
+         "coverage": "unchecked",
+         "coverage_note": "league matches not audited",
+         "to_verify": false
+        },
+        "cov": "unchecked",
+        "covNote": "league matches not audited",
+        "footer": {
+         "sample": "61 balls, 11 matches",
+         "coverage": "not checked",
+         "note": "All T20 = T20I, IPL, BBL, ILT20. The Hundred left out (100-ball format)."
+        }
        }
       }
      },
@@ -4083,195 +4078,195 @@
        "lead": true
       },
       {
-       "id": "bbl-bbl-form-adam-zampa",
+       "id": "bbl-bbl-form-nathan-ellis",
        "template": "spells",
-       "title": "Adam Zampa: last 5 T20 spells",
+       "title": "Nathan Ellis: last 5 T20 spells",
        "items": [
+        {
+         "date": "2026-02-16",
+         "comp": "T20I",
+         "opp": "Sri Lanka",
+         "wkts": 0,
+         "runs": 32,
+         "overs": "3"
+        },
+        {
+         "date": "2026-02-20",
+         "comp": "T20I",
+         "opp": "Oman",
+         "wkts": 1,
+         "runs": 14,
+         "overs": "2"
+        },
+        {
+         "date": "2026-06-17",
+         "comp": "T20I",
+         "opp": "Bangladesh",
+         "wkts": 0,
+         "runs": 22,
+         "overs": "3"
+        },
+        {
+         "date": "2026-06-19",
+         "comp": "T20I",
+         "opp": "Bangladesh",
+         "wkts": 1,
+         "runs": 27,
+         "overs": "4"
+        },
         {
          "date": "2026-06-21",
          "comp": "T20I",
          "opp": "Bangladesh",
          "wkts": 2,
-         "runs": 22,
+         "runs": 21,
          "overs": "4"
+        }
+       ],
+       "totals": {
+        "wkts": 4,
+        "runs": 116,
+        "econ": 7.25
+       },
+       "team": "Hobart Hurricanes",
+       "flag": false,
+       "captain": false,
+       "player": "Nathan Ellis",
+       "color": "#6F2C91",
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "5 spells, 2026-02-16 to 2026-06-21",
+        "coverage": "not checked",
+        "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
+       },
+       "lead": true
+      },
+      {
+       "id": "bbl-bbl-form-jake-fraser-mcgurk",
+       "template": "form",
+       "title": "Jake Fraser-McGurk: last 5 T20 innings",
+       "items": [
+        {
+         "date": "2026-01-17",
+         "comp": "BBL",
+         "opp": "Adelaide Strikers",
+         "runs": 0,
+         "balls": 1,
+         "out": true
         },
         {
          "date": "2026-11-21",
          "comp": "T20I",
          "opp": "England",
-         "wkts": 1,
-         "runs": 43,
-         "overs": "4"
+         "runs": 1,
+         "balls": 3,
+         "out": true
         },
         {
          "date": "2026-11-24",
          "comp": "T20I",
          "opp": "England",
-         "wkts": 0,
-         "runs": 43,
-         "overs": "3"
+         "runs": 27,
+         "balls": 13,
+         "out": true
+        },
+        {
+         "date": "2026-11-27",
+         "comp": "T20I",
+         "opp": "England",
+         "runs": 22,
+         "balls": 11,
+         "out": true
         },
         {
          "date": "2026-11-29",
          "comp": "T20I",
          "opp": "England",
-         "wkts": 1,
-         "runs": 27,
-         "overs": "4"
-        },
-        {
-         "date": "2026-12-02",
-         "comp": "T20I",
-         "opp": "England",
-         "wkts": 2,
-         "runs": 26,
-         "overs": "4"
-        }
-       ],
-       "totals": {
-        "wkts": 6,
-        "runs": 161,
-        "econ": 8.47
-       },
-       "team": "Hobart Hurricanes",
-       "flag": false,
-       "captain": false,
-       "player": "Adam Zampa",
-       "color": "#6F2C91",
-       "cov": "unchecked",
-       "covNote": "league matches not audited",
-       "footer": {
-        "sample": "5 spells, 2026-06-21 to 2026-12-02",
-        "coverage": "not checked",
-        "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
-       },
-       "lead": true
-      },
-      {
-       "id": "bbl-bbl-form-jonny-bairstow",
-       "template": "form",
-       "title": "Jonny Bairstow: last 5 T20 innings",
-       "items": [
-        {
-         "date": "2026-01-16",
-         "comp": "SA20",
-         "opp": "MI Cape Town",
-         "runs": 15,
-         "balls": 10,
-         "out": true
-        },
-        {
-         "date": "2026-01-18",
-         "comp": "SA20",
-         "opp": "MI Cape Town",
-         "runs": 10,
-         "balls": 7,
-         "out": true
-        },
-        {
-         "date": "2026-01-21",
-         "comp": "SA20",
-         "opp": "Pretoria Capitals",
-         "runs": 50,
-         "balls": 36,
-         "out": true
-        },
-        {
-         "date": "2026-01-23",
-         "comp": "SA20",
-         "opp": "Paarl Royals",
-         "runs": 5,
-         "balls": 3,
-         "out": true
-        },
-        {
-         "date": "2026-01-25",
-         "comp": "SA20",
-         "opp": "Pretoria Capitals",
          "runs": 0,
-         "balls": 1,
+         "balls": 2,
          "out": true
         }
        ],
        "totals": {
-        "runs": 80,
-        "balls": 57,
-        "sr": 140.35
+        "runs": 50,
+        "balls": 30,
+        "sr": 166.67
        },
        "team": "Melbourne Renegades",
        "flag": false,
        "captain": false,
-       "player": "Jonny Bairstow",
+       "player": "Jake Fraser-McGurk",
        "color": "#E4002B",
        "cov": "unchecked",
        "covNote": "league matches not audited",
        "footer": {
-        "sample": "5 innings, 2026-01-16 to 2026-01-25",
+        "sample": "5 innings, 2026-01-17 to 2026-11-29",
         "coverage": "not checked",
         "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
        },
        "lead": true
       },
       {
-       "id": "bbl-bbl-form-marcus-stoinis",
+       "id": "bbl-bbl-form-glenn-maxwell",
        "template": "form",
-       "title": "Marcus Stoinis: last 5 T20 innings",
+       "title": "Glenn Maxwell: last 5 T20 innings",
        "items": [
         {
-         "date": "2026-11-25",
-         "comp": "ILT20",
-         "opp": "Desert Vipers",
-         "runs": 27,
-         "balls": 24,
+         "date": "2026-06-20",
+         "comp": "MLC",
+         "opp": "MI New York",
+         "runs": 7,
+         "balls": 9,
          "out": true
         },
         {
-         "date": "2026-11-27",
-         "comp": "ILT20",
-         "opp": "Sharjah Warriorz",
-         "runs": 23,
-         "balls": 13,
+         "date": "2026-06-25",
+         "comp": "MLC",
+         "opp": "Seattle Orcas",
+         "runs": 0,
+         "balls": 1,
          "out": true
         },
         {
-         "date": "2026-11-28",
-         "comp": "ILT20",
-         "opp": "Gulf Giants",
-         "runs": 47,
-         "balls": 27,
-         "out": true
+         "date": "2026-07-12",
+         "comp": "MLC",
+         "opp": "MI New York",
+         "runs": 12,
+         "balls": 5,
+         "out": false
         },
         {
-         "date": "2026-12-02",
-         "comp": "ILT20",
-         "opp": "MI Emirates",
-         "runs": 36,
-         "balls": 26,
-         "out": true
+         "date": "2026-07-15",
+         "comp": "MLC",
+         "opp": "MI New York",
+         "runs": 7,
+         "balls": 2,
+         "out": false
         },
         {
-         "date": "2026-12-06",
-         "comp": "ILT20",
-         "opp": "Desert Vipers",
-         "runs": 1,
-         "balls": 3,
+         "date": "2026-07-16",
+         "comp": "MLC",
+         "opp": "San Francisco Unicorns",
+         "runs": 13,
+         "balls": 10,
          "out": true
         }
        ],
        "totals": {
-        "runs": 134,
-        "balls": 93,
-        "sr": 144.09
+        "runs": 39,
+        "balls": 27,
+        "sr": 144.44
        },
        "team": "Melbourne Stars",
        "flag": false,
        "captain": false,
-       "player": "Marcus Stoinis",
+       "player": "Glenn Maxwell",
        "color": "#00A651",
        "cov": "unchecked",
        "covNote": "league matches not audited",
        "footer": {
-        "sample": "5 innings, 2026-11-25 to 2026-12-06",
+        "sample": "5 innings, 2026-06-20 to 2026-07-16",
         "coverage": "not checked",
         "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
        },
@@ -4343,65 +4338,65 @@
        "lead": true
       },
       {
-       "id": "bbl-bbl-form-tim-seifert",
-       "template": "form",
-       "title": "Tim Seifert: last 5 T20 innings",
+       "id": "bbl-bbl-form-ben-dwarshuis",
+       "template": "spells",
+       "title": "Ben Dwarshuis: last 5 T20 spells",
        "items": [
         {
+         "date": "2026-07-16",
+         "comp": "MLC",
+         "opp": "San Francisco Unicorns",
+         "wkts": 2,
+         "runs": 44,
+         "overs": "4"
+        },
+        {
+         "date": "2026-07-18",
+         "comp": "MLC",
+         "opp": "Los Angeles Knight Riders",
+         "wkts": 3,
+         "runs": 31,
+         "overs": "4"
+        },
+        {
+         "date": "2026-11-21",
+         "comp": "T20I",
+         "opp": "England",
+         "wkts": 1,
+         "runs": 23,
+         "overs": "2"
+        },
+        {
+         "date": "2026-11-24",
+         "comp": "T20I",
+         "opp": "England",
+         "wkts": 1,
+         "runs": 19,
+         "overs": "2"
+        },
+        {
          "date": "2026-11-27",
-         "comp": "ILT20",
-         "opp": "Dubai Capitals",
-         "runs": 41,
-         "balls": 20,
-         "out": true
-        },
-        {
-         "date": "2026-11-29",
-         "comp": "ILT20",
-         "opp": "Abu Dhabi Knight Riders",
-         "runs": 49,
-         "balls": 37,
-         "out": true
-        },
-        {
-         "date": "2026-12-01",
-         "comp": "ILT20",
-         "opp": "Gulf Giants",
-         "runs": 11,
-         "balls": 9,
-         "out": true
-        },
-        {
-         "date": "2026-12-04",
-         "comp": "ILT20",
-         "opp": "Desert Vipers",
-         "runs": 1,
-         "balls": 2,
-         "out": true
-        },
-        {
-         "date": "2026-12-06",
-         "comp": "ILT20",
-         "opp": "MI Emirates",
-         "runs": 67,
-         "balls": 49,
-         "out": true
+         "comp": "T20I",
+         "opp": "England",
+         "wkts": 0,
+         "runs": 15,
+         "overs": "0.5"
         }
        ],
        "totals": {
-        "runs": 169,
-        "balls": 117,
-        "sr": 144.44
+        "wkts": 7,
+        "runs": 132,
+        "econ": 10.29
        },
        "team": "Sydney Sixers",
        "flag": false,
        "captain": false,
-       "player": "Tim Seifert",
+       "player": "Ben Dwarshuis",
        "color": "#E6007E",
        "cov": "unchecked",
        "covNote": "league matches not audited",
        "footer": {
-        "sample": "5 innings, 2026-11-27 to 2026-12-06",
+        "sample": "5 spells, 2026-07-16 to 2026-11-27",
         "coverage": "not checked",
         "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
        },
@@ -4515,16 +4510,82 @@
    "held": [
     "Haris Rauf (Adelaide Strikers): not in the current squad",
     "Mustafizur Rahman (Melbourne Renegades): not in the current squad",
-    "Steve Smith (Sydney Sixers): not in the current squad"
+    "Steve Smith (Sydney Sixers): not in the current squad",
+    "Adam Zampa form: ILT20 matches since the data ends",
+    "Shai Hope form: ILT20 matches since the data ends",
+    "Tim David form: ILT20 matches since the data ends",
+    "Jonny Bairstow form: ILT20 matches since the data ends",
+    "Marcus Stoinis form: ILT20 matches since the data ends",
+    "Tim Seifert form: ILT20 matches since the data ends"
    ],
-   "heldMatchups": 0,
+   "heldMatchups": 8,
    "flagged": [
     "Alex Carey (Adelaide Strikers)",
     "Matt Renshaw (Brisbane Heat)",
     "Matthew Kuhnemann (Brisbane Heat)",
     "Cooper Connolly (Perth Scorchers)",
     "Nic Maddinson (Sydney Thunder)"
-   ]
+   ],
+   "chennai": {
+    "id": "bbl-chennai-file",
+    "template": "chennai",
+    "title": "The Chennai file",
+    "fixture": "Renegades v Scorchers, 12 Dec",
+    "since": "2023",
+    "recent": {
+     "label": "since 2023",
+     "matches": 37,
+     "avg_first": 176.1,
+     "n_first": 37,
+     "chases_won": 22,
+     "chases": 37,
+     "thin": false,
+     "rr_pp": 9.2,
+     "rr_death": 10.1,
+     "type_known_pct": 92.3,
+     "spin_wkt_share": 37.3,
+     "econ_pace": 9.0,
+     "wkts_pace": 249,
+     "econ_spin": 7.9,
+     "wkts_spin": 148
+    },
+    "players": [
+     {
+      "name": "Mitch Marsh",
+      "matches": 69,
+      "stat": "1885 runs, SR 147.6"
+     },
+     {
+      "name": "Jonny Bairstow",
+      "matches": 47,
+      "stat": "1449 runs, SR 150.5"
+     },
+     {
+      "name": "Jason Behrendorff",
+      "matches": 25,
+      "stat": "31 wkts, econ 8.2"
+     },
+     {
+      "name": "Jake Fraser-McGurk",
+      "matches": 15,
+      "stat": "385 runs, SR 199.5"
+     },
+     {
+      "name": "Cooper Connolly",
+      "matches": 13,
+      "stat": "491 runs, SR 163.1"
+     },
+     {
+      "name": "Michael Bracewell",
+      "matches": 8,
+      "stat": "10 wkts, econ 7.3"
+     }
+    ],
+    "footer": {
+     "sample": "37 men's T20s at Chepauk since 2023; players: IPL and T20Is in India",
+     "coverage": "bowler type known for 92.3% of balls"
+    }
+   }
   },
   {
    "key": "wpl",

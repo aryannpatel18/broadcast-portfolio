@@ -128,13 +128,13 @@
   "kicker": "International League T20 (UAE)",
   "kind": "league",
   "next": {
-   "date": "2026-12-08",
-   "team1": "Dubai Capitals",
-   "team2": "Sharjah Warriorz",
-   "matchNo": "Match 23",
-   "venue": "Dubai International Stadium"
+   "date": "2026-12-09",
+   "team1": "Sharjah Warriorz",
+   "team2": "Abu Dhabi Knight Riders",
+   "matchNo": "Match 24",
+   "venue": "Sharjah Stadium"
   },
-  "fixtures": 12,
+  "fixtures": 11,
   "last": {
    "id": 1557464,
    "date": "2026-12-07",

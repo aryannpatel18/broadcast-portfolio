@@ -12,7 +12,7 @@ import { headlineOf, noUrl } from "../lib/facts.js";
 import { fmtDate, fmtRange } from "../lib/format.js";
 
 const setOf = (l) => [...l.matchups, ...l.forms, l.opener, l.milestones].filter(Boolean);
-const everything = [...sets.series.flatMap((s) => s.legs.flatMap(setOf)), ...data.graphics];
+const everything = [...sets.series.flatMap((s) => [...s.legs.flatMap(setOf), s.chennai].filter(Boolean)), ...data.graphics];
 
 function Card({ g, through, wide = false }) {
   const T = TEMPLATES[g.template];
@@ -61,6 +61,7 @@ function SeriesSet({ s }) {
                 </FactCard>))}
             </Strip>) : null}
         </div>) : null}
+      {s.chennai ? <Group title="The Chennai file: Match 1 at Chepauk"><Card g={s.chennai} through={sets.dataThrough} wide /></Group> : null}
       {s.legs.map((l) => (
         <div key={l.comp}>
           {l.best ? <div className="mt-12"><h3 className="display text-[14px] text-live border-b border-rule pb-1">Best matchups{s.legs.length > 1 ? ` · ${l.label}` : ""}</h3><BestMatchups best={l.best} className="mt-4" /></div> : null}

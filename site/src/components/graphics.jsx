@@ -358,7 +358,32 @@ export function Video({ g }) {
   );
 }
 
-export const TEMPLATES = { star: StarMatchup, spells: Spells, opener: Opener, matchup: Matchup, dyk: DidYouKnow, form: Form, phases: Phases, venue: Venue, h2h: H2H,
+// The Chennai file (BBL|16 opener at Chepauk): ground profile since 2023 + squad players who know Indian conditions.
+export function ChennaiFile({ g }) {
+  const r = g.recent;
+  const cells = [[r.avg_first, "Avg 1st innings"], [`${r.chases_won}/${r.chases}`, "Chases won"], [`${r.spin_wkt_share}%`, "Wickets to spin"], [r.rr_death, "Death run rate"]];
+  return (
+    <>
+      <StageTitle kicker={`The Chennai file · ${g.fixture}`} title="Chepauk in T20s" sub={`IPL and men's T20Is since ${g.since} · ${r.matches} matches`} />
+      <div className="absolute left-[72px] right-[72px] top-[400px] grid grid-cols-4 gap-6">
+        {cells.map(([v, l]) => <Panel key={l} style={{ padding: "30px 36px" }}><Stat v={fmt(v)} l={l} big={96} /></Panel>)}
+      </div>
+      <div className="absolute left-[72px] right-[72px] top-[680px]">
+        <div className="display text-[30px] mb-4" style={{ color: STEEL }}>Who knows Indian conditions · T20s in India</div>
+        <div className="grid grid-cols-2 gap-x-16 gap-y-3">
+          {g.players.map((p) => (
+            <div key={p.name} className="flex items-baseline gap-5 text-[34px]">
+              <span className="font-bold flex-1 truncate">{p.name}</span>
+              <span className="num" style={{ color: LIVE }}>{p.matches}</span><span className="text-[24px]" style={{ color: STEEL }}>matches</span>
+              <span className="num">{p.stat}</span>
+            </div>))}
+        </div>
+      </div>
+    </>
+  );
+}
+
+export const TEMPLATES = { chennai: ChennaiFile, star: StarMatchup, spells: Spells, opener: Opener, matchup: Matchup, dyk: DidYouKnow, form: Form, phases: Phases, venue: Venue, h2h: H2H,
   chase: Chase, worm: Worm, leaders: Leaders, milestones: Milestones, video: Video };
 
 /* Match Swinger card (/swingers). x = one player row from swingers.json; every number from that JSON. */

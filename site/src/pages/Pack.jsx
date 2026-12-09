@@ -2,6 +2,7 @@ import DataGap, { GapLine } from "../components/DataGap.jsx";
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import TurningNote from "../components/TurningNote.jsx";
+import ChennaiFile from "../components/ChennaiFile.jsx";
 import { useCrumb } from "../components/Crumbs.jsx";
 import { fmtDate, fmtRange } from "../lib/format.js";
 import { Fact, InfoButton, InfoPanel, Note, useInfo } from "../components/Dot.jsx";
@@ -155,6 +156,7 @@ function PackBody({ p }) {
       </InfoPanel>
 
       <DataGap teams={[t1, t2]} comp={fx.competition} className="mt-6" />
+      {p.chennai ? <ChennaiFile c={p.chennai} /> : null}
       <DidYouKnow facts={p.facts.top} />
 
       <Section id="h2h" title="Head to head" note={`${fx.format}s in the data since ${p.h2h.since?.slice(0, 4) ?? "–"}`}>

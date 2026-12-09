@@ -382,3 +382,22 @@ Every ball's figure for the batting side, grouped in 10-point bins.
 | 50-60% | 54% | 54% | 2,386 | 54% | 54% | 2,424 |
 | 60-70% | 63% | 65% | 441 | 63% | 65% | 419 |
 | 70-80% | 72% | 81% | 26 | 71% | 88% | 16 |
+
+## 3. League bat-first lean (9 Dec 2026)
+
+Early first-innings gap (calibration gap, points; 1st innings overs 1-6) for three versions of the league look-ups:
+current (shrinkage), + recency weighting of past matches (half-life 2 years, run end to end), + a recency-weighted
+bat-first base rate as the starting level, fading with balls left (simulated on the same balls, half-life 1 / 2 years).
+
+| League | Current | + recency weighting | + base rate, half-life 1y | + base rate, half-life 2y |
+|---|---:|---:|---:|---:|
+| IPL | 4.2 | 3.8 | 4.0 | 4.2 |
+| WPL | 11.6 | 12.2 | 12.9 | 12.4 |
+| BBL | 13.7 | 13.6 | 12.4 | 13.9 |
+| WBBL | 2.6 | 1.3 | 3.2 | 1.2 |
+
+Why it doesn't close: BBL sides batting first won 63% in 2021/22, 47% in 2022/23, then 41%, 34%, 35% (2023/24-2025/26);
+the WPL swings 32%, 50%, 33%, 45% by season. The look-up starts BBL matches at 48% against 36% actual (149 matches), a
+swing no pre-match data could foresee; a bin of ~150 matches is also +-4 points of noise on its own. Closing it would mean
+fitting the scored seasons' own results (hindsight). Decision: no change to the look-up (the recency switch is in the code,
+`half_life`, off); BBL and WPL early-innings win chances stay labelled indicative.

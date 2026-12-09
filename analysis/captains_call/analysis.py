@@ -365,7 +365,7 @@ for comp, cfg in COMPS.items():
         q.append(pd.DataFrame({"inn": 2, "b": 120, "r": runs + 1, "w": 0, "day": day})[last1.to_numpy()])
     qq = pd.concat(q)
     qq = qq[(qq.r > 0) | (qq.inn == 1)].astype(np.int64).drop_duplicates()
-    lu = lookup(hist, qq, cfg["window"], 25).set_index(["inn", "b", "r", "w", "day"]).p
+    lu = lookup(hist, qq, cfg["window"], 25, cfg.get("half_life")).set_index(["inn", "b", "r", "w", "day"]).p
     print(f"  look-up {cfg['label']}: {len(qq):,} states ({time.time() - t0:.0f}s)")
 
     def wp(inn, b, r, w, d):

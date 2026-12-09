@@ -346,11 +346,14 @@ for kind, to in (("turning", "/analysis/turning-points"), ("moment", "/analysis/
     for days in WINDOWS:
         c = [m for m in recent(pool, days) if star_of(m) not in used and m["id"] not in {h.get("id") for h in hero_stories}]
         if kind == "moment":
+            # a different competition from the Turning Point story, from men's internationals or the IPL (Aryan, 9 Dec 2026)
+            used_comps = {h["compKey"] for h in hero_stories}
+            c = [m for m in c if comp_key(m) not in used_comps and comp_key(m) in ("t20i_m_full", "ipl")]
             c = [m for m in c if tier(m)[0] is not None] or c          # a big match (World Cup, rivalry, IPL/WPL/BBL) first
         if c:
             m = max(c, key=lambda m: abs(m["swing"]))
             st = line_story(kind, m, to)
-            st["id"] = m["id"]
+            st["id"], st["compKey"] = m["id"], comp_key(m)
             hero_stories.append(st)
             used.add(st["player"])
             hero_window[kind] = days

@@ -384,3 +384,7 @@ p { max-width: 65ch; }
 :root[data-theme="dark"] .live-score { border-left-color: color-mix(in srgb, var(--tc) 60%, #fff); }
 .worm-svg { --wc1: var(--c1); --wc2: var(--c2); }
 :root[data-theme="dark"] .worm-svg { --wc1: color-mix(in srgb, var(--c1) 60%, #fff); --wc2: color-mix(in srgb, var(--c2) 60%, #fff); }
+
+/* The Chennai file block (BBL|16 opener pack) */
+.chennai-file { border: 1px solid var(--rule); border-top: 4px solid var(--live); background: var(--panel); padding: 24px 20px; margin-top: 32px; }
+@media (min-width: 768px) { .chennai-file { padding: 32px; } }

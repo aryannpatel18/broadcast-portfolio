@@ -184,7 +184,7 @@ def _ratio(S, SW, S2):
         return np.where(S > 0, SW / S, np.nan), np.where(S2 > 0, S ** 2 / S2, 0.0)
 
 
-def lookup(hist, q, window_years, min_n):
+def lookup(hist, q, window_years, min_n, half_life=None):
     """Win chance for each state in q (inn, b, r, w, day) from past matches, as month-by-month tables.
     Every match played before the 1st of the scored match's month (and within window_years) is counted into a grid of
     states; each count is spread to nearby states (closer = counts more) and the batting side's win share read off.
@@ -205,12 +205,17 @@ def lookup(hist, q, window_years, min_n):
         sel = (hist.day.to_numpy() < month) & (hist.day.to_numpy() >= month - win)
         N = np.zeros((2, 121, 11, RMAX + 1))
         W = np.zeros_like(N)
-        np.add.at(N, (hi[sel], hb[sel], hw[sel], hr[sel]), 1.0)
-        np.add.at(W, (hi[sel], hb[sel], hw[sel], hr[sel]), hist.won.to_numpy()[sel])
-        P, n = _ratio(_smooth(N, 1, 1), _smooth(W, 1, 1), _smooth(N, 2, 1))
+        # RECENCY (Aryan, 9 Dec 2026): in the leagues a past match counts less the older it is (weight halves every
+        # half_life years), so a league's current bat-first / chase lean sets the level. None = every match counts the same.
+        wt = 0.5 ** ((month - hist.day.to_numpy()[sel]) / (half_life * 365.25)) if half_life else np.ones(int(sel.sum()))
+        N2 = np.zeros_like(N)
+        np.add.at(N, (hi[sel], hb[sel], hw[sel], hr[sel]), wt)
+        np.add.at(N2, (hi[sel], hb[sel], hw[sel], hr[sel]), wt ** 2)
+        np.add.at(W, (hi[sel], hb[sel], hw[sel], hr[sel]), wt * hist.won.to_numpy()[sel])
+        P, n = _ratio(_smooth(N, 1, 1), _smooth(W, 1, 1), _smooth(N2, 2, 1))
         how = np.where(n >= min_n, 1, np.where(n >= SMALL_N, 2, 0))
         for kw_any, wide, tag in ((True, 1, 3), (True, 3, 5)):
-            P3, n3 = _ratio(_smooth(N, 1, wide, kw_any), _smooth(W, 1, wide, kw_any), _smooth(N, 2, wide, kw_any))
+            P3, n3 = _ratio(_smooth(N, 1, wide, kw_any), _smooth(W, 1, wide, kw_any), _smooth(N2, 2, wide, kw_any))
             use = (how == 0) & (n3 >= SMALL_N)
             P, n, how = np.where(use, P3, P), np.where(use, n3, n), np.where(use, tag, how)
         S6, SW6 = _smooth(N, 1, 3, True), _smooth(W, 1, 3, True)
@@ -260,7 +265,7 @@ def ball_states(d, info):
     return x
 
 
-def evaluate(x, hist, window_years, min_n):
+def evaluate(x, hist, window_years, min_n, half_life=None):
     """Win chance for the BATTING side before the ball and in each after-state."""
     rows = []
     cols = {"0": ("s0", "w0", "b0"), "A": ("s1", "w1", "b1"), "B": ("sB", "w1", "b1"), "C": ("sB", "wC", "b1"), "D": ("sD", "wC", "b1")}
@@ -280,7 +285,7 @@ def evaluate(x, hist, window_years, min_n):
     need_lu = q[q.term.isna()]
     uq = need_lu[["inn", "b", "r", "w", "day"]].drop_duplicates()
     t0 = time.time()
-    lu = lookup(hist, uq, window_years, min_n)
+    lu = lookup(hist, uq, window_years, min_n, half_life)
     print(f"    {len(uq):,} unique states looked up in {time.time() - t0:.0f}s")
     q = q.merge(lu, on=["inn", "b", "r", "w", "day"], how="left")
     p = np.where(q.term.notna(), q.term, q.p)
@@ -316,7 +321,7 @@ for comp, cfg in COMPS.items():
     info = sm.set_index("match_id")
     d = hd[hd.match_id.isin(sm.match_id)]
     x = ball_states(d, info)
-    wide, thin, n0 = evaluate(x.reset_index(drop=True), hist, cfg.get("window", WINDOW_YEARS), cfg.get("min_n", MIN_N))
+    wide, thin, n0 = evaluate(x.reset_index(drop=True), hist, cfg.get("window", WINDOW_YEARS), cfg.get("min_n", MIN_N), cfg.get("half_life"))
     x = x.reset_index(drop=True)
     for t in wide.columns:
         x[f"p{t}"] = wide[t].to_numpy()
