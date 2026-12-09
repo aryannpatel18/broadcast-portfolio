@@ -39,7 +39,7 @@
    },
    {
     "value": "107",
-    "label": "notes packs published",
+    "label": "stat packs published",
     "sample": null
    },
    {
@@ -494,7 +494,7 @@
   },
   {
    "kind": "pack",
-   "label": "Notes pack preview",
+   "label": "Stat pack preview",
    "slug": "2026-12-12-melbourne-renegades-v-perth-scorchers-match-1",
    "teams": [
     "Melbourne Renegades",

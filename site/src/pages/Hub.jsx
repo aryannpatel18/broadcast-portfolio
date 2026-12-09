@@ -167,7 +167,7 @@ export function HubTemplate({ h, slots = {}, hero }) {
       {slots.players || <Players h={h} fmt={fmt} />}
       {slots.venues || <Venues h={h} />}
       <SectionHead id="fixtures" kicker="Fixtures" title={h.fixtures.length ? `${h.fixtures.length} fixtures${h.fixtures.some((f) => f.status && f.status !== "official") ? `, ${h.fixtures.filter((f) => !f.status || f.status === "official").length} confirmed` : ""}` : "No confirmed fixtures"}>
-        Each links to its notes pack once published; provisional dates are marked.
+        Each links to its stat pack once published; provisional dates are marked.
       </SectionHead>
       {h.fixtures.length ? <Fixtures rows={h.fixtures} colours={colours} /> : null}
       <Results h={h} />

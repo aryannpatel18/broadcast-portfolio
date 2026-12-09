@@ -1,4 +1,4 @@
-// /matches/pre-match: what a notes pack is, the next pack per audience, anatomy of a real pack, the printable sample PDF,
+// /matches/pre-match: what a stat pack is, the next pack per audience, anatomy of a real pack, the printable sample PDF,
 // and the archived NZ v India sample. Data: src/data/prematch.json (scripts/export_prematch.py); every number from the packs.
 // Decluttered (docs/declutter-brief.md): one dot per fact, details behind (i), badges explained once in Method.
 import { Link } from "react-router-dom";

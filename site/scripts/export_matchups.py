@@ -3,7 +3,7 @@ public/data/matchups.json (fetched by /analysis/matchups and Home, not bundled):
 
 Tabs: India v Australia, India v England, India v Pakistan (men's Tests, ODIs, T20Is between the two sides), the Ashes
 (men's Tests, England v Australia), IPL, WPL, BBL (all matches in that league).
-- minimum balls faced in the pair: T20 30, ODI 40, Test 60 (packs.sections.MATCHUP_MIN, the same as the notes packs)
+- minimum balls faced in the pair: T20 30, ODI 40, Test 60 (packs.sections.MATCHUP_MIN, the same as the stat packs)
 - real roles: the batter came in at 1-7 in 70%+ of his or her innings; the bowler bowled T20 120 / ODI 300 / Test 600+
   legal balls in the competition since CURRENT
 - current players only: both have played that competition since CURRENT (international tabs: the format, any opponent)

@@ -1,5 +1,5 @@
 // Home hero: the on-air showcase. Four 1920x1080 studio graphics from stories.json "showcase" (scripts/export_stories.py):
-// a marquee head to head, a big moment with its win-chance line, a Match Swinger, the BBL opener's notes pack.
+// a marquee head to head, a big moment with its win-chance line, a Match Swinger, the BBL opener's stat pack.
 // Under 640px each slide is a stacked native card (MobileSlide). Auto-advances every 6 s; pauses on hover or keyboard focus; never moves under reduced motion or ?static.
 // Dots + arrows, swipe on touch screens. Every number comes from the JSON.
 import { useEffect, useRef, useState } from "react";
@@ -60,7 +60,7 @@ function MobileSlide({ s, onOpen }) {
     const [a, b] = s.teams;
     return (
       <article className="card card-pad">
-        <div className="eyebrow">Notes pack · {s.series} · {s.match}</div>
+        <div className="eyebrow">Stat pack · {s.series} · {s.match}</div>
         <h3 className="font-extrabold text-[22px] leading-tight mt-3">{a} v {b}</h3>
         <div className="text-[13px] text-steel mt-1">{s.venue} · {fmtDate(s.date)}</div>
         {s.h2h ? <div className="flex gap-8 mt-4">{[a, b].map((t) => <div key={t}><div className="big text-[44px] leading-none">{s.h2h.wins?.[t] ?? 0}</div>
@@ -99,7 +99,7 @@ function Slide({ s, dataThrough }) {
   }
   if (s.kind === "pack") {
     return (
-      <Stage id="show-pack" dataThrough={dataThrough} tools={false} footer={{ sample: "from the published notes pack; every fact with its sample on the page" }}>
+      <Stage id="show-pack" dataThrough={dataThrough} tools={false} footer={{ sample: "from the published stat pack; every fact with its sample on the page" }}>
         <PackPreview x={s} />
       </Stage>);
   }
@@ -124,7 +124,7 @@ export default function Showcase({ slides, dataThrough }) {
   }, [i, hold, n]);
   if (!n) return null;
   const s = slides[i];
-  const link = s.kind === "pack" ? [`/matches/upcoming/${s.slug}`, "Open the notes pack"] : LINK[s.kind];
+  const link = s.kind === "pack" ? [`/matches/upcoming/${s.slug}`, "Open the stat pack"] : LINK[s.kind];
   return (
     <section aria-roledescription="carousel" aria-label="On-air graphics" className="showcase"
       onMouseEnter={() => setHold(true)} onMouseLeave={() => setHold(false)}

@@ -232,7 +232,7 @@ turning_home = {**turning_story, "match": turning_card(tm_home),
 home_star = moments[0]["player"] if moments else tm_home["batter"]
 turning_home["title"] = f"{home_star}: {tm_home['title']}"
 captains_home = {**captains_story, "title": f"{C['call']}: the data's pick for over {C['over']}, {C['teams'][0]} v {C['teams'][1]}"}
-# ---- Home showcase carousel (4 on-air graphics): marquee head to head, big moment + win line, Match Swinger, BBL opener notes pack
+# ---- Home showcase carousel (4 on-air graphics): marquee head to head, big moment + win line, Match Swinger, BBL opener stat pack
 def full_line(mid):
     w = json.loads((PUB / f"{mid}.json").read_text(encoding="utf-8"))
     return {k: w.get(k) for k in ("p", "inn2", "bat1", "start", "end", "finish", "decided")}
@@ -257,7 +257,7 @@ LIVE = json.loads(_lf.read_text(encoding="utf-8")) if _lf.exists() else None
 feat = next((g for t in MU["tabs"] for g in t["bowler"] + t["batter"] if g["marquee"] == 2), None)
 intro = {"line": "I turn ball-by-ball data into pre-match notes, on-air graphics and live lines for cricket broadcasts.",
          "proof": [{"value": f"{META['nMatches']:,}", "label": "matches in the data", "sample": f"{len(META['competitions'])} competitions, through {date.fromisoformat(META['dataThrough']).day} {date.fromisoformat(META['dataThrough']):%b %Y}"},
-                   {"value": f"{packs_n}", "label": "notes packs published", "sample": packs_note},
+                   {"value": f"{packs_n}", "label": "stat packs published", "sample": packs_note},
                    {"value": f"{players_n:,}", "label": "player profiles", "sample": "batted or bowled since 2023"}]
                   + ([{"value": f"{len(LIVE['matches'])}", "label": "matches with live notes", "sample": "replayed over by over", "to": "/matches/live"}] if LIVE else []),
          "featured": feat}
@@ -277,7 +277,7 @@ if BBL1:
     P = json.loads(BBL1.read_text(encoding="utf-8"))
     F = P["fixture"]
     facts = [f for f in P["facts"]["top"] if f.get("coverage") == "clear" and not f.get("to_verify")] or P["facts"]["top"]
-    showcase.append({"kind": "pack", "label": "Notes pack preview", "slug": P["slug"], "teams": [F["team1"], F["team2"]], "date": F["date"],
+    showcase.append({"kind": "pack", "label": "Stat pack preview", "slug": P["slug"], "teams": [F["team1"], F["team2"]], "date": F["date"],
                      "match": F["match_no"], "series": F["series"], "venue": F.get("venue"), "city": F.get("city"),
                      "h2h": P.get("h2h"), "venueStats": {k: P["venue"].get(k) for k in ("matches", "first")} if P.get("venue") else None,
                      "facts": [{"text": f["text"], "sample": f.get("sample"), "check": bool(f.get("to_verify")) or f.get("coverage") != "clear"} for f in facts[:3]]})

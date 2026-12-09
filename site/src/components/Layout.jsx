@@ -52,13 +52,13 @@ export default function Layout() {
         <div className="wrap py-10 grid gap-10 md:grid-cols-12">
           <div className="md:col-span-3">
             <p className="font-bold text-[17px]">Aryan Patel, cricket analyst</p>
-            <p className="text-[14px] text-steel mt-2 max-w-[34ch]">On-air numbers for broadcasters: notes packs, live lines and graphics, built from ball-by-ball data.</p>
+            <p className="text-[14px] text-steel mt-2 max-w-[34ch]">On-air numbers for broadcasters: stat packs, live lines and graphics, built from ball-by-ball data.</p>
           </div>
           <div className="md:col-span-4">
             <p className="eyebrow">Work with me</p>
             <CopyEmail small className="mt-2" />
             <div className="flex flex-wrap gap-3 mt-4">
-              <a href={REQUEST} className="font-bold text-[14px] bg-live text-[var(--on-live)] px-4 py-2">Request a notes pack</a>
+              <a href={REQUEST} className="font-bold text-[14px] bg-live text-[var(--on-live)] px-4 py-2">Request a stat pack</a>
               <a href={LINKEDIN} target="_blank" rel="noopener" className="font-bold text-[14px] border border-rule px-4 py-2">LinkedIn</a>
             </div>
           </div>

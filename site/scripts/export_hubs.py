@@ -89,7 +89,7 @@ def headline_from_pack(fx_rows):
         top = sorted(pk["facts"]["top"], key=lambda x: x["coverage"] != "clear")
         if top:
             x = top[0]
-            return {"kicker": f"From the notes pack · {f['team1']} v {f['team2']}, {f['matchNo']}", "text": x["text"],
+            return {"kicker": f"From the stat pack · {f['team1']} v {f['team2']}, {f['matchNo']}", "text": x["text"],
                     "sample": x["sample"], "coverage": x["coverage"], "slug": f["slug"]}
     return None
 

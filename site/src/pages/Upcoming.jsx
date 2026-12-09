@@ -1,4 +1,4 @@
-// /matches/upcoming: notes packs organised by tournament (Aryan, 24 Nov 2026). Tabs (only those with fixtures) in the URL
+// /matches/upcoming: stat packs organised by tournament (Aryan, 24 Nov 2026). Tabs (only those with fixtures) in the URL
 // (?for=bbl). "All" = the next fixture of each tournament first, then the series cards. Played fixtures leave this page
 // (lib/format.js fixtureState): to Results once in the data, otherwise counted as awaiting data.
 import { Link, useSearchParams } from "react-router-dom";
@@ -44,8 +44,8 @@ export default function Upcoming() {
   return (
     <section className="wrap page">
       <div className="eyebrow">Upcoming</div>
-      <h1 className="page-title anim-rise">{tab ? tab[1] : "Notes packs for every fixture"}</h1>
-      <p className="page-intro">Every confirmed fixture gets a notes pack covering head to head, form, venue and matchups, plus the facts worth saying on air.</p>
+      <h1 className="page-title anim-rise">{tab ? tab[1] : "Stat packs for every fixture"}</h1>
+      <p className="page-intro">Every confirmed fixture gets a stat pack covering head to head, form, venue and matchups, plus the facts worth saying on air.</p>
 
       <div className="flex gap-2 mt-6 overflow-x-auto -mx-5 px-5 md:-mx-8 md:px-8 pb-1 [scrollbar-width:none]" role="tablist" aria-label="Tournaments">
         {[[null, "All"], ...tabs.map(([k, l]) => [k, l])].map(([k, l]) => {

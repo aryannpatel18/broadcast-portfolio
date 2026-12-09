@@ -11,7 +11,7 @@ export const GROUPS = [
 
 export const PAGES = [
   { path: "/", title: "Home", nav: false },
-  { path: "/matches/upcoming", title: "Upcoming", group: "matches", blurb: "A notes pack for every confirmed fixture: head to head, form, venue, matchups, facts." },
+  { path: "/matches/upcoming", title: "Upcoming", group: "matches", blurb: "A stat pack for every confirmed fixture: head to head, form, venue, matchups, facts." },
   { path: "/matches/results", title: "Results", group: "matches", blurb: "A page for every match in the data from 2025: scorecard, worm, win chance, turning point." },
   { path: "/matches/live", title: "Live notes", group: "matches", blurb: "The sample match replayed ball by ball, with the notes as they would be written." },
   { path: "/matches/pre-match", title: "Pre-match notes", group: "matches", blurb: "A commentator's pack for every fixture: what is inside, the next ones up, a printable sample." },
@@ -34,7 +34,7 @@ export const PAGES = [
   { path: "/analysis/storylines", title: "Stat Storylines", group: "analysis", parent: "/analysis", blurb: "On-air stories for the BBL, the WPL and India's home season, each with a graphic." },
   { path: "/graphics", title: "Graphics package", group: "graphics", blurb: "On-air templates filled with real data, each in a 16:9 frame." },
   { path: "/about", title: "About", group: "about", blurb: "Cricket analyst, former Baroda U-14 cricketer: what I do and what I can deliver this week." },
-  { path: "/contact", title: "Contact", nav: false, blurb: "Tell me the fixture and I'll send a sample notes pack within 24 hours." },
+  { path: "/contact", title: "Contact", nav: false, blurb: "Tell me the fixture and I'll send a sample stat pack within 24 hours." },
 ];
 
 // Old URLs -> new (client-side redirects keep shared links working). Query strings are kept.
@@ -57,7 +57,7 @@ export const MENU = [
     { path: "/#big-moments", title: "Big moments", blurb: "The overs and wickets that moved the win chance most, made by marquee players on the winning side." },
     pg("/analysis/storylines") ] },
   { id: "broadcast", label: "Broadcast", items: [
-    pg("/matches/upcoming", { title: "Notes packs", blurb: "Pre-match notes for every confirmed fixture: head to head, form, venue, matchups, facts." }),
+    pg("/matches/upcoming", { title: "Stat packs", blurb: "Pre-match notes for every confirmed fixture: head to head, form, venue, matchups, facts." }),
     pg("/matches/live", { title: "Live match notes" }), pg("/graphics") ] },
   { id: "competitions", label: "Competitions", items: inGroup("competitions") },
   { id: "matches", label: "Matches", items: [pg("/matches/results"), pg("/matches/pre-match")] },

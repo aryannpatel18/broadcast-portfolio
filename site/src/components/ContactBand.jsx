@@ -17,7 +17,7 @@ export function CopyEmail({ className = "", small = false }) {
   );
 }
 
-export const REQUEST = `mailto:${EMAIL}?subject=${encodeURIComponent("Notes pack request")}&body=${encodeURIComponent("Fixture (teams, date, ground):\nBroadcaster / production:\nWhat you need (pre-match notes, graphics, live lines):\nDeadline:\n")}`;
+export const REQUEST = `mailto:${EMAIL}?subject=${encodeURIComponent("Stat pack request")}&body=${encodeURIComponent("Fixture (teams, date, ground):\nBroadcaster / production:\nWhat you need (pre-match notes, graphics, live lines):\nDeadline:\n")}`;
 
 export default function ContactPill() {
   const [open, setOpen] = useState(false);
@@ -60,7 +60,7 @@ export default function ContactPill() {
           <h2 id="contact-pop-h" className="font-extrabold text-[20px] leading-tight pr-10">Need stats for your next broadcast?</h2>
           <CopyEmail small className="mt-4" />
           <div className="flex flex-wrap gap-3 mt-4">
-            <a href={REQUEST} className="btn">Request a notes pack</a>
+            <a href={REQUEST} className="btn">Request a stat pack</a>
             <a href={LINKEDIN} className="btn btn-line" rel="noopener" target="_blank">LinkedIn</a>
           </div>
         </div>) : null}

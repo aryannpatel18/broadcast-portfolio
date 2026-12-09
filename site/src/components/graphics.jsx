@@ -627,13 +627,13 @@ export function FaceOff({ g }) {
   );
 }
 
-/* Notes-pack preview (Home showcase): the fixture, head to head, the ground's record in the data, three top facts.
+/* Stat-pack preview (Home showcase): the fixture, head to head, the ground's record in the data, three top facts.
    x = stories.json showcase entry of kind "pack" (from the published pack JSON). */
 export function PackPreview({ x }) {
   const [a, b] = x.teams;
   return (
     <>
-      <StageTitle kicker={`Notes pack · ${x.series} · ${x.match}`} title={<>{a} <span style={{ color: STEEL }}>v</span> {b}</>}
+      <StageTitle kicker={`Stat pack · ${x.series} · ${x.match}`} title={<>{a} <span style={{ color: STEEL }}>v</span> {b}</>}
         sub={`${x.venue}${x.city && !String(x.venue).includes(x.city) ? `, ${x.city}` : ""} · ${fmtDate(x.date)}`} />
       <div className="absolute left-[72px] right-[72px] top-[400px] flex gap-6">
         {x.h2h ? <Panel style={{ padding: "28px 40px", width: 520 }}>

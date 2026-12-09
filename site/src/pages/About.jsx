@@ -5,7 +5,7 @@ import { PERFORMANCE_URL } from "../lib/contact.js";
 
 const OPEN_TO = ["Broadcast stats & graphics", "Commentary and production notes", "Performance analysis", "Video analysis", "Cricket data analysis"];
 const DELIVER = [
-  ["A notes pack for any fixture", "Head to head, form, venue and matchups, with lines ready for commentary.", "/matches/upcoming"],
+  ["A stat pack for any fixture", "Head to head, form, venue and matchups, with lines ready for commentary.", "/matches/upcoming"],
   ["Match graphics", "16:9 on-air graphics built from the numbers, with source and sample on every frame.", "/graphics"],
   ["A season preview", "Teams, players to watch, venues and phase-by-phase stats for a league or series.", "/competitions/bbl"],
   ["A player or matchup report", "Records by competition, matchups against bowlers and batters, pace v spin.", "/players"],
@@ -28,7 +28,7 @@ export default function About() {
       <div className="grid grid-cols-12 gap-x-3 md:gap-x-6 gap-y-12 mt-8">
         <div className="col-span-12 md:col-span-7 space-y-4 text-[17px] leading-relaxed">
           <p>I played competitive cricket for 10+ years and represented the Baroda Cricket Association at U-14 level. I'm a Computer Science graduate, based in Vadodara.</p>
-          <p>On this site you'll find <Link className="underline" to="/matches/upcoming">notes packs</Link> for upcoming fixtures, <Link className="underline" to="/matches/live">live match notes</Link>, <Link className="underline" to="/graphics">on-air graphics</Link> and original metrics (<Link className="underline" to="/analysis/swingers">Match Swingers</Link>, <Link className="underline" to="/analysis/turning-points">Turning Points</Link>, <Link className="underline" to="/analysis/captains-call">Captain's Call</Link>). The numbers come from Cricsheet ball-by-ball data, and each page states its sample and the period it covers.</p>
+          <p>On this site you'll find <Link className="underline" to="/matches/upcoming">stat packs</Link> for upcoming fixtures, <Link className="underline" to="/matches/live">live match notes</Link>, <Link className="underline" to="/graphics">on-air graphics</Link> and original metrics (<Link className="underline" to="/analysis/swingers">Match Swingers</Link>, <Link className="underline" to="/analysis/turning-points">Turning Points</Link>, <Link className="underline" to="/analysis/captains-call">Captain's Call</Link>). The numbers come from Cricsheet ball-by-ball data, and each page states its sample and the period it covers.</p>
           <p>I also built my own video analysis tool (ball tagging, pitch maps, wagon wheels, AI pose analysis of batters) and a performance analysis portfolio for teams.</p>
           <ul className="pt-2 text-[15px] space-y-1">
             <li><span className="display text-[12px] text-steel mr-2">Performance analysis portfolio</span>
