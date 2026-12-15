@@ -1,0 +1,33 @@
+{
+  "_note": "India v Sri Lanka, 1st ODI, Visakhapatnam, 13 Dec 2026. Entered by Aryan from the official scorecard, then checked ball by ball against Cricsheet match 1529235 on 15 Dec 2026 (check_vizag.py). Outside the story window (1 Jan 2025 - 12 Dec 2026): used only in G1. The story page shows VERIFY if a TODO is left or the numbers stop adding up.",
+  "match": {"date": "2026-12-13", "team": "India", "opponent": "Sri Lanka", "venue": "Visakhapatnam", "total": 340, "wickets": 10, "overs": "49.5"},
+  "batting": [
+    {"pos": 1, "name": "Rohit Sharma", "runs": 116, "balls": 108, "how_out": "b Madushanka"},
+    {"pos": 2, "name": "Shubman Gill", "runs": 2, "balls": 7, "how_out": "c Mendis b Madushanka"},
+    {"pos": 3, "name": "Virat Kohli", "runs": 136, "balls": 96, "how_out": "c Asitha Fernando b Wellalage"},
+    {"pos": 4, "name": "Ishan Kishan", "runs": 26, "balls": 27, "how_out": "c Avishka Fernando b Asitha Fernando", "note": "retired not out at 277/3, later returned"},
+    {"pos": 5, "name": "KL Rahul", "runs": 14, "balls": 16, "how_out": "b Hasaranga"},
+    {"pos": 6, "name": "Ravindra Jadeja", "runs": 25, "balls": 28, "how_out": "c Nissanka b Asitha Fernando"},
+    {"pos": 7, "name": "Nitish Kumar Reddy", "runs": 2, "balls": 4, "how_out": "c & b Chameera"},
+    {"pos": 8, "name": "Gurnoor Brar", "runs": 11, "balls": 6, "how_out": "c Mendis b Chameera"},
+    {"pos": 9, "name": "Arshdeep Singh", "runs": 0, "balls": 6, "how_out": "c & b Asitha Fernando"},
+    {"pos": 10, "name": "Kuldeep Yadav", "runs": 1, "balls": 1, "how_out": "not out"},
+    {"pos": 11, "name": "Jasprit Bumrah", "runs": 0, "balls": 1, "how_out": "c & b Asitha Fernando"}
+  ],
+  "extras": 7,
+  "extras_by_type": {"legbyes": 4, "wides": 2, "noballs": 1},
+  "fall_of_wickets": [
+    {"wkt": 1, "score": 4, "player": "Shubman Gill", "over": "1.4"},
+    {"wkt": 2, "score": 234, "player": "Virat Kohli", "over": "31.5"},
+    {"wkt": 3, "score": 276, "player": "Rohit Sharma", "over": "38.2"},
+    {"wkt": null, "score": 277, "player": "Ishan Kishan", "over": null, "note": "retired not out at 277/3"},
+    {"wkt": 4, "score": 302, "player": "KL Rahul", "over": "43.2"},
+    {"wkt": 5, "score": 318, "player": "Ishan Kishan", "over": "45.3"},
+    {"wkt": 6, "score": 323, "player": "Nitish Kumar Reddy", "over": "46.4"},
+    {"wkt": 7, "score": 339, "player": "Gurnoor Brar", "over": "48.2"},
+    {"wkt": 8, "score": 339, "player": "Ravindra Jadeja", "over": "49.1"},
+    {"wkt": 9, "score": 340, "player": "Arshdeep Singh", "over": "49.4"},
+    {"wkt": 10, "score": 340, "player": "Jasprit Bumrah", "over": "49.5"}
+  ],
+  "chase": {"team": "Sri Lanka", "score": 345, "wickets": 4, "overs": "42.1", "result": "Sri Lanka won by 6 wickets (47 balls left)"}
+}

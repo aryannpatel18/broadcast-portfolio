@@ -1,0 +1,12 @@
+{
+  "_note": "One entry per story. Add a story: write its export script + page, then add an entry here (newest first). image = the graphic used on the /stories card and in link previews (public/story-images/<slug>-<image>.png).",
+  "stories": [
+    {
+      "slug": "india-middle-order-gear",
+      "title": "India's middle order shifts down a gear",
+      "summary": "India's top three score faster than the batters who follow them. Most teams do the opposite.",
+      "date": "Dec 2026",
+      "image": "g2"
+    }
+  ]
+}

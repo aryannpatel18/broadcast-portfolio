@@ -1,0 +1,199 @@
+==================== PART 1: top-order scenarios
+
+TOP FIRES (150+):
+        team  n  block 4-7 runs_per_inns  block 4-7 avg  block 4-7 SR  block 4-7 dot  block 4-7 bnd  middle 4-5 runs_per_inns  middle 4-5 SR  lower-middle 6-7 runs_per_inns  lower-middle 6-7 SR  block_under50_pct  avg_total  win_pct
+     England 10                    124.9           39.0         116.2           38.0           13.1                      69.0          113.1                            62.1                120.2                0.0      354.2     70.0
+ West Indies  5                    119.6           35.2         115.2           39.9           14.5                      86.2          115.5                            33.4                114.4                0.0      349.0     40.0
+   Sri Lanka  5                    109.6           36.5         106.6           39.5           12.1                      75.6          100.8                            34.0                122.3                0.0      303.0     80.0
+South Africa 10                     86.3           32.4         115.6           37.2           11.9                      53.9          110.5                            36.5                125.3               30.0      294.3     70.0
+   Australia  4                     82.2           29.9          90.6           44.4            7.7                      44.2           87.2                            50.7                 95.0                0.0      349.2     75.0
+ New Zealand  4                     81.3           27.1         113.0           41.2           13.0                      37.3          116.7                            44.0                110.0               50.0      295.8    100.0
+       India 12                     74.9           28.8          99.5           39.4            9.4                      42.6           93.2                            40.4                109.1               41.7      305.3     83.3
+  Bangladesh  3                     49.3           21.1          80.9           44.8            4.9                      46.3           83.7                             4.5                 52.9               33.3      262.0    100.0
+India ranks (teams with 3+ innings): {'block 4-7 runs_per_inns': (7, 8), 'block 4-7 SR': (6, 8), 'block 4-7 avg': (6, 8), 'middle 4-5 runs_per_inns': (7, 8), 'lower-middle 6-7 runs_per_inns': (4, 8), 'block_under50_pct (1 = fewest)': (7, 8)}
+
+TOP AVERAGE (60-149):
+        team  n  block 4-7 runs_per_inns  block 4-7 avg  block 4-7 SR  block 4-7 dot  block 4-7 bnd  middle 4-5 runs_per_inns  middle 4-5 SR  lower-middle 6-7 runs_per_inns  lower-middle 6-7 SR  block_under50_pct  avg_total  win_pct
+       India  9                    147.1           49.0          99.1           43.6           10.4                     110.7          101.5                            36.4                 92.4                0.0      280.4     44.4
+    Pakistan 14                    138.4           51.0          91.3           46.8            9.6                      89.5           87.4                            52.6                 99.4                7.1      255.9     71.4
+   Sri Lanka 15                    128.3           37.0          97.2           47.3           10.9                      69.1           95.4                            63.4                 99.3                6.7      264.1     40.0
+ New Zealand 17                    117.3           36.3          88.9           49.1            8.8                      66.5           83.0                            53.9                 97.8               11.8      244.5     47.1
+     England 14                    113.3           34.5         102.2           44.8           11.5                      77.8          107.4                            41.4                 92.4               21.4      267.7     35.7
+   Australia 13                    107.3           31.7          87.5           48.6            8.2                      55.2           79.1                            56.4                 98.7               23.1      239.7     46.2
+South Africa  8                    103.5           34.5         107.4           43.7           13.0                      69.1          103.2                            45.8                117.0               25.0      250.6     62.5
+ West Indies  8                    102.8           32.9          80.7           51.6            7.0                      65.9           80.7                            42.1                 80.8               25.0      228.1     25.0
+  Bangladesh 10                     82.4           26.6          73.1           56.5            7.3                      31.3           64.4                            56.8                 79.7               10.0      220.1     40.0
+India ranks (teams with 3+ innings): {'block 4-7 runs_per_inns': (1, 9), 'block 4-7 SR': (3, 9), 'block 4-7 avg': (2, 9), 'middle 4-5 runs_per_inns': (1, 9), 'lower-middle 6-7 runs_per_inns': (9, 9), 'block_under50_pct (1 = fewest)': (1, 9)}
+
+TOP FAILS (<60):
+        team  n  block 4-7 runs_per_inns  block 4-7 avg  block 4-7 SR  block 4-7 dot  block 4-7 bnd  middle 4-5 runs_per_inns  middle 4-5 SR  lower-middle 6-7 runs_per_inns  lower-middle 6-7 SR  block_under50_pct  avg_total  win_pct
+ New Zealand  9                    172.0           61.9          92.8           50.9           11.0                     126.7           91.3                            45.3                 96.9                0.0      227.4    100.0
+South Africa  6                    171.3           42.8         103.1           46.5           12.8                      97.3           98.0                            74.0                110.7               16.7      248.3     50.0
+  Bangladesh  9                    145.7           39.7          75.2           52.6            6.3                     101.1           74.8                            44.6                 76.2                0.0      212.7     22.2
+       India  3                    131.3           32.8          76.2           55.9            8.1                      72.0           73.5                            59.3                 79.8                0.0      182.3     66.7
+   Sri Lanka  4                    126.2           31.6          79.8           54.2            8.7                      87.0           81.3                            39.2                 76.6               25.0      202.2     50.0
+   Australia  5                    120.8           30.2          85.1           51.5            9.0                      80.6           90.6                            40.2                 75.8                0.0      191.4     20.0
+    Pakistan  9                     99.3           24.8          73.8           58.9            8.3                      39.4           66.5                            59.9                 79.5               33.3      197.8     22.2
+ West Indies  6                     82.5           21.5          80.9           56.0            9.6                      46.2           79.6                            36.3                 82.6               16.7      183.5     16.7
+     England  5                     82.2           20.6          76.4           61.7            9.9                      53.0           92.7                            29.2                 57.9               20.0      186.0      0.0
+India ranks (teams with 3+ innings): {'block 4-7 runs_per_inns': (4, 9), 'block 4-7 SR': (7, 9), 'block 4-7 avg': (4, 9), 'middle 4-5 runs_per_inns': (6, 9), 'lower-middle 6-7 runs_per_inns': (3, 9), 'block_under50_pct (1 = fewest)': (1, 9)}
+
+==================== PART 2: the handover
+
+ALL:
+        team  innings  early_entry  handovers  controlled_excluded  n  loss  loss_pct  rr_before  rr_after  wkts_after  small  top3_rate  block_rate  top3_SR  block_SR
+ New Zealand       30           13         16                    5 11     4      36.4       5.36      5.08        1.09  False       4.90        5.50     81.6      91.7
+       India       24           10         12                    5  7     3      42.9       6.54      5.91        1.43  False       6.09        5.68    101.4      94.7
+    Pakistan       25           14         11                    4  7     3      42.9       4.69      4.70        1.14  False       4.79        5.13     79.9      85.5
+   Australia       22           13          9                    0  9     4      44.4       5.93      6.04        1.22  False       5.93        5.24     98.9      87.3
+ West Indies       19            7         12                    2 10     5      50.0       5.44      4.70        1.30  False       5.19        5.35     86.5      89.1
+     England       29           12         17                    1 16     9      56.2       6.22      6.09        1.00  False       5.92        6.15     98.6     102.6
+   Sri Lanka       24            8         16                    0 16    10      62.5       5.40      4.89        1.06  False       5.34        5.71     89.0      95.2
+  Bangladesh       22           10         12                    3  9     6      66.7       5.69      4.12        1.22  False       5.13        4.49     85.4      74.8
+South Africa       24            9         14                    3 11     8      72.7       6.05      5.79        1.73  False       5.74        6.47     95.7     107.9
+
+TOP FIRES (150+):
+        team  innings  early_entry  handovers  controlled_excluded  n  loss  loss_pct  rr_before  rr_after  wkts_after  small
+    Pakistan        2            0          2                    0  2     0       0.0       4.60      6.40        0.00   True
+  Bangladesh        3            0          3                    1  2     0       0.0       4.50      4.75        0.50   True
+       India       12            1          9                    4  5     2      40.0       6.88      6.68        1.40  False
+ New Zealand        4            0          3                    1  2     1      50.0       6.70      6.35        1.50   True
+ West Indies        5            1          4                    0  4     2      50.0       5.90      5.85        1.00   True
+South Africa       10            0          9                    2  7     4      57.1       7.03      6.37        1.43  False
+   Sri Lanka        5            0          5                    0  5     3      60.0       5.68      5.02        0.80  False
+     England       10            2          8                    0  8     5      62.5       6.75      7.21        1.12  False
+   Australia        4            1          3                    0  3     2      66.7       8.27      8.17        1.00   True
+
+TOP AVERAGE (60-149):
+        team  innings  early_entry  handovers  controlled_excluded  n  loss  loss_pct  rr_before  rr_after  wkts_after  small
+ West Indies        8            2          6                    2  4     1      25.0       5.35      4.55        1.00   True
+   Australia       13            7          6                    0  6     2      33.3       4.77      4.98        1.33  False
+ New Zealand       17            5         12                    3  9     3      33.3       5.07      4.80        1.00  False
+       India        9            6          3                    1  2     1      50.0       5.70      4.00        1.50   True
+    Pakistan       14            6          8                    4  4     2      50.0       4.75      4.38        1.00   True
+     England       14            5          9                    1  8     4      50.0       5.70      4.97        0.88  False
+   Sri Lanka       15            5         10                    0 10     6      60.0       5.24      4.93        1.20  False
+  Bangladesh       10            3          7                    2  5     4      80.0       6.16      4.02        1.40  False
+South Africa        8            3          5                    1  4     4     100.0       4.35      4.78        2.25   True
+
+TOP FAILS (<60):
+        team  innings  early_entry  handovers  controlled_excluded  n  loss  loss_pct  rr_before  rr_after  wkts_after  small
+    Pakistan        9            8          1                    0  1     1     100.0        4.6      2.60         4.0   True
+   Sri Lanka        4            3          1                    0  1     1     100.0        5.6      3.80         1.0   True
+ West Indies        6            4          2                    0  2     2     100.0        4.7      2.70         2.5   True
+  Bangladesh        9            7          2                    0  2     2     100.0        5.7      3.75         1.5   True
+       India        3            3          0                    0  0     0       NaN        NaN       NaN         NaN   True
+   Australia        5            5          0                    0  0     0       NaN        NaN       NaN         NaN   True
+     England        5            5          0                    0  0     0       NaN        NaN       NaN         NaN   True
+South Africa        6            6          0                    0  0     0       NaN        NaN       NaN         NaN   True
+ New Zealand        9            8          1                    1  0     0       NaN        NaN       NaN         NaN   True
+India rank on momentum-loss % (1 = least loss; teams with 5+ handovers): {'ALL': (2, 9), 'TOP FIRES (150+)': (1, 4), 'TOP AVERAGE (60-149)': (None, 5), 'TOP FAILS (<60)': (None, 0)}
+
+Runs off the bat per 6 balls faced, top 3 v positions 4-7 (all innings):
+        team  top3_rate  block_rate  top3_SR  block_SR  diff
+South Africa       5.74        6.47     95.7     107.9  0.73
+     England       5.92        6.15     98.6     102.6  0.23
+   Sri Lanka       5.34        5.71     89.0      95.2  0.37
+       India       6.09        5.68    101.4      94.7 -0.41
+ New Zealand       4.90        5.50     81.6      91.7  0.60
+ West Indies       5.19        5.35     86.5      89.1  0.16
+   Australia       5.93        5.24     98.9      87.3 -0.69
+    Pakistan       4.79        5.13     79.9      85.5  0.34
+  Bangladesh       5.13        4.49     85.4      74.8 -0.64
+
+==================== PART 3: India players at 4-7
+             player positions  inns  runs  avg    SR  dot  bnd  fifties  under15  small
+            SS Iyer       4,5    17   668 39.3  88.1 47.4  9.2        6        4  False
+           KL Rahul       5,6    16   613 68.1 116.5 34.6 11.8        4        6  False
+           AR Patel     5,6,7    14   386 35.1  87.5 48.1  9.5        2        5  False
+          HH Pandya     5,6,7     7   135 22.5 118.4 48.2 15.8        0        3  False
+         RD Gaikwad         4     5   214 71.3  96.4 43.2  9.5        2        2  False
+          RA Jadeja     5,6,7     5    99 24.8  88.4 35.7  5.4        0        2  False
+  Washington Sundar     5,6,7     5    80 20.0  73.4 51.4  5.5        1        4  False
+       Ishan Kishan     4,5,6     4    88 22.0  67.2 62.6  7.6        0        2   True
+Nithish Kumar Reddy       6,7     3    82 27.3  87.2 38.3  5.3        1        1   True
+         Naman Dhir       6,7     3    73 24.3  96.1 55.3 11.8        0        0   True
+       Harshit Rana         7     1    29 29.0 126.1 39.1 13.0        0        0   True
+             player                  TOP FIRES (150+)               TOP AVERAGE (60-149)                  TOP FAILS (<60)
+            SS Iyer  7 inns, 245 r, avg 35.0, SR 96.1   7 inns, 322 r, avg 46.0, SR 85.2 3 inns, 101 r, avg 33.7, SR 80.8
+           KL Rahul 7 inns, 193 r, avg 38.6, SR 106.6 8 inns, 397 r, avg 132.3, SR 125.6  1 inns, 23 r, avg 23.0, SR 79.3
+           AR Patel   5 inns, 67 r, avg 22.3, SR 90.5   6 inns, 210 r, avg 42.0, SR 97.7 3 inns, 109 r, avg 36.3, SR 71.7
+          HH Pandya  3 inns, 35 r, avg 11.7, SR 166.7   3 inns, 55 r, avg 27.5, SR 114.6 1 inns, 45 r, avg 45.0, SR 100.0
+         RD Gaikwad   3 inns, 52 r, avg 52.0, SR 74.3  2 inns, 162 r, avg 81.0, SR 106.6                                -
+          RA Jadeja  3 inns, 48 r, avg 16.0, SR 117.1    2 inns, 51 r, avg 51.0, SR 71.8                                -
+  Washington Sundar   1 inns, 13 r, avg 13.0, SR 68.4    4 inns, 67 r, avg 22.3, SR 74.4                                -
+       Ishan Kishan  1 inns, 14 r, avg 14.0, SR 116.7      1 inns, 1 r, avg 1.0, SR 12.5  2 inns, 73 r, avg 36.5, SR 65.8
+Nithish Kumar Reddy   1 inns, 53 r, avg 53.0, SR 93.0    2 inns, 29 r, avg 14.5, SR 78.4                                -
+         Naman Dhir                                 -   1 inns, 30 r, avg 30.0, SR 142.9  2 inns, 43 r, avg 21.5, SR 78.2
+       Harshit Rana  1 inns, 29 r, avg 29.0, SR 126.1                                  -                                -
+
+==================== PART 4: India v South Africa and West Indies
+{"match_id": "1479573", "date": "2025-11-30", "opponent": "South Africa", "venue": "JSCA International Stadium Complex, Ranchi", "batting": "first", "result": "won", "top3": 210, "block": 113, "block_balls": 109, "tail": 3, "total": "349/8", "group": "TOP FIRES (150+)", "handover": "handover", "ho_at": "161/2 after 21.2 ov", "rr": "7.6 -> 4.2", "wkts60": 2, "batters_4_7": ["RD Gaikwad 8 (14) at 4", "Washington Sundar 13 (19) at 5", "KL Rahul 60 (56) at 6", "RA Jadeja 32 (20) at 7"], "momentum_loss": "YES"}
+   Top three made 210. RD Gaikwad walked in at 161/2 after 21.2 overs; the rate went from 7.6 to 4.2 an over with 2 wickets in the next 60 balls. / KL Rahul top-scored in the middle with 60 off 56. Positions 4-7 added 113 off 109; India won with 349/8.
+{"match_id": "1479574", "date": "2025-12-03", "opponent": "South Africa", "venue": "Shaheed Veer Narayan Singh International Stadium, Raipur", "batting": "first", "result": "lost", "top3": 138, "block": 196, "block_balls": 161, "tail": 0, "total": "358/5", "group": "TOP AVERAGE (60-149)", "handover": "early entry", "ho_at": "62/2 after 9.4 ov", "rr": "-", "wkts60": null, "batters_4_7": ["RD Gaikwad 105 (83) at 4", "KL Rahul 66* (43) at 5", "Washington Sundar 1 (8) at 6", "RA Jadeja 24* (27) at 7"], "momentum_loss": "n/a (#4 in before over 10)"}
+   Top three made 138. The number 4 was in by 9.4 overs at 62/2. / RD Gaikwad top-scored in the middle with 105 off 83. Positions 4-7 added 196 off 161; India lost with 358/5.
+{"match_id": "1479575", "date": "2025-12-06", "opponent": "South Africa", "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam", "batting": "second", "result": "won", "top3": 256, "block": 0, "block_balls": 0, "tail": 0, "total": "271/1", "group": "TOP FIRES (150+)", "handover": "no #4 batted", "ho_at": "-", "rr": "-", "wkts60": null, "batters_4_7": [], "momentum_loss": "n/a"}
+   Top three made 256. The top three batted through; the middle order barely batted. / Nobody from 4-7 got going. Positions 4-7 added 0 off 0; India won with 271/1.
+SUMMARY v South Africa: {'matches': 3, 'block_per_inns': np.float64(103.0), 'india_block_per_inns': np.float64(102.8), 'momentum_losses': 1, 'measurable': 1, 'india_loss_pct': np.float64(42.9), 'india_measurable': 7}
+{"match_id": "1529227", "date": "2026-09-27", "opponent": "West Indies", "venue": "Greenfield International Stadium, Thiruvananthapuram", "batting": "second", "result": "won", "top3": 281, "block": 13, "block_balls": 19, "tail": 0, "total": "300/2", "group": "TOP FIRES (150+)", "handover": "handover", "ho_at": "225/2 after 34.0 ov", "rr": "6.4 -> 9.78", "wkts60": 0, "batters_4_7": ["RD Gaikwad 13* (19) at 4"], "momentum_loss": "n/a (controlled chase: 71 needed at 4.44)"}
+   Top three made 281. RD Gaikwad walked in at 225/2 after 34.0 overs; the rate went from 6.4 to 9.78 an over with 0 wickets in the next 60 balls. / RD Gaikwad top-scored in the middle with 13 off 19. Positions 4-7 added 13 off 19; India won with 300/2.
+{"match_id": "1529228", "date": "2026-09-30", "opponent": "West Indies", "venue": "Barsapara Cricket Stadium, Guwahati", "batting": "second", "result": "won", "top3": 353, "block": 31, "block_balls": 37, "tail": 0, "total": "406/2", "group": "TOP FIRES (150+)", "handover": "handover", "ho_at": "320/2 after 32.1 ov", "rr": "11.4 -> 6.9", "wkts60": 0, "batters_4_7": ["RD Gaikwad 31* (37) at 4"], "momentum_loss": "n/a (controlled chase: 86 needed at 4.82)"}
+   Top three made 353. RD Gaikwad walked in at 320/2 after 32.1 overs; the rate went from 11.4 to 6.9 an over with 0 wickets in the next 60 balls. / RD Gaikwad top-scored in the middle with 31 off 37. Positions 4-7 added 31 off 37; India won with 406/2.
+{"match_id": "1529229", "date": "2026-10-03", "opponent": "West Indies", "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh", "batting": "first", "result": "lost", "top3": 93, "block": 225, "block_balls": 193, "tail": 25, "total": "351/7", "group": "TOP AVERAGE (60-149)", "handover": "early entry", "ho_at": "4/2 after 2.4 ov", "rr": "-", "wkts60": null, "batters_4_7": ["RD Gaikwad 57 (69) at 4", "KL Rahul 129* (87) at 5", "Naman Dhir 30 (21) at 6", "Nithish Kumar Reddy 9 (16) at 7"], "momentum_loss": "n/a (#4 in before over 10)"}
+   Top three made 93. The number 4 was in by 2.4 overs at 4/2. / KL Rahul top-scored in the middle with 129 off 87. Positions 4-7 added 225 off 193; India lost with 351/7.
+SUMMARY v West Indies: {'matches': 3, 'block_per_inns': np.float64(89.7), 'india_block_per_inns': np.float64(102.8), 'momentum_losses': 0, 'measurable': 0, 'india_loss_pct': np.float64(42.9), 'india_measurable': 7}
+
+==================== PART 5: India's defeats
+2025-10-23 v Australia (first): 264/9; top3 82, 4-7 128, tail 45; handover 17/2 after 6.5 ov - w60 None; loss n/a (#4 in before over 10) -> mixed: 264/9 batting first, under 280, with neither top three (82) nor 4-7 (128) under 60
+2025-12-03 v South Africa (first): 358/5; top3 138, 4-7 196, tail 0; handover 62/2 after 9.4 ov - w60 None; loss n/a (#4 in before over 10) -> bowling/defence: 358 batting first (top three 138, 4-7 196) was not defended
+2026-01-14 v New Zealand (first): 284/7; top3 103, 4-7 167, tail 4; handover 99/2 after 16.5 ov 6.0 -> 3.0 w60 2; loss YES -> bowling/defence: 284 batting first (top three 103, 4-7 167) was not defended
+2026-01-18 v New Zealand (second): 296/10; top3 158, 4-7 69, tail 61; handover 45/2 after 6.4 ov - w60 None; loss n/a (#4 in before over 10) -> mixed: chasing: top three 158, 4-7 69, fell short with 296/10
+2026-07-16 v England (first): 233/10; top3 122, 4-7 70, tail 27; handover 104/2 after 17.5 ov 5.4 -> 5.0 w60 1; loss NO -> mixed: 233/10 batting first, under 280, with neither top three (122) nor 4-7 (70) under 60
+2026-07-19 v England (second): 360/7; top3 289, 4-7 28, tail 33; handover 260/2 after 38.4 ov 7.4 -> 8.6 w60 5; loss YES -> middle-order failure: top three made 289 but 4-7 added 28 off 26, momentum loss at the handover
+2026-10-03 v West Indies (first): 351/7; top3 93, 4-7 225, tail 25; handover 4/2 after 2.4 ov - w60 None; loss n/a (#4 in before over 10) -> bowling/defence: 351 batting first (top three 93, 4-7 225) was not defended
+2026-11-13 v New Zealand (second): 89/10; top3 5, 4-7 69, tail 8; handover 0/2 after 0.5 ov - w60 None; loss n/a (#4 in before over 10) -> top-order failure: top three made 5; 4-7 added 69
+Verdict counts: {'mixed': 3, 'bowling/defence': 3, 'middle-order failure': 1, 'top-order failure': 1}
+
+==================== SANITY
+India innings in scope: 24 | per team: {'India': 24, 'Australia': 22, 'England': 29, 'South Africa': 24, 'New Zealand': 30, 'Pakistan': 25, 'Sri Lanka': 24, 'West Indies': 19, 'Bangladesh': 22}
+Reduced-overs innings excluded for these 9 teams:
+      date          bat         opp  inn  total  wkts  legal_balls  target_overs
+2025-01-08  New Zealand   Sri Lanka    1    255     9          222           NaN
+2025-01-08    Sri Lanka New Zealand    2    142    10          182          37.0
+2025-04-05  New Zealand    Pakistan    1    264     8          252           NaN
+2025-04-05     Pakistan New Zealand    2    221    10          240          42.0
+2025-06-03  West Indies     England    1    251     9          240           NaN
+2025-06-03      England West Indies    2    246     3          178          40.0
+2025-08-10     Pakistan West Indies    1    171     7          222           NaN
+2025-08-10  West Indies    Pakistan    2    184     5          200          35.0
+2025-10-19        India   Australia    1    136     9          156           NaN
+2025-10-19    Australia       India    2    131     3          127          26.0
+2025-11-19  West Indies New Zealand    1    247     9          204           NaN
+2025-11-19  New Zealand West Indies    2    248     5          201          34.0
+2026-03-13     Pakistan  Bangladesh    1    274    10          285           NaN
+2026-03-13   Bangladesh    Pakistan    2    114    10          141          32.0
+2026-09-30 South Africa   Australia    2    145     4          168          28.0
+2026-06-09    Australia  Bangladesh    2    191     9          254          42.2
+2026-06-11    Australia  Bangladesh    1    187     8          252           NaN
+2026-06-11   Bangladesh   Australia    2    195     5          210          41.0
+2026-07-16  West Indies New Zealand    1    140     9          223           NaN
+2026-11-04  New Zealand       India    1    185    10          242           NaN
+2026-11-04        India New Zealand    2    143     5          136          32.0
+2026-11-07  New Zealand       India    1    134    10          246           NaN
+2026-11-07        India New Zealand    2    113     7          156          26.0
+
+WALK-THROUGH India v South Africa, 2025-11-30 (Cricsheet 1479573), batting first:
+  batting order: 1 YBK Jaiswal, 2 Rohit Sharma, 3 Virat Kohli, 4 RD Gaikwad, 5 Washington Sundar, 6 KL Rahul, 7 RA Jadeja, 8 Harshit Rana, 9 Arshdeep Singh, 10 Kuldeep Yadav
+  handover delivery: over 22 (ball 129 legal), RD Gaikwad at the crease; score before it 161/2 after 21.2 overs
+  before: legal balls 99-128: 38 runs off 30 = 7.6 rpo
+  after:  legal balls 129-188: 42 runs off 60 = 4.2 rpo, 2 wkts (RD Gaikwad, Washington Sundar)
+  score at end of after-window: 203/4 after 31.2 ov -> momentum loss True
+  runs per over: 1:9, 2:6, 3:10, 4:6, 5:2, 6:6, 7:13, 8:10, 9:10, 10:8, 11:6, 12:8, 13:4, 14:6, 15:15, 16:3, 17:4, 18:14, 19:6, 20:7, 21:8, 22:2, 23:5, 24:4, 25:7, 26:3, 27:2, 28:8, 29:4, 30:2, 31:3, 32:7, 33:6, 34:3, 35:1, 36:7, 37:3, 38:5, 39:21, 40:10, 41:2, 42:6, 43:5, 44:7, 45:17, 46:12, 47:11, 48:5, 49:14, 50:6
+
+WALK-THROUGH India v West Indies, 2026-09-27 (Cricsheet 1529227), batting second:
+  batting order: 1 Rohit Sharma, 2 Shubman Gill, 3 Virat Kohli, 4 RD Gaikwad
+  handover delivery: over 35 (ball 205 legal), RD Gaikwad at the crease; score before it 225/2 after 34.0 overs
+  before: legal balls 175-204: 32 runs off 30 = 6.4 rpo
+  after:  legal balls 205-250: 75 runs off 46 = 9.78 rpo, 0 wkts ()
+  score at end of after-window: 300/2 after 41.4 ov -> momentum loss False
+  runs per over: 1:4, 2:3, 3:7, 4:8, 5:7, 6:9, 7:3, 8:12, 9:11, 10:6, 11:4, 12:0, 13:6, 14:12, 15:3, 16:5, 17:7, 18:8, 19:3, 20:6, 21:7, 22:4, 23:7, 24:4, 25:12, 26:3, 27:8, 28:10, 29:14, 30:3, 31:6, 32:13, 33:2, 34:8, 35:4, 36:3, 37:8, 38:11, 39:9, 40:11, 41:12, 42:17

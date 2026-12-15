@@ -1,0 +1,116 @@
+{
+ "table": [
+  {
+   "team": "India",
+   "n": 12,
+   "balls_per_inns": 62.8,
+   "overs_left_at_entry": 23.6,
+   "runs_per_100": 99.5,
+   "balls_per_dismissal": 29.0,
+   "no_4_batted": 2,
+   "small": false
+  },
+  {
+   "team": "Australia",
+   "n": 4,
+   "balls_per_inns": 90.8,
+   "overs_left_at_entry": 27.8,
+   "runs_per_100": 90.6,
+   "balls_per_dismissal": 33.0,
+   "no_4_batted": 0,
+   "small": true
+  },
+  {
+   "team": "England",
+   "n": 10,
+   "balls_per_inns": 107.5,
+   "overs_left_at_entry": 29.7,
+   "runs_per_100": 116.2,
+   "balls_per_dismissal": 33.6,
+   "no_4_batted": 0,
+   "small": false
+  },
+  {
+   "team": "South Africa",
+   "n": 10,
+   "balls_per_inns": 67.2,
+   "overs_left_at_entry": 23.9,
+   "runs_per_100": 115.6,
+   "balls_per_dismissal": 28.0,
+   "no_4_batted": 1,
+   "small": false
+  },
+  {
+   "team": "New Zealand",
+   "n": 4,
+   "balls_per_inns": 54.0,
+   "overs_left_at_entry": 22.6,
+   "runs_per_100": 113.0,
+   "balls_per_dismissal": 24.0,
+   "no_4_batted": 1,
+   "small": true
+  },
+  {
+   "team": "Pakistan",
+   "n": 2,
+   "balls_per_inns": 70.0,
+   "overs_left_at_entry": 26.8,
+   "runs_per_100": 100.0,
+   "balls_per_dismissal": 35.0,
+   "no_4_batted": 0,
+   "small": true
+  },
+  {
+   "team": "Sri Lanka",
+   "n": 5,
+   "balls_per_inns": 102.8,
+   "overs_left_at_entry": 26.4,
+   "runs_per_100": 106.6,
+   "balls_per_dismissal": 34.3,
+   "no_4_batted": 0,
+   "small": false
+  },
+  {
+   "team": "West Indies",
+   "n": 5,
+   "balls_per_inns": 103.8,
+   "overs_left_at_entry": 30.1,
+   "runs_per_100": 115.2,
+   "balls_per_dismissal": 30.5,
+   "no_4_batted": 0,
+   "small": false
+  },
+  {
+   "team": "Bangladesh",
+   "n": 3,
+   "balls_per_inns": 61.0,
+   "overs_left_at_entry": 19.4,
+   "runs_per_100": 80.9,
+   "balls_per_dismissal": 26.1,
+   "no_4_batted": 0,
+   "small": true
+  }
+ ],
+ "comparison_avg_balls": 82.1,
+ "india_balls_gap_pct": 23.5,
+ "india_rank": {
+  "balls_per_inns": [
+   7,
+   9
+  ],
+  "overs_left_at_entry": [
+   7,
+   9
+  ],
+  "runs_per_100": [
+   7,
+   9
+  ],
+  "balls_per_dismissal": [
+   6,
+   9
+  ]
+ },
+ "stop": true,
+ "second_panel": false
+}

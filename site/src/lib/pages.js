@@ -6,6 +6,7 @@ export const GROUPS = [
   { id: "players", label: "Players", path: "/players" },
   { id: "analysis", label: "Analysis", path: "/analysis", index: true },
   { id: "graphics", label: "Graphics", path: "/graphics" },
+  { id: "stories", label: "Stories", path: "/stories" },
   { id: "about", label: "About", path: "/about" },
 ];
 
@@ -33,6 +34,8 @@ export const PAGES = [
   { path: "/analysis/captains-call", title: "Captain's Call", group: "analysis", parent: "/analysis", blurb: "Before every over, the bowler the data favoured v the captain's choice." },
   { path: "/analysis/storylines", title: "Stat Storylines", group: "analysis", parent: "/analysis", blurb: "On-air stories for the BBL, the WPL and India's home season, each with a graphic." },
   { path: "/graphics", title: "Graphics package", group: "graphics", blurb: "On-air templates filled with real data, each in a 16:9 frame." },
+  { path: "/stories", title: "Stories", group: "stories", blurb: "Data stories from ball-by-ball records, with broadcast-ready graphics." },
+  { path: "/stories/india-middle-order-gear", title: "India's middle order shifts down a gear", group: "stories", parent: "/stories", nav: false, blurb: "India's top three score faster than the batters who follow them." },
   { path: "/about", title: "About", group: "about", blurb: "Cricket analyst, former Baroda U-14 cricketer: what I do and what I can deliver this week." },
   { path: "/contact", title: "Contact", nav: false, blurb: "Tell me the fixture and I'll send a sample stat pack within 24 hours." },
 ];
@@ -62,6 +65,7 @@ export const MENU = [
   { id: "competitions", label: "Competitions", items: inGroup("competitions") },
   { id: "matches", label: "Matches", items: [pg("/matches/results"), pg("/matches/pre-match")] },
   { id: "players", label: "Players", items: [pg("/players")] },
+  { id: "stories", label: "Stories", items: [pg("/stories")] },
   { id: "mywork", label: "My work", items: [
     { href: PERFORMANCE_URL, title: "Performance analysis portfolio", tag: "coming soon", blurb: "The sister site for franchises: player and team performance work." },
     { path: "/contact", title: "Video analysis tool", tag: "demo on request", blurb: "Pitch maps, beehives and wagon wheels tagged from video." } ] },

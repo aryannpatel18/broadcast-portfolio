@@ -1,0 +1,766 @@
+{
+ "slug": "india-middle-order-gear",
+ "footer": "Data: Cricsheet | Men's ODIs, 1 Jan 2025 - 12 Dec 2026 | aryananalyst.com",
+ "g1": {
+  "match": {
+   "date": "2026-12-13",
+   "team": "India",
+   "opponent": "Sri Lanka",
+   "venue": "Visakhapatnam",
+   "total": 340,
+   "wickets": 10,
+   "overs": "49.5"
+  },
+  "chase": {
+   "team": "Sri Lanka",
+   "score": 345,
+   "wickets": 4,
+   "overs": "42.1",
+   "result": "Sri Lanka won by 6 wickets (47 balls left)"
+  },
+  "top3": [
+   {
+    "pos": 1,
+    "name": "Rohit Sharma",
+    "runs": 116,
+    "balls": 108,
+    "how_out": "b Madushanka"
+   },
+   {
+    "pos": 2,
+    "name": "Shubman Gill",
+    "runs": 2,
+    "balls": 7,
+    "how_out": "c Mendis b Madushanka"
+   },
+   {
+    "pos": 3,
+    "name": "Virat Kohli",
+    "runs": 136,
+    "balls": 96,
+    "how_out": "c Asitha Fernando b Wellalage"
+   }
+  ],
+  "top": {
+   "runs": 254,
+   "balls": 211,
+   "per100": 120.4,
+   "complete": true,
+   "missing": []
+  },
+  "mid": {
+   "runs": 67,
+   "balls": 75,
+   "per100": 89.3,
+   "complete": true,
+   "missing": []
+  },
+  "tail": {
+   "runs": 12,
+   "balls": 14,
+   "per100": 85.7,
+   "complete": true,
+   "missing": []
+  },
+  "extras": 7,
+  "unknown": 0,
+  "checks": {
+   "adds_up": true,
+   "fow_ends": true,
+   "top_complete": true,
+   "mid_complete": true
+  },
+  "verify": false
+ },
+ "g2": {
+  "rows": [
+   {
+    "team": "Australia",
+    "top": 98.9,
+    "mid": 87.3,
+    "change": -11.6,
+    "n": 22,
+    "mid_rank": 7
+   },
+   {
+    "team": "Bangladesh",
+    "top": 85.4,
+    "mid": 74.8,
+    "change": -10.6,
+    "n": 22,
+    "mid_rank": 9
+   },
+   {
+    "team": "India",
+    "top": 101.4,
+    "mid": 94.7,
+    "change": -6.7,
+    "n": 24,
+    "mid_rank": 4
+   },
+   {
+    "team": "West Indies",
+    "top": 86.5,
+    "mid": 89.1,
+    "change": 2.6,
+    "n": 19,
+    "mid_rank": 6
+   },
+   {
+    "team": "England",
+    "top": 98.6,
+    "mid": 102.6,
+    "change": 4.0,
+    "n": 29,
+    "mid_rank": 2
+   },
+   {
+    "team": "Pakistan",
+    "top": 79.9,
+    "mid": 85.5,
+    "change": 5.6,
+    "n": 25,
+    "mid_rank": 8
+   },
+   {
+    "team": "Sri Lanka",
+    "top": 89.0,
+    "mid": 95.2,
+    "change": 6.2,
+    "n": 24,
+    "mid_rank": 3
+   },
+   {
+    "team": "New Zealand",
+    "top": 81.6,
+    "mid": 91.7,
+    "change": 10.1,
+    "n": 30,
+    "mid_rank": 5
+   },
+   {
+    "team": "South Africa",
+    "top": 95.7,
+    "mid": 107.9,
+    "change": 12.2,
+    "n": 24,
+    "mid_rank": 1
+   }
+  ],
+  "faster": 6,
+  "teams": 9
+ },
+ "g3": [
+  {
+   "team": "England",
+   "n": 10,
+   "sr": 116.2,
+   "bpd": 33.6,
+   "runs": 1249,
+   "balls": 1075,
+   "outs": 32,
+   "small": false,
+   "overs_left": 29.7,
+   "rank": 1
+  },
+  {
+   "team": "South Africa",
+   "n": 10,
+   "sr": 115.6,
+   "bpd": 28.0,
+   "runs": 777,
+   "balls": 672,
+   "outs": 24,
+   "small": false,
+   "overs_left": 23.9,
+   "rank": 2
+  },
+  {
+   "team": "West Indies",
+   "n": 5,
+   "sr": 115.2,
+   "bpd": 30.5,
+   "runs": 598,
+   "balls": 519,
+   "outs": 17,
+   "small": false,
+   "overs_left": 30.1,
+   "rank": 3
+  },
+  {
+   "team": "New Zealand",
+   "n": 4,
+   "sr": 113.0,
+   "bpd": 24.0,
+   "runs": 244,
+   "balls": 216,
+   "outs": 9,
+   "small": true,
+   "overs_left": 22.6,
+   "rank": 4
+  },
+  {
+   "team": "Sri Lanka",
+   "n": 5,
+   "sr": 106.6,
+   "bpd": 34.3,
+   "runs": 548,
+   "balls": 514,
+   "outs": 15,
+   "small": false,
+   "overs_left": 26.4,
+   "rank": 5
+  },
+  {
+   "team": "Pakistan",
+   "n": 2,
+   "sr": 100.0,
+   "bpd": 35.0,
+   "runs": 140,
+   "balls": 140,
+   "outs": 4,
+   "small": true,
+   "overs_left": 26.8,
+   "rank": 6
+  },
+  {
+   "team": "India",
+   "n": 12,
+   "sr": 99.5,
+   "bpd": 29.0,
+   "runs": 749,
+   "balls": 753,
+   "outs": 26,
+   "small": false,
+   "overs_left": 23.6,
+   "rank": 7
+  },
+  {
+   "team": "Australia",
+   "n": 4,
+   "sr": 90.6,
+   "bpd": 33.0,
+   "runs": 329,
+   "balls": 363,
+   "outs": 11,
+   "small": true,
+   "overs_left": 27.8,
+   "rank": 8
+  },
+  {
+   "team": "Bangladesh",
+   "n": 3,
+   "sr": 80.9,
+   "bpd": 26.1,
+   "runs": 148,
+   "balls": 183,
+   "outs": 7,
+   "small": true,
+   "overs_left": 19.4,
+   "rank": 9
+  }
+ ],
+ "g4": {
+  "match_id": "1496581",
+  "date": "2026-07-19",
+  "opponent": "England",
+  "venue": "Lord's",
+  "total": "360/7",
+  "target": 388,
+  "result": "lost",
+  "top3": 289,
+  "block": 28,
+  "block_balls": 26,
+  "handover": {
+   "ball": 232,
+   "over": "38.4",
+   "score": 260,
+   "wkts": 2,
+   "batter": "Ishan Kishan"
+  },
+  "window_end": {
+   "ball": 292,
+   "score": 346,
+   "wkts": 7
+  },
+  "window_wkts": 5,
+  "overs": [
+   {
+    "over": 1,
+    "score": 2,
+    "wkts": 0
+   },
+   {
+    "over": 2,
+    "score": 5,
+    "wkts": 0
+   },
+   {
+    "over": 3,
+    "score": 9,
+    "wkts": 0
+   },
+   {
+    "over": 4,
+    "score": 10,
+    "wkts": 0
+   },
+   {
+    "over": 5,
+    "score": 17,
+    "wkts": 0
+   },
+   {
+    "over": 6,
+    "score": 24,
+    "wkts": 0
+   },
+   {
+    "over": 7,
+    "score": 29,
+    "wkts": 0
+   },
+   {
+    "over": 8,
+    "score": 43,
+    "wkts": 0
+   },
+   {
+    "over": 9,
+    "score": 49,
+    "wkts": 0
+   },
+   {
+    "over": 10,
+    "score": 49,
+    "wkts": 0
+   },
+   {
+    "over": 11,
+    "score": 60,
+    "wkts": 0
+   },
+   {
+    "over": 12,
+    "score": 65,
+    "wkts": 0
+   },
+   {
+    "over": 13,
+    "score": 72,
+    "wkts": 0
+   },
+   {
+    "over": 14,
+    "score": 81,
+    "wkts": 0
+   },
+   {
+    "over": 15,
+    "score": 89,
+    "wkts": 0
+   },
+   {
+    "over": 16,
+    "score": 93,
+    "wkts": 0
+   },
+   {
+    "over": 17,
+    "score": 96,
+    "wkts": 0
+   },
+   {
+    "over": 18,
+    "score": 97,
+    "wkts": 0
+   },
+   {
+    "over": 19,
+    "score": 103,
+    "wkts": 0
+   },
+   {
+    "over": 20,
+    "score": 109,
+    "wkts": 0
+   },
+   {
+    "over": 21,
+    "score": 117,
+    "wkts": 0
+   },
+   {
+    "over": 22,
+    "score": 127,
+    "wkts": 0
+   },
+   {
+    "over": 23,
+    "score": 135,
+    "wkts": 0
+   },
+   {
+    "over": 24,
+    "score": 146,
+    "wkts": 0
+   },
+   {
+    "over": 25,
+    "score": 149,
+    "wkts": 1
+   },
+   {
+    "over": 26,
+    "score": 151,
+    "wkts": 1
+   },
+   {
+    "over": 27,
+    "score": 164,
+    "wkts": 1
+   },
+   {
+    "over": 28,
+    "score": 172,
+    "wkts": 1
+   },
+   {
+    "over": 29,
+    "score": 187,
+    "wkts": 1
+   },
+   {
+    "over": 30,
+    "score": 194,
+    "wkts": 1
+   },
+   {
+    "over": 31,
+    "score": 206,
+    "wkts": 1
+   },
+   {
+    "over": 32,
+    "score": 213,
+    "wkts": 1
+   },
+   {
+    "over": 33,
+    "score": 218,
+    "wkts": 1
+   },
+   {
+    "over": 34,
+    "score": 227,
+    "wkts": 1
+   },
+   {
+    "over": 35,
+    "score": 232,
+    "wkts": 1
+   },
+   {
+    "over": 36,
+    "score": 236,
+    "wkts": 1
+   },
+   {
+    "over": 37,
+    "score": 243,
+    "wkts": 1
+   },
+   {
+    "over": 38,
+    "score": 253,
+    "wkts": 1
+   },
+   {
+    "over": 39,
+    "score": 262,
+    "wkts": 2
+   },
+   {
+    "over": 40,
+    "score": 267,
+    "wkts": 2
+   },
+   {
+    "over": 41,
+    "score": 278,
+    "wkts": 2
+   },
+   {
+    "over": 42,
+    "score": 295,
+    "wkts": 2
+   },
+   {
+    "over": 43,
+    "score": 300,
+    "wkts": 2
+   },
+   {
+    "over": 44,
+    "score": 304,
+    "wkts": 4
+   },
+   {
+    "over": 45,
+    "score": 314,
+    "wkts": 4
+   },
+   {
+    "over": 46,
+    "score": 319,
+    "wkts": 5
+   },
+   {
+    "over": 47,
+    "score": 328,
+    "wkts": 6
+   },
+   {
+    "over": 48,
+    "score": 339,
+    "wkts": 7
+   },
+   {
+    "over": 49,
+    "score": 348,
+    "wkts": 7
+   },
+   {
+    "over": 50,
+    "score": 360,
+    "wkts": 7
+   }
+  ],
+  "wickets": [
+   {
+    "ball": 146,
+    "over": "24.2",
+    "score": 147,
+    "wkts": 1,
+    "player": "Shubman Gill",
+    "in_window": false
+   },
+   {
+    "ball": 232,
+    "over": "38.4",
+    "score": 260,
+    "wkts": 2,
+    "player": "Rohit Sharma",
+    "in_window": false
+   },
+   {
+    "ball": 261,
+    "over": "43.3",
+    "score": 304,
+    "wkts": 3,
+    "player": "Ishan Kishan",
+    "in_window": true
+   },
+   {
+    "ball": 264,
+    "over": "43.6",
+    "score": 304,
+    "wkts": 4,
+    "player": "Shreyas Iyer",
+    "in_window": true
+   },
+   {
+    "ball": 272,
+    "over": "45.2",
+    "score": 315,
+    "wkts": 5,
+    "player": "Virat Kohli",
+    "in_window": true
+   },
+   {
+    "ball": 279,
+    "over": "46.3",
+    "score": 327,
+    "wkts": 6,
+    "player": "KL Rahul",
+    "in_window": true
+   },
+   {
+    "ball": 284,
+    "over": "47.2",
+    "score": 329,
+    "wkts": 7,
+    "player": "Axar Patel",
+    "in_window": true
+   }
+  ],
+  "need_at_handover": 128,
+  "balls_left_at_handover": 68,
+  "rrr_at_handover": 11.29
+ },
+ "g5": {
+  "rows": [
+   {
+    "team": "South Africa",
+    "n": 8,
+    "sr": 107.4,
+    "bpd": 32.1,
+    "runs": 828,
+    "balls": 771,
+    "outs": 24,
+    "small": false,
+    "rank": 1
+   },
+   {
+    "team": "England",
+    "n": 14,
+    "sr": 102.2,
+    "bpd": 33.7,
+    "runs": 1586,
+    "balls": 1552,
+    "outs": 46,
+    "small": false,
+    "rank": 2
+   },
+   {
+    "team": "India",
+    "n": 9,
+    "sr": 99.1,
+    "bpd": 49.5,
+    "runs": 1324,
+    "balls": 1336,
+    "outs": 27,
+    "small": false,
+    "rank": 3
+   },
+   {
+    "team": "Sri Lanka",
+    "n": 15,
+    "sr": 97.2,
+    "bpd": 38.1,
+    "runs": 1925,
+    "balls": 1981,
+    "outs": 52,
+    "small": false,
+    "rank": 4
+   },
+   {
+    "team": "Pakistan",
+    "n": 14,
+    "sr": 91.3,
+    "bpd": 55.8,
+    "runs": 1937,
+    "balls": 2122,
+    "outs": 38,
+    "small": false,
+    "rank": 5
+   },
+   {
+    "team": "New Zealand",
+    "n": 17,
+    "sr": 88.9,
+    "bpd": 40.8,
+    "runs": 1994,
+    "balls": 2244,
+    "outs": 55,
+    "small": false,
+    "rank": 6
+   },
+   {
+    "team": "Australia",
+    "n": 13,
+    "sr": 87.5,
+    "bpd": 36.2,
+    "runs": 1395,
+    "balls": 1594,
+    "outs": 44,
+    "small": false,
+    "rank": 7
+   },
+   {
+    "team": "West Indies",
+    "n": 8,
+    "sr": 80.7,
+    "bpd": 40.7,
+    "runs": 822,
+    "balls": 1018,
+    "outs": 25,
+    "small": false,
+    "rank": 8
+   },
+   {
+    "team": "Bangladesh",
+    "n": 10,
+    "sr": 73.1,
+    "bpd": 36.4,
+    "runs": 824,
+    "balls": 1127,
+    "outs": 31,
+    "small": false,
+    "rank": 9
+   }
+  ],
+  "title": "Fair play: on an ordinary day they're among the best"
+ },
+ "g6": [
+  {
+   "total": "358",
+   "score": "358/5",
+   "opponent": "South Africa",
+   "date": "2025-12-03",
+   "venue": "Shaheed Veer Narayan Singh International Stadium, Raipur"
+  },
+  {
+   "total": "351",
+   "score": "351/7",
+   "opponent": "West Indies",
+   "date": "2026-10-03",
+   "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh"
+  },
+  {
+   "total": "284",
+   "score": "284/7",
+   "opponent": "New Zealand",
+   "date": "2026-01-14",
+   "venue": "Niranjan Shah Stadium, Rajkot"
+  }
+ ],
+ "method": {
+  "window": "1 Jan 2025 - 12 Dec 2026",
+  "innings": {
+   "India": 24,
+   "Australia": 22,
+   "England": 29,
+   "South Africa": 24,
+   "New Zealand": 30,
+   "Pakistan": 25,
+   "Sri Lanka": 24,
+   "West Indies": 19,
+   "Bangladesh": 22
+  },
+  "total_innings": 219,
+  "excluded_reduced": 23,
+  "excluded_india": [
+   {
+    "date": "2025-10-19",
+    "opponent": "Australia",
+    "score": "136/9"
+   },
+   {
+    "date": "2026-11-04",
+    "opponent": "New Zealand",
+    "score": "143/5"
+   },
+   {
+    "date": "2026-11-07",
+    "opponent": "New Zealand",
+    "score": "113/7"
+   }
+  ],
+  "fair_india_balls": 62.8,
+  "fair_avg_balls": 82.1,
+  "fair_gap_pct": 23.5,
+  "fires_n": 12,
+  "avg_n": 9
+ }
+}

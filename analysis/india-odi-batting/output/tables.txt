@@ -1,0 +1,391 @@
+============================== CHAPTER 1: After they go
+India innings in scope: 24; dismissals of the three: 58
+batter
+Rohit Sharma    23
+Shubman Gill    16
+Virat Kohli     19
+
+Per player:
+         key  n  drops  drop_pct  rr_before  rr_after  wkts_next30  avg_total_bat_first  win_pct  small_sample
+Rohit Sharma 23      9      39.1       6.23      5.63         0.57                294.8     65.2         False
+Shubman Gill 16      5      31.2       5.83      5.42         0.62                289.5     62.5         False
+ Virat Kohli 19      8      42.1       5.72      5.54         0.68                294.8     57.9         False
+         all 58     22      37.9       5.95      5.54         0.62                293.5     62.1         False
+
+By stage, all:
+ key  n  drops  drop_pct  rr_before  rr_after  wkts_next30  avg_total_bat_first  win_pct  small_sample
+   1 24      8      33.3       4.67      4.63         0.71                278.5     58.3         False
+   2 11      5      45.5       6.36      4.84         0.45                289.2     72.7         False
+   3 11      4      36.4       6.53      6.00         0.27                312.0     63.6         False
+   4  8      4      50.0       7.02      6.51         1.00                315.7     62.5         False
+   5  4      1      25.0       8.80      9.76         0.75                349.0     50.0          True
+By group, all:
+           key  n  drops  drop_pct  rr_before  rr_after  wkts_next30  avg_total_bat_first  win_pct  small_sample
+  Early (1-20) 35     13      37.1       5.20      4.70         0.63                281.2     62.9         False
+  Late (36-50)  8      3      37.5       7.60      8.09         0.88                353.5     50.0         False
+Middle (21-35) 15      6      40.0       6.83      6.16         0.47                306.2     66.7         False
+
+By stage, Rohit Sharma:
+ key  n  drops  drop_pct  rr_before  rr_after  wkts_next30  avg_total_bat_first  win_pct  small_sample
+   1 12      4      33.3       5.37      5.13         0.67                293.0     75.0         False
+   2  3      1      33.3       6.53      5.27         0.67                258.5     33.3          True
+   3  7      4      57.1       7.40      6.20         0.29                321.3     71.4         False
+   4  1      0       0.0       7.40      8.80         1.00                  NaN      0.0          True
+By group, Rohit Sharma:
+           key  n  drops  drop_pct  rr_before  rr_after  wkts_next30  avg_total_bat_first  win_pct  small_sample
+  Early (1-20) 15      5      33.3        5.6      5.16         0.67                281.5     66.7         False
+  Late (36-50)  1      0       0.0        7.4      8.80         1.00                  NaN      0.0          True
+Middle (21-35)  7      4      57.1        7.4      6.20         0.29                321.3     71.4         False
+
+By stage, Virat Kohli:
+ key  n  drops  drop_pct  rr_before  rr_after  wkts_next30  avg_total_bat_first  win_pct  small_sample
+   1  6      2      33.3       3.08      3.73         0.50                268.2     50.0         False
+   2  3      1      33.3       6.00      5.07         0.00                356.0    100.0          True
+   3  2      0       0.0       3.30      3.90         0.50                284.0     50.0          True
+   4  4      4     100.0       7.60      5.20         1.50                295.5     50.0          True
+   5  4      1      25.0       8.80      9.76         0.75                349.0     50.0          True
+By group, Virat Kohli:
+           key  n  drops  drop_pct  rr_before  rr_after  wkts_next30  avg_total_bat_first  win_pct  small_sample
+  Early (1-20)  9      3      33.3       4.06      4.18         0.33                285.8     66.7         False
+  Late (36-50)  6      3      50.0       8.00      8.17         1.00                353.5     50.0         False
+Middle (21-35)  4      2      50.0       6.05      4.65         1.00                258.5     50.0          True
+
+By stage, Shubman Gill:
+ key  n  drops  drop_pct  rr_before  rr_after  wkts_next30  avg_total_bat_first  win_pct  small_sample
+   1  6      2      33.3       4.85      4.53         1.00                274.2     33.3         False
+   2  5      3      60.0       6.48      4.44         0.60                284.0     80.0         False
+   3  2      0       0.0       6.70      7.40         0.00                  NaN     50.0          True
+   4  3      0       0.0       6.13      7.49         0.33                356.0    100.0          True
+By group, Shubman Gill:
+           key  n  drops  drop_pct  rr_before  rr_after  wkts_next30  avg_total_bat_first  win_pct  small_sample
+  Early (1-20) 11      5      45.5       5.59      4.49         0.82                276.2     54.5         False
+  Late (36-50)  1      0       0.0       5.40      6.86         0.00                  NaN    100.0          True
+Middle (21-35)  4      0       0.0       6.60      7.60         0.25                356.0     75.0          True
+
+Split by batting:
+   key  n  drops  drop_pct  rr_before  rr_after  wkts_next30  avg_total_bat_first  win_pct  small_sample
+ first 24     10      41.7       5.36      4.82         0.79                293.5     41.7         False
+second 34     12      35.3       6.37      6.05         0.50                  NaN     76.5         False
+
+Split by result:
+ key  n  drops  drop_pct  rr_before  rr_after  wkts_next30  avg_total_bat_first  win_pct  small_sample
+lost 22     10      45.5       5.56      5.27         1.00                293.7      0.0         False
+ won 36     12      33.3       6.19      5.71         0.39                293.1    100.0         False
+
+Momentum drops, worst run-rate fall first:
+      date     opponent       batter    score over score_at  stage           next_in  rr_before  rr_after  rr_change  wkts_next30  short_window  total result
+2025-02-20   Bangladesh Rohit Sharma  41 (36)  9.5     69/1      1       Virat Kohli       9.20      3.00      -6.20            0         False    231    won
+2026-09-30  West Indies  Virat Kohli  29 (19) 32.1    320/2      4        RD Gaikwad      11.40      7.60      -3.80            0         False    406    won
+2026-10-03  West Indies Rohit Sharma  92 (85) 24.4    141/3      3          KL Rahul       8.80      5.00      -3.80            1         False    351   lost
+2025-02-09      England Rohit Sharma 119 (90) 29.4    220/3      3          AR Patel       8.60      5.00      -3.60            0         False    308    won
+2025-02-09      England Shubman Gill  60 (52) 16.4    136/1      2       Virat Kohli       9.00      5.60      -3.40            1         False    308    won
+2025-11-30 South Africa Rohit Sharma  57 (51) 21.2    161/2      3        RD Gaikwad       7.60      4.40      -3.20            0         False    349    won
+2025-12-03 South Africa Rohit Sharma   14 (8)  4.5     40/1      1       Virat Kohli       8.28      5.20      -3.08            1          True    358   lost
+2026-07-16      England  Virat Kohli  65 (66) 31.4    178/4      4 Washington Sundar       6.20      3.20      -3.00            3         False    233   lost
+2025-02-09      England  Virat Kohli    5 (8) 19.3    150/2      2           SS Iyer       8.20      5.40      -2.80            0         False    308    won
+2025-03-02  New Zealand  Virat Kohli  11 (14)  6.4     30/3      1          AR Patel       4.60      2.00      -2.60            0         False    249    won
+2025-12-06 South Africa Rohit Sharma  75 (73) 25.5    155/1      3       Virat Kohli       9.00      6.40      -2.60            0         False    271    won
+2026-01-14  New Zealand Shubman Gill  56 (53) 16.5     99/2      2           SS Iyer       6.00      3.40      -2.60            1         False    284   lost
+2026-07-16      England Rohit Sharma  26 (47) 17.5    104/2      2      Ishan Kishan       5.40      3.00      -2.40            1         False    233   lost
+2026-01-18  New Zealand Shubman Gill  23 (18)  6.4     45/2      1           SS Iyer       7.20      5.00      -2.20            1         False    296   lost
+2025-03-09  New Zealand Shubman Gill  31 (50) 18.4    105/1      2       Virat Kohli       5.20      3.20      -2.00            1         False    254    won
+2025-03-02  New Zealand Shubman Gill    2 (7)  2.5     15/1      1       Virat Kohli       5.29      3.40      -1.89            2          True    249    won
+2025-12-03 South Africa  Virat Kohli 102 (93) 39.1    284/4      4 Washington Sundar       6.80      5.20      -1.60            1         False    358   lost
+2026-01-11  New Zealand  Virat Kohli  93 (91) 39.1    234/3      4         RA Jadeja       6.00      4.80      -1.20            2         False    306    won
+2026-11-15  New Zealand Rohit Sharma   7 (13)  5.3     23/1      1       Virat Kohli       4.60      3.80      -0.80            2         False    209    won
+2026-07-19      England  Virat Kohli  74 (60) 45.2    315/5      5          AR Patel       9.00      9.64       0.64            2          True    360   lost
+2026-11-13  New Zealand Rohit Sharma    0 (1)  0.1      0/1      1       Virat Kohli       0.00      1.80       1.80            2          True     89   lost
+2026-11-13  New Zealand  Virat Kohli    0 (4)  0.5      0/2      1           SS Iyer       0.00      1.80       1.80            2          True     89   lost
+
+WORST: Virat Kohli out for 65 (66) at 178/4 in over 32, batting first v England, 2026-07-16.
+  Run rate 6.2 in the 30 balls before, 3.2 in the 30 after; 3 wickets fell in those balls (Washington Sundar came in).
+  India made 233/10 and lost.
+
+WORST: Rohit Sharma out for 41 (36) at 69/1 in over 10, chasing v Bangladesh, 2025-02-20.
+  Run rate 9.2 in the 30 balls before, 3.0 in the 30 after; 0 wickets fell in those balls (Virat Kohli came in).
+  India made 231/4 and won.
+
+WORST: Rohit Sharma out for 92 (85) at 141/3 in over 25, batting first v West Indies, 2026-10-03.
+  Run rate 8.8 in the 30 balls before, 5.0 in the 30 after; 1 wicket fell in those balls (KL Rahul came in).
+  India made 351/7 and lost.
+
+WORST: Shubman Gill out for 60 (52) at 136/1 in over 17, chasing v England, 2025-02-09.
+  Run rate 9.0 in the 30 balls before, 5.6 in the 30 after; 1 wicket fell in those balls (Virat Kohli came in).
+  India made 308/6 and won.
+
+WORST: Shubman Gill out for 2 (7) at 15/1 in over 3, batting first v New Zealand, 2025-03-02.
+  Run rate 5.29 in the 30 balls before, 3.4 in the 30 after; 2 wickets fell in those balls (Virat Kohli came in).
+  India made 249/9 and won.
+
+Top-3 (positions 1-3) momentum-drop % by stage, all teams (n in brackets):
+        team  innings  dismissals        S1        S2        S3       S4        S5       all
+       India       24          63 27.6 (29) 45.5 (11) 36.4 (11) 50.0 (8)  25.0 (4) 34.9 (63)
+   Australia       22          65 50.0 (36) 23.1 (13)  22.2 (9) 40.0 (5)   0.0 (2) 38.5 (65)
+     England       29          82 45.9 (37) 54.5 (22)  33.3 (9) 62.5 (8)  16.7 (6) 46.3 (82)
+South Africa       24          66 37.9 (29) 53.8 (13) 30.8 (13) 50.0 (8) 100.0 (3) 43.9 (66)
+ New Zealand       30          87 41.0 (39) 38.5 (26) 38.5 (13) 50.0 (8) 100.0 (1) 41.4 (87)
+    Pakistan       25          74 42.9 (42) 63.2 (19)  28.6 (7) 66.7 (6)         - 48.6 (74)
+   Sri Lanka       24          70 46.7 (30) 33.3 (21) 45.5 (11) 50.0 (4)  25.0 (4) 41.4 (70)
+ Afghanistan        0           0         -         -         -        -         -         -
+ West Indies       19          56 44.4 (27) 50.0 (14)  33.3 (9) 25.0 (4)  50.0 (2) 42.9 (56)
+  Bangladesh       22          64 35.3 (34) 57.1 (14)  33.3 (9) 33.3 (6)   0.0 (1) 39.1 (64)
+India rank (1 = lowest drop %, among teams with 5+ dismissals in that stage): {'s1': (1, 9), 's2': (4, 9), 's3': (7, 9), 's4': (3, 7), 's5': (None, 1), 'all': (1, 9)}
+India positions 1-3 (any player):
+key  n  drops  drop_pct  rr_before  rr_after  wkts_next30  avg_total_bat_first  win_pct  small_sample
+all 63     22      34.9       5.81      5.63         0.59                294.8     61.9         False
+  1 29      8      27.6       4.59      4.98         0.62                283.9     58.6         False
+  2 11      5      45.5       6.36      4.84         0.45                289.2     72.7         False
+  3 11      4      36.4       6.53      6.00         0.27                312.0     63.6         False
+  4  8      4      50.0       7.02      6.51         1.00                315.7     62.5         False
+  5  4      1      25.0       8.80      9.76         0.75                349.0     50.0          True
+
+============================== CHAPTER 1B: overs 41-50
+All innings reaching over 41 with wickets in hand (both batting first and chasing):
+        team  n  runs   rr  wkts  dot  bnd  small_sample  rank_rr
+     England 22  78.8 9.24  2.77 33.5 17.0         False        1
+ West Indies 13  76.8 8.66  3.15 39.3 17.2         False        2
+South Africa 17  76.5 8.50  3.06 32.0 15.1         False        3
+       India 20  58.2 8.17  2.20 33.1 16.7         False        4
+ New Zealand 23  65.8 7.82  2.52 37.9 13.4         False        5
+   Sri Lanka 21  65.1 7.51  3.14 37.7 13.2         False        6
+    Pakistan 21  55.0 7.49  2.29 41.2 14.2         False        7
+   Australia 18  49.9 6.98  2.61 49.5 10.2         False        8
+  Bangladesh 14  63.3 6.75  4.07 39.9 10.4         False        9
+Batting first only (chases end early and bias the last-10 figures):
+        team  n  runs   rr  wkts  dot  bnd  small_sample  rank_rr
+     England 16  85.4 9.83  2.81 32.2 18.2         False        1
+ West Indies  7  86.1 9.83  3.86 37.5 21.0         False        2
+ New Zealand 14  84.4 8.53  3.36 31.6 15.2         False        3
+South Africa 12  82.0 8.47  3.75 35.3 15.9         False        4
+       India  9  67.7 8.00  3.00 36.4 15.9         False        5
+    Pakistan  6  78.5 7.98  3.83 32.5 15.4         False        6
+   Sri Lanka 14  66.8 7.55  3.00 37.7 12.8         False        7
+   Australia  9  57.9 7.20  3.00 47.5  9.6         False        8
+  Bangladesh 12  66.9 7.00  3.83 37.9 11.2         False        9
+India split, Rohit/Kohli/Gill batting at start of over 41: {'yes': {'n': 8, 'runs': np.float64(54.6), 'rr': np.float64(9.04), 'wkts': np.float64(1.88), 'dot': np.float64(28.0), 'bnd': np.float64(18.5), 'small_sample': False}, 'no': {'n': 12, 'runs': np.float64(60.5), 'rr': np.float64(7.72), 'wkts': np.float64(2.42), 'dot': np.float64(36.5), 'bnd': np.float64(15.5), 'small_sample': False}}
+India split, a set batter (30+) in: {'yes': {'n': 16, 'runs': np.float64(55.1), 'rr': np.float64(8.53), 'wkts': np.float64(2.0), 'dot': np.float64(32.7), 'bnd': np.float64(17.9), 'small_sample': False}, 'no': {'n': 4, 'runs': np.float64(70.5), 'rr': np.float64(7.23), 'wkts': np.float64(3.0), 'dot': np.float64(34.7), 'bnd': np.float64(11.9), 'small_sample': True}}
+India innings with <60 runs or 5+ wickets in overs 41-50:
+      date    opponent batting score_at_40  runs  balls  wkts                       batters_at_41  total   won
+2025-02-09     England  second       275/4    33     27     2          [KL Rahul 10, AR Patel 30]    308  True
+2025-02-12     England   first       275/4    81     60     6          [HH Pandya 4, KL Rahul 16]    356  True
+2025-02-20  Bangladesh  second       189/4    42     39     0      [Shubman Gill 80, KL Rahul 21]    231  True
+2025-02-23    Pakistan  second       223/4    21     15     0        [Virat Kohli 86, AR Patel 0]    244  True
+2026-07-14     England  second       223/4    39     32     0 [Washington Sundar 29, AR Patel 42]    262  True
+2026-07-16     England   first       210/7    23     24     3        [SS Iyer 64, Gurnoor Brar 7]    233 False
+2026-07-19     England  second       267/2    93     60     5    [Ishan Kishan 3, Virat Kohli 42]    360 False
+2026-09-27 West Indies  second       271/2    29     10     0    [RD Gaikwad 10, Virat Kohli 116]    300  True
+2026-09-30 West Indies  second       372/2    34     21     0   [RD Gaikwad 23, Shubman Gill 203]    406  True
+2026-11-15 New Zealand   first       183/8    26     13     2 [Ishan Kishan 46, Mohammed Siraj 2]    209  True
+
+============================== CHAPTER 2: when the last of the top 3 goes
+ team             stage  n  n_gap  avg_gap  rr_after  wkts_after  avg_total_bat_first  win_pct  small_sample
+India                 1  3    3.0     10.7      4.66        6.33                229.0     66.7          True
+India                 3  5    3.0     44.3      6.51        3.80                299.7     40.0         False
+India                 4  5    3.0     -8.3      6.77        3.40                315.7     60.0         False
+India                 5  4    3.0      5.3      9.87        1.75                349.0     50.0          True
+India top 3 not all out  7    NaN      NaN       NaN         NaN                  NaN    100.0         False
+India rank on average gap (1 = best, teams with 5+ fair innings in that stage): {1: (None, 0), 2: (None, 5), 3: (None, 4), 4: (None, 3), 5: (None, 0)}
+All teams, average gap by stage:
+stage             1     2     3     4     5  top 3 not all out
+team                                                          
+Australia     -29.0 -15.5 -40.4 -23.5  27.0                NaN
+Bangladesh      0.8 -58.6   2.5   5.0  29.0                NaN
+England         8.7 -90.8 -16.0  35.3  16.5                NaN
+India          10.7   NaN  44.3  -8.3   5.3                NaN
+New Zealand     NaN  40.6   3.0  20.4  -1.0                NaN
+Pakistan      -28.0  -3.8  44.0  -1.0   NaN                NaN
+South Africa  -21.5  50.0 -28.0  16.8  12.7                NaN
+Sri Lanka    -146.0  -6.2 -19.8  38.2  19.7                NaN
+West Indies   -85.5  38.3 -19.2   9.7  23.0                NaN
+All teams, n by stage:
+stage           1    2     3    4    5  top 3 not all out
+team                                                     
+Australia     4.0  4.0   8.0  3.0  2.0                1.0
+Bangladesh    4.0  5.0   5.0  5.0  1.0                2.0
+England       3.0  5.0   5.0  6.0  5.0                5.0
+India         3.0  NaN   5.0  5.0  4.0                7.0
+New Zealand   2.0  9.0  10.0  6.0  1.0                2.0
+Pakistan      4.0  8.0   7.0  5.0  NaN                1.0
+South Africa  4.0  3.0   4.0  5.0  3.0                5.0
+Sri Lanka     3.0  6.0   5.0  4.0  4.0                2.0
+West Indies   4.0  3.0   6.0  3.0  2.0                1.0
+India innings:
+      date     opponent batting             stage  over score_at  rr_at  runs_after  rr_after  wkts_after  total  balls_unused  projected   gap  gap_fair   won
+2025-02-06      England  second                 4  37.0    235/6   6.47        16.0      6.86         0.0    251          68.0      323.0 -72.0     False  True
+2025-02-09      England  second                 3  30.0    220/3   7.42        88.0      5.93         3.0    308          33.0      371.0 -63.0     False  True
+2025-02-12      England   first                 4  35.0    226/3   6.55       130.0      8.39         7.0    356           0.0      328.0  28.0      True  True
+2025-02-20   Bangladesh  second top 3 not all out   NaN      NaN    NaN         NaN       NaN         NaN    231           NaN        NaN   NaN     False  True
+2025-02-23     Pakistan  second top 3 not all out   NaN      NaN    NaN         NaN       NaN         NaN    244           NaN        NaN   NaN     False  True
+2025-03-02  New Zealand   first                 1   7.0     30/3   4.50       219.0      5.05         6.0    249           0.0      225.0  24.0      True  True
+2025-03-04    Australia  second                 5  43.0    225/5   5.27        42.0      7.64         1.0    267          11.0      264.0   3.0     False  True
+2025-03-09  New Zealand  second                 3  27.0    122/3   4.66       132.0      5.78         3.0    254           6.0      233.0  21.0     False  True
+2025-10-23    Australia   first                 3  30.0    135/3   4.58       129.0      6.29         6.0    264           0.0      229.0  35.0      True False
+2025-10-25    Australia  second top 3 not all out   NaN      NaN    NaN         NaN       NaN         NaN    237           NaN        NaN   NaN     False  True
+2025-11-30 South Africa   first                 5  43.0    276/5   6.44        73.0     10.19         3.0    349           0.0      322.0  27.0      True  True
+2025-12-03 South Africa   first                 4  40.0    284/4   7.25        74.0      6.83         1.0    358           0.0      363.0  -5.0      True False
+2025-12-06 South Africa  second top 3 not all out   NaN      NaN    NaN         NaN       NaN         NaN    271           NaN        NaN   NaN     False  True
+2026-01-11  New Zealand  second                 4  40.0    234/3   5.97        72.0      7.32         3.0    306           6.0      299.0   7.0     False  True
+2026-01-14  New Zealand   first                 3  24.0    118/4   5.02       166.0      6.26         3.0    284           0.0      251.0  33.0      True False
+2026-01-18  New Zealand  second                 5  46.0    292/9   6.39         4.0     12.00         1.0    296          24.0      320.0 -24.0      True False
+2026-07-14      England  second top 3 not all out   NaN      NaN    NaN         NaN       NaN         NaN    262           NaN        NaN   NaN     False  True
+2026-07-16      England   first                 4  32.0    178/4   5.62        55.0      4.46         6.0    233          36.0      281.0 -48.0      True False
+2026-07-19      England  second                 5  46.0    315/5   6.95        45.0      9.64         2.0    360           0.0      347.0  13.0      True False
+2026-09-27  West Indies  second top 3 not all out   NaN      NaN    NaN         NaN       NaN         NaN    300           NaN        NaN   NaN     False  True
+2026-09-30  West Indies  second top 3 not all out   NaN      NaN    NaN         NaN       NaN         NaN    406           NaN        NaN   NaN     False  True
+2026-10-03  West Indies   first                 3  25.0    141/3   5.72       210.0      8.29         4.0    351           0.0      286.0  65.0      True False
+2026-11-13  New Zealand  second                 1   6.0      9/4   1.64        80.0      3.78         6.0     89         140.0       82.0   7.0      True False
+2026-11-15  New Zealand   first                 1   9.0     34/3   4.16       175.0      5.15         7.0    209          47.0      208.0   1.0      True  True
+
+============================== CHAPTER 3: top-order failure
+        team innings  n  small_sample  avg_total  win_pct  rescue_pct  middle 4-5 avg  middle 4-5 SR  lower-middle 6-7 avg  lower-middle 6-7 SR  tail 8-11 avg  tail 8-11 SR  middle+lower avg
+       India failure  7         False      239.3     57.1        57.1           100.7           91.9                  44.1                 86.1           20.7          89.5             144.9
+       India   other 17         False      297.6     70.6        82.4            54.9           96.7                  30.6                101.0           11.0         116.9              85.5
+   Australia failure 10         False      213.2     30.0        20.0            70.5           87.8                  48.3                 86.6           32.1          67.2             118.8
+   Australia   other 12         False      278.2     58.3        66.7            49.4           78.8                  45.6                 98.9           22.2          75.8              95.0
+     England failure 12         False      240.0     25.0        33.3            58.6           97.6                  42.1                 79.7           41.1          90.0             100.7
+     England   other 17         False      314.1     52.9        70.6            78.9          112.7                  41.0                112.2           20.8          93.4             119.9
+South Africa failure  8         False      266.1     62.5        62.5           100.2          102.6                  65.6                110.5           39.0         103.0             165.9
+South Africa   other 16         False      269.3     62.5        87.5            51.2          103.9                  30.4                123.4           12.2          76.0              81.6
+ New Zealand failure 15         False      230.8     73.3        80.0           104.9           88.6                  44.7                 96.1            9.9          63.1             149.6
+ New Zealand   other 15         False      261.7     66.7        80.0            54.0           87.1                  48.8                101.0           18.6          80.2             102.8
+    Pakistan failure 14         False      228.4     28.6        35.7            55.3           77.0                  62.6                 87.8           46.1          90.7             117.9
+    Pakistan   other 11         False      247.7     81.8        81.8            88.5           88.5                  31.6                 93.5            6.0          70.2             120.1
+   Sri Lanka failure 10         False      230.9     50.0        30.0            82.4           93.8                  48.0                 88.7           18.6          54.1             130.4
+   Sri Lanka   other 14         False      284.1     50.0        64.3            67.1           92.8                  52.5                105.5           23.1          95.6             119.6
+ West Indies failure  8         False      203.0     25.0        25.0            48.6           80.5                  38.1                 87.4           39.1          79.6              86.8
+ West Indies   other 11         False      277.0     27.3        63.6            76.9           94.9                  34.1                 88.0           22.9          89.4             111.0
+  Bangladesh failure 13         False      216.0     30.8        23.1            89.0           73.9                  43.5                 73.3           20.2          87.0             132.5
+  Bangladesh   other  9         False      232.6     55.6        66.7            22.8           67.4                  39.6                 86.2           14.6          76.6              62.3
+Rescue-rate ranking (failure innings, n>=5): ['New Zealand', 'South Africa', 'India', 'Pakistan', 'England', 'Sri Lanka', 'West Indies', 'Bangladesh', 'Australia']
+Middle + lower-middle runs ranking (failure innings, n>=5): ['South Africa', 'New Zealand', 'India', 'Bangladesh', 'Sri Lanka', 'Australia', 'Pakistan', 'England', 'West Indies']
+India failure innings:
+      date    opponent batting  top3  total   won  rescue                top_scorer                                   fifties_4_8
+2025-02-06     England  second   104    251  True    True Shubman Gill 87 (96) at 3           [SS Iyer 59 at 4, AR Patel 52 at 5]
+2025-03-02 New Zealand   first    28    249  True   False      SS Iyer 79 (98) at 4                             [SS Iyer 79 at 4]
+2025-10-23   Australia   first    82    264 False    True Rohit Sharma 73 (97) at 1                             [SS Iyer 61 at 4]
+2026-07-14     England  second    96    262  True    True Shubman Gill 80 (75) at 2 [Washington Sundar 52 at 5, AR Patel 57 at 7]
+2026-10-03 West Indies   first    93    351 False    True    KL Rahul 129 (87) at 5       [RD Gaikwad 57 at 4, KL Rahul 129 at 5]
+2026-11-13 New Zealand  second     5     89 False   False Ishan Kishan 27 (53) at 5                                            []
+2026-11-15 New Zealand   first    30    209  True   False     AR Patel 46 (55) at 5                                            []
+India 50+ scores from positions 4-8 (all innings / in failure innings): {'SS Iyer': {'inns_4_8': 17, 'fifties': 6, 'in_failures': 3}, 'KL Rahul': {'inns_4_8': 16, 'fifties': 4, 'in_failures': 1}, 'AR Patel': {'inns_4_8': 14, 'fifties': 2, 'in_failures': 2}, 'RD Gaikwad': {'inns_4_8': 5, 'fifties': 2, 'in_failures': 1}, 'Washington Sundar': {'inns_4_8': 7, 'fifties': 1, 'in_failures': 1}, 'Nithish Kumar Reddy': {'inns_4_8': 4, 'fifties': 1, 'in_failures': 0}, 'Harshit Rana': {'inns_4_8': 4, 'fifties': 1, 'in_failures': 0}}
+
+============================== CHAPTER 4: tail (positions 8-11)
+        team  innings  tail_runs_per_inns  tail_SR  tail_share_pct  n_7down  added_after_7th  n_all_out  last5_under40  last5_under40_pct  small_sample
+       India       24                13.8    103.1             4.9       11             30.6          5              1               20.0         False
+   Australia       22                26.7     70.8            10.7       18             29.5         12              2               16.7         False
+     England       29                29.2     91.4            10.3       21             39.1         15              2               13.3         False
+South Africa       24                21.2     90.6             7.9       15             33.5          6              1               16.7         False
+ New Zealand       30                14.3     73.3             5.8       17             35.8          7              1               14.3         False
+    Pakistan       25                28.4     88.3            12.0       17             43.5         11              2               18.2         False
+   Sri Lanka       24                21.2     74.6             8.1       18             33.7         11              0                0.0         False
+ Afghanistan        0                 NaN      NaN             NaN        0              NaN          0              0                NaN          True
+ West Indies       19                29.7     83.7            12.1       15             34.5         10              1               10.0         False
+  Bangladesh       22                17.9     83.3             8.0       17             27.5         10              1               10.0         False
+India rank (1 = best tail): {'tail_runs_per_inns': (9, 9), 'tail_SR': (1, 9), 'tail_share_pct': (9, 9), 'added_after_7th': (7, 9), 'last5_under40_pct': (9, 9)}
+
+============================== SANITY
+Excluded no-result matches: None
+Reduced-overs innings left out (all teams):
+      date                      bat                      opp  inn  total  wkts  legal_balls  target_overs
+2025-01-08              New Zealand                Sri Lanka    1    255     9          222           NaN
+2025-01-08                Sri Lanka              New Zealand    2    142    10          182          37.0
+2025-02-08 United States of America                  Namibia    1    293     8          258           NaN
+2025-02-08                  Namibia United States of America    2    179    10          242          43.0
+2025-03-07              Netherlands                  Namibia    1    159    10          235           NaN
+2025-03-07                  Namibia              Netherlands    2    106    10          180          40.0
+2025-03-09                   Canada                  Namibia    1    167     8          234           NaN
+2025-03-09                  Namibia                   Canada    2    174    10          234          39.0
+2025-03-15                  Namibia                   Canada    1    186    10          295           NaN
+2025-03-15                   Canada                  Namibia    2    154    10          253          43.0
+2025-04-05              New Zealand                 Pakistan    1    264     8          252           NaN
+2025-04-05                 Pakistan              New Zealand    2    221    10          240          42.0
+2025-05-23                   Canada                     Oman    1    212    10          292           NaN
+2025-05-23                     Oman                   Canada    2    108     3          139          23.1
+2025-05-25                  Ireland              West Indies    2    165     8          179          46.0
+2025-06-03              West Indies                  England    1    251     9          240           NaN
+2025-06-03                  England              West Indies    2    246     3          178          40.0
+2025-08-10                 Pakistan              West Indies    1    171     7          222           NaN
+2025-08-10              West Indies                 Pakistan    2    184     5          200          35.0
+2025-09-04                 Scotland                  Namibia    1    164    10          144           NaN
+2025-09-04                  Namibia                 Scotland    2    109    10          128          24.0
+2025-10-19                    India                Australia    1    136     9          156           NaN
+2025-10-19                Australia                    India    2    131     3          127          26.0
+2025-11-19              West Indies              New Zealand    1    247     9          204           NaN
+2025-11-19              New Zealand              West Indies    2    248     5          201          34.0
+2026-03-13                 Pakistan               Bangladesh    1    274    10          285           NaN
+2026-03-13               Bangladesh                 Pakistan    2    114    10          141          32.0
+2026-04-08                     Oman                 Scotland    1    163     7          120           NaN
+2026-04-08                 Scotland                     Oman    2    151     9          120          20.0
+2026-04-29                    Nepal                     Oman    2    155     7          221          36.5
+2026-05-01     United Arab Emirates                    Nepal    2    248     8          228          38.0
+2026-05-03     United Arab Emirates                     Oman    1    308     8          282           NaN
+2026-05-03                     Oman     United Arab Emirates    2    254    10          239          47.0
+2026-05-12                    Nepal                 Scotland    2    218     7          234          39.0
+2026-05-14                 Scotland United States of America    1    321     6          282           NaN
+2026-05-14 United States of America                 Scotland    2    246     8          192          32.0
+2026-06-06                   Canada United States of America    1    231     8          270           NaN
+2026-06-06 United States of America                   Canada    2    235     2          239          45.0
+2026-06-09                Australia               Bangladesh    2    191     9          254          42.2
+2026-06-11                Australia               Bangladesh    1    187     8          252           NaN
+2026-06-11               Bangladesh                Australia    2    195     5          210          41.0
+2026-07-16              West Indies              New Zealand    1    140     9          223           NaN
+2026-08-09     United Arab Emirates                 Scotland    1    231     8          240           NaN
+2026-08-09                 Scotland     United Arab Emirates    2    235     9          239          40.0
+2026-09-09                  Namibia             South Africa    2    162     8          186          31.0
+2026-09-30             South Africa                Australia    2    145     4          168          28.0
+2026-11-04              New Zealand                    India    1    185    10          242           NaN
+2026-11-04                    India              New Zealand    2    143     5          136          32.0
+2026-11-07              New Zealand                    India    1    134    10          246           NaN
+2026-11-07                    India              New Zealand    2    113     7          156          26.0
+2026-12-06                  Namibia                    Italy    1    271     4          282           NaN
+2026-12-06                    Italy                  Namibia    2    112     9          148          47.0
+No-result innings left out: 4 [{'date': '2025-05-23', 'bat': 'West Indies', 'opp': 'Ireland'}, {'date': '2026-04-06', 'bat': 'Namibia', 'opp': 'Scotland'}, {'date': '2026-06-16', 'bat': 'Netherlands', 'opp': 'Canada'}, {'date': '2026-10-03', 'bat': 'Namibia', 'opp': 'United Arab Emirates'}]
+Innings per comparison team: {'India': 24, 'Australia': 22, 'England': 29, 'South Africa': 24, 'New Zealand': 30, 'Pakistan': 25, 'Sri Lanka': 24, 'Afghanistan': 0, 'West Indies': 19, 'Bangladesh': 22}
+
+India innings in scope:
+      date          opp                                                                                        venue  inn  total  wkts  res
+2025-02-06      England                                         Vidarbha Cricket Association Stadium, Jamtha, Nagpur    2    251     6  won
+2025-02-09      England                                                                    Barabati Stadium, Cuttack    2    308     6  won
+2025-02-12      England                                                             Narendra Modi Stadium, Ahmedabad    1    356    10  won
+2025-02-20   Bangladesh                                                          Dubai International Cricket Stadium    2    231     4  won
+2025-02-23     Pakistan                                                          Dubai International Cricket Stadium    2    244     4  won
+2025-03-02  New Zealand                                                          Dubai International Cricket Stadium    1    249     9  won
+2025-03-04    Australia                                                          Dubai International Cricket Stadium    2    267     6  won
+2025-03-09  New Zealand                                                          Dubai International Cricket Stadium    2    254     6  won
+2025-10-23    Australia                                                                                Adelaide Oval    1    264     9 lost
+2025-10-25    Australia                                                                        Sydney Cricket Ground    2    237     1  won
+2025-11-30 South Africa                                                   JSCA International Stadium Complex, Ranchi    1    349     8  won
+2025-12-03 South Africa                                     Shaheed Veer Narayan Singh International Stadium, Raipur    1    358     5 lost
+2025-12-06 South Africa Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam    2    271     1  won
+2026-01-11  New Zealand                                                                    Kotambi Stadium, Vadodara    2    306     6  won
+2026-01-14  New Zealand                                                                Niranjan Shah Stadium, Rajkot    1    284     7 lost
+2026-01-18  New Zealand                                                               Holkar Cricket Stadium, Indore    2    296    10 lost
+2026-07-14      England                                                                                    Edgbaston    2    262     4  won
+2026-07-16      England                                                                      Sophia Gardens, Cardiff    1    233    10 lost
+2026-07-19      England                                                                                       Lord's    2    360     7 lost
+2026-09-27  West Indies                                         Greenfield International Stadium, Thiruvananthapuram    2    300     2  won
+2026-09-30  West Indies                                                          Barsapara Cricket Stadium, Guwahati    2    406     2  won
+2026-10-03  West Indies                      Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh    1    351     7 lost
+2026-11-13  New Zealand                                                                    Bay Oval, Mount Maunganui    2     89    10 lost
+2026-11-15  New Zealand                                                                    Bay Oval, Mount Maunganui    1    209    10  won
+
+WALK-THROUGH Rohit Sharma v Australia 2025-03-04 (match 1466426):
+  out for 28 (29) at 43/2, over 7.5 (over 8 -> stage 1, Early (1-20)); next in SS Iyer
+  30 balls before: 27 runs off 30 legal balls = 5.4 rpo; dots 46.7%, boundaries 10.0%
+  30 balls after: 21 runs off 30 legal balls = 4.2 rpo; 0 wkts; dots 63.3%, boundaries 10.0%
+  change -1.2 rpo -> drop=False (rule: <= -1.5 or 2+ wkts); 60 after: 4.4 rpo, 0 wkts
+  per over around it: 1:7, 2:8, 3:2, 4:2, 5:11w, 6:9, 7:3, 8:1w, 9:4, 10:8, 11:3, 12:3, 13:3, 14:7, 15:4, 16:7, 17:3, 18:3
+
+WALK-THROUGH Shubman Gill v New Zealand 2025-03-09 (match 1466428):
+  out for 31 (50) at 105/1, over 18.4 (over 19 -> stage 2, Early (1-20)); next in Virat Kohli
+  30 balls before: 26 runs off 30 legal balls = 5.2 rpo; dots 43.3%, boundaries 6.7%
+  30 balls after: 16 runs off 30 legal balls = 3.2 rpo; 1 wkts; dots 60.0%, boundaries 3.3%
+  change -2.0 rpo -> drop=True (rule: <= -1.5 or 2+ wkts); 60 after: 2.7 rpo, 2 wkts
+  per over around it: 9:1, 10:4, 11:1, 12:6, 13:5, 14:10, 15:7, 16:4, 17:3, 18:3, 19:3w, 20:2w, 21:5, 22:2, 23:2, 24:4, 25:1, 26:0, 27:0w, 28:6, 29:5
+
+WALK-THROUGH Virat Kohli v England 2026-07-16 (match 1496580):
+  out for 65 (66) at 178/4, over 31.4 (over 32 -> stage 4, Middle (21-35)); next in Washington Sundar
+  30 balls before: 31 runs off 30 legal balls = 6.2 rpo; dots 43.3%, boundaries 10.0%
+  30 balls after: 16 runs off 30 legal balls = 3.2 rpo; 3 wkts; dots 66.7%, boundaries 3.3%
+  change -3.0 rpo -> drop=True (rule: <= -1.5 or 2+ wkts); 60 after: 3.5 rpo, 4 wkts
+  per over around it: 22:7, 23:2, 24:3, 25:10, 26:7, 27:9, 28:6, 29:5, 30:8, 31:9, 32:2w, 33:2w, 34:7, 35:3, 36:2ww, 37:1, 38:7, 39:4, 40:5, 41:0w, 42:4

@@ -1,0 +1,1285 @@
+{
+ "momentum": {
+  "excluded": [
+   {
+    "date": "2025-02-06",
+    "opponent": "England",
+    "batter": "Shubman Gill",
+    "runs": 87,
+    "balls": 96,
+    "score_at": "235/6",
+    "over": "36.2",
+    "need": 14,
+    "rrr": 1.02,
+    "drop": false
+   },
+   {
+    "date": "2025-02-09",
+    "opponent": "England",
+    "batter": "Rohit Sharma",
+    "runs": 119,
+    "balls": 90,
+    "score_at": "220/3",
+    "over": "29.4",
+    "need": 85,
+    "rrr": 4.18,
+    "drop": true
+   },
+   {
+    "date": "2025-02-20",
+    "opponent": "Bangladesh",
+    "batter": "Rohit Sharma",
+    "runs": 41,
+    "balls": 36,
+    "score_at": "69/1",
+    "over": "9.5",
+    "need": 160,
+    "rrr": 3.98,
+    "drop": true
+   },
+   {
+    "date": "2025-02-20",
+    "opponent": "Bangladesh",
+    "batter": "Virat Kohli",
+    "runs": 22,
+    "balls": 38,
+    "score_at": "112/2",
+    "over": "22.4",
+    "need": 117,
+    "rrr": 4.28,
+    "drop": false
+   },
+   {
+    "date": "2025-02-23",
+    "opponent": "Pakistan",
+    "batter": "Rohit Sharma",
+    "runs": 20,
+    "balls": 15,
+    "score_at": "31/1",
+    "over": "4.6",
+    "need": 211,
+    "rrr": 4.69,
+    "drop": false
+   },
+   {
+    "date": "2025-02-23",
+    "opponent": "Pakistan",
+    "batter": "Shubman Gill",
+    "runs": 46,
+    "balls": 52,
+    "score_at": "100/2",
+    "over": "17.3",
+    "need": 142,
+    "rrr": 4.37,
+    "drop": false
+   },
+   {
+    "date": "2025-03-09",
+    "opponent": "New Zealand",
+    "batter": "Shubman Gill",
+    "runs": 31,
+    "balls": 50,
+    "score_at": "105/1",
+    "over": "18.4",
+    "need": 147,
+    "rrr": 4.69,
+    "drop": true
+   },
+   {
+    "date": "2025-03-09",
+    "opponent": "New Zealand",
+    "batter": "Virat Kohli",
+    "runs": 1,
+    "balls": 2,
+    "score_at": "106/2",
+    "over": "19.1",
+    "need": 146,
+    "rrr": 4.74,
+    "drop": false
+   },
+   {
+    "date": "2025-10-25",
+    "opponent": "Australia",
+    "batter": "Shubman Gill",
+    "runs": 24,
+    "balls": 26,
+    "score_at": "69/1",
+    "over": "10.2",
+    "need": 168,
+    "rrr": 4.24,
+    "drop": false
+   },
+   {
+    "date": "2025-12-06",
+    "opponent": "South Africa",
+    "batter": "Rohit Sharma",
+    "runs": 75,
+    "balls": 73,
+    "score_at": "155/1",
+    "over": "25.5",
+    "need": 116,
+    "rrr": 4.8,
+    "drop": true
+   },
+   {
+    "date": "2026-09-27",
+    "opponent": "West Indies",
+    "batter": "Shubman Gill",
+    "runs": 110,
+    "balls": 108,
+    "score_at": "225/2",
+    "over": "33.6",
+    "need": 71,
+    "rrr": 4.44,
+    "drop": false
+   },
+   {
+    "date": "2026-09-30",
+    "opponent": "West Indies",
+    "batter": "Virat Kohli",
+    "runs": 29,
+    "balls": 19,
+    "score_at": "320/2",
+    "over": "32.1",
+    "need": 86,
+    "rrr": 4.82,
+    "drop": true
+   }
+  ],
+  "per_player": [
+   {
+    "player": "Rohit Sharma",
+    "old n": 23,
+    "old drop%": 39.1,
+    "new n": 19,
+    "new drop%": 31.6,
+    "new rr before->after": "5.8->5.72",
+    "new wk next30": 0.68,
+    "small": false
+   },
+   {
+    "player": "Shubman Gill",
+    "old n": 16,
+    "old drop%": 31.2,
+    "new n": 11,
+    "new drop%": 36.4,
+    "new rr before->after": "5.83->5.42",
+    "new wk next30": 0.82,
+    "small": false
+   },
+   {
+    "player": "Virat Kohli",
+    "old n": 19,
+    "old drop%": 42.1,
+    "new n": 16,
+    "new drop%": 43.8,
+    "new rr before->after": "5.59->5.64",
+    "new wk next30": 0.75,
+    "small": false
+   },
+   {
+    "player": "all",
+    "old n": 58,
+    "old drop%": 37.9,
+    "new n": 46,
+    "new drop%": 37.0,
+    "new rr before->after": "5.74->5.62",
+    "new wk next30": 0.74,
+    "small": false
+   }
+  ],
+  "per_stage": [
+   {
+    "stage": 1,
+    "old n": 24,
+    "old drop%": 33.3,
+    "new n": 22,
+    "new drop%": 31.8,
+    "new rr before->after": "4.39->4.62",
+    "new wk next30": 0.77,
+    "small": false
+   },
+   {
+    "stage": 2,
+    "old n": 11,
+    "old drop%": 45.5,
+    "new n": 7,
+    "new drop%": 57.1,
+    "new rr before->after": "6.94->5.26",
+    "new wk next30": 0.57,
+    "small": false
+   },
+   {
+    "stage": 3,
+    "old n": 11,
+    "old drop%": 36.4,
+    "new n": 8,
+    "new drop%": 25.0,
+    "new rr before->after": "6.3->6.3",
+    "new wk next30": 0.25,
+    "small": false
+   },
+   {
+    "stage": 4,
+    "old n": 8,
+    "old drop%": 50.0,
+    "new n": 5,
+    "new drop%": 60.0,
+    "new rr before->after": "6.6->6.12",
+    "new wk next30": 1.6,
+    "small": false
+   },
+   {
+    "stage": 5,
+    "old n": 4,
+    "old drop%": 25.0,
+    "new n": 4,
+    "new drop%": 25.0,
+    "new rr before->after": "8.8->9.76",
+    "new wk next30": 0.75,
+    "small": true
+   }
+  ],
+  "per_group": [
+   {
+    "group": "Early (1-20)",
+    "old n": 35,
+    "old drop%": 37.1,
+    "new n": 29,
+    "new drop%": 37.9,
+    "new rr before->after": "5.01->4.77",
+    "new wk next30": 0.72,
+    "small": false
+   },
+   {
+    "group": "Late (36-50)",
+    "old n": 8,
+    "old drop%": 37.5,
+    "new n": 7,
+    "new drop%": 42.9,
+    "new rr before->after": "7.91->8.26",
+    "new wk next30": 1.0,
+    "small": false
+   },
+   {
+    "group": "Middle (21-35)",
+    "old n": 15,
+    "old drop%": 40.0,
+    "new n": 10,
+    "new drop%": 30.0,
+    "new rr before->after": "6.32->6.22",
+    "new wk next30": 0.6,
+    "small": false
+   }
+  ],
+  "teams": [
+   {
+    "team": "India",
+    "old_n": 63,
+    "old_pct": 34.9,
+    "new_n": 51,
+    "new_pct": 33.3,
+    "excluded": 12,
+    "S1 old": 27.6,
+    "S1 new": 25.9,
+    "S1 n": 27,
+    "S2 old": 45.5,
+    "S2 new": 57.1,
+    "S2 n": 7,
+    "S3 old": 36.4,
+    "S3 new": 25.0,
+    "S3 n": 8,
+    "S4 old": 50.0,
+    "S4 new": 60.0,
+    "S4 n": 5,
+    "S5 old": null,
+    "S5 new": null,
+    "S5 n": 4
+   },
+   {
+    "team": "Australia",
+    "old_n": 65,
+    "old_pct": 38.5,
+    "new_n": 58,
+    "new_pct": 39.7,
+    "excluded": 7,
+    "S1 old": 50.0,
+    "S1 new": 54.8,
+    "S1 n": 31,
+    "S2 old": 23.1,
+    "S2 new": 16.7,
+    "S2 n": 12,
+    "S3 old": 22.2,
+    "S3 new": 22.2,
+    "S3 n": 9,
+    "S4 old": 40.0,
+    "S4 new": 40.0,
+    "S4 n": 5,
+    "S5 old": null,
+    "S5 new": null,
+    "S5 n": 1
+   },
+   {
+    "team": "England",
+    "old_n": 82,
+    "old_pct": 46.3,
+    "new_n": 77,
+    "new_pct": 48.1,
+    "excluded": 5,
+    "S1 old": 45.9,
+    "S1 new": 50.0,
+    "S1 n": 34,
+    "S2 old": 54.5,
+    "S2 new": 52.4,
+    "S2 n": 21,
+    "S3 old": 33.3,
+    "S3 new": 33.3,
+    "S3 n": 9,
+    "S4 old": 62.5,
+    "S4 new": 62.5,
+    "S4 n": 8,
+    "S5 old": 16.7,
+    "S5 new": 20.0,
+    "S5 n": 5
+   },
+   {
+    "team": "South Africa",
+    "old_n": 66,
+    "old_pct": 43.9,
+    "new_n": 57,
+    "new_pct": 45.6,
+    "excluded": 9,
+    "S1 old": 37.9,
+    "S1 new": 40.7,
+    "S1 n": 27,
+    "S2 old": 53.8,
+    "S2 new": 44.4,
+    "S2 n": 9,
+    "S3 old": 30.8,
+    "S3 new": 36.4,
+    "S3 n": 11,
+    "S4 old": 50.0,
+    "S4 new": 57.1,
+    "S4 n": 7,
+    "S5 old": null,
+    "S5 new": null,
+    "S5 n": 3
+   },
+   {
+    "team": "New Zealand",
+    "old_n": 87,
+    "old_pct": 41.4,
+    "new_n": 57,
+    "new_pct": 40.4,
+    "excluded": 30,
+    "S1 old": 41.0,
+    "S1 new": 45.8,
+    "S1 n": 24,
+    "S2 old": 38.5,
+    "S2 new": 40.0,
+    "S2 n": 15,
+    "S3 old": 38.5,
+    "S3 new": 20.0,
+    "S3 n": 10,
+    "S4 old": 50.0,
+    "S4 new": 42.9,
+    "S4 n": 7,
+    "S5 old": null,
+    "S5 new": null,
+    "S5 n": 1
+   },
+   {
+    "team": "Pakistan",
+    "old_n": 74,
+    "old_pct": 48.6,
+    "new_n": 55,
+    "new_pct": 49.1,
+    "excluded": 19,
+    "S1 old": 42.9,
+    "S1 new": 45.2,
+    "S1 n": 31,
+    "S2 old": 63.2,
+    "S2 new": 60.0,
+    "S2 n": 15,
+    "S3 old": 28.6,
+    "S3 new": null,
+    "S3 n": 4,
+    "S4 old": 66.7,
+    "S4 new": 60.0,
+    "S4 n": 5,
+    "S5 old": null,
+    "S5 new": null,
+    "S5 n": 0
+   },
+   {
+    "team": "Sri Lanka",
+    "old_n": 70,
+    "old_pct": 41.4,
+    "new_n": 66,
+    "new_pct": 39.4,
+    "excluded": 4,
+    "S1 old": 46.7,
+    "S1 new": 44.4,
+    "S1 n": 27,
+    "S2 old": 33.3,
+    "S2 new": 30.0,
+    "S2 n": 20,
+    "S3 old": 45.5,
+    "S3 new": 45.5,
+    "S3 n": 11,
+    "S4 old": null,
+    "S4 new": null,
+    "S4 n": 4,
+    "S5 old": null,
+    "S5 new": null,
+    "S5 n": 4
+   },
+   {
+    "team": "West Indies",
+    "old_n": 56,
+    "old_pct": 42.9,
+    "new_n": 48,
+    "new_pct": 41.7,
+    "excluded": 8,
+    "S1 old": 44.4,
+    "S1 new": 41.7,
+    "S1 n": 24,
+    "S2 old": 50.0,
+    "S2 new": 54.5,
+    "S2 n": 11,
+    "S3 old": 33.3,
+    "S3 new": 28.6,
+    "S3 n": 7,
+    "S4 old": null,
+    "S4 new": null,
+    "S4 n": 4,
+    "S5 old": null,
+    "S5 new": null,
+    "S5 n": 2
+   },
+   {
+    "team": "Bangladesh",
+    "old_n": 64,
+    "old_pct": 39.1,
+    "new_n": 48,
+    "new_pct": 33.3,
+    "excluded": 16,
+    "S1 old": 35.3,
+    "S1 new": 32.0,
+    "S1 n": 25,
+    "S2 old": 57.1,
+    "S2 new": 45.5,
+    "S2 n": 11,
+    "S3 old": 33.3,
+    "S3 new": 33.3,
+    "S3 n": 6,
+    "S4 old": 33.3,
+    "S4 new": 20.0,
+    "S4 n": 5,
+    "S5 old": null,
+    "S5 new": null,
+    "S5 n": 1
+   }
+  ],
+  "india_rank_old_new": {
+   "S1": [
+    [
+     1,
+     9
+    ],
+    [
+     1,
+     9
+    ]
+   ],
+   "S2": [
+    [
+     4,
+     9
+    ],
+    [
+     8,
+     9
+    ]
+   ],
+   "S3": [
+    [
+     7,
+     9
+    ],
+    [
+     3,
+     8
+    ]
+   ],
+   "S4": [
+    [
+     4,
+     7
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "S5": [
+    [
+     null,
+     1
+    ],
+    [
+     null,
+     1
+    ]
+   ],
+   "all": [
+    [
+     1,
+     9
+    ],
+    [
+     1,
+     9
+    ]
+   ]
+  }
+ },
+ "tail": {
+  "table": [
+   {
+    "team": "India",
+    "innings": 24,
+    "tail_batted": 16,
+    "tail_runs_per_batted": 20.8,
+    "tail_per100": 103.1,
+    "tail_balls_per_batted": 20.1,
+    "n_7down": 11,
+    "added_after_7th": 30.6,
+    "lm_batted": 20,
+    "lm_runs_per_batted": 41.4,
+    "lm_SR": 94.9
+   },
+   {
+    "team": "Australia",
+    "innings": 22,
+    "tail_batted": 19,
+    "tail_runs_per_batted": 31.6,
+    "tail_per100": 69.9,
+    "tail_balls_per_batted": 45.2,
+    "n_7down": 18,
+    "added_after_7th": 29.5,
+    "lm_batted": 20,
+    "lm_runs_per_batted": 51.5,
+    "lm_SR": 92.7
+   },
+   {
+    "team": "England",
+    "innings": 29,
+    "tail_batted": 23,
+    "tail_runs_per_batted": 36.8,
+    "tail_per100": 91.4,
+    "tail_balls_per_batted": 40.3,
+    "n_7down": 21,
+    "added_after_7th": 39.1,
+    "lm_batted": 26,
+    "lm_runs_per_batted": 46.2,
+    "lm_SR": 95.8
+   },
+   {
+    "team": "South Africa",
+    "innings": 24,
+    "tail_batted": 18,
+    "tail_runs_per_batted": 28.2,
+    "tail_per100": 90.6,
+    "tail_balls_per_batted": 31.2,
+    "n_7down": 15,
+    "added_after_7th": 33.5,
+    "lm_batted": 20,
+    "lm_runs_per_batted": 50.6,
+    "lm_SR": 116.3
+   },
+   {
+    "team": "New Zealand",
+    "innings": 30,
+    "tail_batted": 21,
+    "tail_runs_per_batted": 20.4,
+    "tail_per100": 73.3,
+    "tail_balls_per_batted": 27.8,
+    "n_7down": 17,
+    "added_after_7th": 35.8,
+    "lm_batted": 28,
+    "lm_runs_per_batted": 50.1,
+    "lm_SR": 98.6
+   },
+   {
+    "team": "Pakistan",
+    "innings": 25,
+    "tail_batted": 18,
+    "tail_runs_per_batted": 40.2,
+    "tail_per100": 88.8,
+    "tail_balls_per_batted": 45.3,
+    "n_7down": 17,
+    "added_after_7th": 43.5,
+    "lm_batted": 23,
+    "lm_runs_per_batted": 53.2,
+    "lm_SR": 89.3
+   },
+   {
+    "team": "Sri Lanka",
+    "innings": 24,
+    "tail_batted": 20,
+    "tail_runs_per_batted": 25.4,
+    "tail_per100": 74.6,
+    "tail_balls_per_batted": 34.1,
+    "n_7down": 18,
+    "added_after_7th": 33.7,
+    "lm_batted": 23,
+    "lm_runs_per_batted": 52.8,
+    "lm_SR": 98.1
+   },
+   {
+    "team": "West Indies",
+    "innings": 19,
+    "tail_batted": 17,
+    "tail_runs_per_batted": 33.2,
+    "tail_per100": 83.7,
+    "tail_balls_per_batted": 39.7,
+    "n_7down": 15,
+    "added_after_7th": 34.5,
+    "lm_batted": 18,
+    "lm_runs_per_batted": 37.8,
+    "lm_SR": 87.7
+   },
+   {
+    "team": "Bangladesh",
+    "innings": 22,
+    "tail_batted": 17,
+    "tail_runs_per_batted": 23.1,
+    "tail_per100": 83.3,
+    "tail_balls_per_batted": 27.8,
+    "n_7down": 17,
+    "added_after_7th": 27.5,
+    "lm_batted": 20,
+    "lm_runs_per_batted": 46.0,
+    "lm_SR": 77.8
+   }
+  ],
+  "india_rank": {
+   "tail_runs_per_batted": [
+    8,
+    9
+   ],
+   "tail_per100": [
+    1,
+    9
+   ],
+   "tail_balls_per_batted": [
+    9,
+    9
+   ],
+   "added_after_7th": [
+    7,
+    9
+   ],
+   "lm_runs_per_batted": [
+    8,
+    9
+   ],
+   "lm_SR": [
+    5,
+    9
+   ]
+  }
+ },
+ "last10": {
+  "splits": [
+   {
+    "team": "Australia",
+    "split": "0-3 lost",
+    "n": 2,
+    "runs": 113.5,
+    "rr": 11.35,
+    "wkts": 1.5,
+    "dot": 19.2,
+    "bnd": 20.0,
+    "small": true
+   },
+   {
+    "team": "Australia",
+    "split": "4-5 lost",
+    "n": 3,
+    "runs": 67.7,
+    "rr": 6.77,
+    "wkts": 4.0,
+    "dot": 40.6,
+    "bnd": 8.9,
+    "small": false
+   },
+   {
+    "team": "Australia",
+    "split": "6+ lost",
+    "n": 4,
+    "runs": 22.8,
+    "rr": 4.07,
+    "wkts": 3.0,
+    "dot": 59.7,
+    "bnd": 6.7,
+    "small": false
+   },
+   {
+    "team": "Bangladesh",
+    "split": "0-3 lost",
+    "n": 3,
+    "runs": 72.7,
+    "rr": 7.27,
+    "wkts": 3.0,
+    "dot": 29.4,
+    "bnd": 9.4,
+    "small": false
+   },
+   {
+    "team": "Bangladesh",
+    "split": "4-5 lost",
+    "n": 6,
+    "runs": 66.8,
+    "rr": 6.82,
+    "wkts": 4.83,
+    "dot": 37.7,
+    "bnd": 11.0,
+    "small": false
+   },
+   {
+    "team": "Bangladesh",
+    "split": "6+ lost",
+    "n": 3,
+    "runs": 61.3,
+    "rr": 7.12,
+    "wkts": 2.67,
+    "dot": 45.8,
+    "bnd": 12.9,
+    "small": false
+   },
+   {
+    "team": "England",
+    "split": "0-3 lost",
+    "n": 5,
+    "runs": 123.8,
+    "rr": 12.38,
+    "wkts": 1.8,
+    "dot": 17.7,
+    "bnd": 27.3,
+    "small": false
+   },
+   {
+    "team": "England",
+    "split": "4-5 lost",
+    "n": 5,
+    "runs": 97.6,
+    "rr": 9.79,
+    "wkts": 3.8,
+    "dot": 26.1,
+    "bnd": 19.4,
+    "small": false
+   },
+   {
+    "team": "England",
+    "split": "6+ lost",
+    "n": 6,
+    "runs": 43.3,
+    "rr": 6.64,
+    "wkts": 2.83,
+    "dot": 39.1,
+    "bnd": 11.5,
+    "small": false
+   },
+   {
+    "team": "India",
+    "split": "4-5 lost",
+    "n": 6,
+    "runs": 82.7,
+    "rr": 8.27,
+    "wkts": 3.17,
+    "dot": 26.9,
+    "bnd": 13.9,
+    "small": false
+   },
+   {
+    "team": "India",
+    "split": "6+ lost",
+    "n": 3,
+    "runs": 37.7,
+    "rr": 6.99,
+    "wkts": 2.67,
+    "dot": 51.5,
+    "bnd": 15.5,
+    "small": false
+   },
+   {
+    "team": "New Zealand",
+    "split": "0-3 lost",
+    "n": 3,
+    "runs": 107.0,
+    "rr": 10.7,
+    "wkts": 4.67,
+    "dot": 26.1,
+    "bnd": 22.8,
+    "small": false
+   },
+   {
+    "team": "New Zealand",
+    "split": "4-5 lost",
+    "n": 8,
+    "runs": 83.8,
+    "rr": 8.39,
+    "wkts": 2.88,
+    "dot": 28.8,
+    "bnd": 14.2,
+    "small": false
+   },
+   {
+    "team": "New Zealand",
+    "split": "6+ lost",
+    "n": 3,
+    "runs": 63.3,
+    "rr": 6.63,
+    "wkts": 3.33,
+    "dot": 44.2,
+    "bnd": 10.5,
+    "small": false
+   },
+   {
+    "team": "Pakistan",
+    "split": "4-5 lost",
+    "n": 5,
+    "runs": 76.0,
+    "rr": 7.76,
+    "wkts": 4.0,
+    "dot": 34.4,
+    "bnd": 14.3,
+    "small": false
+   },
+   {
+    "team": "Pakistan",
+    "split": "6+ lost",
+    "n": 1,
+    "runs": 91.0,
+    "rr": 9.1,
+    "wkts": 3.0,
+    "dot": 23.3,
+    "bnd": 21.7,
+    "small": true
+   },
+   {
+    "team": "South Africa",
+    "split": "0-3 lost",
+    "n": 3,
+    "runs": 88.0,
+    "rr": 8.8,
+    "wkts": 4.0,
+    "dot": 27.8,
+    "bnd": 16.7,
+    "small": false
+   },
+   {
+    "team": "South Africa",
+    "split": "4-5 lost",
+    "n": 7,
+    "runs": 91.7,
+    "rr": 9.28,
+    "wkts": 3.71,
+    "dot": 31.8,
+    "bnd": 17.8,
+    "small": false
+   },
+   {
+    "team": "South Africa",
+    "split": "6+ lost",
+    "n": 2,
+    "runs": 39.0,
+    "rr": 4.59,
+    "wkts": 3.5,
+    "dot": 57.8,
+    "bnd": 8.8,
+    "small": true
+   },
+   {
+    "team": "Sri Lanka",
+    "split": "0-3 lost",
+    "n": 4,
+    "runs": 83.0,
+    "rr": 8.3,
+    "wkts": 3.75,
+    "dot": 29.6,
+    "bnd": 15.4,
+    "small": false
+   },
+   {
+    "team": "Sri Lanka",
+    "split": "4-5 lost",
+    "n": 6,
+    "runs": 79.0,
+    "rr": 7.97,
+    "wkts": 2.67,
+    "dot": 28.3,
+    "bnd": 13.2,
+    "small": false
+   },
+   {
+    "team": "Sri Lanka",
+    "split": "6+ lost",
+    "n": 4,
+    "runs": 32.2,
+    "rr": 5.3,
+    "wkts": 2.75,
+    "dot": 54.1,
+    "bnd": 10.3,
+    "small": false
+   },
+   {
+    "team": "West Indies",
+    "split": "0-3 lost",
+    "n": 2,
+    "runs": 110.0,
+    "rr": 11.0,
+    "wkts": 4.0,
+    "dot": 31.7,
+    "bnd": 24.2,
+    "small": true
+   },
+   {
+    "team": "West Indies",
+    "split": "4-5 lost",
+    "n": 4,
+    "runs": 91.5,
+    "rr": 9.98,
+    "wkts": 4.0,
+    "dot": 33.2,
+    "bnd": 22.7,
+    "small": false
+   },
+   {
+    "team": "West Indies",
+    "split": "6+ lost",
+    "n": 1,
+    "runs": 17.0,
+    "rr": 3.64,
+    "wkts": 3.0,
+    "dot": 64.3,
+    "bnd": 7.1,
+    "small": true
+   }
+  ],
+  "india_rank": {
+   "0-3 lost": [
+    null,
+    5
+   ],
+   "4-5 lost": [
+    5,
+    9
+   ],
+   "6+ lost": [
+    2,
+    6
+   ]
+  },
+  "extra": {
+   "4-5 lost": {
+    "best": "West Indies",
+    "best_rr": 9.98,
+    "india_n": 6,
+    "india_rr": 8.27,
+    "extra_per_innings": 17.1
+   },
+   "6+ lost": {
+    "best": "Bangladesh",
+    "best_rr": 7.12,
+    "india_n": 3,
+    "india_rr": 6.99,
+    "extra_per_innings": 0.7
+   }
+  },
+  "extra_all": 11.6,
+  "india_innings": [
+   {
+    "team": "India",
+    "match_id": "1439906",
+    "date": "2025-02-12",
+    "opp": "England",
+    "lost40": 4,
+    "split": "4-5 lost",
+    "runs": 81,
+    "balls": 60,
+    "wkts": 6,
+    "dots": 19,
+    "bnd": 9
+   },
+   {
+    "team": "India",
+    "match_id": "1466425",
+    "date": "2025-03-02",
+    "opp": "New Zealand",
+    "lost40": 6,
+    "split": "6+ lost",
+    "runs": 64,
+    "balls": 60,
+    "wkts": 3,
+    "dots": 27,
+    "bnd": 7
+   },
+   {
+    "team": "India",
+    "match_id": "1478905",
+    "date": "2025-10-23",
+    "opp": "Australia",
+    "lost40": 5,
+    "split": "4-5 lost",
+    "runs": 66,
+    "balls": 60,
+    "wkts": 4,
+    "dots": 20,
+    "bnd": 7
+   },
+   {
+    "team": "India",
+    "match_id": "1479573",
+    "date": "2025-11-30",
+    "opp": "South Africa",
+    "lost40": 4,
+    "split": "4-5 lost",
+    "runs": 85,
+    "balls": 60,
+    "wkts": 4,
+    "dots": 16,
+    "bnd": 7
+   },
+   {
+    "team": "India",
+    "match_id": "1479574",
+    "date": "2025-12-03",
+    "opp": "South Africa",
+    "lost40": 4,
+    "split": "4-5 lost",
+    "runs": 74,
+    "balls": 60,
+    "wkts": 1,
+    "dots": 15,
+    "bnd": 7
+   },
+   {
+    "team": "India",
+    "match_id": "1490232",
+    "date": "2026-01-14",
+    "opp": "New Zealand",
+    "lost40": 5,
+    "split": "4-5 lost",
+    "runs": 85,
+    "balls": 60,
+    "wkts": 2,
+    "dots": 13,
+    "bnd": 7
+   },
+   {
+    "team": "India",
+    "match_id": "1496580",
+    "date": "2026-07-16",
+    "opp": "England",
+    "lost40": 7,
+    "split": "6+ lost",
+    "runs": 23,
+    "balls": 24,
+    "wkts": 3,
+    "dots": 16,
+    "bnd": 4
+   },
+   {
+    "team": "India",
+    "match_id": "1529229",
+    "date": "2026-10-03",
+    "opp": "West Indies",
+    "lost40": 5,
+    "split": "4-5 lost",
+    "runs": 105,
+    "balls": 60,
+    "wkts": 2,
+    "dots": 14,
+    "bnd": 13
+   },
+   {
+    "team": "India",
+    "match_id": "1539441",
+    "date": "2026-11-15",
+    "opp": "New Zealand",
+    "lost40": 8,
+    "split": "6+ lost",
+    "runs": 26,
+    "balls": 13,
+    "wkts": 2,
+    "dots": 7,
+    "bnd": 4
+   }
+  ],
+  "india_batters": [
+   {
+    "batter": "KL Rahul",
+    "runs": 370,
+    "balls": 251,
+    "SR": 147.4,
+    "dot%": 25.5,
+    "bnd%": 15.9
+   },
+   {
+    "batter": "HH Pandya",
+    "runs": 110,
+    "balls": 86,
+    "SR": 127.9,
+    "dot%": 50.0,
+    "bnd%": 18.6
+   },
+   {
+    "batter": "RA Jadeja",
+    "runs": 92,
+    "balls": 79,
+    "SR": 116.5,
+    "dot%": 29.1,
+    "bnd%": 11.4
+   },
+   {
+    "batter": "Harshit Rana",
+    "runs": 101,
+    "balls": 70,
+    "SR": 144.3,
+    "dot%": 35.7,
+    "bnd%": 18.6
+   },
+   {
+    "batter": "Virat Kohli",
+    "runs": 100,
+    "balls": 66,
+    "SR": 151.5,
+    "dot%": 28.8,
+    "bnd%": 16.7
+   },
+   {
+    "batter": "AR Patel",
+    "runs": 59,
+    "balls": 60,
+    "SR": 98.3,
+    "dot%": 33.3,
+    "bnd%": 10.0
+   },
+   {
+    "batter": "Washington Sundar",
+    "runs": 48,
+    "balls": 45,
+    "SR": 106.7,
+    "dot%": 26.7,
+    "bnd%": 8.9
+   },
+   {
+    "batter": "Shubman Gill",
+    "runs": 41,
+    "balls": 33,
+    "SR": 124.2,
+    "dot%": 42.4,
+    "bnd%": 18.2
+   },
+   {
+    "batter": "Arshdeep Singh",
+    "runs": 48,
+    "balls": 29,
+    "SR": 165.5,
+    "dot%": 41.4,
+    "bnd%": 27.6
+   },
+   {
+    "batter": "Nithish Kumar Reddy",
+    "runs": 28,
+    "balls": 28,
+    "SR": 100.0,
+    "dot%": 32.1,
+    "bnd%": 7.1
+   },
+   {
+    "batter": "Gurnoor Brar",
+    "runs": 26,
+    "balls": 22,
+    "SR": 118.2,
+    "dot%": 36.4,
+    "bnd%": 13.6
+   },
+   {
+    "batter": "JJ Bumrah",
+    "runs": 20,
+    "balls": 13,
+    "SR": 153.8,
+    "dot%": 53.8,
+    "bnd%": 30.8
+   },
+   {
+    "batter": "SS Iyer",
+    "runs": 4,
+    "balls": 12,
+    "SR": 33.3,
+    "dot%": 66.7,
+    "bnd%": 0.0
+   },
+   {
+    "batter": "RD Gaikwad",
+    "runs": 11,
+    "balls": 12,
+    "SR": 91.7,
+    "dot%": 8.3,
+    "bnd%": 0.0
+   },
+   {
+    "batter": "Mohammed Siraj",
+    "runs": 14,
+    "balls": 11,
+    "SR": 127.3,
+    "dot%": 54.5,
+    "bnd%": 18.2
+   },
+   {
+    "batter": "Ishan Kishan",
+    "runs": 11,
+    "balls": 11,
+    "SR": 100.0,
+    "dot%": 45.5,
+    "bnd%": 9.1
+   },
+   {
+    "batter": "A Kamboj",
+    "runs": 17,
+    "balls": 9,
+    "SR": 188.9,
+    "dot%": 22.2,
+    "bnd%": 22.2
+   },
+   {
+    "batter": "Mohammed Shami",
+    "runs": 5,
+    "balls": 8,
+    "SR": 62.5,
+    "dot%": 50.0,
+    "bnd%": 0.0
+   },
+   {
+    "batter": "Kuldeep Yadav",
+    "runs": 7,
+    "balls": 6,
+    "SR": 116.7,
+    "dot%": 33.3,
+    "bnd%": 16.7
+   },
+   {
+    "batter": "M Prasidh Krishna",
+    "runs": 0,
+    "balls": 3,
+    "SR": 0.0,
+    "dot%": 100.0,
+    "bnd%": 0.0
+   }
+  ]
+ }
+}

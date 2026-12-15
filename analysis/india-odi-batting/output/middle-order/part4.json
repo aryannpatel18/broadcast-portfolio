@@ -1,0 +1,191 @@
+{
+ "South Africa": {
+  "matches": [
+   {
+    "match_id": "1479573",
+    "date": "2025-11-30",
+    "opponent": "South Africa",
+    "venue": "JSCA International Stadium Complex, Ranchi",
+    "batting": "first",
+    "result": "won",
+    "top3": 210,
+    "block": 113,
+    "block_balls": 109,
+    "tail": 3,
+    "total": "349/8",
+    "group": "TOP FIRES (150+)",
+    "handover": "handover",
+    "ho_at": "161/2 after 21.2 ov",
+    "rr": "7.6 -> 4.2",
+    "wkts60": 2,
+    "batters_4_7": [
+     "RD Gaikwad 8 (14) at 4",
+     "Washington Sundar 13 (19) at 5",
+     "KL Rahul 60 (56) at 6",
+     "RA Jadeja 32 (20) at 7"
+    ],
+    "momentum_loss": "YES",
+    "caption": [
+     "Top three made 210. RD Gaikwad walked in at 161/2 after 21.2 overs; the rate went from 7.6 to 4.2 an over with 2 wickets in the next 60 balls.",
+     "KL Rahul top-scored in the middle with 60 off 56. Positions 4-7 added 113 off 109; India won with 349/8."
+    ]
+   },
+   {
+    "match_id": "1479574",
+    "date": "2025-12-03",
+    "opponent": "South Africa",
+    "venue": "Shaheed Veer Narayan Singh International Stadium, Raipur",
+    "batting": "first",
+    "result": "lost",
+    "top3": 138,
+    "block": 196,
+    "block_balls": 161,
+    "tail": 0,
+    "total": "358/5",
+    "group": "TOP AVERAGE (60-149)",
+    "handover": "early entry",
+    "ho_at": "62/2 after 9.4 ov",
+    "rr": "-",
+    "wkts60": null,
+    "batters_4_7": [
+     "RD Gaikwad 105 (83) at 4",
+     "KL Rahul 66* (43) at 5",
+     "Washington Sundar 1 (8) at 6",
+     "RA Jadeja 24* (27) at 7"
+    ],
+    "momentum_loss": "n/a (#4 in before over 10)",
+    "caption": [
+     "Top three made 138. The number 4 was in by 9.4 overs at 62/2.",
+     "RD Gaikwad top-scored in the middle with 105 off 83. Positions 4-7 added 196 off 161; India lost with 358/5."
+    ]
+   },
+   {
+    "match_id": "1479575",
+    "date": "2025-12-06",
+    "opponent": "South Africa",
+    "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+    "batting": "second",
+    "result": "won",
+    "top3": 256,
+    "block": 0,
+    "block_balls": 0,
+    "tail": 0,
+    "total": "271/1",
+    "group": "TOP FIRES (150+)",
+    "handover": "no #4 batted",
+    "ho_at": "-",
+    "rr": "-",
+    "wkts60": null,
+    "batters_4_7": [],
+    "momentum_loss": "n/a",
+    "caption": [
+     "Top three made 256. The top three batted through; the middle order barely batted.",
+     "Nobody from 4-7 got going. Positions 4-7 added 0 off 0; India won with 271/1."
+    ]
+   }
+  ],
+  "summary": {
+   "matches": 3,
+   "block_per_inns": 103.0,
+   "india_block_per_inns": 102.8,
+   "momentum_losses": 1,
+   "measurable": 1,
+   "india_loss_pct": 42.9,
+   "india_measurable": 7
+  }
+ },
+ "West Indies": {
+  "matches": [
+   {
+    "match_id": "1529227",
+    "date": "2026-09-27",
+    "opponent": "West Indies",
+    "venue": "Greenfield International Stadium, Thiruvananthapuram",
+    "batting": "second",
+    "result": "won",
+    "top3": 281,
+    "block": 13,
+    "block_balls": 19,
+    "tail": 0,
+    "total": "300/2",
+    "group": "TOP FIRES (150+)",
+    "handover": "handover",
+    "ho_at": "225/2 after 34.0 ov",
+    "rr": "6.4 -> 9.78",
+    "wkts60": 0,
+    "batters_4_7": [
+     "RD Gaikwad 13* (19) at 4"
+    ],
+    "momentum_loss": "n/a (controlled chase: 71 needed at 4.44)",
+    "caption": [
+     "Top three made 281. RD Gaikwad walked in at 225/2 after 34.0 overs; the rate went from 6.4 to 9.78 an over with 0 wickets in the next 60 balls.",
+     "RD Gaikwad top-scored in the middle with 13 off 19. Positions 4-7 added 13 off 19; India won with 300/2."
+    ]
+   },
+   {
+    "match_id": "1529228",
+    "date": "2026-09-30",
+    "opponent": "West Indies",
+    "venue": "Barsapara Cricket Stadium, Guwahati",
+    "batting": "second",
+    "result": "won",
+    "top3": 353,
+    "block": 31,
+    "block_balls": 37,
+    "tail": 0,
+    "total": "406/2",
+    "group": "TOP FIRES (150+)",
+    "handover": "handover",
+    "ho_at": "320/2 after 32.1 ov",
+    "rr": "11.4 -> 6.9",
+    "wkts60": 0,
+    "batters_4_7": [
+     "RD Gaikwad 31* (37) at 4"
+    ],
+    "momentum_loss": "n/a (controlled chase: 86 needed at 4.82)",
+    "caption": [
+     "Top three made 353. RD Gaikwad walked in at 320/2 after 32.1 overs; the rate went from 11.4 to 6.9 an over with 0 wickets in the next 60 balls.",
+     "RD Gaikwad top-scored in the middle with 31 off 37. Positions 4-7 added 31 off 37; India won with 406/2."
+    ]
+   },
+   {
+    "match_id": "1529229",
+    "date": "2026-10-03",
+    "opponent": "West Indies",
+    "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
+    "batting": "first",
+    "result": "lost",
+    "top3": 93,
+    "block": 225,
+    "block_balls": 193,
+    "tail": 25,
+    "total": "351/7",
+    "group": "TOP AVERAGE (60-149)",
+    "handover": "early entry",
+    "ho_at": "4/2 after 2.4 ov",
+    "rr": "-",
+    "wkts60": null,
+    "batters_4_7": [
+     "RD Gaikwad 57 (69) at 4",
+     "KL Rahul 129* (87) at 5",
+     "Naman Dhir 30 (21) at 6",
+     "Nithish Kumar Reddy 9 (16) at 7"
+    ],
+    "momentum_loss": "n/a (#4 in before over 10)",
+    "caption": [
+     "Top three made 93. The number 4 was in by 2.4 overs at 4/2.",
+     "KL Rahul top-scored in the middle with 129 off 87. Positions 4-7 added 225 off 193; India lost with 351/7."
+    ]
+   }
+  ],
+  "summary": {
+   "matches": 3,
+   "block_per_inns": 89.7,
+   "india_block_per_inns": 102.8,
+   "momentum_losses": 0,
+   "measurable": 0,
+   "india_loss_pct": 42.9,
+   "india_measurable": 7
+  }
+ }
+}

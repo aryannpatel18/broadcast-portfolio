@@ -1,0 +1,156 @@
+{
+ "table": [
+  {
+   "team": "India",
+   "innings": 24,
+   "tail_runs_per_inns": 13.8,
+   "tail_SR": 103.1,
+   "tail_share_pct": 4.9,
+   "n_7down": 11,
+   "added_after_7th": 30.6,
+   "n_all_out": 5,
+   "last5_under40": 1,
+   "last5_under40_pct": 20.0,
+   "small_sample": false
+  },
+  {
+   "team": "Australia",
+   "innings": 22,
+   "tail_runs_per_inns": 26.7,
+   "tail_SR": 70.8,
+   "tail_share_pct": 10.7,
+   "n_7down": 18,
+   "added_after_7th": 29.5,
+   "n_all_out": 12,
+   "last5_under40": 2,
+   "last5_under40_pct": 16.7,
+   "small_sample": false
+  },
+  {
+   "team": "England",
+   "innings": 29,
+   "tail_runs_per_inns": 29.2,
+   "tail_SR": 91.4,
+   "tail_share_pct": 10.3,
+   "n_7down": 21,
+   "added_after_7th": 39.1,
+   "n_all_out": 15,
+   "last5_under40": 2,
+   "last5_under40_pct": 13.3,
+   "small_sample": false
+  },
+  {
+   "team": "South Africa",
+   "innings": 24,
+   "tail_runs_per_inns": 21.2,
+   "tail_SR": 90.6,
+   "tail_share_pct": 7.9,
+   "n_7down": 15,
+   "added_after_7th": 33.5,
+   "n_all_out": 6,
+   "last5_under40": 1,
+   "last5_under40_pct": 16.7,
+   "small_sample": false
+  },
+  {
+   "team": "New Zealand",
+   "innings": 30,
+   "tail_runs_per_inns": 14.3,
+   "tail_SR": 73.3,
+   "tail_share_pct": 5.8,
+   "n_7down": 17,
+   "added_after_7th": 35.8,
+   "n_all_out": 7,
+   "last5_under40": 1,
+   "last5_under40_pct": 14.3,
+   "small_sample": false
+  },
+  {
+   "team": "Pakistan",
+   "innings": 25,
+   "tail_runs_per_inns": 28.4,
+   "tail_SR": 88.3,
+   "tail_share_pct": 12.0,
+   "n_7down": 17,
+   "added_after_7th": 43.5,
+   "n_all_out": 11,
+   "last5_under40": 2,
+   "last5_under40_pct": 18.2,
+   "small_sample": false
+  },
+  {
+   "team": "Sri Lanka",
+   "innings": 24,
+   "tail_runs_per_inns": 21.2,
+   "tail_SR": 74.6,
+   "tail_share_pct": 8.1,
+   "n_7down": 18,
+   "added_after_7th": 33.7,
+   "n_all_out": 11,
+   "last5_under40": 0,
+   "last5_under40_pct": 0.0,
+   "small_sample": false
+  },
+  {
+   "team": "Afghanistan",
+   "innings": 0,
+   "tail_runs_per_inns": NaN,
+   "tail_SR": null,
+   "tail_share_pct": NaN,
+   "n_7down": 0,
+   "added_after_7th": null,
+   "n_all_out": 0,
+   "last5_under40": 0,
+   "last5_under40_pct": null,
+   "small_sample": true
+  },
+  {
+   "team": "West Indies",
+   "innings": 19,
+   "tail_runs_per_inns": 29.7,
+   "tail_SR": 83.7,
+   "tail_share_pct": 12.1,
+   "n_7down": 15,
+   "added_after_7th": 34.5,
+   "n_all_out": 10,
+   "last5_under40": 1,
+   "last5_under40_pct": 10.0,
+   "small_sample": false
+  },
+  {
+   "team": "Bangladesh",
+   "innings": 22,
+   "tail_runs_per_inns": 17.9,
+   "tail_SR": 83.3,
+   "tail_share_pct": 8.0,
+   "n_7down": 17,
+   "added_after_7th": 27.5,
+   "n_all_out": 10,
+   "last5_under40": 1,
+   "last5_under40_pct": 10.0,
+   "small_sample": false
+  }
+ ],
+ "india_rank": {
+  "tail_runs_per_inns": [
+   9,
+   9
+  ],
+  "tail_SR": [
+   1,
+   9
+  ],
+  "tail_share_pct": [
+   9,
+   9
+  ],
+  "added_after_7th": [
+   7,
+   9
+  ],
+  "last5_under40_pct": [
+   9,
+   9
+  ]
+ }
+}

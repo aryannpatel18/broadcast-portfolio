@@ -1,0 +1,264 @@
+{
+ "defeats": [
+  {
+   "match_id": "1478905",
+   "date": "2025-10-23",
+   "opponent": "Australia",
+   "venue": "Adelaide Oval",
+   "batting": "first",
+   "result": "lost",
+   "top3": 82,
+   "block": 128,
+   "block_balls": 147,
+   "tail": 45,
+   "total": "264/9",
+   "group": "TOP AVERAGE (60-149)",
+   "handover": "early entry",
+   "ho_at": "17/2 after 6.5 ov",
+   "rr": "-",
+   "wkts60": null,
+   "batters_4_7": [
+    "SS Iyer 61 (77) at 4",
+    "AR Patel 44 (41) at 5",
+    "KL Rahul 11 (15) at 6",
+    "Washington Sundar 12 (14) at 7"
+   ],
+   "momentum_loss": "n/a (#4 in before over 10)",
+   "caption": [
+    "Top three made 82. The number 4 was in by 6.5 overs at 17/2.",
+    "SS Iyer top-scored in the middle with 61 off 77. Positions 4-7 added 128 off 147; India lost with 264/9."
+   ],
+   "verdict": "mixed",
+   "reason": "264/9 batting first, under 280, with neither top three (82) nor 4-7 (128) under 60"
+  },
+  {
+   "match_id": "1479574",
+   "date": "2025-12-03",
+   "opponent": "South Africa",
+   "venue": "Shaheed Veer Narayan Singh International Stadium, Raipur",
+   "batting": "first",
+   "result": "lost",
+   "top3": 138,
+   "block": 196,
+   "block_balls": 161,
+   "tail": 0,
+   "total": "358/5",
+   "group": "TOP AVERAGE (60-149)",
+   "handover": "early entry",
+   "ho_at": "62/2 after 9.4 ov",
+   "rr": "-",
+   "wkts60": null,
+   "batters_4_7": [
+    "RD Gaikwad 105 (83) at 4",
+    "KL Rahul 66* (43) at 5",
+    "Washington Sundar 1 (8) at 6",
+    "RA Jadeja 24* (27) at 7"
+   ],
+   "momentum_loss": "n/a (#4 in before over 10)",
+   "caption": [
+    "Top three made 138. The number 4 was in by 9.4 overs at 62/2.",
+    "RD Gaikwad top-scored in the middle with 105 off 83. Positions 4-7 added 196 off 161; India lost with 358/5."
+   ],
+   "verdict": "bowling/defence",
+   "reason": "358 batting first (top three 138, 4-7 196) was not defended"
+  },
+  {
+   "match_id": "1490232",
+   "date": "2026-01-14",
+   "opponent": "New Zealand",
+   "venue": "Niranjan Shah Stadium, Rajkot",
+   "batting": "first",
+   "result": "lost",
+   "top3": 103,
+   "block": 167,
+   "block_balls": 174,
+   "tail": 4,
+   "total": "284/7",
+   "group": "TOP AVERAGE (60-149)",
+   "handover": "handover",
+   "ho_at": "99/2 after 16.5 ov",
+   "rr": "6.0 -> 3.0",
+   "wkts60": 2,
+   "batters_4_7": [
+    "SS Iyer 8 (17) at 4",
+    "KL Rahul 112* (92) at 5",
+    "RA Jadeja 27 (44) at 6",
+    "Nithish Kumar Reddy 20 (21) at 7"
+   ],
+   "momentum_loss": "YES",
+   "caption": [
+    "Top three made 103. SS Iyer walked in at 99/2 after 16.5 overs; the rate went from 6.0 to 3.0 an over with 2 wickets in the next 60 balls.",
+    "KL Rahul top-scored in the middle with 112 off 92. Positions 4-7 added 167 off 174; India lost with 284/7."
+   ],
+   "verdict": "bowling/defence",
+   "reason": "284 batting first (top three 103, 4-7 167) was not defended"
+  },
+  {
+   "match_id": "1490233",
+   "date": "2026-01-18",
+   "opponent": "New Zealand",
+   "venue": "Holkar Cricket Stadium, Indore",
+   "batting": "second",
+   "result": "lost",
+   "top3": 158,
+   "block": 69,
+   "block_balls": 89,
+   "tail": 61,
+   "total": "296/10",
+   "group": "TOP FIRES (150+)",
+   "handover": "early entry",
+   "ho_at": "45/2 after 6.4 ov",
+   "rr": "-",
+   "wkts60": null,
+   "batters_4_7": [
+    "SS Iyer 3 (10) at 4",
+    "KL Rahul 1 (6) at 5",
+    "Nithish Kumar Reddy 53 (57) at 6",
+    "RA Jadeja 12 (16) at 7"
+   ],
+   "momentum_loss": "n/a (#4 in before over 10)",
+   "caption": [
+    "Top three made 158. The number 4 was in by 6.4 overs at 45/2.",
+    "Nithish Kumar Reddy top-scored in the middle with 53 off 57. Positions 4-7 added 69 off 89; India lost with 296/10."
+   ],
+   "verdict": "mixed",
+   "reason": "chasing: top three 158, 4-7 69, fell short with 296/10"
+  },
+  {
+   "match_id": "1496580",
+   "date": "2026-07-16",
+   "opponent": "England",
+   "venue": "Sophia Gardens, Cardiff",
+   "batting": "first",
+   "result": "lost",
+   "top3": 122,
+   "block": 70,
+   "block_balls": 89,
+   "tail": 27,
+   "total": "233/10",
+   "group": "TOP AVERAGE (60-149)",
+   "handover": "handover",
+   "ho_at": "104/2 after 17.5 ov",
+   "rr": "5.4 -> 5.0",
+   "wkts60": 1,
+   "batters_4_7": [
+    "Ishan Kishan 1 (8) at 4",
+    "SS Iyer 66 (71) at 5",
+    "Washington Sundar 2 (5) at 6",
+    "AR Patel 1 (5) at 7"
+   ],
+   "momentum_loss": "NO",
+   "caption": [
+    "Top three made 122. Ishan Kishan walked in at 104/2 after 17.5 overs; the rate went from 5.4 to 5.0 an over with 1 wicket in the next 60 balls.",
+    "SS Iyer top-scored in the middle with 66 off 71. Positions 4-7 added 70 off 89; India lost with 233/10."
+   ],
+   "verdict": "mixed",
+   "reason": "233/10 batting first, under 280, with neither top three (122) nor 4-7 (70) under 60"
+  },
+  {
+   "match_id": "1496581",
+   "date": "2026-07-19",
+   "opponent": "England",
+   "venue": "Lord's",
+   "batting": "second",
+   "result": "lost",
+   "top3": 289,
+   "block": 28,
+   "block_balls": 26,
+   "tail": 33,
+   "total": "360/7",
+   "group": "TOP FIRES (150+)",
+   "handover": "handover",
+   "ho_at": "260/2 after 38.4 ov",
+   "rr": "7.4 -> 8.6",
+   "wkts60": 5,
+   "batters_4_7": [
+    "Ishan Kishan 14 (12) at 4",
+    "SS Iyer 0 (3) at 5",
+    "KL Rahul 12 (8) at 6",
+    "AR Patel 2 (3) at 7"
+   ],
+   "momentum_loss": "YES",
+   "caption": [
+    "Top three made 289. Ishan Kishan walked in at 260/2 after 38.4 overs; the rate went from 7.4 to 8.6 an over with 5 wickets in the next 60 balls.",
+    "Ishan Kishan top-scored in the middle with 14 off 12. Positions 4-7 added 28 off 26; India lost with 360/7."
+   ],
+   "verdict": "middle-order failure",
+   "reason": "top three made 289 but 4-7 added 28 off 26, momentum loss at the handover"
+  },
+  {
+   "match_id": "1529229",
+   "date": "2026-10-03",
+   "opponent": "West Indies",
+   "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
+   "batting": "first",
+   "result": "lost",
+   "top3": 93,
+   "block": 225,
+   "block_balls": 193,
+   "tail": 25,
+   "total": "351/7",
+   "group": "TOP AVERAGE (60-149)",
+   "handover": "early entry",
+   "ho_at": "4/2 after 2.4 ov",
+   "rr": "-",
+   "wkts60": null,
+   "batters_4_7": [
+    "RD Gaikwad 57 (69) at 4",
+    "KL Rahul 129* (87) at 5",
+    "Naman Dhir 30 (21) at 6",
+    "Nithish Kumar Reddy 9 (16) at 7"
+   ],
+   "momentum_loss": "n/a (#4 in before over 10)",
+   "caption": [
+    "Top three made 93. The number 4 was in by 2.4 overs at 4/2.",
+    "KL Rahul top-scored in the middle with 129 off 87. Positions 4-7 added 225 off 193; India lost with 351/7."
+   ],
+   "verdict": "bowling/defence",
+   "reason": "351 batting first (top three 93, 4-7 225) was not defended"
+  },
+  {
+   "match_id": "1539440",
+   "date": "2026-11-13",
+   "opponent": "New Zealand",
+   "venue": "Bay Oval, Mount Maunganui",
+   "batting": "second",
+   "result": "lost",
+   "top3": 5,
+   "block": 69,
+   "block_balls": 114,
+   "tail": 8,
+   "total": "89/10",
+   "group": "TOP FAILS (<60)",
+   "handover": "early entry",
+   "ho_at": "0/2 after 0.5 ov",
+   "rr": "-",
+   "wkts60": null,
+   "batters_4_7": [
+    "SS Iyer 0 (1) at 4",
+    "Ishan Kishan 27 (53) at 5",
+    "AR Patel 21 (36) at 6",
+    "Naman Dhir 21 (24) at 7"
+   ],
+   "momentum_loss": "n/a (#4 in before over 10)",
+   "caption": [
+    "Top three made 5. The number 4 was in by 0.5 overs at 0/2.",
+    "Ishan Kishan top-scored in the middle with 27 off 53. Positions 4-7 added 69 off 114; India lost with 89/10."
+   ],
+   "verdict": "top-order failure",
+   "reason": "top three made 5; 4-7 added 69"
+  }
+ ],
+ "counts": {
+  "mixed": 3,
+  "bowling/defence": 3,
+  "middle-order failure": 1,
+  "top-order failure": 1
+ },
+ "rules": {
+  "top": "top three under 60",
+  "middle": "positions 4-7 under 60, or a momentum loss at the handover with 4-7 under 100",
+  "mixed": "both, or a chase lost with neither",
+  "defence": "batting first, 280+, neither failed"
+ }
+}

@@ -1,0 +1,10557 @@
+{
+ "n_innings": 24,
+ "dismissals": [
+  {
+   "match_id": "1439904",
+   "inn": 2,
+   "date": "2025-02-06",
+   "team": "India",
+   "opponent": "England",
+   "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+   "batting": "second",
+   "batter": "Rohit Sharma",
+   "cricsheet_name": "RG Sharma",
+   "position": 2,
+   "runs": 2,
+   "balls": 7,
+   "over": "5.2",
+   "over_no": 6,
+   "score_at": "19/2",
+   "stage": 1,
+   "group": "Early (1-20)",
+   "next_in": "SS Iyer",
+   "before": {
+    "balls": 30,
+    "runs": 19,
+    "wkts": 2,
+    "rr": 3.8,
+    "dotp": 73.3,
+    "bnd": 10.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 53,
+    "wkts": 0,
+    "rr": 10.6,
+    "dotp": 46.7,
+    "bnd": 30.0
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 93,
+    "wkts": 0,
+    "rr": 9.3,
+    "dotp": 41.7,
+    "bnd": 25.0
+   },
+   "rr_change": 6.8,
+   "short_window": false,
+   "final_total": 251,
+   "final_wkts": 6,
+   "won": true,
+   "per_over": [
+    {
+     "over": 1,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 2,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 3,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 4,
+     "runs": 12,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 5,
+     "runs": 0,
+     "wkts": 1,
+     "rel": -1
+    },
+    {
+     "over": 6,
+     "runs": 6,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 7,
+     "runs": 18,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 8,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 9,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 10,
+     "runs": 12,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 11,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 12,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 13,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 14,
+     "runs": 11,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 15,
+     "runs": 10,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 16,
+     "runs": 2,
+     "wkts": 1,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1439904",
+   "inn": 2,
+   "date": "2025-02-06",
+   "team": "India",
+   "opponent": "England",
+   "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+   "batting": "second",
+   "batter": "Shubman Gill",
+   "cricsheet_name": "Shubman Gill",
+   "position": 3,
+   "runs": 87,
+   "balls": 96,
+   "over": "36.2",
+   "over_no": 37,
+   "score_at": "235/6",
+   "stage": 4,
+   "group": "Late (36-50)",
+   "next_in": "RA Jadeja",
+   "before": {
+    "balls": 30,
+    "runs": 27,
+    "wkts": 3,
+    "rr": 5.4,
+    "dotp": 66.7,
+    "bnd": 13.3
+   },
+   "after": {
+    "balls": 14,
+    "runs": 16,
+    "wkts": 0,
+    "rr": 6.86,
+    "dotp": 35.7,
+    "bnd": 14.3
+   },
+   "after60": {
+    "balls": 14,
+    "runs": 16,
+    "wkts": 0,
+    "rr": 6.86,
+    "dotp": 35.7,
+    "bnd": 14.3
+   },
+   "rr_change": 1.46,
+   "short_window": true,
+   "final_total": 251,
+   "final_wkts": 6,
+   "won": true,
+   "per_over": [
+    {
+     "over": 27,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 28,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 29,
+     "runs": 17,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 30,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 31,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 32,
+     "runs": 0,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 33,
+     "runs": 12,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 34,
+     "runs": 2,
+     "wkts": 1,
+     "rel": -3
+    },
+    {
+     "over": 35,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 36,
+     "runs": 7,
+     "wkts": 1,
+     "rel": -1
+    },
+    {
+     "over": 37,
+     "runs": 6,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 38,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 39,
+     "runs": 10,
+     "wkts": 0,
+     "rel": 2
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1439905",
+   "inn": 2,
+   "date": "2025-02-09",
+   "team": "India",
+   "opponent": "England",
+   "venue": "Barabati Stadium, Cuttack",
+   "batting": "second",
+   "batter": "Shubman Gill",
+   "cricsheet_name": "Shubman Gill",
+   "position": 2,
+   "runs": 60,
+   "balls": 52,
+   "over": "16.4",
+   "over_no": 17,
+   "score_at": "136/1",
+   "stage": 2,
+   "group": "Early (1-20)",
+   "next_in": "Virat Kohli",
+   "before": {
+    "balls": 30,
+    "runs": 45,
+    "wkts": 1,
+    "rr": 9.0,
+    "dotp": 50.0,
+    "bnd": 30.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 28,
+    "wkts": 1,
+    "rr": 5.6,
+    "dotp": 50.0,
+    "bnd": 13.3
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 64,
+    "wkts": 1,
+    "rr": 6.4,
+    "dotp": 48.3,
+    "bnd": 15.0
+   },
+   "rr_change": -3.4,
+   "short_window": false,
+   "final_total": 308,
+   "final_wkts": 6,
+   "won": true,
+   "per_over": [
+    {
+     "over": 7,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 8,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 9,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 10,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 11,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 12,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 13,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 14,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 15,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 16,
+     "runs": 13,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 17,
+     "runs": 10,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 18,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 19,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 20,
+     "runs": 2,
+     "wkts": 1,
+     "rel": 3
+    },
+    {
+     "over": 21,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 22,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 23,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 24,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 25,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 26,
+     "runs": 15,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 27,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": true
+  },
+  {
+   "match_id": "1439905",
+   "inn": 2,
+   "date": "2025-02-09",
+   "team": "India",
+   "opponent": "England",
+   "venue": "Barabati Stadium, Cuttack",
+   "batting": "second",
+   "batter": "Virat Kohli",
+   "cricsheet_name": "V Kohli",
+   "position": 3,
+   "runs": 5,
+   "balls": 8,
+   "over": "19.3",
+   "over_no": 20,
+   "score_at": "150/2",
+   "stage": 2,
+   "group": "Early (1-20)",
+   "next_in": "SS Iyer",
+   "before": {
+    "balls": 30,
+    "runs": 41,
+    "wkts": 2,
+    "rr": 8.2,
+    "dotp": 46.7,
+    "bnd": 23.3
+   },
+   "after": {
+    "balls": 30,
+    "runs": 27,
+    "wkts": 0,
+    "rr": 5.4,
+    "dotp": 50.0,
+    "bnd": 10.0
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 70,
+    "wkts": 0,
+    "rr": 7.0,
+    "dotp": 45.0,
+    "bnd": 16.7
+   },
+   "rr_change": -2.8,
+   "short_window": false,
+   "final_total": 308,
+   "final_wkts": 6,
+   "won": true,
+   "per_over": [
+    {
+     "over": 10,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 11,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 12,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 13,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 14,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 15,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 16,
+     "runs": 13,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 17,
+     "runs": 10,
+     "wkts": 1,
+     "rel": -3
+    },
+    {
+     "over": 18,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 19,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 20,
+     "runs": 2,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 21,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 22,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 23,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 24,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 25,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 26,
+     "runs": 15,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 27,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 28,
+     "runs": 1,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 29,
+     "runs": 17,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 30,
+     "runs": 2,
+     "wkts": 1,
+     "rel": 10
+    }
+   ],
+   "drop": true
+  },
+  {
+   "match_id": "1439905",
+   "inn": 2,
+   "date": "2025-02-09",
+   "team": "India",
+   "opponent": "England",
+   "venue": "Barabati Stadium, Cuttack",
+   "batting": "second",
+   "batter": "Rohit Sharma",
+   "cricsheet_name": "RG Sharma",
+   "position": 1,
+   "runs": 119,
+   "balls": 90,
+   "over": "29.4",
+   "over_no": 30,
+   "score_at": "220/3",
+   "stage": 3,
+   "group": "Middle (21-35)",
+   "next_in": "AR Patel",
+   "before": {
+    "balls": 30,
+    "runs": 43,
+    "wkts": 1,
+    "rr": 8.6,
+    "dotp": 40.0,
+    "bnd": 23.3
+   },
+   "after": {
+    "balls": 30,
+    "runs": 25,
+    "wkts": 0,
+    "rr": 5.0,
+    "dotp": 46.7,
+    "bnd": 6.7
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 51,
+    "wkts": 1,
+    "rr": 5.1,
+    "dotp": 38.3,
+    "bnd": 5.0
+   },
+   "rr_change": -3.6,
+   "short_window": false,
+   "final_total": 308,
+   "final_wkts": 6,
+   "won": true,
+   "per_over": [
+    {
+     "over": 20,
+     "runs": 2,
+     "wkts": 1,
+     "rel": -10
+    },
+    {
+     "over": 21,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 22,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 23,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 24,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 25,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 26,
+     "runs": 15,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 27,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 28,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 29,
+     "runs": 17,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 30,
+     "runs": 2,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 31,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 32,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 33,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 34,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 35,
+     "runs": 11,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 36,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 37,
+     "runs": 5,
+     "wkts": 1,
+     "rel": 7
+    },
+    {
+     "over": 38,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 39,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 40,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": true
+  },
+  {
+   "match_id": "1439906",
+   "inn": 1,
+   "date": "2025-02-12",
+   "team": "India",
+   "opponent": "England",
+   "venue": "Narendra Modi Stadium, Ahmedabad",
+   "batting": "first",
+   "batter": "Rohit Sharma",
+   "cricsheet_name": "RG Sharma",
+   "position": 1,
+   "runs": 1,
+   "balls": 2,
+   "over": "1.1",
+   "over_no": 2,
+   "score_at": "6/1",
+   "stage": 1,
+   "group": "Early (1-20)",
+   "next_in": "Virat Kohli",
+   "before": {
+    "balls": 7,
+    "runs": 6,
+    "wkts": 1,
+    "rr": 5.14,
+    "dotp": 85.7,
+    "bnd": 0.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 24,
+    "wkts": 0,
+    "rr": 4.8,
+    "dotp": 66.7,
+    "bnd": 13.3
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 56,
+    "wkts": 0,
+    "rr": 5.6,
+    "dotp": 65.0,
+    "bnd": 18.3
+   },
+   "rr_change": -0.34,
+   "short_window": true,
+   "final_total": 356,
+   "final_wkts": 10,
+   "won": true,
+   "per_over": [
+    {
+     "over": 1,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 2,
+     "runs": 2,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 3,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 4,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 5,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 6,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 7,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 8,
+     "runs": 0,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 9,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 10,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 11,
+     "runs": 10,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 12,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1439906",
+   "inn": 1,
+   "date": "2025-02-12",
+   "team": "India",
+   "opponent": "England",
+   "venue": "Narendra Modi Stadium, Ahmedabad",
+   "batting": "first",
+   "batter": "Virat Kohli",
+   "cricsheet_name": "V Kohli",
+   "position": 3,
+   "runs": 52,
+   "balls": 55,
+   "over": "18.6",
+   "over_no": 19,
+   "score_at": "122/2",
+   "stage": 2,
+   "group": "Early (1-20)",
+   "next_in": "SS Iyer",
+   "before": {
+    "balls": 30,
+    "runs": 29,
+    "wkts": 1,
+    "rr": 5.8,
+    "dotp": 50.0,
+    "bnd": 10.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 33,
+    "wkts": 0,
+    "rr": 6.6,
+    "dotp": 40.0,
+    "bnd": 16.7
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 67,
+    "wkts": 0,
+    "rr": 6.7,
+    "dotp": 35.0,
+    "bnd": 13.3
+   },
+   "rr_change": 0.8,
+   "short_window": false,
+   "final_total": 356,
+   "final_wkts": 10,
+   "won": true,
+   "per_over": [
+    {
+     "over": 9,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 10,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 11,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 12,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 13,
+     "runs": 14,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 14,
+     "runs": 14,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 15,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 16,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 17,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 18,
+     "runs": 16,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 19,
+     "runs": 2,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 20,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 21,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 22,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 23,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 24,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 25,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 26,
+     "runs": 10,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 27,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 28,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 29,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1439906",
+   "inn": 1,
+   "date": "2025-02-12",
+   "team": "India",
+   "opponent": "England",
+   "venue": "Narendra Modi Stadium, Ahmedabad",
+   "batting": "first",
+   "batter": "Shubman Gill",
+   "cricsheet_name": "Shubman Gill",
+   "position": 2,
+   "runs": 112,
+   "balls": 102,
+   "over": "34.3",
+   "over_no": 35,
+   "score_at": "226/3",
+   "stage": 4,
+   "group": "Middle (21-35)",
+   "next_in": "KL Rahul",
+   "before": {
+    "balls": 30,
+    "runs": 33,
+    "wkts": 1,
+    "rr": 6.6,
+    "dotp": 40.0,
+    "bnd": 13.3
+   },
+   "after": {
+    "balls": 30,
+    "runs": 43,
+    "wkts": 1,
+    "rr": 8.6,
+    "dotp": 16.7,
+    "bnd": 13.3
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 85,
+    "wkts": 3,
+    "rr": 8.5,
+    "dotp": 25.0,
+    "bnd": 15.0
+   },
+   "rr_change": 2.0,
+   "short_window": false,
+   "final_total": 356,
+   "final_wkts": 10,
+   "won": true,
+   "per_over": [
+    {
+     "over": 25,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 26,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 27,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 28,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 29,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 30,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 31,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 32,
+     "runs": 11,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 33,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 34,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 35,
+     "runs": 3,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 36,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 37,
+     "runs": 11,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 38,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 39,
+     "runs": 11,
+     "wkts": 1,
+     "rel": 4
+    },
+    {
+     "over": 40,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 41,
+     "runs": 14,
+     "wkts": 1,
+     "rel": 6
+    },
+    {
+     "over": 42,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 43,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 44,
+     "runs": 6,
+     "wkts": 1,
+     "rel": 9
+    },
+    {
+     "over": 45,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1466415",
+   "inn": 2,
+   "date": "2025-02-20",
+   "team": "India",
+   "opponent": "Bangladesh",
+   "venue": "Dubai International Cricket Stadium",
+   "batting": "second",
+   "batter": "Rohit Sharma",
+   "cricsheet_name": "RG Sharma",
+   "position": 1,
+   "runs": 41,
+   "balls": 36,
+   "over": "9.5",
+   "over_no": 10,
+   "score_at": "69/1",
+   "stage": 1,
+   "group": "Early (1-20)",
+   "next_in": "Virat Kohli",
+   "before": {
+    "balls": 30,
+    "runs": 46,
+    "wkts": 1,
+    "rr": 9.2,
+    "dotp": 50.0,
+    "bnd": 26.7
+   },
+   "after": {
+    "balls": 30,
+    "runs": 15,
+    "wkts": 0,
+    "rr": 3.0,
+    "dotp": 63.3,
+    "bnd": 3.3
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 30,
+    "wkts": 0,
+    "rr": 3.0,
+    "dotp": 56.7,
+    "bnd": 1.7
+   },
+   "rr_change": -6.2,
+   "short_window": false,
+   "final_total": 231,
+   "final_wkts": 4,
+   "won": true,
+   "per_over": [
+    {
+     "over": 1,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 2,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 3,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 4,
+     "runs": 11,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 5,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 6,
+     "runs": 12,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 7,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 8,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 9,
+     "runs": 14,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 10,
+     "runs": 4,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 11,
+     "runs": 1,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 12,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 13,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 14,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 15,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 16,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 17,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 18,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 19,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 20,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": true
+  },
+  {
+   "match_id": "1466415",
+   "inn": 2,
+   "date": "2025-02-20",
+   "team": "India",
+   "opponent": "Bangladesh",
+   "venue": "Dubai International Cricket Stadium",
+   "batting": "second",
+   "batter": "Virat Kohli",
+   "cricsheet_name": "V Kohli",
+   "position": 3,
+   "runs": 22,
+   "balls": 38,
+   "over": "22.4",
+   "over_no": 23,
+   "score_at": "112/2",
+   "stage": 3,
+   "group": "Middle (21-35)",
+   "next_in": "SS Iyer",
+   "before": {
+    "balls": 30,
+    "runs": 19,
+    "wkts": 1,
+    "rr": 3.8,
+    "dotp": 50.0,
+    "bnd": 3.3
+   },
+   "after": {
+    "balls": 30,
+    "runs": 21,
+    "wkts": 1,
+    "rr": 4.2,
+    "dotp": 53.3,
+    "bnd": 6.7
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 41,
+    "wkts": 2,
+    "rr": 4.1,
+    "dotp": 53.3,
+    "bnd": 6.7
+   },
+   "rr_change": 0.4,
+   "short_window": false,
+   "final_total": 231,
+   "final_wkts": 4,
+   "won": true,
+   "per_over": [
+    {
+     "over": 13,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 14,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 15,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 16,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 17,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 18,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 19,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 20,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 21,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 22,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 23,
+     "runs": 1,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 24,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 25,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 26,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 27,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 28,
+     "runs": 8,
+     "wkts": 1,
+     "rel": 5
+    },
+    {
+     "over": 29,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 30,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 31,
+     "runs": 1,
+     "wkts": 1,
+     "rel": 8
+    },
+    {
+     "over": 32,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 33,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1466418",
+   "inn": 2,
+   "date": "2025-02-23",
+   "team": "India",
+   "opponent": "Pakistan",
+   "venue": "Dubai International Cricket Stadium",
+   "batting": "second",
+   "batter": "Rohit Sharma",
+   "cricsheet_name": "RG Sharma",
+   "position": 1,
+   "runs": 20,
+   "balls": 15,
+   "over": "4.6",
+   "over_no": 5,
+   "score_at": "31/1",
+   "stage": 1,
+   "group": "Early (1-20)",
+   "next_in": "Virat Kohli",
+   "before": {
+    "balls": 30,
+    "runs": 31,
+    "wkts": 1,
+    "rr": 6.2,
+    "dotp": 66.7,
+    "bnd": 20.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 33,
+    "wkts": 0,
+    "rr": 6.6,
+    "dotp": 60.0,
+    "bnd": 16.7
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 58,
+    "wkts": 0,
+    "rr": 5.8,
+    "dotp": 55.0,
+    "bnd": 11.7
+   },
+   "rr_change": 0.4,
+   "short_window": false,
+   "final_total": 244,
+   "final_wkts": 4,
+   "won": true,
+   "per_over": [
+    {
+     "over": 1,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 2,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 3,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 4,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 5,
+     "runs": 5,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 6,
+     "runs": 1,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 7,
+     "runs": 14,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 8,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 9,
+     "runs": 14,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 10,
+     "runs": 1,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 11,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 12,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 13,
+     "runs": 14,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 14,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 15,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1466418",
+   "inn": 2,
+   "date": "2025-02-23",
+   "team": "India",
+   "opponent": "Pakistan",
+   "venue": "Dubai International Cricket Stadium",
+   "batting": "second",
+   "batter": "Shubman Gill",
+   "cricsheet_name": "Shubman Gill",
+   "position": 2,
+   "runs": 46,
+   "balls": 52,
+   "over": "17.3",
+   "over_no": 18,
+   "score_at": "100/2",
+   "stage": 2,
+   "group": "Early (1-20)",
+   "next_in": "SS Iyer",
+   "before": {
+    "balls": 30,
+    "runs": 23,
+    "wkts": 1,
+    "rr": 4.6,
+    "dotp": 43.3,
+    "bnd": 3.3
+   },
+   "after": {
+    "balls": 30,
+    "runs": 19,
+    "wkts": 0,
+    "rr": 3.8,
+    "dotp": 46.7,
+    "bnd": 3.3
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 39,
+    "wkts": 0,
+    "rr": 3.9,
+    "dotp": 50.0,
+    "bnd": 5.0
+   },
+   "rr_change": -0.8,
+   "short_window": false,
+   "final_total": 244,
+   "final_wkts": 4,
+   "won": true,
+   "per_over": [
+    {
+     "over": 8,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 9,
+     "runs": 14,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 10,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 11,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 12,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 13,
+     "runs": 14,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 14,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 15,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 16,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 17,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 18,
+     "runs": 3,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 19,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 20,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 21,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 22,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 23,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 24,
+     "runs": 1,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 25,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 26,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 27,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 28,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1466425",
+   "inn": 1,
+   "date": "2025-03-02",
+   "team": "India",
+   "opponent": "New Zealand",
+   "venue": "Dubai International Cricket Stadium",
+   "batting": "first",
+   "batter": "Shubman Gill",
+   "cricsheet_name": "Shubman Gill",
+   "position": 2,
+   "runs": 2,
+   "balls": 7,
+   "over": "2.5",
+   "over_no": 3,
+   "score_at": "15/1",
+   "stage": 1,
+   "group": "Early (1-20)",
+   "next_in": "Virat Kohli",
+   "before": {
+    "balls": 17,
+    "runs": 15,
+    "wkts": 1,
+    "rr": 5.29,
+    "dotp": 64.7,
+    "bnd": 11.8
+   },
+   "after": {
+    "balls": 30,
+    "runs": 17,
+    "wkts": 2,
+    "rr": 3.4,
+    "dotp": 73.3,
+    "bnd": 6.7
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 29,
+    "wkts": 2,
+    "rr": 2.9,
+    "dotp": 68.3,
+    "bnd": 3.3
+   },
+   "rr_change": -1.89,
+   "short_window": true,
+   "final_total": 249,
+   "final_wkts": 9,
+   "won": true,
+   "per_over": [
+    {
+     "over": 1,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 2,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 3,
+     "runs": 8,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 4,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 5,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 6,
+     "runs": 3,
+     "wkts": 1,
+     "rel": 3
+    },
+    {
+     "over": 7,
+     "runs": 6,
+     "wkts": 1,
+     "rel": 4
+    },
+    {
+     "over": 8,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 9,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 10,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 11,
+     "runs": 1,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 12,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 13,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": true
+  },
+  {
+   "match_id": "1466425",
+   "inn": 1,
+   "date": "2025-03-02",
+   "team": "India",
+   "opponent": "New Zealand",
+   "venue": "Dubai International Cricket Stadium",
+   "batting": "first",
+   "batter": "Rohit Sharma",
+   "cricsheet_name": "RG Sharma",
+   "position": 1,
+   "runs": 15,
+   "balls": 17,
+   "over": "5.1",
+   "over_no": 6,
+   "score_at": "22/2",
+   "stage": 1,
+   "group": "Early (1-20)",
+   "next_in": "SS Iyer",
+   "before": {
+    "balls": 30,
+    "runs": 20,
+    "wkts": 2,
+    "rr": 4.0,
+    "dotp": 76.7,
+    "bnd": 10.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 15,
+    "wkts": 1,
+    "rr": 3.0,
+    "dotp": 63.3,
+    "bnd": 3.3
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 29,
+    "wkts": 1,
+    "rr": 2.9,
+    "dotp": 68.3,
+    "bnd": 3.3
+   },
+   "rr_change": -1.0,
+   "short_window": false,
+   "final_total": 249,
+   "final_wkts": 9,
+   "won": true,
+   "per_over": [
+    {
+     "over": 1,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 2,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 3,
+     "runs": 8,
+     "wkts": 1,
+     "rel": -3
+    },
+    {
+     "over": 4,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 5,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 6,
+     "runs": 3,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 7,
+     "runs": 6,
+     "wkts": 1,
+     "rel": 1
+    },
+    {
+     "over": 8,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 9,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 10,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 11,
+     "runs": 1,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 12,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 13,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 14,
+     "runs": 0,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 15,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 16,
+     "runs": 11,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1466425",
+   "inn": 1,
+   "date": "2025-03-02",
+   "team": "India",
+   "opponent": "New Zealand",
+   "venue": "Dubai International Cricket Stadium",
+   "batting": "first",
+   "batter": "Virat Kohli",
+   "cricsheet_name": "V Kohli",
+   "position": 3,
+   "runs": 11,
+   "balls": 14,
+   "over": "6.4",
+   "over_no": 7,
+   "score_at": "30/3",
+   "stage": 1,
+   "group": "Early (1-20)",
+   "next_in": "AR Patel",
+   "before": {
+    "balls": 30,
+    "runs": 23,
+    "wkts": 3,
+    "rr": 4.6,
+    "dotp": 70.0,
+    "bnd": 10.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 10,
+    "wkts": 0,
+    "rr": 2.0,
+    "dotp": 70.0,
+    "bnd": 0.0
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 39,
+    "wkts": 0,
+    "rr": 3.9,
+    "dotp": 65.0,
+    "bnd": 6.7
+   },
+   "rr_change": -2.6,
+   "short_window": false,
+   "final_total": 249,
+   "final_wkts": 9,
+   "won": true,
+   "per_over": [
+    {
+     "over": 1,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 2,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 3,
+     "runs": 8,
+     "wkts": 1,
+     "rel": -4
+    },
+    {
+     "over": 4,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 5,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 6,
+     "runs": 3,
+     "wkts": 1,
+     "rel": -1
+    },
+    {
+     "over": 7,
+     "runs": 6,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 8,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 9,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 10,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 11,
+     "runs": 1,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 12,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 13,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 14,
+     "runs": 0,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 15,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 16,
+     "runs": 11,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 17,
+     "runs": 13,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": true
+  },
+  {
+   "match_id": "1466426",
+   "inn": 2,
+   "date": "2025-03-04",
+   "team": "India",
+   "opponent": "Australia",
+   "venue": "Dubai International Cricket Stadium",
+   "batting": "second",
+   "batter": "Shubman Gill",
+   "cricsheet_name": "Shubman Gill",
+   "position": 2,
+   "runs": 8,
+   "balls": 11,
+   "over": "4.6",
+   "over_no": 5,
+   "score_at": "30/1",
+   "stage": 1,
+   "group": "Early (1-20)",
+   "next_in": "Virat Kohli",
+   "before": {
+    "balls": 30,
+    "runs": 30,
+    "wkts": 1,
+    "rr": 6.0,
+    "dotp": 56.7,
+    "bnd": 13.3
+   },
+   "after": {
+    "balls": 30,
+    "runs": 25,
+    "wkts": 1,
+    "rr": 5.0,
+    "dotp": 60.0,
+    "bnd": 13.3
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 45,
+    "wkts": 1,
+    "rr": 4.5,
+    "dotp": 53.3,
+    "bnd": 8.3
+   },
+   "rr_change": -1.0,
+   "short_window": false,
+   "final_total": 267,
+   "final_wkts": 6,
+   "won": true,
+   "per_over": [
+    {
+     "over": 1,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 2,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 3,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 4,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 5,
+     "runs": 11,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 6,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 7,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 8,
+     "runs": 1,
+     "wkts": 1,
+     "rel": 3
+    },
+    {
+     "over": 9,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 10,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 11,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 12,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 13,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 14,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 15,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1466426",
+   "inn": 2,
+   "date": "2025-03-04",
+   "team": "India",
+   "opponent": "Australia",
+   "venue": "Dubai International Cricket Stadium",
+   "batting": "second",
+   "batter": "Rohit Sharma",
+   "cricsheet_name": "RG Sharma",
+   "position": 1,
+   "runs": 28,
+   "balls": 29,
+   "over": "7.5",
+   "over_no": 8,
+   "score_at": "43/2",
+   "stage": 1,
+   "group": "Early (1-20)",
+   "next_in": "SS Iyer",
+   "before": {
+    "balls": 30,
+    "runs": 27,
+    "wkts": 2,
+    "rr": 5.4,
+    "dotp": 46.7,
+    "bnd": 10.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 21,
+    "wkts": 0,
+    "rr": 4.2,
+    "dotp": 63.3,
+    "bnd": 10.0
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 44,
+    "wkts": 0,
+    "rr": 4.4,
+    "dotp": 53.3,
+    "bnd": 8.3
+   },
+   "rr_change": -1.2,
+   "short_window": false,
+   "final_total": 267,
+   "final_wkts": 6,
+   "won": true,
+   "per_over": [
+    {
+     "over": 1,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 2,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 3,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 4,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 5,
+     "runs": 11,
+     "wkts": 1,
+     "rel": -3
+    },
+    {
+     "over": 6,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 7,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 8,
+     "runs": 1,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 9,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 10,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 11,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 12,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 13,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 14,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 15,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 16,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 17,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 18,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1466426",
+   "inn": 2,
+   "date": "2025-03-04",
+   "team": "India",
+   "opponent": "Australia",
+   "venue": "Dubai International Cricket Stadium",
+   "batting": "second",
+   "batter": "Virat Kohli",
+   "cricsheet_name": "V Kohli",
+   "position": 3,
+   "runs": 84,
+   "balls": 98,
+   "over": "42.4",
+   "over_no": 43,
+   "score_at": "225/5",
+   "stage": 5,
+   "group": "Late (36-50)",
+   "next_in": "HH Pandya",
+   "before": {
+    "balls": 30,
+    "runs": 34,
+    "wkts": 1,
+    "rr": 6.8,
+    "dotp": 33.3,
+    "bnd": 10.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 34,
+    "wkts": 0,
+    "rr": 6.8,
+    "dotp": 53.3,
+    "bnd": 13.3
+   },
+   "after60": {
+    "balls": 33,
+    "runs": 42,
+    "wkts": 1,
+    "rr": 7.64,
+    "dotp": 51.5,
+    "bnd": 15.2
+   },
+   "rr_change": 0.0,
+   "short_window": false,
+   "final_total": 267,
+   "final_wkts": 6,
+   "won": true,
+   "per_over": [
+    {
+     "over": 33,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 34,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 35,
+     "runs": 3,
+     "wkts": 1,
+     "rel": -8
+    },
+    {
+     "over": 36,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 37,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 38,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 39,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 40,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 41,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 42,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 43,
+     "runs": 9,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 44,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 45,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 46,
+     "runs": 1,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 47,
+     "runs": 15,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 48,
+     "runs": 8,
+     "wkts": 1,
+     "rel": 5
+    },
+    {
+     "over": 49,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 6
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1466428",
+   "inn": 2,
+   "date": "2025-03-09",
+   "team": "India",
+   "opponent": "New Zealand",
+   "venue": "Dubai International Cricket Stadium",
+   "batting": "second",
+   "batter": "Shubman Gill",
+   "cricsheet_name": "Shubman Gill",
+   "position": 2,
+   "runs": 31,
+   "balls": 50,
+   "over": "18.4",
+   "over_no": 19,
+   "score_at": "105/1",
+   "stage": 2,
+   "group": "Early (1-20)",
+   "next_in": "Virat Kohli",
+   "before": {
+    "balls": 30,
+    "runs": 26,
+    "wkts": 1,
+    "rr": 5.2,
+    "dotp": 43.3,
+    "bnd": 6.7
+   },
+   "after": {
+    "balls": 30,
+    "runs": 16,
+    "wkts": 1,
+    "rr": 3.2,
+    "dotp": 60.0,
+    "bnd": 3.3
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 27,
+    "wkts": 2,
+    "rr": 2.7,
+    "dotp": 71.7,
+    "bnd": 3.3
+   },
+   "rr_change": -2.0,
+   "short_window": false,
+   "final_total": 254,
+   "final_wkts": 6,
+   "won": true,
+   "per_over": [
+    {
+     "over": 9,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 10,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 11,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 12,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 13,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 14,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 15,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 16,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 17,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 18,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 19,
+     "runs": 3,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 20,
+     "runs": 2,
+     "wkts": 1,
+     "rel": 1
+    },
+    {
+     "over": 21,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 22,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 23,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 24,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 25,
+     "runs": 1,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 26,
+     "runs": 0,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 27,
+     "runs": 0,
+     "wkts": 1,
+     "rel": 8
+    },
+    {
+     "over": 28,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 29,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": true
+  },
+  {
+   "match_id": "1466428",
+   "inn": 2,
+   "date": "2025-03-09",
+   "team": "India",
+   "opponent": "New Zealand",
+   "venue": "Dubai International Cricket Stadium",
+   "batting": "second",
+   "batter": "Virat Kohli",
+   "cricsheet_name": "V Kohli",
+   "position": 3,
+   "runs": 1,
+   "balls": 2,
+   "over": "19.1",
+   "over_no": 20,
+   "score_at": "106/2",
+   "stage": 2,
+   "group": "Early (1-20)",
+   "next_in": "SS Iyer",
+   "before": {
+    "balls": 30,
+    "runs": 20,
+    "wkts": 2,
+    "rr": 4.0,
+    "dotp": 46.7,
+    "bnd": 3.3
+   },
+   "after": {
+    "balls": 30,
+    "runs": 16,
+    "wkts": 0,
+    "rr": 3.2,
+    "dotp": 60.0,
+    "bnd": 3.3
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 27,
+    "wkts": 1,
+    "rr": 2.7,
+    "dotp": 71.7,
+    "bnd": 3.3
+   },
+   "rr_change": -0.8,
+   "short_window": false,
+   "final_total": 254,
+   "final_wkts": 6,
+   "won": true,
+   "per_over": [
+    {
+     "over": 10,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 11,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 12,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 13,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 14,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 15,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 16,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 17,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 18,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 19,
+     "runs": 3,
+     "wkts": 1,
+     "rel": -1
+    },
+    {
+     "over": 20,
+     "runs": 2,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 21,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 22,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 23,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 24,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 25,
+     "runs": 1,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 26,
+     "runs": 0,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 27,
+     "runs": 0,
+     "wkts": 1,
+     "rel": 7
+    },
+    {
+     "over": 28,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 29,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 30,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1466428",
+   "inn": 2,
+   "date": "2025-03-09",
+   "team": "India",
+   "opponent": "New Zealand",
+   "venue": "Dubai International Cricket Stadium",
+   "batting": "second",
+   "batter": "Rohit Sharma",
+   "cricsheet_name": "RG Sharma",
+   "position": 1,
+   "runs": 76,
+   "balls": 83,
+   "over": "26.1",
+   "over_no": 27,
+   "score_at": "122/3",
+   "stage": 3,
+   "group": "Middle (21-35)",
+   "next_in": "AR Patel",
+   "before": {
+    "balls": 30,
+    "runs": 9,
+    "wkts": 1,
+    "rr": 1.8,
+    "dotp": 73.3,
+    "bnd": 0.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 20,
+    "wkts": 0,
+    "rr": 4.0,
+    "dotp": 53.3,
+    "bnd": 3.3
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 45,
+    "wkts": 0,
+    "rr": 4.5,
+    "dotp": 43.3,
+    "bnd": 3.3
+   },
+   "rr_change": 2.2,
+   "short_window": false,
+   "final_total": 254,
+   "final_wkts": 6,
+   "won": true,
+   "per_over": [
+    {
+     "over": 17,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 18,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 19,
+     "runs": 3,
+     "wkts": 1,
+     "rel": -8
+    },
+    {
+     "over": 20,
+     "runs": 2,
+     "wkts": 1,
+     "rel": -7
+    },
+    {
+     "over": 21,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 22,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 23,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 24,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 25,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 26,
+     "runs": 0,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 27,
+     "runs": 0,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 28,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 29,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 30,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 31,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 32,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 33,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 34,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 35,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 36,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 37,
+     "runs": 10,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1478905",
+   "inn": 1,
+   "date": "2025-10-23",
+   "team": "India",
+   "opponent": "Australia",
+   "venue": "Adelaide Oval",
+   "batting": "first",
+   "batter": "Shubman Gill",
+   "cricsheet_name": "Shubman Gill",
+   "position": 2,
+   "runs": 9,
+   "balls": 9,
+   "over": "6.1",
+   "over_no": 7,
+   "score_at": "17/1",
+   "stage": 1,
+   "group": "Early (1-20)",
+   "next_in": "Virat Kohli",
+   "before": {
+    "balls": 30,
+    "runs": 16,
+    "wkts": 1,
+    "rr": 3.2,
+    "dotp": 76.7,
+    "bnd": 6.7
+   },
+   "after": {
+    "balls": 30,
+    "runs": 17,
+    "wkts": 1,
+    "rr": 3.4,
+    "dotp": 70.0,
+    "bnd": 6.7
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 39,
+    "wkts": 1,
+    "rr": 3.9,
+    "dotp": 63.3,
+    "bnd": 6.7
+   },
+   "rr_change": 0.2,
+   "short_window": false,
+   "final_total": 264,
+   "final_wkts": 9,
+   "won": false,
+   "per_over": [
+    {
+     "over": 1,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 2,
+     "runs": 0,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 3,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 4,
+     "runs": 0,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 5,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 6,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 7,
+     "runs": 0,
+     "wkts": 2,
+     "rel": 0
+    },
+    {
+     "over": 8,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 9,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 10,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 11,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 12,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 13,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 14,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 15,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 16,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 17,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1478905",
+   "inn": 1,
+   "date": "2025-10-23",
+   "team": "India",
+   "opponent": "Australia",
+   "venue": "Adelaide Oval",
+   "batting": "first",
+   "batter": "Virat Kohli",
+   "cricsheet_name": "V Kohli",
+   "position": 3,
+   "runs": 0,
+   "balls": 4,
+   "over": "6.5",
+   "over_no": 7,
+   "score_at": "17/2",
+   "stage": 1,
+   "group": "Early (1-20)",
+   "next_in": "SS Iyer",
+   "before": {
+    "balls": 30,
+    "runs": 16,
+    "wkts": 2,
+    "rr": 3.2,
+    "dotp": 76.7,
+    "bnd": 6.7
+   },
+   "after": {
+    "balls": 30,
+    "runs": 20,
+    "wkts": 0,
+    "rr": 4.0,
+    "dotp": 63.3,
+    "bnd": 6.7
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 42,
+    "wkts": 0,
+    "rr": 4.2,
+    "dotp": 58.3,
+    "bnd": 6.7
+   },
+   "rr_change": 0.8,
+   "short_window": false,
+   "final_total": 264,
+   "final_wkts": 9,
+   "won": false,
+   "per_over": [
+    {
+     "over": 1,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 2,
+     "runs": 0,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 3,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 4,
+     "runs": 0,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 5,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 6,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 7,
+     "runs": 0,
+     "wkts": 2,
+     "rel": 0
+    },
+    {
+     "over": 8,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 9,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 10,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 11,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 12,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 13,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 14,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 15,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 16,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 17,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1478905",
+   "inn": 1,
+   "date": "2025-10-23",
+   "team": "India",
+   "opponent": "Australia",
+   "venue": "Adelaide Oval",
+   "batting": "first",
+   "batter": "Rohit Sharma",
+   "cricsheet_name": "RG Sharma",
+   "position": 1,
+   "runs": 73,
+   "balls": 97,
+   "over": "29.3",
+   "over_no": 30,
+   "score_at": "135/3",
+   "stage": 3,
+   "group": "Middle (21-35)",
+   "next_in": "AR Patel",
+   "before": {
+    "balls": 30,
+    "runs": 29,
+    "wkts": 1,
+    "rr": 5.8,
+    "dotp": 43.3,
+    "bnd": 13.3
+   },
+   "after": {
+    "balls": 30,
+    "runs": 31,
+    "wkts": 1,
+    "rr": 6.2,
+    "dotp": 46.7,
+    "bnd": 13.3
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 60,
+    "wkts": 2,
+    "rr": 6.0,
+    "dotp": 45.0,
+    "bnd": 11.7
+   },
+   "rr_change": 0.4,
+   "short_window": false,
+   "final_total": 264,
+   "final_wkts": 9,
+   "won": false,
+   "per_over": [
+    {
+     "over": 20,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 21,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 22,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 23,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 24,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 25,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 26,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 27,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 28,
+     "runs": 12,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 29,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 30,
+     "runs": 2,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 31,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 32,
+     "runs": 13,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 33,
+     "runs": 5,
+     "wkts": 1,
+     "rel": 3
+    },
+    {
+     "over": 34,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 35,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 36,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 37,
+     "runs": 7,
+     "wkts": 1,
+     "rel": 7
+    },
+    {
+     "over": 38,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 39,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 40,
+     "runs": 12,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1478906",
+   "inn": 2,
+   "date": "2025-10-25",
+   "team": "India",
+   "opponent": "Australia",
+   "venue": "Sydney Cricket Ground",
+   "batting": "second",
+   "batter": "Shubman Gill",
+   "cricsheet_name": "Shubman Gill",
+   "position": 2,
+   "runs": 24,
+   "balls": 26,
+   "over": "10.2",
+   "over_no": 11,
+   "score_at": "69/1",
+   "stage": 2,
+   "group": "Early (1-20)",
+   "next_in": "Virat Kohli",
+   "before": {
+    "balls": 30,
+    "runs": 38,
+    "wkts": 1,
+    "rr": 7.6,
+    "dotp": 40.0,
+    "bnd": 13.3
+   },
+   "after": {
+    "balls": 30,
+    "runs": 31,
+    "wkts": 0,
+    "rr": 6.2,
+    "dotp": 50.0,
+    "bnd": 13.3
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 48,
+    "wkts": 0,
+    "rr": 4.8,
+    "dotp": 51.7,
+    "bnd": 6.7
+   },
+   "rr_change": -1.4,
+   "short_window": false,
+   "final_total": 237,
+   "final_wkts": 1,
+   "won": true,
+   "per_over": [
+    {
+     "over": 1,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 2,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 3,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 4,
+     "runs": 0,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 5,
+     "runs": 11,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 6,
+     "runs": 13,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 7,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 8,
+     "runs": 11,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 9,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 10,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 11,
+     "runs": 2,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 12,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 13,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 14,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 15,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 16,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 17,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 18,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 19,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 20,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 21,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1479573",
+   "inn": 1,
+   "date": "2025-11-30",
+   "team": "India",
+   "opponent": "South Africa",
+   "venue": "JSCA International Stadium Complex, Ranchi",
+   "batting": "first",
+   "batter": "Rohit Sharma",
+   "cricsheet_name": "RG Sharma",
+   "position": 2,
+   "runs": 57,
+   "balls": 51,
+   "over": "21.2",
+   "over_no": 22,
+   "score_at": "161/2",
+   "stage": 3,
+   "group": "Middle (21-35)",
+   "next_in": "RD Gaikwad",
+   "before": {
+    "balls": 30,
+    "runs": 38,
+    "wkts": 1,
+    "rr": 7.6,
+    "dotp": 46.7,
+    "bnd": 13.3
+   },
+   "after": {
+    "balls": 30,
+    "runs": 22,
+    "wkts": 0,
+    "rr": 4.4,
+    "dotp": 40.0,
+    "bnd": 3.3
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 42,
+    "wkts": 2,
+    "rr": 4.2,
+    "dotp": 51.7,
+    "bnd": 3.3
+   },
+   "rr_change": -3.2,
+   "short_window": false,
+   "final_total": 349,
+   "final_wkts": 8,
+   "won": true,
+   "per_over": [
+    {
+     "over": 12,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 13,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 14,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 15,
+     "runs": 15,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 16,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 17,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 18,
+     "runs": 14,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 19,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 20,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 21,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 22,
+     "runs": 2,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 23,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 24,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 25,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 26,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 27,
+     "runs": 2,
+     "wkts": 1,
+     "rel": 5
+    },
+    {
+     "over": 28,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 29,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 30,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 31,
+     "runs": 3,
+     "wkts": 1,
+     "rel": 9
+    },
+    {
+     "over": 32,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": true
+  },
+  {
+   "match_id": "1479573",
+   "inn": 1,
+   "date": "2025-11-30",
+   "team": "India",
+   "opponent": "South Africa",
+   "venue": "JSCA International Stadium Complex, Ranchi",
+   "batting": "first",
+   "batter": "Virat Kohli",
+   "cricsheet_name": "V Kohli",
+   "position": 3,
+   "runs": 135,
+   "balls": 120,
+   "over": "42.5",
+   "over_no": 43,
+   "score_at": "276/5",
+   "stage": 5,
+   "group": "Late (36-50)",
+   "next_in": "RA Jadeja",
+   "before": {
+    "balls": 30,
+    "runs": 43,
+    "wkts": 1,
+    "rr": 8.6,
+    "dotp": 46.7,
+    "bnd": 23.3
+   },
+   "after": {
+    "balls": 30,
+    "runs": 53,
+    "wkts": 0,
+    "rr": 10.6,
+    "dotp": 6.7,
+    "bnd": 13.3
+   },
+   "after60": {
+    "balls": 43,
+    "runs": 73,
+    "wkts": 3,
+    "rr": 10.19,
+    "dotp": 14.0,
+    "bnd": 14.0
+   },
+   "rr_change": 2.0,
+   "short_window": false,
+   "final_total": 349,
+   "final_wkts": 8,
+   "won": true,
+   "per_over": [
+    {
+     "over": 33,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 34,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 35,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 36,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 37,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 38,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 39,
+     "runs": 21,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 40,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 41,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 42,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 43,
+     "runs": 5,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 44,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 45,
+     "runs": 17,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 46,
+     "runs": 12,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 47,
+     "runs": 11,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 48,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 49,
+     "runs": 14,
+     "wkts": 1,
+     "rel": 6
+    },
+    {
+     "over": 50,
+     "runs": 6,
+     "wkts": 2,
+     "rel": 7
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1479574",
+   "inn": 1,
+   "date": "2025-12-03",
+   "team": "India",
+   "opponent": "South Africa",
+   "venue": "Shaheed Veer Narayan Singh International Stadium, Raipur",
+   "batting": "first",
+   "batter": "Rohit Sharma",
+   "cricsheet_name": "RG Sharma",
+   "position": 2,
+   "runs": 14,
+   "balls": 8,
+   "over": "4.5",
+   "over_no": 5,
+   "score_at": "40/1",
+   "stage": 1,
+   "group": "Early (1-20)",
+   "next_in": "Virat Kohli",
+   "before": {
+    "balls": 29,
+    "runs": 40,
+    "wkts": 1,
+    "rr": 8.28,
+    "dotp": 65.5,
+    "bnd": 17.2
+   },
+   "after": {
+    "balls": 30,
+    "runs": 26,
+    "wkts": 1,
+    "rr": 5.2,
+    "dotp": 66.7,
+    "bnd": 13.3
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 55,
+    "wkts": 1,
+    "rr": 5.5,
+    "dotp": 53.3,
+    "bnd": 11.7
+   },
+   "rr_change": -3.08,
+   "short_window": true,
+   "final_total": 358,
+   "final_wkts": 5,
+   "won": false,
+   "per_over": [
+    {
+     "over": 1,
+     "runs": 14,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 2,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 3,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 4,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 5,
+     "runs": 12,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 6,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 7,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 8,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 9,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 10,
+     "runs": 5,
+     "wkts": 1,
+     "rel": 5
+    },
+    {
+     "over": 11,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 12,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 13,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 14,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 15,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": true
+  },
+  {
+   "match_id": "1479574",
+   "inn": 1,
+   "date": "2025-12-03",
+   "team": "India",
+   "opponent": "South Africa",
+   "venue": "Shaheed Veer Narayan Singh International Stadium, Raipur",
+   "batting": "first",
+   "batter": "Virat Kohli",
+   "cricsheet_name": "V Kohli",
+   "position": 3,
+   "runs": 102,
+   "balls": 93,
+   "over": "39.1",
+   "over_no": 40,
+   "score_at": "284/4",
+   "stage": 4,
+   "group": "Late (36-50)",
+   "next_in": "Washington Sundar",
+   "before": {
+    "balls": 30,
+    "runs": 34,
+    "wkts": 2,
+    "rr": 6.8,
+    "dotp": 30.0,
+    "bnd": 10.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 26,
+    "wkts": 1,
+    "rr": 5.2,
+    "dotp": 43.3,
+    "bnd": 6.7
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 57,
+    "wkts": 1,
+    "rr": 5.7,
+    "dotp": 33.3,
+    "bnd": 6.7
+   },
+   "rr_change": -1.6,
+   "short_window": false,
+   "final_total": 358,
+   "final_wkts": 5,
+   "won": false,
+   "per_over": [
+    {
+     "over": 30,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 31,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 32,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 33,
+     "runs": 13,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 34,
+     "runs": 15,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 35,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 36,
+     "runs": 2,
+     "wkts": 1,
+     "rel": -4
+    },
+    {
+     "over": 37,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 38,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 39,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 40,
+     "runs": 0,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 41,
+     "runs": 5,
+     "wkts": 1,
+     "rel": 1
+    },
+    {
+     "over": 42,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 43,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 44,
+     "runs": 12,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 45,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 46,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 47,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 48,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 49,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 50,
+     "runs": 18,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": true
+  },
+  {
+   "match_id": "1479575",
+   "inn": 2,
+   "date": "2025-12-06",
+   "team": "India",
+   "opponent": "South Africa",
+   "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+   "batting": "second",
+   "batter": "Rohit Sharma",
+   "cricsheet_name": "RG Sharma",
+   "position": 2,
+   "runs": 75,
+   "balls": 73,
+   "over": "25.5",
+   "over_no": 26,
+   "score_at": "155/1",
+   "stage": 3,
+   "group": "Middle (21-35)",
+   "next_in": "Virat Kohli",
+   "before": {
+    "balls": 30,
+    "runs": 45,
+    "wkts": 1,
+    "rr": 9.0,
+    "dotp": 30.0,
+    "bnd": 23.3
+   },
+   "after": {
+    "balls": 30,
+    "runs": 32,
+    "wkts": 0,
+    "rr": 6.4,
+    "dotp": 26.7,
+    "bnd": 10.0
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 66,
+    "wkts": 0,
+    "rr": 6.6,
+    "dotp": 30.0,
+    "bnd": 10.0
+   },
+   "rr_change": -2.6,
+   "short_window": false,
+   "final_total": 271,
+   "final_wkts": 1,
+   "won": true,
+   "per_over": [
+    {
+     "over": 16,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 17,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 18,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 19,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 20,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 21,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 22,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 23,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 24,
+     "runs": 12,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 25,
+     "runs": 13,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 26,
+     "runs": 2,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 27,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 28,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 29,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 30,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 31,
+     "runs": 11,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 32,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 33,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 34,
+     "runs": 13,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 35,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 36,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": true
+  },
+  {
+   "match_id": "1490231",
+   "inn": 2,
+   "date": "2026-01-11",
+   "team": "India",
+   "opponent": "New Zealand",
+   "venue": "Kotambi Stadium, Vadodara",
+   "batting": "second",
+   "batter": "Rohit Sharma",
+   "cricsheet_name": "RG Sharma",
+   "position": 1,
+   "runs": 26,
+   "balls": 29,
+   "over": "8.4",
+   "over_no": 9,
+   "score_at": "39/1",
+   "stage": 1,
+   "group": "Early (1-20)",
+   "next_in": "Virat Kohli",
+   "before": {
+    "balls": 30,
+    "runs": 29,
+    "wkts": 1,
+    "rr": 5.8,
+    "dotp": 63.3,
+    "bnd": 13.3
+   },
+   "after": {
+    "balls": 30,
+    "runs": 38,
+    "wkts": 0,
+    "rr": 7.6,
+    "dotp": 50.0,
+    "bnd": 23.3
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 77,
+    "wkts": 0,
+    "rr": 7.7,
+    "dotp": 41.7,
+    "bnd": 15.0
+   },
+   "rr_change": 1.8,
+   "short_window": false,
+   "final_total": 306,
+   "final_wkts": 6,
+   "won": true,
+   "per_over": [
+    {
+     "over": 1,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 2,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 3,
+     "runs": 0,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 4,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 5,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 6,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 7,
+     "runs": 12,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 8,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 9,
+     "runs": 3,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 10,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 11,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 12,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 13,
+     "runs": 16,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 14,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 15,
+     "runs": 11,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 16,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 17,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 18,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 19,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1490231",
+   "inn": 2,
+   "date": "2026-01-11",
+   "team": "India",
+   "opponent": "New Zealand",
+   "venue": "Kotambi Stadium, Vadodara",
+   "batting": "second",
+   "batter": "Shubman Gill",
+   "cricsheet_name": "Shubman Gill",
+   "position": 2,
+   "runs": 56,
+   "balls": 71,
+   "over": "26.3",
+   "over_no": 27,
+   "score_at": "157/2",
+   "stage": 3,
+   "group": "Middle (21-35)",
+   "next_in": "SS Iyer",
+   "before": {
+    "balls": 30,
+    "runs": 27,
+    "wkts": 1,
+    "rr": 5.4,
+    "dotp": 33.3,
+    "bnd": 6.7
+   },
+   "after": {
+    "balls": 30,
+    "runs": 31,
+    "wkts": 0,
+    "rr": 6.2,
+    "dotp": 46.7,
+    "bnd": 13.3
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 69,
+    "wkts": 0,
+    "rr": 6.9,
+    "dotp": 31.7,
+    "bnd": 11.7
+   },
+   "rr_change": 0.8,
+   "short_window": false,
+   "final_total": 306,
+   "final_wkts": 6,
+   "won": true,
+   "per_over": [
+    {
+     "over": 17,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 18,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 19,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 20,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 21,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 22,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 23,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 24,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 25,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 26,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 27,
+     "runs": 8,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 28,
+     "runs": 1,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 29,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 30,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 31,
+     "runs": 15,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 32,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 33,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 34,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 35,
+     "runs": 10,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 36,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 37,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1490231",
+   "inn": 2,
+   "date": "2026-01-11",
+   "team": "India",
+   "opponent": "New Zealand",
+   "venue": "Kotambi Stadium, Vadodara",
+   "batting": "second",
+   "batter": "Virat Kohli",
+   "cricsheet_name": "V Kohli",
+   "position": 3,
+   "runs": 93,
+   "balls": 91,
+   "over": "39.1",
+   "over_no": 40,
+   "score_at": "234/3",
+   "stage": 4,
+   "group": "Late (36-50)",
+   "next_in": "RA Jadeja",
+   "before": {
+    "balls": 30,
+    "runs": 30,
+    "wkts": 1,
+    "rr": 6.0,
+    "dotp": 30.0,
+    "bnd": 6.7
+   },
+   "after": {
+    "balls": 30,
+    "runs": 24,
+    "wkts": 2,
+    "rr": 4.8,
+    "dotp": 50.0,
+    "bnd": 3.3
+   },
+   "after60": {
+    "balls": 59,
+    "runs": 72,
+    "wkts": 3,
+    "rr": 7.32,
+    "dotp": 28.8,
+    "bnd": 10.2
+   },
+   "rr_change": -1.2,
+   "short_window": false,
+   "final_total": 306,
+   "final_wkts": 6,
+   "won": true,
+   "per_over": [
+    {
+     "over": 30,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 31,
+     "runs": 15,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 32,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 33,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 34,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 35,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 36,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 37,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 38,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 39,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 40,
+     "runs": 5,
+     "wkts": 2,
+     "rel": 0
+    },
+    {
+     "over": 41,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 42,
+     "runs": 3,
+     "wkts": 1,
+     "rel": 2
+    },
+    {
+     "over": 43,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 44,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 45,
+     "runs": 10,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 46,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 47,
+     "runs": 8,
+     "wkts": 1,
+     "rel": 7
+    },
+    {
+     "over": 48,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 49,
+     "runs": 17,
+     "wkts": 0,
+     "rel": 9
+    }
+   ],
+   "drop": true
+  },
+  {
+   "match_id": "1490232",
+   "inn": 1,
+   "date": "2026-01-14",
+   "team": "India",
+   "opponent": "New Zealand",
+   "venue": "Niranjan Shah Stadium, Rajkot",
+   "batting": "first",
+   "batter": "Rohit Sharma",
+   "cricsheet_name": "RG Sharma",
+   "position": 1,
+   "runs": 24,
+   "balls": 38,
+   "over": "12.2",
+   "over_no": 13,
+   "score_at": "70/1",
+   "stage": 2,
+   "group": "Early (1-20)",
+   "next_in": "Virat Kohli",
+   "before": {
+    "balls": 30,
+    "runs": 38,
+    "wkts": 1,
+    "rr": 7.6,
+    "dotp": 50.0,
+    "bnd": 20.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 31,
+    "wkts": 1,
+    "rr": 6.2,
+    "dotp": 46.7,
+    "bnd": 16.7
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 48,
+    "wkts": 2,
+    "rr": 4.8,
+    "dotp": 46.7,
+    "bnd": 8.3
+   },
+   "rr_change": -1.4,
+   "short_window": false,
+   "final_total": 284,
+   "final_wkts": 7,
+   "won": false,
+   "per_over": [
+    {
+     "over": 3,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 4,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 5,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 6,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 7,
+     "runs": 13,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 8,
+     "runs": 12,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 9,
+     "runs": 12,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 10,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 11,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 12,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 13,
+     "runs": 9,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 14,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 15,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 16,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 17,
+     "runs": 10,
+     "wkts": 1,
+     "rel": 4
+    },
+    {
+     "over": 18,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 19,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 20,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 21,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 22,
+     "runs": 3,
+     "wkts": 1,
+     "rel": 9
+    },
+    {
+     "over": 23,
+     "runs": 1,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1490232",
+   "inn": 1,
+   "date": "2026-01-14",
+   "team": "India",
+   "opponent": "New Zealand",
+   "venue": "Niranjan Shah Stadium, Rajkot",
+   "batting": "first",
+   "batter": "Shubman Gill",
+   "cricsheet_name": "Shubman Gill",
+   "position": 2,
+   "runs": 56,
+   "balls": 53,
+   "over": "16.5",
+   "over_no": 17,
+   "score_at": "99/2",
+   "stage": 2,
+   "group": "Early (1-20)",
+   "next_in": "SS Iyer",
+   "before": {
+    "balls": 30,
+    "runs": 30,
+    "wkts": 2,
+    "rr": 6.0,
+    "dotp": 50.0,
+    "bnd": 16.7
+   },
+   "after": {
+    "balls": 30,
+    "runs": 17,
+    "wkts": 1,
+    "rr": 3.4,
+    "dotp": 46.7,
+    "bnd": 0.0
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 30,
+    "wkts": 2,
+    "rr": 3.0,
+    "dotp": 51.7,
+    "bnd": 0.0
+   },
+   "rr_change": -2.6,
+   "short_window": false,
+   "final_total": 284,
+   "final_wkts": 7,
+   "won": false,
+   "per_over": [
+    {
+     "over": 7,
+     "runs": 13,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 8,
+     "runs": 12,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 9,
+     "runs": 12,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 10,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 11,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 12,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 13,
+     "runs": 9,
+     "wkts": 1,
+     "rel": -4
+    },
+    {
+     "over": 14,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 15,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 16,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 17,
+     "runs": 10,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 18,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 19,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 20,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 21,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 22,
+     "runs": 3,
+     "wkts": 1,
+     "rel": 5
+    },
+    {
+     "over": 23,
+     "runs": 1,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 24,
+     "runs": 2,
+     "wkts": 1,
+     "rel": 7
+    },
+    {
+     "over": 25,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 26,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 27,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": true
+  },
+  {
+   "match_id": "1490232",
+   "inn": 1,
+   "date": "2026-01-14",
+   "team": "India",
+   "opponent": "New Zealand",
+   "venue": "Niranjan Shah Stadium, Rajkot",
+   "batting": "first",
+   "batter": "Virat Kohli",
+   "cricsheet_name": "V Kohli",
+   "position": 3,
+   "runs": 23,
+   "balls": 29,
+   "over": "23.3",
+   "over_no": 24,
+   "score_at": "118/4",
+   "stage": 3,
+   "group": "Middle (21-35)",
+   "next_in": "RA Jadeja",
+   "before": {
+    "balls": 30,
+    "runs": 14,
+    "wkts": 2,
+    "rr": 2.8,
+    "dotp": 56.7,
+    "bnd": 0.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 18,
+    "wkts": 0,
+    "rr": 3.6,
+    "dotp": 50.0,
+    "bnd": 3.3
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 40,
+    "wkts": 0,
+    "rr": 4.0,
+    "dotp": 43.3,
+    "bnd": 3.3
+   },
+   "rr_change": 0.8,
+   "short_window": false,
+   "final_total": 284,
+   "final_wkts": 7,
+   "won": false,
+   "per_over": [
+    {
+     "over": 14,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 15,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 16,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 17,
+     "runs": 10,
+     "wkts": 1,
+     "rel": -7
+    },
+    {
+     "over": 18,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 19,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 20,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 21,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 22,
+     "runs": 3,
+     "wkts": 1,
+     "rel": -2
+    },
+    {
+     "over": 23,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 24,
+     "runs": 2,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 25,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 26,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 27,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 28,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 29,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 30,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 31,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 32,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 33,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 34,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1490233",
+   "inn": 2,
+   "date": "2026-01-18",
+   "team": "India",
+   "opponent": "New Zealand",
+   "venue": "Holkar Cricket Stadium, Indore",
+   "batting": "second",
+   "batter": "Rohit Sharma",
+   "cricsheet_name": "RG Sharma",
+   "position": 1,
+   "runs": 11,
+   "balls": 13,
+   "over": "3.6",
+   "over_no": 4,
+   "score_at": "28/1",
+   "stage": 1,
+   "group": "Early (1-20)",
+   "next_in": "Virat Kohli",
+   "before": {
+    "balls": 24,
+    "runs": 28,
+    "wkts": 1,
+    "rr": 7.0,
+    "dotp": 58.3,
+    "bnd": 20.8
+   },
+   "after": {
+    "balls": 30,
+    "runs": 29,
+    "wkts": 1,
+    "rr": 5.8,
+    "dotp": 53.3,
+    "bnd": 13.3
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 50,
+    "wkts": 3,
+    "rr": 5.0,
+    "dotp": 56.7,
+    "bnd": 11.7
+   },
+   "rr_change": -1.2,
+   "short_window": true,
+   "final_total": 296,
+   "final_wkts": 10,
+   "won": false,
+   "per_over": [
+    {
+     "over": 1,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 2,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 3,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 4,
+     "runs": 5,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 5,
+     "runs": 1,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 6,
+     "runs": 11,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 7,
+     "runs": 5,
+     "wkts": 1,
+     "rel": 3
+    },
+    {
+     "over": 8,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 9,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 10,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 11,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 12,
+     "runs": 2,
+     "wkts": 1,
+     "rel": 8
+    },
+    {
+     "over": 13,
+     "runs": 1,
+     "wkts": 1,
+     "rel": 9
+    },
+    {
+     "over": 14,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1490233",
+   "inn": 2,
+   "date": "2026-01-18",
+   "team": "India",
+   "opponent": "New Zealand",
+   "venue": "Holkar Cricket Stadium, Indore",
+   "batting": "second",
+   "batter": "Shubman Gill",
+   "cricsheet_name": "Shubman Gill",
+   "position": 2,
+   "runs": 23,
+   "balls": 18,
+   "over": "6.4",
+   "over_no": 7,
+   "score_at": "45/2",
+   "stage": 1,
+   "group": "Early (1-20)",
+   "next_in": "SS Iyer",
+   "before": {
+    "balls": 30,
+    "runs": 36,
+    "wkts": 2,
+    "rr": 7.2,
+    "dotp": 50.0,
+    "bnd": 20.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 25,
+    "wkts": 1,
+    "rr": 5.0,
+    "dotp": 56.7,
+    "bnd": 13.3
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 41,
+    "wkts": 2,
+    "rr": 4.1,
+    "dotp": 58.3,
+    "bnd": 8.3
+   },
+   "rr_change": -2.2,
+   "short_window": false,
+   "final_total": 296,
+   "final_wkts": 10,
+   "won": false,
+   "per_over": [
+    {
+     "over": 1,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 2,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 3,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 4,
+     "runs": 5,
+     "wkts": 1,
+     "rel": -3
+    },
+    {
+     "over": 5,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 6,
+     "runs": 11,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 7,
+     "runs": 5,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 8,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 9,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 10,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 11,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 12,
+     "runs": 2,
+     "wkts": 1,
+     "rel": 5
+    },
+    {
+     "over": 13,
+     "runs": 1,
+     "wkts": 1,
+     "rel": 6
+    },
+    {
+     "over": 14,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 15,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 16,
+     "runs": 1,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 17,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": true
+  },
+  {
+   "match_id": "1490233",
+   "inn": 2,
+   "date": "2026-01-18",
+   "team": "India",
+   "opponent": "New Zealand",
+   "venue": "Holkar Cricket Stadium, Indore",
+   "batting": "second",
+   "batter": "Virat Kohli",
+   "cricsheet_name": "V Kohli",
+   "position": 3,
+   "runs": 124,
+   "balls": 108,
+   "over": "45.4",
+   "over_no": 46,
+   "score_at": "292/9",
+   "stage": 5,
+   "group": "Late (36-50)",
+   "next_in": "Arshdeep Singh",
+   "before": {
+    "balls": 30,
+    "runs": 54,
+    "wkts": 3,
+    "rr": 10.8,
+    "dotp": 36.7,
+    "bnd": 26.7
+   },
+   "after": {
+    "balls": 2,
+    "runs": 4,
+    "wkts": 1,
+    "rr": 12.0,
+    "dotp": 50.0,
+    "bnd": 50.0
+   },
+   "after60": {
+    "balls": 2,
+    "runs": 4,
+    "wkts": 1,
+    "rr": 12.0,
+    "dotp": 50.0,
+    "bnd": 50.0
+   },
+   "rr_change": 1.2,
+   "short_window": true,
+   "final_total": 296,
+   "final_wkts": 10,
+   "won": false,
+   "per_over": [
+    {
+     "over": 36,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 37,
+     "runs": 11,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 38,
+     "runs": 13,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 39,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 40,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 41,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 42,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 43,
+     "runs": 21,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 44,
+     "runs": 7,
+     "wkts": 2,
+     "rel": -2
+    },
+    {
+     "over": 45,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 46,
+     "runs": 12,
+     "wkts": 2,
+     "rel": 0
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1496579",
+   "inn": 2,
+   "date": "2026-07-14",
+   "team": "India",
+   "opponent": "England",
+   "venue": "Edgbaston",
+   "batting": "second",
+   "batter": "Rohit Sharma",
+   "cricsheet_name": "RG Sharma",
+   "position": 1,
+   "runs": 11,
+   "balls": 21,
+   "over": "7.3",
+   "over_no": 8,
+   "score_at": "43/1",
+   "stage": 1,
+   "group": "Early (1-20)",
+   "next_in": "Virat Kohli",
+   "before": {
+    "balls": 30,
+    "runs": 25,
+    "wkts": 1,
+    "rr": 5.0,
+    "dotp": 66.7,
+    "bnd": 10.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 26,
+    "wkts": 1,
+    "rr": 5.2,
+    "dotp": 56.7,
+    "bnd": 13.3
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 47,
+    "wkts": 1,
+    "rr": 4.7,
+    "dotp": 58.3,
+    "bnd": 8.3
+   },
+   "rr_change": 0.2,
+   "short_window": false,
+   "final_total": 262,
+   "final_wkts": 4,
+   "won": true,
+   "per_over": [
+    {
+     "over": 1,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 2,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 3,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 4,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 5,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 6,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 7,
+     "runs": 11,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 8,
+     "runs": 1,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 9,
+     "runs": 8,
+     "wkts": 1,
+     "rel": 1
+    },
+    {
+     "over": 10,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 11,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 12,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 13,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 14,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 15,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 16,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 17,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 18,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1496579",
+   "inn": 2,
+   "date": "2026-07-14",
+   "team": "India",
+   "opponent": "England",
+   "venue": "Edgbaston",
+   "batting": "second",
+   "batter": "Virat Kohli",
+   "cricsheet_name": "V Kohli",
+   "position": 3,
+   "runs": 5,
+   "balls": 6,
+   "over": "8.3",
+   "over_no": 9,
+   "score_at": "48/2",
+   "stage": 1,
+   "group": "Early (1-20)",
+   "next_in": "SS Iyer",
+   "before": {
+    "balls": 30,
+    "runs": 29,
+    "wkts": 2,
+    "rr": 5.8,
+    "dotp": 63.3,
+    "bnd": 13.3
+   },
+   "after": {
+    "balls": 30,
+    "runs": 24,
+    "wkts": 0,
+    "rr": 4.8,
+    "dotp": 60.0,
+    "bnd": 10.0
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 47,
+    "wkts": 0,
+    "rr": 4.7,
+    "dotp": 56.7,
+    "bnd": 6.7
+   },
+   "rr_change": -1.0,
+   "short_window": false,
+   "final_total": 262,
+   "final_wkts": 4,
+   "won": true,
+   "per_over": [
+    {
+     "over": 1,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 2,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 3,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 4,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 5,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 6,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 7,
+     "runs": 11,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 8,
+     "runs": 1,
+     "wkts": 1,
+     "rel": -1
+    },
+    {
+     "over": 9,
+     "runs": 8,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 10,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 11,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 12,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 13,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 14,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 15,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 16,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 17,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 18,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 19,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1496580",
+   "inn": 1,
+   "date": "2026-07-16",
+   "team": "India",
+   "opponent": "England",
+   "venue": "Sophia Gardens, Cardiff",
+   "batting": "first",
+   "batter": "Shubman Gill",
+   "cricsheet_name": "Shubman Gill",
+   "position": 2,
+   "runs": 31,
+   "balls": 30,
+   "over": "7.4",
+   "over_no": 8,
+   "score_at": "44/1",
+   "stage": 1,
+   "group": "Early (1-20)",
+   "next_in": "Virat Kohli",
+   "before": {
+    "balls": 30,
+    "runs": 31,
+    "wkts": 1,
+    "rr": 6.2,
+    "dotp": 66.7,
+    "bnd": 20.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 32,
+    "wkts": 0,
+    "rr": 6.4,
+    "dotp": 50.0,
+    "bnd": 13.3
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 60,
+    "wkts": 0,
+    "rr": 6.0,
+    "dotp": 51.7,
+    "bnd": 11.7
+   },
+   "rr_change": 0.2,
+   "short_window": false,
+   "final_total": 233,
+   "final_wkts": 10,
+   "won": false,
+   "per_over": [
+    {
+     "over": 1,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 2,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 3,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 4,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 5,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 6,
+     "runs": 12,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 7,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 8,
+     "runs": 0,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 9,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 10,
+     "runs": 11,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 11,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 12,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 13,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 14,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 15,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 16,
+     "runs": 12,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 17,
+     "runs": 0,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 18,
+     "runs": 1,
+     "wkts": 1,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1496580",
+   "inn": 1,
+   "date": "2026-07-16",
+   "team": "India",
+   "opponent": "England",
+   "venue": "Sophia Gardens, Cardiff",
+   "batting": "first",
+   "batter": "Rohit Sharma",
+   "cricsheet_name": "RG Sharma",
+   "position": 1,
+   "runs": 26,
+   "balls": 47,
+   "over": "17.5",
+   "over_no": 18,
+   "score_at": "104/2",
+   "stage": 2,
+   "group": "Early (1-20)",
+   "next_in": "Ishan Kishan",
+   "before": {
+    "balls": 30,
+    "runs": 27,
+    "wkts": 1,
+    "rr": 5.4,
+    "dotp": 56.7,
+    "bnd": 10.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 15,
+    "wkts": 1,
+    "rr": 3.0,
+    "dotp": 63.3,
+    "bnd": 3.3
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 50,
+    "wkts": 1,
+    "rr": 5.0,
+    "dotp": 48.3,
+    "bnd": 8.3
+   },
+   "rr_change": -2.4,
+   "short_window": false,
+   "final_total": 233,
+   "final_wkts": 10,
+   "won": false,
+   "per_over": [
+    {
+     "over": 8,
+     "runs": 0,
+     "wkts": 1,
+     "rel": -10
+    },
+    {
+     "over": 9,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 10,
+     "runs": 11,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 11,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 12,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 13,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 14,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 15,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 16,
+     "runs": 12,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 17,
+     "runs": 0,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 18,
+     "runs": 1,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 19,
+     "runs": 1,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 20,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 21,
+     "runs": 1,
+     "wkts": 1,
+     "rel": 3
+    },
+    {
+     "over": 22,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 23,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 24,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 25,
+     "runs": 10,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 26,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 27,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 28,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": true
+  },
+  {
+   "match_id": "1496580",
+   "inn": 1,
+   "date": "2026-07-16",
+   "team": "India",
+   "opponent": "England",
+   "venue": "Sophia Gardens, Cardiff",
+   "batting": "first",
+   "batter": "Virat Kohli",
+   "cricsheet_name": "V Kohli",
+   "position": 3,
+   "runs": 65,
+   "balls": 66,
+   "over": "31.4",
+   "over_no": 32,
+   "score_at": "178/4",
+   "stage": 4,
+   "group": "Middle (21-35)",
+   "next_in": "Washington Sundar",
+   "before": {
+    "balls": 30,
+    "runs": 31,
+    "wkts": 1,
+    "rr": 6.2,
+    "dotp": 43.3,
+    "bnd": 10.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 16,
+    "wkts": 3,
+    "rr": 3.2,
+    "dotp": 66.7,
+    "bnd": 3.3
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 35,
+    "wkts": 4,
+    "rr": 3.5,
+    "dotp": 61.7,
+    "bnd": 3.3
+   },
+   "rr_change": -3.0,
+   "short_window": false,
+   "final_total": 233,
+   "final_wkts": 10,
+   "won": false,
+   "per_over": [
+    {
+     "over": 22,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 23,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 24,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 25,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 26,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 27,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 28,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 29,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 30,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 31,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 32,
+     "runs": 2,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 33,
+     "runs": 2,
+     "wkts": 1,
+     "rel": 1
+    },
+    {
+     "over": 34,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 35,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 36,
+     "runs": 2,
+     "wkts": 2,
+     "rel": 4
+    },
+    {
+     "over": 37,
+     "runs": 1,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 38,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 39,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 40,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 41,
+     "runs": 0,
+     "wkts": 1,
+     "rel": 9
+    },
+    {
+     "over": 42,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": true
+  },
+  {
+   "match_id": "1496581",
+   "inn": 2,
+   "date": "2026-07-19",
+   "team": "India",
+   "opponent": "England",
+   "venue": "Lord's",
+   "batting": "second",
+   "batter": "Shubman Gill",
+   "cricsheet_name": "Shubman Gill",
+   "position": 2,
+   "runs": 77,
+   "balls": 84,
+   "over": "24.2",
+   "over_no": 25,
+   "score_at": "147/1",
+   "stage": 3,
+   "group": "Middle (21-35)",
+   "next_in": "Virat Kohli",
+   "before": {
+    "balls": 30,
+    "runs": 40,
+    "wkts": 1,
+    "rr": 8.0,
+    "dotp": 43.3,
+    "bnd": 20.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 43,
+    "wkts": 0,
+    "rr": 8.6,
+    "dotp": 33.3,
+    "bnd": 16.7
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 80,
+    "wkts": 0,
+    "rr": 8.0,
+    "dotp": 33.3,
+    "bnd": 16.7
+   },
+   "rr_change": 0.6,
+   "short_window": false,
+   "final_total": 360,
+   "final_wkts": 7,
+   "won": false,
+   "per_over": [
+    {
+     "over": 15,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 16,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 17,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 18,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 19,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 20,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 21,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 22,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 23,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 24,
+     "runs": 11,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 25,
+     "runs": 3,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 26,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 27,
+     "runs": 13,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 28,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 29,
+     "runs": 15,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 30,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 31,
+     "runs": 12,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 32,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 33,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 34,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 35,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1496581",
+   "inn": 2,
+   "date": "2026-07-19",
+   "team": "India",
+   "opponent": "England",
+   "venue": "Lord's",
+   "batting": "second",
+   "batter": "Rohit Sharma",
+   "cricsheet_name": "RG Sharma",
+   "position": 1,
+   "runs": 138,
+   "balls": 110,
+   "over": "38.4",
+   "over_no": 39,
+   "score_at": "260/2",
+   "stage": 4,
+   "group": "Late (36-50)",
+   "next_in": "Ishan Kishan",
+   "before": {
+    "balls": 30,
+    "runs": 37,
+    "wkts": 1,
+    "rr": 7.4,
+    "dotp": 50.0,
+    "bnd": 20.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 44,
+    "wkts": 1,
+    "rr": 8.8,
+    "dotp": 16.7,
+    "bnd": 10.0
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 86,
+    "wkts": 5,
+    "rr": 8.6,
+    "dotp": 25.0,
+    "bnd": 15.0
+   },
+   "rr_change": 1.4,
+   "short_window": false,
+   "final_total": 360,
+   "final_wkts": 7,
+   "won": false,
+   "per_over": [
+    {
+     "over": 29,
+     "runs": 15,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 30,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 31,
+     "runs": 12,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 32,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 33,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 34,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 35,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 36,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 37,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 38,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 39,
+     "runs": 9,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 40,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 41,
+     "runs": 11,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 42,
+     "runs": 17,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 43,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 44,
+     "runs": 4,
+     "wkts": 2,
+     "rel": 5
+    },
+    {
+     "over": 45,
+     "runs": 10,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 46,
+     "runs": 5,
+     "wkts": 1,
+     "rel": 7
+    },
+    {
+     "over": 47,
+     "runs": 9,
+     "wkts": 1,
+     "rel": 8
+    },
+    {
+     "over": 48,
+     "runs": 11,
+     "wkts": 1,
+     "rel": 9
+    },
+    {
+     "over": 49,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1496581",
+   "inn": 2,
+   "date": "2026-07-19",
+   "team": "India",
+   "opponent": "England",
+   "venue": "Lord's",
+   "batting": "second",
+   "batter": "Virat Kohli",
+   "cricsheet_name": "V Kohli",
+   "position": 3,
+   "runs": 74,
+   "balls": 60,
+   "over": "45.2",
+   "over_no": 46,
+   "score_at": "315/5",
+   "stage": 5,
+   "group": "Late (36-50)",
+   "next_in": "AR Patel",
+   "before": {
+    "balls": 30,
+    "runs": 45,
+    "wkts": 3,
+    "rr": 9.0,
+    "dotp": 30.0,
+    "bnd": 13.3
+   },
+   "after": {
+    "balls": 28,
+    "runs": 45,
+    "wkts": 2,
+    "rr": 9.64,
+    "dotp": 25.0,
+    "bnd": 25.0
+   },
+   "after60": {
+    "balls": 28,
+    "runs": 45,
+    "wkts": 2,
+    "rr": 9.64,
+    "dotp": 25.0,
+    "bnd": 25.0
+   },
+   "rr_change": 0.64,
+   "short_window": true,
+   "final_total": 360,
+   "final_wkts": 7,
+   "won": false,
+   "per_over": [
+    {
+     "over": 36,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 37,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 38,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 39,
+     "runs": 9,
+     "wkts": 1,
+     "rel": -7
+    },
+    {
+     "over": 40,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 41,
+     "runs": 11,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 42,
+     "runs": 17,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 43,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 44,
+     "runs": 4,
+     "wkts": 2,
+     "rel": -2
+    },
+    {
+     "over": 45,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 46,
+     "runs": 5,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 47,
+     "runs": 9,
+     "wkts": 1,
+     "rel": 1
+    },
+    {
+     "over": 48,
+     "runs": 11,
+     "wkts": 1,
+     "rel": 2
+    },
+    {
+     "over": 49,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 50,
+     "runs": 12,
+     "wkts": 0,
+     "rel": 4
+    }
+   ],
+   "drop": true
+  },
+  {
+   "match_id": "1529227",
+   "inn": 2,
+   "date": "2026-09-27",
+   "team": "India",
+   "opponent": "West Indies",
+   "venue": "Greenfield International Stadium, Thiruvananthapuram",
+   "batting": "second",
+   "batter": "Rohit Sharma",
+   "cricsheet_name": "RG Sharma",
+   "position": 1,
+   "runs": 32,
+   "balls": 35,
+   "over": "11.6",
+   "over_no": 12,
+   "score_at": "74/1",
+   "stage": 2,
+   "group": "Early (1-20)",
+   "next_in": "Virat Kohli",
+   "before": {
+    "balls": 30,
+    "runs": 33,
+    "wkts": 1,
+    "rr": 6.6,
+    "dotp": 63.3,
+    "bnd": 20.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 33,
+    "wkts": 0,
+    "rr": 6.6,
+    "dotp": 30.0,
+    "bnd": 10.0
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 61,
+    "wkts": 0,
+    "rr": 6.1,
+    "dotp": 30.0,
+    "bnd": 8.3
+   },
+   "rr_change": 0.0,
+   "short_window": false,
+   "final_total": 300,
+   "final_wkts": 2,
+   "won": true,
+   "per_over": [
+    {
+     "over": 2,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 3,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 4,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 5,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 6,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 7,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 8,
+     "runs": 12,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 9,
+     "runs": 11,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 10,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 11,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 12,
+     "runs": 0,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 13,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 14,
+     "runs": 12,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 15,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 16,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 17,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 18,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 19,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 20,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 21,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 22,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1529227",
+   "inn": 2,
+   "date": "2026-09-27",
+   "team": "India",
+   "opponent": "West Indies",
+   "venue": "Greenfield International Stadium, Thiruvananthapuram",
+   "batting": "second",
+   "batter": "Shubman Gill",
+   "cricsheet_name": "Shubman Gill",
+   "position": 2,
+   "runs": 110,
+   "balls": 108,
+   "over": "33.6",
+   "over_no": 34,
+   "score_at": "225/2",
+   "stage": 4,
+   "group": "Middle (21-35)",
+   "next_in": "RD Gaikwad",
+   "before": {
+    "balls": 30,
+    "runs": 32,
+    "wkts": 1,
+    "rr": 6.4,
+    "dotp": 50.0,
+    "bnd": 13.3
+   },
+   "after": {
+    "balls": 30,
+    "runs": 35,
+    "wkts": 0,
+    "rr": 7.0,
+    "dotp": 40.0,
+    "bnd": 10.0
+   },
+   "after60": {
+    "balls": 46,
+    "runs": 75,
+    "wkts": 0,
+    "rr": 9.78,
+    "dotp": 32.6,
+    "bnd": 19.6
+   },
+   "rr_change": 0.6,
+   "short_window": false,
+   "final_total": 300,
+   "final_wkts": 2,
+   "won": true,
+   "per_over": [
+    {
+     "over": 24,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 25,
+     "runs": 12,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 26,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 27,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 28,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 29,
+     "runs": 14,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 30,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 31,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 32,
+     "runs": 13,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 33,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 34,
+     "runs": 8,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 35,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 36,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 37,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 38,
+     "runs": 11,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 39,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 40,
+     "runs": 11,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 41,
+     "runs": 12,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 42,
+     "runs": 17,
+     "wkts": 0,
+     "rel": 8
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1529228",
+   "inn": 2,
+   "date": "2026-09-30",
+   "team": "India",
+   "opponent": "West Indies",
+   "venue": "Barsapara Cricket Stadium, Guwahati",
+   "batting": "second",
+   "batter": "Rohit Sharma",
+   "cricsheet_name": "RG Sharma",
+   "position": 1,
+   "runs": 101,
+   "balls": 75,
+   "over": "26.2",
+   "over_no": 27,
+   "score_at": "255/1",
+   "stage": 3,
+   "group": "Middle (21-35)",
+   "next_in": "Virat Kohli",
+   "before": {
+    "balls": 30,
+    "runs": 51,
+    "wkts": 1,
+    "rr": 10.2,
+    "dotp": 33.3,
+    "bnd": 30.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 62,
+    "wkts": 0,
+    "rr": 12.4,
+    "dotp": 6.7,
+    "bnd": 26.7
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 94,
+    "wkts": 1,
+    "rr": 9.4,
+    "dotp": 21.7,
+    "bnd": 20.0
+   },
+   "rr_change": 2.2,
+   "short_window": false,
+   "final_total": 406,
+   "final_wkts": 2,
+   "won": true,
+   "per_over": [
+    {
+     "over": 17,
+     "runs": 17,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 18,
+     "runs": 3,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 19,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 20,
+     "runs": 6,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 21,
+     "runs": 11,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 22,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 23,
+     "runs": 13,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 24,
+     "runs": 13,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 25,
+     "runs": 18,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 26,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 27,
+     "runs": 8,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 28,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 29,
+     "runs": 25,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 30,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 31,
+     "runs": 10,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 32,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 33,
+     "runs": 5,
+     "wkts": 1,
+     "rel": 6
+    },
+    {
+     "over": 34,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 35,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 36,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 37,
+     "runs": 12,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1529228",
+   "inn": 2,
+   "date": "2026-09-30",
+   "team": "India",
+   "opponent": "West Indies",
+   "venue": "Barsapara Cricket Stadium, Guwahati",
+   "batting": "second",
+   "batter": "Virat Kohli",
+   "cricsheet_name": "V Kohli",
+   "position": 3,
+   "runs": 29,
+   "balls": 19,
+   "over": "32.1",
+   "over_no": 33,
+   "score_at": "320/2",
+   "stage": 4,
+   "group": "Middle (21-35)",
+   "next_in": "RD Gaikwad",
+   "before": {
+    "balls": 30,
+    "runs": 57,
+    "wkts": 1,
+    "rr": 11.4,
+    "dotp": 6.7,
+    "bnd": 26.7
+   },
+   "after": {
+    "balls": 30,
+    "runs": 38,
+    "wkts": 0,
+    "rr": 7.6,
+    "dotp": 30.0,
+    "bnd": 16.7
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 69,
+    "wkts": 0,
+    "rr": 6.9,
+    "dotp": 31.7,
+    "bnd": 13.3
+   },
+   "rr_change": -3.8,
+   "short_window": false,
+   "final_total": 406,
+   "final_wkts": 2,
+   "won": true,
+   "per_over": [
+    {
+     "over": 23,
+     "runs": 13,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 24,
+     "runs": 13,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 25,
+     "runs": 18,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 26,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 27,
+     "runs": 8,
+     "wkts": 1,
+     "rel": -6
+    },
+    {
+     "over": 28,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 29,
+     "runs": 25,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 30,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 31,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 32,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 33,
+     "runs": 5,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 34,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 35,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 36,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 37,
+     "runs": 12,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 38,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 39,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 40,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 41,
+     "runs": 13,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 42,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 43,
+     "runs": 12,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": true
+  },
+  {
+   "match_id": "1529229",
+   "inn": 1,
+   "date": "2026-10-03",
+   "team": "India",
+   "opponent": "West Indies",
+   "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
+   "batting": "first",
+   "batter": "Shubman Gill",
+   "cricsheet_name": "Shubman Gill",
+   "position": 2,
+   "runs": 1,
+   "balls": 6,
+   "over": "2.3",
+   "over_no": 3,
+   "score_at": "3/1",
+   "stage": 1,
+   "group": "Early (1-20)",
+   "next_in": "Virat Kohli",
+   "before": {
+    "balls": 15,
+    "runs": 3,
+    "wkts": 1,
+    "rr": 1.2,
+    "dotp": 86.7,
+    "bnd": 0.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 20,
+    "wkts": 1,
+    "rr": 4.0,
+    "dotp": 66.7,
+    "bnd": 6.7
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 37,
+    "wkts": 1,
+    "rr": 3.7,
+    "dotp": 71.7,
+    "bnd": 5.0
+   },
+   "rr_change": 2.8,
+   "short_window": true,
+   "final_total": 351,
+   "final_wkts": 7,
+   "won": false,
+   "per_over": [
+    {
+     "over": 1,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 2,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 3,
+     "runs": 1,
+     "wkts": 2,
+     "rel": 0
+    },
+    {
+     "over": 4,
+     "runs": 1,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 5,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 6,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 7,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 8,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 9,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 10,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 11,
+     "runs": 0,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 12,
+     "runs": 10,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 13,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1529229",
+   "inn": 1,
+   "date": "2026-10-03",
+   "team": "India",
+   "opponent": "West Indies",
+   "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
+   "batting": "first",
+   "batter": "Virat Kohli",
+   "cricsheet_name": "V Kohli",
+   "position": 3,
+   "runs": 0,
+   "balls": 1,
+   "over": "2.4",
+   "over_no": 3,
+   "score_at": "4/2",
+   "stage": 1,
+   "group": "Early (1-20)",
+   "next_in": "RD Gaikwad",
+   "before": {
+    "balls": 16,
+    "runs": 4,
+    "wkts": 2,
+    "rr": 1.5,
+    "dotp": 87.5,
+    "bnd": 0.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 19,
+    "wkts": 0,
+    "rr": 3.8,
+    "dotp": 66.7,
+    "bnd": 6.7
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 36,
+    "wkts": 0,
+    "rr": 3.6,
+    "dotp": 71.7,
+    "bnd": 5.0
+   },
+   "rr_change": 2.3,
+   "short_window": true,
+   "final_total": 351,
+   "final_wkts": 7,
+   "won": false,
+   "per_over": [
+    {
+     "over": 1,
+     "runs": 2,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 2,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 3,
+     "runs": 1,
+     "wkts": 2,
+     "rel": 0
+    },
+    {
+     "over": 4,
+     "runs": 1,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 5,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 6,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 7,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 8,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 9,
+     "runs": 3,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 10,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 11,
+     "runs": 0,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 12,
+     "runs": 10,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 13,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  },
+  {
+   "match_id": "1529229",
+   "inn": 1,
+   "date": "2026-10-03",
+   "team": "India",
+   "opponent": "West Indies",
+   "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
+   "batting": "first",
+   "batter": "Rohit Sharma",
+   "cricsheet_name": "RG Sharma",
+   "position": 1,
+   "runs": 92,
+   "balls": 85,
+   "over": "24.4",
+   "over_no": 25,
+   "score_at": "141/3",
+   "stage": 3,
+   "group": "Middle (21-35)",
+   "next_in": "KL Rahul",
+   "before": {
+    "balls": 30,
+    "runs": 44,
+    "wkts": 1,
+    "rr": 8.8,
+    "dotp": 40.0,
+    "bnd": 23.3
+   },
+   "after": {
+    "balls": 30,
+    "runs": 25,
+    "wkts": 1,
+    "rr": 5.0,
+    "dotp": 46.7,
+    "bnd": 6.7
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 74,
+    "wkts": 1,
+    "rr": 7.4,
+    "dotp": 41.7,
+    "bnd": 16.7
+   },
+   "rr_change": -3.8,
+   "short_window": false,
+   "final_total": 351,
+   "final_wkts": 7,
+   "won": false,
+   "per_over": [
+    {
+     "over": 15,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -10
+    },
+    {
+     "over": 16,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -9
+    },
+    {
+     "over": 17,
+     "runs": 15,
+     "wkts": 0,
+     "rel": -8
+    },
+    {
+     "over": 18,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 19,
+     "runs": 13,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 20,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 21,
+     "runs": 18,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 22,
+     "runs": 4,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 23,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 24,
+     "runs": 10,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 25,
+     "runs": 1,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 26,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 27,
+     "runs": 6,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 28,
+     "runs": 7,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 29,
+     "runs": 1,
+     "wkts": 1,
+     "rel": 4
+    },
+    {
+     "over": 30,
+     "runs": 12,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 31,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 32,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 33,
+     "runs": 14,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 34,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 35,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": true
+  },
+  {
+   "match_id": "1539440",
+   "inn": 2,
+   "date": "2026-11-13",
+   "team": "India",
+   "opponent": "New Zealand",
+   "venue": "Bay Oval, Mount Maunganui",
+   "batting": "second",
+   "batter": "Rohit Sharma",
+   "cricsheet_name": "RG Sharma",
+   "position": 1,
+   "runs": 0,
+   "balls": 1,
+   "over": "0.1",
+   "over_no": 1,
+   "score_at": "0/1",
+   "stage": 1,
+   "group": "Early (1-20)",
+   "next_in": "Virat Kohli",
+   "before": {
+    "balls": 1,
+    "runs": 0,
+    "wkts": 1,
+    "rr": 0.0,
+    "dotp": 100.0,
+    "bnd": 0.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 9,
+    "wkts": 2,
+    "rr": 1.8,
+    "dotp": 80.0,
+    "bnd": 0.0
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 26,
+    "wkts": 3,
+    "rr": 2.6,
+    "dotp": 81.7,
+    "bnd": 6.7
+   },
+   "rr_change": 1.8,
+   "short_window": true,
+   "final_total": 89,
+   "final_wkts": 10,
+   "won": false,
+   "per_over": [
+    {
+     "over": 1,
+     "runs": 0,
+     "wkts": 3,
+     "rel": 0
+    },
+    {
+     "over": 2,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 3,
+     "runs": 0,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 4,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 5,
+     "runs": 1,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 6,
+     "runs": 1,
+     "wkts": 1,
+     "rel": 5
+    },
+    {
+     "over": 7,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 8,
+     "runs": 0,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 9,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 10,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 11,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": true
+  },
+  {
+   "match_id": "1539440",
+   "inn": 2,
+   "date": "2026-11-13",
+   "team": "India",
+   "opponent": "New Zealand",
+   "venue": "Bay Oval, Mount Maunganui",
+   "batting": "second",
+   "batter": "Virat Kohli",
+   "cricsheet_name": "V Kohli",
+   "position": 3,
+   "runs": 0,
+   "balls": 4,
+   "over": "0.5",
+   "over_no": 1,
+   "score_at": "0/2",
+   "stage": 1,
+   "group": "Early (1-20)",
+   "next_in": "SS Iyer",
+   "before": {
+    "balls": 5,
+    "runs": 0,
+    "wkts": 2,
+    "rr": 0.0,
+    "dotp": 100.0,
+    "bnd": 0.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 9,
+    "wkts": 2,
+    "rr": 1.8,
+    "dotp": 80.0,
+    "bnd": 0.0
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 28,
+    "wkts": 2,
+    "rr": 2.8,
+    "dotp": 78.3,
+    "bnd": 6.7
+   },
+   "rr_change": 1.8,
+   "short_window": true,
+   "final_total": 89,
+   "final_wkts": 10,
+   "won": false,
+   "per_over": [
+    {
+     "over": 1,
+     "runs": 0,
+     "wkts": 3,
+     "rel": 0
+    },
+    {
+     "over": 2,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 3,
+     "runs": 0,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 4,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 5,
+     "runs": 1,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 6,
+     "runs": 1,
+     "wkts": 1,
+     "rel": 5
+    },
+    {
+     "over": 7,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 8,
+     "runs": 0,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 9,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 10,
+     "runs": 4,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 11,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": true
+  },
+  {
+   "match_id": "1539441",
+   "inn": 1,
+   "date": "2026-11-15",
+   "team": "India",
+   "opponent": "New Zealand",
+   "venue": "Bay Oval, Mount Maunganui",
+   "batting": "first",
+   "batter": "Rohit Sharma",
+   "cricsheet_name": "RG Sharma",
+   "position": 1,
+   "runs": 7,
+   "balls": 13,
+   "over": "5.3",
+   "over_no": 6,
+   "score_at": "23/1",
+   "stage": 1,
+   "group": "Early (1-20)",
+   "next_in": "Virat Kohli",
+   "before": {
+    "balls": 30,
+    "runs": 23,
+    "wkts": 1,
+    "rr": 4.6,
+    "dotp": 70.0,
+    "bnd": 10.0
+   },
+   "after": {
+    "balls": 30,
+    "runs": 19,
+    "wkts": 2,
+    "rr": 3.8,
+    "dotp": 66.7,
+    "bnd": 6.7
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 57,
+    "wkts": 2,
+    "rr": 5.7,
+    "dotp": 56.7,
+    "bnd": 13.3
+   },
+   "rr_change": -0.8,
+   "short_window": false,
+   "final_total": 209,
+   "final_wkts": 10,
+   "won": true,
+   "per_over": [
+    {
+     "over": 1,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 2,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 3,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 4,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -2
+    },
+    {
+     "over": 5,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 6,
+     "runs": 2,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 7,
+     "runs": 9,
+     "wkts": 0,
+     "rel": 1
+    },
+    {
+     "over": 8,
+     "runs": 1,
+     "wkts": 1,
+     "rel": 2
+    },
+    {
+     "over": 9,
+     "runs": 3,
+     "wkts": 1,
+     "rel": 3
+    },
+    {
+     "over": 10,
+     "runs": 0,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 11,
+     "runs": 10,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 12,
+     "runs": 11,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 13,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 14,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 15,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 16,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 10
+    }
+   ],
+   "drop": true
+  },
+  {
+   "match_id": "1539441",
+   "inn": 1,
+   "date": "2026-11-15",
+   "team": "India",
+   "opponent": "New Zealand",
+   "venue": "Bay Oval, Mount Maunganui",
+   "batting": "first",
+   "batter": "Virat Kohli",
+   "cricsheet_name": "V Kohli",
+   "position": 3,
+   "runs": 5,
+   "balls": 7,
+   "over": "7.3",
+   "over_no": 8,
+   "score_at": "33/2",
+   "stage": 1,
+   "group": "Early (1-20)",
+   "next_in": "SS Iyer",
+   "before": {
+    "balls": 30,
+    "runs": 17,
+    "wkts": 2,
+    "rr": 3.4,
+    "dotp": 63.3,
+    "bnd": 3.3
+   },
+   "after": {
+    "balls": 30,
+    "runs": 30,
+    "wkts": 1,
+    "rr": 6.0,
+    "dotp": 60.0,
+    "bnd": 16.7
+   },
+   "after60": {
+    "balls": 60,
+    "runs": 53,
+    "wkts": 2,
+    "rr": 5.3,
+    "dotp": 58.3,
+    "bnd": 11.7
+   },
+   "rr_change": 2.6,
+   "short_window": false,
+   "final_total": 209,
+   "final_wkts": 10,
+   "won": true,
+   "per_over": [
+    {
+     "over": 1,
+     "runs": 5,
+     "wkts": 0,
+     "rel": -7
+    },
+    {
+     "over": 2,
+     "runs": 8,
+     "wkts": 0,
+     "rel": -6
+    },
+    {
+     "over": 3,
+     "runs": 7,
+     "wkts": 0,
+     "rel": -5
+    },
+    {
+     "over": 4,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -4
+    },
+    {
+     "over": 5,
+     "runs": 1,
+     "wkts": 0,
+     "rel": -3
+    },
+    {
+     "over": 6,
+     "runs": 2,
+     "wkts": 1,
+     "rel": -2
+    },
+    {
+     "over": 7,
+     "runs": 9,
+     "wkts": 0,
+     "rel": -1
+    },
+    {
+     "over": 8,
+     "runs": 1,
+     "wkts": 1,
+     "rel": 0
+    },
+    {
+     "over": 9,
+     "runs": 3,
+     "wkts": 1,
+     "rel": 1
+    },
+    {
+     "over": 10,
+     "runs": 0,
+     "wkts": 0,
+     "rel": 2
+    },
+    {
+     "over": 11,
+     "runs": 10,
+     "wkts": 0,
+     "rel": 3
+    },
+    {
+     "over": 12,
+     "runs": 11,
+     "wkts": 0,
+     "rel": 4
+    },
+    {
+     "over": 13,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 5
+    },
+    {
+     "over": 14,
+     "runs": 2,
+     "wkts": 0,
+     "rel": 6
+    },
+    {
+     "over": 15,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 7
+    },
+    {
+     "over": 16,
+     "runs": 8,
+     "wkts": 0,
+     "rel": 8
+    },
+    {
+     "over": 17,
+     "runs": 5,
+     "wkts": 0,
+     "rel": 9
+    },
+    {
+     "over": 18,
+     "runs": 0,
+     "wkts": 1,
+     "rel": 10
+    }
+   ],
+   "drop": false
+  }
+ ],
+ "per_player": [
+  {
+   "key": "Rohit Sharma",
+   "n": 23,
+   "drops": 9,
+   "drop_pct": 39.1,
+   "rr_before": 6.23,
+   "rr_after": 5.63,
+   "wkts_next30": 0.57,
+   "avg_total_bat_first": 294.8,
+   "win_pct": 65.2,
+   "small_sample": false
+  },
+  {
+   "key": "Shubman Gill",
+   "n": 16,
+   "drops": 5,
+   "drop_pct": 31.2,
+   "rr_before": 5.83,
+   "rr_after": 5.42,
+   "wkts_next30": 0.62,
+   "avg_total_bat_first": 289.5,
+   "win_pct": 62.5,
+   "small_sample": false
+  },
+  {
+   "key": "Virat Kohli",
+   "n": 19,
+   "drops": 8,
+   "drop_pct": 42.1,
+   "rr_before": 5.72,
+   "rr_after": 5.54,
+   "wkts_next30": 0.68,
+   "avg_total_bat_first": 294.8,
+   "win_pct": 57.9,
+   "small_sample": false
+  }
+ ],
+ "overall": [
+  {
+   "key": "all",
+   "n": 58,
+   "drops": 22,
+   "drop_pct": 37.9,
+   "rr_before": 5.95,
+   "rr_after": 5.54,
+   "wkts_next30": 0.62,
+   "avg_total_bat_first": 293.5,
+   "win_pct": 62.1,
+   "small_sample": false
+  }
+ ],
+ "by_stage": {
+  "all": [
+   {
+    "key": 1,
+    "n": 24,
+    "drops": 8,
+    "drop_pct": 33.3,
+    "rr_before": 4.67,
+    "rr_after": 4.63,
+    "wkts_next30": 0.71,
+    "avg_total_bat_first": 278.5,
+    "win_pct": 58.3,
+    "small_sample": false
+   },
+   {
+    "key": 2,
+    "n": 11,
+    "drops": 5,
+    "drop_pct": 45.5,
+    "rr_before": 6.36,
+    "rr_after": 4.84,
+    "wkts_next30": 0.45,
+    "avg_total_bat_first": 289.2,
+    "win_pct": 72.7,
+    "small_sample": false
+   },
+   {
+    "key": 3,
+    "n": 11,
+    "drops": 4,
+    "drop_pct": 36.4,
+    "rr_before": 6.53,
+    "rr_after": 6.0,
+    "wkts_next30": 0.27,
+    "avg_total_bat_first": 312.0,
+    "win_pct": 63.6,
+    "small_sample": false
+   },
+   {
+    "key": 4,
+    "n": 8,
+    "drops": 4,
+    "drop_pct": 50.0,
+    "rr_before": 7.02,
+    "rr_after": 6.51,
+    "wkts_next30": 1.0,
+    "avg_total_bat_first": 315.7,
+    "win_pct": 62.5,
+    "small_sample": false
+   },
+   {
+    "key": 5,
+    "n": 4,
+    "drops": 1,
+    "drop_pct": 25.0,
+    "rr_before": 8.8,
+    "rr_after": 9.76,
+    "wkts_next30": 0.75,
+    "avg_total_bat_first": 349.0,
+    "win_pct": 50.0,
+    "small_sample": true
+   }
+  ],
+  "Rohit Sharma": [
+   {
+    "key": 1,
+    "n": 12,
+    "drops": 4,
+    "drop_pct": 33.3,
+    "rr_before": 5.37,
+    "rr_after": 5.13,
+    "wkts_next30": 0.67,
+    "avg_total_bat_first": 293.0,
+    "win_pct": 75.0,
+    "small_sample": false
+   },
+   {
+    "key": 2,
+    "n": 3,
+    "drops": 1,
+    "drop_pct": 33.3,
+    "rr_before": 6.53,
+    "rr_after": 5.27,
+    "wkts_next30": 0.67,
+    "avg_total_bat_first": 258.5,
+    "win_pct": 33.3,
+    "small_sample": true
+   },
+   {
+    "key": 3,
+    "n": 7,
+    "drops": 4,
+    "drop_pct": 57.1,
+    "rr_before": 7.4,
+    "rr_after": 6.2,
+    "wkts_next30": 0.29,
+    "avg_total_bat_first": 321.3,
+    "win_pct": 71.4,
+    "small_sample": false
+   },
+   {
+    "key": 4,
+    "n": 1,
+    "drops": 0,
+    "drop_pct": 0.0,
+    "rr_before": 7.4,
+    "rr_after": 8.8,
+    "wkts_next30": 1.0,
+    "avg_total_bat_first": null,
+    "win_pct": 0.0,
+    "small_sample": true
+   }
+  ],
+  "Virat Kohli": [
+   {
+    "key": 1,
+    "n": 6,
+    "drops": 2,
+    "drop_pct": 33.3,
+    "rr_before": 3.08,
+    "rr_after": 3.73,
+    "wkts_next30": 0.5,
+    "avg_total_bat_first": 268.2,
+    "win_pct": 50.0,
+    "small_sample": false
+   },
+   {
+    "key": 2,
+    "n": 3,
+    "drops": 1,
+    "drop_pct": 33.3,
+    "rr_before": 6.0,
+    "rr_after": 5.07,
+    "wkts_next30": 0.0,
+    "avg_total_bat_first": 356.0,
+    "win_pct": 100.0,
+    "small_sample": true
+   },
+   {
+    "key": 3,
+    "n": 2,
+    "drops": 0,
+    "drop_pct": 0.0,
+    "rr_before": 3.3,
+    "rr_after": 3.9,
+    "wkts_next30": 0.5,
+    "avg_total_bat_first": 284.0,
+    "win_pct": 50.0,
+    "small_sample": true
+   },
+   {
+    "key": 4,
+    "n": 4,
+    "drops": 4,
+    "drop_pct": 100.0,
+    "rr_before": 7.6,
+    "rr_after": 5.2,
+    "wkts_next30": 1.5,
+    "avg_total_bat_first": 295.5,
+    "win_pct": 50.0,
+    "small_sample": true
+   },
+   {
+    "key": 5,
+    "n": 4,
+    "drops": 1,
+    "drop_pct": 25.0,
+    "rr_before": 8.8,
+    "rr_after": 9.76,
+    "wkts_next30": 0.75,
+    "avg_total_bat_first": 349.0,
+    "win_pct": 50.0,
+    "small_sample": true
+   }
+  ],
+  "Shubman Gill": [
+   {
+    "key": 1,
+    "n": 6,
+    "drops": 2,
+    "drop_pct": 33.3,
+    "rr_before": 4.85,
+    "rr_after": 4.53,
+    "wkts_next30": 1.0,
+    "avg_total_bat_first": 274.2,
+    "win_pct": 33.3,
+    "small_sample": false
+   },
+   {
+    "key": 2,
+    "n": 5,
+    "drops": 3,
+    "drop_pct": 60.0,
+    "rr_before": 6.48,
+    "rr_after": 4.44,
+    "wkts_next30": 0.6,
+    "avg_total_bat_first": 284.0,
+    "win_pct": 80.0,
+    "small_sample": false
+   },
+   {
+    "key": 3,
+    "n": 2,
+    "drops": 0,
+    "drop_pct": 0.0,
+    "rr_before": 6.7,
+    "rr_after": 7.4,
+    "wkts_next30": 0.0,
+    "avg_total_bat_first": null,
+    "win_pct": 50.0,
+    "small_sample": true
+   },
+   {
+    "key": 4,
+    "n": 3,
+    "drops": 0,
+    "drop_pct": 0.0,
+    "rr_before": 6.13,
+    "rr_after": 7.49,
+    "wkts_next30": 0.33,
+    "avg_total_bat_first": 356.0,
+    "win_pct": 100.0,
+    "small_sample": true
+   }
+  ]
+ },
+ "by_group": {
+  "all": [
+   {
+    "key": "Early (1-20)",
+    "n": 35,
+    "drops": 13,
+    "drop_pct": 37.1,
+    "rr_before": 5.2,
+    "rr_after": 4.7,
+    "wkts_next30": 0.63,
+    "avg_total_bat_first": 281.2,
+    "win_pct": 62.9,
+    "small_sample": false
+   },
+   {
+    "key": "Late (36-50)",
+    "n": 8,
+    "drops": 3,
+    "drop_pct": 37.5,
+    "rr_before": 7.6,
+    "rr_after": 8.09,
+    "wkts_next30": 0.88,
+    "avg_total_bat_first": 353.5,
+    "win_pct": 50.0,
+    "small_sample": false
+   },
+   {
+    "key": "Middle (21-35)",
+    "n": 15,
+    "drops": 6,
+    "drop_pct": 40.0,
+    "rr_before": 6.83,
+    "rr_after": 6.16,
+    "wkts_next30": 0.47,
+    "avg_total_bat_first": 306.2,
+    "win_pct": 66.7,
+    "small_sample": false
+   }
+  ],
+  "Rohit Sharma": [
+   {
+    "key": "Early (1-20)",
+    "n": 15,
+    "drops": 5,
+    "drop_pct": 33.3,
+    "rr_before": 5.6,
+    "rr_after": 5.16,
+    "wkts_next30": 0.67,
+    "avg_total_bat_first": 281.5,
+    "win_pct": 66.7,
+    "small_sample": false
+   },
+   {
+    "key": "Late (36-50)",
+    "n": 1,
+    "drops": 0,
+    "drop_pct": 0.0,
+    "rr_before": 7.4,
+    "rr_after": 8.8,
+    "wkts_next30": 1.0,
+    "avg_total_bat_first": null,
+    "win_pct": 0.0,
+    "small_sample": true
+   },
+   {
+    "key": "Middle (21-35)",
+    "n": 7,
+    "drops": 4,
+    "drop_pct": 57.1,
+    "rr_before": 7.4,
+    "rr_after": 6.2,
+    "wkts_next30": 0.29,
+    "avg_total_bat_first": 321.3,
+    "win_pct": 71.4,
+    "small_sample": false
+   }
+  ],
+  "Virat Kohli": [
+   {
+    "key": "Early (1-20)",
+    "n": 9,
+    "drops": 3,
+    "drop_pct": 33.3,
+    "rr_before": 4.06,
+    "rr_after": 4.18,
+    "wkts_next30": 0.33,
+    "avg_total_bat_first": 285.8,
+    "win_pct": 66.7,
+    "small_sample": false
+   },
+   {
+    "key": "Late (36-50)",
+    "n": 6,
+    "drops": 3,
+    "drop_pct": 50.0,
+    "rr_before": 8.0,
+    "rr_after": 8.17,
+    "wkts_next30": 1.0,
+    "avg_total_bat_first": 353.5,
+    "win_pct": 50.0,
+    "small_sample": false
+   },
+   {
+    "key": "Middle (21-35)",
+    "n": 4,
+    "drops": 2,
+    "drop_pct": 50.0,
+    "rr_before": 6.05,
+    "rr_after": 4.65,
+    "wkts_next30": 1.0,
+    "avg_total_bat_first": 258.5,
+    "win_pct": 50.0,
+    "small_sample": true
+   }
+  ],
+  "Shubman Gill": [
+   {
+    "key": "Early (1-20)",
+    "n": 11,
+    "drops": 5,
+    "drop_pct": 45.5,
+    "rr_before": 5.59,
+    "rr_after": 4.49,
+    "wkts_next30": 0.82,
+    "avg_total_bat_first": 276.2,
+    "win_pct": 54.5,
+    "small_sample": false
+   },
+   {
+    "key": "Late (36-50)",
+    "n": 1,
+    "drops": 0,
+    "drop_pct": 0.0,
+    "rr_before": 5.4,
+    "rr_after": 6.86,
+    "wkts_next30": 0.0,
+    "avg_total_bat_first": null,
+    "win_pct": 100.0,
+    "small_sample": true
+   },
+   {
+    "key": "Middle (21-35)",
+    "n": 4,
+    "drops": 0,
+    "drop_pct": 0.0,
+    "rr_before": 6.6,
+    "rr_after": 7.6,
+    "wkts_next30": 0.25,
+    "avg_total_bat_first": 356.0,
+    "win_pct": 75.0,
+    "small_sample": true
+   }
+  ]
+ },
+ "splits": {
+  "batting": [
+   {
+    "key": "first",
+    "n": 24,
+    "drops": 10,
+    "drop_pct": 41.7,
+    "rr_before": 5.36,
+    "rr_after": 4.82,
+    "wkts_next30": 0.79,
+    "avg_total_bat_first": 293.5,
+    "win_pct": 41.7,
+    "small_sample": false
+   },
+   {
+    "key": "second",
+    "n": 34,
+    "drops": 12,
+    "drop_pct": 35.3,
+    "rr_before": 6.37,
+    "rr_after": 6.05,
+    "wkts_next30": 0.5,
+    "avg_total_bat_first": null,
+    "win_pct": 76.5,
+    "small_sample": false
+   }
+  ],
+  "result": [
+   {
+    "key": "lost",
+    "n": 22,
+    "drops": 10,
+    "drop_pct": 45.5,
+    "rr_before": 5.56,
+    "rr_after": 5.27,
+    "wkts_next30": 1.0,
+    "avg_total_bat_first": 293.7,
+    "win_pct": 0.0,
+    "small_sample": false
+   },
+   {
+    "key": "won",
+    "n": 36,
+    "drops": 12,
+    "drop_pct": 33.3,
+    "rr_before": 6.19,
+    "rr_after": 5.71,
+    "wkts_next30": 0.39,
+    "avg_total_bat_first": 293.1,
+    "win_pct": 100.0,
+    "small_sample": false
+   }
+  ]
+ },
+ "drop_list": [
+  {
+   "date": "2025-02-20",
+   "opponent": "Bangladesh",
+   "batter": "Rohit Sharma",
+   "score": "41 (36)",
+   "over": "9.5",
+   "score_at": "69/1",
+   "stage": 1,
+   "next_in": "Virat Kohli",
+   "rr_before": 9.2,
+   "rr_after": 3.0,
+   "rr_change": -6.2,
+   "wkts_next30": 0,
+   "short_window": false,
+   "total": 231,
+   "result": "won"
+  },
+  {
+   "date": "2026-09-30",
+   "opponent": "West Indies",
+   "batter": "Virat Kohli",
+   "score": "29 (19)",
+   "over": "32.1",
+   "score_at": "320/2",
+   "stage": 4,
+   "next_in": "RD Gaikwad",
+   "rr_before": 11.4,
+   "rr_after": 7.6,
+   "rr_change": -3.8,
+   "wkts_next30": 0,
+   "short_window": false,
+   "total": 406,
+   "result": "won"
+  },
+  {
+   "date": "2026-10-03",
+   "opponent": "West Indies",
+   "batter": "Rohit Sharma",
+   "score": "92 (85)",
+   "over": "24.4",
+   "score_at": "141/3",
+   "stage": 3,
+   "next_in": "KL Rahul",
+   "rr_before": 8.8,
+   "rr_after": 5.0,
+   "rr_change": -3.8,
+   "wkts_next30": 1,
+   "short_window": false,
+   "total": 351,
+   "result": "lost"
+  },
+  {
+   "date": "2025-02-09",
+   "opponent": "England",
+   "batter": "Rohit Sharma",
+   "score": "119 (90)",
+   "over": "29.4",
+   "score_at": "220/3",
+   "stage": 3,
+   "next_in": "AR Patel",
+   "rr_before": 8.6,
+   "rr_after": 5.0,
+   "rr_change": -3.6,
+   "wkts_next30": 0,
+   "short_window": false,
+   "total": 308,
+   "result": "won"
+  },
+  {
+   "date": "2025-02-09",
+   "opponent": "England",
+   "batter": "Shubman Gill",
+   "score": "60 (52)",
+   "over": "16.4",
+   "score_at": "136/1",
+   "stage": 2,
+   "next_in": "Virat Kohli",
+   "rr_before": 9.0,
+   "rr_after": 5.6,
+   "rr_change": -3.4,
+   "wkts_next30": 1,
+   "short_window": false,
+   "total": 308,
+   "result": "won"
+  },
+  {
+   "date": "2025-11-30",
+   "opponent": "South Africa",
+   "batter": "Rohit Sharma",
+   "score": "57 (51)",
+   "over": "21.2",
+   "score_at": "161/2",
+   "stage": 3,
+   "next_in": "RD Gaikwad",
+   "rr_before": 7.6,
+   "rr_after": 4.4,
+   "rr_change": -3.2,
+   "wkts_next30": 0,
+   "short_window": false,
+   "total": 349,
+   "result": "won"
+  },
+  {
+   "date": "2025-12-03",
+   "opponent": "South Africa",
+   "batter": "Rohit Sharma",
+   "score": "14 (8)",
+   "over": "4.5",
+   "score_at": "40/1",
+   "stage": 1,
+   "next_in": "Virat Kohli",
+   "rr_before": 8.28,
+   "rr_after": 5.2,
+   "rr_change": -3.08,
+   "wkts_next30": 1,
+   "short_window": true,
+   "total": 358,
+   "result": "lost"
+  },
+  {
+   "date": "2026-07-16",
+   "opponent": "England",
+   "batter": "Virat Kohli",
+   "score": "65 (66)",
+   "over": "31.4",
+   "score_at": "178/4",
+   "stage": 4,
+   "next_in": "Washington Sundar",
+   "rr_before": 6.2,
+   "rr_after": 3.2,
+   "rr_change": -3.0,
+   "wkts_next30": 3,
+   "short_window": false,
+   "total": 233,
+   "result": "lost"
+  },
+  {
+   "date": "2025-02-09",
+   "opponent": "England",
+   "batter": "Virat Kohli",
+   "score": "5 (8)",
+   "over": "19.3",
+   "score_at": "150/2",
+   "stage": 2,
+   "next_in": "SS Iyer",
+   "rr_before": 8.2,
+   "rr_after": 5.4,
+   "rr_change": -2.8,
+   "wkts_next30": 0,
+   "short_window": false,
+   "total": 308,
+   "result": "won"
+  },
+  {
+   "date": "2025-03-02",
+   "opponent": "New Zealand",
+   "batter": "Virat Kohli",
+   "score": "11 (14)",
+   "over": "6.4",
+   "score_at": "30/3",
+   "stage": 1,
+   "next_in": "AR Patel",
+   "rr_before": 4.6,
+   "rr_after": 2.0,
+   "rr_change": -2.6,
+   "wkts_next30": 0,
+   "short_window": false,
+   "total": 249,
+   "result": "won"
+  },
+  {
+   "date": "2025-12-06",
+   "opponent": "South Africa",
+   "batter": "Rohit Sharma",
+   "score": "75 (73)",
+   "over": "25.5",
+   "score_at": "155/1",
+   "stage": 3,
+   "next_in": "Virat Kohli",
+   "rr_before": 9.0,
+   "rr_after": 6.4,
+   "rr_change": -2.6,
+   "wkts_next30": 0,
+   "short_window": false,
+   "total": 271,
+   "result": "won"
+  },
+  {
+   "date": "2026-01-14",
+   "opponent": "New Zealand",
+   "batter": "Shubman Gill",
+   "score": "56 (53)",
+   "over": "16.5",
+   "score_at": "99/2",
+   "stage": 2,
+   "next_in": "SS Iyer",
+   "rr_before": 6.0,
+   "rr_after": 3.4,
+   "rr_change": -2.6,
+   "wkts_next30": 1,
+   "short_window": false,
+   "total": 284,
+   "result": "lost"
+  },
+  {
+   "date": "2026-07-16",
+   "opponent": "England",
+   "batter": "Rohit Sharma",
+   "score": "26 (47)",
+   "over": "17.5",
+   "score_at": "104/2",
+   "stage": 2,
+   "next_in": "Ishan Kishan",
+   "rr_before": 5.4,
+   "rr_after": 3.0,
+   "rr_change": -2.4,
+   "wkts_next30": 1,
+   "short_window": false,
+   "total": 233,
+   "result": "lost"
+  },
+  {
+   "date": "2026-01-18",
+   "opponent": "New Zealand",
+   "batter": "Shubman Gill",
+   "score": "23 (18)",
+   "over": "6.4",
+   "score_at": "45/2",
+   "stage": 1,
+   "next_in": "SS Iyer",
+   "rr_before": 7.2,
+   "rr_after": 5.0,
+   "rr_change": -2.2,
+   "wkts_next30": 1,
+   "short_window": false,
+   "total": 296,
+   "result": "lost"
+  },
+  {
+   "date": "2025-03-09",
+   "opponent": "New Zealand",
+   "batter": "Shubman Gill",
+   "score": "31 (50)",
+   "over": "18.4",
+   "score_at": "105/1",
+   "stage": 2,
+   "next_in": "Virat Kohli",
+   "rr_before": 5.2,
+   "rr_after": 3.2,
+   "rr_change": -2.0,
+   "wkts_next30": 1,
+   "short_window": false,
+   "total": 254,
+   "result": "won"
+  },
+  {
+   "date": "2025-03-02",
+   "opponent": "New Zealand",
+   "batter": "Shubman Gill",
+   "score": "2 (7)",
+   "over": "2.5",
+   "score_at": "15/1",
+   "stage": 1,
+   "next_in": "Virat Kohli",
+   "rr_before": 5.29,
+   "rr_after": 3.4,
+   "rr_change": -1.89,
+   "wkts_next30": 2,
+   "short_window": true,
+   "total": 249,
+   "result": "won"
+  },
+  {
+   "date": "2025-12-03",
+   "opponent": "South Africa",
+   "batter": "Virat Kohli",
+   "score": "102 (93)",
+   "over": "39.1",
+   "score_at": "284/4",
+   "stage": 4,
+   "next_in": "Washington Sundar",
+   "rr_before": 6.8,
+   "rr_after": 5.2,
+   "rr_change": -1.6,
+   "wkts_next30": 1,
+   "short_window": false,
+   "total": 358,
+   "result": "lost"
+  },
+  {
+   "date": "2026-01-11",
+   "opponent": "New Zealand",
+   "batter": "Virat Kohli",
+   "score": "93 (91)",
+   "over": "39.1",
+   "score_at": "234/3",
+   "stage": 4,
+   "next_in": "RA Jadeja",
+   "rr_before": 6.0,
+   "rr_after": 4.8,
+   "rr_change": -1.2,
+   "wkts_next30": 2,
+   "short_window": false,
+   "total": 306,
+   "result": "won"
+  },
+  {
+   "date": "2026-11-15",
+   "opponent": "New Zealand",
+   "batter": "Rohit Sharma",
+   "score": "7 (13)",
+   "over": "5.3",
+   "score_at": "23/1",
+   "stage": 1,
+   "next_in": "Virat Kohli",
+   "rr_before": 4.6,
+   "rr_after": 3.8,
+   "rr_change": -0.8,
+   "wkts_next30": 2,
+   "short_window": false,
+   "total": 209,
+   "result": "won"
+  },
+  {
+   "date": "2026-07-19",
+   "opponent": "England",
+   "batter": "Virat Kohli",
+   "score": "74 (60)",
+   "over": "45.2",
+   "score_at": "315/5",
+   "stage": 5,
+   "next_in": "AR Patel",
+   "rr_before": 9.0,
+   "rr_after": 9.64,
+   "rr_change": 0.64,
+   "wkts_next30": 2,
+   "short_window": true,
+   "total": 360,
+   "result": "lost"
+  },
+  {
+   "date": "2026-11-13",
+   "opponent": "New Zealand",
+   "batter": "Rohit Sharma",
+   "score": "0 (1)",
+   "over": "0.1",
+   "score_at": "0/1",
+   "stage": 1,
+   "next_in": "Virat Kohli",
+   "rr_before": 0.0,
+   "rr_after": 1.8,
+   "rr_change": 1.8,
+   "wkts_next30": 2,
+   "short_window": true,
+   "total": 89,
+   "result": "lost"
+  },
+  {
+   "date": "2026-11-13",
+   "opponent": "New Zealand",
+   "batter": "Virat Kohli",
+   "score": "0 (4)",
+   "over": "0.5",
+   "score_at": "0/2",
+   "stage": 1,
+   "next_in": "SS Iyer",
+   "rr_before": 0.0,
+   "rr_after": 1.8,
+   "rr_change": 1.8,
+   "wkts_next30": 2,
+   "short_window": true,
+   "total": 89,
+   "result": "lost"
+  }
+ ],
+ "worst5": [
+  {
+   "match_id": "1496580",
+   "batter": "Virat Kohli",
+   "date": "2026-07-16",
+   "captions": [
+    "Virat Kohli out for 65 (66) at 178/4 in over 32, batting first v England, 2026-07-16.",
+    "Run rate 6.2 in the 30 balls before, 3.2 in the 30 after; 3 wickets fell in those balls (Washington Sundar came in).",
+    "India made 233/10 and lost."
+   ]
+  },
+  {
+   "match_id": "1466415",
+   "batter": "Rohit Sharma",
+   "date": "2025-02-20",
+   "captions": [
+    "Rohit Sharma out for 41 (36) at 69/1 in over 10, chasing v Bangladesh, 2025-02-20.",
+    "Run rate 9.2 in the 30 balls before, 3.0 in the 30 after; 0 wickets fell in those balls (Virat Kohli came in).",
+    "India made 231/4 and won."
+   ]
+  },
+  {
+   "match_id": "1529229",
+   "batter": "Rohit Sharma",
+   "date": "2026-10-03",
+   "captions": [
+    "Rohit Sharma out for 92 (85) at 141/3 in over 25, batting first v West Indies, 2026-10-03.",
+    "Run rate 8.8 in the 30 balls before, 5.0 in the 30 after; 1 wicket fell in those balls (KL Rahul came in).",
+    "India made 351/7 and lost."
+   ]
+  },
+  {
+   "match_id": "1439905",
+   "batter": "Shubman Gill",
+   "date": "2025-02-09",
+   "captions": [
+    "Shubman Gill out for 60 (52) at 136/1 in over 17, chasing v England, 2025-02-09.",
+    "Run rate 9.0 in the 30 balls before, 5.6 in the 30 after; 1 wicket fell in those balls (Virat Kohli came in).",
+    "India made 308/6 and won."
+   ]
+  },
+  {
+   "match_id": "1466425",
+   "batter": "Shubman Gill",
+   "date": "2025-03-02",
+   "captions": [
+    "Shubman Gill out for 2 (7) at 15/1 in over 3, batting first v New Zealand, 2025-03-02.",
+    "Run rate 5.29 in the 30 balls before, 3.4 in the 30 after; 2 wickets fell in those balls (Virat Kohli came in).",
+    "India made 249/9 and won."
+   ]
+  }
+ ],
+ "comparison_top3_positions": {
+  "table": [
+   {
+    "team": "India",
+    "innings": 24,
+    "dismissals": 63,
+    "S1": "27.6 (29)",
+    "_s1": 27.6,
+    "S2": "45.5 (11)",
+    "_s2": 45.5,
+    "S3": "36.4 (11)",
+    "_s3": 36.4,
+    "S4": "50.0 (8)",
+    "_s4": 50.0,
+    "S5": "25.0 (4)",
+    "_s5": null,
+    "all": "34.9 (63)",
+    "_all": 34.9
+   },
+   {
+    "team": "Australia",
+    "innings": 22,
+    "dismissals": 65,
+    "S1": "50.0 (36)",
+    "_s1": 50.0,
+    "S2": "23.1 (13)",
+    "_s2": 23.1,
+    "S3": "22.2 (9)",
+    "_s3": 22.2,
+    "S4": "40.0 (5)",
+    "_s4": 40.0,
+    "S5": "0.0 (2)",
+    "_s5": null,
+    "all": "38.5 (65)",
+    "_all": 38.5
+   },
+   {
+    "team": "England",
+    "innings": 29,
+    "dismissals": 82,
+    "S1": "45.9 (37)",
+    "_s1": 45.9,
+    "S2": "54.5 (22)",
+    "_s2": 54.5,
+    "S3": "33.3 (9)",
+    "_s3": 33.3,
+    "S4": "62.5 (8)",
+    "_s4": 62.5,
+    "S5": "16.7 (6)",
+    "_s5": 16.7,
+    "all": "46.3 (82)",
+    "_all": 46.3
+   },
+   {
+    "team": "South Africa",
+    "innings": 24,
+    "dismissals": 66,
+    "S1": "37.9 (29)",
+    "_s1": 37.9,
+    "S2": "53.8 (13)",
+    "_s2": 53.8,
+    "S3": "30.8 (13)",
+    "_s3": 30.8,
+    "S4": "50.0 (8)",
+    "_s4": 50.0,
+    "S5": "100.0 (3)",
+    "_s5": null,
+    "all": "43.9 (66)",
+    "_all": 43.9
+   },
+   {
+    "team": "New Zealand",
+    "innings": 30,
+    "dismissals": 87,
+    "S1": "41.0 (39)",
+    "_s1": 41.0,
+    "S2": "38.5 (26)",
+    "_s2": 38.5,
+    "S3": "38.5 (13)",
+    "_s3": 38.5,
+    "S4": "50.0 (8)",
+    "_s4": 50.0,
+    "S5": "100.0 (1)",
+    "_s5": null,
+    "all": "41.4 (87)",
+    "_all": 41.4
+   },
+   {
+    "team": "Pakistan",
+    "innings": 25,
+    "dismissals": 74,
+    "S1": "42.9 (42)",
+    "_s1": 42.9,
+    "S2": "63.2 (19)",
+    "_s2": 63.2,
+    "S3": "28.6 (7)",
+    "_s3": 28.6,
+    "S4": "66.7 (6)",
+    "_s4": 66.7,
+    "S5": "-",
+    "_s5": null,
+    "all": "48.6 (74)",
+    "_all": 48.6
+   },
+   {
+    "team": "Sri Lanka",
+    "innings": 24,
+    "dismissals": 70,
+    "S1": "46.7 (30)",
+    "_s1": 46.7,
+    "S2": "33.3 (21)",
+    "_s2": 33.3,
+    "S3": "45.5 (11)",
+    "_s3": 45.5,
+    "S4": "50.0 (4)",
+    "_s4": null,
+    "S5": "25.0 (4)",
+    "_s5": null,
+    "all": "41.4 (70)",
+    "_all": 41.4
+   },
+   {
+    "team": "Afghanistan",
+    "innings": 0,
+    "dismissals": 0,
+    "S1": "-",
+    "_s1": null,
+    "S2": "-",
+    "_s2": null,
+    "S3": "-",
+    "_s3": null,
+    "S4": "-",
+    "_s4": null,
+    "S5": "-",
+    "_s5": null,
+    "all": "-",
+    "_all": null
+   },
+   {
+    "team": "West Indies",
+    "innings": 19,
+    "dismissals": 56,
+    "S1": "44.4 (27)",
+    "_s1": 44.4,
+    "S2": "50.0 (14)",
+    "_s2": 50.0,
+    "S3": "33.3 (9)",
+    "_s3": 33.3,
+    "S4": "25.0 (4)",
+    "_s4": null,
+    "S5": "50.0 (2)",
+    "_s5": null,
+    "all": "42.9 (56)",
+    "_all": 42.9
+   },
+   {
+    "team": "Bangladesh",
+    "innings": 22,
+    "dismissals": 64,
+    "S1": "35.3 (34)",
+    "_s1": 35.3,
+    "S2": "57.1 (14)",
+    "_s2": 57.1,
+    "S3": "33.3 (9)",
+    "_s3": 33.3,
+    "S4": "33.3 (6)",
+    "_s4": 33.3,
+    "S5": "0.0 (1)",
+    "_s5": null,
+    "all": "39.1 (64)",
+    "_all": 39.1
+   }
+  ],
+  "india_rank": {
+   "s1": [
+    1,
+    9
+   ],
+   "s2": [
+    4,
+    9
+   ],
+   "s3": [
+    7,
+    9
+   ],
+   "s4": [
+    3,
+    7
+   ],
+   "s5": [
+    null,
+    1
+   ],
+   "all": [
+    1,
+    9
+   ]
+  }
+ },
+ "india_positions_1_3": [
+  {
+   "key": "all",
+   "n": 63,
+   "drops": 22,
+   "drop_pct": 34.9,
+   "rr_before": 5.81,
+   "rr_after": 5.63,
+   "wkts_next30": 0.59,
+   "avg_total_bat_first": 294.8,
+   "win_pct": 61.9,
+   "small_sample": false
+  },
+  {
+   "key": 1,
+   "n": 29,
+   "drops": 8,
+   "drop_pct": 27.6,
+   "rr_before": 4.59,
+   "rr_after": 4.98,
+   "wkts_next30": 0.62,
+   "avg_total_bat_first": 283.9,
+   "win_pct": 58.6,
+   "small_sample": false
+  },
+  {
+   "key": 2,
+   "n": 11,
+   "drops": 5,
+   "drop_pct": 45.5,
+   "rr_before": 6.36,
+   "rr_after": 4.84,
+   "wkts_next30": 0.45,
+   "avg_total_bat_first": 289.2,
+   "win_pct": 72.7,
+   "small_sample": false
+  },
+  {
+   "key": 3,
+   "n": 11,
+   "drops": 4,
+   "drop_pct": 36.4,
+   "rr_before": 6.53,
+   "rr_after": 6.0,
+   "wkts_next30": 0.27,
+   "avg_total_bat_first": 312.0,
+   "win_pct": 63.6,
+   "small_sample": false
+  },
+  {
+   "key": 4,
+   "n": 8,
+   "drops": 4,
+   "drop_pct": 50.0,
+   "rr_before": 7.02,
+   "rr_after": 6.51,
+   "wkts_next30": 1.0,
+   "avg_total_bat_first": 315.7,
+   "win_pct": 62.5,
+   "small_sample": false
+  },
+  {
+   "key": 5,
+   "n": 4,
+   "drops": 1,
+   "drop_pct": 25.0,
+   "rr_before": 8.8,
+   "rr_after": 9.76,
+   "wkts_next30": 0.75,
+   "avg_total_bat_first": 349.0,
+   "win_pct": 50.0,
+   "small_sample": true
+  }
+ ]
+}

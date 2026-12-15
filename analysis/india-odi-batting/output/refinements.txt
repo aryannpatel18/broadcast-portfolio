@@ -1,0 +1,136 @@
+==================== 3. MOMENTUM DROP, controlled chase finishes removed
+Excluded 12 of 58 India big-3 dismissals:
+      date            v       batter     score    at over  need  rrr  drop
+2025-02-06      England Shubman Gill   87 (96) 235/6 36.2    14 1.02 False
+2025-02-09      England Rohit Sharma  119 (90) 220/3 29.4    85 4.18  True
+2025-02-20   Bangladesh Rohit Sharma   41 (36)  69/1  9.5   160 3.98  True
+2025-02-20   Bangladesh  Virat Kohli   22 (38) 112/2 22.4   117 4.28 False
+2025-02-23     Pakistan Rohit Sharma   20 (15)  31/1  4.6   211 4.69 False
+2025-02-23     Pakistan Shubman Gill   46 (52) 100/2 17.3   142 4.37 False
+2025-03-09  New Zealand Shubman Gill   31 (50) 105/1 18.4   147 4.69  True
+2025-03-09  New Zealand  Virat Kohli     1 (2) 106/2 19.1   146 4.74 False
+2025-10-25    Australia Shubman Gill   24 (26)  69/1 10.2   168 4.24 False
+2025-12-06 South Africa Rohit Sharma   75 (73) 155/1 25.5   116 4.80  True
+2026-09-27  West Indies Shubman Gill 110 (108) 225/2 33.6    71 4.44 False
+2026-09-30  West Indies  Virat Kohli   29 (19) 320/2 32.1    86 4.82  True
+
+India big 3, per player:
+      player  old n  old drop%  new n  new drop% new rr before->after  new wk next30  small
+Rohit Sharma     23       39.1     19       31.6            5.8->5.72           0.68  False
+Shubman Gill     16       31.2     11       36.4           5.83->5.42           0.82  False
+ Virat Kohli     19       42.1     16       43.8           5.59->5.64           0.75  False
+         all     58       37.9     46       37.0           5.74->5.62           0.74  False
+
+India big 3, per stage:
+ stage  old n  old drop%  new n  new drop% new rr before->after  new wk next30  small
+     1     24       33.3     22       31.8           4.39->4.62           0.77  False
+     2     11       45.5      7       57.1           6.94->5.26           0.57  False
+     3     11       36.4      8       25.0             6.3->6.3           0.25  False
+     4      8       50.0      5       60.0            6.6->6.12           1.60  False
+     5      4       25.0      4       25.0            8.8->9.76           0.75   True
+
+India big 3, per group:
+         group  old n  old drop%  new n  new drop% new rr before->after  new wk next30  small
+  Early (1-20)     35       37.1     29       37.9           5.01->4.77           0.72  False
+  Late (36-50)      8       37.5      7       42.9           7.91->8.26           1.00  False
+Middle (21-35)     15       40.0     10       30.0           6.32->6.22           0.60  False
+
+Positions 1-3, all teams, old v new (stage cells need 5+ dismissals):
+        team  old_n  old_pct  new_n  new_pct  excluded  S1 old  S1 new  S1 n  S2 old  S2 new  S2 n  S3 old  S3 new  S3 n  S4 old  S4 new  S4 n  S5 old  S5 new  S5 n
+       India     63     34.9     51     33.3        12    27.6    25.9    27    45.5    57.1     7    36.4    25.0     8    50.0    60.0     5     NaN     NaN     4
+   Australia     65     38.5     58     39.7         7    50.0    54.8    31    23.1    16.7    12    22.2    22.2     9    40.0    40.0     5     NaN     NaN     1
+     England     82     46.3     77     48.1         5    45.9    50.0    34    54.5    52.4    21    33.3    33.3     9    62.5    62.5     8    16.7    20.0     5
+South Africa     66     43.9     57     45.6         9    37.9    40.7    27    53.8    44.4     9    30.8    36.4    11    50.0    57.1     7     NaN     NaN     3
+ New Zealand     87     41.4     57     40.4        30    41.0    45.8    24    38.5    40.0    15    38.5    20.0    10    50.0    42.9     7     NaN     NaN     1
+    Pakistan     74     48.6     55     49.1        19    42.9    45.2    31    63.2    60.0    15    28.6     NaN     4    66.7    60.0     5     NaN     NaN     0
+   Sri Lanka     70     41.4     66     39.4         4    46.7    44.4    27    33.3    30.0    20    45.5    45.5    11     NaN     NaN     4     NaN     NaN     4
+ West Indies     56     42.9     48     41.7         8    44.4    41.7    24    50.0    54.5    11    33.3    28.6     7     NaN     NaN     4     NaN     NaN     2
+  Bangladesh     64     39.1     48     33.3        16    35.3    32.0    25    57.1    45.5    11    33.3    33.3     6    33.3    20.0     5     NaN     NaN     1
+India rank old -> new (1 = lowest drop %): {'S1': ((1, 9), (1, 9)), 'S2': ((4, 9), (8, 9)), 'S3': ((7, 9), (3, 8)), 'S4': ((4, 7), (6, 7)), 'S5': ((None, 1), (None, 1)), 'all': ((1, 9), (1, 9))}
+
+==================== 2. FAIRER TAIL METRICS
+        team  innings  tail_batted  tail_runs_per_batted  tail_per100  tail_balls_per_batted  n_7down  added_after_7th  lm_batted  lm_runs_per_batted  lm_SR
+       India       24           16                  20.8        103.1                   20.1       11             30.6         20                41.4   94.9
+   Australia       22           19                  31.6         69.9                   45.2       18             29.5         20                51.5   92.7
+     England       29           23                  36.8         91.4                   40.3       21             39.1         26                46.2   95.8
+South Africa       24           18                  28.2         90.6                   31.2       15             33.5         20                50.6  116.3
+ New Zealand       30           21                  20.4         73.3                   27.8       17             35.8         28                50.1   98.6
+    Pakistan       25           18                  40.2         88.8                   45.3       17             43.5         23                53.2   89.3
+   Sri Lanka       24           20                  25.4         74.6                   34.1       18             33.7         23                52.8   98.1
+ West Indies       19           17                  33.2         83.7                   39.7       15             34.5         18                37.8   87.7
+  Bangladesh       22           17                  23.1         83.3                   27.8       17             27.5         20                46.0   77.8
+India rank (1 = highest): {'tail_runs_per_batted': (8, 9), 'tail_per100': (1, 9), 'tail_balls_per_batted': (9, 9), 'added_after_7th': (7, 9), 'lm_runs_per_batted': (8, 9), 'lm_SR': (5, 9)}
+
+==================== 4. OVERS 41-50 BATTING FIRST, by wickets lost after 40 overs
+
+0-3 lost:
+        team    split  n  runs    rr  wkts  dot  bnd  small
+     England 0-3 lost  5 123.8 12.38  1.80 17.7 27.3  False
+   Australia 0-3 lost  2 113.5 11.35  1.50 19.2 20.0   True
+ West Indies 0-3 lost  2 110.0 11.00  4.00 31.7 24.2   True
+ New Zealand 0-3 lost  3 107.0 10.70  4.67 26.1 22.8  False
+South Africa 0-3 lost  3  88.0  8.80  4.00 27.8 16.7  False
+   Sri Lanka 0-3 lost  4  83.0  8.30  3.75 29.6 15.4  False
+  Bangladesh 0-3 lost  3  72.7  7.27  3.00 29.4  9.4  False
+
+4-5 lost:
+        team    split  n  runs   rr  wkts  dot  bnd  small
+ West Indies 4-5 lost  4  91.5 9.98  4.00 33.2 22.7  False
+     England 4-5 lost  5  97.6 9.79  3.80 26.1 19.4  False
+South Africa 4-5 lost  7  91.7 9.28  3.71 31.8 17.8  False
+ New Zealand 4-5 lost  8  83.8 8.39  2.88 28.8 14.2  False
+       India 4-5 lost  6  82.7 8.27  3.17 26.9 13.9  False
+   Sri Lanka 4-5 lost  6  79.0 7.97  2.67 28.3 13.2  False
+    Pakistan 4-5 lost  5  76.0 7.76  4.00 34.4 14.3  False
+  Bangladesh 4-5 lost  6  66.8 6.82  4.83 37.7 11.0  False
+   Australia 4-5 lost  3  67.7 6.77  4.00 40.6  8.9  False
+
+6+ lost:
+        team   split  n  runs   rr  wkts  dot  bnd  small
+    Pakistan 6+ lost  1  91.0 9.10  3.00 23.3 21.7   True
+  Bangladesh 6+ lost  3  61.3 7.12  2.67 45.8 12.9  False
+       India 6+ lost  3  37.7 6.99  2.67 51.5 15.5  False
+     England 6+ lost  6  43.3 6.64  2.83 39.1 11.5  False
+ New Zealand 6+ lost  3  63.3 6.63  3.33 44.2 10.5  False
+   Sri Lanka 6+ lost  4  32.2 5.30  2.75 54.1 10.3  False
+South Africa 6+ lost  2  39.0 4.59  3.50 57.8  8.8   True
+   Australia 6+ lost  4  22.8 4.07  3.00 59.7  6.7  False
+ West Indies 6+ lost  1  17.0 3.64  3.00 64.3  7.1   True
+
+India rank per split (teams with 3+ innings): {'0-3 lost': (None, 5), '4-5 lost': (5, 9), '6+ lost': (2, 6)}
+Extra runs per innings if India matched the best side's rate in the same split: {'4-5 lost': {'best': 'West Indies', 'best_rr': np.float64(9.98), 'india_n': 6, 'india_rr': np.float64(8.27), 'extra_per_innings': np.float64(17.1)}, '6+ lost': {'best': 'Bangladesh', 'best_rr': np.float64(7.12), 'india_n': 3, 'india_rr': np.float64(6.99), 'extra_per_innings': np.float64(0.7)}}
+Across all 9 India batting-first innings: 11.6 extra runs per innings
+India's innings:
+      date          opp  lost40    split  runs  balls  wkts
+2025-02-12      England       4 4-5 lost    81     60     6
+2025-03-02  New Zealand       6  6+ lost    64     60     3
+2025-10-23    Australia       5 4-5 lost    66     60     4
+2025-11-30 South Africa       4 4-5 lost    85     60     4
+2025-12-03 South Africa       4 4-5 lost    74     60     1
+2026-01-14  New Zealand       5 4-5 lost    85     60     2
+2026-07-16      England       7  6+ lost    23     24     3
+2026-10-03  West Indies       5 4-5 lost   105     60     2
+2026-11-15  New Zealand       8  6+ lost    26     13     2
+
+India batters in overs 41-50 (all innings in scope; dot = 0 off the bat):
+             batter  runs  balls    SR  dot%  bnd%
+           KL Rahul   370    251 147.4  25.5  15.9
+          HH Pandya   110     86 127.9  50.0  18.6
+          RA Jadeja    92     79 116.5  29.1  11.4
+       Harshit Rana   101     70 144.3  35.7  18.6
+        Virat Kohli   100     66 151.5  28.8  16.7
+           AR Patel    59     60  98.3  33.3  10.0
+  Washington Sundar    48     45 106.7  26.7   8.9
+       Shubman Gill    41     33 124.2  42.4  18.2
+     Arshdeep Singh    48     29 165.5  41.4  27.6
+Nithish Kumar Reddy    28     28 100.0  32.1   7.1
+       Gurnoor Brar    26     22 118.2  36.4  13.6
+          JJ Bumrah    20     13 153.8  53.8  30.8
+            SS Iyer     4     12  33.3  66.7   0.0
+         RD Gaikwad    11     12  91.7   8.3   0.0
+     Mohammed Siraj    14     11 127.3  54.5  18.2
+       Ishan Kishan    11     11 100.0  45.5   9.1
+           A Kamboj    17      9 188.9  22.2  22.2
+     Mohammed Shami     5      8  62.5  50.0   0.0
+      Kuldeep Yadav     7      6 116.7  33.3  16.7
+  M Prasidh Krishna     0      3   0.0 100.0   0.0

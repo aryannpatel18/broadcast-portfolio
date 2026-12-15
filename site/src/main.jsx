@@ -38,6 +38,8 @@ const Contact = lazy(() => import("./pages/Contact.jsx"));
 const TypeTest = lazy(() => import("./pages/TypeTest.jsx"));
 const NotFound = lazy(() => import("./pages/NotFound.jsx"));
 const PreMatch = lazy(() => import("./pages/PreMatch.jsx"));
+const Stories = lazy(() => import("./pages/Stories.jsx"));
+const StoryGear = lazy(() => import("./pages/StoryGear.jsx"));
 
 if (new URLSearchParams(location.search).has("static")) document.documentElement.classList.add("static");
 
@@ -78,6 +80,8 @@ createRoot(document.getElementById("root")).render(
             <Route path="/players/:id" element={<S><Player /></S>} />
             <Route path="/search" element={<S><Search /></S>} />
             <Route path="/matches/pre-match" element={<S><PreMatch /></S>} />
+            <Route path="/stories" element={<S><Stories /></S>} />
+            <Route path="/stories/india-middle-order-gear" element={<S><StoryGear /></S>} />
             <Route path="/about" element={<S><About /></S>} />
             <Route path="/contact" element={<S><Contact /></S>} />
             <Route path="/type-test" element={<S><TypeTest /></S>} />
