@@ -11,6 +11,15 @@ SITE = Path(__file__).resolve().parents[1]
 S = json.loads((SITE / "src" / "data" / "stories.json").read_text(encoding="utf-8"))
 P = json.loads((SITE / "public" / "data" / "search.json").read_text(encoding="utf-8"))["players"]
 
+def teams_of(pid):
+    """Every team on the profile (the search index keeps four at most)."""
+    f = SITE / "public" / "data" / "players" / f"{pid}.json"
+    if not f.exists():
+        return set()
+    d = json.loads(f.read_text(encoding="utf-8"))
+    return set(d["teams"].values()) | set(d["teamComps"].values())
+
+
 want = {(h["player"], h["team"]) for h in S["heroStories"]}
 for s in S["showcase"]:
     if s["kind"] == "h2h":
@@ -18,8 +27,8 @@ for s in S["showcase"]:
         want |= {(g["bowler"], g["teams"][0]), (g["batter"], g["teams"][1])}
 out, missing = {}, []
 for name, team in sorted(want):
-    hits = {p["id"] for p in P if name in (p["n"], p["s"]) and team in p["tm"]}
-    if len(hits) == 1 and (SITE / "public" / "data" / "players" / f"{next(iter(hits))}.json").exists():
+    hits = {p["id"] for p in P if name in (p["n"], p["s"]) and team in teams_of(p["id"])}
+    if len(hits) == 1:
         out[name] = hits.pop()
     else:
         missing.append(f"{name} ({len(hits)} profiles)")

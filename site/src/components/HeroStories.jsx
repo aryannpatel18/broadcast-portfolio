@@ -1,5 +1,5 @@
-// Home hero: full-screen story slider. Four stories from stories.json "heroStories" (scripts/export_stories.py), each a different
-// analysis and a different marquee player. Auto-advances every 8 s; pauses on hover, keyboard focus or touch; never moves under
+// Home hero: full-screen story slider. Stories from stories.json "heroStories" (scripts/export_stories.py): new turning points, then
+// the Bumrah Captain's Call. Auto-advances every 8 s; pauses on hover, keyboard focus or touch; never moves under
 // reduced motion or ?static. Dots + arrows, swipe on touch screens. On phones each slide stacks; no text under 13px.
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
@@ -76,7 +76,7 @@ export default function HeroStories({ stories }) {
         onTouchEnd={(e) => { const dx = e.changedTouches[0].clientX - (touch.current ?? 0); if (Math.abs(dx) > 40) go(i + (dx < 0 ? 1 : -1)); touch.current = null; }}>
         <div className="showcase-track flex h-full" style={{ transform: `translateX(-${i * 100}%)` }}>
           {stories.map((s, k) => (
-            <div key={s.kind} className="w-full shrink-0 h-full" role="group" aria-roledescription="slide" aria-label={`${k + 1} of ${n}: ${s.headline}`}
+            <div key={s.id || s.kind} className="w-full shrink-0 h-full" role="group" aria-roledescription="slide" aria-label={`${k + 1} of ${n}: ${s.headline}`}
               aria-hidden={k !== i} inert={k !== i}>
               <Story s={s} />
             </div>))}
@@ -86,7 +86,7 @@ export default function HeroStories({ stories }) {
         <button type="button" className="strip-btn" onClick={() => go(i - 1)} aria-label="Previous story">←</button>
         <span className="flex items-center gap-1">
           {stories.map((s, k) => (
-            <button key={s.kind} type="button" onClick={() => go(k)} aria-label={`Show story ${k + 1}: ${s.player}`} aria-current={k === i}
+            <button key={s.id || s.kind} type="button" onClick={() => go(k)} aria-label={`Show story ${k + 1}: ${s.player}`} aria-current={k === i}
               className="w-6 h-6 flex items-center justify-center"><span className={`block w-2.5 h-2.5 rounded-full ${k === i ? "bg-live" : "bg-[color:var(--rule)]"}`} /></button>))}
         </span>
         <button type="button" className="strip-btn" onClick={() => go(i + 1)} aria-label="Next story">→</button>

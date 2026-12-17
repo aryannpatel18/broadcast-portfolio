@@ -4,7 +4,7 @@
 // matches say when they were decided. Lead = biggest of 2026 for the biggest audiences (India / Australia / England men,
 // IPL, WPL, BBL); ranked top 10 of major cricket below; tabs per competition; "All matches" adds associate T20Is.
 // Data: turning.json (scripts/export_turning.py); win lines /data/turning/<id>.json fetched on demand.
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { AnalysisArc } from "../components/arcs.jsx";
 import { useSearchParams } from "react-router-dom";
 import data from "../data/turning.json";
@@ -69,7 +69,9 @@ export default function Turning() {
   const lead = byId[data.lead[0]];
   const [q, setQ] = useState("");
   const [shown, setShown] = useState(25);
-  const [sel, setSel] = useState(null);
+  const linked = Number(sp.get("match")) || null;      // ?match=<id>: opened from a Home story, straight to that match
+  const [sel, setSel] = useState(linked);
+  const pickRef = useRef(null);
   const inT = useMemo(() => rows.filter(inTab(tab)), [tab, rows]);
   const y26 = useMemo(() => inT.filter((x) => x.kind && x.date >= "2026-01-01").sort((a, b) => Math.abs(b.swing) - Math.abs(a.swing)), [inT]);
   const top = tab === "major" ? data.top10.map((id) => featured[id]) : all ? y26.slice(0, 10) : [];
@@ -81,6 +83,12 @@ export default function Turning() {
       .join(" | ").toLowerCase().includes(s));
   }, [q, inT]);
   const pick = sel ? byId[sel] : null;
+  const arrived = Boolean(linked && pick && pick.id === linked);
+  useEffect(() => {
+    if (!arrived) return undefined;
+    const t = setTimeout(() => pickRef.current?.scrollIntoView({ block: "start" }), 150);   // after the page's own scroll to top
+    return () => clearTimeout(t);
+  }, [arrived]);
   const setTab = (k) => { setSp(k === "major" ? {} : { for: k }, { replace: true }); setShown(25); setSel(null); };
 
   return (
@@ -140,7 +148,7 @@ export default function Turning() {
       </section>
 
       {pick && (
-        <div className="mt-8">
+        <div className="mt-8 scroll-mt-20" ref={pickRef}>
           <div className="flex justify-between items-baseline gap-3">
             <h3 className="display text-sm">{label(pick)} · {fmtDate(pick.date)} · {pick.comp}{pick.indicative ? " · indicative" : ""}</h3>
             <button className="display text-xs border border-rule px-2 py-1 hover:text-live" onClick={() => setSel(null)}>Close</button>

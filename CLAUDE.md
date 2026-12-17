@@ -211,6 +211,14 @@ Its accuracy rules were copied here (see Data rules). The look is deliberately d
   milestone, partnership, projected, chase; ball chips) driven by `scripts/export_live.py` (MATCHES list, win chance from
   public/data/turning/<id>.json p[n_del], turning card) -> public/data/live/<id>.json + live.json (sample) + liveIndex.json
   (picker, `home` = Home mini replay). Runs after export_turning. Page: replay 1x/2x/4x, timeline markers; Home `LiveMini`.
+- **Refresh to 16 Dec 2026 + Home changes (17 Dec 2026, branch `redesign-navy-gold`):** after `refresh.py`, rerun the win-chance models (order in
+  WIN-CHANCE SHRINKAGE above, then bbl_preview analysis/extra/write_findings and wpl_preview analysis/write_findings), then
+  `refresh.py --offline`. BBL preview "last season" = last FINISHED season. `export_matches.py` hashes the win-chance figures, so
+  re-scored matches are rewritten. Initials badges removed; names in the Home carousels link to profiles (`PlayerName.jsx`,
+  `export_player_links.py` -> playerLinks.json, runs last). Hero = new turning points since HERO_FROM (15+ pts, winning side, no marquee
+  filter, 3 at most) + the fixed Bumrah Captain's Call (HERO_CALL) in export_stories.py: move HERO_FROM on at the next refresh.
+  Runs in a hero headline are the batter's own (`own_share`). `/analysis/turning-points?match=<id>` opens that match.
+  Home order: hero, Live notes, Big moments, Best matchups, Broadcast graphics, Stat packs.
 - **Next:** pages one at a time, each analysis -> findings -> review first. Suggested order: Pre-match notes, Live notes,
   Graphics package, Storylines, WPL, About/Contact.
 

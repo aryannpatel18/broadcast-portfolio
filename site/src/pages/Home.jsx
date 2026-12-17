@@ -1,5 +1,5 @@
-// Home (9 Dec 2026): a small name line (Layout), the full-screen story slider (4 marquee stories, 4 analyses), the proof strip,
-// then Best matchups -> Big moments -> Broadcast graphics (the 16:9 showcase; stacked cards on phones) -> upcoming stat packs.
+// Home (9 Dec 2026): a small name line (Layout), the full-screen story slider (new turning points + the Bumrah Captain's Call), the proof strip,
+// then Live notes -> Big moments -> Best matchups -> Broadcast graphics (the 16:9 showcase; stacked cards on phones) -> upcoming stat packs.
 // Every name and number comes from generated JSON: stories.json (scripts/export_stories.py), home.json,
 // public/data/matchups.json (scripts/export_matchups.py). Marquee players: data/marquee_players.csv.
 import { Link } from "react-router-dom";
@@ -140,9 +140,9 @@ export default function Home() {
     <div className="wrap pt-2 md:pt-4">
       <Hero />
       <Proof />
-      <Matchups />
       <LiveNotes />
       <Moments />
+      <Matchups />
       <Graphics />
       <Upcoming />
     </div>
