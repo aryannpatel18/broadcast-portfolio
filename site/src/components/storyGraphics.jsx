@@ -246,4 +246,57 @@ export function G6({ s, social }) {
   );
 }
 
-export const GRAPHICS = { g1: G1, g2: G2, g3: G3, g4: G4, g5: G5, g6: G6 };
+/* G7 Vizag and Bengaluru: run rate before and after Rohit's wicket, then overs 41-50 against India's rate without the big three in.
+   Every bar is drawn on the same scale, from 0. */
+export function G7({ s, social }) {
+  const { matches, reference, verify } = s.g7;
+  const big = !!social;
+  const max = Math.max(reference.rr, ...matches.flatMap((m) => [m.before.rr, m.after.rr, m.last10.rr]));
+  const w = (v) => `${(v / max) * 100}%`;
+  const label = { color: C.dim, fontSize: big ? 18 : 13 };
+  const wkts = (n) => `${n} wicket${n === 1 ? "" : "s"}`;
+  const row = (name, x, col, extra) => (
+    <div>
+      <div className="flex items-baseline justify-between gap-3">
+        <span style={label}><b style={{ color: col }}>{name}</b>{extra ? <b style={{ color: C.ink }}> · {extra}</b> : null}</span>
+        <span className="display leading-none" style={{ color: col, fontSize: big ? 56 : 30 }}>{x.rr.toFixed(2)}</span>
+      </div>
+      <div className="mt-1" style={{ background: C.panel, height: big ? 22 : 12 }}><div className="h-full" style={{ width: w(x.rr), background: col }} /></div>
+    </div>);
+  return (
+    <Frame id="g7" social={social} flag={verify && <Verify />} title="Two matches, same shape"
+      footer={`Data: Cricsheet / official scorecards | India v ${matches[0].opponent}, ${matches.map((m) => new Date(m.date).getUTCDate()).join(" & ")} ${fmtDate(matches[1].date).slice(3)} | aryananalyst.com`}
+      sub="India's runs an over: the 60 balls before Rohit's dismissal, and every ball after it.">
+      <div className="flex flex-col h-full justify-between" style={{ gap: big ? 14 : 22 }}>
+        <div className={big ? "grid grid-cols-2 gap-10" : "grid sm:grid-cols-2 gap-x-8 gap-y-6"}>
+          {matches.map((m) => (
+            <div key={m.date} className="min-w-0 flex flex-col" style={{ gap: big ? 16 : 10 }}>
+              <div className="border-b pb-1" style={{ borderColor: C.rule }}>
+                <span className="font-extrabold" style={{ fontSize: big ? 24 : 18 }}>{m.place}</span>
+                <span style={label}> · {m.total}{m.wickets === 10 ? " all out" : `/${m.wickets}`} · Rohit out at {m.rohit_out.score}/{m.rohit_out.wkts}, {m.rohit_out.over} ov</span>
+              </div>
+              {row("Before", m.before, C.ink)}
+              {row("After", m.after, C.india, `${wkts(m.after.wkts)} lost in ${m.after.balls} balls`)}
+            </div>))}
+        </div>
+        <div>
+          <div className="font-bold mb-2" style={{ fontSize: big ? 19 : 15 }}>Overs 41-50, with none of Rohit, Kohli or Gill batting at the start of over 41</div>
+          <div className="relative flex flex-col" style={{ gap: 6, paddingTop: big ? 26 : 22 }}>
+            {matches.map((m) => (
+              <div key={m.date} className="flex items-center" style={{ height: big ? 36 : 26, background: C.panel }}>
+                <div className="h-full flex items-center justify-between gap-2 px-2" style={{ width: w(m.last10.rr), background: C.india, color: "#111" }}>
+                  <span className="font-bold truncate" style={{ fontSize: big ? 19 : 13 }}>{m.place}</span>
+                  <span className="display leading-none" style={{ fontSize: big ? 28 : 18 }}>{m.last10.rr.toFixed(2)}</span>
+                </div>
+              </div>))}
+            <div className="absolute bottom-0" style={{ left: w(reference.rr), top: big ? 20 : 17, borderLeft: `2px dashed ${C.ink}` }} />
+            <div className="absolute top-0 whitespace-nowrap font-bold" style={{ right: `calc(100% - ${w(reference.rr)})`, color: C.ink, fontSize: big ? 16 : 12 }}>
+              India since Jan 2025: {reference.rr.toFixed(2)} <span className="font-normal" style={{ color: C.dim }}>(n {reference.n})</span></div>
+          </div>
+        </div>
+      </div>
+    </Frame>
+  );
+}
+
+export const GRAPHICS = { g1: G1, g2: G2, g3: G3, g4: G4, g5: G5, g6: G6, g7: G7 };

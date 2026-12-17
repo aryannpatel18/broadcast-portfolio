@@ -24,10 +24,16 @@ export const COPY = {
     "So India's middle order can bat. When there's a rebuild to do, they do it well. It's the other job, cashing in on a big start, that they haven't got right yet.",
   ],
   COPY_5: [
-    "One more pattern stood out. Three times in this period India made a big score batting first and still lost: 358 against South Africa, 351 against West Indies and 284 against New Zealand. That isn't a batting problem. The bowling piece is next.",
+    "One more pattern stood out. Three times between January 2025 and 12 December 2026, India made a big score batting first and still lost: 358 against South Africa, 351 against West Indies and 284 against New Zealand. That isn't a batting problem. The bowling piece is next.",
+  ],
+  COPY_7: [
+    "Three days later in Bengaluru, India won by 96 runs. 397 for 8 looks like the opposite of a problem. Look at the shape of it, though.",
+    "Rohit was out for 179 at 287 for 3 in the 36th over. In the 65 balls before that, India scored 100. In the 86 balls after it, they scored 110 and lost five wickets.",
+    "The middle order wasn't the issue this time. Kishan's 64 off 46 was exactly the push this story says India usually miss. The slowdown came at the end. India started the last 10 overs with six wickets in hand and made about 73 off them.",
+    "Since 2025, when none of Rohit, Kohli or Gill is batting at the start of over 41, India score 7.72 an over in the last 10. Bengaluru came in just under it, at 7.30. Sri Lanka's chase fell apart, so it didn't cost India. On a closer night, it would have.",
   ],
   COPY_METHOD: [
-    "Data: Cricsheet ball-by-ball, men's ODIs, 1 January 2025 to 12 December 2026. The Vizag match on 13 December falls after this window. It's used only for the introduction.",
+    "Data: Cricsheet ball-by-ball, men's ODIs, 1 January 2025 to 12 December 2026. The Vizag and Bengaluru matches on 13 and 16 December fall after this window. They're used only for the introduction and the Bengaluru chapter.",
     "Teams: India, Australia, England, South Africa, New Zealand, Pakistan, Sri Lanka, West Indies and Bangladesh. Afghanistan aren't included because Cricsheet doesn't publish their matches.",
     "Positions are by batting order: top three = 1 to 3, middle = 4 to 7.",
     "No-result, abandoned and reduced-overs innings are excluded (23 innings, three of them India's), which leaves 219 innings.",

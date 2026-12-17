@@ -1,6 +1,6 @@
 """Story: "India's middle order shifts down a gear" -> src/data/stories/india-middle-order-gear.json
 
-Reads ONLY the analysis outputs in analysis/india-odi-batting/output/ (part0..part5 json, vizag.json) plus
+Reads ONLY the analysis outputs in analysis/india-odi-batting/output/ (part0..part5 json, vizag.json, bengaluru.json, two_matches.json) plus
 balls.parquet / innings.parquet for the Lord's timeline. Rate stats only (fairness check: part0_fairness.json).
 Run with -I. Rebuild the analysis first: python -I analysis/india-odi-batting/fairness.py (reruns middle_order.py).
 """
@@ -111,6 +111,19 @@ g4 = dict(match_id=lord["match_id"], date=lord["date"], opponent=lord["opponent"
 g6 = [dict(total=d["total"].split("/")[0], score=d["total"], opponent=d["opponent"], date=d["date"], venue=d["venue"])
       for d in sorted(p5["defeats"], key=lambda d: -int(d["total"].split("/")[0])) if d["verdict"] == "bowling/defence"]
 
+# G7 Vizag and Bengaluru side by side (two_matches.py, ball by ball from Cricsheet) and the story window's overs 41-50 rate with
+# none of Rohit, Kohli or Gill in at the start of over 41 (chapter1b.json, india_splits)
+tm, beng = load(AN / "two_matches.json"), load(AN / "bengaluru.json")
+split = load(AN / "chapter1b.json")["india_splits"]["Rohit/Kohli/Gill batting at start of over 41"]["no"]
+assert (split["rr"], split["n"]) == (tm["reference"]["rr"], tm["reference"]["n"]), "reference rate: chapter1b.json and two_matches.json disagree"
+PLACE = {"Visakhapatnam": "Vizag"}
+cards = {viz["match"]["date"]: viz, beng["match"]["date"]: beng}
+g7 = dict(matches=[dict(place=PLACE.get(m["venue"], m["venue"]), date=m["date"], opponent=m["opponent"], total=cards[m["date"]]["match"]["total"],
+                        wickets=cards[m["date"]]["match"]["wickets"], result=cards[m["date"]]["chase"]["result"], rohit_out=m["rohit_out"],
+                        before=m["before60"], after=m["after"], last10=m["last10"], at40=m["at40"]) for m in tm["matches"]],
+          reference=dict(rr=split["rr"], n=split["n"]),
+          verify=has_todo(beng) or has_todo(tm) or bool(tm["scorecard_differences"]))
+
 # Methodology numbers: innings per team, exclusions (same rule as analysis.py)
 excl = inn.copy()
 chase_ov = excl[excl.inn == 2].set_index("match_id").target_overs
@@ -138,6 +151,6 @@ g4["rrr_at_handover"] = round(g4["need_at_handover"] / g4["balls_left_at_handove
 
 story = dict(slug="india-middle-order-gear", footer="Data: Cricsheet | Men's ODIs, 1 Jan 2025 - 12 Dec 2026 | aryananalyst.com",
              g1=g1, g2=dict(rows=g2, faster=faster, teams=len(g2)), g3=g3, g4=g4,
-             g5=dict(rows=g5, title=g5_title), g6=g6, method=method)
+             g5=dict(rows=g5, title=g5_title), g6=g6, g7=g7, method=method)
 (OUT / "india-middle-order-gear.json").write_text(json.dumps(story, indent=1, default=str), encoding="utf-8")
-print("story json:", OUT / "india-middle-order-gear.json", "| vizag verify:", g1["verify"], "| G5 title:", g5_title)
+print("story json:", OUT / "india-middle-order-gear.json", "| vizag verify:", g1["verify"], "| G7 verify:", g7["verify"], "| G5 title:", g5_title)

@@ -1,0 +1,30 @@
+{
+  "_note": "India v Sri Lanka, 2nd ODI, Bengaluru, 16 Dec 2026. Entered by Aryan from the official scorecard, then checked ball by ball against Cricsheet match 1529236 on 17 Dec 2026 (two_matches.py): no differences. Outside the story window (1 Jan 2025 - 12 Dec 2026): used only in G7 and the Bengaluru chapter.",
+  "match": {"date": "2026-12-16", "team": "India", "opponent": "Sri Lanka", "venue": "Bengaluru", "total": 397, "wickets": 8, "overs": "50"},
+  "batting": [
+    {"pos": 1, "name": "Rohit Sharma", "runs": 179, "balls": 122, "how_out": "c Rathnayake b Chameera"},
+    {"pos": 2, "name": "Shubman Gill", "runs": 52, "balls": 50, "how_out": "c Hasaranga b Wellalage"},
+    {"pos": 3, "name": "Virat Kohli", "runs": 11, "balls": 12, "how_out": "c Wellalage b Madushanka"},
+    {"pos": 4, "name": "Ishan Kishan", "runs": 64, "balls": 46, "how_out": "c Shanaka b Madushanka"},
+    {"pos": 5, "name": "KL Rahul", "runs": 34, "balls": 27, "how_out": "b A Fernando"},
+    {"pos": 6, "name": "Washington Sundar", "runs": 12, "balls": 9, "how_out": "c Nissanka b A Fernando"},
+    {"pos": 7, "name": "Nitish Kumar Reddy", "runs": 29, "balls": 24, "how_out": "c Madushanka b Shanaka"},
+    {"pos": 8, "name": "Ravindra Jadeja", "runs": 6, "balls": 6, "how_out": "not out"},
+    {"pos": 9, "name": "Gurnoor Brar", "runs": 0, "balls": 3, "how_out": "b Shanaka"},
+    {"pos": 10, "name": "Mohammed Siraj", "runs": 0, "balls": 1, "how_out": "not out"},
+    {"pos": 11, "name": "Jasprit Bumrah", "runs": null, "balls": null, "how_out": "did not bat"}
+  ],
+  "extras": 10,
+  "extras_by_type": {"legbyes": 2, "wides": 8},
+  "fall_of_wickets": [
+    {"wkt": 1, "score": 143, "player": "Shubman Gill", "over": "19.1"},
+    {"wkt": 2, "score": 187, "player": "Virat Kohli", "over": "24.5"},
+    {"wkt": 3, "score": 287, "player": "Rohit Sharma", "over": "35.4"},
+    {"wkt": 4, "score": 320, "player": "Ishan Kishan", "over": "39.3"},
+    {"wkt": 5, "score": 340, "player": "Washington Sundar", "over": "41.5"},
+    {"wkt": 6, "score": 385, "player": "KL Rahul", "over": "47.2"},
+    {"wkt": 7, "score": 396, "player": "Nitish Kumar Reddy", "over": "49.2"},
+    {"wkt": 8, "score": 396, "player": "Gurnoor Brar", "over": "49.5"}
+  ],
+  "chase": {"team": "Sri Lanka", "score": 301, "wickets": 10, "overs": "39.4", "result": "India won by 96 runs"}
+}

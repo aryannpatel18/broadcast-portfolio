@@ -1,6 +1,6 @@
 // /stories/india-middle-order-gear. Data: data/stories/india-middle-order-gear.json (scripts/export_story_gear.py,
 // from analysis/india-odi-batting). Rate stats only (fairness check). Copy: india-middle-order-gear.copy.js (Aryan). Layout parts: components/storyLayout.jsx.
-// ?only=g1..g6&stage=social renders one graphic at 1200x675 for scripts/export_story_png.mjs.
+// ?only=g1..g7&stage=social renders one graphic at 1200x675 for scripts/export_story_png.mjs.
 import { Fragment, useRef } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import s from "../data/stories/india-middle-order-gear.json";
@@ -29,6 +29,7 @@ const CHAPTERS = [
   { id: "big-start", title: "After a big start", copy: "COPY_2", g: "g3", share: `When India's top three make 150+, numbers 4 to 7 score at ${big.sr} per 100 balls: ${ord(big.rank)} of ${s.g3.length} teams.` },
   { id: "lords", title: "Case study: Lord's", copy: "COPY_3", g: "g4", share: `Lord's: India were ${s.g4.handover.score}/${s.g4.handover.wkts} chasing ${s.g4.target}, then lost ${s.g4.window_wkts} wickets in 60 balls.` },
   { id: "fair-play", title: "Fair play", copy: "COPY_4", g: "g5", share: `When India's top three have an ordinary day, numbers 4 to 7 score at ${plain.sr} per 100 balls: ${ord(plain.rank)} of ${s.g5.rows.length} teams.` },
+  { id: "bengaluru", title: "Three days later: Bengaluru", copy: "COPY_7", g: "g7", share: `India's run rate before and after Rohit's wicket: ${s.g7.matches.map((m) => `${m.place} ${m.before.rr} then ${m.after.rr}`).join(", ")}.` },
   { id: "next", title: "What's next", copy: "COPY_5", g: "g6", share: `Totals India posted batting first and still lost: ${s.g6.map((d) => d.total).join(", ")}.` },
 ];
 const IDS = CHAPTERS.map((c) => c.id);
@@ -103,7 +104,9 @@ export default function StoryGear() {
           <li><b>Handover:</b> the first ball a number-4 (or lower) batter is at the crease, counted when the top order has batted 10+ overs.</li>
           <li><b>Exclusions:</b> no-result and abandoned matches, and {M.excluded_reduced} reduced-overs innings for these teams. India's:{" "}
             {M.excluded_india.map((e) => `${e.score} v ${e.opponent}, ${fmtDate(e.date)}`).join("; ")}.</li>
-          <li><b>Visakhapatnam, {fmtDate(s.g1.match.date)}</b> falls after the window: it is shown only in the opening graphic and is in none of the other numbers.</li>
+          <li><b>Visakhapatnam, {fmtDate(s.g1.match.date)}, and Bengaluru, {fmtDate(s.g7.matches[1].date)}</b> fall after the window: they are shown only in the opening graphic and the Bengaluru chapter, and are in none of the other numbers.</li>
+          <li><b>Before and after Rohit:</b> all runs an over, extras included. Before = the 60 legal balls up to and including his dismissal; after = every ball that followed.</li>
+          <li><b>The {s.g7.reference.rr} line:</b> India's overs 41-50 in the window when none of Rohit, Kohli or Gill was batting at the start of over 41 ({s.g7.reference.n} innings).</li>
           <li><b>Small samples:</b> teams with fewer than 5 innings in a group are marked and shaded lighter (G3: {s.g3.filter((r) => r.small).map((r) => r.team).join(", ") || "none"}).</li>
           <li><b>Lord's</b> was a chase of {s.g4.target}: {s.g4.need_at_handover} needed at {s.g4.rrr_at_handover} an over at the handover, so wickets were part of the risk.</li>
         </ul>
