@@ -5,7 +5,7 @@ Data through 2026-12-16. Tick each line on ESPNcricinfo. When all are done, set 
 ## Milestones (official total + later matches in the data)
 
 - none
-- dropped (coverage gap): RA Jadeja 3,000 ODI runs: data gap: India have played 1 since the data ends
+- dropped (coverage gap): RA Jadeja 3,000 ODI runs: India v Afghanistan 13 Jun 2026 (Afghanistan match: withheld by Cricsheet); India v Afghanistan 17 Jun 2026 (Afghanistan match: withheld by Cricsheet); India v Afghanistan 20 Jun 2026 (Afghanistan match: withheld by Cricsheet)
 
 ## Did you know facts
 

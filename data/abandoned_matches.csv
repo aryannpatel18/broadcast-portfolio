@@ -1,0 +1,6 @@
+# Matches abandoned WITHOUT A BALL BOWLED. There is no ball-by-ball data for them to be missing, so the data-gap check
+# (packs/recent.py) skips every match listed here. They still count as a "no result" in results and head-to-head records.
+# Only add a match when the source says no ball was bowled: one that started and was then washed out IS a data gap.
+# Matched on date + competition + the two teams (either order). competition = our key (odi_m, t20i_w, test_m, bbl ...).
+date,competition,team1,team2,venue,evidence
+2026-11-10,odi_m,New Zealand,India,"Seddon Park, Hamilton","3rd ODI, Cricinfo 1539439: no play was possible due to rain (https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_2026%E2%80%9327)"

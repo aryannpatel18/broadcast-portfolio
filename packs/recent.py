@@ -45,6 +45,16 @@ def rows():
 
 
 @lru_cache(None)
+def gap_rows():
+    """rows() without the matches abandoned before a ball was bowled (data/abandoned_matches.csv): they have no ball-by-ball
+    data to miss, so they are never a data gap. Results and head to heads keep using rows(), where they are a "no result"."""
+    a = pd.read_csv(DATA / "abandoned_matches.csv", comment="#", dtype=str)
+    skip = {(x.date, x.competition, frozenset((x.team1, x.team2))) for x in a.itertuples()}
+    return tuple(df[[(x.date, x.competition, frozenset((x.team1, x.team2))) not in skip for x in df.itertuples()]].reset_index(drop=True) if len(df) else df
+                 for df in rows())
+
+
+@lru_cache(None)
 def frame(comp):
     """Usable rows of one competition, shaped like matches()."""
     ok, _ = rows()
@@ -73,7 +83,7 @@ def with_recent(m, comp):
 
 def gap(comp, teams, pair=False):
     """Matches in this competition since Cricsheet's data ends: involving any of `teams`, or between them (pair)."""
-    ok, pend = rows()
+    ok, pend = gap_rows()
 
     def pick(df):
         df = df[df.competition == comp]
@@ -91,7 +101,7 @@ def gap_list(comp, teams, pair=False):
     our dates and Cricsheet simply doesn't have it (17 Dec 2026)."""
     through = f"{matches().date.max():%Y-%m-%d}"
     out = []
-    for df in rows():
+    for df in gap_rows():
         for x in df[df.competition == comp].itertuples():
             if ({x.team1, x.team2} == set(teams)) if pair else (x.team1 in teams or x.team2 in teams):
                 out.append({"date": x.date, "team1": x.team1, "team2": x.team2, "later": x.date > through})

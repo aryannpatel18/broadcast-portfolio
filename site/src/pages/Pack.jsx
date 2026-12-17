@@ -227,7 +227,7 @@ function PackBody({ p }) {
       <Section id="milestones" title="Milestones within reach" note={`From official career totals (Wikipedia infobox, source per player) plus later matches in the data. To verify before air.${p.officialCoverage?.missing?.length ? ` No official totals yet for: ${p.officialCoverage.missing.join(", ")}.` : ""}${p.officialCoverage?.note ? ` ${p.officialCoverage.note}.` : ""}`}>
         {p.milestones.length ? (
           <ul>{p.milestones.map((x) => <Milestone key={x.player + x.what} x={x} />)}</ul>
-        ) : <p className="text-steel">{p.milestonesDropped?.some((x) => x.why.startsWith("data gap")) ? "Hidden: matches that aren't in our data could change them." : "None within reach."}</p>}
+        ) : <p className="text-steel">{p.milestonesDropped?.length ? "Hidden: matches that aren't in our data could change them." : "None within reach."}</p>}
       </Section>
 
       <Section title="Captains">

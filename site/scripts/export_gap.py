@@ -10,9 +10,9 @@ from pathlib import Path
 SITE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(SITE.parent))
 from packs.data import matches  # noqa: E402
-from packs.recent import gap, gap_list, rows  # noqa: E402
+from packs.recent import gap, gap_list, gap_rows  # noqa: E402
 
-ok, pend = rows()
+ok, pend = gap_rows()
 by = {}
 for df in (ok, pend):
     for x in df.itertuples():

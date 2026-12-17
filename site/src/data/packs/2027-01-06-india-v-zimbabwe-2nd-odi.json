@@ -35,14 +35,12 @@
  },
  "dataGap": {
   "India": {
-   "n": 1,
-   "covered": 1,
+   "n": 0,
+   "covered": 0,
    "pending": 0,
-   "last": "2026-11-10",
-   "total": 1,
-   "by": {
-    "odi_m": 1
-   }
+   "last": null,
+   "total": 0,
+   "by": {}
   },
   "Zimbabwe": {
    "n": 0,
@@ -1009,7 +1007,7 @@
   {
    "player": "Ravindra Jadeja",
    "what": "3,000 ODI runs",
-   "why": "data gap: India have played 1 since the data ends"
+   "why": "India v Afghanistan 13 Jun 2026 (Afghanistan match: withheld by Cricsheet); India v Afghanistan 17 Jun 2026 (Afghanistan match: withheld by Cricsheet); India v Afghanistan 20 Jun 2026 (Afghanistan match: withheld by Cricsheet)"
   }
  ],
  "facts": {

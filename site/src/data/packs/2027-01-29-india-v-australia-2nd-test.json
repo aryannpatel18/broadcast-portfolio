@@ -39,10 +39,8 @@
    "covered": 0,
    "pending": 0,
    "last": null,
-   "total": 1,
-   "by": {
-    "odi_m": 1
-   }
+   "total": 0,
+   "by": {}
   },
   "Australia": {
    "n": 0,
