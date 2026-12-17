@@ -1,6 +1,7 @@
 /* On-air graphic templates. Each takes one entry from src/data/graphics.json; every number comes from that JSON. */
 import { StageTitle, Strap } from "./Stage.jsx";
 import { fmtDate } from "../lib/format.js";
+import PlayerName from "./PlayerName.jsx";
 
 // Studio palette (design brief v2): panels are dark navy, key numbers gold.
 const BONE = "#141d36", INK = "#F5F3EE", LIVE = "#E8B04B", STEEL = "#8b93a7", LINE = "#F5F3EE";
@@ -577,20 +578,18 @@ export function PhaseGapCard({ x }) {
   );
 }
 
-/* Head-to-head face-off (Home showcase): bowler and batter in team colours (role colours when the data has none), monograms,
+/* Head-to-head face-off (Home showcase): bowler and batter in team colours (role colours when the data has none), names linked to profiles,
    the dismissals or runs as the one big number, mirrored bars against the batter's record v everyone else, the on-air verdict.
    g = one matchup from public/data/matchups.json. */
 export function FaceOff({ g }) {
   const L = g.line || Object.values(g.lines || {})[0] || {};
   const bat = g.h2h?.edge === "batter";
   const rows = (g.h2h?.compare || []).filter((r) => r.a != null && r.b != null).slice(0, 3);
-  const ini = (n) => n.split(/\s+/).filter(Boolean).map((t, i, a) => (i === 0 || i === a.length - 1 ? t[0] : "")).join("").toUpperCase();
   const side = (name, role, team, col, right) => (
     <div className="flex items-center gap-8 px-[56px]" style={{ flex: 1, height: 200, background: col || (right ? "#2459D6" : "#C8102E"), flexDirection: right ? "row-reverse" : "row", textAlign: right ? "right" : "left" }}>
-      <div className="flex items-center justify-center shrink-0" style={{ width: 130, height: 130, borderRadius: 999, border: "6px solid #fff", fontFamily: "Anton", fontSize: 58 }}>{ini(name)}</div>
       <div>
         <div className="display text-[30px] tracking-wider" style={{ opacity: 0.85 }}>{role}{team ? ` · ${team}` : ""}</div>
-        <div className="font-extrabold text-[64px] leading-[1.02] uppercase">{name}</div>
+        <div className="font-extrabold text-[64px] leading-[1.02] uppercase"><PlayerName name={name} className="!decoration-[3px] !underline-offset-[10px]" /></div>
       </div>
     </div>
   );

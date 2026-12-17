@@ -3,12 +3,11 @@
 // reduced motion or ?static. Dots + arrows, swipe on touch screens. On phones each slide stacks; no text under 13px.
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
+import PlayerName from "./PlayerName.jsx";
 import { CompareBars, WinLine } from "./stats.jsx";
 import { fmtDate } from "../lib/format.js";
 
 const STILL = () => typeof window !== "undefined" && (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches || new URLSearchParams(window.location.search).has("static"));
-
-const initials = (n = "") => { const t = n.split(/\s+/).filter(Boolean); return ((t[0]?.[0] || "") + (t.length > 1 ? t[t.length - 1][0] : "")).toUpperCase(); };
 
 function Chart({ s }) {
   const c = s.chart;
@@ -29,8 +28,7 @@ function Story({ s }) {
       <div className="wrap grid grid-cols-1 lg:grid-cols-12 lg:gap-x-10 gap-y-8 items-center">
         <div className="lg:col-span-6 min-w-0">
           <div className="flex items-center gap-3 flex-wrap">
-            <span className="hero-badge" aria-hidden="true">{initials(s.player)}</span>
-            <span className="min-w-0"><span className="block font-bold text-[16px] leading-tight">{s.player}</span>
+            <span className="min-w-0"><PlayerName name={s.player} className="block font-bold text-[16px] leading-tight" />
               <span className="block text-[13px] text-steel">{s.team}</span></span>
             <span className="hero-chip">{s.label}</span>
           </div>
