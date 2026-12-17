@@ -21,7 +21,7 @@ ROOT = SITE.parent
 sys.path.insert(0, str(ROOT))
 from packs.data import coverage, deliveries, matches, player_names, slugify  # noqa: E402
 from packs.display import full_name, short_ground  # noqa: E402
-from packs.recent import gap  # noqa: E402
+from packs.recent import gap, gap_words  # noqa: E402
 from packs.sections import MATCHUP_MIN  # noqa: E402
 from packs.current_squads import current_squads  # noqa: E402
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -91,9 +91,9 @@ def gap_player(pid, comps, team=None):
         else:
             g = gap(c, (t,))
         if g["n"]:
-            return f"{g['n']} {CL[c]} match{'es' if g['n'] != 1 else ''} for {t} since the data ends" if c not in NEW_SEASON else f"{CL[c]} matches since the data ends"
+            return f"{t}, {gap_words(c, t, CL[c])}" if c not in NEW_SEASON else f"{CL[c]} matches not in our data"
     if team and len(comps) == 1 and gap(comps[0], (team,))["n"]:
-        return f"{gap(comps[0], (team,))['n']} match(es) for {team} since the data ends"
+        return f"{team}, {gap_words(comps[0], team, CL[comps[0]])}"
     return None
 
 
@@ -101,9 +101,9 @@ def gap_pair(a, b, comps):
     ta, tb = teams_of(a, comps), teams_of(b, comps)
     for c in set(ta) & set(tb):
         if c in NEW_SEASON and gap(c, tuple(set(M[M.comp == c].team1)))["n"]:
-            return f"both play {CL[c]}, which has matches since the data ends"
+            return f"both play {CL[c]}, which has matches not in our data"
         if ta[c] != tb[c] and gap(c, (ta[c], tb[c]), True)["n"]:
-            return f"{ta[c]} and {tb[c]} have met since the data ends"
+            return f"{ta[c]} and {tb[c]} have met in a match not in our data"
     return None
 
 
@@ -217,7 +217,7 @@ def opener(fx, key):
     if not p or not p.get("published"):
         return None
     g = p.get("dataGap", {})
-    n = [f"{t} have played {x['n']} since the data ends" for t, x in g.items() if x["n"]]
+    n = [f"{t}, {gap_words(fx.competition, t, CL[fx.competition])}" for t, x in g.items() if x["n"]]
     h, v = p["h2h"], p["venue"]
     c = coverage(fx.competition, (fx.team1, fx.team2), True, h["since"], END) if h["since"] else {"status": "unchecked", "note": "no meetings in the data"}
     return {"id": f"{key}-opener", "template": "opener", "title": f"{fx.team1} v {fx.team2}, {fx.match_no}", "teams": [fx.team1, fx.team2], "date": fx.date,

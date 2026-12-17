@@ -47,7 +47,7 @@ function SeriesSet({ s }) {
       {s.held.length || s.heldMatchups ? (
         <Caveat className="mt-3" label="Held back by the data gap">
           {s.held.length ? <>{s.held.join("; ")}. </> : null}
-          {s.heldMatchups ? `${s.heldMatchups} matchup${s.heldMatchups === 1 ? "" : "s"} hidden because the two players' teams may have met since the data ends.` : ""}
+          {s.heldMatchups ? `${s.heldMatchups} matchup${s.heldMatchups === 1 ? "" : "s"} hidden because the two players' teams may have met in a match that isn't in our data.` : ""}
         </Caveat>) : null}
       {s.starGraphic || s.facts.length ? (
         <div className="mt-12">

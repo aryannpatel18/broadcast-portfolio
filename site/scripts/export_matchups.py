@@ -96,7 +96,7 @@ def cards_for(tab):
         if tab["teams"]:
             a, b = tab["teams"]
             if gap(c, (a, b), True)["n"]:
-                held.append(f"{lab}: {a} and {b} have met since the data ends ({END:%d %b %Y})")
+                held.append(f"{lab}: {a} and {b} have met in a match not in our data")
                 continue
             x = x[((x.batting_team == a) & (x.bowling_team == b)) | ((x.batting_team == b) & (x.bowling_team == a))]
         cnt = x.groupby(["batter_id", "bowler_id"]).ball_faced.sum()
@@ -105,7 +105,7 @@ def cards_for(tab):
             last = g.sort_values("date").iloc[-1]
             bat_team, bowl_team = last.batting_team, last.bowling_team
             if not tab["teams"] and gap(c, (bat_team, bowl_team), True)["n"]:
-                held.append(f"{lab}: {bowl_team} v {bat_team} have met since the data ends")
+                held.append(f"{lab}: {bowl_team} v {bat_team} have met in a match not in our data")
                 continue
             bn, wn = nm(bt, last.batter), nm(bw, last.bowler)
             # the comparison: the batter against everyone else in the same competition (international tabs: all opponents)

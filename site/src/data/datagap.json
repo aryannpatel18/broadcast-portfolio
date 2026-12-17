@@ -6,13 +6,41 @@
     "n": 2,
     "covered": 2,
     "pending": 0,
-    "last": "2026-11-17"
+    "last": "2026-11-17",
+    "list": [
+     {
+      "date": "2026-11-05",
+      "team1": "Zimbabwe",
+      "team2": "Afghanistan",
+      "later": false
+     },
+     {
+      "date": "2026-11-13",
+      "team1": "Zimbabwe",
+      "team2": "Afghanistan",
+      "later": false
+     }
+    ]
    },
    "Afghanistan": {
     "n": 2,
     "covered": 2,
     "pending": 0,
-    "last": "2026-11-17"
+    "last": "2026-11-17",
+    "list": [
+     {
+      "date": "2026-11-05",
+      "team1": "Zimbabwe",
+      "team2": "Afghanistan",
+      "later": false
+     },
+     {
+      "date": "2026-11-13",
+      "team1": "Zimbabwe",
+      "team2": "Afghanistan",
+      "later": false
+     }
+    ]
    }
   },
   "odi_m": {
@@ -20,13 +48,29 @@
     "n": 1,
     "covered": 1,
     "pending": 0,
-    "last": "2026-11-10"
+    "last": "2026-11-10",
+    "list": [
+     {
+      "date": "2026-11-10",
+      "team1": "New Zealand",
+      "team2": "India",
+      "later": false
+     }
+    ]
    },
    "India": {
     "n": 1,
     "covered": 1,
     "pending": 0,
-    "last": "2026-11-10"
+    "last": "2026-11-10",
+    "list": [
+     {
+      "date": "2026-11-10",
+      "team1": "New Zealand",
+      "team2": "India",
+      "later": false
+     }
+    ]
    }
   }
  },
@@ -35,13 +79,35 @@
    "n": 2,
    "covered": 2,
    "pending": 0,
-   "last": "2026-11-17"
+   "last": "2026-11-17",
+   "list": [
+    {
+     "date": "2026-11-05",
+     "team1": "Zimbabwe",
+     "team2": "Afghanistan",
+     "later": false
+    },
+    {
+     "date": "2026-11-13",
+     "team1": "Zimbabwe",
+     "team2": "Afghanistan",
+     "later": false
+    }
+   ]
   },
   "odi_m": {
    "n": 1,
    "covered": 1,
    "pending": 0,
-   "last": "2026-11-10"
+   "last": "2026-11-10",
+   "list": [
+    {
+     "date": "2026-11-10",
+     "team1": "New Zealand",
+     "team2": "India",
+     "later": false
+    }
+   ]
   }
  }
 }

@@ -86,6 +86,32 @@ def gap(comp, teams, pair=False):
     return {"n": len(a) + len(b), "covered": len(a), "pending": len(b), "last": max(ends) if ends else None}
 
 
+def gap_list(comp, teams, pair=False):
+    """The matches behind gap(), oldest first. later = dated after the data-through date; otherwise the match was played within
+    our dates and Cricsheet simply doesn't have it (17 Dec 2026)."""
+    through = f"{matches().date.max():%Y-%m-%d}"
+    out = []
+    for df in rows():
+        for x in df[df.competition == comp].itertuples():
+            if ({x.team1, x.team2} == set(teams)) if pair else (x.team1 in teams or x.team2 in teams):
+                out.append({"date": x.date, "team1": x.team1, "team2": x.team2, "later": x.date > through})
+    return sorted(out, key=lambda m: m["date"])
+
+
+def gap_words(comp, team, label):
+    """"1 match not yet in our data: 10 Nov 2026 v New Zealand (ODI)" and / or "2 matches since our data ends (16 Dec 2026)"."""
+    ms = gap_list(comp, (team,))
+    day = lambda d: f"{pd.Timestamp(d).day} {pd.Timestamp(d):%b %Y}"  # noqa: E731
+    n = lambda k: f"{k} match{'es' if k != 1 else ''}"  # noqa: E731
+    miss, later = [m for m in ms if not m["later"]], [m for m in ms if m["later"]]
+    parts = []
+    if miss:
+        parts.append(f"{n(len(miss))} not yet in our data: " + ", ".join(f"{day(m['date'])} v {m['team2'] if m['team1'] == team else m['team1']} ({label})" for m in miss))
+    if later:
+        parts.append(f"{n(len(later))} since our data ends ({day(matches().date.max())})")
+    return "; ".join(parts)
+
+
 def team_gaps(comp, team):
     """This competition plus, for internationals, the team's other formats (same gender) for the banner."""
     comps = [c for c in INTL if c[-2:] == comp[-2:]] if comp in INTL else [comp]
