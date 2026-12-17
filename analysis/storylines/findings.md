@@ -14,7 +14,7 @@ Surprise and relevance are my editorial calls (reason given); evidence follows t
 | 6 | Siraj v Kusal Mendis: 4 dismissals, 23 runs **(new)** | 2 | 3 | 1 | **6** | unchecked, to verify |
 | 7 | IPL spinners get the easier death overs: required rate 10.0 v 13.5 | 2 | 1 | 2 | **5** | not checked |
 | 8 | Over 16, 51 needed off 30: the data's call was Jasprit Bumrah, not Allah Mohammad Ghazanfar | 2 | 1 | 2 | **5** | labelled model |
-| 9 | The turning point of 2026: 29 off Rm Bishnoi's over | 2 | 1 | 2 | **5** | labelled model |
+| 9 | The turning point of 2026: 29 off Ravi Bishnoi's over | 2 | 1 | 2 | **5** | labelled model |
 
 ## 1. Delhi Capitals: 4 finals, no title
 
@@ -105,9 +105,9 @@ Surprise and relevance are my editorial calls (reason given); evidence follows t
 - **Source page:** `/analysis/captains-call` · **Graphic:** CaptainsCall (Export PNG)
 - **Scores:** surprise 2 (captain picked a bowler outside his usual role), relevance 1 (IPL 2026, not upcoming), evidence 2
 
-## 9. The turning point of 2026: 29 off Rm Bishnoi's over
+## 9. The turning point of 2026: 29 off Ravi Bishnoi's over
 
-**On air (under 30 s):** "India v England, Men's T20I: England 142/5, needing 49 off 24 balls. Then over 17: 29 runs off Rm Bishnoi (1 four, 3 sixes; Jacob Bethell top scorer). Win chance before: 26%. After it: 86%, and 100% 12 balls later. The biggest swing of the year in our data."
+**On air (under 30 s):** "India v England, Men's T20I: England 142/5, needing 49 off 24 balls. Then over 17: 29 runs off Ravi Bishnoi (1 four, 3 sixes; Jacob Bethell top scorer). Win chance before: 26%. After it: 86%, and 100% 12 balls later. The biggest swing of the year in our data."
 
 - **Key numbers:** win chance 26% -> 86% (+60.6 pts; 100% 12 legal balls later)
 - **Sample:** biggest of 12 2026 matches scored (IPL, full-member T20Is; WPL indicative, left out)

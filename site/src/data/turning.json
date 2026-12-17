@@ -309,14 +309,14 @@
    "major": true,
    "audience": true,
    "kind": "big over",
-   "title": "29 off Rm Bishnoi's over",
-   "what": "over 17: 29 runs off Rm Bishnoi (1 four, 3 sixes; Jacob Bethell top scorer)",
+   "title": "29 off Ravi Bishnoi's over",
+   "what": "over 17: 29 runs off Ravi Bishnoi (1 four, 3 sixes; Jacob Bethell top scorer)",
    "innings": 2,
    "over": 17,
    "ball": "16.1",
    "ballEnd": "16.8",
    "batter": "Jacob Bethell",
-   "bowler": "Rm Bishnoi",
+   "bowler": "Ravi Bishnoi",
    "battingTeam": "England",
    "bowlingTeam": "India",
    "situation": "England 142/5, needing 49 off 24 balls",
@@ -528,5 +528,5 @@
   }
  ],
  "_display": true,
- "_known": "7f3cd893ef"
+ "_known": "e5d153aeca"
 }

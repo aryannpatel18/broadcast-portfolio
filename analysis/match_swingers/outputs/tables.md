@@ -140,7 +140,7 @@ Worst 10:
 | 7 | Kyle Jamieson | New Zealand | 9 | -0.64 ± 0.27 | -0.072 ± 0.030 | 10 |
 | 8 | Rishad Hossain | Bangladesh | 8 | -0.58 ± 1.06 | -0.073 ± 0.132 | 11 |
 | 9 | Akeal Hosein | West Indies | 10 | -0.58 ± 0.57 | -0.058 ± 0.057 | 10 |
-| 10 | Rm Bishnoi | India | 8 | -0.56 ± 1.87 | -0.070 ± 0.234 | 6 |
+| 10 | Ravi Bishnoi | India | 8 | -0.56 ± 1.87 | -0.070 ± 0.234 | 6 |
 
 
 Rank agreement with wickets (Spearman): 0.36.
