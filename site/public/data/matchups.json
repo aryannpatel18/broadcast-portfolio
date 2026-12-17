@@ -1,5 +1,5 @@
 {
- "dataThrough": "2026-12-07",
+ "dataThrough": "2026-12-16",
  "current": "2023",
  "since": "2022",
  "tabs": [
@@ -50,7 +50,7 @@
        {
         "label": "Strike rate",
         "a": 80.7,
-        "b": 102.1
+        "b": 102.0
        },
        {
         "label": "Dot balls",
@@ -61,15 +61,15 @@
        {
         "label": "Balls per dismissal",
         "a": 19.0,
-        "b": 64.4
+        "b": 63.0
        }
       ],
-      "verdict": "Mitchell Starc has the edge: a dismissal every 19 balls against Shubman Gill; other bowlers need 64.",
+      "verdict": "Mitchell Starc has the edge: a dismissal every 19 balls against Shubman Gill; other bowlers need 63.",
       "edge": "bowler",
-      "restBalls": 3347,
-      "strength": 3.388
+      "restBalls": 3404,
+      "strength": 3.318
      },
-     "sample": "57 balls in 7 ODIs since 2022. 'Everyone else' = the batter's other 3,347 balls in ODIs."
+     "sample": "57 balls in 7 ODIs since 2022. 'Everyone else' = the batter's other 3,404 balls in ODIs."
     },
     {
      "id": "ind-aus-test_m-pat-cummins-rishabh-pant",
@@ -270,7 +270,7 @@
        {
         "label": "Strike rate",
         "a": 38.1,
-        "b": 51.7
+        "b": 52.0
        },
        {
         "label": "Dot balls",
@@ -281,22 +281,22 @@
        {
         "label": "Balls per dismissal",
         "a": 37.7,
-        "b": 92.2
+        "b": 91.2
        }
       ],
-      "verdict": "Jasprit Bumrah has the edge: a dismissal every 38 balls against Steve Smith; other bowlers need 92.",
+      "verdict": "Jasprit Bumrah has the edge: a dismissal every 38 balls against Steve Smith; other bowlers need 91.",
       "edge": "bowler",
-      "restBalls": 6364,
-      "strength": 2.449
+      "restBalls": 6476,
+      "strength": 2.422
      },
-     "sample": "113 balls in 5 Tests since 2022. 'Everyone else' = the batter's other 6,364 balls in Tests."
+     "sample": "113 balls in 5 Tests since 2022. 'Everyone else' = the batter's other 6,476 balls in Tests."
     },
     {
-     "id": "ind-aus-test_m-mitchell-starc-virat-kohli",
+     "id": "ind-aus-odi_m-glenn-maxwell-virat-kohli",
      "tab": "ind-aus",
-     "comp": "test_m",
-     "format": "Tests",
-     "bowler": "Mitchell Starc",
+     "comp": "odi_m",
+     "format": "ODIs",
+     "bowler": "Glenn Maxwell",
      "batter": "Virat Kohli",
      "teams": [
       "Australia",
@@ -308,42 +308,42 @@
      ],
      "marquee": 2,
      "line": {
-      "balls": 127,
-      "runs": 88,
-      "outs": 3,
-      "sr": 69.3,
-      "dots": 70.9,
+      "balls": 54,
+      "runs": 33,
+      "outs": 1,
+      "sr": 61.1,
+      "dots": 48.1,
       "since": 2022,
-      "matches": 7
+      "matches": 4
      },
      "h2h": {
       "how": {
-       "caught": 3
+       "caught": 1
       },
       "compare": [
        {
         "label": "Strike rate",
-        "a": 69.3,
-        "b": 51.0
+        "a": 61.1,
+        "b": 102.3
        },
        {
         "label": "Dot balls",
-        "a": 70.9,
-        "b": 71.4,
+        "a": 48.1,
+        "b": 42.1,
         "unit": "%"
        },
        {
         "label": "Balls per dismissal",
-        "a": 42.3,
-        "b": 70.1
+        "a": 54.0,
+        "b": 53.9
        }
       ],
-      "verdict": "Mitchell Starc has the edge: a dismissal every 42 balls against Virat Kohli; other bowlers need 70.",
+      "verdict": "Glenn Maxwell keeps Virat Kohli quiet: strike rate 61 in this matchup, 102 against everyone else.",
       "edge": "bowler",
-      "restBalls": 2525,
-      "strength": 1.657
+      "restBalls": 3017,
+      "strength": 1.674
      },
-     "sample": "127 balls in 7 Tests since 2022. 'Everyone else' = the batter's other 2,525 balls in Tests."
+     "sample": "54 balls in 4 ODIs since 2022. 'Everyone else' = the batter's other 3,017 balls in ODIs."
     }
    ],
    "batter": [
@@ -496,6 +496,60 @@
      "sample": "117 balls in 6 Tests since 2022. 'Everyone else' = the batter's other 1,928 balls in Tests."
     },
     {
+     "id": "ind-aus-test_m-mohammed-siraj-alex-carey",
+     "tab": "ind-aus",
+     "comp": "test_m",
+     "format": "Tests",
+     "bowler": "Mohammed Siraj",
+     "batter": "Alex Carey",
+     "teams": [
+      "India",
+      "Australia"
+     ],
+     "colors": [
+      "#0A4DA2",
+      "#00704A"
+     ],
+     "marquee": 1,
+     "line": {
+      "balls": 130,
+      "runs": 108,
+      "outs": 1,
+      "sr": 83.1,
+      "dots": 60.8,
+      "since": 2022,
+      "matches": 7
+     },
+     "h2h": {
+      "how": {
+       "caught": 1
+      },
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 83.1,
+        "b": 61.5
+       },
+       {
+        "label": "Dot balls",
+        "a": 60.8,
+        "b": 66.9,
+        "unit": "%"
+       },
+       {
+        "label": "Balls per dismissal",
+        "a": 130.0,
+        "b": 57.6
+       }
+      ],
+      "verdict": "Alex Carey has the edge: strike rate 83 against Mohammed Siraj, 62 against everyone else, and 1 dismissal in 130 balls.",
+      "edge": "batter",
+      "restBalls": 3918,
+      "strength": 1.351
+     },
+     "sample": "130 balls in 7 Tests since 2022. 'Everyone else' = the batter's other 3,918 balls in Tests."
+    },
+    {
      "id": "ind-aus-t20i_m-adam-zampa-suryakumar-yadav",
      "tab": "ind-aus",
      "comp": "t20i_m",
@@ -548,114 +602,6 @@
       "strength": 1.32
      },
      "sample": "36 balls in 6 T20Is since 2022. 'Everyone else' = the batter's other 1,785 balls in T20Is."
-    },
-    {
-     "id": "ind-aus-test_m-mohammed-siraj-alex-carey",
-     "tab": "ind-aus",
-     "comp": "test_m",
-     "format": "Tests",
-     "bowler": "Mohammed Siraj",
-     "batter": "Alex Carey",
-     "teams": [
-      "India",
-      "Australia"
-     ],
-     "colors": [
-      "#0A4DA2",
-      "#00704A"
-     ],
-     "marquee": 1,
-     "line": {
-      "balls": 130,
-      "runs": 108,
-      "outs": 1,
-      "sr": 83.1,
-      "dots": 60.8,
-      "since": 2022,
-      "matches": 7
-     },
-     "h2h": {
-      "how": {
-       "caught": 1
-      },
-      "compare": [
-       {
-        "label": "Strike rate",
-        "a": 83.1,
-        "b": 63.3
-       },
-       {
-        "label": "Dot balls",
-        "a": 60.8,
-        "b": 66.0,
-        "unit": "%"
-       },
-       {
-        "label": "Balls per dismissal",
-        "a": 130.0,
-        "b": 55.1
-       }
-      ],
-      "verdict": "Alex Carey has the edge: strike rate 83 against Mohammed Siraj, 63 against everyone else, and 1 dismissal in 130 balls.",
-      "edge": "batter",
-      "restBalls": 3694,
-      "strength": 1.313
-     },
-     "sample": "130 balls in 7 Tests since 2022. 'Everyone else' = the batter's other 3,694 balls in Tests."
-    },
-    {
-     "id": "ind-aus-test_m-mohammed-shami-cameron-green",
-     "tab": "ind-aus",
-     "comp": "test_m",
-     "format": "Tests",
-     "bowler": "Mohammed Shami",
-     "batter": "Cameron Green",
-     "teams": [
-      "India",
-      "Australia"
-     ],
-     "colors": [
-      "#0A4DA2",
-      "#00704A"
-     ],
-     "marquee": 0,
-     "line": {
-      "balls": 78,
-      "runs": 46,
-      "outs": 1,
-      "sr": 59.0,
-      "dots": 73.1,
-      "since": 2022,
-      "matches": 2
-     },
-     "h2h": {
-      "how": {
-       "caught": 1
-      },
-      "compare": [
-       {
-        "label": "Strike rate",
-        "a": 59.0,
-        "b": 51.1
-       },
-       {
-        "label": "Dot balls",
-        "a": 73.1,
-        "b": 74.0,
-        "unit": "%"
-       },
-       {
-        "label": "Balls per dismissal",
-        "a": 78.0,
-        "b": 71.3
-       }
-      ],
-      "verdict": "Cameron Green has the edge: strike rate 59 against Mohammed Shami, 51 against everyone else, and 1 dismissal in 78 balls.",
-      "edge": "batter",
-      "restBalls": 3281,
-      "strength": 1.155
-     },
-     "sample": "78 balls in 2 Tests since 2022. 'Everyone else' = the batter's other 3,281 balls in Tests."
     }
    ],
    "pairs": 108,
@@ -1374,26 +1320,26 @@
        {
         "label": "Strike rate",
         "a": 85.4,
-        "b": 108.7
+        "b": 110.4
        },
        {
         "label": "Dot balls",
         "a": 68.3,
-        "b": 56.0,
+        "b": 55.2,
         "unit": "%"
        },
        {
         "label": "Balls per dismissal",
         "a": 13.7,
-        "b": 44.1
+        "b": 46.6
        }
       ],
-      "verdict": "Shaheen Shah Afridi has the edge: a dismissal every 14 balls against Rohit Sharma; other bowlers need 44.",
+      "verdict": "Shaheen Shah Afridi has the edge: a dismissal every 14 balls against Rohit Sharma; other bowlers need 47.",
       "edge": "bowler",
-      "restBalls": 2424,
-      "strength": 3.225
+      "restBalls": 2654,
+      "strength": 3.407
      },
-     "sample": "41 balls in 4 ODIs since 2022. 'Everyone else' = the batter's other 2,424 balls in ODIs."
+     "sample": "41 balls in 4 ODIs since 2022. 'Everyone else' = the batter's other 2,654 balls in ODIs."
     },
     {
      "id": "ind-pak-t20i_m-hardik-pandya-mohammad-rizwan",
@@ -1482,7 +1428,7 @@
        {
         "label": "Strike rate",
         "a": 117.0,
-        "b": 101.5
+        "b": 101.4
        },
        {
         "label": "Dot balls",
@@ -1493,15 +1439,15 @@
        {
         "label": "Balls per dismissal",
         "a": 26.5,
-        "b": 63.2
+        "b": 62.0
        }
       ],
-      "verdict": "Shaheen Shah Afridi has the edge: a dismissal every 26 balls against Shubman Gill; other bowlers need 63.",
+      "verdict": "Shaheen Shah Afridi has the edge: a dismissal every 26 balls against Shubman Gill; other bowlers need 62.",
       "edge": "bowler",
-      "restBalls": 3351,
-      "strength": 2.386
+      "restBalls": 3408,
+      "strength": 2.338
      },
-     "sample": "53 balls in 4 ODIs since 2022. 'Everyone else' = the batter's other 3,351 balls in ODIs."
+     "sample": "53 balls in 4 ODIs since 2022. 'Everyone else' = the batter's other 3,408 balls in ODIs."
     },
     {
      "id": "ind-pak-t20i_m-arshdeep-singh-mohammad-rizwan",
@@ -1592,12 +1538,12 @@
        {
         "label": "Strike rate",
         "a": 125.6,
-        "b": 99.9
+        "b": 101.2
        },
        {
         "label": "Dot balls",
         "a": 32.6,
-        "b": 42.6,
+        "b": 42.3,
         "unit": "%"
        },
        {
@@ -1606,12 +1552,12 @@
         "b": 54.1
        }
       ],
-      "verdict": "Virat Kohli has the edge: strike rate 126 against Shaheen Shah Afridi, 100 against everyone else, and 1 dismissal in 43 balls.",
+      "verdict": "Virat Kohli has the edge: strike rate 126 against Shaheen Shah Afridi, 101 against everyone else, and 1 dismissal in 43 balls.",
       "edge": "batter",
-      "restBalls": 2920,
-      "strength": 1.257
+      "restBalls": 3028,
+      "strength": 1.241
      },
-     "sample": "43 balls in 4 ODIs since 2022. 'Everyone else' = the batter's other 2,920 balls in ODIs."
+     "sample": "43 balls in 4 ODIs since 2022. 'Everyone else' = the batter's other 3,028 balls in ODIs."
     }
    ],
    "pairs": 11,
@@ -1991,26 +1937,26 @@
        {
         "label": "Strike rate",
         "a": 96.6,
-        "b": 78.4
+        "b": 78.1
        },
        {
         "label": "Dot balls",
         "a": 56.8,
-        "b": 61.9,
+        "b": 62.1,
         "unit": "%"
        },
        {
         "label": "Balls per dismissal",
         "a": 88.0,
-        "b": 54.5
+        "b": 53.8
        }
       ],
       "verdict": "Travis Head has the edge: strike rate 97 against Ben Stokes, 78 against everyone else, and 1 dismissal in 88 balls.",
       "edge": "batter",
-      "restBalls": 4307,
-      "strength": 1.232
+      "restBalls": 4358,
+      "strength": 1.237
      },
-     "sample": "88 balls in 5 Tests since 2022. 'Everyone else' = the batter's other 4,307 balls in Tests."
+     "sample": "88 balls in 5 Tests since 2022. 'Everyone else' = the batter's other 4,358 balls in Tests."
     },
     {
      "id": "ashes-test_m-joe-root-usman-khawaja",
@@ -3661,26 +3607,26 @@
        {
         "label": "Strike rate",
         "a": 150.0,
-        "b": 134.4
+        "b": 134.6
        },
        {
         "label": "Dot balls",
         "a": 47.1,
-        "b": 34.0,
+        "b": 34.1,
         "unit": "%"
        },
        {
         "label": "Balls per dismissal",
         "a": 8.5,
-        "b": 27.1
+        "b": 27.0
        }
       ],
       "verdict": "Sean Abbott has the edge: a dismissal every 8 balls against Aaron Hardie; other bowlers need 27.",
       "edge": "bowler",
-      "restBalls": 976,
-      "strength": 3.19
+      "restBalls": 999,
+      "strength": 3.176
      },
-     "sample": "34 balls in 8 BBL matches since 2022. 'Everyone else' = the batter's other 976 balls in BBL."
+     "sample": "34 balls in 8 BBL matches since 2022. 'Everyone else' = the batter's other 999 balls in BBL."
     },
     {
      "id": "bbl-bbl-nathan-mcandrew-josh-philippe",
@@ -3715,26 +3661,26 @@
        {
         "label": "Strike rate",
         "a": 110.0,
-        "b": 129.5
+        "b": 132.7
        },
        {
         "label": "Dot balls",
         "a": 46.7,
-        "b": 36.7,
+        "b": 35.6,
         "unit": "%"
        },
        {
         "label": "Balls per dismissal",
         "a": 10.0,
-        "b": 17.2
+        "b": 18.2
        }
       ],
-      "verdict": "Nathan McAndrew has the edge: a dismissal every 10 balls against Josh Philippe; other bowlers need 17.",
+      "verdict": "Nathan McAndrew has the edge: a dismissal every 10 balls against Josh Philippe; other bowlers need 18.",
       "edge": "bowler",
-      "restBalls": 858,
-      "strength": 1.716
+      "restBalls": 908,
+      "strength": 1.816
      },
-     "sample": "30 balls in 6 BBL matches since 2022. 'Everyone else' = the batter's other 858 balls in BBL."
+     "sample": "30 balls in 6 BBL matches since 2022. 'Everyone else' = the batter's other 908 balls in BBL."
     },
     {
      "id": "bbl-bbl-matthew-kuhnemann-chris-lynn",
@@ -3771,26 +3717,26 @@
        {
         "label": "Strike rate",
         "a": 147.7,
-        "b": 146.5
+        "b": 145.1
        },
        {
         "label": "Dot balls",
         "a": 40.9,
-        "b": 34.9,
+        "b": 35.5,
         "unit": "%"
        },
        {
         "label": "Balls per dismissal",
         "a": 14.7,
-        "b": 25.0
+        "b": 24.7
        }
       ],
       "verdict": "Matthew Kuhnemann has the edge: a dismissal every 15 balls against Chris Lynn; other bowlers need 25.",
       "edge": "bowler",
-      "restBalls": 776,
-      "strength": 1.707
+      "restBalls": 789,
+      "strength": 1.681
      },
-     "sample": "44 balls in 6 BBL matches since 2022. 'Everyone else' = the batter's other 776 balls in BBL."
+     "sample": "44 balls in 6 BBL matches since 2022. 'Everyone else' = the batter's other 789 balls in BBL."
     },
     {
      "id": "bbl-bbl-steve-o-keefe-josh-brown",
@@ -3826,26 +3772,26 @@
        {
         "label": "Strike rate",
         "a": 125.0,
-        "b": 151.8
+        "b": 151.2
        },
        {
         "label": "Dot balls",
         "a": 50.0,
-        "b": 47.6,
+        "b": 47.8,
         "unit": "%"
        },
        {
         "label": "Balls per dismissal",
         "a": 10.7,
-        "b": 18.2
+        "b": 17.8
        }
       ],
       "verdict": "Steve O'Keefe has the edge: a dismissal every 11 balls against Josh Brown; other bowlers need 18.",
       "edge": "bowler",
-      "restBalls": 710,
-      "strength": 1.707
+      "restBalls": 713,
+      "strength": 1.671
      },
-     "sample": "32 balls in 5 BBL matches since 2022. 'Everyone else' = the batter's other 710 balls in BBL."
+     "sample": "32 balls in 5 BBL matches since 2022. 'Everyone else' = the batter's other 713 balls in BBL."
     },
     {
      "id": "bbl-bbl-michael-neser-josh-philippe",
@@ -3880,26 +3826,26 @@
        {
         "label": "Strike rate",
         "a": 105.9,
-        "b": 129.7
+        "b": 133.0
        },
        {
         "label": "Dot balls",
         "a": 44.1,
-        "b": 36.8,
+        "b": 35.6,
         "unit": "%"
        },
        {
         "label": "Balls per dismissal",
         "a": 11.3,
-        "b": 17.1
+        "b": 18.1
        }
       ],
-      "verdict": "Michael Neser has the edge: a dismissal every 11 balls against Josh Philippe; other bowlers need 17.",
+      "verdict": "Michael Neser has the edge: a dismissal every 11 balls against Josh Philippe; other bowlers need 18.",
       "edge": "bowler",
-      "restBalls": 854,
-      "strength": 1.507
+      "restBalls": 904,
+      "strength": 1.595
      },
-     "sample": "34 balls in 7 BBL matches since 2022. 'Everyone else' = the batter's other 854 balls in BBL."
+     "sample": "34 balls in 7 BBL matches since 2022. 'Everyone else' = the batter's other 904 balls in BBL."
     }
    ],
    "batter": [
@@ -4012,60 +3958,6 @@
      "sample": "32 balls in 3 BBL matches since 2022. 'Everyone else' = the batter's other 712 balls in BBL."
     },
     {
-     "id": "bbl-bbl-sean-abbott-david-warner",
-     "tab": "bbl",
-     "comp": "bbl",
-     "format": "BBL",
-     "bowler": "Sean Abbott",
-     "batter": "David Warner",
-     "teams": [
-      "Sydney Sixers",
-      "Sydney Thunder"
-     ],
-     "colors": [
-      "#E6007E",
-      "#8DC63F"
-     ],
-     "marquee": 0,
-     "line": {
-      "balls": 34,
-      "runs": 67,
-      "outs": 1,
-      "sr": 197.1,
-      "dots": 38.2,
-      "since": 2022,
-      "matches": 5
-     },
-     "h2h": {
-      "how": {
-       "caught": 1
-      },
-      "compare": [
-       {
-        "label": "Strike rate",
-        "a": 197.1,
-        "b": 136.7
-       },
-       {
-        "label": "Dot balls",
-        "a": 38.2,
-        "b": 34.8,
-        "unit": "%"
-       },
-       {
-        "label": "Balls per dismissal",
-        "a": 34.0,
-        "b": 35.4
-       }
-      ],
-      "verdict": "David Warner has the edge: strike rate 197 against Sean Abbott, 137 against everyone else, and 1 dismissal in 34 balls.",
-      "edge": "batter",
-      "restBalls": 673,
-      "strength": 1.442
-     },
-     "sample": "34 balls in 5 BBL matches since 2022. 'Everyone else' = the batter's other 673 balls in BBL."
-    },
-    {
      "id": "bbl-bbl-daniel-sams-matthew-wade",
      "tab": "bbl",
      "comp": "bbl",
@@ -4120,29 +4012,29 @@
      "sample": "32 balls in 6 BBL matches since 2022. 'Everyone else' = the batter's other 668 balls in BBL."
     },
     {
-     "id": "bbl-bbl-nathan-ellis-david-warner",
+     "id": "bbl-bbl-sean-abbott-david-warner",
      "tab": "bbl",
      "comp": "bbl",
      "format": "BBL",
-     "bowler": "Nathan Ellis",
+     "bowler": "Sean Abbott",
      "batter": "David Warner",
      "teams": [
-      "Hobart Hurricanes",
+      "Sydney Sixers",
       "Sydney Thunder"
      ],
      "colors": [
-      "#6F2C91",
+      "#E6007E",
       "#8DC63F"
      ],
      "marquee": 0,
      "line": {
-      "balls": 41,
-      "runs": 77,
+      "balls": 34,
+      "runs": 67,
       "outs": 1,
-      "sr": 187.8,
-      "dots": 22.0,
+      "sr": 197.1,
+      "dots": 38.2,
       "since": 2022,
-      "matches": 3
+      "matches": 5
      },
      "h2h": {
       "how": {
@@ -4151,27 +4043,74 @@
       "compare": [
        {
         "label": "Strike rate",
-        "a": 187.8,
-        "b": 136.6
+        "a": 197.1,
+        "b": 138.5
        },
        {
         "label": "Dot balls",
-        "a": 22.0,
-        "b": 35.7,
+        "a": 38.2,
+        "b": 34.4,
         "unit": "%"
        },
        {
         "label": "Balls per dismissal",
-        "a": 41.0,
-        "b": 35.1
+        "a": 34.0,
+        "b": 36.0
        }
       ],
-      "verdict": "David Warner has the edge: strike rate 188 against Nathan Ellis, 137 against everyone else, and 1 dismissal in 41 balls.",
+      "verdict": "David Warner has the edge: strike rate 197 against Sean Abbott, 138 against everyone else, and 1 dismissal in 34 balls.",
       "edge": "batter",
-      "restBalls": 666,
-      "strength": 1.375
+      "restBalls": 719,
+      "strength": 1.423
      },
-     "sample": "41 balls in 3 BBL matches since 2022. 'Everyone else' = the batter's other 666 balls in BBL."
+     "sample": "34 balls in 5 BBL matches since 2022. 'Everyone else' = the batter's other 719 balls in BBL."
+    },
+    {
+     "id": "bbl-bbl-daniel-sams-matt-short",
+     "tab": "bbl",
+     "comp": "bbl",
+     "format": "BBL",
+     "bowler": "Daniel Sams",
+     "batter": "Matt Short",
+     "teams": [
+      "Sydney Thunder",
+      "Adelaide Strikers"
+     ],
+     "colors": [
+      "#8DC63F",
+      "#0072CE"
+     ],
+     "marquee": 0,
+     "line": {
+      "balls": 34,
+      "runs": 72,
+      "outs": 0,
+      "sr": 211.8,
+      "dots": 14.7,
+      "since": 2022,
+      "matches": 5
+     },
+     "h2h": {
+      "how": {},
+      "compare": [
+       {
+        "label": "Strike rate",
+        "a": 211.8,
+        "b": 149.4
+       },
+       {
+        "label": "Dot balls",
+        "a": 14.7,
+        "b": 34.5,
+        "unit": "%"
+       }
+      ],
+      "verdict": "Matt Short has the edge: strike rate 212 against Daniel Sams, 149 against everyone else, and 0 dismissals in 34 balls.",
+      "edge": "batter",
+      "restBalls": 1233,
+      "strength": 1.418
+     },
+     "sample": "34 balls in 5 BBL matches since 2022. 'Everyone else' = the batter's other 1,233 balls in BBL."
     },
     {
      "id": "bbl-bbl-will-sutherland-matt-renshaw",
@@ -4221,7 +4160,7 @@
      "sample": "31 balls in 5 BBL matches since 2022. 'Everyone else' = the batter's other 807 balls in BBL."
     }
    ],
-   "pairs": 72,
+   "pairs": 76,
    "held": [],
    "note": null,
    "short": null

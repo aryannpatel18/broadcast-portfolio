@@ -3,7 +3,7 @@
 
 Same win chances as the all-teams table; only matches where both sides are full members count.
 
-Matches scored: 307 of 309 (since 2023; 2 left out: too few similar past matches). Look-up history: t20i_m.
+Matches scored: 308 of 310 (since 2023; 2 left out: too few similar past matches). Look-up history: t20i_m.
 
 
 **Batters, 2023-26** (minimum 15 matches; 119 qualify). Best 10:
@@ -19,7 +19,7 @@ Matches scored: 307 of 309 (since 2023; 2 left out: too few similar past matches
 | 7 | Travis Head | Australia | 24 | +1.51 ± 1.18 | +0.063 ± 0.049 | 752 |
 | 8 | Finn Allen | New Zealand | 31 | +1.45 ± 0.99 | +0.047 ± 0.032 | 1115 |
 | 9 | Sahibzada Farhan | Pakistan | 34 | +1.40 ± 1.31 | +0.041 ± 0.039 | 1197 |
-| 10 | Suryakumar Yadav | India | 57 | +1.26 ± 2.00 | +0.022 ± 0.035 | 1624 |
+| 10 | Dewald Brevis | South Africa | 27 | +1.39 ± 1.36 | +0.052 ± 0.051 | 905 |
 
 
 Worst 10:
@@ -41,14 +41,14 @@ Worst 10:
 Rank agreement with runs (Spearman): 0.50.
 
 
-**Bowlers, 2023-26** (minimum 15 matches; 90 qualify). Best 10:
+**Bowlers, 2023-26** (minimum 15 matches; 91 qualify). Best 10:
 
 | # | Player | Team | Matches | Total swing (wins) | Per match | Wickets |
 |---|---|---|---|---|---|---|
 | 1 | Varun Chakravarthy | India | 35 | +2.18 ± 1.59 | +0.062 ± 0.045 | 65 |
 | 2 | Adil Rashid | England | 51 | +2.07 ± 1.52 | +0.041 ± 0.030 | 72 |
-| 3 | Jasprit Bumrah | India | 29 | +1.83 ± 1.33 | +0.063 ± 0.046 | 47 |
-| 4 | Mustafizur Rahman | Bangladesh | 30 | +1.63 ± 1.66 | +0.054 ± 0.055 | 39 |
+| 3 | Mustafizur Rahman | Bangladesh | 31 | +1.84 ± 1.69 | +0.059 ± 0.054 | 41 |
+| 4 | Jasprit Bumrah | India | 29 | +1.83 ± 1.33 | +0.063 ± 0.046 | 47 |
 | 5 | Wanindu Hasaranga | Sri Lanka | 39 | +1.54 ± 1.29 | +0.040 ± 0.033 | 70 |
 | 6 | Axar Patel | India | 59 | +1.49 ± 1.88 | +0.025 ± 0.032 | 67 |
 | 7 | Mahedi Hasan | Bangladesh | 28 | +1.49 ± 1.72 | +0.053 ± 0.062 | 45 |
@@ -69,14 +69,14 @@ Worst 10:
 | 6 | Dilshan Madushanka | Sri Lanka | 16 | -1.21 ± 0.98 | -0.076 ± 0.061 | 14 |
 | 7 | BJ McCarthy | Ireland | 15 | -1.18 ± 1.56 | -0.079 ± 0.104 | 17 |
 | 8 | C Campher | Ireland | 16 | -1.07 ± 0.64 | -0.067 ± 0.040 | 5 |
-| 9 | Lungi Ngidi | South Africa | 25 | -0.95 ± 1.57 | -0.038 ± 0.063 | 25 |
-| 10 | Haris Rauf | Pakistan | 29 | -0.92 ± 1.92 | -0.032 ± 0.066 | 52 |
+| 9 | Rishad Hossain | Bangladesh | 42 | -1.06 ± 1.78 | -0.025 ± 0.042 | 59 |
+| 10 | Lungi Ngidi | South Africa | 25 | -0.95 ± 1.57 | -0.038 ± 0.063 | 25 |
 
 
 Rank agreement with wickets (Spearman): 0.31.
 
 
-**Batters, 2026** (minimum 8 matches; 64 qualify). Best 10:
+**Batters, 2026** (minimum 8 matches; 65 qualify). Best 10:
 
 | # | Player | Team | Matches | Total swing (wins) | Per match | Runs |
 |---|---|---|---|---|---|---|
@@ -89,7 +89,7 @@ Rank agreement with wickets (Spearman): 0.31.
 | 7 | Sanju Samson | India | 23 | +0.91 ± 1.37 | +0.040 ± 0.059 | 662 |
 | 8 | Naman Dhir | India | 8 | +0.90 ± 1.88 | +0.113 ± 0.235 | 176 |
 | 9 | Tim Seifert | New Zealand | 14 | +0.86 ± 1.19 | +0.061 ± 0.085 | 398 |
-| 10 | Finn Allen | New Zealand | 11 | +0.58 ± 0.50 | +0.053 ± 0.046 | 406 |
+| 10 | Dewald Brevis | South Africa | 9 | +0.83 ± 1.01 | +0.093 ± 0.112 | 436 |
 
 
 Worst 10:
@@ -111,7 +111,7 @@ Worst 10:
 Rank agreement with runs (Spearman): 0.64.
 
 
-**Bowlers, 2026** (minimum 8 matches; 42 qualify). Best 10:
+**Bowlers, 2026** (minimum 8 matches; 43 qualify). Best 10:
 
 | # | Player | Team | Matches | Total swing (wins) | Per match | Wickets |
 |---|---|---|---|---|---|---|
@@ -138,12 +138,12 @@ Worst 10:
 | 5 | Shamar Joseph | West Indies | 11 | -0.86 ± 0.98 | -0.078 ± 0.089 | 18 |
 | 6 | Sikandar Raza | Zimbabwe | 14 | -0.79 ± 0.70 | -0.057 ± 0.050 | 9 |
 | 7 | Kyle Jamieson | New Zealand | 9 | -0.64 ± 0.27 | -0.072 ± 0.030 | 10 |
-| 8 | Akeal Hosein | West Indies | 10 | -0.58 ± 0.57 | -0.058 ± 0.057 | 10 |
-| 9 | Rm Bishnoi | India | 8 | -0.56 ± 1.87 | -0.070 ± 0.234 | 6 |
-| 10 | MW Forde | West Indies | 9 | -0.49 ± 0.38 | -0.054 ± 0.042 | 6 |
+| 8 | Rishad Hossain | Bangladesh | 8 | -0.58 ± 1.06 | -0.073 ± 0.132 | 11 |
+| 9 | Akeal Hosein | West Indies | 10 | -0.58 ± 0.57 | -0.058 ± 0.057 | 10 |
+| 10 | Rm Bishnoi | India | 8 | -0.56 ± 1.87 | -0.070 ± 0.234 | 6 |
 
 
-Rank agreement with wickets (Spearman): 0.35.
+Rank agreement with wickets (Spearman): 0.36.
 
 
 ### IPL
@@ -440,14 +440,14 @@ Rank agreement with wickets (Spearman): 0.25.
 
 Same win chances as the all-teams table; only matches where both sides are full members count.
 
-Matches scored: 279 of 280 (since 2023; 1 left out: too few similar past matches). Look-up history: t20i_w.
+Matches scored: 284 of 285 (since 2023; 1 left out: too few similar past matches). Look-up history: t20i_w.
 
 
-**Batters, 2023-26** (minimum 15 matches; 100 qualify). Best 10:
+**Batters, 2023-26** (minimum 15 matches; 103 qualify). Best 10:
 
 | # | Player | Team | Matches | Total swing (wins) | Per match | Runs |
 |---|---|---|---|---|---|---|
-| 1 | Hayley Matthews | West Indies | 47 | +4.87 ± 2.56 | +0.104 ± 0.055 | 2034 |
+| 1 | Hayley Matthews | West Indies | 49 | +5.14 ± 2.60 | +0.105 ± 0.053 | 2108 |
 | 2 | Shafali Verma | India | 59 | +4.34 ± 2.13 | +0.074 ± 0.036 | 1850 |
 | 3 | Laura Wolvaardt | South Africa | 60 | +3.95 ± 2.20 | +0.066 ± 0.037 | 2188 |
 | 4 | Beth Mooney | Australia | 46 | +3.53 ± 2.05 | +0.077 ± 0.044 | 1688 |
@@ -455,40 +455,40 @@ Matches scored: 279 of 280 (since 2023; 1 left out: too few similar past matches
 | 6 | DN Wyatt | England | 43 | +2.75 ± 1.56 | +0.064 ± 0.036 | 1364 |
 | 7 | Alyssa Healy | Australia | 24 | +2.47 ± 1.38 | +0.103 ± 0.058 | 754 |
 | 8 | AC Jayangani | Sri Lanka | 49 | +2.16 ± 2.07 | +0.044 ± 0.042 | 1556 |
-| 9 | Muneeba Ali | Pakistan | 55 | +2.08 ± 1.85 | +0.038 ± 0.034 | 1341 |
-| 10 | Nat Sciver-Brunt | England | 33 | +2.08 ± 1.19 | +0.063 ± 0.036 | 1228 |
+| 9 | Nat Sciver-Brunt | England | 33 | +2.08 ± 1.19 | +0.063 ± 0.036 | 1228 |
+| 10 | Muneeba Ali | Pakistan | 58 | +1.96 ± 1.87 | +0.034 ± 0.032 | 1375 |
 
 
 Worst 10:
 
 | # | Player | Team | Matches | Total swing (wins) | Per match | Runs |
 |---|---|---|---|---|---|---|
-| 1 | Sobhana Mostary | Bangladesh | 40 | -2.18 ± 1.03 | -0.054 ± 0.026 | 724 |
+| 1 | Sobhana Mostary | Bangladesh | 42 | -2.19 ± 1.03 | -0.052 ± 0.025 | 746 |
 | 2 | Nadine de Klerk | South Africa | 41 | -1.88 ± 1.57 | -0.046 ± 0.038 | 587 |
-| 3 | Ritu Moni | Bangladesh | 32 | -1.70 ± 0.85 | -0.053 ± 0.027 | 268 |
-| 4 | Shorna Akter | Bangladesh | 41 | -1.69 ± 1.00 | -0.041 ± 0.024 | 501 |
+| 3 | Ritu Moni | Bangladesh | 34 | -1.72 ± 0.85 | -0.051 ± 0.025 | 284 |
+| 4 | Shorna Akter | Bangladesh | 42 | -1.70 ± 1.01 | -0.040 ± 0.024 | 515 |
 | 5 | Nida Dar | Pakistan | 31 | -1.57 ± 0.87 | -0.051 ± 0.028 | 488 |
-| 6 | Brooke Halliday | New Zealand | 34 | -1.46 ± 0.80 | -0.043 ± 0.024 | 530 |
-| 7 | Nigar Sultana | Bangladesh | 46 | -1.40 ± 2.23 | -0.030 ± 0.049 | 1101 |
-| 8 | Sidra Ameen | Pakistan | 31 | -1.12 ± 1.12 | -0.036 ± 0.036 | 608 |
-| 9 | Gull Feroza | Pakistan | 29 | -1.11 ± 0.75 | -0.038 ± 0.026 | 365 |
+| 6 | Nigar Sultana | Bangladesh | 48 | -1.49 ± 2.23 | -0.031 ± 0.047 | 1165 |
+| 7 | Brooke Halliday | New Zealand | 36 | -1.30 ± 0.87 | -0.036 ± 0.024 | 600 |
+| 8 | Gull Feroza | Pakistan | 30 | -1.24 ± 0.76 | -0.041 ± 0.025 | 367 |
+| 9 | Sidra Ameen | Pakistan | 33 | -1.18 ± 1.13 | -0.036 ± 0.034 | 677 |
 | 10 | Modester Mupachikwa | Zimbabwe | 16 | -1.06 ± 0.79 | -0.066 ± 0.050 | 223 |
 
 
-Rank agreement with runs (Spearman): 0.56.
+Rank agreement with runs (Spearman): 0.55.
 
 
-**Bowlers, 2023-26** (minimum 15 matches; 87 qualify). Best 10:
+**Bowlers, 2023-26** (minimum 15 matches; 88 qualify). Best 10:
 
 | # | Player | Team | Matches | Total swing (wins) | Per match | Wickets |
 |---|---|---|---|---|---|---|
 | 1 | Annabel Sutherland | Australia | 39 | +1.62 ± 1.35 | +0.042 ± 0.035 | 44 |
 | 2 | Linsey Smith | England | 24 | +1.58 ± 1.66 | +0.066 ± 0.069 | 21 |
-| 3 | Nashra Sandhu | Pakistan | 50 | +1.56 ± 2.13 | +0.031 ± 0.043 | 52 |
-| 4 | Rabeya Khan | Bangladesh | 39 | +1.34 ± 1.47 | +0.034 ± 0.038 | 35 |
-| 5 | Orla Prendergast | Ireland | 30 | +1.24 ± 1.89 | +0.041 ± 0.063 | 40 |
-| 6 | Deepti Sharma | India | 65 | +1.13 ± 2.15 | +0.017 ± 0.033 | 91 |
-| 7 | Suzie Bates | New Zealand | 16 | +1.08 ± 1.67 | +0.068 ± 0.104 | 7 |
+| 3 | Nashra Sandhu | Pakistan | 51 | +1.43 ± 2.15 | +0.028 ± 0.042 | 54 |
+| 4 | Orla Prendergast | Ireland | 30 | +1.24 ± 1.89 | +0.041 ± 0.063 | 40 |
+| 5 | Deepti Sharma | India | 65 | +1.13 ± 2.15 | +0.017 ± 0.033 | 91 |
+| 6 | Suzie Bates | New Zealand | 16 | +1.08 ± 1.67 | +0.068 ± 0.104 | 7 |
+| 7 | Rabeya Khan | Bangladesh | 41 | +1.07 ± 1.55 | +0.026 ± 0.038 | 37 |
 | 8 | Sophie Ecclestone | England | 43 | +1.04 ± 1.87 | +0.024 ± 0.043 | 64 |
 | 9 | Alana King | Australia | 15 | +0.86 ± 0.76 | +0.057 ± 0.050 | 17 |
 | 10 | Sarah Glenn | England | 27 | +0.84 ± 1.27 | +0.031 ± 0.047 | 41 |
@@ -498,22 +498,22 @@ Worst 10:
 
 | # | Player | Team | Matches | Total swing (wins) | Per match | Wickets |
 |---|---|---|---|---|---|---|
-| 1 | Nadine de Klerk | South Africa | 52 | -2.41 ± 2.30 | -0.046 ± 0.044 | 34 |
-| 2 | Fatima Sana | Pakistan | 41 | -1.74 ± 1.84 | -0.042 ± 0.045 | 51 |
+| 1 | Fatima Sana | Pakistan | 44 | -2.43 ± 2.02 | -0.055 ± 0.046 | 52 |
+| 2 | Nadine de Klerk | South Africa | 52 | -2.41 ± 2.30 | -0.046 ± 0.044 | 34 |
 | 3 | Arundhati Reddy | India | 28 | -1.60 ± 1.37 | -0.057 ± 0.049 | 30 |
 | 4 | Sophie Devine | New Zealand | 29 | -1.57 ± 0.95 | -0.054 ± 0.033 | 18 |
-| 5 | Chinelle Henry | West Indies | 33 | -1.55 ± 1.00 | -0.047 ± 0.030 | 21 |
-| 6 | Nomvelo Sibanda | Zimbabwe | 22 | -1.50 ± 0.54 | -0.068 ± 0.025 | 8 |
-| 7 | Rosemary Mair | New Zealand | 30 | -1.33 ± 1.26 | -0.044 ± 0.042 | 19 |
-| 8 | Ayabonga Khaka | South Africa | 42 | -1.27 ± 2.13 | -0.030 ± 0.051 | 40 |
+| 5 | Nomvelo Sibanda | Zimbabwe | 22 | -1.50 ± 0.54 | -0.068 ± 0.025 | 8 |
+| 6 | Chinelle Henry | West Indies | 36 | -1.27 ± 1.17 | -0.035 ± 0.033 | 25 |
+| 7 | Ayabonga Khaka | South Africa | 42 | -1.27 ± 2.13 | -0.030 ± 0.051 | 40 |
+| 8 | Rosemary Mair | New Zealand | 32 | -1.24 ± 1.28 | -0.039 ± 0.040 | 23 |
 | 9 | Diana Baig | Pakistan | 20 | -1.22 ± 1.26 | -0.061 ± 0.063 | 13 |
 | 10 | Shreyanka Patil | India | 22 | -1.12 ± 1.29 | -0.051 ± 0.059 | 32 |
 
 
-Rank agreement with wickets (Spearman): 0.31.
+Rank agreement with wickets (Spearman): 0.29.
 
 
-**Batters, 2026** (minimum 8 matches; 84 qualify). Best 10:
+**Batters, 2026** (minimum 8 matches; 87 qualify). Best 10:
 
 | # | Player | Team | Matches | Total swing (wins) | Per match | Runs |
 |---|---|---|---|---|---|---|
@@ -525,7 +525,7 @@ Rank agreement with wickets (Spearman): 0.31.
 | 6 | AC Jayangani | Sri Lanka | 16 | +1.04 ± 1.08 | +0.065 ± 0.067 | 597 |
 | 7 | H Madavi | Sri Lanka | 17 | +0.96 ± 1.47 | +0.056 ± 0.087 | 317 |
 | 8 | Imesha Dulani | Sri Lanka | 17 | +0.93 ± 1.58 | +0.055 ± 0.093 | 474 |
-| 9 | Fatima Sana | Pakistan | 13 | +0.89 ± 1.20 | +0.069 ± 0.092 | 492 |
+| 9 | Fatima Sana | Pakistan | 16 | +0.91 ± 1.27 | +0.057 ± 0.080 | 551 |
 | 10 | Ellyse Perry | Australia | 12 | +0.88 ± 1.06 | +0.073 ± 0.088 | 384 |
 
 
@@ -535,33 +535,33 @@ Worst 10:
 |---|---|---|---|---|---|---|
 | 1 | Sharmin Akhter | Bangladesh | 12 | -1.11 ± 0.54 | -0.092 ± 0.045 | 206 |
 | 2 | Beloved Biza | Zimbabwe | 20 | -0.95 ± 0.53 | -0.047 ± 0.027 | 274 |
-| 3 | Deandra Dottin | West Indies | 11 | -0.81 ± 0.97 | -0.074 ± 0.088 | 210 |
+| 3 | Deandra Dottin | West Indies | 13 | -0.92 ± 0.97 | -0.071 ± 0.074 | 217 |
 | 4 | CS Mugeri-Tiripano | Zimbabwe | 14 | -0.79 ± 0.60 | -0.056 ± 0.043 | 221 |
 | 5 | K Ndlovu | Zimbabwe | 19 | -0.63 ± 0.87 | -0.033 ± 0.046 | 325 |
 | 6 | Nadine de Klerk | South Africa | 12 | -0.57 ± 0.60 | -0.047 ± 0.050 | 185 |
 | 7 | Modester Mupachikwa | Zimbabwe | 11 | -0.53 ± 0.46 | -0.048 ± 0.042 | 140 |
 | 8 | Tazmin Brits | South Africa | 14 | -0.53 ± 0.49 | -0.038 ± 0.035 | 310 |
 | 9 | Bharti Fulmali | India | 8 | -0.50 ± 0.24 | -0.063 ± 0.030 | 68 |
-| 10 | Sobhana Mostary | Bangladesh | 12 | -0.48 ± 0.64 | -0.040 ± 0.053 | 221 |
+| 10 | Sobhana Mostary | Bangladesh | 14 | -0.50 ± 0.64 | -0.035 ± 0.046 | 243 |
 
 
 Rank agreement with runs (Spearman): 0.49.
 
 
-**Bowlers, 2026** (minimum 8 matches; 66 qualify). Best 10:
+**Bowlers, 2026** (minimum 8 matches; 69 qualify). Best 10:
 
 | # | Player | Team | Matches | Total swing (wins) | Per match | Wickets |
 |---|---|---|---|---|---|---|
 | 1 | WK Dilhari | Sri Lanka | 20 | +0.84 ± 1.24 | +0.042 ± 0.062 | 25 |
-| 2 | Linsey Smith | England | 11 | +0.71 ± 0.79 | +0.064 ± 0.072 | 11 |
-| 3 | N Sree Charani | India | 20 | +0.62 ± 1.01 | +0.031 ± 0.050 | 37 |
-| 4 | Rabeya Khan | Bangladesh | 11 | +0.56 ± 0.94 | +0.051 ± 0.086 | 8 |
-| 5 | Jess Kerr | New Zealand | 17 | +0.52 ± 1.14 | +0.031 ± 0.067 | 21 |
-| 6 | Nashra Sandhu | Pakistan | 21 | +0.44 ± 1.16 | +0.021 ± 0.055 | 23 |
-| 7 | Cara Murray | Ireland | 10 | +0.36 ± 0.93 | +0.036 ± 0.093 | 10 |
-| 8 | Georgia Wareham | Australia | 12 | +0.29 ± 0.53 | +0.024 ± 0.044 | 13 |
-| 9 | AC Jayangani | Sri Lanka | 16 | +0.28 ± 0.63 | +0.017 ± 0.039 | 17 |
-| 10 | Nilakshi de Silva | Sri Lanka | 9 | +0.21 ± 0.26 | +0.023 ± 0.028 | 5 |
+| 2 | Umm-e-Hani | Pakistan | 15 | +0.84 ± 1.50 | +0.056 ± 0.100 | 19 |
+| 3 | Jess Kerr | New Zealand | 19 | +0.80 ± 1.18 | +0.042 ± 0.062 | 25 |
+| 4 | Linsey Smith | England | 11 | +0.71 ± 0.79 | +0.064 ± 0.072 | 11 |
+| 5 | N Sree Charani | India | 20 | +0.62 ± 1.01 | +0.031 ± 0.050 | 37 |
+| 6 | Cara Murray | Ireland | 10 | +0.36 ± 0.93 | +0.036 ± 0.093 | 10 |
+| 7 | Nashra Sandhu | Pakistan | 22 | +0.31 ± 1.19 | +0.014 ± 0.054 | 25 |
+| 8 | Rabeya Khan | Bangladesh | 13 | +0.29 ± 1.07 | +0.023 ± 0.083 | 10 |
+| 9 | Georgia Wareham | Australia | 12 | +0.29 ± 0.53 | +0.024 ± 0.044 | 13 |
+| 10 | AC Jayangani | Sri Lanka | 16 | +0.28 ± 0.63 | +0.017 ± 0.039 | 17 |
 
 
 Worst 10:
@@ -569,26 +569,26 @@ Worst 10:
 | # | Player | Team | Matches | Total swing (wins) | Per match | Wickets |
 |---|---|---|---|---|---|---|
 | 1 | Nadine de Klerk | South Africa | 15 | -1.39 ± 0.96 | -0.093 ± 0.064 | 11 |
-| 2 | Nomvelo Sibanda | Zimbabwe | 16 | -1.22 ± 0.48 | -0.076 ± 0.030 | 4 |
-| 3 | Amelia Kerr | New Zealand | 17 | -1.08 ± 1.35 | -0.063 ± 0.079 | 15 |
-| 4 | Tendai Makusha | Zimbabwe | 13 | -1.03 ± 0.53 | -0.079 ± 0.041 | 4 |
-| 5 | Arundhati Reddy | India | 14 | -0.91 ± 0.71 | -0.065 ± 0.050 | 13 |
-| 6 | Rosemary Mair | New Zealand | 14 | -0.87 ± 0.75 | -0.062 ± 0.054 | 4 |
-| 7 | Sophie Devine | New Zealand | 10 | -0.69 ± 0.76 | -0.069 ± 0.076 | 9 |
-| 8 | BG Illing | New Zealand | 13 | -0.64 ± 1.05 | -0.049 ± 0.081 | 10 |
-| 9 | Ayabonga Khaka | South Africa | 15 | -0.63 ± 1.05 | -0.042 ± 0.070 | 21 |
-| 10 | Nyasha Gwanzura | Zimbabwe | 16 | -0.63 ± 0.72 | -0.039 ± 0.045 | 13 |
+| 2 | Fatima Sana | Pakistan | 17 | -1.26 ± 1.35 | -0.074 ± 0.079 | 25 |
+| 3 | Nomvelo Sibanda | Zimbabwe | 16 | -1.22 ± 0.48 | -0.076 ± 0.030 | 4 |
+| 4 | Amelia Kerr | New Zealand | 19 | -1.09 ± 1.35 | -0.057 ± 0.071 | 19 |
+| 5 | Tendai Makusha | Zimbabwe | 13 | -1.03 ± 0.53 | -0.079 ± 0.041 | 4 |
+| 6 | Arundhati Reddy | India | 14 | -0.91 ± 0.71 | -0.065 ± 0.050 | 13 |
+| 7 | Rosemary Mair | New Zealand | 16 | -0.77 ± 0.81 | -0.048 ± 0.050 | 8 |
+| 8 | Karishma Ramharack | West Indies | 14 | -0.70 ± 0.69 | -0.050 ± 0.049 | 10 |
+| 9 | Sophie Devine | New Zealand | 10 | -0.69 ± 0.76 | -0.069 ± 0.076 | 9 |
+| 10 | Ayabonga Khaka | South Africa | 15 | -0.63 ± 1.05 | -0.042 ± 0.070 | 21 |
 
 
-Rank agreement with wickets (Spearman): 0.20.
+Rank agreement with wickets (Spearman): 0.19.
 
 
 ### Men's T20Is, all teams
 
-Matches scored: 1876 of 1881 (since 2023; 5 left out: too few similar past matches). Look-up history: t20i_m.
+Matches scored: 1892 of 1897 (since 2023; 5 left out: too few similar past matches). Look-up history: t20i_m.
 
 
-**Batters, 2023-26** (minimum 15 matches; 704 qualify). Best 10:
+**Batters, 2023-26** (minimum 15 matches; 705 qualify). Best 10:
 
 | # | Player | Team | Matches | Total swing (wins) | Per match | Runs |
 |---|---|---|---|---|---|---|
@@ -623,20 +623,20 @@ Worst 10:
 Rank agreement with runs (Spearman): 0.52.
 
 
-**Bowlers, 2023-26** (minimum 15 matches; 520 qualify). Best 10:
+**Bowlers, 2023-26** (minimum 15 matches; 523 qualify). Best 10:
 
 | # | Player | Team | Matches | Total swing (wins) | Per match | Wickets |
 |---|---|---|---|---|---|---|
 | 1 | Muhammad Nadir | Rwanda | 66 | +4.58 ± 1.37 | +0.069 ± 0.021 | 88 |
 | 2 | Virandeep Singh | Malaysia | 70 | +4.38 ± 1.77 | +0.063 ± 0.025 | 109 |
 | 3 | AR Ramjani | Uganda | 53 | +4.12 ± 1.21 | +0.078 ± 0.023 | 96 |
-| 4 | N Senamontree | Thailand | 53 | +3.97 ± 1.68 | +0.075 ± 0.032 | 86 |
+| 4 | N Senamontree | Thailand | 55 | +4.04 ± 1.71 | +0.074 ± 0.031 | 90 |
 | 5 | S Ravichandran | Japan | 41 | +3.55 ± 1.75 | +0.087 ± 0.043 | 55 |
 | 6 | Ali Dawood | Bahrain | 74 | +3.48 ± 1.81 | +0.047 ± 0.024 | 131 |
 | 7 | Rizwan Butt | Bahrain | 72 | +3.36 ± 2.84 | +0.047 ± 0.039 | 124 |
 | 8 | Abdul Majid Abbasi | Bahrain | 75 | +3.16 ± 1.83 | +0.042 ± 0.024 | 78 |
 | 9 | Ehsan Khan | Hong Kong | 73 | +3.03 ± 2.17 | +0.041 ± 0.030 | 120 |
-| 10 | Mustafizur Rahman | Bangladesh | 39 | +2.82 ± 1.99 | +0.072 ± 0.051 | 58 |
+| 10 | Mustafizur Rahman | Bangladesh | 40 | +3.00 ± 2.00 | +0.075 ± 0.050 | 60 |
 
 
 Worst 10:
@@ -645,9 +645,9 @@ Worst 10:
 |---|---|---|---|---|---|---|
 | 1 | BJ McCarthy | Ireland | 30 | -2.71 ± 2.54 | -0.090 ± 0.085 | 38 |
 | 2 | Romario Shepherd | West Indies | 55 | -2.69 ± 1.97 | -0.049 ± 0.036 | 61 |
-| 3 | A Shukla | Hong Kong | 51 | -1.94 ± 2.30 | -0.038 ± 0.045 | 56 |
-| 4 | Karan KC | Nepal | 43 | -1.92 ± 1.80 | -0.045 ± 0.042 | 52 |
-| 5 | Rishad Hossain | Bangladesh | 51 | -1.75 ± 1.66 | -0.034 ± 0.033 | 72 |
+| 3 | Rishad Hossain | Bangladesh | 52 | -2.22 ± 1.86 | -0.043 ± 0.036 | 72 |
+| 4 | A Shukla | Hong Kong | 51 | -1.94 ± 2.30 | -0.038 ± 0.045 | 56 |
+| 5 | Karan KC | Nepal | 43 | -1.92 ± 1.80 | -0.045 ± 0.042 | 52 |
 | 6 | Roston Chase | West Indies | 48 | -1.74 ± 1.20 | -0.036 ± 0.025 | 40 |
 | 7 | Haris Rauf | Pakistan | 32 | -1.70 ± 1.99 | -0.053 ± 0.062 | 57 |
 | 8 | Washeem Abbas | Malta | 26 | -1.67 ± 1.95 | -0.064 ± 0.075 | 29 |
@@ -655,10 +655,10 @@ Worst 10:
 | 10 | Tinotenda Maposa | Zimbabwe | 19 | -1.57 ± 1.29 | -0.082 ± 0.068 | 15 |
 
 
-Rank agreement with wickets (Spearman): 0.31.
+Rank agreement with wickets (Spearman): 0.32.
 
 
-**Batters, 2026** (minimum 8 matches; 332 qualify). Best 10:
+**Batters, 2026** (minimum 8 matches; 344 qualify). Best 10:
 
 | # | Player | Team | Matches | Total swing (wins) | Per match | Runs |
 |---|---|---|---|---|---|---|
@@ -669,9 +669,9 @@ Rank agreement with wickets (Spearman): 0.31.
 | 5 | Harry Brook | England | 19 | +1.76 ± 1.61 | +0.093 ± 0.085 | 783 |
 | 6 | Karanbir Singh | Austria | 22 | +1.68 ± 1.29 | +0.076 ± 0.059 | 869 |
 | 7 | DM Gondaria | Kenya | 14 | +1.50 ± 1.06 | +0.107 ± 0.076 | 603 |
-| 8 | Mitch Marsh | Australia | 11 | +1.47 ± 1.75 | +0.134 ± 0.159 | 517 |
-| 9 | Tim Seifert | New Zealand | 16 | +1.34 ± 1.33 | +0.084 ± 0.083 | 493 |
-| 10 | Finn Allen | New Zealand | 13 | +1.33 ± 0.82 | +0.103 ± 0.063 | 511 |
+| 8 | Dewald Brevis | South Africa | 13 | +1.50 ± 1.28 | +0.115 ± 0.099 | 556 |
+| 9 | Mitch Marsh | Australia | 11 | +1.47 ± 1.75 | +0.134 ± 0.159 | 517 |
+| 10 | Tim Seifert | New Zealand | 16 | +1.34 ± 1.33 | +0.084 ± 0.083 | 493 |
 
 
 Worst 10:
@@ -680,26 +680,26 @@ Worst 10:
 |---|---|---|---|---|---|---|
 | 1 | R Coker | Sierra Leone | 15 | -1.35 ± 0.55 | -0.090 ± 0.037 | 180 |
 | 2 | J Bulele | Mozambique | 11 | -1.08 ± 0.57 | -0.098 ± 0.052 | 151 |
-| 3 | AA Senn | Cyprus | 10 | -0.99 ± 0.75 | -0.099 ± 0.075 | 241 |
-| 4 | P Thongsa | Thailand | 11 | -0.96 ± 0.53 | -0.087 ± 0.048 | 96 |
-| 5 | C Tlali | Lesotho | 15 | -0.93 ± 0.59 | -0.062 ± 0.040 | 111 |
-| 6 | TV Badri Narayanan | Costa Rica | 10 | -0.86 ± 0.39 | -0.086 ± 0.039 | 93 |
-| 7 | P Suanchuai | Thailand | 12 | -0.85 ± 0.46 | -0.070 ± 0.038 | 87 |
-| 8 | KD Kesuma | Indonesia | 18 | -0.79 ± 0.50 | -0.044 ± 0.028 | 108 |
-| 9 | Yves Cyusa | Rwanda | 13 | -0.79 ± 0.84 | -0.060 ± 0.065 | 87 |
-| 10 | GD Arta | Indonesia | 21 | -0.77 ± 0.59 | -0.037 ± 0.028 | 156 |
+| 3 | P Thongsa | Thailand | 13 | -1.02 ± 0.55 | -0.078 ± 0.043 | 104 |
+| 4 | Tshering Tashi | Bhutan | 8 | -1.00 ± 0.40 | -0.125 ± 0.050 | 37 |
+| 5 | AA Senn | Cyprus | 10 | -0.99 ± 0.75 | -0.099 ± 0.075 | 241 |
+| 6 | Tashi Phuntsho | Bhutan | 13 | -0.95 ± 0.47 | -0.073 ± 0.036 | 118 |
+| 7 | C Tlali | Lesotho | 15 | -0.93 ± 0.59 | -0.062 ± 0.040 | 111 |
+| 8 | P Suanchuai | Thailand | 14 | -0.88 ± 0.48 | -0.063 ± 0.034 | 143 |
+| 9 | TV Badri Narayanan | Costa Rica | 10 | -0.86 ± 0.39 | -0.086 ± 0.039 | 93 |
+| 10 | N Chejay | Bhutan | 14 | -0.82 ± 0.53 | -0.059 ± 0.038 | 191 |
 
 
-Rank agreement with runs (Spearman): 0.60.
+Rank agreement with runs (Spearman): 0.59.
 
 
-**Bowlers, 2026** (minimum 8 matches; 253 qualify). Best 10:
+**Bowlers, 2026** (minimum 8 matches; 264 qualify). Best 10:
 
 | # | Player | Team | Matches | Total swing (wins) | Per match | Wickets |
 |---|---|---|---|---|---|---|
 | 1 | Virandeep Singh | Malaysia | 18 | +1.96 ± 0.87 | +0.109 ± 0.049 | 32 |
 | 2 | Muhammad Nadir | Rwanda | 18 | +1.70 ± 0.57 | +0.094 ± 0.032 | 33 |
-| 3 | N Senamontree | Thailand | 13 | +1.47 ± 1.14 | +0.113 ± 0.088 | 27 |
+| 3 | N Senamontree | Thailand | 15 | +1.54 ± 1.19 | +0.103 ± 0.079 | 31 |
 | 4 | S Gill | Kenya | 16 | +1.23 ± 0.59 | +0.077 ± 0.037 | 33 |
 | 5 | Ali Dawood | Bahrain | 18 | +1.21 ± 1.31 | +0.067 ± 0.073 | 34 |
 | 6 | I Takahashi | Japan | 10 | +1.15 ± 0.88 | +0.115 ± 0.088 | 17 |
@@ -716,7 +716,7 @@ Worst 10:
 | 1 | Jacob Duffy | New Zealand | 13 | -1.70 ± 1.24 | -0.131 ± 0.095 | 13 |
 | 2 | Dushmantha Chameera | Sri Lanka | 14 | -1.42 ± 1.68 | -0.102 ± 0.120 | 23 |
 | 3 | Matt Henry | New Zealand | 12 | -1.22 ± 1.19 | -0.102 ± 0.099 | 12 |
-| 4 | DJ Hawoe | Indonesia | 20 | -1.19 ± 0.99 | -0.059 ± 0.049 | 20 |
+| 4 | DJ Hawoe | Indonesia | 24 | -1.20 ± 1.04 | -0.050 ± 0.043 | 25 |
 | 5 | Arshdeep Singh | India | 27 | -1.08 ± 0.92 | -0.040 ± 0.034 | 36 |
 | 6 | BJ McCarthy | Ireland | 8 | -1.05 ± 1.66 | -0.131 ± 0.207 | 12 |
 | 7 | R Trumpelmann | Namibia | 14 | -1.00 ± 0.84 | -0.071 ± 0.060 | 11 |
@@ -725,20 +725,20 @@ Worst 10:
 | 10 | Romario Shepherd | West Indies | 11 | -0.90 ± 0.73 | -0.082 ± 0.066 | 7 |
 
 
-Rank agreement with wickets (Spearman): 0.37.
+Rank agreement with wickets (Spearman): 0.34.
 
 
 ### Women's T20Is, all teams
 
-Matches scored: 1365 of 1366 (since 2023; 1 left out: too few similar past matches). Look-up history: t20i_w.
+Matches scored: 1370 of 1371 (since 2023; 1 left out: too few similar past matches). Look-up history: t20i_w.
 
 
-**Batters, 2023-26** (minimum 15 matches; 469 qualify). Best 10:
+**Batters, 2023-26** (minimum 15 matches; 471 qualify). Best 10:
 
 | # | Player | Team | Matches | Total swing (wins) | Per match | Runs |
 |---|---|---|---|---|---|---|
-| 1 | Shafali Verma | India | 65 | +7.69 ± 2.39 | +0.118 ± 0.037 | 2222 |
-| 2 | Hayley Matthews | West Indies | 49 | +7.46 ± 2.80 | +0.152 ± 0.057 | 2056 |
+| 1 | Hayley Matthews | West Indies | 51 | +7.92 ± 2.90 | +0.155 ± 0.057 | 2130 |
+| 2 | Shafali Verma | India | 65 | +7.69 ± 2.39 | +0.118 ± 0.037 | 2222 |
 | 3 | AC Jayangani | Sri Lanka | 61 | +6.08 ± 2.64 | +0.100 ± 0.043 | 2130 |
 | 4 | Laura Wolvaardt | South Africa | 62 | +6.07 ± 2.40 | +0.098 ± 0.039 | 2273 |
 | 5 | Beth Mooney | Australia | 47 | +5.82 ± 2.25 | +0.124 ± 0.048 | 1762 |
@@ -765,10 +765,10 @@ Worst 10:
 | 10 | I Nakisuuyi | Uganda | 67 | -1.81 ± 1.68 | -0.027 ± 0.025 | 1111 |
 
 
-Rank agreement with runs (Spearman): 0.44.
+Rank agreement with runs (Spearman): 0.45.
 
 
-**Bowlers, 2023-26** (minimum 15 matches; 386 qualify). Best 10:
+**Bowlers, 2023-26** (minimum 15 matches; 388 qualify). Best 10:
 
 | # | Player | Team | Matches | Total swing (wins) | Per match | Wickets |
 |---|---|---|---|---|---|---|
@@ -788,19 +788,19 @@ Worst 10:
 
 | # | Player | Team | Matches | Total swing (wins) | Per match | Wickets |
 |---|---|---|---|---|---|---|
-| 1 | Nadine de Klerk | South Africa | 54 | -3.34 ± 2.10 | -0.062 ± 0.039 | 37 |
-| 2 | Fatima Sana | Pakistan | 47 | -3.24 ± 1.93 | -0.069 ± 0.041 | 59 |
+| 1 | Fatima Sana | Pakistan | 50 | -3.93 ± 2.17 | -0.079 ± 0.043 | 60 |
+| 2 | Nadine de Klerk | South Africa | 54 | -3.34 ± 2.10 | -0.062 ± 0.039 | 37 |
 | 3 | Ayabonga Khaka | South Africa | 44 | -2.89 ± 2.15 | -0.066 ± 0.049 | 44 |
-| 4 | Rosemary Mair | New Zealand | 30 | -2.33 ± 1.42 | -0.078 ± 0.047 | 19 |
-| 5 | Chinelle Henry | West Indies | 35 | -2.24 ± 1.15 | -0.064 ± 0.033 | 22 |
-| 6 | Amelia Kerr | New Zealand | 48 | -2.09 ± 2.22 | -0.044 ± 0.046 | 61 |
-| 7 | Fariha Trisna | Bangladesh | 18 | -1.82 ± 0.64 | -0.101 ± 0.035 | 15 |
-| 8 | Nomvelo Sibanda | Zimbabwe | 46 | -1.80 ± 1.48 | -0.039 ± 0.032 | 21 |
-| 9 | Chloe Tryon | South Africa | 48 | -1.66 ± 1.06 | -0.035 ± 0.022 | 28 |
-| 10 | M Bibi | Hong Kong | 55 | -1.65 ± 1.40 | -0.030 ± 0.025 | 46 |
+| 4 | Rosemary Mair | New Zealand | 32 | -2.30 ± 1.44 | -0.072 ± 0.045 | 23 |
+| 5 | Chinelle Henry | West Indies | 38 | -2.13 ± 1.23 | -0.056 ± 0.032 | 26 |
+| 6 | Tuba Hassan | Pakistan | 44 | -2.12 ± 1.13 | -0.048 ± 0.026 | 30 |
+| 7 | Amelia Kerr | New Zealand | 50 | -2.09 ± 2.23 | -0.042 ± 0.045 | 65 |
+| 8 | Fariha Trisna | Bangladesh | 18 | -1.82 ± 0.64 | -0.101 ± 0.035 | 15 |
+| 9 | Nomvelo Sibanda | Zimbabwe | 46 | -1.80 ± 1.48 | -0.039 ± 0.032 | 21 |
+| 10 | Afy Fletcher | West Indies | 56 | -1.71 ± 1.53 | -0.031 ± 0.027 | 58 |
 
 
-Rank agreement with wickets (Spearman): 0.24.
+Rank agreement with wickets (Spearman): 0.22.
 
 
 **Batters, 2026** (minimum 8 matches; 274 qualify). Best 10:
@@ -816,7 +816,7 @@ Rank agreement with wickets (Spearman): 0.24.
 | 7 | Sophie Devine | New Zealand | 12 | +1.69 ± 1.67 | +0.140 ± 0.139 | 386 |
 | 8 | Beth Mooney | Australia | 13 | +1.56 ± 1.22 | +0.120 ± 0.094 | 479 |
 | 9 | Kathryn Bryce | Scotland | 22 | +1.44 ± 1.24 | +0.065 ± 0.056 | 609 |
-| 10 | Imesha Dulani | Sri Lanka | 25 | +1.41 ± 1.82 | +0.056 ± 0.073 | 562 |
+| 10 | Hayley Matthews | West Indies | 14 | +1.43 ± 1.44 | +0.102 ± 0.103 | 481 |
 
 
 Worst 10:
@@ -835,10 +835,10 @@ Worst 10:
 | 10 | Mahirah Izzati Ismail | Malaysia | 28 | -0.79 ± 0.74 | -0.028 ± 0.027 | 328 |
 
 
-Rank agreement with runs (Spearman): 0.57.
+Rank agreement with runs (Spearman): 0.58.
 
 
-**Bowlers, 2026** (minimum 8 matches; 222 qualify). Best 10:
+**Bowlers, 2026** (minimum 8 matches; 223 qualify). Best 10:
 
 | # | Player | Team | Matches | Total swing (wins) | Per match | Wickets |
 |---|---|---|---|---|---|---|
@@ -859,15 +859,15 @@ Worst 10:
 | # | Player | Team | Matches | Total swing (wins) | Per match | Wickets |
 |---|---|---|---|---|---|---|
 | 1 | Nomvelo Sibanda | Zimbabwe | 21 | -1.99 ± 0.72 | -0.095 ± 0.034 | 8 |
-| 2 | Nadine de Klerk | South Africa | 16 | -1.52 ± 0.88 | -0.095 ± 0.055 | 12 |
-| 3 | Amelia Kerr | New Zealand | 18 | -1.51 ± 1.50 | -0.084 ± 0.083 | 18 |
-| 4 | Rosemary Mair | New Zealand | 14 | -1.50 ± 1.10 | -0.107 ± 0.079 | 4 |
-| 5 | Nyasha Gwanzura | Zimbabwe | 22 | -1.44 ± 0.94 | -0.066 ± 0.043 | 14 |
-| 6 | Ayabonga Khaka | South Africa | 16 | -1.37 ± 1.06 | -0.085 ± 0.066 | 24 |
-| 7 | Deepti Sharma | India | 26 | -1.30 ± 1.53 | -0.050 ± 0.059 | 39 |
-| 8 | Beloved Biza | Zimbabwe | 21 | -1.17 ± 0.63 | -0.056 ± 0.030 | 13 |
-| 9 | Tendai Makusha | Zimbabwe | 15 | -1.03 ± 0.68 | -0.068 ± 0.045 | 6 |
-| 10 | Fatima Sana | Pakistan | 18 | -1.00 ± 0.98 | -0.056 ± 0.055 | 31 |
+| 2 | Fatima Sana | Pakistan | 21 | -1.69 ± 1.41 | -0.080 ± 0.067 | 32 |
+| 3 | Nadine de Klerk | South Africa | 16 | -1.52 ± 0.88 | -0.095 ± 0.055 | 12 |
+| 4 | Amelia Kerr | New Zealand | 20 | -1.51 ± 1.51 | -0.076 ± 0.075 | 22 |
+| 5 | Rosemary Mair | New Zealand | 16 | -1.47 ± 1.15 | -0.092 ± 0.072 | 8 |
+| 6 | Nyasha Gwanzura | Zimbabwe | 22 | -1.44 ± 0.94 | -0.066 ± 0.043 | 14 |
+| 7 | Ayabonga Khaka | South Africa | 16 | -1.37 ± 1.06 | -0.085 ± 0.066 | 24 |
+| 8 | Deepti Sharma | India | 26 | -1.30 ± 1.53 | -0.050 ± 0.059 | 39 |
+| 9 | Momina Riasat | Pakistan | 13 | -1.21 ± 0.95 | -0.093 ± 0.073 | 9 |
+| 10 | Beloved Biza | Zimbabwe | 21 | -1.17 ± 0.63 | -0.056 ± 0.030 | 13 |
 
 
-Rank agreement with wickets (Spearman): 0.28.
+Rank agreement with wickets (Spearman): 0.25.

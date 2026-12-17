@@ -20,7 +20,7 @@
   "notes": null,
   "slug": "2026-12-29-hobart-hurricanes-v-melbourne-stars-match-16"
  },
- "dataThrough": "2026-12-07",
+ "dataThrough": "2026-12-16",
  "scope": "in the BBL",
  "squads": {
   "Hobart Hurricanes": {
@@ -768,18 +768,18 @@
     "player": "TS Rogers",
     "official": null,
     "data_since": "2017",
-    "matches": 59,
-    "runs": 260,
-    "balls": 225,
+    "matches": 60,
+    "runs": 261,
+    "balls": 226,
     "outs": 14,
-    "sr": 115.56,
-    "wkts": 76,
-    "balls_bowled": 1282,
-    "econ": 8.39,
+    "sr": 115.49,
+    "wkts": 78,
+    "balls_bowled": 1303,
+    "econ": 8.38,
     "last10": {
      "inns": 10,
      "runs": 110,
-     "balls": 85
+     "balls": 84
     }
    },
    {

@@ -5,24 +5,24 @@
   "kicker": "Tests, ODIs and T20Is",
   "kind": "national",
   "next": {
-   "date": "2026-12-13",
+   "date": "2026-12-19",
    "team1": "India",
    "team2": "Sri Lanka",
-   "matchNo": "1st ODI",
-   "venue": "ACA-VDCA Stadium, Visakhapatnam"
+   "matchNo": "3rd ODI",
+   "venue": "Narendra Modi Stadium, Ahmedabad"
   },
-  "fixtures": 11,
+  "fixtures": 9,
   "last": {
-   "id": 1539443,
-   "date": "2026-11-27",
-   "comp": "Tests",
+   "id": 1529236,
+   "date": "2026-12-16",
+   "comp": "ODIs",
    "teams": [
-    "New Zealand",
-    "India"
+    "India",
+    "Sri Lanka"
    ],
-   "venue": "Hagley Oval, Christchurch",
-   "result": "Match drawn",
-   "event": "India tour of New Zealand",
+   "venue": "M Chinnaswamy Stadium, Bengaluru",
+   "result": "India won by 96 runs",
+   "event": "Sri Lanka tour of India",
    "basic": false
   }
  },
@@ -34,16 +34,16 @@
   "next": null,
   "fixtures": 0,
   "last": {
-   "id": 1535657,
-   "date": "2026-10-28",
+   "id": 1543893,
+   "date": "2026-12-16",
    "comp": "ODIs",
    "teams": [
-    "Zimbabwe",
-    "India"
+    "India",
+    "South Africa"
    ],
-   "venue": "Kotambi Stadium, Vadodara",
-   "result": "India won by 8 wickets",
-   "event": "Zimbabwe Women tour of India",
+   "venue": "Boland Park, Paarl",
+   "result": "India won by 80 runs",
+   "event": "India Women tour of South Africa",
    "basic": false
   }
  },
@@ -53,24 +53,24 @@
   "kicker": "Tests, ODIs and T20Is",
   "kind": "national",
   "next": {
-   "date": "2026-12-09",
+   "date": "2026-12-17",
    "team1": "Australia",
    "team2": "New Zealand",
-   "matchNo": "1st Test",
-   "venue": "Perth Stadium"
+   "matchNo": "2nd Test",
+   "venue": "Adelaide Oval"
   },
-  "fixtures": 9,
+  "fixtures": 8,
   "last": {
-   "id": 1528710,
-   "date": "2026-12-02",
-   "comp": "T20Is",
+   "id": 1528711,
+   "date": "2026-12-09",
+   "comp": "Tests",
    "teams": [
     "Australia",
-    "England"
+    "New Zealand"
    ],
-   "venue": "Manuka Oval, Canberra",
-   "result": "Australia won by 33 runs",
-   "event": "England tour of Australia",
+   "venue": "Perth Stadium",
+   "result": "Match drawn",
+   "event": "New Zealand tour of Australia",
    "basic": false
   }
  },
@@ -128,23 +128,23 @@
   "kicker": "International League T20 (UAE)",
   "kind": "league",
   "next": {
-   "date": "2026-12-09",
-   "team1": "Sharjah Warriorz",
-   "team2": "Abu Dhabi Knight Riders",
-   "matchNo": "Match 24",
-   "venue": "Sharjah Stadium"
+   "date": "2026-12-17",
+   "team1": "TBD",
+   "team2": "TBD",
+   "matchNo": "Eliminator",
+   "venue": "Dubai International Stadium"
   },
-  "fixtures": 11,
+  "fixtures": 3,
   "last": {
-   "id": 1557464,
-   "date": "2026-12-07",
+   "id": 1557473,
+   "date": "2026-12-16",
    "comp": "ILT20",
    "teams": [
-    "MI Emirates",
+    "Abu Dhabi Knight Riders",
     "Gulf Giants"
    ],
    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
-   "result": "Gulf Giants won by 8 wickets",
+   "result": "Abu Dhabi Knight Riders won by 38 runs",
    "event": "International League T20",
    "basic": false
   }
@@ -163,15 +163,15 @@
   },
   "fixtures": 44,
   "last": {
-   "id": 1493281,
-   "date": "2026-01-25",
+   "id": 1545500,
+   "date": "2026-12-16",
    "comp": "BBL",
    "teams": [
-    "Sydney Sixers",
-    "Perth Scorchers"
+    "Adelaide Strikers",
+    "Sydney Thunder"
    ],
-   "venue": "Perth Stadium",
-   "result": "Perth Scorchers won by 6 wickets",
+   "venue": "Manuka Oval, Canberra",
+   "result": "Adelaide Strikers won by 18 runs",
    "event": "Big Bash League",
    "basic": false
   }

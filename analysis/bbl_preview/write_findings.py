@@ -31,7 +31,7 @@ CHP = pd.read_csv(O / "chepauk_players.csv")
 def squad(pid):
     t = SQ.bbl16_team.get(pid) if pid in SQ.index else None
     return t if isinstance(t, str) else "not in a current squad"
-PACK = json.loads((ROOT / "data" / "packs_draft" / "2026-12-12-melbourne-renegades-v-perth-scorchers-match-1.json").read_text(encoding="utf-8"))
+PACK = json.loads((ROOT / "site" / "src" / "data" / "packs" / "2026-12-12-melbourne-renegades-v-perth-scorchers-match-1.json").read_text(encoding="utf-8"))
 names = player_names()
 N = lambda s: full_name(s)
 LAST, R3 = S["last_season"], S["recent_seasons"]

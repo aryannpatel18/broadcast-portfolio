@@ -8,7 +8,7 @@ _Expected values only: nothing here says what another bowler would actually have
 
 ## 1. Method in plain words
 
-**Scope.** IPL and men's T20Is between full members, 2023-26, full-length matches with a result: 281 IPL matches (10,882 overs), 309 Men's T20Is (full members) matches (11,763 overs).
+**Scope.** IPL and men's T20Is between full members, 2023-26, full-length matches with a result: 281 IPL matches (10,882 overs), 310 Men's T20Is (full members) matches (11,803 overs).
 
 **No hindsight.** Everything about a bowler or batter comes from men's T20 matches before the 1st of the match's month,
 last 3 years (T20Is and the men's leagues in the data, The Hundred left out; combined only for player records and labelled
@@ -68,28 +68,28 @@ Before comparing with captains, a check on the over model itself (the overs actu
 
 | Expected runs (fifth of overs) | Overs | Expected (mean) | Actual (mean) |
 |---|---|---|---|
-| (2.8930000000000002, 6.65] | 4,529 | 5.81 | 7.13 |
-| (6.65, 7.746] | 4,529 | 7.21 | 8.24 |
-| (7.746, 8.784] | 4,529 | 8.26 | 9.05 |
-| (8.784, 10.173] | 4,530 | 9.43 | 9.65 |
-| (10.173, 20.144] | 4,528 | 11.92 | 11.05 |
+| (2.8930000000000002, 6.65] | 4,537 | 5.81 | 7.14 |
+| (6.65, 7.748] | 4,537 | 7.21 | 8.24 |
+| (7.748, 8.784] | 4,537 | 8.26 | 9.05 |
+| (8.784, 10.173] | 4,538 | 9.43 | 9.65 |
+| (10.173, 20.144] | 4,536 | 11.92 | 11.05 |
 
 By phase and how much the bowler had bowled in that phase before:
 
 | Phase | Bowler's balls in that phase before | Overs | Expected runs | Actual runs | Expected wkts | Actual wkts |
 |---|---|---|---|---|---|---|
-| death | <30 balls | 728 | 10.08 | 9.96 | 0.45 | 0.51 |
-| death | 30-100 | 908 | 10.09 | 9.91 | 0.49 | 0.49 |
-| death | 100-300 | 1,852 | 10.28 | 10.00 | 0.51 | 0.53 |
-| death | 300+ | 1,591 | 10.38 | 10.00 | 0.49 | 0.50 |
-| middle | <30 balls | 858 | 8.33 | 9.03 | 0.24 | 0.30 |
-| middle | 30-100 | 1,121 | 8.52 | 9.17 | 0.27 | 0.29 |
-| middle | 100-300 | 2,792 | 8.35 | 8.61 | 0.28 | 0.30 |
-| middle | 300+ | 5,715 | 7.92 | 8.37 | 0.28 | 0.29 |
-| powerplay | <30 balls | 747 | 8.01 | 9.35 | 0.22 | 0.28 |
+| death | <30 balls | 734 | 10.09 | 9.98 | 0.45 | 0.50 |
+| death | 30-100 | 909 | 10.09 | 9.91 | 0.49 | 0.49 |
+| death | 100-300 | 1,854 | 10.28 | 10.00 | 0.51 | 0.53 |
+| death | 300+ | 1,592 | 10.38 | 10.00 | 0.49 | 0.50 |
+| middle | <30 balls | 862 | 8.33 | 9.03 | 0.24 | 0.30 |
+| middle | 30-100 | 1,122 | 8.52 | 9.17 | 0.27 | 0.29 |
+| middle | 100-300 | 2,797 | 8.35 | 8.61 | 0.28 | 0.30 |
+| middle | 300+ | 5,723 | 7.92 | 8.37 | 0.28 | 0.29 |
+| powerplay | <30 balls | 751 | 8.00 | 9.37 | 0.22 | 0.28 |
 | powerplay | 30-100 | 772 | 8.32 | 9.16 | 0.23 | 0.26 |
-| powerplay | 100-300 | 1,923 | 7.93 | 9.06 | 0.25 | 0.30 |
-| powerplay | 300+ | 3,638 | 7.73 | 8.87 | 0.25 | 0.27 |
+| powerplay | 100-300 | 1,927 | 7.93 | 9.06 | 0.25 | 0.30 |
+| powerplay | 300+ | 3,642 | 7.72 | 8.87 | 0.25 | 0.27 |
 
 - Higher expected runs do mean more runs, but the spread is narrow: one over is mostly luck (correlation of expected and
   actual runs 0.27), so single-over calls are weak evidence; totals over hundreds of overs are where it means something.
@@ -102,7 +102,7 @@ By phase and how much the bowler had bowled in that phase before:
 | Competition | Overs | Matches | Options per over (median) | Agree (this over) | Agree (keeping overs) | Within 0.5 pts | Saving-overs check changed the call |
 |---|---|---|---|---|---|---|---|
 | IPL | 10,882 | 281 | 3 | 38.9% | 38.5% | 79.1% | 2.6% |
-| Men's T20Is (full members) | 11,763 | 309 | 3 | 34.7% | 34.5% | 75.6% | 3.1% |
+| Men's T20Is (full members) | 11,803 | 310 | 3 | 34.7% | 34.5% | 75.5% | 3.1% |
 
 Verdict per over: IPL: close call 58.1%, agree 38.5%, data's call 3.4%; Men's T20Is (full members): close call 62.5%, agree 34.5%, data's call 3.0%.
 "Agree" = the captain chose the data's call; "close call" = a different bowler within the margin or under 2 points;
@@ -119,7 +119,7 @@ Agreement by phase (keeping overs):
 | Competition | Powerplay | Middle | Death |
 |---|---|---|---|
 | IPL | 42.1% | 28.5% | 53.7% |
-| Men's T20Is (full members) | 35.6% | 27.0% | 48.8% |
+| Men's T20Is (full members) | 35.6% | 27.0% | 48.9% |
 
 **By team** (sides with 100+ overs). "Avg expected gap" = how much better, on expected values, the data's call was than the
 captain's choice, per over. "Chosen overs: expected / actual" = the chosen bowlers' expected change in win chance v what the
@@ -129,7 +129,7 @@ per-captain figures need a sourced list of who captained each match.
 | Competition | Bowling side | Overs | Options per over | Agree | Within 0.5 pts | Avg expected gap (pts) | Chosen overs: expected | Chosen overs: actual |
 |---|---|---|---|---|---|---|---|---|
 | IPL | Royal Challengers Bengaluru | 1114 | 2.6 | 53% | 82% | 0.27 | -0.23 | -0.27 |
-| IPL | Chennai Super Kings | 1081 | 2.8 | 46% | 83% | 0.20 | -0.24 | -0.34 |
+| IPL | Chennai Super Kings | 1081 | 2.8 | 47% | 83% | 0.20 | -0.24 | -0.34 |
 | IPL | Mumbai Indians | 1105 | 2.9 | 39% | 76% | 0.41 | -0.31 | -0.65 |
 | IPL | Delhi Capitals | 1068 | 2.3 | 38% | 77% | 0.30 | -0.52 | -0.32 |
 | IPL | Gujarat Titans | 1135 | 2.6 | 38% | 81% | 0.13 | -0.07 | -0.17 |
@@ -143,12 +143,12 @@ per-captain figures need a sourced list of who captained each match.
 | Men's T20Is (full members) | Sri Lanka | 1103 | 2.6 | 37% | 77% | 0.27 | +0.40 | -0.43 |
 | Men's T20Is (full members) | Zimbabwe | 893 | 2.6 | 36% | 77% | 0.30 | +0.22 | -0.54 |
 | Men's T20Is (full members) | New Zealand | 1313 | 2.7 | 35% | 73% | 0.43 | +0.09 | -0.31 |
-| Men's T20Is (full members) | Bangladesh | 946 | 2.8 | 35% | 75% | 0.33 | +0.30 | +0.32 |
+| Men's T20Is (full members) | Bangladesh | 966 | 2.7 | 35% | 75% | 0.36 | +0.27 | +0.23 |
 | Men's T20Is (full members) | Ireland | 490 | 2.3 | 34% | 81% | 0.14 | +0.30 | -0.74 |
-| Men's T20Is (full members) | South Africa | 1026 | 3.0 | 32% | 73% | 0.41 | +0.00 | -0.40 |
-| Men's T20Is (full members) | Australia | 877 | 4.5 | 31% | 74% | 0.34 | +0.40 | -0.36 |
-| Men's T20Is (full members) | West Indies | 1232 | 3.8 | 29% | 70% | 0.45 | +0.17 | -0.78 |
+| Men's T20Is (full members) | South Africa | 1046 | 3.0 | 32% | 72% | 0.41 | -0.00 | -0.42 |
+| Men's T20Is (full members) | Australia | 877 | 4.5 | 32% | 74% | 0.34 | +0.40 | -0.36 |
 | Men's T20Is (full members) | England | 1018 | 3.2 | 29% | 77% | 0.28 | +0.07 | -0.23 |
+| Men's T20Is (full members) | West Indies | 1232 | 3.8 | 28% | 70% | 0.45 | +0.17 | -0.78 |
 
 _Expected values only: nothing here says what another bowler would actually have done._
 
@@ -186,10 +186,10 @@ over actually did:
    Why the data favoured it: Sunil Narine: middle-overs 6.8 runs and 0.21 wickets an over (1926 balls); Kartik Tyagi: 9.8 and 0.27 (36 balls). These batters in this situation: x1.18 runs v Sunil Narine, x1.23 v Kartik Tyagi (phase record, set or new, record v type, required rate).
 8. (IPL) 24 May 2026, Delhi Capitals bowling to Kolkata Knight Riders, over 13 (chasing 204, 115/3): captain chose M Tiwari (expected -3.7 pts for the bowling side), data's call Axar Patel (+4.5 pts; gap 8.2 ± 3.9). The over went 11 runs, 0 wkt; bowling side's win chance moved -3.6 pts.
    Why the data favoured it: Axar Patel: middle-overs 8.5 runs and 0.28 wickets an over (1086 balls); M Tiwari: 9.7 and 0.28 (6 balls). These batters in this situation: x0.94 runs v Axar Patel, x1.15 v M Tiwari (phase record, set or new, record v type, required rate).
-9. (Men's T20Is (full members)) 16 Feb 2026, Australia bowling to Sri Lanka, over 15 (chasing 182, 121/2): captain chose Marcus Stoinis (expected -3.4 pts for the bowling side), data's call Cooper Connolly (+4.3 pts; gap 7.7 ± 4.8). The over went 20 runs, 0 wkt; bowling side's win chance moved -32.1 pts.
+9. (Men's T20Is (full members)) 10 Dec 2026, Bangladesh bowling to South Africa, over 12 (chasing 209, 118/2): captain chose Khaled Ahmed (expected -3.5 pts for the bowling side), data's call Mustafizur Rahman (+4.3 pts; gap 7.9 ± 5.0). The over went 7 runs, 0 wkt; bowling side's win chance moved -0.4 pts.
+   Why the data favoured it: Mustafizur Rahman: middle-overs 6.8 runs and 0.37 wickets an over (402 balls); Khaled Ahmed: 8.0 and 0.30 (6 balls).
+10. (Men's T20Is (full members)) 16 Feb 2026, Australia bowling to Sri Lanka, over 15 (chasing 182, 121/2): captain chose Marcus Stoinis (expected -3.4 pts for the bowling side), data's call Cooper Connolly (+4.3 pts; gap 7.7 ± 4.8). The over went 20 runs, 0 wkt; bowling side's win chance moved -32.1 pts.
    Why the data favoured it: Cooper Connolly: middle-overs 6.3 runs and 0.33 wickets an over (311 balls); Marcus Stoinis: 7.6 and 0.31 (797 balls). These batters in this situation: x1.25 runs v Cooper Connolly, x1.35 v Marcus Stoinis (phase record, set or new, record v type, required rate).
-10. (IPL) 16 Apr 2026, Punjab Kings bowling to Mumbai Indians, over 8 (67/2): captain chose Xavier Bartlett (expected -10.1 pts for the bowling side), data's call Cooper Connolly (-2.4 pts; gap 7.7 ± 4.2). The over went 7 runs, 0 wkt; bowling side's win chance moved +0.1 pts.
-   Why the data favoured it: Cooper Connolly: middle-overs 8.0 runs and 0.28 wickets an over (353 balls); Xavier Bartlett: 10.1 and 0.26 (304 balls). These batters in this situation: x1.18 runs v Cooper Connolly, x1.24 v Xavier Bartlett (phase record, set or new, record v type, required rate).
 
 What stands out: specialists held back (Jasprit Bumrah, Josh Hazlewood, Sunil Narine, Kuldeep Yadav, Lockie Ferguson)
 while a less proven bowler bowled a key over, and a few death overs where a spinner or part-timer had the better record.
@@ -209,14 +209,14 @@ Death overs actually bowled, 2023-26, by who bowled them (situation at the start
 
 | Competition | Who bowled the death over | Overs | Batters' death quality (1 = avg) | New batter in | Wickets down | Chase: median required rate | Chase overs needing under 10 | Expected runs | Actual runs |
 |---|---|---|---|---|---|---|---|---|---|
-| IPL | pace regular | 1322 | 1.06 | 56% | 4.7 | 13.5 | 33% | 11.8 | 10.7 |
+| IPL | pace regular | 1325 | 1.06 | 56% | 4.7 | 13.5 | 33% | 11.8 | 10.7 |
 | IPL | part-timer (pace) | 652 | 1.06 | 58% | 4.8 | 13.1 | 35% | 12.0 | 11.0 |
 | IPL | spinner | 451 | 1.06 | 61% | 4.6 | 10.0 | 49% | 9.7 | 9.4 |
 | IPL | type unknown | 69 | 1.07 | 52% | 4.5 | 11.8 | 44% | 10.3 | 10.8 |
-| Men's T20Is (full members) | pace regular | 1408 | 1.05 | 58% | 5.3 | 12.0 | 38% | 9.3 | 9.6 |
-| Men's T20Is (full members) | part-timer (pace) | 477 | 1.05 | 59% | 5.3 | 14.0 | 32% | 9.9 | 10.0 |
-| Men's T20Is (full members) | spinner | 556 | 1.05 | 60% | 5.3 | 12.0 | 39% | 8.0 | 8.6 |
-| Men's T20Is (full members) | type unknown | 104 | 1.04 | 57% | 5.2 | 6.0 | 69% | 8.7 | 9.3 |
+| Men's T20Is (full members) | pace regular | 1423 | 1.05 | 58% | 5.3 | 12.0 | 38% | 9.3 | 9.6 |
+| Men's T20Is (full members) | part-timer (pace) | 489 | 1.05 | 58% | 5.3 | 14.0 | 32% | 9.8 | 10.0 |
+| Men's T20Is (full members) | spinner | 572 | 1.05 | 59% | 5.3 | 12.0 | 38% | 8.0 | 8.6 |
+| Men's T20Is (full members) | type unknown | 108 | 1.04 | 57% | 5.2 | 6.5 | 68% | 8.7 | 9.3 |
 
 - **IPL: partly yes.** Spinners' death overs come in easier chases: median required rate 10.0
   against 13.5 for pace regulars, and

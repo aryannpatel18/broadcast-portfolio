@@ -520,9 +520,9 @@
     "pid": "e38bce7a",
     "name": "MG Bracewell",
     "team": "Melbourne Renegades",
-    "balls": 738,
+    "balls": 756,
     "econ": 9.0,
-    "dot": 30.5,
+    "dot": 30.2,
     "wkts": 31,
     "thin": false
    },
@@ -530,10 +530,10 @@
     "pid": "fe366f34",
     "name": "C Connolly",
     "team": "Perth Scorchers",
-    "balls": 582,
-    "econ": 7.5,
-    "dot": 36.1,
-    "wkts": 30,
+    "balls": 600,
+    "econ": 7.4,
+    "dot": 37.0,
+    "wkts": 31,
     "thin": false
    }
   ],
@@ -541,17 +541,17 @@
    {
     "name": "B Doggett",
     "team": "Melbourne Renegades",
-    "balls": 268
+    "balls": 292
    },
    {
     "name": "BAD Manenti",
     "team": "Melbourne Renegades",
-    "balls": 465
+    "balls": 471
    },
    {
     "name": "TS Rogers",
     "team": "Melbourne Renegades",
-    "balls": 662
+    "balls": 683
    },
    {
     "name": "W Sutherland",
@@ -561,7 +561,7 @@
    {
     "name": "AC Agar",
     "team": "Perth Scorchers",
-    "balls": 732
+    "balls": 750
    },
    {
     "name": "M Beardman",
@@ -571,7 +571,7 @@
    {
     "name": "LR Morris",
     "team": "Perth Scorchers",
-    "balls": 494
+    "balls": 518
    },
    {
     "name": "JS Paris",

@@ -6,7 +6,6 @@
 | administrator        = [[Emirates Cricket Board]]
 | cricket format       = [[Twenty20]]
 | tournament format    = [[Round-robin tournament|Double round-robin]] and [[Playoffs#Cricket|playoffs]]
-| host                 = {{flag|United Arab Emirates}}
 | fromdate             = 21 November
 | todate               = 20 December 2026
 | participants         = 6
@@ -273,18 +272,19 @@ On 12 November 2026, the ILT20 released the list of [[match referee]]s and [[Ump
 ==Standings==
 ===Points table===
 {{#invoke:Sports table|main|style=CricketRR
-|update=7 December 2026
+|update=complete
 |source=[https://www.cricinfo.com/series/international-league-t20-2026-27-1557442/points-table-standings Cricinfo]
 |show_tie=no
+|show_nr=no
 
-|team_order=GG, MIE, ADKR, DC, DV, SW
+|team_order=GG, ADKR, MIE, DC, SW, DV
 
-|win_ADKR=4 |loss_ADKR=3 |nr_ADKR=0 |nrr_ADKR=0.136
-|win_DV=2 |loss_DV=6 |nr_DV=0 |nrr_DV=-0.574
-|win_DC=3 |loss_DC=3 |nr_DC=0 |nrr_DC=-0.584
-|win_GG=6 |loss_GG=2 |nr_GG=0 |nrr_GG=0.996
-|win_MIE=6 |loss_MIE=2 |nr_MIE=0 |nrr_MIE=0.199
-|win_SW=1 |loss_SW=6 |nr_SW=0 |nrr_SW=-0.286
+|win_ADKR=6 |loss_ADKR=4 |nrr_ADKR=0.012
+|win_DV=3 |loss_DV=7 |nrr_DV=-0.304
+|win_DC=5 |loss_DC=5 |nrr_DC=-0.254	
+|win_GG=6 |loss_GG=4 |nrr_GG=0.577
+|win_MIE=6 |loss_MIE=4 |nrr_MIE=-0.004
+|win_SW=4 |loss_SW=6 |nrr_SW=-0.002
 
 |name_ADKR=[[Abu Dhabi Knight Riders]]
 |name_DV=[[Desert Vipers]]
@@ -293,16 +293,15 @@ On 12 November 2026, the ILT20 released the list of [[match referee]]s and [[Ump
 |name_MIE=[[MI Emirates]]
 |name_SW=[[Sharjah Warriorz]]
 
-<!--|result1=Q
+|result1=Q
 |result2=Q
 |result3=P
 |result4=P
 |result5=E
-|result6=E-->
+|result6=E
 
-|col_P=#cfc
-|col_Q=#ffc
-|col_E=#fcc
+|col_P=#ffc
+|col_Q=#cfc
 |res_col_header=Q
 |text_Q=Advanced to [[#Qualifier 1|Qualifier 1]]
 |text_P=Advanced to [[#Eliminator|Eliminator]]
@@ -339,23 +338,23 @@ On 12 November 2026, the ILT20 released the list of [[match referee]]s and [[Ump
 
 |DV|DC|A|4R|
 |MIE|GG|A|8W|
-|DC|SW|||
-|SW|ADKR|||
-|GG|DC|||
+|DC|SW|A|4W|
+|SW|ADKR|H|25R|
+|GG|DC|A|4W|
 
-|SW|MIE|||
-|DV|ADKR|||
-|MIE|DC|||
-|GG|DV|||
-|ADKR|DC|||
+|SW|MIE|H|6W|
+|DV|ADKR|A|1W|
+|MIE|DC|A|6W|
+|GG|DV|A|35R|
+|ADKR|DC|H|4W|
 
-|P1W=|P1L=
+|P1W=ADKR |P1L=GG
 |P2W=|P2L=
 |P3W=|P3L=
 |P4W=|P4L=
 }}
 
-==League stage==
+== League stage ==
 {{hatnote|All times listed below are [[Gulf Standard Time]] ([[UTC+4]]).}}
 The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https://gulfnews.com/sport/ilt20-season-5-schedule-release-dubai-to-host-final-1.500701663|title=ILT20 Season 5 schedule release: Dubai to host final|access-date=7 October 2026|work=Gulf News}}</ref><ref>{{Cite web|url=https://m.cricbuzz.com/cricket-news/140421/holders-desert-vipers-face-mi-emirates-in-ilt20-2026-opener|title=Holders Desert Vipers face MI Emirates in ILT20 2026 opener|access-date=7 October 2026|work=Cricbuzz}}</ref>
 
@@ -588,8 +587,6 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | umpires = [[Chris Brown (umpire)|Chris Brown]] (NZ) and [[Wayne Knights]] (NZ)
 | motm = [[Colin Munro]] (Abu Dhabi Knight Riders)
 | toss = Sharjah Warriorz won the toss and elected to field.
-| rain =
-| notes =
 }}
 ----
 {{Single-innings cricket match
@@ -611,8 +608,6 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | umpires = [[Adrian Holdstock]] (SA) and [[Martin Saggers]] (Eng)
 | motm = [[Akeal Hosein]] (Gulf Giants)
 | toss = Gulf Giants won the toss and elected to field.
-| rain =
-| notes =
 }}
 ----
 {{Single-innings cricket match
@@ -634,8 +629,6 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | umpires = [[Chris Brown (umpire)|Chris Brown]] (NZ) and [[Shiju Sam]] (UAE)
 | motm = [[Allah Ghazanfar]] (MI Emirates)
 | toss = Abu Dhabi Knight Riders won the toss and elected to bat.
-| rain =
-| notes =
 }}
 ----
 {{Single-innings cricket match
@@ -657,8 +650,6 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | umpires = [[Akbar Ali (umpire)|Akbar Ali]] (UAE) and [[Adrian Holdstock]] (SA)
 | motm = [[David Wiese]] (Gulf Giants)
 | toss = Sharjah Warriorz won the toss and elected to field.
-| rain =
-| notes =
 }}
 ----
 {{Single-innings cricket match
@@ -679,8 +670,6 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | umpires = [[Wayne Knights]] (NZ) and [[Shiju Sam]] (UAE)
 | motm = [[Sunil Narine]] (Abu Dhabi Knight Riders)
 | toss = Desert Vipers won the toss and elected to bat.
-| rain =
-| notes =
 }}
 ----
 {{Single-innings cricket match
@@ -702,8 +691,6 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | umpires = [[Adrian Holdstock]] (SA) and [[Aasif Iqbal]] (UAE)
 | motm = [[Rashid Khan]] (MI Emirates)
 | toss = MI Emirates won the toss and elected to field.
-| rain =
-| notes =
 }}
 ----
 {{Single-innings cricket match
@@ -725,8 +712,6 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | umpires = [[Chris Brown (umpire)|Chris Brown]] (NZ) and [[Wayne Knights]] (NZ)
 | motm = [[Andre Russell]] (Abu Dhabi Knight Riders)
 | toss = Abu Dhabi Knight Riders won the toss and elected to field.
-| rain =
-| notes =
 }}
 ----
 {{Single-innings cricket match
@@ -748,8 +733,6 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | umpires = [[Adrian Holdstock]] (SA) and [[Aasif Iqbal]] (UAE)
 | motm = [[Sanjay Pahal]] (Desert Vipers)
 | toss = Sharjah Warriorz won the toss and elected to field.
-| rain =
-| notes =
 }}
 ----
 {{Single-innings cricket match
@@ -771,8 +754,6 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | umpires = [[Akbar Ali (umpire)|Akbar Ali]] (UAE) and [[Richard Illingworth]] (Eng)
 | motm = [[Alzarri Joseph]] (Gulf Giants)
 | toss = Gulf Giants won the toss and elected to field.
-| rain =
-| notes =
 }}
 ----
 {{Single-innings cricket match
@@ -793,7 +774,6 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | umpires = [[Richard Illingworth]] (Eng) and [[Wayne Knights]] (NZ)
 | motm = [[Muhammad Waseem (cricketer)|Muhammad Waseem]] (MI Emirates)
 | toss = MI Emirates won the toss and elected to field.
-| rain =
 | notes = Luqman Faisal (Sharjah Warriorz) made his T20 debut.
 }}
 ----
@@ -816,8 +796,6 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | umpires = [[Akbar Ali (umpire)|Akbar Ali]] (UAE) and [[Martin Saggers]] (Eng)
 | motm = [[Hassan Khan (cricketer)|Hassan Khan]] (Dubai Capitals)
 | toss = Desert Vipers won the toss and elected to field.
-| rain =
-| notes =
 }}
 ----
 {{Single-innings cricket match
@@ -839,8 +817,6 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | umpires = [[Richard Illingworth]] (Eng) and [[Wayne Knights]] (NZ)
 | motm = [[Wahidullah Zadran]] (Gulf Giants)
 | toss = Gulf Giants won the toss and elected to field.
-| rain =
-| notes =
 }}
 ----
 {{Single-innings cricket match
@@ -850,20 +826,18 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | night = y
 | team1 = [[Dubai Capitals]]
 | team2 = [[Sharjah Warriorz]]
-| score1 =
-| runs1 =
-| wickets1 =
-| score2 =
-| runs2 =
-| wickets2 =
-| result =
+| score1 = 160/8 (20 overs)
+| runs1 = [[Hassan Khan (cricketer)|Hassan Khan]] 61[[not out|*]] (28)
+| wickets1 = [[Sikandar Raza]] 2/11 (4 overs)
+| score2 = 164/6 (19.4 overs)
+| runs2 = [[Paul Walter]] 45 (31)
+| wickets2 = [[Zuhaib Zubair|Muhammad Zubaib]] 3/22 (4 overs)
+| result = Sharjah Warriorz won by 4 wickets
 | report = [https://www.cricinfo.com/ci/engine/match/1557465.html Scorecard]
 | venue = [[Dubai International Cricket Stadium]], [[Dubai]]
-| umpires = 
-| motm =
-| toss =
-| rain =
-| notes =
+| umpires = [[Chris Brown (umpire)|Chris Brown]] (NZ) and [[Martin Saggers]] (Eng)
+| motm = [[Sikandar Raza]] (Sharjah Warriorz)
+| toss = Sharjah Warriorz won the toss and elected to field.
 }}
 ----
 {{Single-innings cricket match
@@ -873,20 +847,18 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | night = y
 | team1 = [[Sharjah Warriorz]]
 | team2 = [[Abu Dhabi Knight Riders]]
-| score1 =
-| runs1 =
-| wickets1 =
-| score2 =
-| runs2 =
-| wickets2 =
-| result =
+| score1 = 183/5 (20 overs)
+| runs1 = [[James Vince]] 68[[not out|*]] (51)
+| wickets1 = [[Jason Holder]] 2/31 (3 overs)
+| score2 = 158/5 (20 overs)
+| runs2 = [[Finn Allen]] 31 (17)
+| wickets2 = [[Adil Rashid]] 2/16 (4 overs)
+| result = Sharjah Warriorz won by 25 runs
 | report = [https://www.cricinfo.com/ci/engine/match/1557466.html Scorecard]
 | venue = [[Sharjah Cricket Stadium]], [[Sharjah]]
-| umpires =
-| motm =
-| toss =
-| rain =
-| notes =
+| umpires = [[Richard Illingworth]] (Eng) and [[Aasif Iqbal]] (UAE)
+| motm = [[Brandon McMullen]] (Sharjah Warriorz)
+| toss = Abu Dhabi Knight Riders won the toss and elected to field.
 }}
 ----
 {{Single-innings cricket match
@@ -894,22 +866,20 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | date = 10 December 2026
 | time = 18:30
 | night = y
-| team1 = [[Dubai Capitals]]
-| team2 = [[Gulf Giants]]
-| score1 =
-| runs1 =
-| wickets1 =
-| score2 =
-| runs2 =
-| wickets2 =
-| result =
+| team1 = [[Gulf Giants]]
+| team2 = [[Dubai Capitals]]
+| score1 = 168/8 (20 overs)
+| runs1 = [[Heinrich Klaasen]] 72 (42)
+| wickets1 = [[Zuhaib Zubair]] 4/20 (3 overs)
+| score2 = 174/6 (20 overs)
+| runs2 = [[Phil Salt]] 44 (32)
+| wickets2 = [[Liam Livingstone]] 2/26 (3 overs)
+| result = Dubai Capitals won by 4 wickets
 | report = [https://www.cricinfo.com/ci/engine/match/1557467.html Scorecard]
 | venue = [[Dubai International Cricket Stadium]], [[Dubai]]
-| umpires =
-| motm =
-| toss =
-| rain =
-| notes =
+| umpires = [[Chris Brown (umpire)|Chris Brown]] (NZ) and [[Martin Saggers]] (Eng)
+| motm = [[Zuhaib Zubair]] (Dubai Capitals)
+| toss = Dubai Capitals won the toss and elected to field.
 }}
 ----
 {{Single-innings cricket match
@@ -917,22 +887,20 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | date = 11 December 2026
 | time = 18:30
 | night = y
-| team1 = [[Sharjah Warriorz]]
-| team2 = [[MI Emirates]]
-| score1 =
-| runs1 =
-| wickets1 =
-| score2 =
-| runs2 =
-| wickets2 =
-| result =
+| team1 = [[MI Emirates]]
+| team2 = [[Sharjah Warriorz]]
+| score1 = 166/8 (20 overs)
+| runs1 = [[Muhammad Waseem (cricketer)|Muhammad Waseem]] 49 (37)
+| wickets1 = [[Waqar Salamkheil]] 3/25 (4 overs)
+| score2 = 167/4 (19.2 overs)
+| runs2 = [[Tim Seifert]] 56 (37)
+| wickets2 = [[Gudakesh Motie]] 2/14 (4 overs)
+| result = Sharjah Warriorz won by 6 wickets
 | report = [https://www.cricinfo.com/ci/engine/match/1557468.html Scorecard]
 | venue = [[Sharjah Cricket Stadium]], [[Sharjah]]
-| umpires =
-| motm =
-| toss =
-| rain =
-| notes =
+| umpires = [[Richard Illingworth]] (Eng) and [[Wayne Knights]] (NZ)
+| motm = [[Waqar Salamkheil]] (Sharjah Warriorz)
+| toss = Sharjah Warriorz won the toss and elected to field.
 }}
 ----
 {{Single-innings cricket match
@@ -940,44 +908,42 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | date = 12 December 2026
 | time = 18:30
 | night = y
-| team1 = [[Abu Dhabi Knight Riders]]
-| team2 = [[Desert Vipers]]
-| score1 =
-| runs1 =
-| wickets1 =
-| score2 =
-| runs2 =
-| wickets2 =
-| result =
+| team1 = [[Desert Vipers]]
+| team2 = [[Abu Dhabi Knight Riders]]
+| score1 = 122/9 (20 overs)
+| runs1 = [[Faheem Ashraf]] 53[[not out|*]] (32)
+| wickets1 = Ibrar Ahmad 3/19 (4 overs)
+| score2 = 123/9 (19.3 overs)
+| runs2 = [[Matthew Tromp]] 32 (26)
+| wickets2 = [[Harry Tector]] 5/18 (3 overs)
+| result = Abu Dhabi Knight Riders won by 1 wicket
 | report = [https://www.cricinfo.com/ci/engine/match/1557469.html Scorecard]
 | venue = [[Dubai International Cricket Stadium]], [[Dubai]]
-| umpires = 
-| motm =
-| toss =
-| rain =
-| notes =
+| umpires = [[Martin Saggers]] (Eng) and [[Shiju Sam]] (UAE)
+| motm = [[Jason Holder]] (Abu Dhabi Knight Riders)
+| toss = Abu Dhabi Knight Riders won the toss and elected to field.
+| notes = Wali Muhammad (Desert Vipers) made his T20 debut.
 }}
 ----
 {{Single-innings cricket match
 | round = {{anchor|match28}} '''Match 28'''
 | date = 13 December 2026
 | time = 14:00
-| team1 = [[Dubai Capitals]]
-| team2 = [[MI Emirates]]
-| score1 =
-| runs1 =
-| wickets1 =
-| score2 =
-| runs2 =
-| wickets2 =
-| result =
+| team1 = [[MI Emirates]]
+| team2 = [[Dubai Capitals]]
+| score1 = 140/9 (20 overs)
+| runs1 = [[Muhammad Waseem (cricketer)|Muhammad Waseem]] 40 (30)
+| wickets1 = [[Hassan Khan (cricketer)|Hassan Khan]] 3/15 (4 overs)
+| score2 = 142/4 (17.1 overs)
+| runs2 = [[Phil Salt]] 80[[not out|*]] (54)
+| wickets2 = [[Gudakesh Motie]] 3/39 (4 overs)
+| result = Dubai Capitals won by 6 wickets
 | report = [https://www.cricinfo.com/ci/engine/match/1557470.html Scorecard]
 | venue = [[Sheikh Zayed Cricket Stadium]], [[Abu Dhabi]]
-| umpires = 
-| motm =
-| toss =
-| rain =
-| notes =
+| umpires = [[Aasif Iqbal]] (UAE) and [[Wayne Knights]] (NZ)
+| motm = [[Hassan Khan (cricketer)|Hassan Khan]] (Dubai Capitals)
+| toss = Dubai Capitals won the toss and elected to field.
+| notes = Siyam Khan (Dubai Capitals) made his T20 debut.
 }}
 ----
 {{Single-innings cricket match
@@ -987,18 +953,18 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | night = y
 | team1 = [[Desert Vipers]]
 | team2 = [[Gulf Giants]]
-| score1 =
-| runs1 =
-| wickets1 =
-| score2 =
-| runs2 =
-| wickets2 =
-| result =
+| score1 = 173/5 (20 overs)
+| runs1 = [[Shimron Hetmyer]] 55 (33)
+| wickets1 = Haider Razzaq 2/36 (4 overs)
+| score2 = 138/7 (20 overs)
+| runs2 = [[David Miller (South African cricketer)|David Miller]] 64 (45)
+| wickets2 = [[Tom Curran (cricketer)|Tom Curran]] 2/12 (2 overs)
+| result = Desert Vipers won by 35 runs
 | report = [https://www.cricinfo.com/ci/engine/match/1557471.html Scorecard]
 | venue = [[Dubai International Cricket Stadium]], [[Dubai]]
-| umpires =
-| motm =
-| toss =
+| umpires = [[Chris Brown (umpire)|Chris Brown]] (NZ) and [[Martin Saggers]] (Eng)
+| motm = [[Shadab Khan]] (Desert Vipers)
+| toss = Gulf Giants won the toss and elected to field.
 | rain =
 | notes =
 }}
@@ -1008,20 +974,20 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | date = 14 December 2026
 | time = 18:30
 | night = y
-| team1 = [[Abu Dhabi Knight Riders]]
-| team2 = [[Dubai Capitals]]
-| score1 =
-| runs1 =
-| wickets1 =
-| score2 =
-| runs2 =
-| wickets2 =
-| result =
+| team1 = [[Dubai Capitals]]
+| team2 = [[Abu Dhabi Knight Riders]]
+| score1 = 194/5 (20 overs)
+| runs1 = [[Faf du Plessis]] 100 (53)
+| wickets1 = [[Jason Holder]] 2/35 (4 overs)
+| score2 = 196/6 (19.5 overs)
+| runs2 = [[Finn Allen]] 114 (59)
+| wickets2 = [[Noor Ahmad]] 3/25 (4 overs)
+| result = Abu Dhabi Knight Riders won by 4 wickets
 | report = [https://www.cricinfo.com/ci/engine/match/1557472.html Scorecard]
 | venue = [[Sheikh Zayed Cricket Stadium]], [[Abu Dhabi]]
-| umpires =
-| motm =
-| toss =
+| umpires = [[Akbar Ali (umpire)|Akbar Ali]] (UAE) and [[Richard Illingworth]] (Eng)
+| motm = [[Finn Allen]] (Abu Dhabi Knight Riders)
+| toss = Abu Dhabi Knight Riders won the toss and elected to field.
 | rain =
 | notes =
 }}
@@ -1037,22 +1003,22 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | RD1 = '''[[#match31|Qualifier 1]]'''
 | RD1-text1= 16 December 2026 — [[Sheikh Zayed Cricket Stadium|Abu Dhabi]]
 | RD1-seed1= 1
-| RD1-team1= 1st placed team
-| RD1-score1=
-| RD1-seed2= 2
-| RD1-team2= 2nd placed team
-| RD1-score2= 
-| P1Winner= 
-| P1Margin= 
+| RD1-team1= [[Gulf Giants]]
+| RD1-score1= 182/5 (20 overs)
+| RD1-seed2= '''2'''
+| RD1-team2= '''[[Abu Dhabi Knight Riders]]'''
+| RD1-score2= '''220/6 (20 overs)'''
+| P1Winner= [[Abu Dhabi Knight Riders]]
+| P1Margin= 38 runs
 | P1Matchno= 31
 
 | RD1b= '''[[#match32|Eliminator]]'''
 | RD1b-text1=17 December 2026 — [[Dubai International Cricket Stadium|Dubai]]
 | RD1b-seed1= 3
-| RD1b-team1= 3rd placed team
+| RD1b-team1= [[MI Emirates]]
 | RD1b-score1= 
 | RD1b-seed2= 4
-| RD1b-team2= 4th placed team
+| RD1b-team2= [[Dubai Capitals]]
 | RD1b-score2=
 | P2Winner= 
 | P2Margin=
@@ -1061,7 +1027,7 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | RD2= '''[[#match33|Qualifier 2]]'''
 | RD2-text1=18 December 2026 — [[Sharjah Cricket Stadium|Sharjah]]
 | RD2-seed1= Q1L
-| RD2-team1= Loser of Qualifier 1
+| RD2-team1= [[Gulf Giants]]
 | RD2-score1= 
 | RD2-seed2= EW
 | RD2-team2= Winner of Eliminator
@@ -1073,7 +1039,7 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | RD3 = '''[[#match34|Final]]'''
 | RD3-text1= 20 December 2026 — [[Dubai International Cricket Stadium|Dubai]]
 | RD3-seed1= Q1W
-| RD3-team1= Winner of Qualifier 1
+| RD3-team1= [[Abu Dhabi Knight Riders]]
 | RD3-score1= 
 | RD3-seed2= Q2W
 | RD3-team2= Winner of Qualifier 2
@@ -1089,20 +1055,20 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | date = 16 December 2026
 | time = 18:30
 | night = y
-| team1 = 1st placed team
-| team2 = 2nd placed team
-| score1 =
-| runs1 =
-| wickets1 =
-| score2 =
-| runs2 =
-| wickets2 =
-| result =
+| team1 = [[Abu Dhabi Knight Riders]]
+| team2 = [[Gulf Giants]]
+| score1 = 220/6 (20 overs)
+| runs1 = [[Moeen Ali]] 53 (19)
+| wickets1 = [[Wahidullah Zadran]] 4/21 (4 overs)
+| score2 = 182/5 (20 overs)
+| runs2 = [[Azmatullah Omarzai]] 84[[not out|*]] (48)
+| wickets2 = [[Sunil Narine]] 2/15 (4 overs)
+| result = Abu Dhabi Knight Riders won by 38 runs
 | report = [https://www.cricinfo.com/ci/engine/match/1557473.html Scorecard]
 | venue = [[Sheikh Zayed Cricket Stadium]], [[Abu Dhabi]]
-| umpires = 
-| motm =
-| toss =
+| umpires = [[Chris Brown (umpire)|Chris Brown]] (NZ) and [[Wayne Knights]] (NZ)
+| motm = [[Moeen Ali]] (Abu Dhabi Knight Riders)
+| toss = Gulf Giants won the toss and elected to field.
 | rain =
 | notes =
 }}
@@ -1113,8 +1079,8 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | date = 17 December 2026
 | time = 18:30
 | night = y
-| team1 = 3rd placed team
-| team2 = 4th placed team
+| team1 = [[MI Emirates]]
+| team2 = [[Dubai Capitals]]
 | score1 =
 | runs1 =
 | wickets1 =
@@ -1137,7 +1103,7 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | date = 18 December 2026
 | time = 18:30
 | night = y
-| team1 = Loser of Qualifier 1
+| team1 = [[Gulf Giants]]
 | team2 = Winner of Eliminator
 | score1 =
 | runs1 =
@@ -1162,7 +1128,7 @@ The full fixture list was released on 7 October 2026.<ref>{{Cite web|url=https:/
 | date = 20 December 2026
 | time = 18:30
 | night = y
-| team1 = Winner of Qualifier 1
+| team1 = [[Abu Dhabi Knight Riders]]
 | team2 = Winner of Qualifier 2
 | score1 =
 | runs1 =

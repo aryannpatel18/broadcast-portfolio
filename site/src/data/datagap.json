@@ -1,5 +1,5 @@
 {
- "through": "2026-12-07",
+ "through": "2026-12-16",
  "by": {
   "test_m": {
    "Zimbabwe": {
@@ -28,20 +28,6 @@
     "pending": 0,
     "last": "2026-11-10"
    }
-  },
-  "ilt20": {
-   "Dubai Capitals": {
-    "n": 1,
-    "covered": 0,
-    "pending": 1,
-    "last": "2026-12-08"
-   },
-   "Sharjah Warriorz": {
-    "n": 1,
-    "covered": 0,
-    "pending": 1,
-    "last": "2026-12-08"
-   }
   }
  },
  "comps": {
@@ -56,12 +42,6 @@
    "covered": 1,
    "pending": 0,
    "last": "2026-11-10"
-  },
-  "ilt20": {
-   "n": 1,
-   "covered": 0,
-   "pending": 1,
-   "last": "2026-12-08"
   }
  }
 }

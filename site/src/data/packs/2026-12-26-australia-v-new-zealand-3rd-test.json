@@ -21,16 +21,16 @@
   "slug": "2026-12-26-australia-v-new-zealand-3rd-test",
   "venue_full": "Melbourne Cricket Ground"
  },
- "dataThrough": "2026-12-07",
+ "dataThrough": "2026-12-16",
  "scope": "in Tests",
  "squads": {
   "Australia": {
-   "source": "players from the last 2 matches: 18 Oct 2026, 27 Oct 2026",
+   "source": "players from the last 2 matches: 27 Oct 2026, 09 Dec 2026",
    "n": 15
   },
   "New Zealand": {
-   "source": "players from the last 2 matches: 19 Nov 2026, 27 Nov 2026",
-   "n": 11
+   "source": "players from the last 2 matches: 27 Nov 2026, 09 Dec 2026",
+   "n": 12
   }
  },
  "dataGap": {
@@ -54,15 +54,22 @@
   }
  },
  "h2h": {
-  "matches": 20,
+  "matches": 21,
   "wins": {
    "Australia": 17,
    "New Zealand": 1
   },
   "supplement": 0,
-  "other": 2,
+  "other": 3,
   "since": "2004-11-18",
   "last5": [
+   {
+    "date": "2026-12-09",
+    "match_id": 1528711,
+    "venue": "Perth Stadium",
+    "result": "Match drawn",
+    "supplement": false
+   },
    {
     "date": "2024-03-08",
     "match_id": 1388227,
@@ -90,13 +97,6 @@
     "venue": "MCG, Melbourne",
     "result": "Australia won by 247 runs",
     "supplement": false
-   },
-   {
-    "date": "2019-12-12",
-    "match_id": 1183532,
-    "venue": "Perth Stadium",
-    "result": "Australia won by 296 runs",
-    "supplement": false
    }
   ],
   "last_turning": {
@@ -105,6 +105,13 @@
  },
  "form": {
   "Australia": [
+   {
+    "date": "2026-12-09",
+    "opp": "New Zealand",
+    "res": "D",
+    "result": "Match drawn",
+    "supplement": false
+   },
    {
     "date": "2026-10-27",
     "opp": "South Africa",
@@ -132,16 +139,16 @@
     "res": "W",
     "result": "Australia won by an innings and 51 runs",
     "supplement": false
-   },
-   {
-    "date": "2026-08-13",
-    "opp": "Bangladesh",
-    "res": "L",
-    "result": "Bangladesh won by 9 wickets",
-    "supplement": false
    }
   ],
   "New Zealand": [
+   {
+    "date": "2026-12-09",
+    "opp": "Australia",
+    "res": "D",
+    "result": "Match drawn",
+    "supplement": false
+   },
    {
     "date": "2026-11-27",
     "opp": "India",
@@ -169,18 +176,62 @@
     "res": "W",
     "result": "New Zealand won by 253 runs",
     "supplement": false
-   },
-   {
-    "date": "2026-06-04",
-    "opp": "England",
-    "res": "L",
-    "result": "England won by 115 runs",
-    "supplement": false
    }
   ]
  },
  "series": {
-  "played": 0
+  "played": 1,
+  "supplement": 0,
+  "wins": {
+   "Australia": 0,
+   "New Zealand": 0
+  },
+  "games": [
+   {
+    "date": "2026-12-09",
+    "result": "Match drawn"
+   }
+  ],
+  "top_bat": [
+   {
+    "player": "J Clayton",
+    "team": "Australia",
+    "runs": 209,
+    "balls": 472
+   },
+   {
+    "player": "Henry Nicholls",
+    "team": "New Zealand",
+    "runs": 125,
+    "balls": 277
+   },
+   {
+    "player": "Cameron Green",
+    "team": "Australia",
+    "runs": 107,
+    "balls": 184
+   }
+  ],
+  "top_bowl": [
+   {
+    "player": "W O'Rourke",
+    "team": "New Zealand",
+    "wkts": 6,
+    "runs": 125
+   },
+   {
+    "player": "CJ Rocchiccioli",
+    "team": "Australia",
+    "wkts": 4,
+    "runs": 125
+   },
+   {
+    "player": "Rachin Ravindra",
+    "team": "New Zealand",
+    "wkts": 3,
+    "runs": 106
+   }
+  ]
  },
  "captains": [
   {
@@ -189,7 +240,7 @@
    "source": "https://en.wikipedia.org/wiki/Australia_national_cricket_team",
    "record": {
     "since": "2021-11-19",
-    "played": 53,
+    "played": 54,
     "won": 34,
     "lost": 12,
     "note": "team's record in matches he played since appointed; stand-in captaincies not removed"
@@ -273,18 +324,18 @@
   "Australia": {
    "matches": 10,
    "pace": {
-    "runs": 3109,
-    "balls": 5373,
-    "outs": 125,
-    "sr": 57.86,
-    "avg": 24.87
+    "runs": 3238,
+    "balls": 5863,
+    "outs": 126,
+    "sr": 55.23,
+    "avg": 25.7
    },
    "spin": {
-    "runs": 1109,
-    "balls": 2043,
-    "outs": 29,
-    "sr": 54.28,
-    "avg": 38.24
+    "runs": 1301,
+    "balls": 2607,
+    "outs": 32,
+    "sr": 49.9,
+    "avg": 40.66
    },
    "unknown": {
     "runs": 473,
@@ -297,25 +348,25 @@
   "New Zealand": {
    "matches": 10,
    "pace": {
-    "runs": 2587,
-    "balls": 4943,
-    "outs": 82,
-    "sr": 52.34,
-    "avg": 31.55
+    "runs": 2706,
+    "balls": 5283,
+    "outs": 85,
+    "sr": 51.22,
+    "avg": 31.84
    },
    "spin": {
-    "runs": 948,
-    "balls": 1635,
+    "runs": 897,
+    "balls": 1521,
     "outs": 16,
-    "sr": 57.98,
-    "avg": 59.25
+    "sr": 58.97,
+    "avg": 56.06
    },
    "unknown": {
-    "runs": 2123,
-    "balls": 3190,
-    "outs": 39,
-    "sr": 66.55,
-    "avg": 54.44
+    "runs": 1938,
+    "balls": 3194,
+    "outs": 43,
+    "sr": 60.68,
+    "avg": 45.07
    }
   }
  },
@@ -333,10 +384,10 @@
    "batter": "Tom Latham",
    "bowler": "Mitchell Starc",
    "team": "New Zealand",
-   "balls": 266,
-   "runs": 121,
-   "outs": 5,
-   "sr": 45.49
+   "balls": 269,
+   "runs": 123,
+   "outs": 6,
+   "sr": 45.72
   },
   {
    "batter": "Tom Latham",
@@ -360,10 +411,28 @@
    "batter": "Steve Smith",
    "bowler": "Matt Henry",
    "team": "Australia",
-   "balls": 142,
-   "runs": 99,
+   "balls": 146,
+   "runs": 104,
    "outs": 3,
-   "sr": 69.72
+   "sr": 71.23
+  },
+  {
+   "batter": "Tom Blundell",
+   "bowler": "Pat Cummins",
+   "team": "New Zealand",
+   "balls": 141,
+   "runs": 70,
+   "outs": 1,
+   "sr": 49.65
+  },
+  {
+   "batter": "Alex Carey",
+   "bowler": "Glenn Phillips",
+   "team": "Australia",
+   "balls": 140,
+   "runs": 33,
+   "outs": 2,
+   "sr": 23.57
   },
   {
    "batter": "Marnus Labuschagne",
@@ -376,12 +445,30 @@
   },
   {
    "batter": "Tom Blundell",
-   "bowler": "Pat Cummins",
+   "bowler": "Mitchell Starc",
    "team": "New Zealand",
-   "balls": 127,
-   "runs": 60,
+   "balls": 134,
+   "runs": 95,
    "outs": 1,
-   "sr": 47.24
+   "sr": 70.9
+  },
+  {
+   "batter": "Henry Nicholls",
+   "bowler": "Mitchell Starc",
+   "team": "New Zealand",
+   "balls": 125,
+   "runs": 56,
+   "outs": 1,
+   "sr": 44.8
+  },
+  {
+   "batter": "Cameron Green",
+   "bowler": "W O'Rourke",
+   "team": "Australia",
+   "balls": 124,
+   "runs": 63,
+   "outs": 1,
+   "sr": 50.81
   },
   {
    "batter": "Tom Blundell",
@@ -396,64 +483,28 @@
    "batter": "Cameron Green",
    "bowler": "Matt Henry",
    "team": "Australia",
-   "balls": 98,
-   "runs": 47,
+   "balls": 107,
+   "runs": 63,
    "outs": 1,
-   "sr": 47.96
+   "sr": 58.88
   },
   {
-   "batter": "Tom Blundell",
-   "bowler": "Mitchell Starc",
-   "team": "New Zealand",
-   "balls": 90,
-   "runs": 73,
+   "batter": "J Clayton",
+   "bowler": "W O'Rourke",
+   "team": "Australia",
+   "balls": 100,
+   "runs": 39,
    "outs": 1,
-   "sr": 81.11
-  },
-  {
-   "batter": "Rachin Ravindra",
-   "bowler": "Nathan Lyon",
-   "team": "New Zealand",
-   "balls": 82,
-   "runs": 27,
-   "outs": 1,
-   "sr": 32.93
-  },
-  {
-   "batter": "Henry Nicholls",
-   "bowler": "Nathan Lyon",
-   "team": "New Zealand",
-   "balls": 82,
-   "runs": 43,
-   "outs": 2,
-   "sr": 52.44
-  },
-  {
-   "batter": "Glenn Phillips",
-   "bowler": "Nathan Lyon",
-   "team": "New Zealand",
-   "balls": 78,
-   "runs": 42,
-   "outs": 3,
-   "sr": 53.85
+   "sr": 39.0
   },
   {
    "batter": "Glenn Phillips",
    "bowler": "Pat Cummins",
    "team": "New Zealand",
-   "balls": 77,
-   "runs": 37,
+   "balls": 100,
+   "runs": 49,
    "outs": 1,
-   "sr": 48.05
-  },
-  {
-   "batter": "Daryl Mitchell",
-   "bowler": "Nathan Lyon",
-   "team": "New Zealand",
-   "balls": 75,
-   "runs": 29,
-   "outs": 0,
-   "sr": 38.67
+   "sr": 49.0
   }
  ],
  "players": {
@@ -494,55 +545,55 @@
      "as_of": "2026-11-01",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Mitchell_Starc",
-     "matches": 110,
-     "runs": 2527,
-     "wickets": 460,
-     "added_matches": 0,
-     "added_runs": 0,
-     "added_wickets": 0
+     "matches": 111,
+     "runs": 2544,
+     "wickets": 462,
+     "added_matches": 1,
+     "added_runs": 17,
+     "added_wickets": 2
     },
     "data_since": "2011",
-    "matches": 110,
-    "runs": 2527,
-    "balls": 4339,
-    "outs": 129,
-    "sr": 58.24,
-    "wkts": 460,
-    "balls_bowled": 20899,
-    "econ": 3.43,
+    "matches": 111,
+    "runs": 2544,
+    "balls": 4360,
+    "outs": 130,
+    "sr": 58.35,
+    "wkts": 462,
+    "balls_bowled": 21103,
+    "econ": 3.42,
     "last10": {
      "inns": 10,
-     "runs": 205,
-     "balls": 420
+     "runs": 210,
+     "balls": 429
     }
    },
    {
     "player": "Steve Smith",
     "official": {
      "format": "Test",
-     "as_of": "2026-10-22",
+     "as_of": "2026-12-13",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Steve_Smith_(cricketer)",
-     "matches": 127,
-     "runs": 11003,
+     "matches": 128,
+     "runs": 11075,
      "wickets": 19,
      "added_matches": 0,
      "added_runs": 0,
      "added_wickets": 0
     },
     "data_since": "2010",
-    "matches": 126,
-    "runs": 11003,
-    "balls": 20439,
-    "outs": 199,
-    "sr": 53.83,
+    "matches": 127,
+    "runs": 11075,
+    "balls": 20551,
+    "outs": 201,
+    "sr": 53.89,
     "wkts": 19,
     "balls_bowled": 1470,
     "econ": 4.11,
     "last10": {
      "inns": 10,
-     "runs": 653,
-     "balls": 1126
+     "runs": 651,
+     "balls": 1113
     }
    },
    {
@@ -552,26 +603,26 @@
      "as_of": "2026-11-01",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Pat_Cummins",
-     "matches": 77,
-     "runs": 1681,
-     "wickets": 328,
-     "added_matches": 0,
-     "added_runs": 0,
-     "added_wickets": 0
+     "matches": 78,
+     "runs": 1748,
+     "wickets": 330,
+     "added_matches": 1,
+     "added_runs": 67,
+     "added_wickets": 2
     },
     "data_since": "2011",
-    "matches": 77,
-    "runs": 1681,
-    "balls": 3595,
-    "outs": 102,
-    "sr": 46.76,
-    "wkts": 328,
-    "balls_bowled": 15259,
-    "econ": 2.9,
+    "matches": 78,
+    "runs": 1748,
+    "balls": 3825,
+    "outs": 103,
+    "sr": 45.7,
+    "wkts": 330,
+    "balls_bowled": 15451,
+    "econ": 2.91,
     "last10": {
      "inns": 10,
-     "runs": 227,
-     "balls": 440
+     "runs": 287,
+     "balls": 659
     }
    },
    {
@@ -610,26 +661,26 @@
      "as_of": "2026-11-01",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Travis_Head",
-     "matches": 70,
-     "runs": 4863,
+     "matches": 71,
+     "runs": 4890,
      "wickets": 16,
-     "added_matches": 0,
-     "added_runs": 0,
+     "added_matches": 1,
+     "added_runs": 27,
      "added_wickets": 0
     },
     "data_since": "2018",
-    "matches": 69,
-    "runs": 4863,
-    "balls": 7003,
-    "outs": 114,
-    "sr": 69.44,
+    "matches": 70,
+    "runs": 4890,
+    "balls": 7054,
+    "outs": 116,
+    "sr": 69.32,
     "wkts": 16,
-    "balls_bowled": 1079,
-    "econ": 3.73,
+    "balls_bowled": 1121,
+    "econ": 3.71,
     "last10": {
      "inns": 10,
-     "runs": 900,
-     "balls": 1147
+     "runs": 783,
+     "balls": 1080
     }
    },
    {
@@ -668,26 +719,26 @@
      "as_of": "2026-11-01",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Cameron_Green",
-     "matches": 40,
-     "runs": 2012,
+     "matches": 41,
+     "runs": 2119,
      "wickets": 39,
-     "added_matches": 0,
-     "added_runs": 0,
+     "added_matches": 1,
+     "added_runs": 107,
      "added_wickets": 0
     },
     "data_since": "2020",
-    "matches": 40,
-    "runs": 2012,
-    "balls": 4051,
-    "outs": 58,
-    "sr": 49.67,
+    "matches": 41,
+    "runs": 2119,
+    "balls": 4235,
+    "outs": 60,
+    "sr": 50.04,
     "wkts": 39,
-    "balls_bowled": 2621,
-    "econ": 3.56,
+    "balls_bowled": 2705,
+    "econ": 3.52,
     "last10": {
      "inns": 10,
-     "runs": 613,
-     "balls": 1143
+     "runs": 642,
+     "balls": 1167
     }
    },
    {
@@ -697,26 +748,26 @@
      "as_of": "2026-12-02",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Alex_Carey",
-     "matches": 53,
-     "runs": 2544,
+     "matches": 54,
+     "runs": 2613,
      "wickets": null,
-     "added_matches": 0,
-     "added_runs": 0,
+     "added_matches": 1,
+     "added_runs": 69,
      "added_wickets": 0
     },
     "data_since": "2021",
-    "matches": 51,
-    "runs": 2544,
-    "balls": 4035,
-    "outs": 73,
-    "sr": 63.05,
+    "matches": 52,
+    "runs": 2613,
+    "balls": 4259,
+    "outs": 74,
+    "sr": 61.35,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 534,
-     "balls": 901
+     "runs": 577,
+     "balls": 1099
     }
    },
    {
@@ -726,26 +777,26 @@
      "as_of": "2026-10-22",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Scott_Boland",
-     "matches": 20,
+     "matches": 21,
      "runs": 167,
-     "wickets": 87,
-     "added_matches": 0,
+     "wickets": 89,
+     "added_matches": 1,
      "added_runs": 0,
-     "added_wickets": 0
+     "added_wickets": 2
     },
     "data_since": "2021",
-    "matches": 20,
+    "matches": 21,
     "runs": 167,
-    "balls": 573,
+    "balls": 578,
     "outs": 17,
-    "sr": 29.14,
-    "wkts": 87,
-    "balls_bowled": 3365,
+    "sr": 28.89,
+    "wkts": 89,
+    "balls_bowled": 3541,
     "econ": 2.86,
     "last10": {
      "inns": 10,
      "runs": 120,
-     "balls": 444
+     "balls": 440
     }
    },
    {
@@ -755,55 +806,26 @@
      "as_of": "2026-11-18",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Matt_Renshaw",
-     "matches": 18,
-     "runs": 1022,
+     "matches": 19,
+     "runs": 1062,
      "wickets": 2,
-     "added_matches": 0,
-     "added_runs": 0,
+     "added_matches": 1,
+     "added_runs": 40,
      "added_wickets": 0
     },
     "data_since": "2016",
-    "matches": 18,
-    "runs": 1022,
-    "balls": 2241,
-    "outs": 29,
-    "sr": 45.6,
+    "matches": 19,
+    "runs": 1062,
+    "balls": 2349,
+    "outs": 31,
+    "sr": 45.21,
     "wkts": 2,
-    "balls_bowled": 210,
-    "econ": 3.14,
+    "balls_bowled": 264,
+    "econ": 2.82,
     "last10": {
      "inns": 10,
-     "runs": 475,
-     "balls": 979
-    }
-   },
-   {
-    "player": "Beau Webster",
-    "official": {
-     "format": "Test",
-     "as_of": "2026-10-18",
-     "gap_checked_to": "",
-     "source": "https://en.wikipedia.org/wiki/Beau_Webster",
-     "matches": 12,
-     "runs": 533,
-     "wickets": 12,
-     "added_matches": 0,
-     "added_runs": 0,
-     "added_wickets": 0
-    },
-    "data_since": "2025",
-    "matches": 12,
-    "runs": 533,
-    "balls": 871,
-    "outs": 17,
-    "sr": 61.19,
-    "wkts": 12,
-    "balls_bowled": 729,
-    "econ": 3.19,
-    "last10": {
-     "inns": 10,
-     "runs": 414,
-     "balls": 682
+     "runs": 465,
+     "balls": 973
     }
    },
    {
@@ -813,55 +835,62 @@
      "as_of": "2026-11-01",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Josh_Inglis",
-     "matches": 6,
-     "runs": 290,
+     "matches": 7,
+     "runs": 315,
      "wickets": null,
-     "added_matches": 0,
-     "added_runs": 0,
+     "added_matches": 1,
+     "added_runs": 25,
      "added_wickets": 0
     },
     "data_since": "2025",
-    "matches": 6,
-    "runs": 290,
-    "balls": 380,
-    "outs": 9,
-    "sr": 76.32,
+    "matches": 7,
+    "runs": 315,
+    "balls": 453,
+    "outs": 11,
+    "sr": 69.54,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
-     "inns": 6,
-     "runs": 290,
-     "balls": 380
+     "inns": 7,
+     "runs": 315,
+     "balls": 453
     }
    },
    {
-    "player": "Nic Maddinson",
-    "official": {
-     "format": "Test",
-     "as_of": "2026-12-05",
-     "gap_checked_to": "",
-     "source": "https://en.wikipedia.org/wiki/Nic_Maddinson",
-     "matches": 5,
-     "runs": 83,
-     "wickets": 0,
-     "added_matches": 0,
-     "added_runs": 0,
-     "added_wickets": 0
-    },
-    "data_since": "2016",
-    "matches": 5,
-    "runs": 83,
-    "balls": 163,
-    "outs": 8,
-    "sr": 50.92,
+    "player": "J Clayton",
+    "official": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 209,
+    "balls": 472,
+    "outs": 2,
+    "sr": 44.28,
     "wkts": 0,
-    "balls_bowled": 90,
-    "econ": 4.6,
+    "balls_bowled": 0,
+    "econ": null,
     "last10": {
-     "inns": 5,
-     "runs": 83,
-     "balls": 163
+     "inns": 1,
+     "runs": 209,
+     "balls": 472
+    }
+   },
+   {
+    "player": "CJ Rocchiccioli",
+    "official": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 9,
+    "balls": 18,
+    "outs": 1,
+    "sr": 50.0,
+    "wkts": 4,
+    "balls_bowled": 258,
+    "econ": 2.91,
+    "last10": {
+     "inns": 1,
+     "runs": 9,
+     "balls": 18
     }
    },
    {
@@ -899,180 +928,198 @@
     "player": "Tom Latham",
     "official": null,
     "data_since": "2014",
-    "matches": 97,
-    "runs": 6517,
-    "balls": 13537,
-    "outs": 169,
-    "sr": 48.14,
+    "matches": 98,
+    "runs": 6519,
+    "balls": 13540,
+    "outs": 170,
+    "sr": 48.15,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 765,
-     "balls": 1420
+     "runs": 685,
+     "balls": 1257
     }
    },
    {
     "player": "Matt Henry",
     "official": null,
     "data_since": "2015",
-    "matches": 37,
+    "matches": 38,
     "runs": 696,
-    "balls": 929,
+    "balls": 930,
     "outs": 45,
-    "sr": 74.92,
-    "wkts": 155,
-    "balls_bowled": 8080,
-    "econ": 3.08,
+    "sr": 74.84,
+    "wkts": 156,
+    "balls_bowled": 8152,
+    "econ": 3.1,
     "last10": {
      "inns": 10,
-     "runs": 88,
-     "balls": 177
+     "runs": 78,
+     "balls": 160
     }
    },
    {
     "player": "Henry Nicholls",
     "official": null,
     "data_since": "2016",
-    "matches": 61,
-    "runs": 3602,
-    "balls": 7024,
-    "outs": 88,
-    "sr": 51.28,
+    "matches": 62,
+    "runs": 3727,
+    "balls": 7301,
+    "outs": 89,
+    "sr": 51.05,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 876,
-     "balls": 1442
+     "runs": 979,
+     "balls": 1689
     }
    },
    {
     "player": "Kyle Jamieson",
     "official": null,
     "data_since": "2020",
-    "matches": 23,
-    "runs": 553,
-    "balls": 919,
-    "outs": 27,
-    "sr": 60.17,
-    "wkts": 95,
-    "balls_bowled": 4373,
-    "econ": 2.75,
+    "matches": 24,
+    "runs": 563,
+    "balls": 926,
+    "outs": 28,
+    "sr": 60.8,
+    "wkts": 98,
+    "balls_bowled": 4631,
+    "econ": 2.78,
     "last10": {
      "inns": 10,
-     "runs": 227,
-     "balls": 363
+     "runs": 212,
+     "balls": 317
     }
    },
    {
     "player": "Devon Conway",
     "official": null,
     "data_since": "2021",
-    "matches": 38,
-    "runs": 2912,
-    "balls": 5445,
-    "outs": 69,
-    "sr": 53.48,
+    "matches": 39,
+    "runs": 2980,
+    "balls": 5601,
+    "outs": 70,
+    "sr": 53.2,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 984,
-     "balls": 1705
-    }
-   },
-   {
-    "player": "Daryl Mitchell",
-    "official": null,
-    "data_since": "2019",
-    "matches": 40,
-    "runs": 2568,
-    "balls": 4921,
-    "outs": 58,
-    "sr": 52.18,
-    "wkts": 4,
-    "balls_bowled": 841,
-    "econ": 3.2,
-    "last10": {
-     "inns": 10,
-     "runs": 583,
-     "balls": 1180
+     "runs": 899,
+     "balls": 1616
     }
    },
    {
     "player": "Tom Blundell",
     "official": null,
     "data_since": "2017",
-    "matches": 49,
-    "runs": 2605,
-    "balls": 4905,
-    "outs": 76,
-    "sr": 53.11,
+    "matches": 50,
+    "runs": 2705,
+    "balls": 5098,
+    "outs": 77,
+    "sr": 53.06,
     "wkts": 0,
     "balls_bowled": 18,
     "econ": 4.33,
     "last10": {
      "inns": 10,
-     "runs": 532,
-     "balls": 976
+     "runs": 567,
+     "balls": 1085
+    }
+   },
+   {
+    "player": "Daryl Mitchell",
+    "official": null,
+    "data_since": "2019",
+    "matches": 41,
+    "runs": 2592,
+    "balls": 4983,
+    "outs": 59,
+    "sr": 52.02,
+    "wkts": 4,
+    "balls_bowled": 860,
+    "econ": 3.13,
+    "last10": {
+     "inns": 10,
+     "runs": 533,
+     "balls": 1126
     }
    },
    {
     "player": "Rachin Ravindra",
     "official": null,
     "data_since": "2021",
-    "matches": 26,
-    "runs": 2037,
-    "balls": 3263,
-    "outs": 43,
-    "sr": 62.43,
-    "wkts": 13,
-    "balls_bowled": 1128,
-    "econ": 3.05,
+    "matches": 27,
+    "runs": 2049,
+    "balls": 3314,
+    "outs": 44,
+    "sr": 61.83,
+    "wkts": 16,
+    "balls_bowled": 1404,
+    "econ": 2.9,
     "last10": {
      "inns": 10,
-     "runs": 978,
-     "balls": 1371
+     "runs": 825,
+     "balls": 1283
     }
    },
    {
     "player": "Glenn Phillips",
     "official": null,
     "data_since": "2020",
-    "matches": 21,
-    "runs": 1146,
-    "balls": 1733,
-    "outs": 29,
-    "sr": 66.13,
+    "matches": 22,
+    "runs": 1225,
+    "balls": 1887,
+    "outs": 30,
+    "sr": 64.92,
     "wkts": 36,
-    "balls_bowled": 1902,
-    "econ": 3.78,
+    "balls_bowled": 2196,
+    "econ": 3.54,
     "last10": {
      "inns": 10,
-     "runs": 578,
-     "balls": 935
+     "runs": 614,
+     "balls": 1047
+    }
+   },
+   {
+    "player": "W O'Rourke",
+    "official": null,
+    "data_since": "2024",
+    "matches": 15,
+    "runs": 41,
+    "balls": 309,
+    "outs": 11,
+    "sr": 13.27,
+    "wkts": 55,
+    "balls_bowled": 2311,
+    "econ": 3.45,
+    "last10": {
+     "inns": 10,
+     "runs": 37,
+     "balls": 245
     }
    },
    {
     "player": "Nathan Smith",
     "official": null,
     "data_since": "2024",
-    "matches": 10,
-    "runs": 250,
-    "balls": 488,
-    "outs": 15,
-    "sr": 51.23,
-    "wkts": 38,
-    "balls_bowled": 1614,
-    "econ": 3.81,
+    "matches": 11,
+    "runs": 288,
+    "balls": 553,
+    "outs": 16,
+    "sr": 52.08,
+    "wkts": 41,
+    "balls_bowled": 1919,
+    "econ": 3.61,
     "last10": {
      "inns": 10,
-     "runs": 250,
-     "balls": 488
+     "runs": 264,
+     "balls": 496
     }
    },
    {
@@ -1110,8 +1157,10 @@
  ],
  "officialCoverage": {
   "format": "Test",
-  "with_official": 15,
+  "with_official": 13,
   "missing": [
+   "J Clayton",
+   "CJ Rocchiccioli",
    "Tom Latham",
    "Devon Conway",
    "Henry Nicholls",
@@ -1122,18 +1171,19 @@
    "Nathan Smith",
    "Kyle Jamieson",
    "Matt Henry",
-   "Jacob Duffy"
+   "Jacob Duffy",
+   "W O'Rourke"
   ]
  },
  "milestonesDropped": [],
  "facts": {
   "top": [
    {
-    "id": "86e9d47ed773",
+    "id": "abd57b000775",
     "kind": "head to head",
-    "text": "New Zealand have not beaten Australia in Tests (data since 2001) since December 2011: 10 matches without a win.",
-    "sample": "20 meetings",
-    "score": 3.01,
+    "text": "New Zealand have not beaten Australia in Tests (data since 2001) since December 2011: 11 matches without a win.",
+    "sample": "21 meetings",
+    "score": 3.31,
     "scope": "in Cricsheet data",
     "to_verify": true,
     "coverage": "unchecked",
@@ -1141,11 +1191,23 @@
     "period_from": "2015-11-05"
    },
    {
-    "id": "b801cfc5d5b6",
+    "id": "c57c2c403ffd",
+    "kind": "type drought",
+    "text": "Devon Conway has faced 335 balls of pace in a row without being out to it, scoring 152 in Tests (data since 2001).",
+    "sample": "2075 balls v pace (known types only)",
+    "score": 2.82,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2026-11-19"
+   },
+   {
+    "id": "c11bd4c87b77",
     "kind": "six drought",
-    "text": "Matt Henry has bowled 1364 balls in a row without conceding a six in Tests (data since 2001).",
-    "sample": "8090 balls bowled",
-    "score": 2.53,
+    "text": "Matt Henry has bowled 1436 balls in a row without conceding a six in Tests (data since 2001).",
+    "sample": "8162 balls bowled",
+    "score": 2.66,
     "scope": "in Cricsheet data",
     "to_verify": true,
     "coverage": "unchecked",
@@ -1153,23 +1215,11 @@
     "period_from": "2024-12-14"
    },
    {
-    "id": "927edd520f2a",
-    "kind": "type drought",
-    "text": "Devon Conway has faced 258 balls of pace in a row without being out to it, scoring 121 in Tests (data since 2001).",
-    "sample": "1998 balls v pace (known types only)",
-    "score": 2.17,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "no official match list checked for this team",
-    "period_from": "2026-11-19"
-   },
-   {
-    "id": "702250cee3a1",
+    "id": "5fa8066ac854",
     "kind": "six drought",
-    "text": "Mitchell Starc has bowled 1041 balls in a row without conceding a six in Tests (data since 2001).",
-    "sample": "20980 balls bowled",
-    "score": 1.93,
+    "text": "Mitchell Starc has bowled 1248 balls in a row without conceding a six in Tests (data since 2001).",
+    "sample": "21187 balls bowled",
+    "score": 2.31,
     "scope": "in Cricsheet data",
     "to_verify": true,
     "coverage": "unchecked",
@@ -1177,16 +1227,40 @@
     "period_from": "2026-01-04"
    },
    {
-    "id": "b72f72653128",
+    "id": "f4e6bc80bd59",
+    "kind": "form streak",
+    "text": "Cameron Green has scored 50 or more in each of his last 5 innings in Tests (data since 2001).",
+    "sample": "40 innings",
+    "score": 2.29,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2026-01-04"
+   },
+   {
+    "id": "94d713b8c7b2",
     "kind": "type drought",
-    "text": "Daryl Mitchell has faced 225 balls of pace in a row without being out to it, scoring 79 in Tests (data since 2001).",
-    "sample": "1858 balls v pace (known types only)",
-    "score": 1.89,
+    "text": "Daryl Mitchell has faced 263 balls of pace in a row without being out to it, scoring 96 in Tests (data since 2001).",
+    "sample": "1896 balls v pace (known types only)",
+    "score": 2.21,
     "scope": "in Cricsheet data",
     "to_verify": true,
     "coverage": "unchecked",
     "coverage_note": "no official match list checked for this team",
     "period_from": "2026-11-19"
+   },
+   {
+    "id": "8fc90734c063",
+    "kind": "toss streak",
+    "text": "Australia have won the toss in their last 6 matches in Tests (data since 2001).",
+    "sample": "6 tosses",
+    "score": 1.81,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2026-08-13"
    },
    {
     "id": "6964e7fca6ea",
@@ -1199,33 +1273,9 @@
     "coverage": "unchecked",
     "coverage_note": "no official match list checked for this team",
     "period_from": "2015-11-13"
-   },
-   {
-    "id": "a32404a17f24",
-    "kind": "bowler v batter",
-    "text": "Matt Henry has dismissed Nathan Lyon 3 times in Tests (data since 2001), in 40 balls.",
-    "sample": "40 balls",
-    "score": 1.54,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "no official match list checked for this team",
-    "period_from": "2016-02-20"
-   },
-   {
-    "id": "302ef97934d5",
-    "kind": "toss streak",
-    "text": "Australia have won the toss in their last 5 matches in Tests (data since 2001).",
-    "sample": "5 tosses",
-    "score": 1.51,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "no official match list checked for this team",
-    "period_from": "2026-08-13"
    }
   ],
-  "all_count": 13,
+  "all_count": 18,
   "dropped": []
  },
  "checks": [],

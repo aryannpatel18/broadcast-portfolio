@@ -1,6 +1,6 @@
 # Stat Storylines: shortlist (for Aryan's review)
 
-Data through 2026-12-07. Every number is read from the site's generated JSON by `analysis.py`, so it is the same number as on the source page.
+Data through 2026-12-16. Every number is read from the site's generated JSON by `analysis.py`, so it is the same number as on the source page.
 Ranking: surprise + relevance to upcoming fixtures (BBL|16, WPL 2027, India home season) + strength of evidence, each scored 1-3.
 Surprise and relevance are my editorial calls (reason given); evidence follows the coverage tag: clear = 3, labelled model, may be incomplete or not checked = 2, unchecked/to verify = 1.
 
@@ -55,17 +55,17 @@ Surprise and relevance are my editorial calls (reason given); evidence follows t
 
 - **Key numbers:** runs an over 7.79 -> 11.16; wickets an over 0.189 -> 0.444
 - **Sample:** 541 complete surges, BBL 2020/21-2025/26; 570 overs in the first surge over
-- **Coverage:** `not checked`: no surge recorded in 4.4% of innings
+- **Coverage:** `not checked`: no surge recorded in 4.5% of innings
 - **Why it matters (producer):** BBL|16 starts 14 Dec: every match has a surge, so it's a graphic you can use every night.
 - **Source page:** `/competitions/bbl` · **Graphic:** PowerSurgeCard (Export PNG)
 - **Scores:** surprise 2 (the wicket cost is the less-known half), relevance 3 (BBL|16 (Dec-Jan)), evidence 2
 
 ## 5. Washington Sundar: 55th for wickets, 14th for winning matches
 
-**On air (under 30 s):** "Washington Sundar doesn't top the wickets charts: he's 55th of 90 bowlers in Men's T20Is since 2023. But measure what his overs did to India's chances of winning and he jumps to 14th. He bowls the overs that hold a game."
+**On air (under 30 s):** "Washington Sundar doesn't top the wickets charts: he's 55th of 91 bowlers in Men's T20Is since 2023. But measure what his overs did to India's chances of winning and he jumps to 14th. He bowls the overs that hold a game."
 
-- **Key numbers:** swing +0.91 wins ± 0.71 (role-adjusted, clearly positive); 25 wickets; 21 matches; rank 14 v 55 of 90
-- **Sample:** 21 matches, 90 bowlers ranked, full members Men's T20Is 2023-26
+- **Key numbers:** swing +0.92 wins ± 0.71 (role-adjusted, clearly positive); 25 wickets; 21 matches; rank 14 v 55 of 91
+- **Sample:** 21 matches, 91 bowlers ranked, full members Men's T20Is 2023-26
 - **Coverage:** `may be incomplete`: T20Is: Cricsheet withholds Afghanistan matches
 - **Why it matters (producer):** India's home T20Is v Sri Lanka start 22 Dec: a reason to watch his overs, not his wickets column.
 - **Source page:** `/analysis/swingers` · **Graphic:** SwingerCard (Match Swingers) (Export PNG)
@@ -87,7 +87,7 @@ Surprise and relevance are my editorial calls (reason given); evidence follows t
 **On air (under 30 s):** "When IPL captains hand a spinner a death over in a chase, the batting side needs about 10 an over. Give it to a fast bowler and it's 13.5. So a spinner's good death figures partly come from the easier moments."
 
 - **Key numbers:** median required rate 10.0 (spinners) v 13.5 (pace regulars); chase overs needing under 10: 49% v 33%
-- **Sample:** IPL 2023-26 death overs: spinners 451 (226 in chases), pace regulars 1322 (585 in chases)
+- **Sample:** IPL 2023-26 death overs: spinners 451 (226 in chases), pace regulars 1325 (586 in chases)
 - **Coverage:** `not checked`: league matches in the data (IPL coverage not audited)
 - **Why it matters (producer):** Stops the commentary box praising a spinner's death economy without context; in men's T20Is there's no such gap.
 - **Source page:** `/analysis/captains-call` · **Graphic:** DidYouKnow card (graphics package) (Export PNG)

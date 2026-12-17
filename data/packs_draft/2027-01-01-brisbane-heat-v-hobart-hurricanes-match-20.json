@@ -20,7 +20,7 @@
   "notes": null,
   "slug": "2027-01-01-brisbane-heat-v-hobart-hurricanes-match-20"
  },
- "dataThrough": "2026-12-07",
+ "dataThrough": "2026-12-16",
  "scope": "in the BBL",
  "squads": {
   "Brisbane Heat": {
@@ -100,6 +100,13 @@
  "form": {
   "Brisbane Heat": [
    {
+    "date": "2026-12-15",
+    "opp": "Sydney Sixers",
+    "res": "L",
+    "result": "Sydney Sixers won by 56 runs",
+    "supplement": false
+   },
+   {
     "date": "2026-01-18",
     "opp": "Sydney Sixers",
     "res": "L",
@@ -125,13 +132,6 @@
     "opp": "Sydney Sixers",
     "res": "L",
     "result": "Sydney Sixers won by 3 wickets",
-    "supplement": false
-   },
-   {
-    "date": "2026-01-02",
-    "opp": "Melbourne Stars",
-    "res": "W",
-    "result": "Brisbane Heat won by 4 wickets",
     "supplement": false
    }
   ],
@@ -193,11 +193,11 @@
   "names": [
    "Brisbane Cricket Ground"
   ],
-  "matches": 67,
+  "matches": 68,
   "first": "2011-12-20",
   "teams": {
    "Brisbane Heat": {
-    "played": 67,
+    "played": 68,
     "won": 31
    },
    "Hobart Hurricanes": {
@@ -211,23 +211,23 @@
    "team": "Brisbane Heat",
    "date": "2025-12-19"
   },
-  "avg_first_innings": 168.6,
-  "n_first_innings": 67,
+  "avg_first_innings": 169.4,
+  "n_first_innings": 68,
   "par_recent": {
-   "avg": 177.5,
+   "avg": 181.3,
    "n": 25,
    "years": 5
   },
   "results": {
-   "bat_first_won": 29,
+   "bat_first_won": 30,
    "chase_won": 36,
-   "n": 65
+   "n": 66
   },
   "toss": {
    "chose_bat": 24,
-   "chose_field": 43,
+   "chose_field": 44,
    "toss_winner_won": 33,
-   "n": 65
+   "n": 66
   },
   "highest_chase": {
    "runs": 258,
@@ -245,35 +245,35 @@
    "Brisbane Heat": {
     "batting": {
      "death": {
-      "rr": 9.45,
-      "wkts": 18,
-      "balls": 193
+      "rr": 8.56,
+      "wkts": 19,
+      "balls": 185
      },
      "middle": {
-      "rr": 8.49,
+      "rr": 8.38,
       "wkts": 29,
       "balls": 630
      },
      "powerplay": {
-      "rr": 8.75,
-      "wkts": 15,
+      "rr": 9.25,
+      "wkts": 14,
       "balls": 240
      },
      "surge": {
-      "rr": 10.75,
-      "wkts": 8,
+      "rr": 10.85,
+      "wkts": 10,
       "balls": 110
      }
     },
     "bowling": {
      "death": {
-      "rr": 10.17,
-      "wkts": 20,
+      "rr": 10.58,
+      "wkts": 19,
       "balls": 177
      },
      "middle": {
-      "rr": 8.65,
-      "wkts": 27,
+      "rr": 8.52,
+      "wkts": 26,
       "balls": 619
      },
      "powerplay": {
@@ -282,8 +282,8 @@
       "balls": 240
      },
      "surge": {
-      "rr": 13.02,
-      "wkts": 5,
+      "rr": 13.77,
+      "wkts": 6,
       "balls": 112
      }
     },
@@ -343,11 +343,11 @@
   "Brisbane Heat": {
    "matches": 10,
    "pace": {
-    "runs": 581,
-    "balls": 428,
-    "outs": 24,
-    "sr": 135.75,
-    "avg": 24.21
+    "runs": 608,
+    "balls": 450,
+    "outs": 27,
+    "sr": 135.11,
+    "avg": 22.52
    },
    "spin": {
     "runs": 116,
@@ -357,11 +357,11 @@
     "avg": 12.89
    },
    "unknown": {
-    "runs": 931,
-    "balls": 642,
-    "outs": 31,
-    "sr": 145.02,
-    "avg": 30.03
+    "runs": 881,
+    "balls": 611,
+    "outs": 29,
+    "sr": 144.19,
+    "avg": 30.38
    }
   },
   "Hobart Hurricanes": {
@@ -532,18 +532,18 @@
     "player": "UT Khawaja",
     "official": null,
     "data_since": "2011",
-    "matches": 71,
-    "runs": 2123,
-    "balls": 1612,
-    "outs": 66,
-    "sr": 131.7,
+    "matches": 72,
+    "runs": 2140,
+    "balls": 1621,
+    "outs": 67,
+    "sr": 132.02,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 360,
-     "balls": 238
+     "runs": 353,
+     "balls": 229
     }
    },
    {
@@ -586,18 +586,18 @@
     "player": "M Bryant",
     "official": null,
     "data_since": "2018",
-    "matches": 81,
-    "runs": 1739,
-    "balls": 1233,
-    "outs": 73,
-    "sr": 141.04,
+    "matches": 82,
+    "runs": 1759,
+    "balls": 1243,
+    "outs": 74,
+    "sr": 141.51,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 222,
-     "balls": 146
+     "runs": 228,
+     "balls": 140
     }
    },
    {
@@ -622,72 +622,72 @@
     "player": "SH Johnson",
     "official": null,
     "data_since": "2023",
-    "matches": 28,
-    "runs": 48,
-    "balls": 38,
+    "matches": 29,
+    "runs": 53,
+    "balls": 41,
     "outs": 6,
-    "sr": 126.32,
-    "wkts": 41,
-    "balls_bowled": 626,
-    "econ": 7.55,
+    "sr": 129.27,
+    "wkts": 42,
+    "balls_bowled": 650,
+    "econ": 7.72,
     "last10": {
-     "inns": 8,
-     "runs": 48,
-     "balls": 38
+     "inns": 9,
+     "runs": 53,
+     "balls": 41
     }
    },
    {
     "player": "M Labuschagne",
     "official": null,
     "data_since": "2017",
-    "matches": 31,
-    "runs": 643,
-    "balls": 531,
-    "outs": 28,
-    "sr": 121.09,
+    "matches": 32,
+    "runs": 668,
+    "balls": 545,
+    "outs": 29,
+    "sr": 122.57,
     "wkts": 13,
-    "balls_bowled": 199,
-    "econ": 9.44,
+    "balls_bowled": 223,
+    "econ": 9.47,
     "last10": {
      "inns": 10,
-     "runs": 305,
-     "balls": 232
+     "runs": 302,
+     "balls": 221
     }
    },
    {
     "player": "NA McSweeney",
     "official": null,
     "data_since": "2020",
-    "matches": 32,
-    "runs": 830,
-    "balls": 694,
-    "outs": 28,
-    "sr": 119.6,
+    "matches": 33,
+    "runs": 837,
+    "balls": 704,
+    "outs": 29,
+    "sr": 118.89,
     "wkts": 5,
     "balls_bowled": 67,
     "econ": 7.88,
     "last10": {
      "inns": 10,
      "runs": 273,
-     "balls": 212
+     "balls": 213
     }
    },
    {
     "player": "BJ Jacobs",
     "official": null,
-    "data_since": null,
-    "matches": 0,
-    "runs": 0,
-    "balls": 0,
-    "outs": 0,
-    "sr": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 1,
+    "balls": 6,
+    "outs": 1,
+    "sr": 16.67,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
-     "inns": 0,
-     "runs": 0,
-     "balls": 0
+     "inns": 1,
+     "runs": 1,
+     "balls": 6
     }
    },
    {

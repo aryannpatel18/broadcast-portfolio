@@ -21,7 +21,7 @@
   "slug": "2026-12-23-adelaide-strikers-v-sydney-thunder-match-10",
   "venue_full": "Adelaide Oval"
  },
- "dataThrough": "2026-12-07",
+ "dataThrough": "2026-12-16",
  "scope": "in the BBL",
  "squads": {
   "Adelaide Strikers": {
@@ -52,15 +52,22 @@
   }
  },
  "h2h": {
-  "matches": 25,
+  "matches": 26,
   "wins": {
-   "Adelaide Strikers": 13,
+   "Adelaide Strikers": 14,
    "Sydney Thunder": 10
   },
   "supplement": 0,
   "other": 2,
   "since": "2011-12-23",
   "last5": [
+   {
+    "date": "2026-12-16",
+    "match_id": 1545500,
+    "venue": "Manuka Oval, Canberra",
+    "result": "Adelaide Strikers won by 18 runs",
+    "supplement": false
+   },
    {
     "date": "2026-01-06",
     "match_id": 1493262,
@@ -88,57 +95,42 @@
     "venue": "Adelaide Oval",
     "result": "Adelaide Strikers won by 6 wickets",
     "supplement": false
-   },
-   {
-    "date": "2022-12-20",
-    "match_id": 1324632,
-    "venue": "Adelaide Oval",
-    "result": "Adelaide Strikers won by 6 wickets",
-    "supplement": false
    }
   ],
   "last_turning": {
-   "id": 1493262,
+   "id": 1545500,
    "comp": "BBL",
    "compKey": "bbl",
-   "date": "2026-01-06",
+   "date": "2026-12-16",
    "teams": [
     "Adelaide Strikers",
     "Sydney Thunder"
    ],
    "series": "Big Bash League",
-   "matchNo": 25,
-   "venue": "Adelaide Oval",
-   "result": "Adelaide Strikers won by 6 runs",
+   "matchNo": 3,
+   "venue": "Manuka Oval, Canberra",
+   "result": "Adelaide Strikers won by 18 runs",
    "indicative": false,
-   "finish": {
-    "ball": "18.4",
-    "what": "David Willey six off Jamie Overton",
-    "battingTeam": "Sydney Thunder",
-    "situation": "Sydney Thunder 147/6, needing 19 off 9 balls",
-    "before": 45,
-    "after": 69,
-    "swing": 23.4
-   },
+   "finish": null,
    "decided": null,
    "major": true,
    "audience": true,
-   "kind": "tight over",
-   "title": "Jamie Overton's 3-run over",
-   "what": "over 16: Jamie Overton gave 3 runs and took 1 wicket",
+   "kind": "wicket",
+   "title": "Cameron Bancroft out",
+   "what": "Cameron Bancroft caught, bowled by L Bangs (ball 15.1)",
    "innings": 2,
    "over": 16,
    "ball": "15.1",
-   "ballEnd": "15.6",
-   "batter": "David Warner",
-   "bowler": "Jamie Overton",
+   "ballEnd": "15.1",
+   "batter": "Cameron Bancroft",
+   "bowler": "L Bangs",
    "battingTeam": "Sydney Thunder",
    "bowlingTeam": "Adelaide Strikers",
-   "situation": "Sydney Thunder 119/3, needing 47 off 30 balls",
-   "before": 70,
-   "after": 49,
-   "later": 51,
-   "swing": -20.7,
+   "situation": "Sydney Thunder 162/2, needing 62 off 30 balls",
+   "before": 41,
+   "after": 29,
+   "later": 6,
+   "swing": -12.3,
    "nextBalls": 12,
    "phase": "middle",
    "laterLabel": "12 legal balls later"
@@ -146,6 +138,13 @@
  },
  "form": {
   "Adelaide Strikers": [
+   {
+    "date": "2026-12-16",
+    "opp": "Sydney Thunder",
+    "res": "W",
+    "result": "Adelaide Strikers won by 18 runs",
+    "supplement": false
+   },
    {
     "date": "2026-01-17",
     "opp": "Melbourne Renegades",
@@ -173,16 +172,16 @@
     "res": "L",
     "result": "Hobart Hurricanes won by 37 runs",
     "supplement": false
-   },
-   {
-    "date": "2026-01-06",
-    "opp": "Sydney Thunder",
-    "res": "W",
-    "result": "Adelaide Strikers won by 6 runs",
-    "supplement": false
    }
   ],
   "Sydney Thunder": [
+   {
+    "date": "2026-12-16",
+    "opp": "Adelaide Strikers",
+    "res": "L",
+    "result": "Adelaide Strikers won by 18 runs",
+    "supplement": false
+   },
    {
     "date": "2026-01-16",
     "opp": "Sydney Sixers",
@@ -210,18 +209,62 @@
     "res": "L",
     "result": "Adelaide Strikers won by 6 runs",
     "supplement": false
-   },
-   {
-    "date": "2026-01-03",
-    "opp": "Hobart Hurricanes",
-    "res": "L",
-    "result": "Hobart Hurricanes won by 6 wickets",
-    "supplement": false
    }
   ]
  },
  "series": {
-  "played": 0
+  "played": 1,
+  "supplement": 0,
+  "wins": {
+   "Adelaide Strikers": 1,
+   "Sydney Thunder": 0
+  },
+  "games": [
+   {
+    "date": "2026-12-16",
+    "result": "Adelaide Strikers won by 18 runs"
+   }
+  ],
+  "top_bat": [
+   {
+    "player": "Matt Short",
+    "team": "Adelaide Strikers",
+    "runs": 78,
+    "balls": 40
+   },
+   {
+    "player": "David Warner",
+    "team": "Sydney Thunder",
+    "runs": 76,
+    "balls": 46
+   },
+   {
+    "player": "Cameron Bancroft",
+    "team": "Sydney Thunder",
+    "runs": 54,
+    "balls": 29
+   }
+  ],
+  "top_bowl": [
+   {
+    "player": "Haris Rauf",
+    "team": "Adelaide Strikers",
+    "wkts": 5,
+    "runs": 32
+   },
+   {
+    "player": "Lloyd Pope",
+    "team": "Adelaide Strikers",
+    "wkts": 1,
+    "runs": 28
+   },
+   {
+    "player": "Matt Short",
+    "team": "Adelaide Strikers",
+    "wkts": 1,
+    "runs": 31
+   }
+  ]
  },
  "captains": [
   {
@@ -292,44 +335,44 @@
    "Adelaide Strikers": {
     "batting": {
      "death": {
-      "rr": 7.53,
-      "wkts": 18,
-      "balls": 161
+      "rr": 8.15,
+      "wkts": 17,
+      "balls": 159
      },
      "middle": {
-      "rr": 7.13,
+      "rr": 7.38,
       "wkts": 32,
-      "balls": 577
+      "balls": 583
      },
      "powerplay": {
-      "rr": 8.22,
-      "wkts": 14,
+      "rr": 8.45,
+      "wkts": 12,
       "balls": 240
      },
      "surge": {
-      "rr": 10.29,
-      "wkts": 11,
+      "rr": 10.74,
+      "wkts": 10,
       "balls": 119
      }
     },
     "bowling": {
      "death": {
-      "rr": 8.39,
-      "wkts": 18,
-      "balls": 166
+      "rr": 8.7,
+      "wkts": 20,
+      "balls": 178
      },
      "middle": {
-      "rr": 7.13,
-      "wkts": 35,
-      "balls": 618
+      "rr": 7.19,
+      "wkts": 33,
+      "balls": 606
      },
      "powerplay": {
-      "rr": 9.0,
-      "wkts": 11,
+      "rr": 9.57,
+      "wkts": 10,
       "balls": 240
      },
      "surge": {
-      "rr": 10.49,
+      "rr": 10.75,
       "wkts": 7,
       "balls": 115
      }
@@ -339,45 +382,45 @@
    "Sydney Thunder": {
     "batting": {
      "death": {
-      "rr": 9.77,
-      "wkts": 22,
+      "rr": 9.34,
+      "wkts": 25,
       "balls": 196
      },
      "middle": {
-      "rr": 7.68,
+      "rr": 7.92,
       "wkts": 33,
       "balls": 608
      },
      "powerplay": {
-      "rr": 8.8,
-      "wkts": 9,
+      "rr": 8.97,
+      "wkts": 8,
       "balls": 240
      },
      "surge": {
-      "rr": 11.5,
+      "rr": 11.89,
       "wkts": 5,
       "balls": 108
      }
     },
     "bowling": {
      "death": {
-      "rr": 9.54,
-      "wkts": 18,
-      "balls": 144
+      "rr": 10.49,
+      "wkts": 17,
+      "balls": 139
      },
      "middle": {
-      "rr": 8.58,
-      "wkts": 24,
-      "balls": 618
+      "rr": 8.82,
+      "wkts": 23,
+      "balls": 624
      },
      "powerplay": {
-      "rr": 10.55,
+      "rr": 10.47,
       "wkts": 5,
       "balls": 240
      },
      "surge": {
-      "rr": 13.8,
-      "wkts": 7,
+      "rr": 13.69,
+      "wkts": 6,
       "balls": 110
      }
     },
@@ -390,11 +433,11 @@
   "Adelaide Strikers": {
    "matches": 10,
    "pace": {
-    "runs": 426,
-    "balls": 347,
-    "outs": 25,
-    "sr": 122.77,
-    "avg": 17.04
+    "runs": 455,
+    "balls": 349,
+    "outs": 23,
+    "sr": 130.37,
+    "avg": 19.78
    },
    "spin": {
     "runs": 126,
@@ -404,35 +447,35 @@
     "avg": 21.0
    },
    "unknown": {
-    "runs": 787,
-    "balls": 639,
-    "outs": 41,
-    "sr": 123.16,
-    "avg": 19.2
+    "runs": 822,
+    "balls": 643,
+    "outs": 39,
+    "sr": 127.84,
+    "avg": 21.08
    }
   },
   "Sydney Thunder": {
    "matches": 10,
    "pace": {
-    "runs": 677,
-    "balls": 458,
-    "outs": 26,
-    "sr": 147.82,
-    "avg": 26.04
+    "runs": 622,
+    "balls": 429,
+    "outs": 28,
+    "sr": 144.99,
+    "avg": 22.21
    },
    "spin": {
-    "runs": 149,
-    "balls": 114,
-    "outs": 4,
-    "sr": 130.7,
-    "avg": 37.25
+    "runs": 152,
+    "balls": 108,
+    "outs": 5,
+    "sr": 140.74,
+    "avg": 30.4
    },
    "unknown": {
-    "runs": 756,
-    "balls": 586,
-    "outs": 35,
-    "sr": 129.01,
-    "avg": 21.6
+    "runs": 827,
+    "balls": 623,
+    "outs": 34,
+    "sr": 132.74,
+    "avg": 24.32
    }
   }
  },
@@ -441,19 +484,28 @@
    "batter": "Matt Short",
    "bowler": "Daniel Sams",
    "team": "Adelaide Strikers",
-   "balls": 40,
-   "runs": 74,
+   "balls": 47,
+   "runs": 85,
    "outs": 1,
-   "sr": 185.0
+   "sr": 180.85
   },
   {
    "batter": "Matt Short",
    "bowler": "Chris Green",
    "team": "Melbourne Renegades",
-   "balls": 38,
-   "runs": 41,
+   "balls": 47,
+   "runs": 58,
    "outs": 0,
-   "sr": 107.89
+   "sr": 123.4
+  },
+  {
+   "batter": "Matt Short",
+   "bowler": "Tanveer Sangha",
+   "team": "Adelaide Strikers",
+   "balls": 39,
+   "runs": 68,
+   "outs": 2,
+   "sr": 174.36
   },
   {
    "batter": "Alex Carey",
@@ -472,6 +524,15 @@
    "runs": 36,
    "outs": 0,
    "sr": 116.13
+  },
+  {
+   "batter": "David Warner",
+   "bowler": "Matt Short",
+   "team": "Sydney Thunder",
+   "balls": 30,
+   "runs": 46,
+   "outs": 1,
+   "sr": 153.33
   }
  ],
  "players": {
@@ -480,18 +541,18 @@
     "player": "Matt Short",
     "official": null,
     "data_since": "2014",
-    "matches": 93,
-    "runs": 2466,
-    "balls": 1738,
-    "outs": 85,
-    "sr": 141.89,
-    "wkts": 38,
-    "balls_bowled": 984,
-    "econ": 7.64,
+    "matches": 94,
+    "runs": 2544,
+    "balls": 1778,
+    "outs": 86,
+    "sr": 143.08,
+    "wkts": 39,
+    "balls_bowled": 1002,
+    "econ": 7.69,
     "last10": {
      "inns": 10,
-     "runs": 280,
-     "balls": 211
+     "runs": 343,
+     "balls": 240
     }
    },
    {
@@ -534,14 +595,14 @@
     "player": "Lloyd Pope",
     "official": null,
     "data_since": "2018",
-    "matches": 50,
+    "matches": 51,
     "runs": 14,
     "balls": 37,
     "outs": 7,
     "sr": 37.84,
-    "wkts": 62,
-    "balls_bowled": 984,
-    "econ": 8.38,
+    "wkts": 63,
+    "balls_bowled": 1002,
+    "econ": 8.4,
     "last10": {
      "inns": 10,
      "runs": 14,
@@ -552,54 +613,54 @@
     "player": "Liam Scott",
     "official": null,
     "data_since": "2020",
-    "matches": 18,
-    "runs": 410,
-    "balls": 300,
+    "matches": 19,
+    "runs": 445,
+    "balls": 327,
     "outs": 11,
-    "sr": 136.67,
+    "sr": 136.09,
     "wkts": 7,
     "balls_bowled": 139,
     "econ": 9.54,
     "last10": {
      "inns": 10,
-     "runs": 310,
-     "balls": 223
+     "runs": 294,
+     "balls": 218
     }
    },
    {
     "player": "Ben Stokes",
     "official": null,
     "data_since": "2015",
-    "matches": 4,
-    "runs": 128,
-    "balls": 82,
-    "outs": 4,
-    "sr": 156.1,
+    "matches": 5,
+    "runs": 162,
+    "balls": 108,
+    "outs": 5,
+    "sr": 150.0,
     "wkts": 3,
-    "balls_bowled": 30,
-    "econ": 12.2,
+    "balls_bowled": 48,
+    "econ": 11.75,
     "last10": {
-     "inns": 4,
-     "runs": 128,
-     "balls": 82
+     "inns": 5,
+     "runs": 162,
+     "balls": 108
     }
    },
    {
     "player": "Mark Chapman",
     "official": null,
-    "data_since": null,
-    "matches": 0,
-    "runs": 0,
-    "balls": 0,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 49,
+    "balls": 17,
     "outs": 0,
-    "sr": null,
+    "sr": 288.24,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
-     "inns": 0,
-     "runs": 0,
-     "balls": 0
+     "inns": 1,
+     "runs": 49,
+     "balls": 17
     }
    },
    {
@@ -626,35 +687,35 @@
     "player": "Daniel Sams",
     "official": null,
     "data_since": "2017",
-    "matches": 100,
-    "runs": 972,
-    "balls": 676,
-    "outs": 68,
-    "sr": 143.79,
-    "wkts": 128,
-    "balls_bowled": 1950,
-    "econ": 8.67,
+    "matches": 101,
+    "runs": 978,
+    "balls": 679,
+    "outs": 69,
+    "sr": 144.04,
+    "wkts": 129,
+    "balls_bowled": 1974,
+    "econ": 8.72,
     "last10": {
      "inns": 10,
-     "runs": 89,
-     "balls": 56
+     "runs": 72,
+     "balls": 48
     }
    },
    {
     "player": "Chris Green",
     "official": null,
     "data_since": "2015",
-    "matches": 118,
-    "runs": 831,
-    "balls": 623,
-    "outs": 53,
-    "sr": 133.39,
+    "matches": 119,
+    "runs": 850,
+    "balls": 632,
+    "outs": 54,
+    "sr": 134.49,
     "wkts": 86,
-    "balls_bowled": 2233,
-    "econ": 7.27,
+    "balls_bowled": 2257,
+    "econ": 7.26,
     "last10": {
      "inns": 10,
-     "runs": 100,
+     "runs": 103,
      "balls": 63
     }
    },
@@ -662,18 +723,18 @@
     "player": "Nic Maddinson",
     "official": null,
     "data_since": "2011",
-    "matches": 110,
-    "runs": 2158,
-    "balls": 1735,
-    "outs": 102,
-    "sr": 124.38,
+    "matches": 111,
+    "runs": 2159,
+    "balls": 1738,
+    "outs": 103,
+    "sr": 124.22,
     "wkts": 13,
     "balls_bowled": 216,
     "econ": 7.69,
     "last10": {
      "inns": 10,
-     "runs": 176,
-     "balls": 146
+     "runs": 177,
+     "balls": 148
     }
    },
    {
@@ -698,35 +759,35 @@
     "player": "Cameron Bancroft",
     "official": null,
     "data_since": "2015",
-    "matches": 80,
-    "runs": 2030,
-    "balls": 1666,
-    "outs": 64,
-    "sr": 121.85,
+    "matches": 81,
+    "runs": 2084,
+    "balls": 1695,
+    "outs": 65,
+    "sr": 122.95,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 206,
-     "balls": 184
+     "runs": 254,
+     "balls": 204
     }
    },
    {
     "player": "Sam Billings",
     "official": null,
     "data_since": "2016",
-    "matches": 65,
-    "runs": 1634,
-    "balls": 1179,
-    "outs": 59,
-    "sr": 138.59,
+    "matches": 66,
+    "runs": 1638,
+    "balls": 1183,
+    "outs": 60,
+    "sr": 138.46,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 204,
+     "runs": 205,
      "balls": 156
     }
    },
@@ -734,14 +795,14 @@
     "player": "Tanveer Sangha",
     "official": null,
     "data_since": "2020",
-    "matches": 49,
+    "matches": 50,
     "runs": 31,
     "balls": 43,
     "outs": 5,
     "sr": 72.09,
-    "wkts": 55,
-    "balls_bowled": 1002,
-    "econ": 7.41,
+    "wkts": 56,
+    "balls_bowled": 1026,
+    "econ": 7.5,
     "last10": {
      "inns": 7,
      "runs": 31,
@@ -752,68 +813,68 @@
     "player": "David Warner",
     "official": null,
     "data_since": "2011",
-    "matches": 31,
-    "runs": 1139,
-    "balls": 791,
-    "outs": 23,
-    "sr": 143.99,
+    "matches": 32,
+    "runs": 1215,
+    "balls": 837,
+    "outs": 24,
+    "sr": 145.16,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 492,
-     "balls": 322
+     "runs": 557,
+     "balls": 359
     }
    },
    {
     "player": "Matthew Gilkes",
     "official": null,
     "data_since": "2019",
-    "matches": 60,
-    "runs": 1131,
-    "balls": 915,
-    "outs": 56,
-    "sr": 123.61,
+    "matches": 61,
+    "runs": 1150,
+    "balls": 928,
+    "outs": 57,
+    "sr": 123.92,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 232,
-     "balls": 149
+     "runs": 231,
+     "balls": 155
     }
    },
    {
     "player": "Trent Boult",
     "official": null,
     "data_since": "2022",
-    "matches": 8,
-    "runs": 35,
-    "balls": 31,
+    "matches": 9,
+    "runs": 36,
+    "balls": 32,
     "outs": 1,
-    "sr": 112.9,
-    "wkts": 8,
-    "balls_bowled": 186,
-    "econ": 8.03,
+    "sr": 112.5,
+    "wkts": 9,
+    "balls_bowled": 210,
+    "econ": 8.34,
     "last10": {
-     "inns": 4,
-     "runs": 35,
-     "balls": 31
+     "inns": 5,
+     "runs": 36,
+     "balls": 32
     }
    },
    {
     "player": "Lockie Ferguson",
     "official": null,
     "data_since": "2024",
-    "matches": 6,
+    "matches": 7,
     "runs": 9,
     "balls": 12,
     "outs": 0,
     "sr": 75.0,
     "wkts": 8,
-    "balls_bowled": 144,
-    "econ": 7.17,
+    "balls_bowled": 168,
+    "econ": 8.04,
     "last10": {
      "inns": 3,
      "runs": 9,
@@ -831,11 +892,23 @@
  "facts": {
   "top": [
    {
-    "id": "9619a1ece691",
+    "id": "bad0929f6584",
+    "kind": "form streak",
+    "text": "David Warner has scored 50 or more in each of his last 5 innings in the BBL (data since 2011).",
+    "sample": "32 innings",
+    "score": 5.13,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-03"
+   },
+   {
+    "id": "80f703b6a94f",
     "kind": "type drought",
-    "text": "David Warner has faced 112 balls of pace in a row without being out to it, scoring 187 in the BBL (data since 2011).",
-    "sample": "241 balls v pace (known types only)",
-    "score": 2.9,
+    "text": "David Warner has faced 121 balls of pace in a row without being out to it, scoring 202 in the BBL (data since 2011).",
+    "sample": "250 balls v pace (known types only)",
+    "score": 3.13,
     "scope": "in Cricsheet data",
     "to_verify": true,
     "coverage": "unchecked",
@@ -855,11 +928,11 @@
     "period_from": "2018-12-24"
    },
    {
-    "id": "1111af954a9f",
+    "id": "df23d586d807",
     "kind": "type drought",
-    "text": "Cameron Bancroft has faced 62 balls of pace in a row without being out to it, scoring 82 in the BBL (data since 2011).",
-    "sample": "251 balls v pace (known types only)",
-    "score": 1.6,
+    "text": "Cameron Bancroft has faced 68 balls of pace in a row without being out to it, scoring 90 in the BBL (data since 2011).",
+    "sample": "257 balls v pace (known types only)",
+    "score": 1.76,
     "scope": "in Cricsheet data",
     "to_verify": true,
     "coverage": "unchecked",
@@ -867,22 +940,22 @@
     "period_from": "2024-12-21"
    },
    {
-    "id": "f15829ecd55a",
-    "kind": "six drought",
-    "text": "Chris Green has bowled 69 balls in a row without conceding a six in the BBL (data since 2011).",
-    "sample": "2235 balls bowled",
-    "score": 1.4,
+    "id": "788ce54df7ed",
+    "kind": "never out",
+    "text": "Chris Green has never dismissed Matt Short in the BBL (data since 2011): 58 runs off 47 balls.",
+    "sample": "47 balls",
+    "score": 1.08,
     "scope": "in Cricsheet data",
     "to_verify": true,
     "coverage": "unchecked",
     "coverage_note": "coverage not audited for this competition",
-    "period_from": "2026-01-03"
+    "period_from": "2018-01-24"
    },
    {
-    "id": "75d6261f9ac0",
+    "id": "ece831730b7c",
     "kind": "fixture record",
-    "text": "The highest total in Adelaide Strikers v Sydney Thunder matches in the BBL (data since 2011) is 205/4 by Adelaide Strikers (2023).",
-    "sample": "25 meetings",
+    "text": "The highest total in Adelaide Strikers v Sydney Thunder matches in the BBL (data since 2011) is 223/3 by Adelaide Strikers (2026).",
+    "sample": "26 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
     "to_verify": true,
@@ -894,7 +967,7 @@
     "id": "04cdfa937d5e",
     "kind": "fixture record",
     "text": "The highest individual score in Adelaide Strikers v Sydney Thunder matches in the BBL (data since 2011) is 104 off 59 by Usman Khawaja (2016).",
-    "sample": "25 meetings",
+    "sample": "26 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
     "to_verify": true,
@@ -903,7 +976,7 @@
     "period_from": "2011-12-23"
    }
   ],
-  "all_count": 7,
+  "all_count": 9,
   "dropped": []
  },
  "checks": [],

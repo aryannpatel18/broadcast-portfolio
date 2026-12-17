@@ -20,7 +20,7 @@
   "notes": null,
   "slug": "2027-01-17-hobart-hurricanes-v-sydney-sixers-match-39"
  },
- "dataThrough": "2026-12-07",
+ "dataThrough": "2026-12-16",
  "scope": "in the BBL",
  "squads": {
   "Hobart Hurricanes": {
@@ -137,6 +137,13 @@
   ],
   "Sydney Sixers": [
    {
+    "date": "2026-12-15",
+    "opp": "Brisbane Heat",
+    "res": "W",
+    "result": "Sydney Sixers won by 56 runs",
+    "supplement": false
+   },
+   {
     "date": "2026-01-25",
     "opp": "Perth Scorchers",
     "res": "L",
@@ -160,13 +167,6 @@
    {
     "date": "2026-01-18",
     "opp": "Brisbane Heat",
-    "res": "W",
-    "result": "Sydney Sixers won by 5 wickets",
-    "supplement": false
-   },
-   {
-    "date": "2026-01-16",
-    "opp": "Sydney Thunder",
     "res": "W",
     "result": "Sydney Sixers won by 5 wickets",
     "supplement": false
@@ -292,45 +292,45 @@
    "Sydney Sixers": {
     "batting": {
      "death": {
-      "rr": 9.12,
-      "wkts": 12,
-      "balls": 121
+      "rr": 10.49,
+      "wkts": 9,
+      "balls": 127
      },
      "middle": {
-      "rr": 7.38,
-      "wkts": 25,
-      "balls": 570
+      "rr": 7.63,
+      "wkts": 24,
+      "balls": 564
      },
      "powerplay": {
-      "rr": 7.78,
+      "rr": 7.92,
       "wkts": 11,
       "balls": 240
      },
      "surge": {
-      "rr": 12.13,
-      "wkts": 15,
+      "rr": 13.45,
+      "wkts": 13,
       "balls": 95
      }
     },
     "bowling": {
      "death": {
-      "rr": 8.34,
-      "wkts": 23,
-      "balls": 151
+      "rr": 8.43,
+      "wkts": 25,
+      "balls": 158
      },
      "middle": {
-      "rr": 6.65,
-      "wkts": 29,
+      "rr": 6.63,
+      "wkts": 31,
       "balls": 570
      },
      "powerplay": {
-      "rr": 8.56,
+      "rr": 9.06,
       "wkts": 10,
       "balls": 216
      },
      "surge": {
-      "rr": 11.38,
-      "wkts": 7,
+      "rr": 11.12,
+      "wkts": 10,
       "balls": 96
      }
     },
@@ -367,25 +367,25 @@
   "Sydney Sixers": {
    "matches": 10,
    "pace": {
-    "runs": 357,
-    "balls": 305,
-    "outs": 23,
-    "sr": 117.05,
-    "avg": 15.52
+    "runs": 340,
+    "balls": 282,
+    "outs": 21,
+    "sr": 120.57,
+    "avg": 16.19
    },
    "spin": {
-    "runs": 85,
-    "balls": 72,
+    "runs": 67,
+    "balls": 60,
     "outs": 4,
-    "sr": 118.06,
-    "avg": 21.25
+    "sr": 111.67,
+    "avg": 16.75
    },
    "unknown": {
-    "runs": 878,
-    "balls": 653,
-    "outs": 32,
-    "sr": 134.46,
-    "avg": 27.44
+    "runs": 987,
+    "balls": 689,
+    "outs": 29,
+    "sr": 143.25,
+    "avg": 34.03
    }
   }
  },
@@ -651,14 +651,14 @@
     "player": "SA Abbott",
     "official": null,
     "data_since": "2011",
-    "matches": 129,
+    "matches": 130,
     "runs": 610,
     "balls": 534,
     "outs": 54,
     "sr": 114.23,
     "wkts": 185,
-    "balls_bowled": 2667,
-    "econ": 8.36,
+    "balls_bowled": 2679,
+    "econ": 8.41,
     "last10": {
      "inns": 10,
      "runs": 47,
@@ -669,36 +669,36 @@
     "player": "BJ Dwarshuis",
     "official": null,
     "data_since": "2014",
-    "matches": 126,
-    "runs": 642,
-    "balls": 454,
+    "matches": 127,
+    "runs": 647,
+    "balls": 458,
     "outs": 40,
-    "sr": 141.41,
-    "wkts": 164,
-    "balls_bowled": 2690,
+    "sr": 141.27,
+    "wkts": 166,
+    "balls_bowled": 2714,
     "econ": 8.1,
     "last10": {
      "inns": 10,
-     "runs": 86,
-     "balls": 67
+     "runs": 75,
+     "balls": 63
     }
    },
    {
     "player": "JR Philippe",
     "official": null,
     "data_since": "2017",
-    "matches": 110,
-    "runs": 2745,
-    "balls": 2002,
+    "matches": 111,
+    "runs": 2839,
+    "balls": 2052,
     "outs": 100,
-    "sr": 137.11,
+    "sr": 138.35,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 218,
-     "balls": 167
+     "runs": 216,
+     "balls": 160
     }
    },
    {
@@ -741,14 +741,14 @@
     "player": "JD Davies",
     "official": null,
     "data_since": "2023",
-    "matches": 21,
+    "matches": 22,
     "runs": 189,
     "balls": 121,
     "outs": 11,
     "sr": 156.2,
     "wkts": 15,
-    "balls_bowled": 270,
-    "econ": 6.98,
+    "balls_bowled": 282,
+    "econ": 6.85,
     "last10": {
      "inns": 10,
      "runs": 162,
@@ -759,18 +759,18 @@
     "player": "TL Seifert",
     "official": null,
     "data_since": "2024",
-    "matches": 20,
-    "runs": 485,
-    "balls": 355,
-    "outs": 19,
-    "sr": 136.62,
+    "matches": 21,
+    "runs": 493,
+    "balls": 364,
+    "outs": 20,
+    "sr": 135.44,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 285,
-     "balls": 192
+     "runs": 191,
+     "balls": 145
     }
    }
   ]

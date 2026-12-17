@@ -4,19 +4,19 @@
    "key": "india-men",
    "label": "India men",
    "pack": {
-    "slug": "2026-12-13-india-v-sri-lanka-1st-odi",
-    "date": "2026-12-13",
+    "slug": "2026-12-19-india-v-sri-lanka-3rd-odi",
+    "date": "2026-12-19",
     "teams": "India v Sri Lanka",
-    "match": "1st ODI",
+    "match": "3rd ODI",
     "series": "Sri Lanka tour of India",
-    "venue": "ACA-VDCA Stadium, Visakhapatnam",
-    "venueFull": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium",
+    "venue": "Narendra Modi Stadium, Ahmedabad",
+    "venueFull": "Narendra Modi Stadium",
     "competition": "odi_m",
     "fact": {
-     "text": "Dunith Wellalage needs 1 wicket for 50 ODI wickets.",
+     "text": "Janith Liyanage has faced 132 balls of spin in a row without being out to it, scoring 148 in ODIs (data since 2002).",
      "coverage": "unchecked",
      "note": "no official match list checked for this team",
-     "sample": "49 now: official total to 2025-09-28 (https://en.wikipedia.org/wiki/Dunith_Wellalage) + 10 later matches in the data",
+     "sample": "546 balls v spin (known types only)",
      "toVerify": true
     }
    }
@@ -25,19 +25,19 @@
    "key": "bbl",
    "label": "BBL|16",
    "pack": {
-    "slug": "2026-12-12-melbourne-renegades-v-perth-scorchers-match-1",
-    "date": "2026-12-12",
-    "teams": "Melbourne Renegades v Perth Scorchers",
-    "match": "Match 1",
+    "slug": "2026-12-17-hobart-hurricanes-v-brisbane-heat-match-4",
+    "date": "2026-12-17",
+    "teams": "Hobart Hurricanes v Brisbane Heat",
+    "match": "Match 4",
     "series": "BBL|16",
-    "venue": "Chepauk, Chennai",
-    "venueFull": "MA Chidambaram Stadium",
+    "venue": "Bellerive Oval, Hobart",
+    "venueFull": "Bellerive Oval",
     "competition": "bbl",
     "fact": {
-     "text": "Perth Scorchers have won their last 5 matches in the BBL (data since 2011).",
+     "text": "The highest total in Hobart Hurricanes v Brisbane Heat matches in the BBL (data since 2011) is 212/3 by Brisbane Heat (2020).",
      "coverage": "unchecked",
      "note": "coverage not audited for this competition",
-     "sample": "175 matches",
+     "sample": "23 meetings",
      "toVerify": true
     }
    }
@@ -67,19 +67,19 @@
    "key": "australia-men",
    "label": "Australia men",
    "pack": {
-    "slug": "2026-12-09-australia-v-new-zealand-1st-test",
-    "date": "2026-12-09",
+    "slug": "2026-12-17-australia-v-new-zealand-2nd-test",
+    "date": "2026-12-17",
     "teams": "Australia v New Zealand",
-    "match": "1st Test",
+    "match": "2nd Test",
     "series": "New Zealand tour of Australia",
-    "venue": "Perth Stadium",
-    "venueFull": "Perth Stadium",
+    "venue": "Adelaide Oval",
+    "venueFull": "Adelaide Oval",
     "competition": "test_m",
     "fact": {
-     "text": "New Zealand have not beaten Australia in Tests (data since 2001) since December 2011: 10 matches without a win.",
+     "text": "New Zealand have not beaten Australia in Tests (data since 2001) since December 2011: 11 matches without a win.",
      "coverage": "unchecked",
      "note": "no official match list checked for this team",
-     "sample": "20 meetings",
+     "sample": "21 meetings",
      "toVerify": true
     }
    }
@@ -104,7 +104,7 @@
    "id": "form",
    "title": "Form",
    "what": "Each side's last five in this format, newest first.",
-   "example": "Last 5 Tests, newest first: India D D D W L; Australia L L W W L.",
+   "example": "Last 5 Tests, newest first: India D D D W L; Australia D L L W W.",
    "note": "W won, L lost, D drawn."
   },
   {
@@ -138,12 +138,12 @@
    "id": "facts",
    "title": "On-air lines",
    "what": "Every fact is written as a line a commentator can read as it stands; anything not yet checked says so.",
-   "example": "Jasprit Bumrah has dismissed Pat Cummins 8 times in Tests (data since 2001), in 165 balls.",
+   "example": "Mitchell Starc has bowled 1248 balls in a row without conceding a six in Tests (data since 2001).",
    "fact": {
-    "text": "Jasprit Bumrah has dismissed Pat Cummins 8 times in Tests (data since 2001), in 165 balls.",
+    "text": "Mitchell Starc has bowled 1248 balls in a row without conceding a six in Tests (data since 2001).",
     "coverage": "unchecked",
-    "note": "official match list checked only Oct 2025 to Aug 2026",
-    "sample": "165 balls",
+    "note": "no official match list checked for this team",
+    "sample": "21187 balls bowled",
     "toVerify": true
    }
   }
@@ -156,7 +156,7 @@
   "date": "2027-01-21",
   "venue": "VCA Stadium, Nagpur",
   "pdf": "/downloads/2027-01-21-india-v-australia-1st-test.pdf",
-  "dataThrough": "2026-12-07"
+  "dataThrough": "2026-12-16"
  },
  "archive": {
   "id": 1539436,

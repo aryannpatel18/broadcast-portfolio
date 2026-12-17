@@ -20,7 +20,7 @@
   "notes": null,
   "slug": "2027-01-10-melbourne-renegades-v-brisbane-heat-match-31"
  },
- "dataThrough": "2026-12-07",
+ "dataThrough": "2026-12-16",
  "scope": "in the BBL",
  "squads": {
   "Melbourne Renegades": {
@@ -100,6 +100,13 @@
  "form": {
   "Melbourne Renegades": [
    {
+    "date": "2026-12-12",
+    "opp": "Perth Scorchers",
+    "res": "L",
+    "result": "Perth Scorchers won by 4 wickets",
+    "supplement": false
+   },
+   {
     "date": "2026-01-17",
     "opp": "Adelaide Strikers",
     "res": "L",
@@ -126,16 +133,16 @@
     "res": "L",
     "result": "Melbourne Stars won by 8 wickets",
     "supplement": false
-   },
-   {
-    "date": "2026-01-07",
-    "opp": "Perth Scorchers",
-    "res": "W",
-    "result": "Melbourne Renegades won by 4 wickets",
-    "supplement": false
    }
   ],
   "Brisbane Heat": [
+   {
+    "date": "2026-12-15",
+    "opp": "Sydney Sixers",
+    "res": "L",
+    "result": "Sydney Sixers won by 56 runs",
+    "supplement": false
+   },
    {
     "date": "2026-01-18",
     "opp": "Sydney Sixers",
@@ -162,13 +169,6 @@
     "opp": "Sydney Sixers",
     "res": "L",
     "result": "Sydney Sixers won by 3 wickets",
-    "supplement": false
-   },
-   {
-    "date": "2026-01-02",
-    "opp": "Melbourne Stars",
-    "res": "W",
-    "result": "Brisbane Heat won by 4 wickets",
     "supplement": false
    }
   ]
@@ -242,46 +242,46 @@
    "Melbourne Renegades": {
     "batting": {
      "death": {
-      "rr": 8.8,
-      "wkts": 25,
-      "balls": 178
+      "rr": 8.86,
+      "wkts": 24,
+      "balls": 166
      },
      "middle": {
-      "rr": 7.18,
-      "wkts": 35,
-      "balls": 642
+      "rr": 7.06,
+      "wkts": 36,
+      "balls": 654
      },
      "powerplay": {
-      "rr": 8.95,
-      "wkts": 11,
+      "rr": 8.55,
+      "wkts": 12,
       "balls": 240
      },
      "surge": {
-      "rr": 10.35,
+      "rr": 9.45,
       "wkts": 5,
       "balls": 120
      }
     },
     "bowling": {
      "death": {
-      "rr": 10.78,
-      "wkts": 13,
-      "balls": 123
+      "rr": 9.78,
+      "wkts": 11,
+      "balls": 108
      },
      "middle": {
-      "rr": 8.3,
-      "wkts": 28,
-      "balls": 576
+      "rr": 8.49,
+      "wkts": 27,
+      "balls": 588
      },
      "powerplay": {
-      "rr": 8.68,
-      "wkts": 9,
+      "rr": 8.65,
+      "wkts": 11,
       "balls": 240
      },
      "surge": {
-      "rr": 13.57,
-      "wkts": 7,
-      "balls": 107
+      "rr": 13.83,
+      "wkts": 6,
+      "balls": 95
      }
     },
     "matches": 10
@@ -289,35 +289,35 @@
    "Brisbane Heat": {
     "batting": {
      "death": {
-      "rr": 9.45,
-      "wkts": 18,
-      "balls": 193
+      "rr": 8.56,
+      "wkts": 19,
+      "balls": 185
      },
      "middle": {
-      "rr": 8.49,
+      "rr": 8.38,
       "wkts": 29,
       "balls": 630
      },
      "powerplay": {
-      "rr": 8.75,
-      "wkts": 15,
+      "rr": 9.25,
+      "wkts": 14,
       "balls": 240
      },
      "surge": {
-      "rr": 10.75,
-      "wkts": 8,
+      "rr": 10.85,
+      "wkts": 10,
       "balls": 110
      }
     },
     "bowling": {
      "death": {
-      "rr": 10.17,
-      "wkts": 20,
+      "rr": 10.58,
+      "wkts": 19,
       "balls": 177
      },
      "middle": {
-      "rr": 8.65,
-      "wkts": 27,
+      "rr": 8.52,
+      "wkts": 26,
       "balls": 619
      },
      "powerplay": {
@@ -326,8 +326,8 @@
       "balls": 240
      },
      "surge": {
-      "rr": 13.02,
-      "wkts": 5,
+      "rr": 13.77,
+      "wkts": 6,
       "balls": 112
      }
     },
@@ -340,35 +340,35 @@
   "Melbourne Renegades": {
    "matches": 10,
    "pace": {
-    "runs": 678,
-    "balls": 488,
+    "runs": 680,
+    "balls": 481,
     "outs": 29,
-    "sr": 138.93,
-    "avg": 23.38
+    "sr": 141.37,
+    "avg": 23.45
    },
    "spin": {
-    "runs": 174,
-    "balls": 162,
-    "outs": 7,
-    "sr": 107.41,
-    "avg": 24.86
+    "runs": 188,
+    "balls": 180,
+    "outs": 8,
+    "sr": 104.44,
+    "avg": 23.5
    },
    "unknown": {
-    "runs": 684,
-    "balls": 538,
+    "runs": 622,
+    "balls": 524,
     "outs": 34,
-    "sr": 127.14,
-    "avg": 20.12
+    "sr": 118.7,
+    "avg": 18.29
    }
   },
   "Brisbane Heat": {
    "matches": 10,
    "pace": {
-    "runs": 581,
-    "balls": 428,
-    "outs": 24,
-    "sr": 135.75,
-    "avg": 24.21
+    "runs": 608,
+    "balls": 450,
+    "outs": 27,
+    "sr": 135.11,
+    "avg": 22.52
    },
    "spin": {
     "runs": 116,
@@ -378,11 +378,11 @@
     "avg": 12.89
    },
    "unknown": {
-    "runs": 931,
-    "balls": 642,
-    "outs": 31,
-    "sr": 145.02,
-    "avg": 30.03
+    "runs": 881,
+    "balls": 611,
+    "outs": 29,
+    "sr": 144.19,
+    "avg": 30.38
    }
   }
  },
@@ -466,50 +466,50 @@
     "player": "TS Rogers",
     "official": null,
     "data_since": "2017",
-    "matches": 59,
-    "runs": 260,
-    "balls": 225,
+    "matches": 60,
+    "runs": 261,
+    "balls": 226,
     "outs": 14,
-    "sr": 115.56,
-    "wkts": 76,
-    "balls_bowled": 1282,
-    "econ": 8.39,
+    "sr": 115.49,
+    "wkts": 78,
+    "balls_bowled": 1303,
+    "econ": 8.38,
     "last10": {
      "inns": 10,
      "runs": 110,
-     "balls": 85
+     "balls": 84
     }
    },
    {
     "player": "W Sutherland",
     "official": null,
     "data_since": "2018",
-    "matches": 69,
-    "runs": 750,
-    "balls": 569,
-    "outs": 42,
-    "sr": 131.81,
+    "matches": 70,
+    "runs": 790,
+    "balls": 596,
+    "outs": 43,
+    "sr": 132.55,
     "wkts": 43,
     "balls_bowled": 1113,
     "econ": 8.86,
     "last10": {
      "inns": 10,
-     "runs": 120,
-     "balls": 100
+     "runs": 157,
+     "balls": 125
     }
    },
    {
     "player": "B Doggett",
     "official": null,
     "data_since": "2017",
-    "matches": 51,
+    "matches": 52,
     "runs": 100,
     "balls": 106,
     "outs": 9,
     "sr": 94.34,
-    "wkts": 44,
-    "balls_bowled": 944,
-    "econ": 8.56,
+    "wkts": 46,
+    "balls_bowled": 968,
+    "econ": 8.54,
     "last10": {
      "inns": 10,
      "runs": 69,
@@ -538,54 +538,54 @@
     "player": "J Brown",
     "official": null,
     "data_since": "2022",
-    "matches": 42,
+    "matches": 43,
     "runs": 1118,
-    "balls": 742,
-    "outs": 42,
-    "sr": 150.67,
+    "balls": 745,
+    "outs": 43,
+    "sr": 150.07,
     "wkts": 0,
     "balls_bowled": 16,
     "econ": 18.0,
     "last10": {
      "inns": 10,
-     "runs": 311,
-     "balls": 207
+     "runs": 296,
+     "balls": 197
     }
    },
    {
     "player": "J Fraser-McGurk",
     "official": null,
     "data_since": "2020",
-    "matches": 52,
-    "runs": 887,
-    "balls": 686,
-    "outs": 49,
-    "sr": 129.3,
+    "matches": 53,
+    "runs": 895,
+    "balls": 694,
+    "outs": 50,
+    "sr": 128.96,
     "wkts": 0,
     "balls_bowled": 6,
     "econ": 10.0,
     "last10": {
      "inns": 10,
-     "runs": 163,
-     "balls": 118
+     "runs": 157,
+     "balls": 119
     }
    },
    {
     "player": "BAD Manenti",
     "official": null,
     "data_since": "2018",
-    "matches": 40,
-    "runs": 120,
-    "balls": 127,
+    "matches": 41,
+    "runs": 135,
+    "balls": 139,
     "outs": 13,
-    "sr": 94.49,
+    "sr": 97.12,
     "wkts": 22,
-    "balls_bowled": 597,
-    "econ": 7.32,
+    "balls_bowled": 603,
+    "econ": 7.33,
     "last10": {
      "inns": 10,
-     "runs": 80,
-     "balls": 77
+     "runs": 86,
+     "balls": 83
     }
    },
    {
@@ -607,39 +607,39 @@
     }
    },
    {
-    "player": "JM Bairstow",
+    "player": "MG Bracewell",
     "official": null,
-    "data_since": null,
-    "matches": 0,
-    "runs": 0,
-    "balls": 0,
-    "outs": 0,
-    "sr": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 63,
+    "balls": 39,
+    "outs": 1,
+    "sr": 161.54,
     "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
+    "balls_bowled": 18,
+    "econ": 9.67,
     "last10": {
-     "inns": 0,
-     "runs": 0,
-     "balls": 0
+     "inns": 1,
+     "runs": 63,
+     "balls": 39
     }
    },
    {
-    "player": "MG Bracewell",
+    "player": "JM Bairstow",
     "official": null,
-    "data_since": null,
-    "matches": 0,
-    "runs": 0,
-    "balls": 0,
-    "outs": 0,
-    "sr": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 19,
+    "balls": 17,
+    "outs": 1,
+    "sr": 111.76,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
-     "inns": 0,
-     "runs": 0,
-     "balls": 0
+     "inns": 1,
+     "runs": 19,
+     "balls": 17
     }
    }
   ],
@@ -720,18 +720,18 @@
     "player": "UT Khawaja",
     "official": null,
     "data_since": "2011",
-    "matches": 71,
-    "runs": 2123,
-    "balls": 1612,
-    "outs": 66,
-    "sr": 131.7,
+    "matches": 72,
+    "runs": 2140,
+    "balls": 1621,
+    "outs": 67,
+    "sr": 132.02,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 360,
-     "balls": 238
+     "runs": 353,
+     "balls": 229
     }
    },
    {
@@ -774,18 +774,18 @@
     "player": "M Bryant",
     "official": null,
     "data_since": "2018",
-    "matches": 81,
-    "runs": 1739,
-    "balls": 1233,
-    "outs": 73,
-    "sr": 141.04,
+    "matches": 82,
+    "runs": 1759,
+    "balls": 1243,
+    "outs": 74,
+    "sr": 141.51,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 222,
-     "balls": 146
+     "runs": 228,
+     "balls": 140
     }
    },
    {
@@ -810,72 +810,72 @@
     "player": "SH Johnson",
     "official": null,
     "data_since": "2023",
-    "matches": 28,
-    "runs": 48,
-    "balls": 38,
+    "matches": 29,
+    "runs": 53,
+    "balls": 41,
     "outs": 6,
-    "sr": 126.32,
-    "wkts": 41,
-    "balls_bowled": 626,
-    "econ": 7.55,
+    "sr": 129.27,
+    "wkts": 42,
+    "balls_bowled": 650,
+    "econ": 7.72,
     "last10": {
-     "inns": 8,
-     "runs": 48,
-     "balls": 38
+     "inns": 9,
+     "runs": 53,
+     "balls": 41
     }
    },
    {
     "player": "M Labuschagne",
     "official": null,
     "data_since": "2017",
-    "matches": 31,
-    "runs": 643,
-    "balls": 531,
-    "outs": 28,
-    "sr": 121.09,
+    "matches": 32,
+    "runs": 668,
+    "balls": 545,
+    "outs": 29,
+    "sr": 122.57,
     "wkts": 13,
-    "balls_bowled": 199,
-    "econ": 9.44,
+    "balls_bowled": 223,
+    "econ": 9.47,
     "last10": {
      "inns": 10,
-     "runs": 305,
-     "balls": 232
+     "runs": 302,
+     "balls": 221
     }
    },
    {
     "player": "NA McSweeney",
     "official": null,
     "data_since": "2020",
-    "matches": 32,
-    "runs": 830,
-    "balls": 694,
-    "outs": 28,
-    "sr": 119.6,
+    "matches": 33,
+    "runs": 837,
+    "balls": 704,
+    "outs": 29,
+    "sr": 118.89,
     "wkts": 5,
     "balls_bowled": 67,
     "econ": 7.88,
     "last10": {
      "inns": 10,
      "runs": 273,
-     "balls": 212
+     "balls": 213
     }
    },
    {
     "player": "BJ Jacobs",
     "official": null,
-    "data_since": null,
-    "matches": 0,
-    "runs": 0,
-    "balls": 0,
-    "outs": 0,
-    "sr": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 1,
+    "balls": 6,
+    "outs": 1,
+    "sr": 16.67,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
-     "inns": 0,
-     "runs": 0,
-     "balls": 0
+     "inns": 1,
+     "runs": 1,
+     "balls": 6
     }
    },
    {
@@ -906,6 +906,18 @@
  "milestonesDropped": [],
  "facts": {
   "top": [
+   {
+    "id": "d84153cd1f2c",
+    "kind": "team streak",
+    "text": "Melbourne Renegades have lost their last 5 matches in the BBL (data since 2011).",
+    "sample": "159 matches",
+    "score": 1.51,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-10"
+   },
    {
     "id": "a1448dd82817",
     "kind": "type drought",
@@ -955,7 +967,7 @@
     "period_from": "2012-01-12"
    }
   ],
-  "all_count": 5,
+  "all_count": 6,
   "dropped": []
  },
  "checks": [

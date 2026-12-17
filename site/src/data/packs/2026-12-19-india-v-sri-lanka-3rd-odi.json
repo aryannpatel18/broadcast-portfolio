@@ -21,16 +21,16 @@
   "slug": "2026-12-19-india-v-sri-lanka-3rd-odi",
   "venue_full": "Narendra Modi Stadium"
  },
- "dataThrough": "2026-12-07",
+ "dataThrough": "2026-12-16",
  "scope": "in ODIs",
  "squads": {
   "India": {
-   "source": "players from the last 2 matches: 13 Nov 2026, 15 Nov 2026",
+   "source": "players from the last 2 matches: 13 Dec 2026, 16 Dec 2026",
    "n": 13
   },
   "Sri Lanka": {
-   "source": "players from the last 2 matches: 29 Oct 2026, 31 Oct 2026",
-   "n": 12
+   "source": "players from the last 2 matches: 13 Dec 2026, 16 Dec 2026",
+   "n": 11
   }
  },
  "dataGap": {
@@ -54,15 +54,29 @@
   }
  },
  "h2h": {
-  "matches": 90,
+  "matches": 92,
   "wins": {
-   "India": 59,
-   "Sri Lanka": 25
+   "India": 60,
+   "Sri Lanka": 26
   },
   "supplement": 0,
   "other": 6,
   "since": "2003-03-10",
   "last5": [
+   {
+    "date": "2026-12-16",
+    "match_id": 1529236,
+    "venue": "Chinnaswamy Stadium, Bengaluru",
+    "result": "India won by 96 runs",
+    "supplement": false
+   },
+   {
+    "date": "2026-12-13",
+    "match_id": 1529235,
+    "venue": "ACA-VDCA Stadium, Visakhapatnam",
+    "result": "Sri Lanka won by 6 wickets",
+    "supplement": false
+   },
    {
     "date": "2024-08-07",
     "match_id": 1442992,
@@ -83,20 +97,6 @@
     "venue": "R Premadasa Stadium, Colombo",
     "result": "Match tied",
     "supplement": false
-   },
-   {
-    "date": "2023-11-02",
-    "match_id": 1384424,
-    "venue": "Wankhede, Mumbai",
-    "result": "India won by 302 runs",
-    "supplement": false
-   },
-   {
-    "date": "2023-09-17",
-    "match_id": 1388414,
-    "venue": "R Premadasa Stadium, Colombo",
-    "result": "India won by 10 wickets",
-    "supplement": false
    }
   ],
   "last_turning": {
@@ -105,6 +105,20 @@
  },
  "form": {
   "India": [
+   {
+    "date": "2026-12-16",
+    "opp": "Sri Lanka",
+    "res": "W",
+    "result": "India won by 96 runs",
+    "supplement": false
+   },
+   {
+    "date": "2026-12-13",
+    "opp": "Sri Lanka",
+    "res": "L",
+    "result": "Sri Lanka won by 6 wickets",
+    "supplement": false
+   },
    {
     "date": "2026-11-15",
     "opp": "New Zealand",
@@ -125,23 +139,23 @@
     "res": "NR",
     "result": "No result",
     "supplement": true
-   },
-   {
-    "date": "2026-11-07",
-    "opp": "New Zealand",
-    "res": "W",
-    "result": "India won by 4 runs",
-    "supplement": false
-   },
-   {
-    "date": "2026-11-04",
-    "opp": "New Zealand",
-    "res": "W",
-    "result": "India won by 5 wickets",
-    "supplement": false
    }
   ],
   "Sri Lanka": [
+   {
+    "date": "2026-12-16",
+    "opp": "India",
+    "res": "L",
+    "result": "India won by 96 runs",
+    "supplement": false
+   },
+   {
+    "date": "2026-12-13",
+    "opp": "India",
+    "res": "W",
+    "result": "Sri Lanka won by 6 wickets",
+    "supplement": false
+   },
    {
     "date": "2026-10-31",
     "opp": "Pakistan",
@@ -162,25 +176,66 @@
     "res": "W",
     "result": "Sri Lanka won by 8 wickets",
     "supplement": false
-   },
-   {
-    "date": "2026-10-22",
-    "opp": "England",
-    "res": "W",
-    "result": "Sri Lanka won by 2 wickets",
-    "supplement": false
-   },
-   {
-    "date": "2026-10-18",
-    "opp": "Pakistan",
-    "res": "L",
-    "result": "Pakistan won by 37 runs",
-    "supplement": false
    }
   ]
  },
  "series": {
-  "played": 0
+  "played": 2,
+  "supplement": 0,
+  "wins": {
+   "India": 1,
+   "Sri Lanka": 1
+  },
+  "games": [
+   {
+    "date": "2026-12-13",
+    "result": "Sri Lanka won by 6 wickets"
+   },
+   {
+    "date": "2026-12-16",
+    "result": "India won by 96 runs"
+   }
+  ],
+  "top_bat": [
+   {
+    "player": "Rohit Sharma",
+    "team": "India",
+    "runs": 295,
+    "balls": 230
+   },
+   {
+    "player": "Virat Kohli",
+    "team": "India",
+    "runs": 147,
+    "balls": 108
+   },
+   {
+    "player": "Kusal Mendis",
+    "team": "Sri Lanka",
+    "runs": 133,
+    "balls": 110
+   }
+  ],
+  "top_bowl": [
+   {
+    "player": "Asitha Fernando",
+    "team": "Sri Lanka",
+    "wkts": 6,
+    "runs": 145
+   },
+   {
+    "player": "Gurnoor Brar",
+    "team": "India",
+    "wkts": 4,
+    "runs": 145
+   },
+   {
+    "player": "Dilshan Madushanka",
+    "team": "Sri Lanka",
+    "wkts": 4,
+    "runs": 152
+   }
+  ]
  },
  "captains": [
   {
@@ -255,35 +310,35 @@
    "India": {
     "batting": {
      "death": {
-      "rr": 9.52,
-      "wkts": 12,
-      "balls": 220
+      "rr": 8.93,
+      "wkts": 20,
+      "balls": 283
      },
      "middle": {
-      "rr": 6.3,
-      "wkts": 36,
+      "rr": 6.87,
+      "wkts": 34,
       "balls": 1532
      },
      "powerplay": {
-      "rr": 5.08,
-      "wkts": 16,
+      "rr": 5.33,
+      "wkts": 14,
       "balls": 600
      }
     },
     "bowling": {
      "death": {
-      "rr": 8.02,
-      "wkts": 24,
-      "balls": 419
+      "rr": 8.1,
+      "wkts": 20,
+      "balls": 360
      },
      "middle": {
-      "rr": 5.35,
-      "wkts": 44,
-      "balls": 1800
+      "rr": 6.01,
+      "wkts": 45,
+      "balls": 1798
      },
      "powerplay": {
-      "rr": 6.06,
-      "wkts": 10,
+      "rr": 6.37,
+      "wkts": 11,
       "balls": 600
      }
     },
@@ -292,35 +347,35 @@
    "Sri Lanka": {
     "batting": {
      "death": {
-      "rr": 8.22,
-      "wkts": 30,
-      "balls": 359
+      "rr": 8.25,
+      "wkts": 23,
+      "balls": 272
      },
      "middle": {
-      "rr": 6.24,
-      "wkts": 36,
-      "balls": 1586
+      "rr": 6.85,
+      "wkts": 41,
+      "balls": 1584
      },
      "powerplay": {
-      "rr": 5.63,
-      "wkts": 15,
+      "rr": 5.6,
+      "wkts": 14,
       "balls": 600
      }
     },
     "bowling": {
      "death": {
-      "rr": 9.1,
-      "wkts": 25,
-      "balls": 515
+      "rr": 8.54,
+      "wkts": 32,
+      "balls": 518
      },
      "middle": {
-      "rr": 6.12,
+      "rr": 6.59,
       "wkts": 38,
       "balls": 1713
      },
      "powerplay": {
-      "rr": 5.78,
-      "wkts": 12,
+      "rr": 6.05,
+      "wkts": 10,
       "balls": 600
      }
     },
@@ -332,79 +387,178 @@
   "India": {
    "matches": 10,
    "pace": {
-    "runs": 1455,
-    "balls": 1515,
-    "outs": 51,
-    "sr": 96.04,
-    "avg": 28.53
+    "runs": 1679,
+    "balls": 1580,
+    "outs": 56,
+    "sr": 106.27,
+    "avg": 29.98
    },
    "spin": {
-    "runs": 642,
-    "balls": 629,
-    "outs": 9,
-    "sr": 102.07,
-    "avg": 71.33
+    "runs": 730,
+    "balls": 681,
+    "outs": 11,
+    "sr": 107.2,
+    "avg": 66.36
    },
    "unknown": {
-    "runs": 256,
-    "balls": 214,
-    "outs": 2,
-    "sr": 119.63,
-    "avg": 128.0
+    "runs": 204,
+    "balls": 160,
+    "outs": 0,
+    "sr": 127.5,
+    "avg": null
    }
   },
   "Sri Lanka": {
    "matches": 10,
    "pace": {
-    "runs": 1638,
-    "balls": 1550,
-    "outs": 42,
-    "sr": 105.68,
-    "avg": 39.0
+    "runs": 1698,
+    "balls": 1585,
+    "outs": 45,
+    "sr": 107.13,
+    "avg": 37.73
    },
    "spin": {
-    "runs": 874,
-    "balls": 902,
-    "outs": 28,
-    "sr": 96.9,
-    "avg": 31.21
+    "runs": 753,
+    "balls": 746,
+    "outs": 21,
+    "sr": 100.94,
+    "avg": 35.86
    },
    "unknown": {
-    "runs": 88,
-    "balls": 97,
-    "outs": 4,
-    "sr": 90.72,
-    "avg": 22.0
+    "runs": 188,
+    "balls": 128,
+    "outs": 6,
+    "sr": 146.88,
+    "avg": 31.33
    }
   }
  },
  "matchups": [
   {
    "batter": "Kusal Mendis",
-   "bowler": "Mohammed Siraj",
+   "bowler": "Jasprit Bumrah",
    "team": "Sri Lanka",
-   "balls": 64,
-   "runs": 23,
-   "outs": 4,
-   "sr": 35.94
+   "balls": 105,
+   "runs": 51,
+   "outs": 2,
+   "sr": 48.57
+  },
+  {
+   "batter": "Virat Kohli",
+   "bowler": "Wanindu Hasaranga",
+   "team": "India",
+   "balls": 100,
+   "runs": 96,
+   "outs": 1,
+   "sr": 96.0
+  },
+  {
+   "batter": "Rohit Sharma",
+   "bowler": "Dunith Wellalage",
+   "team": "India",
+   "balls": 91,
+   "runs": 101,
+   "outs": 3,
+   "sr": 110.99
+  },
+  {
+   "batter": "Rohit Sharma",
+   "bowler": "Dushmantha Chameera",
+   "team": "India",
+   "balls": 73,
+   "runs": 87,
+   "outs": 1,
+   "sr": 119.18
   },
   {
    "batter": "Avishka Fernando",
    "bowler": "Mohammed Siraj",
    "team": "Sri Lanka",
-   "balls": 56,
-   "runs": 64,
-   "outs": 4,
-   "sr": 114.29
+   "balls": 71,
+   "runs": 85,
+   "outs": 5,
+   "sr": 119.72
+  },
+  {
+   "batter": "Rohit Sharma",
+   "bowler": "Wanindu Hasaranga",
+   "team": "India",
+   "balls": 69,
+   "runs": 81,
+   "outs": 0,
+   "sr": 117.39
+  },
+  {
+   "batter": "Virat Kohli",
+   "bowler": "Dunith Wellalage",
+   "team": "India",
+   "balls": 69,
+   "runs": 67,
+   "outs": 3,
+   "sr": 97.1
+  },
+  {
+   "batter": "Rohit Sharma",
+   "bowler": "Asitha Fernando",
+   "team": "India",
+   "balls": 67,
+   "runs": 91,
+   "outs": 0,
+   "sr": 135.82
   },
   {
    "batter": "Kusal Mendis",
-   "bowler": "Axar Patel",
+   "bowler": "Mohammed Siraj",
+   "team": "Sri Lanka",
+   "balls": 66,
+   "runs": 24,
+   "outs": 4,
+   "sr": 36.36
+  },
+  {
+   "batter": "KL Rahul",
+   "bowler": "Wanindu Hasaranga",
+   "team": "India",
+   "balls": 66,
+   "runs": 41,
+   "outs": 2,
+   "sr": 62.12
+  },
+  {
+   "batter": "Rohit Sharma",
+   "bowler": "Dilshan Madushanka",
+   "team": "India",
+   "balls": 65,
+   "runs": 82,
+   "outs": 3,
+   "sr": 126.15
+  },
+  {
+   "batter": "Shubman Gill",
+   "bowler": "Dunith Wellalage",
+   "team": "India",
+   "balls": 62,
+   "runs": 57,
+   "outs": 3,
+   "sr": 91.94
+  },
+  {
+   "batter": "Dunith Wellalage",
+   "bowler": "Mohammed Siraj",
+   "team": "Sri Lanka",
+   "balls": 53,
+   "runs": 69,
+   "outs": 1,
+   "sr": 130.19
+  },
+  {
+   "batter": "Kusal Mendis",
+   "bowler": "Kuldeep Yadav",
    "team": "Sri Lanka",
    "balls": 49,
-   "runs": 30,
-   "outs": 1,
-   "sr": 61.22
+   "runs": 45,
+   "outs": 2,
+   "sr": 91.84
   },
   {
    "batter": "Dunith Wellalage",
@@ -414,33 +568,6 @@
    "runs": 38,
    "outs": 1,
    "sr": 77.55
-  },
-  {
-   "batter": "Rohit Sharma",
-   "bowler": "Dunith Wellalage",
-   "team": "India",
-   "balls": 48,
-   "runs": 52,
-   "outs": 3,
-   "sr": 108.33
-  },
-  {
-   "batter": "Avishka Fernando",
-   "bowler": "Axar Patel",
-   "team": "Sri Lanka",
-   "balls": 45,
-   "runs": 22,
-   "outs": 0,
-   "sr": 48.89
-  },
-  {
-   "batter": "Virat Kohli",
-   "bowler": "Dunith Wellalage",
-   "team": "India",
-   "balls": 41,
-   "runs": 33,
-   "outs": 2,
-   "sr": 80.49
   }
  ],
  "players": {
@@ -449,29 +576,29 @@
     "player": "Virat Kohli",
     "official": {
      "format": "ODI",
-     "as_of": "2026-11-04",
-     "gap_checked_to": "",
+     "as_of": "2026-12-14",
+     "gap_checked_to": "2026-11-10",
      "source": "https://en.wikipedia.org/wiki/Virat_Kohli",
-     "matches": 321,
-     "runs": 15195,
+     "matches": 324,
+     "runs": 15342,
      "wickets": 5,
-     "added_matches": 3,
-     "added_runs": 12,
+     "added_matches": 1,
+     "added_runs": 11,
      "added_wickets": 0
     },
     "data_since": "2008",
-    "matches": 308,
-    "runs": 15073,
-    "balls": 15961,
-    "outs": 260,
-    "sr": 94.44,
+    "matches": 310,
+    "runs": 15220,
+    "balls": 16069,
+    "outs": 262,
+    "sr": 94.72,
     "wkts": 5,
     "balls_bowled": 662,
     "econ": 6.16,
     "last10": {
      "inns": 10,
-     "runs": 398,
-     "balls": 309
+     "runs": 475,
+     "balls": 345
     }
    },
    {
@@ -481,26 +608,55 @@
      "as_of": "2026-10-03",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Rohit_Sharma",
-     "matches": 295,
-     "runs": 12150,
+     "matches": 297,
+     "runs": 12445,
      "wickets": 9,
-     "added_matches": 4,
-     "added_runs": 30,
+     "added_matches": 6,
+     "added_runs": 325,
      "added_wickets": 0
     },
     "data_since": "2007",
-    "matches": 281,
-    "runs": 11787,
-    "balls": 12721,
-    "outs": 246,
-    "sr": 92.66,
+    "matches": 283,
+    "runs": 12082,
+    "balls": 12951,
+    "outs": 248,
+    "sr": 93.29,
     "wkts": 9,
     "balls_bowled": 610,
     "econ": 5.24,
     "last10": {
      "inns": 10,
-     "runs": 430,
-     "balls": 421
+     "runs": 688,
+     "balls": 583
+    }
+   },
+   {
+    "player": "Ravindra Jadeja",
+    "official": {
+     "format": "ODI",
+     "as_of": "2026-01-18",
+     "gap_checked_to": "",
+     "source": "https://en.wikipedia.org/wiki/Ravindra_Jadeja",
+     "matches": 214,
+     "runs": 2936,
+     "wickets": 235,
+     "added_matches": 4,
+     "added_runs": 31,
+     "added_wickets": 3
+    },
+    "data_since": "2009",
+    "matches": 207,
+    "runs": 2911,
+    "balls": 3396,
+    "outs": 90,
+    "sr": 85.72,
+    "wkts": 228,
+    "balls_bowled": 10434,
+    "econ": 4.93,
+    "last10": {
+     "inns": 10,
+     "runs": 157,
+     "balls": 173
     }
    },
    {
@@ -510,62 +666,102 @@
      "as_of": "2026-11-13",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Kuldeep_Yadav",
-     "matches": 125,
-     "runs": 216,
+     "matches": 126,
+     "runs": 217,
      "wickets": 201,
-     "added_matches": 0,
-     "added_runs": 0,
+     "added_matches": 1,
+     "added_runs": 1,
      "added_wickets": 0
     },
     "data_since": "2017",
-    "matches": 120,
-    "runs": 203,
-    "balls": 403,
+    "matches": 121,
+    "runs": 204,
+    "balls": 404,
     "outs": 22,
-    "sr": 50.37,
+    "sr": 50.5,
     "wkts": 198,
-    "balls_bowled": 6193,
-    "econ": 5.16,
+    "balls_bowled": 6253,
+    "econ": 5.19,
     "last10": {
      "inns": 10,
-     "runs": 34,
-     "balls": 100
+     "runs": 25,
+     "balls": 83
     }
    },
    {
-    "player": "Axar Patel",
+    "player": "Jasprit Bumrah",
     "official": null,
-    "data_since": "2014",
-    "matches": 76,
-    "runs": 992,
-    "balls": 1105,
-    "outs": 43,
-    "sr": 89.77,
-    "wkts": 86,
-    "balls_bowled": 3641,
-    "econ": 4.49,
+    "data_since": "2016",
+    "matches": 91,
+    "runs": 110,
+    "balls": 172,
+    "outs": 13,
+    "sr": 63.95,
+    "wkts": 148,
+    "balls_bowled": 4680,
+    "econ": 4.61,
     "last10": {
      "inns": 10,
-     "runs": 238,
-     "balls": 289
+     "runs": 78,
+     "balls": 101
     }
    },
    {
-    "player": "Shreyas Iyer",
-    "official": null,
-    "data_since": "2017",
-    "matches": 76,
-    "runs": 3120,
-    "balls": 3210,
-    "outs": 71,
-    "sr": 97.2,
+    "player": "Shubman Gill",
+    "official": {
+     "format": "ODI",
+     "as_of": "2026-06-23",
+     "gap_checked_to": "",
+     "source": "https://en.wikipedia.org/wiki/Shubman_Gill",
+     "matches": 80,
+     "runs": 4326,
+     "wickets": null,
+     "added_matches": 10,
+     "added_runs": 613,
+     "added_wickets": 0
+    },
+    "data_since": "2019",
+    "matches": 71,
+    "runs": 3566,
+    "balls": 3532,
+    "outs": 62,
+    "sr": 100.96,
     "wkts": 0,
-    "balls_bowled": 37,
-    "econ": 6.32,
+    "balls_bowled": 18,
+    "econ": 8.33,
     "last10": {
      "inns": 10,
-     "runs": 228,
-     "balls": 287
+     "runs": 613,
+     "balls": 550
+    }
+   },
+   {
+    "player": "KL Rahul",
+    "official": {
+     "format": "ODI",
+     "as_of": "2026-01-18",
+     "gap_checked_to": "",
+     "source": "https://en.wikipedia.org/wiki/KL_Rahul",
+     "matches": 108,
+     "runs": 3760,
+     "wickets": null,
+     "added_matches": 7,
+     "added_runs": 219,
+     "added_wickets": 0
+    },
+    "data_since": "2016",
+    "matches": 91,
+    "runs": 3489,
+    "balls": 3780,
+    "outs": 68,
+    "sr": 92.3,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 361,
+     "balls": 303
     }
    },
    {
@@ -575,62 +771,80 @@
      "as_of": "2026-06-08",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Mohammed_Siraj",
-     "matches": 52,
+     "matches": 53,
      "runs": 71,
-     "wickets": 79,
-     "added_matches": 2,
+     "wickets": 82,
+     "added_matches": 3,
      "added_runs": 14,
-     "added_wickets": 3
+     "added_wickets": 6
     },
     "data_since": "2019",
-    "matches": 51,
+    "matches": 52,
     "runs": 71,
-    "balls": 154,
+    "balls": 155,
     "outs": 8,
-    "sr": 46.1,
-    "wkts": 79,
-    "balls_bowled": 2305,
-    "econ": 5.08,
+    "sr": 45.81,
+    "wkts": 82,
+    "balls_bowled": 2359,
+    "econ": 5.17,
     "last10": {
      "inns": 10,
-     "runs": 41,
+     "runs": 40,
      "balls": 90
+    }
+   },
+   {
+    "player": "Washington Sundar",
+    "official": null,
+    "data_since": "2017",
+    "matches": 29,
+    "runs": 438,
+    "balls": 529,
+    "outs": 20,
+    "sr": 82.8,
+    "wkts": 29,
+    "balls_bowled": 1050,
+    "econ": 4.98,
+    "last10": {
+     "inns": 10,
+     "runs": 153,
+     "balls": 174
     }
    },
    {
     "player": "Ishan Kishan",
     "official": null,
     "data_since": "2021",
-    "matches": 27,
-    "runs": 974,
-    "balls": 997,
-    "outs": 25,
-    "sr": 97.69,
+    "matches": 29,
+    "runs": 1064,
+    "balls": 1070,
+    "outs": 27,
+    "sr": 99.44,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 198,
-     "balls": 270
+     "runs": 250,
+     "balls": 267
     }
    },
    {
     "player": "Arshdeep Singh",
     "official": null,
     "data_since": "2022",
-    "matches": 19,
+    "matches": 20,
     "runs": 85,
-    "balls": 65,
-    "outs": 9,
-    "sr": 130.77,
+    "balls": 71,
+    "outs": 10,
+    "sr": 119.72,
     "wkts": 33,
-    "balls_bowled": 963,
-    "econ": 5.32,
+    "balls_bowled": 1005,
+    "econ": 5.49,
     "last10": {
      "inns": 10,
-     "runs": 58,
-     "balls": 39
+     "runs": 51,
+     "balls": 43
     }
    },
    {
@@ -640,131 +854,44 @@
      "as_of": "2026-06-29",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Gurnoor_Brar",
-     "matches": 22,
-     "runs": 38,
-     "wickets": 39,
-     "added_matches": 9,
-     "added_runs": 35,
-     "added_wickets": 16
+     "matches": 24,
+     "runs": 49,
+     "wickets": 43,
+     "added_matches": 11,
+     "added_runs": 46,
+     "added_wickets": 20
     },
     "data_since": "2026",
-    "matches": 9,
-    "runs": 35,
-    "balls": 48,
-    "outs": 2,
-    "sr": 72.92,
-    "wkts": 16,
-    "balls_bowled": 525,
-    "econ": 6.72,
-    "last10": {
-     "inns": 4,
-     "runs": 35,
-     "balls": 48
-    }
-   },
-   {
-    "player": "Ruturaj Gaikwad",
-    "official": {
-     "format": "ODI",
-     "as_of": "2026-06-08",
-     "gap_checked_to": "",
-     "source": "https://en.wikipedia.org/wiki/Ruturaj_Gaikwad",
-     "matches": 14,
-     "runs": 352,
-     "wickets": null,
-     "added_matches": 5,
-     "added_runs": 124,
-     "added_wickets": 0
-    },
-    "data_since": "2022",
-    "matches": 13,
-    "runs": 352,
-    "balls": 419,
-    "outs": 11,
-    "sr": 84.01,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 10,
-     "runs": 254,
-     "balls": 286
-    }
-   },
-   {
-    "player": "Naman Dhir",
-    "official": {
-     "format": "ODI",
-     "as_of": "2026-10-23",
-     "gap_checked_to": "",
-     "source": "https://en.wikipedia.org/wiki/Naman_Dhir",
-     "matches": 12,
-     "runs": 150,
-     "wickets": 5,
-     "added_matches": 4,
-     "added_runs": 60,
-     "added_wickets": 2
-    },
-    "data_since": "2026",
-    "matches": 7,
-    "runs": 90,
-    "balls": 95,
+    "matches": 11,
+    "runs": 46,
+    "balls": 57,
     "outs": 4,
-    "sr": 94.74,
-    "wkts": 3,
-    "balls_bowled": 135,
-    "econ": 6.09,
+    "sr": 80.7,
+    "wkts": 20,
+    "balls_bowled": 609,
+    "econ": 7.22,
     "last10": {
-     "inns": 5,
-     "runs": 90,
-     "balls": 95
+     "inns": 6,
+     "runs": 46,
+     "balls": 57
     }
    },
    {
-    "player": "Auqib Nabi",
-    "official": {
-     "format": "ODI",
-     "as_of": "2026-11-16",
-     "gap_checked_to": "",
-     "source": "https://en.wikipedia.org/wiki/Auqib_Nabi",
-     "matches": 6,
-     "runs": 11,
-     "wickets": 5,
-     "added_matches": 0,
-     "added_runs": 0,
-     "added_wickets": 0
-    },
-    "data_since": "2026",
-    "matches": 5,
-    "runs": 11,
-    "balls": 18,
-    "outs": 2,
-    "sr": 61.11,
-    "wkts": 5,
-    "balls_bowled": 239,
-    "econ": 6.13,
-    "last10": {
-     "inns": 3,
-     "runs": 11,
-     "balls": 18
-    }
-   },
-   {
-    "player": "Yash Thakur",
+    "player": "Nithish Kumar Reddy",
     "official": null,
-    "data_since": "2026",
-    "matches": 1,
-    "runs": 0,
-    "balls": 4,
-    "outs": 1,
-    "sr": 0.0,
-    "wkts": 1,
-    "balls_bowled": 60,
-    "econ": 3.8,
+    "data_since": "2025",
+    "matches": 8,
+    "runs": 140,
+    "balls": 143,
+    "outs": 6,
+    "sr": 97.9,
+    "wkts": 3,
+    "balls_bowled": 217,
+    "econ": 7.91,
     "last10": {
-     "inns": 1,
-     "runs": 0,
-     "balls": 4
+     "inns": 7,
+     "runs": 140,
+     "balls": 143
     }
    }
   ],
@@ -776,55 +903,62 @@
      "as_of": "2026-11-20",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Kusal_Mendis",
-     "matches": 164,
-     "runs": 5283,
+     "matches": 166,
+     "runs": 5416,
      "wickets": 0,
-     "added_matches": 0,
-     "added_runs": 0,
+     "added_matches": 2,
+     "added_runs": 133,
      "added_wickets": 0
     },
     "data_since": "2016",
-    "matches": 146,
-    "runs": 4812,
-    "balls": 5457,
-    "outs": 136,
-    "sr": 88.18,
+    "matches": 148,
+    "runs": 4945,
+    "balls": 5567,
+    "outs": 138,
+    "sr": 88.83,
     "wkts": 0,
     "balls_bowled": 20,
     "econ": 8.4,
     "last10": {
      "inns": 10,
-     "runs": 439,
-     "balls": 425
+     "runs": 526,
+     "balls": 481
     }
    },
    {
-    "player": "Maheesh Theekshana",
-    "official": {
-     "format": "ODI",
-     "as_of": "2026-06-06",
-     "gap_checked_to": "",
-     "source": "https://en.wikipedia.org/wiki/Maheesh_Theekshana",
-     "matches": 62,
-     "runs": 353,
-     "wickets": 82,
-     "added_matches": 1,
-     "added_runs": 9,
-     "added_wickets": 1
-    },
-    "data_since": "2021",
-    "matches": 52,
-    "runs": 293,
-    "balls": 565,
-    "outs": 18,
-    "sr": 51.86,
-    "wkts": 76,
-    "balls_bowled": 2564,
-    "econ": 4.43,
+    "player": "Wanindu Hasaranga",
+    "official": null,
+    "data_since": "2017",
+    "matches": 65,
+    "runs": 1089,
+    "balls": 1004,
+    "outs": 47,
+    "sr": 108.47,
+    "wkts": 99,
+    "balls_bowled": 3058,
+    "econ": 5.22,
     "last10": {
      "inns": 10,
-     "runs": 89,
-     "balls": 141
+     "runs": 245,
+     "balls": 201
+    }
+   },
+   {
+    "player": "Pathum Nissanka",
+    "official": null,
+    "data_since": "2021",
+    "matches": 72,
+    "runs": 2416,
+    "balls": 2837,
+    "outs": 69,
+    "sr": 85.16,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 10,
+     "runs": 305,
+     "balls": 345
     }
    },
    {
@@ -834,26 +968,73 @@
      "as_of": "2025-09-28",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Dasun_Shanaka",
-     "matches": 75,
-     "runs": 1445,
-     "wickets": 28,
-     "added_matches": 4,
-     "added_runs": 146,
-     "added_wickets": 1
+     "matches": 77,
+     "runs": 1491,
+     "wickets": 30,
+     "added_matches": 6,
+     "added_runs": 192,
+     "added_wickets": 3
     },
     "data_since": "2016",
-    "matches": 65,
-    "runs": 1299,
-    "balls": 1379,
-    "outs": 55,
-    "sr": 94.2,
-    "wkts": 22,
-    "balls_bowled": 1077,
+    "matches": 67,
+    "runs": 1345,
+    "balls": 1420,
+    "outs": 56,
+    "sr": 94.72,
+    "wkts": 24,
+    "balls_bowled": 1125,
     "econ": 5.91,
     "last10": {
      "inns": 10,
-     "runs": 243,
-     "balls": 208
+     "runs": 287,
+     "balls": 241
+    }
+   },
+   {
+    "player": "Dushmantha Chameera",
+    "official": null,
+    "data_since": "2015",
+    "matches": 57,
+    "runs": 299,
+    "balls": 509,
+    "outs": 26,
+    "sr": 58.74,
+    "wkts": 64,
+    "balls_bowled": 2455,
+    "econ": 5.68,
+    "last10": {
+     "inns": 10,
+     "runs": 78,
+     "balls": 156
+    }
+   },
+   {
+    "player": "Dunith Wellalage",
+    "official": {
+     "format": "ODI",
+     "as_of": "2026-12-17",
+     "gap_checked_to": "",
+     "source": "https://en.wikipedia.org/wiki/Dunith_Wellalage",
+     "matches": 43,
+     "runs": 625,
+     "wickets": 51,
+     "added_matches": 0,
+     "added_runs": 0,
+     "added_wickets": 0
+    },
+    "data_since": "2022",
+    "matches": 40,
+    "runs": 561,
+    "balls": 615,
+    "outs": 27,
+    "sr": 91.22,
+    "wkts": 47,
+    "balls_bowled": 1847,
+    "econ": 5.33,
+    "last10": {
+     "inns": 10,
+     "runs": 239,
+     "balls": 192
     }
    },
    {
@@ -863,55 +1044,26 @@
      "as_of": "2025-04-04",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Avishka_Fernando",
-     "matches": 56,
-     "runs": 1793,
+     "matches": 58,
+     "runs": 1855,
      "wickets": null,
-     "added_matches": 5,
-     "added_runs": 204,
+     "added_matches": 7,
+     "added_runs": 266,
      "added_wickets": 0
     },
     "data_since": "2016",
-    "matches": 52,
-    "runs": 1609,
-    "balls": 1818,
-    "outs": 52,
-    "sr": 88.5,
+    "matches": 54,
+    "runs": 1671,
+    "balls": 1866,
+    "outs": 54,
+    "sr": 89.55,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 293,
-     "balls": 332
-    }
-   },
-   {
-    "player": "Dunith Wellalage",
-    "official": {
-     "format": "ODI",
-     "as_of": "2025-09-28",
-     "gap_checked_to": "",
-     "source": "https://en.wikipedia.org/wiki/Dunith_Wellalage",
-     "matches": 41,
-     "runs": 531,
-     "wickets": 49,
-     "added_matches": 10,
-     "added_runs": 145,
-     "added_wickets": 10
-    },
-    "data_since": "2022",
-    "matches": 38,
-    "runs": 467,
-    "balls": 550,
-    "outs": 26,
-    "sr": 84.91,
-    "wkts": 45,
-    "balls_bowled": 1757,
-    "econ": 5.26,
-    "last10": {
-     "inns": 10,
-     "runs": 151,
-     "balls": 133
+     "runs": 294,
+     "balls": 308
     }
    },
    {
@@ -921,55 +1073,26 @@
      "as_of": "2026-11-03",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Dilshan_Madushanka",
-     "matches": 36,
+     "matches": 38,
      "runs": 39,
-     "wickets": 65,
-     "added_matches": 0,
+     "wickets": 69,
+     "added_matches": 2,
      "added_runs": 0,
-     "added_wickets": 0
+     "added_wickets": 4
     },
     "data_since": "2023",
-    "matches": 32,
+    "matches": 34,
     "runs": 39,
     "balls": 91,
     "outs": 4,
     "sr": 42.86,
-    "wkts": 61,
-    "balls_bowled": 1476,
-    "econ": 6.19,
+    "wkts": 65,
+    "balls_bowled": 1596,
+    "econ": 6.3,
     "last10": {
      "inns": 10,
      "runs": 34,
      "balls": 84
-    }
-   },
-   {
-    "player": "Janith Liyanage",
-    "official": {
-     "format": "ODI",
-     "as_of": "2026-09-28",
-     "gap_checked_to": "",
-     "source": "https://en.wikipedia.org/wiki/Janith_Liyanage",
-     "matches": 43,
-     "runs": 1243,
-     "wickets": 5,
-     "added_matches": 4,
-     "added_runs": 154,
-     "added_wickets": 1
-    },
-    "data_since": "2024",
-    "matches": 38,
-    "runs": 1193,
-    "balls": 1321,
-    "outs": 28,
-    "sr": 90.31,
-    "wkts": 5,
-    "balls_bowled": 422,
-    "econ": 5.7,
-    "last10": {
-     "inns": 10,
-     "runs": 287,
-     "balls": 257
     }
    },
    {
@@ -979,191 +1102,130 @@
      "as_of": "2026-08-27",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Asitha_Fernando",
-     "matches": 47,
+     "matches": 49,
      "runs": 28,
-     "wickets": 71,
-     "added_matches": 8,
+     "wickets": 77,
+     "added_matches": 10,
      "added_runs": 21,
-     "added_wickets": 16
+     "added_wickets": 22
     },
     "data_since": "2017",
-    "matches": 36,
+    "matches": 38,
     "runs": 28,
-    "balls": 62,
-    "outs": 8,
-    "sr": 45.16,
-    "wkts": 50,
-    "balls_bowled": 1551,
-    "econ": 6.19,
+    "balls": 65,
+    "outs": 9,
+    "sr": 43.08,
+    "wkts": 56,
+    "balls_bowled": 1670,
+    "econ": 6.27,
     "last10": {
      "inns": 10,
-     "runs": 24,
-     "balls": 42
+     "runs": 21,
+     "balls": 38
     }
    },
    {
-    "player": "Kamindu Mendis",
+    "player": "Janith Liyanage",
     "official": {
      "format": "ODI",
-     "as_of": "2026-08-27",
+     "as_of": "2026-09-28",
      "gap_checked_to": "",
-     "source": "https://en.wikipedia.org/wiki/Kamindu_Mendis",
-     "matches": 37,
-     "runs": 878,
-     "wickets": 6,
-     "added_matches": 8,
-     "added_runs": 339,
-     "added_wickets": 0
+     "source": "https://en.wikipedia.org/wiki/Janith_Liyanage",
+     "matches": 45,
+     "runs": 1295,
+     "wickets": 5,
+     "added_matches": 6,
+     "added_runs": 206,
+     "added_wickets": 1
     },
-    "data_since": "2019",
-    "matches": 36,
-    "runs": 878,
-    "balls": 1042,
-    "outs": 28,
-    "sr": 84.26,
-    "wkts": 6,
-    "balls_bowled": 324,
-    "econ": 6.7,
+    "data_since": "2024",
+    "matches": 40,
+    "runs": 1245,
+    "balls": 1362,
+    "outs": 29,
+    "sr": 91.41,
+    "wkts": 5,
+    "balls_bowled": 422,
+    "econ": 5.7,
     "last10": {
      "inns": 10,
-     "runs": 361,
-     "balls": 398
+     "runs": 305,
+     "balls": 251
     }
    },
    {
     "player": "Pavan Rathnayake",
     "official": {
      "format": "ODI",
-     "as_of": "2026-10-22",
+     "as_of": "2026-12-14",
      "gap_checked_to": "",
      "source": "https://en.wikipedia.org/wiki/Pavan_Rathnayake",
-     "matches": 14,
-     "runs": 724,
+     "matches": 16,
+     "runs": 851,
      "wickets": 0,
-     "added_matches": 3,
-     "added_runs": 218,
+     "added_matches": 1,
+     "added_runs": 8,
      "added_wickets": 0
     },
     "data_since": "2025",
-    "matches": 13,
-    "runs": 724,
-    "balls": 673,
-    "outs": 12,
-    "sr": 107.58,
+    "matches": 15,
+    "runs": 851,
+    "balls": 767,
+    "outs": 14,
+    "sr": 110.95,
     "wkts": 0,
     "balls_bowled": 6,
     "econ": 12.0,
     "last10": {
      "inns": 10,
-     "runs": 651,
-     "balls": 588
-    }
-   },
-   {
-    "player": "Eshan Malinga",
-    "official": {
-     "format": "ODI",
-     "as_of": "2026-02-08",
-     "gap_checked_to": "",
-     "source": "https://en.wikipedia.org/wiki/Eshan_Malinga",
-     "matches": 13,
-     "runs": 31,
-     "wickets": 12,
-     "added_matches": 6,
-     "added_runs": 17,
-     "added_wickets": 8
-    },
-    "data_since": "2025",
-    "matches": 13,
-    "runs": 31,
-    "balls": 85,
-    "outs": 7,
-    "sr": 36.47,
-    "wkts": 12,
-    "balls_bowled": 533,
-    "econ": 6.57,
-    "last10": {
-     "inns": 10,
-     "runs": 31,
-     "balls": 85
-    }
-   },
-   {
-    "player": "Sahan Arachchige",
-    "official": {
-     "format": "ODI",
-     "as_of": "2025-03-18",
-     "gap_checked_to": "",
-     "source": "https://en.wikipedia.org/wiki/Sahan_Arachchige",
-     "matches": 10,
-     "runs": 150,
-     "wickets": 3,
-     "added_matches": 5,
-     "added_runs": 61,
-     "added_wickets": 2
-    },
-    "data_since": "2023",
-    "matches": 9,
-    "runs": 150,
-    "balls": 183,
-    "outs": 7,
-    "sr": 81.97,
-    "wkts": 3,
-    "balls_bowled": 96,
-    "econ": 5.44,
-    "last10": {
-     "inns": 7,
-     "runs": 150,
-     "balls": 183
+     "runs": 633,
+     "balls": 529
     }
    }
   ]
  },
- "milestones": [
-  {
-   "team": "Sri Lanka",
-   "player": "Dunith Wellalage",
-   "what": "50 ODI wickets",
-   "unit": "wickets",
-   "now": 49,
-   "needs": 1,
-   "basis": "official total to 2025-09-28 (https://en.wikipedia.org/wiki/Dunith_Wellalage) + 10 later matches in the data",
-   "as_of": "2025-09-28",
-   "to_verify": true
-  }
- ],
+ "milestones": [],
  "officialCoverage": {
   "format": "ODI",
-  "with_official": 20,
+  "with_official": 16,
   "missing": [
-   "Shreyas Iyer",
    "Ishan Kishan",
-   "Axar Patel",
+   "Nithish Kumar Reddy",
    "Arshdeep Singh",
-   "Yash Thakur"
+   "Jasprit Bumrah",
+   "Washington Sundar",
+   "Pathum Nissanka",
+   "Wanindu Hasaranga",
+   "Dushmantha Chameera"
   ]
  },
- "milestonesDropped": [],
+ "milestonesDropped": [
+  {
+   "player": "Ravindra Jadeja",
+   "what": "3,000 ODI runs",
+   "why": "data gap: India have played 1 since the data ends"
+  }
+ ],
  "facts": {
   "top": [
    {
-    "id": "0415bf7a3d34",
-    "kind": "milestone",
-    "text": "Dunith Wellalage needs 1 wicket for 50 ODI wickets.",
-    "sample": "49 now: official total to 2025-09-28 (https://en.wikipedia.org/wiki/Dunith_Wellalage) + 10 later matches in the data",
-    "score": 1.3,
+    "id": "3c99b73142d7",
+    "kind": "type drought",
+    "text": "Janith Liyanage has faced 132 balls of spin in a row without being out to it, scoring 148 in ODIs (data since 2002).",
+    "sample": "546 balls v spin (known types only)",
+    "score": 1.44,
     "scope": "in Cricsheet data",
     "to_verify": true,
     "coverage": "unchecked",
     "coverage_note": "no official match list checked for this team",
-    "period_from": "2025-09-28"
+    "period_from": "2026-01-24"
    },
    {
-    "id": "f548a920940b",
+    "id": "55566e2b8fe4",
     "kind": "bowler v batter",
-    "text": "Mohammed Siraj has dismissed Avishka Fernando 4 times in ODIs (data since 2002), in 56 balls.",
-    "sample": "56 balls",
-    "score": 1.22,
+    "text": "Mohammed Siraj has dismissed Avishka Fernando 5 times in ODIs (data since 2002), in 71 balls.",
+    "sample": "71 balls",
+    "score": 1.4,
     "scope": "in Cricsheet data",
     "to_verify": true,
     "coverage": "unchecked",
@@ -1171,11 +1233,23 @@
     "period_from": "2023-01-10"
    },
    {
-    "id": "0144e955ee23",
+    "id": "1681aba3fe5b",
+    "kind": "type drought",
+    "text": "Kusal Mendis has faced 99 balls of pace in a row without being out to it, scoring 116 in ODIs (data since 2002).",
+    "sample": "2035 balls v pace (known types only)",
+    "score": 1.32,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "no official match list checked for this team",
+    "period_from": "2026-10-27"
+   },
+   {
+    "id": "3c831988c83f",
     "kind": "bowler v batter",
-    "text": "Mohammed Siraj has dismissed Kusal Mendis 4 times in ODIs (data since 2002), in 64 balls.",
-    "sample": "64 balls",
-    "score": 1.06,
+    "text": "Mohammed Siraj has dismissed Kusal Mendis 4 times in ODIs (data since 2002), in 66 balls.",
+    "sample": "66 balls",
+    "score": 1.02,
     "scope": "in Cricsheet data",
     "to_verify": true,
     "coverage": "unchecked",
@@ -1186,7 +1260,7 @@
     "id": "18ae63f8fd8a",
     "kind": "fixture record",
     "text": "The highest total in India v Sri Lanka matches in ODIs (data since 2002) is 414/7 by India (2009).",
-    "sample": "90 meetings",
+    "sample": "92 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
     "to_verify": true,
@@ -1198,7 +1272,7 @@
     "id": "e1d8e66c8b8b",
     "kind": "fixture record",
     "text": "The highest individual score in India v Sri Lanka matches in ODIs (data since 2002) is 264 off 173 by Rohit Sharma (2014).",
-    "sample": "90 meetings",
+    "sample": "92 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
     "to_verify": true,
@@ -1207,14 +1281,8 @@
     "period_from": "2003-03-10"
    }
   ],
-  "all_count": 6,
-  "dropped": [
-   {
-    "kind": "type drought",
-    "text": "Virat Kohli has faced 338 balls of spin in a row without being out to it, scoring 353 in ODIs (data since 2002).",
-    "why": "data gap: 1 match since the data ends"
-   }
-  ]
+  "all_count": 7,
+  "dropped": []
  },
  "checks": [],
  "held": false,

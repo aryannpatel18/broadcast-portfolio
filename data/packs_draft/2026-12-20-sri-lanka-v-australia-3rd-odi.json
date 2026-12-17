@@ -20,16 +20,16 @@
   "notes": null,
   "slug": "2026-12-20-sri-lanka-v-australia-3rd-odi"
  },
- "dataThrough": "2026-12-07",
+ "dataThrough": "2026-12-16",
  "scope": "in ODIs",
  "squads": {
   "Sri Lanka": {
-   "source": "players from the last 2 matches: 25 Jul 2026, 28 Jul 2026",
-   "n": 11
+   "source": "players from the last 2 matches: 28 Jul 2026, 15 Dec 2026",
+   "n": 16
   },
   "Australia": {
-   "source": "players from the last 2 matches: 11 Oct 2026, 14 Oct 2026",
-   "n": 12
+   "source": "players from the last 2 matches: 14 Oct 2026, 15 Dec 2026",
+   "n": 13
   }
  },
  "dataGap": {
@@ -51,15 +51,22 @@
   }
  },
  "h2h": {
-  "matches": 7,
+  "matches": 8,
   "wins": {
    "Sri Lanka": 0,
-   "Australia": 7
+   "Australia": 8
   },
   "supplement": 0,
   "other": 0,
   "since": "2013-02-10",
   "last5": [
+   {
+    "date": "2026-12-15",
+    "match_id": 1563431,
+    "venue": "Rangiri Dambulla International Stadium",
+    "result": "Australia won by 5 wickets",
+    "supplement": false
+   },
    {
     "date": "2019-10-09",
     "match_id": 1183515,
@@ -87,18 +94,18 @@
     "venue": "County Ground, Bristol",
     "result": "Australia won by 8 wickets",
     "supplement": false
-   },
-   {
-    "date": "2016-09-25",
-    "match_id": 1044209,
-    "venue": "R Premadasa Stadium, Colombo",
-    "result": "Australia won by 137 runs",
-    "supplement": false
    }
   ]
  },
  "form": {
   "Sri Lanka": [
+   {
+    "date": "2026-12-15",
+    "opp": "Australia",
+    "res": "L",
+    "result": "Australia won by 5 wickets",
+    "supplement": false
+   },
    {
     "date": "2026-07-28",
     "opp": "Pakistan",
@@ -126,16 +133,16 @@
     "res": "W",
     "result": "Sri Lanka won by 7 wickets",
     "supplement": false
-   },
-   {
-    "date": "2026-04-22",
-    "opp": "Bangladesh",
-    "res": "W",
-    "result": "Sri Lanka won by 4 wickets",
-    "supplement": false
    }
   ],
   "Australia": [
+   {
+    "date": "2026-12-15",
+    "opp": "Sri Lanka",
+    "res": "W",
+    "result": "Australia won by 5 wickets",
+    "supplement": false
+   },
    {
     "date": "2026-10-14",
     "opp": "Bangladesh",
@@ -163,18 +170,62 @@
     "res": "W",
     "result": "Australia won by 9 wickets",
     "supplement": false
-   },
-   {
-    "date": "2026-03-29",
-    "opp": "West Indies",
-    "res": "W",
-    "result": "Australia won by 90 runs",
-    "supplement": false
    }
   ]
  },
  "series": {
-  "played": 0
+  "played": 1,
+  "supplement": 0,
+  "wins": {
+   "Sri Lanka": 0,
+   "Australia": 1
+  },
+  "games": [
+   {
+    "date": "2026-12-15",
+    "result": "Australia won by 5 wickets"
+   }
+  ],
+  "top_bat": [
+   {
+    "player": "RMVD Gunaratne",
+    "team": "Sri Lanka",
+    "runs": 87,
+    "balls": 99
+   },
+   {
+    "player": "P Litchfield",
+    "team": "Australia",
+    "runs": 59,
+    "balls": 41
+   },
+   {
+    "player": "EMKNH Senavirathna",
+    "team": "Sri Lanka",
+    "runs": 50,
+    "balls": 72
+   }
+  ],
+  "top_bowl": [
+   {
+    "player": "TM McGrath",
+    "team": "Australia",
+    "wkts": 5,
+    "runs": 14
+   },
+   {
+    "player": "S Molineux",
+    "team": "Australia",
+    "wkts": 2,
+    "runs": 22
+   },
+   {
+    "player": "A Gardner",
+    "team": "Australia",
+    "wkts": 2,
+    "runs": 32
+   }
+  ]
  },
  "captains": [
   {
@@ -197,16 +248,16 @@
   "names": [
    "Rangiri Dambulla International Stadium"
   ],
-  "matches": 6,
+  "matches": 7,
   "first": "2013-02-22",
   "teams": {
    "Sri Lanka": {
-    "played": 6,
+    "played": 7,
     "won": 1
    },
    "Australia": {
-    "played": 1,
-    "won": 1
+    "played": 2,
+    "won": 2
    }
   },
   "highest": {
@@ -215,27 +266,27 @@
    "team": "Pakistan",
    "date": "2018-03-22"
   },
-  "avg_first_innings": 179.3,
-  "n_first_innings": 6,
+  "avg_first_innings": 181.1,
+  "n_first_innings": 7,
   "par_recent": {
-   "avg": 180.3,
-   "n": 3,
+   "avg": 192.0,
+   "n": 1,
    "years": 5
   },
   "results": {
    "bat_first_won": 3,
-   "chase_won": 3,
-   "n": 6
+   "chase_won": 4,
+   "n": 7
   },
   "toss": {
    "chose_bat": 5,
-   "chose_field": 1,
-   "toss_winner_won": 2,
-   "n": 6
+   "chose_field": 2,
+   "toss_winner_won": 3,
+   "n": 7
   },
   "highest_chase": {
-   "runs": 184,
-   "team": "Sri Lanka"
+   "runs": 195,
+   "team": "Australia"
   }
  },
  "phases": {
@@ -248,19 +299,19 @@
    "Sri Lanka": {
     "batting": {
      "death": {
-      "rr": 5.29,
-      "wkts": 21,
-      "balls": 363
+      "rr": 5.22,
+      "wkts": 25,
+      "balls": 386
      },
      "middle": {
-      "rr": 4.47,
-      "wkts": 27,
-      "balls": 1594
+      "rr": 4.46,
+      "wkts": 33,
+      "balls": 1774
      },
      "powerplay": {
-      "rr": 4.66,
+      "rr": 4.64,
       "wkts": 6,
-      "balls": 540
+      "balls": 600
      }
     },
     "bowling": {
@@ -270,14 +321,14 @@
       "balls": 366
      },
      "middle": {
-      "rr": 4.43,
-      "wkts": 32,
-      "balls": 1620
+      "rr": 4.5,
+      "wkts": 37,
+      "balls": 1743
      },
      "powerplay": {
-      "rr": 4.07,
+      "rr": 4.51,
       "wkts": 17,
-      "balls": 566
+      "balls": 600
      }
     },
     "matches": 10
@@ -285,35 +336,35 @@
    "Australia": {
     "batting": {
      "death": {
-      "rr": 9.53,
-      "wkts": 17,
-      "balls": 238
+      "rr": 9.82,
+      "wkts": 12,
+      "balls": 179
      },
      "middle": {
-      "rr": 6.38,
-      "wkts": 26,
-      "balls": 1384
+      "rr": 6.33,
+      "wkts": 27,
+      "balls": 1327
      },
      "powerplay": {
-      "rr": 6.78,
-      "wkts": 7,
+      "rr": 6.91,
+      "wkts": 6,
       "balls": 600
      }
     },
     "bowling": {
      "death": {
-      "rr": 5.72,
-      "wkts": 24,
-      "balls": 466
+      "rr": 5.15,
+      "wkts": 26,
+      "balls": 438
      },
      "middle": {
-      "rr": 4.25,
-      "wkts": 47,
+      "rr": 4.03,
+      "wkts": 52,
       "balls": 1774
      },
      "powerplay": {
-      "rr": 4.4,
-      "wkts": 17,
+      "rr": 4.25,
+      "wkts": 15,
       "balls": 600
      }
     },
@@ -325,49 +376,49 @@
   "Sri Lanka": {
    "matches": 10,
    "pace": {
-    "runs": 403,
-    "balls": 498,
-    "outs": 10,
-    "sr": 80.92,
-    "avg": 40.3
+    "runs": 438,
+    "balls": 557,
+    "outs": 15,
+    "sr": 78.64,
+    "avg": 29.2
    },
    "spin": {
-    "runs": 567,
-    "balls": 765,
-    "outs": 14,
-    "sr": 74.12,
-    "avg": 40.5
+    "runs": 644,
+    "balls": 891,
+    "outs": 19,
+    "sr": 72.28,
+    "avg": 33.89
    },
    "unknown": {
-    "runs": 864,
-    "balls": 1238,
+    "runs": 936,
+    "balls": 1316,
     "outs": 26,
-    "sr": 69.79,
-    "avg": 33.23
+    "sr": 71.12,
+    "avg": 36.0
    }
   },
   "Australia": {
    "matches": 10,
    "pace": {
-    "runs": 541,
-    "balls": 475,
-    "outs": 8,
-    "sr": 113.89,
-    "avg": 67.62
+    "runs": 489,
+    "balls": 439,
+    "outs": 7,
+    "sr": 111.39,
+    "avg": 69.86
    },
    "spin": {
-    "runs": 643,
-    "balls": 570,
-    "outs": 15,
-    "sr": 112.81,
-    "avg": 42.87
+    "runs": 523,
+    "balls": 451,
+    "outs": 11,
+    "sr": 115.96,
+    "avg": 47.55
    },
    "unknown": {
-    "runs": 1257,
-    "balls": 1180,
-    "outs": 23,
-    "sr": 106.53,
-    "avg": 54.65
+    "runs": 1290,
+    "balls": 1219,
+    "outs": 26,
+    "sr": 105.82,
+    "avg": 49.62
    }
   }
  },
@@ -376,10 +427,10 @@
    "batter": "AC Jayangani",
    "bowler": "ML Schutt",
    "team": "Sri Lanka",
-   "balls": 72,
-   "runs": 74,
+   "balls": 82,
+   "runs": 81,
    "outs": 0,
-   "sr": 102.78
+   "sr": 98.78
   },
   {
    "batter": "AC Jayangani",
@@ -394,10 +445,10 @@
    "batter": "AC Jayangani",
    "bowler": "A Gardner",
    "team": "Sri Lanka",
-   "balls": 43,
-   "runs": 45,
+   "balls": 54,
+   "runs": 46,
    "outs": 0,
-   "sr": 104.65
+   "sr": 85.19
   }
  ],
  "players": {
@@ -406,18 +457,18 @@
     "player": "AC Jayangani",
     "official": null,
     "data_since": "2013",
-    "matches": 90,
-    "runs": 3300,
-    "balls": 4148,
-    "outs": 85,
-    "sr": 79.56,
-    "wkts": 54,
-    "balls_bowled": 2252,
-    "econ": 5.28,
+    "matches": 91,
+    "runs": 3318,
+    "balls": 4182,
+    "outs": 86,
+    "sr": 79.34,
+    "wkts": 56,
+    "balls_bowled": 2288,
+    "econ": 5.3,
     "last10": {
      "inns": 10,
-     "runs": 265,
-     "balls": 313
+     "runs": 272,
+     "balls": 322
     }
    },
    {
@@ -442,36 +493,36 @@
     "player": "WK Dilhari",
     "official": null,
     "data_since": "2018",
-    "matches": 45,
-    "runs": 886,
-    "balls": 1107,
-    "outs": 32,
-    "sr": 80.04,
-    "wkts": 43,
-    "balls_bowled": 1741,
-    "econ": 4.94,
+    "matches": 46,
+    "runs": 897,
+    "balls": 1120,
+    "outs": 33,
+    "sr": 80.09,
+    "wkts": 44,
+    "balls_bowled": 1783,
+    "econ": 4.98,
     "last10": {
      "inns": 10,
-     "runs": 202,
-     "balls": 234
+     "runs": 209,
+     "balls": 243
     }
    },
    {
     "player": "H Madavi",
     "official": null,
     "data_since": "2017",
-    "matches": 52,
-    "runs": 1610,
-    "balls": 2287,
-    "outs": 44,
-    "sr": 70.4,
+    "matches": 53,
+    "runs": 1611,
+    "balls": 2293,
+    "outs": 45,
+    "sr": 70.26,
     "wkts": 0,
     "balls_bowled": 24,
     "econ": 8.25,
     "last10": {
      "inns": 10,
-     "runs": 444,
-     "balls": 649
+     "runs": 441,
+     "balls": 644
     }
    },
    {
@@ -496,36 +547,54 @@
     "player": "NND de Silva",
     "official": null,
     "data_since": "2015",
-    "matches": 54,
-    "runs": 1207,
-    "balls": 1600,
-    "outs": 40,
-    "sr": 75.44,
+    "matches": 55,
+    "runs": 1209,
+    "balls": 1604,
+    "outs": 41,
+    "sr": 75.37,
     "wkts": 3,
     "balls_bowled": 330,
     "econ": 5.27,
     "last10": {
      "inns": 10,
-     "runs": 248,
-     "balls": 252
+     "runs": 227,
+     "balls": 218
+    }
+   },
+   {
+    "player": "BMSM Kumari",
+    "official": null,
+    "data_since": "2015",
+    "matches": 40,
+    "runs": 200,
+    "balls": 383,
+    "outs": 19,
+    "sr": 52.22,
+    "wkts": 33,
+    "balls_bowled": 1675,
+    "econ": 5.28,
+    "last10": {
+     "inns": 10,
+     "runs": 90,
+     "balls": 122
     }
    },
    {
     "player": "RMVD Gunaratne",
     "official": null,
     "data_since": "2022",
-    "matches": 36,
-    "runs": 927,
-    "balls": 1269,
-    "outs": 34,
-    "sr": 73.05,
+    "matches": 37,
+    "runs": 1014,
+    "balls": 1368,
+    "outs": 35,
+    "sr": 74.12,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 349,
-     "balls": 436
+     "runs": 426,
+     "balls": 526
     }
    },
    {
@@ -565,21 +634,93 @@
     }
    },
    {
+    "player": "NM Meepage",
+    "official": null,
+    "data_since": "2026",
+    "matches": 6,
+    "runs": 2,
+    "balls": 5,
+    "outs": 0,
+    "sr": 40.0,
+    "wkts": 8,
+    "balls_bowled": 297,
+    "econ": 3.98,
+    "last10": {
+     "inns": 3,
+     "runs": 2,
+     "balls": 5
+    }
+   },
+   {
+    "player": "I Dulani",
+    "official": null,
+    "data_since": "2023",
+    "matches": 7,
+    "runs": 142,
+    "balls": 256,
+    "outs": 7,
+    "sr": 55.47,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 7,
+     "runs": 142,
+     "balls": 256
+    }
+   },
+   {
     "player": "AGC Vimukthi",
     "official": null,
     "data_since": "2025",
-    "matches": 5,
+    "matches": 6,
     "runs": 9,
-    "balls": 33,
-    "outs": 2,
-    "sr": 27.27,
+    "balls": 35,
+    "outs": 3,
+    "sr": 25.71,
     "wkts": 4,
-    "balls_bowled": 180,
-    "econ": 5.7,
+    "balls_bowled": 198,
+    "econ": 5.97,
+    "last10": {
+     "inns": 4,
+     "runs": 9,
+     "balls": 35
+    }
+   },
+   {
+    "player": "EMKNH Senavirathna",
+    "official": null,
+    "data_since": "2026",
+    "matches": 5,
+    "runs": 79,
+    "balls": 120,
+    "outs": 5,
+    "sr": 65.83,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "econ": null,
+    "last10": {
+     "inns": 5,
+     "runs": 79,
+     "balls": 120
+    }
+   },
+   {
+    "player": "K Kavindi",
+    "official": null,
+    "data_since": "2023",
+    "matches": 5,
+    "runs": 23,
+    "balls": 49,
+    "outs": 3,
+    "sr": 46.94,
+    "wkts": 1,
+    "balls_bowled": 100,
+    "econ": 6.78,
     "last10": {
      "inns": 3,
-     "runs": 9,
-     "balls": 33
+     "runs": 23,
+     "balls": 49
     }
    },
    {
@@ -606,50 +747,50 @@
     "player": "EA Perry",
     "official": null,
     "data_since": "2009",
-    "matches": 110,
-    "runs": 3860,
-    "balls": 4801,
+    "matches": 111,
+    "runs": 3902,
+    "balls": 4849,
     "outs": 68,
-    "sr": 80.4,
+    "sr": 80.47,
     "wkts": 77,
     "balls_bowled": 3091,
     "econ": 4.51,
     "last10": {
      "inns": 10,
-     "runs": 324,
-     "balls": 383
+     "runs": 319,
+     "balls": 379
     }
    },
    {
     "player": "A Gardner",
     "official": null,
     "data_since": "2017",
-    "matches": 90,
-    "runs": 1604,
-    "balls": 1484,
-    "outs": 51,
-    "sr": 108.09,
-    "wkts": 122,
-    "balls_bowled": 3882,
-    "econ": 4.31,
+    "matches": 91,
+    "runs": 1616,
+    "balls": 1493,
+    "outs": 52,
+    "sr": 108.24,
+    "wkts": 124,
+    "balls_bowled": 3936,
+    "econ": 4.3,
     "last10": {
      "inns": 10,
-     "runs": 373,
-     "balls": 300
+     "runs": 270,
+     "balls": 226
     }
    },
    {
     "player": "ML Schutt",
     "official": null,
     "data_since": "2012",
-    "matches": 98,
+    "matches": 99,
     "runs": 84,
     "balls": 161,
     "outs": 15,
     "sr": 52.17,
     "wkts": 135,
-    "balls_bowled": 4435,
-    "econ": 4.22,
+    "balls_bowled": 4459,
+    "econ": 4.23,
     "last10": {
      "inns": 10,
      "runs": 14,
@@ -660,18 +801,18 @@
     "player": "BL Mooney",
     "official": null,
     "data_since": "2016",
-    "matches": 86,
-    "runs": 3189,
-    "balls": 3553,
-    "outs": 65,
-    "sr": 89.76,
+    "matches": 87,
+    "runs": 3199,
+    "balls": 3565,
+    "outs": 66,
+    "sr": 89.73,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 402,
-     "balls": 428
+     "runs": 408,
+     "balls": 432
     }
    },
    {
@@ -696,14 +837,14 @@
     "player": "A King",
     "official": null,
     "data_since": "2022",
-    "matches": 55,
+    "matches": 56,
     "runs": 295,
     "balls": 297,
     "outs": 16,
     "sr": 99.33,
-    "wkts": 86,
-    "balls_bowled": 2348,
-    "econ": 4.24,
+    "wkts": 87,
+    "balls_bowled": 2372,
+    "econ": 4.26,
     "last10": {
      "inns": 10,
      "runs": 133,
@@ -711,35 +852,53 @@
     }
    },
    {
+    "player": "TM McGrath",
+    "official": null,
+    "data_since": "2017",
+    "matches": 55,
+    "runs": 891,
+    "balls": 1018,
+    "outs": 34,
+    "sr": 87.52,
+    "wkts": 38,
+    "balls_bowled": 1195,
+    "econ": 5.1,
+    "last10": {
+     "inns": 10,
+     "runs": 141,
+     "balls": 184
+    }
+   },
+   {
     "player": "P Litchfield",
     "official": null,
     "data_since": "2023",
-    "matches": 43,
-    "runs": 1751,
-    "balls": 1853,
-    "outs": 38,
-    "sr": 94.5,
+    "matches": 44,
+    "runs": 1810,
+    "balls": 1894,
+    "outs": 39,
+    "sr": 95.56,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 588,
-     "balls": 502
+     "runs": 642,
+     "balls": 531
     }
    },
    {
     "player": "G Wareham",
     "official": null,
     "data_since": "2018",
-    "matches": 48,
+    "matches": 49,
     "runs": 342,
     "balls": 300,
     "outs": 13,
     "sr": 114.0,
     "wkts": 54,
-    "balls_bowled": 1961,
-    "econ": 4.38,
+    "balls_bowled": 2003,
+    "econ": 4.4,
     "last10": {
      "inns": 10,
      "runs": 159,
@@ -747,39 +906,39 @@
     }
    },
    {
-    "player": "TM McGrath",
-    "official": null,
-    "data_since": "2017",
-    "matches": 54,
-    "runs": 861,
-    "balls": 980,
-    "outs": 33,
-    "sr": 87.86,
-    "wkts": 33,
-    "balls_bowled": 1160,
-    "econ": 5.18,
-    "last10": {
-     "inns": 10,
-     "runs": 166,
-     "balls": 191
-    }
-   },
-   {
     "player": "KJ Garth",
     "official": null,
     "data_since": "2013",
-    "matches": 43,
+    "matches": 44,
     "runs": 254,
     "balls": 454,
     "outs": 15,
     "sr": 55.95,
     "wkts": 55,
-    "balls_bowled": 1893,
-    "econ": 4.18,
+    "balls_bowled": 1929,
+    "econ": 4.22,
     "last10": {
      "inns": 10,
      "runs": 112,
      "balls": 174
+    }
+   },
+   {
+    "player": "S Molineux",
+    "official": null,
+    "data_since": "2018",
+    "matches": 20,
+    "runs": 147,
+    "balls": 182,
+    "outs": 10,
+    "sr": 80.77,
+    "wkts": 34,
+    "balls_bowled": 890,
+    "econ": 3.82,
+    "last10": {
+     "inns": 10,
+     "runs": 102,
+     "balls": 136
     }
    },
    {
@@ -804,18 +963,18 @@
     "player": "G Voll",
     "official": null,
     "data_since": "2024",
-    "matches": 16,
-    "runs": 710,
-    "balls": 611,
-    "outs": 13,
-    "sr": 116.2,
+    "matches": 17,
+    "runs": 739,
+    "balls": 645,
+    "outs": 14,
+    "sr": 114.57,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 450,
-     "balls": 372
+     "runs": 441,
+     "balls": 368
     }
    }
   ]
@@ -828,37 +987,43 @@
    "RMVD Gunaratne",
    "AC Jayangani",
    "H Madavi",
-   "WK Dilhari",
    "GWHM Perera",
+   "WK Dilhari",
    "NND de Silva",
    "MAA Sanjeewani",
    "D Vihanga",
    "R Sewwandi",
    "AGC Vimukthi",
    "I Ranaweera",
+   "I Dulani",
+   "EMKNH Senavirathna",
+   "K Kavindi",
+   "BMSM Kumari",
+   "NM Meepage",
    "G Voll",
-   "P Litchfield",
-   "EA Perry",
    "BL Mooney",
+   "EA Perry",
    "A Sutherland",
    "A Gardner",
    "TM McGrath",
    "G Wareham",
+   "NJ Carey",
    "KJ Garth",
    "A King",
    "ML Schutt",
-   "NJ Carey"
+   "P Litchfield",
+   "S Molineux"
   ]
  },
  "milestonesDropped": [],
  "facts": {
   "top": [
    {
-    "id": "daf98a678d10",
+    "id": "e95188bb740b",
     "kind": "chasing streak",
-    "text": "Australia have won their last 10 completed chases in ODIs (data since 2007).",
-    "sample": "66 chases",
-    "score": 3.01,
+    "text": "Australia have won their last 11 completed chases in ODIs (data since 2007).",
+    "sample": "67 chases",
+    "score": 3.31,
     "scope": "in Cricsheet data",
     "to_verify": true,
     "coverage": "unchecked",
@@ -866,11 +1031,11 @@
     "period_from": "2025-10-12"
    },
    {
-    "id": "5f3b5767cf88",
+    "id": "f7c7558bf0b0",
     "kind": "team streak",
-    "text": "Australia have won their last 9 matches in ODIs (data since 2007).",
-    "sample": "128 matches",
-    "score": 2.71,
+    "text": "Australia have won their last 10 matches in ODIs (data since 2007).",
+    "sample": "129 matches",
+    "score": 3.01,
     "scope": "in Cricsheet data",
     "to_verify": true,
     "coverage": "unchecked",
@@ -878,23 +1043,11 @@
     "period_from": "2026-02-24"
    },
    {
-    "id": "a0713c6595f0",
-    "kind": "type drought",
-    "text": "H Madavi has faced 185 balls of spin in a row without being out to it, scoring 151 in ODIs (data since 2007).",
-    "sample": "517 balls v spin (known types only)",
-    "score": 2.19,
-    "scope": "in Cricsheet data",
-    "to_verify": true,
-    "coverage": "unchecked",
-    "coverage_note": "coverage not audited for this competition",
-    "period_from": "2026-04-25"
-   },
-   {
-    "id": "ba5333459ca5",
+    "id": "d3cabb54c412",
     "kind": "head to head",
-    "text": "Sri Lanka have not beaten Australia in ODIs (data since 2007) in any of their meetings: 7 matches without a win.",
-    "sample": "7 meetings",
-    "score": 2.11,
+    "text": "Sri Lanka have not beaten Australia in ODIs (data since 2007) in any of their meetings: 8 matches without a win.",
+    "sample": "8 meetings",
+    "score": 2.41,
     "scope": "in Cricsheet data",
     "to_verify": true,
     "coverage": "unchecked",
@@ -906,7 +1059,7 @@
     "kind": "six drought",
     "text": "A Sutherland has bowled 700 balls in a row without conceding a six in ODIs (data since 2007).",
     "sample": "1920 balls bowled",
-    "score": 1.58,
+    "score": 1.59,
     "scope": "in Cricsheet data",
     "to_verify": true,
     "coverage": "unchecked",
@@ -914,10 +1067,22 @@
     "period_from": "2025-09-14"
    },
    {
+    "id": "eb2010d4df8a",
+    "kind": "type drought",
+    "text": "RMVD Gunaratne has faced 131 balls of spin in a row without being out to it, scoring 117 in ODIs (data since 2007).",
+    "sample": "288 balls v spin (known types only)",
+    "score": 1.56,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-07-25"
+   },
+   {
     "id": "1e605fa5ab9f",
     "kind": "fixture record",
     "text": "The highest total in Sri Lanka v Australia matches in ODIs (data since 2007) is 282/8 by Australia (2019).",
-    "sample": "7 meetings",
+    "sample": "8 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
     "to_verify": true,
@@ -929,7 +1094,7 @@
     "id": "cae1b33e59b7",
     "kind": "fixture record",
     "text": "The highest individual score in Sri Lanka v Australia matches in ODIs (data since 2007) is 178 off 143 by AC Jayangani (2017).",
-    "sample": "7 meetings",
+    "sample": "8 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
     "to_verify": true,

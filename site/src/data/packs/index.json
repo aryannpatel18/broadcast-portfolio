@@ -2167,8 +2167,8 @@
   "venue": "Manuka Oval, Canberra",
   "venueFull": "Manuka Oval",
   "city": "Canberra",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1545500
  },
  {
   "slug": "2026-12-16-india-v-sri-lanka-2nd-odi",
@@ -2184,8 +2184,8 @@
   "venue": "Chinnaswamy Stadium, Bengaluru",
   "venueFull": "M Chinnaswamy Stadium",
   "city": "Bengaluru",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1529236
  },
  {
   "slug": "2026-12-16-south-africa-v-india-1st-odi",
@@ -2203,8 +2203,8 @@
   "venue": "Boland Park, Paarl",
   "venueFull": "Boland Park",
   "city": "Paarl",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1543893
  },
  {
   "slug": "2026-12-15-brisbane-heat-v-sydney-sixers-match-2",
@@ -2220,8 +2220,8 @@
   "venue": "The Gabba, Brisbane",
   "venueFull": "Brisbane Cricket Ground",
   "city": "Brisbane",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1545499
  },
  {
   "slug": "2026-12-15-sri-lanka-v-australia-1st-odi",
@@ -2239,8 +2239,8 @@
   "venue": "Rangiri Stadium, Dambulla",
   "venueFull": "Rangiri Dambulla International Stadium",
   "city": "Dambulla",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1563431
  },
  {
   "slug": "2026-12-15-new-zealand-v-bangladesh-3rd-t20i",
@@ -2258,8 +2258,8 @@
   "venue": "Basin Reserve, Wellington",
   "venueFull": "Basin Reserve",
   "city": "Wellington",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1539523
  },
  {
   "slug": "2026-12-14-abu-dhabi-knight-riders-v-dubai-capitals-match-30",
@@ -2275,8 +2275,8 @@
   "venue": "Zayed Stadium, Abu Dhabi",
   "venueFull": "Sheikh Zayed Stadium",
   "city": "Abu Dhabi",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557472
  },
  {
   "slug": "2026-12-13-india-v-sri-lanka-1st-odi",
@@ -2292,8 +2292,8 @@
   "venue": "ACA-VDCA Stadium, Visakhapatnam",
   "venueFull": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium",
   "city": "Visakhapatnam",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1529235
  },
  {
   "slug": "2026-12-13-mi-emirates-v-dubai-capitals-match-28",
@@ -2309,8 +2309,8 @@
   "venue": "Zayed Stadium, Abu Dhabi",
   "venueFull": "Sheikh Zayed Stadium",
   "city": "Abu Dhabi",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557470
  },
  {
   "slug": "2026-12-13-gulf-giants-v-desert-vipers-match-29",
@@ -2326,8 +2326,8 @@
   "venue": "Dubai International Stadium",
   "venueFull": "Dubai International Cricket Stadium",
   "city": "Dubai",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557471
  },
  {
   "slug": "2026-12-13-south-africa-v-bangladesh-3rd-t20i",
@@ -2345,8 +2345,8 @@
   "venue": "SuperSport Park, Centurion",
   "venueFull": "SuperSport Park",
   "city": "Centurion",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1525669
  },
  {
   "slug": "2026-12-12-melbourne-renegades-v-perth-scorchers-match-1",
@@ -2362,8 +2362,8 @@
   "venue": "Chepauk, Chennai",
   "venueFull": "MA Chidambaram Stadium",
   "city": "Chennai",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1545498
  },
  {
   "slug": "2026-12-12-desert-vipers-v-abu-dhabi-knight-riders-match-27",
@@ -2379,8 +2379,8 @@
   "venue": "Dubai International Stadium",
   "venueFull": "Dubai International Cricket Stadium",
   "city": "Dubai",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557469
  },
  {
   "slug": "2026-12-12-south-africa-v-bangladesh-2nd-t20i",
@@ -2398,8 +2398,8 @@
   "venue": "Willowmoore Park, Benoni",
   "venueFull": "Willowmoore Park",
   "city": "Benoni",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1525668
  },
  {
   "slug": "2026-12-12-new-zealand-v-bangladesh-2nd-t20i",
@@ -2417,8 +2417,8 @@
   "venue": "Saxton Oval, Nelson",
   "venueFull": "Saxton Oval",
   "city": "Nelson",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1539522
  },
  {
   "slug": "2026-12-11-sharjah-warriorz-v-mi-emirates-match-26",
@@ -2434,8 +2434,8 @@
   "venue": "Sharjah Stadium",
   "venueFull": "Sharjah Cricket Stadium",
   "city": "Sharjah",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557468
  },
  {
   "slug": "2026-12-10-dubai-capitals-v-gulf-giants-match-25",
@@ -2451,8 +2451,8 @@
   "venue": "Dubai International Stadium",
   "venueFull": "Dubai International Cricket Stadium",
   "city": "Dubai",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557467
  },
  {
   "slug": "2026-12-10-south-africa-v-bangladesh-1st-t20i",
@@ -2470,8 +2470,8 @@
   "venue": "Diamond Oval, Kimberley",
   "venueFull": "De Beers Diamond Oval",
   "city": "Kimberley",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1525667
  },
  {
   "slug": "2026-12-10-new-zealand-v-bangladesh-1st-t20i",
@@ -2489,8 +2489,8 @@
   "venue": "Saxton Oval, Nelson",
   "venueFull": "Saxton Oval",
   "city": "Nelson",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1539521
  },
  {
   "slug": "2026-12-09-sharjah-warriorz-v-abu-dhabi-knight-riders-match-24",
@@ -2506,8 +2506,8 @@
   "venue": "Sharjah Stadium",
   "venueFull": "Sharjah Cricket Stadium",
   "city": "Sharjah",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557466
  },
  {
   "slug": "2026-12-09-australia-v-new-zealand-1st-test",
@@ -2523,8 +2523,8 @@
   "venue": "Perth Stadium",
   "venueFull": "Perth Stadium",
   "city": "Perth",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1528711
  },
  {
   "slug": "2026-12-09-south-africa-v-india-only-test",
@@ -2542,8 +2542,8 @@
   "venue": "St George's Park, Gqeberha",
   "venueFull": "St George's Park",
   "city": "Gqeberha",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1543896
  },
  {
   "slug": "2026-12-08-dubai-capitals-v-sharjah-warriorz-match-23",
@@ -2559,8 +2559,8 @@
   "venue": "Dubai International Stadium",
   "venueFull": "Dubai International Cricket Stadium",
   "city": "Dubai",
-  "state": "upcoming",
-  "resultId": null
+  "state": "result",
+  "resultId": 1557465
  },
  {
   "slug": "2026-12-07-mi-emirates-v-gulf-giants-match-22",

@@ -1,6 +1,6 @@
 # BBL|16 (2026-27) season preview: findings (for Aryan's review)
 
-Analysis only: no page yet. Data through 2026-11-02; last BBL season in the data: 2025/26. Code: `analysis.py`,
+Analysis only: no page yet. Data through 2026-12-16; last BBL season in the data: 2025/26. Code: `analysis.py`,
 `swingers.py`, `write_findings.py`; shared BBL phases in `packs/bbl.py`. Outputs in `outputs/`.
 
 ## 1. Rules check
@@ -16,7 +16,7 @@ Analysis only: no page yet. Data through 2026-11-02; last BBL season in the data
 
 **What the data shows** (Cricsheet's JSON files record each innings' powerplays; the csv2 files we use don't):
 - "mandatory" powerplay = overs 1-6 up to 2019/20, overs 1-4 from 2020/21; "batting" powerplay = the Power Surge, from 2020/21.
-- A surge is recorded in 95.6% of innings since 2020/21 (the rest ended early or weren't recorded).
+- A surge is recorded in 95.5% of innings since 2020/21 (the rest ended early or weren't recorded).
 - Surge start overs (541 complete two-over surges): over 11: 78, over 12: 36, over 13: 65, over 14: 68, over 15: 96, over 16: 90, over 17: 77, over 18: 23, over 19: 8. None started in the 20th over and a handful before the
   11th (likely reduced-overs matches); this fits "from the 11th over", and suggests it can't start in the last over (to confirm).
 
@@ -34,6 +34,7 @@ phases for BBL fixtures too.
 | 2023/24 | 41 | 4 | 2 |
 | 2024/25 | 42 | 4 | 1 |
 | 2025/26 | 44 | 4 | 1 |
+| 2026/27 | 3 | 0 | 0 |
 
 ## 2. Team by team (2025/26)
 
@@ -144,63 +145,62 @@ any list (e.g. retired, unsigned). Tom Rogers is listed by both Melbourne clubs 
 tables below show only players in a current squad where marked "squad players".
 
 **Match Swingers on the BBL** (same method as /swingers: a BBL-only look-up of past results, role-adjusted with BBL phases).
-Scored 149 of 149 matches since Jan 2023; accuracy 0.1897 (coin flip 0.25).
+Scored 152 of 152 matches since Jan 2023; accuracy 0.1863 (coin flip 0.25).
 History window: I tested 3, 5 and 8 seasons; 8 scored best and was best calibrated at the extremes, so the 2020 format change
 matters less than having more history.
 
 | Look-up said | Sides won | Matches |
 |---|---|---|
-| 4% | 8% | 79 |
-| 15% | 19% | 106 |
-| 25% | 23% | 113 |
-| 35% | 33% | 129 |
-| 46% | 40% | 149 |
-| 55% | 49% | 136 |
-| 65% | 60% | 129 |
-| 75% | 71% | 125 |
-| 85% | 84% | 111 |
-| 97% | 92% | 107 |
+| 5% | 4% | 68 |
+| 15% | 17% | 103 |
+| 25% | 22% | 115 |
+| 35% | 33% | 132 |
+| 46% | 40% | 152 |
+| 55% | 49% | 139 |
+| 65% | 62% | 131 |
+| 75% | 72% | 129 |
+| 85% | 87% | 114 |
+| 95% | 96% | 86 |
 
-Calibration is a little over-confident at the extremes (when it says 97%, sides won 92%), close in the middle.
+Calibration is a little over-confident at the extremes (when it says 97%, sides won 96%), close in the middle.
 
 Batters, 2023/24-2025/26 (15+ matches), best role-adjusted, squad players:
 
 | Player | Team then | BBL|16 | Role | M | Role-adjusted (wins) | Verdict |
 |---|---|---|---|---|---|---|
-| Mitchell Owen | Hobart Hurricanes | Hobart Hurricanes | opener | 23 | +1.51 ± 1.30 | clearly positive |
-| Max Bryant | Brisbane Heat | Brisbane Heat | middle order | 23 | +1.11 ± 1.83 | within margin |
-| Tim David | Hobart Hurricanes | Hobart Hurricanes | middle order | 20 | +1.11 ± 1.63 | within margin |
-| Finn Allen | Perth Scorchers | Melbourne Stars | opener | 20 | +1.07 ± 0.82 | clearly positive |
-| Matt Renshaw | Brisbane Heat | Brisbane Heat | middle order | 26 | +0.98 ± 1.08 | within margin |
-| Ben McDermott | Hobart Hurricanes | Hobart Hurricanes | middle order | 25 | +0.89 ± 1.34 | within margin |
+| Mitch Owen | Hobart Hurricanes | Hobart Hurricanes | opener | 23 | +1.56 ± 1.34 | clearly positive |
+| Matt Renshaw | Brisbane Heat | Brisbane Heat | middle order | 26 | +1.06 ± 1.00 | clearly positive |
+| Tim David | Hobart Hurricanes | Hobart Hurricanes | middle order | 20 | +1.04 ± 1.61 | within margin |
+| Max Bryant | Brisbane Heat | Brisbane Heat | middle order | 23 | +0.89 ± 1.82 | within margin |
+| Ben McDermott | Hobart Hurricanes | Hobart Hurricanes | middle order | 25 | +0.80 ± 1.33 | within margin |
 
 Bowlers, 2023/24-2025/26, squad players:
 
 | Player | Team then | BBL|16 | Role | M | Role-adjusted (wins) | Verdict |
 |---|---|---|---|---|---|---|
-| Peter Siddle | Melbourne Stars | Melbourne Stars | mostly middle | 21 | +1.57 ± 0.84 | clearly positive |
-| Spencer Johnson | Brisbane Heat | Brisbane Heat | mostly middle | 15 | +1.48 ± 1.21 | clearly positive |
-| Cooper Connolly | Perth Scorchers | Perth Scorchers | mostly middle | 26 | +1.01 ± 0.96 | clearly positive |
-| Jason Behrendorff | Perth Scorchers | Melbourne Renegades | mostly powerplay | 25 | +0.90 ± 1.55 | within margin |
-| Todd Murphy | Sydney Sixers | Melbourne Stars | mostly middle | 16 | +0.88 ± 0.85 | clearly positive |
+| Peter Siddle | Melbourne Stars | Melbourne Stars | mostly middle | 21 | +1.50 ± 0.82 | clearly positive |
+| Spencer Johnson | Brisbane Heat | Brisbane Heat | mostly middle | 15 | +1.32 ± 1.20 | clearly positive |
+| Cooper Connolly | Perth Scorchers | Perth Scorchers | mostly middle | 26 | +0.88 ± 0.90 | within margin |
+| Matthew Kuhnemann | Brisbane Heat | Brisbane Heat | mostly middle | 25 | +0.87 ± 1.35 | within margin |
+| Todd Murphy | Sydney Sixers | Melbourne Stars | mostly middle | 16 | +0.82 ± 0.83 | within margin |
 
 Last season (2025/26, 6+ matches), batters then bowlers, squad players:
 
 | Player | Team then | BBL|16 | Role | M | Role-adjusted (wins) | Verdict |
 |---|---|---|---|---|---|---|
-| Ollie Peake | Melbourne Renegades | Melbourne Renegades | middle order | 6 | +0.75 ± 1.54 | within margin |
-| Max Bryant | Brisbane Heat | Brisbane Heat | middle order | 10 | +0.57 ± 1.37 | within margin |
-| Joel Davies | Sydney Sixers | Sydney Sixers | finisher | 8 | +0.56 ± 0.56 | clearly positive |
-| Marcus Stoinis | Melbourne Stars | Melbourne Stars | middle order | 7 | +0.55 ± 0.48 | clearly positive |
-| Finn Allen | Perth Scorchers | Melbourne Stars | opener | 10 | +0.53 ± 0.55 | within margin |
+| Ollie Peake | Melbourne Renegades | Melbourne Renegades | middle order | 6 | +0.61 ± 1.31 | within margin |
+| Marcus Stoinis | Melbourne Stars | Melbourne Stars | middle order | 7 | +0.58 ± 0.46 | clearly positive |
+| Joel Davies | Sydney Sixers | Sydney Sixers | finisher | 8 | +0.53 ± 0.61 | within margin |
+| Aaron Hardie | Perth Scorchers | Perth Scorchers | middle order | 11 | +0.44 ± 0.80 | within margin |
+| Ashton Turner | Perth Scorchers | Perth Scorchers | middle order | 11 | +0.42 ± 0.96 | within margin |
 
 | Player | Team then | BBL|16 | Role | M | Role-adjusted (wins) | Verdict |
 |---|---|---|---|---|---|---|
-| Mahli Beardman | Perth Scorchers | Perth Scorchers | mostly middle | 10 | +0.79 ± 0.60 | clearly positive |
-| Jamie Overton | Adelaide Strikers | Melbourne Stars | mostly middle | 9 | +0.75 ± 1.16 | within margin |
-| Peter Siddle | Melbourne Stars | Melbourne Stars | mostly middle | 10 | +0.74 ± 0.49 | clearly positive |
-| Jack Edwards | Sydney Sixers | Sydney Sixers | mostly middle | 11 | +0.61 ± 0.75 | within margin |
-| Joel Davies | Sydney Sixers | Sydney Sixers | mostly middle | 11 | +0.47 ± 0.63 | within margin |
+| Mahli Beardman | Perth Scorchers | Perth Scorchers | mostly middle | 10 | +0.85 ± 0.55 | clearly positive |
+| Peter Siddle | Melbourne Stars | Melbourne Stars | mostly middle | 10 | +0.69 ± 0.49 | clearly positive |
+| Jamie Overton | Adelaide Strikers | Melbourne Stars | mostly middle | 9 | +0.65 ± 1.06 | within margin |
+| Jack Edwards | Sydney Sixers | Sydney Sixers | mostly middle | 11 | +0.59 ± 0.64 | within margin |
+| Joel Paris | Perth Scorchers | Perth Scorchers | mostly powerplay | 6 | +0.44 ± 0.86 | within margin |
 
 **Death bowlers** (overs 17-20 outside the surge, 2023/24-2025/26, 60+ death balls, best economy first; league death economy
 8.92; samples are small: 60 balls = 10 overs):
@@ -250,28 +250,28 @@ Last season (2025/26, 6+ matches), batters then bowlers, squad players:
 | Player | BBL team then | BBL|16 | Country (T20Is) | Other leagues and T20Is since Jan 2024 (30+ balls faced / 60+ bowled) |
 |---|---|---|---|---|
 | Harry Manenti | Adelaide Strikers | not in a current squad | Italy | T20Is: 316 runs (SR 111); 15 wkts (econ 6.6) |
-| Rehan Ahmed | Hobart Hurricanes | not in a current squad | England | ILT20: 50 runs (SR 135); T20Is: 6 wkts (econ 9.5) |
+| Rehan Ahmed | Hobart Hurricanes | not in a current squad | England | ILT20: 81 runs (SR 133); 2 wkts (econ 10.2); T20Is: 6 wkts (econ 9.5) |
 | Haris Rauf | Melbourne Stars | Adelaide Strikers | Pakistan | MLC: 86 runs (SR 88); 31 wkts (econ 8.9); T20Is: 42 runs (SR 74); 46 wkts (econ 9.0) |
 | Zaman Khan | Brisbane Heat | not in a current squad | Pakistan | MLC: 4 wkts (econ 7.2); T20Is: 3 wkts (econ 8.8) |
 | Hasan Ali | Adelaide Strikers | not in a current squad | Pakistan | T20Is: 12 wkts (econ 11.3) |
 | Mohammad Rizwan | Melbourne Renegades | not in a current squad | Pakistan | CPL: 227 runs (SR 128); T20Is: 617 runs (SR 117) |
 | Shaheen Shah Afridi | Brisbane Heat | not in a current squad | Pakistan | ILT20: 46 runs (SR 153); 6 wkts (econ 8.7); T20Is: 295 runs (SR 129); 69 wkts (econ 8.2) |
-| Tim Seifert | Melbourne Renegades | Sydney Sixers | New Zealand | ILT20: 101 runs (SR 110); CPL: 831 runs (SR 160); MLC: 493 runs (SR 142); T20Is: 1189 runs (SR 157) |
-| Rishad Hossain | Hobart Hurricanes | not in a current squad | Bangladesh | T20Is: 215 runs (SR 126); 69 wkts (econ 8.3) |
-| Jamie Overton | Adelaide Strikers | Melbourne Stars | England | IPL: 151 runs (SR 162); 14 wkts (econ 9.8); ILT20: 108 runs (SR 137); 10 wkts (econ 8.4); T20Is: 88 runs (SR 105); 31 wkts (econ 7.8) |
-| Luke Wood | Adelaide Strikers | not in a current squad | England | ILT20: 6 wkts (econ 8.9); T20Is: 11 wkts (econ 8.7) |
+| Tim Seifert | Melbourne Renegades | Sydney Sixers | New Zealand | ILT20: 407 runs (SR 139); CPL: 831 runs (SR 160); MLC: 493 runs (SR 142); T20Is: 1189 runs (SR 157) |
+| Rishad Hossain | Hobart Hurricanes | not in a current squad | Bangladesh | T20Is: 215 runs (SR 126); 69 wkts (econ 8.4) |
+| Jamie Overton | Adelaide Strikers | Melbourne Stars | England | IPL: 151 runs (SR 162); 14 wkts (econ 9.8); ILT20: 108 runs (SR 137); 10 wkts (econ 8.4); T20Is: 113 runs (SR 112); 41 wkts (econ 8.3) |
+| Luke Wood | Adelaide Strikers | not in a current squad | England | ILT20: 8 wkts (econ 8.8); T20Is: 11 wkts (econ 8.7) |
 | David Willey | Sydney Thunder | not in a current squad | England | ILT20: 192 runs (SR 103); 24 wkts (econ 7.6) |
-| Babar Azam | Sydney Sixers | not in a current squad | Pakistan | T20Is: 1111 runs (SR 127) |
+| Babar Azam | Sydney Sixers | not in a current squad | Pakistan | ILT20: 225 runs (SR 124); T20Is: 1111 runs (SR 127) |
 | Reece Topley | Sydney Thunder | not in a current squad | England | IPL: 4 wkts (econ 11.6); SA20: 13 wkts (econ 8.4); T20Is: 5 wkts (econ 8.7) |
-| Shadab Khan | Sydney Thunder | not in a current squad | Pakistan | CPL: 132 runs (SR 228); 11 wkts (econ 4.9); T20Is: 440 runs (SR 152); 21 wkts (econ 8.7) |
-| Tabraiz Shamsi | Adelaide Strikers | not in a current squad | South Africa | SA20: 13 wkts (econ 8.2); ILT20: 4 wkts (econ 8.1); CPL: 22 wkts (econ 7.8); T20Is: 8 wkts (econ 8.1) |
+| Shadab Khan | Sydney Thunder | not in a current squad | Pakistan | ILT20: 166 runs (SR 126); 14 wkts (econ 7.8); CPL: 132 runs (SR 228); 11 wkts (econ 4.9); T20Is: 440 runs (SR 152); 21 wkts (econ 8.7) |
+| Tabraiz Shamsi | Adelaide Strikers | not in a current squad | South Africa | SA20: 13 wkts (econ 8.2); ILT20: 14 wkts (econ 7.3); CPL: 22 wkts (econ 7.8); T20Is: 8 wkts (econ 8.1) |
 | Ben Manenti | Sydney Sixers | Melbourne Renegades | Italy | T20Is: 179 runs (SR 153); 7 wkts (econ 6.9) |
-| Colin Munro | Brisbane Heat | not in a current squad | New Zealand | ILT20: 189 runs (SR 114); CPL: 736 runs (SR 144); MLC: 438 runs (SR 127) |
-| Finn Allen | Perth Scorchers | Melbourne Stars | New Zealand | IPL: 349 runs (SR 214); MLC: 829 runs (SR 193); T20Is: 1016 runs (SR 184) |
-| Sam Billings | Sydney Thunder | Sydney Thunder | England | ILT20: 364 runs (SR 143); CPL: 129 runs (SR 113) |
-| Tom Curran | Melbourne Stars | Brisbane Heat | England | ILT20: 157 runs (SR 141); 2 wkts (econ 9.4) |
-| Sam Curran | Sydney Sixers | not in a current squad | England | IPL: 384 runs (SR 127); 17 wkts (econ 10.4); SA20: 157 runs (SR 129); 6 wkts (econ 10.0); ILT20: 808 runs (SR 134); 18 wkts (econ 8.5); T20Is: 484 runs (SR 137); 24 wkts (econ 9.9) |
-| Chris Jordan | Hobart Hurricanes | Sydney Sixers | England | ILT20: 120 runs (SR 146); 15 wkts (econ 8.4); CPL: 43 runs (SR 116); 6 wkts (econ 9.0); T20Is: 12 wkts (econ 9.1) |
+| Colin Munro | Brisbane Heat | not in a current squad | New Zealand | ILT20: 304 runs (SR 115); CPL: 736 runs (SR 144); MLC: 438 runs (SR 127) |
+| Finn Allen | Perth Scorchers | Melbourne Stars | New Zealand | IPL: 349 runs (SR 214); ILT20: 512 runs (SR 163); MLC: 829 runs (SR 193); T20Is: 1016 runs (SR 184) |
+| Sam Billings | Sydney Thunder | Sydney Thunder | England | ILT20: 532 runs (SR 134); CPL: 129 runs (SR 113) |
+| Tom Curran | Melbourne Stars | Brisbane Heat | England | ILT20: 227 runs (SR 138); 14 wkts (econ 8.2) |
+| Sam Curran | Sydney Sixers | not in a current squad | England | IPL: 384 runs (SR 127); 17 wkts (econ 10.4); SA20: 157 runs (SR 129); 6 wkts (econ 10.0); ILT20: 808 runs (SR 134); 18 wkts (econ 8.5); T20Is: 599 runs (SR 139); 31 wkts (econ 9.4) |
+| Chris Jordan | Hobart Hurricanes | Sydney Sixers | England | ILT20: 127 runs (SR 126); 28 wkts (econ 8.6); CPL: 43 runs (SR 116); 6 wkts (econ 9.0); T20Is: 12 wkts (econ 9.1) |
 
 ## 5. Unique stats (BBL)
 
@@ -282,14 +282,14 @@ Last season (2025/26, 6+ matches), batters then bowlers, squad players:
 
 **Current runs** (results at the end of 2025/26, all matches incl. finals; no-results skipped):
 
-- Adelaide Strikers: 1 win
-- Brisbane Heat: 1 defeat
+- Adelaide Strikers: 2 wins
+- Brisbane Heat: 2 defeats
 - Hobart Hurricanes: 1 defeat
-- Melbourne Renegades: 4 defeats
+- Melbourne Renegades: 5 defeats
 - Melbourne Stars: 2 defeats
-- Perth Scorchers: 5 wins
-- Sydney Sixers: 1 defeat
-- Sydney Thunder: 1 defeat
+- Perth Scorchers: 6 wins
+- Sydney Sixers: 1 win
+- Sydney Thunder: 2 defeats
 
 **Titles in the data** (winner of each season's last match; data since 2011/12; coverage not checked):
 
@@ -311,16 +311,16 @@ Last season (2025/26, 6+ matches), batters then bowlers, squad players:
 | Melbourne Cricket Ground | 34 | 159.0 | 14/34 | 273/2 Melbourne Stars | 182 Sydney Sixers | 141 Melbourne Renegades |
 | Marvel Stadium, Melbourne | 32 | 168.1 | 14/32 | 219/7 Perth Scorchers | 199 Melbourne Renegades | 153 Melbourne Renegades |
 | Perth Stadium | 32 | 158.8 | 13/32 | 212/5 Perth Scorchers | 201 Sydney Sixers | 147 Perth Scorchers |
-| Brisbane Cricket Ground | 30 | 174.1 | 15/30 | 258/2 Brisbane Heat | 258 Brisbane Heat | 132 Brisbane Heat |
+| Brisbane Cricket Ground | 31 | 175.8 | 16/31 | 258/2 Brisbane Heat | 258 Brisbane Heat | 132 Brisbane Heat |
 | Sydney Cricket Ground | 28 | 157.6 | 14/26 | 220/3 Sydney Sixers | 198 Sydney Sixers | 137 Sydney Sixers |
-| Manuka Oval, Canberra | 23 | 165.3 | 8/23 | 219/7 Sydney Thunder | 183 Sydney Thunder | 151 Brisbane Heat |
+| Manuka Oval, Canberra | 24 | 167.7 | 9/24 | 223/3 Adelaide Strikers | 183 Sydney Thunder | 151 Brisbane Heat |
 | Sydney Showground Stadium | 11 | 152.8 | 5/10 | 203/5 Brisbane Heat | 155 Melbourne Stars | 139 Adelaide Strikers |
 | Metricon Stadium, Carrara | 10 | 153.8 | 3/10 | 194/9 Sydney Sixers | 194 Sydney Sixers | 115 Brisbane Heat |
 
 ## 6. Opening fixture pack: Melbourne Renegades v Perth Scorchers, Match 1, 2026-12-12
 
-- Venue: MA Chidambaram Stadium, Chennai (official fixture; Aryan confirmed Chennai). **No BBL match in the data has been played
-  there**: all 662 BBL matches since 2011/12 were in 16 cities (, Adelaide, Albury, Alice Springs, Brisbane, Cairns, Canberra, Carrara, Coffs Harbour, Geelong, Hobart, Launceston, Melbourne, Moe, Perth, Sydney).
+- Venue: Chepauk, Chennai, Chennai (official fixture; Aryan confirmed Chennai). **No BBL match in the data has been played
+  there**: all 665 BBL matches since 2011/12 were in 17 cities (, Adelaide, Albury, Alice Springs, Brisbane, Cairns, Canberra, Carrara, Chennai, Coffs Harbour, Geelong, Hobart, Launceston, Melbourne, Moe, Perth, Sydney).
 - Head to head: 6-17 (Perth Scorchers lead) in 24 matches since 2011;
   last meeting 2026-01-15: Perth Scorchers won by 50 runs.
 - Phases, each team's last 10 matches (run rate, wickets), BBL phases:
@@ -353,16 +353,16 @@ Renegades and Scorchers squad players at Chepauk (any T20 in the data):
 |---|---|---|---|---|
 | Jonny Bairstow | Melbourne Renegades | 7 | 257 off 181, out 6 | – |
 | Mustafizur Rahman | Melbourne Renegades | 6 | – | 11 for 173 in 22.2 overs |
-| Jake Fraser-McGurk | Melbourne Renegades | 1 | 0 off 5, out 1 | – |
 | Jason Behrendorff | Melbourne Renegades | 1 | – | 0 for 21 in 3.0 overs |
+| Jake Fraser-McGurk | Melbourne Renegades | 1 | 0 off 5, out 1 | – |
 | Mitchell Marsh | Perth Scorchers | 3 | 17 off 18, out 3 | 5 for 53 in 7.0 overs |
 | Cooper Connolly | Perth Scorchers | 1 | 36 off 22, out 1 | – |
 
 - Did you know (unique-stats engine):
 - Perth Scorchers have won their last 5 matches in the BBL (data since 2011). (175 matches; coverage: unchecked)
-- J Brown has faced 55 balls of pace in a row without being out to it, scoring 101 in the BBL (data since 2011). (229 balls v pace (known types only); coverage: unchecked)
+- Josh Brown has faced 55 balls of pace in a row without being out to it, scoring 101 in the BBL (data since 2011). (229 balls v pace (known types only); coverage: unchecked)
 - The highest total in Melbourne Renegades v Perth Scorchers matches in the BBL (data since 2011) is 219/7 by Perth Scorchers (2026). (24 meetings; coverage: unchecked)
-- The highest individual score in Melbourne Renegades v Perth Scorchers matches in the BBL (data since 2011) is 105 off 60 by M Klinger (2014). (24 meetings; coverage: unchecked)
+- The highest individual score in Melbourne Renegades v Perth Scorchers matches in the BBL (data since 2011) is 105 off 60 by Michael Klinger (2014). (24 meetings; coverage: unchecked)
 
 The full pack is built (`data/packs_draft/2026-12-12-melbourne-renegades-v-perth-scorchers-match-1.json`); it goes on the site once you add it to published_packs.csv.
 

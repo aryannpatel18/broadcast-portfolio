@@ -1,6 +1,6 @@
 # Verify: Stat Storylines
 
-Data through 2026-12-07. Rewritten on every refresh; ticks are kept. Tick a line (`[x]`) once the dismissal is on the
+Data through 2026-12-16. Rewritten on every refresh; ticks are kept. Tick a line (`[x]`) once the dismissal is on the
 ESPNcricinfo scorecard (bowler, batter, how out). A story loses its "to verify" tag only when ALL its lines are ticked.
 
 ## 6. Siraj v Kusal Mendis: 4 dismissals, 23 runs

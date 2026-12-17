@@ -1,7 +1,7 @@
 {
  "rivalry": "Mumbai Indians lead Gujarat Giants 8-1 in 9 matches",
  "bestBowling": "Ellyse Perry 6/15, Royal Challengers Bengaluru, 12 Mar 2024",
- "dataThrough": "2026-12-07",
+ "dataThrough": "2026-12-16",
  "lastSeason": "2026",
  "seasons": [
   "2023",
@@ -1573,13 +1573,13 @@
     },
     {
      "comp": "Women's T20Is",
-     "runs": 335,
-     "bf": 264,
-     "outs": 12,
-     "sr": 126.9,
-     "wkts": 17,
-     "bb": 396,
-     "econ": 6.55
+     "runs": 353,
+     "bf": 275,
+     "outs": 13,
+     "sr": 128.4,
+     "wkts": 21,
+     "bb": 450,
+     "econ": 6.37
     }
    ]
   },
@@ -1866,13 +1866,13 @@
     },
     {
      "comp": "Women's T20Is",
-     "runs": 1185,
-     "bf": 958,
-     "outs": 35,
-     "sr": 123.7,
-     "wkts": 49,
-     "bb": 853,
-     "econ": 6.98
+     "runs": 1273,
+     "bf": 1028,
+     "outs": 38,
+     "sr": 123.8,
+     "wkts": 53,
+     "bb": 925,
+     "econ": 6.86
     }
    ]
   },
@@ -1903,13 +1903,13 @@
     },
     {
      "comp": "Women's T20Is",
-     "runs": 1356,
-     "bf": 1111,
-     "outs": 33,
-     "sr": 122.1,
-     "wkts": 39,
-     "bb": 807,
-     "econ": 6.77
+     "runs": 1430,
+     "bf": 1165,
+     "outs": 35,
+     "sr": 122.7,
+     "wkts": 40,
+     "bb": 843,
+     "econ": 6.85
     }
    ]
   },
@@ -2444,20 +2444,6 @@
    "swingBowl": null
   },
   {
-   "name": "Sanskriti Gupta",
-   "squad": "Mumbai Indians",
-   "matches": 14,
-   "runs": 33,
-   "bf": 24,
-   "outs": 4,
-   "sr": 137.5,
-   "wkts": 5,
-   "bb": 99,
-   "econ": 7.33,
-   "swingBat": null,
-   "swingBowl": 0.21
-  },
-  {
    "name": "Simran Shaikh",
    "squad": "UP Warriorz",
    "matches": 14,
@@ -2470,6 +2456,20 @@
    "econ": null,
    "swingBat": -0.74,
    "swingBowl": null
+  },
+  {
+   "name": "Sanskriti Gupta",
+   "squad": "Mumbai Indians",
+   "matches": 14,
+   "runs": 33,
+   "bf": 24,
+   "outs": 4,
+   "sr": 137.5,
+   "wkts": 5,
+   "bb": 99,
+   "econ": 7.33,
+   "swingBat": null,
+   "swingBowl": 0.21
   },
   {
    "name": "Vrinda Dinesh",
@@ -2514,20 +2514,6 @@
    "swingBowl": null
   },
   {
-   "name": "Shipra Giri",
-   "squad": "UP Warriorz",
-   "matches": 1,
-   "runs": 9,
-   "bf": 8,
-   "outs": 1,
-   "sr": 112.5,
-   "wkts": null,
-   "bb": null,
-   "econ": null,
-   "swingBat": null,
-   "swingBowl": null
-  },
-  {
    "name": "Rahila Firdous",
    "squad": "Mumbai Indians",
    "matches": 1,
@@ -2552,6 +2538,20 @@
    "wkts": 0,
    "bb": 6,
    "econ": 10.0,
+   "swingBat": null,
+   "swingBowl": null
+  },
+  {
+   "name": "Shipra Giri",
+   "squad": "UP Warriorz",
+   "matches": 1,
+   "runs": 9,
+   "bf": 8,
+   "outs": 1,
+   "sr": 112.5,
+   "wkts": null,
+   "bb": null,
+   "econ": null,
    "swingBat": null,
    "swingBowl": null
   }
@@ -2580,28 +2580,6 @@
    }
   },
   {
-   "name": "Kashvee Gautam",
-   "squad": "Gujarat Giants",
-   "first": "2025-04-27",
-   "wplM": 18,
-   "wpl": {
-    "runs": 110,
-    "bf": 90,
-    "outs": 10,
-    "wkts": 19,
-    "bb": 360,
-    "rc": 477
-   },
-   "t20i": {
-    "runs": 10,
-    "bf": 8,
-    "outs": 1,
-    "wkts": 1,
-    "bb": 48,
-    "rc": 87
-   }
-  },
-  {
    "name": "N Sree Charani",
    "squad": "Delhi Capitals",
    "first": "2025-04-27",
@@ -2621,6 +2599,28 @@
     "wkts": 64,
     "bb": 787,
     "rc": 814
+   }
+  },
+  {
+   "name": "Kashvee Gautam",
+   "squad": "Gujarat Giants",
+   "first": "2025-04-27",
+   "wplM": 18,
+   "wpl": {
+    "runs": 110,
+    "bf": 90,
+    "outs": 10,
+    "wkts": 19,
+    "bb": 360,
+    "rc": 477
+   },
+   "t20i": {
+    "runs": 10,
+    "bf": 8,
+    "outs": 1,
+    "wkts": 1,
+    "bb": 48,
+    "rc": 87
    }
   },
   {

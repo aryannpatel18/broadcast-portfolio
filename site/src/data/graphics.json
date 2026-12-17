@@ -1,5 +1,5 @@
 {
- "dataThrough": "2026-12-07",
+ "dataThrough": "2026-12-16",
  "graphics": [
   {
    "id": "matchup-men",
@@ -455,7 +455,7 @@
     "bat": {
      "name": "Virat Kohli",
      "team": "India",
-     "runs": 2652
+     "runs": 2799
     },
     "bowl": {
      "name": "Zaheer Khan",

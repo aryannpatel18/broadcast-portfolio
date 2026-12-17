@@ -1,6 +1,6 @@
 # WPL 2027 preview: findings for review
 
-Data through 2026-12-07 (Cricsheet ball-by-ball). WPL in the data: 4 seasons (2023-2026), all
+Data through 2026-12-16 (Cricsheet ball-by-ball). WPL in the data: 4 seasons (2023-2026), all
 88 matches. Women's T20 only; standard T20 phases (powerplay 1-6, middle 7-15, death 16-20). Men's IPL
 appears only as a labelled comparison, never in the same stat. "Last season" = 2026. **Champions: 2023 MI, 2024 RCB, 2025 MI, 2026 RCB.**
 Coverage: WPL is complete in the data (22 matches a season, as scheduled), but it has not been audited against an official
@@ -189,7 +189,7 @@ shown per ball, because its overs are 5 balls; competitions are never added toge
 | Player | 2027 | Country | WBBL | The Hundred | Women's T20Is |
 |---|---|---|---|---|---|
 | Annabel Sutherland | DC | Australia | 443 off 365 (SR 121); 25 wkts in 485 balls, 7.97 an over | 733 off 520 (SR 141); 37 wkts in 520 balls, 1.07 a ball | 189 off 137 (SR 138); 41 wkts in 671 balls, 6.29 an over |
-| Chinelle Henry | DC | West Indies | 236 off 190 (SR 124); 7 wkts in 152 balls, 9.35 an over | 178 off 128 (SR 139); 1 wkts in 65 balls, 1.54 a ball | 335 off 264 (SR 127); 17 wkts in 396 balls, 6.55 an over |
+| Chinelle Henry | DC | West Indies | 236 off 190 (SR 124); 7 wkts in 152 balls, 9.35 an over | 178 off 128 (SR 139); 1 wkts in 65 balls, 1.54 a ball | 353 off 275 (SR 128); 21 wkts in 450 balls, 6.37 an over |
 | Laura Wolvaardt | DC | South Africa | 1049 off 760 (SR 138) | 651 off 522 (SR 125) | 1687 off 1252 (SR 135) |
 | Lucy Hamilton | DC | Australia | 127 off 104 (SR 122); 38 wkts in 612 balls, 7.18 an over | – | 3 wkts in 126 balls, 5.66 an over |
 | Marizanne Kapp | DC | South Africa | 232 off 175 (SR 133); 17 wkts in 336 balls, 6.71 an over | 561 off 421 (SR 133); 31 wkts in 440 balls, 1.04 a ball | 551 off 399 (SR 138); 24 wkts in 558 balls, 5.39 an over |
@@ -198,8 +198,8 @@ shown per ball, because its overs are 5 balls; competitions are never added toge
 | Georgia Wareham | GG | Australia | 760 off 552 (SR 138); 42 wkts in 662 balls, 6.34 an over | 254 off 192 (SR 132); 13 wkts in 301 balls, 1.19 a ball | 316 off 230 (SR 137); 40 wkts in 667 balls, 5.74 an over |
 | Kim Garth | GG | Ireland | 182 off 156 (SR 117); 31 wkts in 521 balls, 7.36 an over | 13 wkts in 300 balls, 1.19 a ball | 17 wkts in 407 balls, 7.09 an over |
 | Sophie Devine | GG | New Zealand | 746 off 631 (SR 118); 44 wkts in 657 balls, 7.88 an over | 412 off 353 (SR 117); 16 wkts in 255 balls, 1.25 a ball | 710 off 547 (SR 130); 17 wkts in 353 balls, 8.60 an over |
-| Amelia Kerr | MI | New Zealand | 326 off 283 (SR 115); 38 wkts in 520 balls, 7.67 an over | 245 off 205 (SR 120); 12 wkts in 295 balls, 1.21 a ball | 1185 off 958 (SR 124); 49 wkts in 853 balls, 6.98 an over |
-| Hayley Matthews | MI | West Indies | 563 off 443 (SR 127); 22 wkts in 376 balls, 7.37 an over | 457 off 419 (SR 109); 35 wkts in 422 balls, 1.28 a ball | 1356 off 1111 (SR 122); 39 wkts in 807 balls, 6.77 an over |
+| Amelia Kerr | MI | New Zealand | 326 off 283 (SR 115); 38 wkts in 520 balls, 7.67 an over | 245 off 205 (SR 120); 12 wkts in 295 balls, 1.21 a ball | 1273 off 1028 (SR 124); 53 wkts in 925 balls, 6.86 an over |
+| Hayley Matthews | MI | West Indies | 563 off 443 (SR 127); 22 wkts in 376 balls, 7.37 an over | 457 off 419 (SR 109); 35 wkts in 422 balls, 1.28 a ball | 1430 off 1165 (SR 123); 40 wkts in 843 balls, 6.85 an over |
 | Nat Sciver-Brunt | MI | England | 205 off 148 (SR 138); 6 wkts in 114 balls, 8.42 an over | 756 off 512 (SR 148); 6 wkts in 137 balls, 1.25 a ball | 864 off 634 (SR 136); 7 wkts in 252 balls, 7.03 an over |
 | Nicola Carey | MI | Australia | 703 off 563 (SR 125); 33 wkts in 584 balls, 8.08 an over | 152 off 116 (SR 131); 10 wkts in 249 balls, 1.37 a ball | 99 off 76 (SR 130) |
 | Shabnim Ismail | MI | South Africa | 18 off 33 (SR 54); 22 wkts in 443 balls, 7.23 an over | 14 wkts in 241 balls, 1.09 a ball | 8 wkts in 132 balls, 6.95 an over |
@@ -225,14 +225,14 @@ matches: **may be incomplete**). Only 9 of them have played a WPL match; several
 | Player | 2027 | WPL M | Batting | Bowling | Swing bat / bowl (2023-26) |
 |---|---|---|---|---|---|
 | Shweta Sehrawat | MI | 26 | 307 off 298, out 25 | – | -0.82 / – |
-| Sanskriti Gupta | MI | 14 | 33 off 24, out 4 | 5 wkts, 7.33 an over in 16.3 overs | – / +0.21 |
 | Simran Shaikh | UPW | 14 | 115 off 117, out 12 | – | -0.74 / – |
+| Sanskriti Gupta | MI | 14 | 33 off 24, out 4 | 5 wkts, 7.33 an over in 16.3 overs | – / +0.21 |
 | Vrinda Dinesh | RCB | 9 | 102 off 118, out 9 | – | – / – |
 | Disha Kasat | MI | 4 | 11 off 25, out 5 | – | – / – |
 | Sahana Pawar | UPW | 1 | 0 off 1, out 1 | 0 wkts, 11.00 an over in 1.0 overs | – / – |
-| Shipra Giri | UPW | 1 | 9 off 8, out 1 | – | – / – |
 | Rahila Firdous | MI | 1 | 1 off 1, out 0 | – | – / – |
 | Happy Kumari | GG | 1 | – | 0 wkts, 10.00 an over in 1.0 overs | – / – |
+| Shipra Giri | UPW | 1 | 9 off 8, out 1 | – | – / – |
 
 Samples are tiny except Shweta Sehrawat and Simran Shaikh; neither has a positive role-adjusted swing.
 
@@ -241,8 +241,8 @@ Samples are tiny except Shweta Sehrawat and Simran Shaikh; neither has a positiv
 | Player | 2027 | First India match in the data | WPL batting | T20I batting (India) | WPL bowling | T20I bowling (India) |
 |---|---|---|---|---|---|---|
 | Sayali Satghare | RCB | 2025-01-10 | 23 off 24 (SR 96), out 2 | – | 10 wkts, 9.19 an over (26.0 ov) | – |
-| Kashvee Gautam | GG | 2025-04-27 | 110 off 90 (SR 122), out 10 | 10 off 8 (SR 125), out 1 | 19 wkts, 7.95 an over (60.0 ov) | 1 wkts, 10.88 an over (8.0 ov) |
 | N Sree Charani | DC | 2025-04-27 | 24 off 21 (SR 114), out 0 | 15 off 15 (SR 100), out 2 | 18 wkts, 8.41 an over (45.4 ov) | 64 wkts, 6.21 an over (131.1 ov) |
+| Kashvee Gautam | GG | 2025-04-27 | 110 off 90 (SR 122), out 10 | 10 off 8 (SR 125), out 1 | 19 wkts, 7.95 an over (60.0 ov) | 1 wkts, 10.88 an over (8.0 ov) |
 | Kranti Goud | UPW | 2025-05-11 | 9 off 9 (SR 100), out 1 | 32 off 21 (SR 152), out 2 | 9 wkts, 8.78 an over (45.0 ov) | 14 wkts, 7.03 an over (71.0 ov) |
 | Vaishnavi Sharma | MI | 2025-12-21 | – | – | 1 wkts, 7.00 an over (8.0 ov) | 5 wkts, 6.26 an over (19.0 ov) |
 | Gunalan Kamalini | GG | 2025-12-30 | 107 off 102 (SR 105), out 7 | 30 off 29 (SR 103), out 3 | – | – |

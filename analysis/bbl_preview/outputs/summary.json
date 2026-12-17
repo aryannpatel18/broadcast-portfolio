@@ -5,7 +5,7 @@
   "2024/25",
   "2025/26"
  ],
- "data_through": "2026-11-02",
+ "data_through": "2026-12-16",
  "coverage": {
   "2020/21": {
    "matches": 61,
@@ -30,6 +30,10 @@
   "2025/26": {
    "matches": 44,
    "finals": 4
+  },
+  "2026/27": {
+   "matches": 3,
+   "finals": 0
   }
  },
  "league_rpo": {
@@ -122,7 +126,7 @@
     "from11": 85.77
    }
   },
-  "unrecorded_innings_pct": 4.4,
+  "unrecorded_innings_pct": 4.5,
   "by_innings": {
    "1": {
     "rpo": 11.18,
@@ -179,14 +183,14 @@
   }
  ],
  "streaks": {
-  "Adelaide Strikers": "1 win",
-  "Brisbane Heat": "1 defeat",
+  "Adelaide Strikers": "2 wins",
+  "Brisbane Heat": "2 defeats",
   "Hobart Hurricanes": "1 defeat",
-  "Melbourne Renegades": "4 defeats",
+  "Melbourne Renegades": "5 defeats",
   "Melbourne Stars": "2 defeats",
-  "Perth Scorchers": "5 wins",
-  "Sydney Sixers": "1 defeat",
-  "Sydney Thunder": "1 defeat"
+  "Perth Scorchers": "6 wins",
+  "Sydney Sixers": "1 win",
+  "Sydney Thunder": "2 defeats"
  },
  "titles": {
   "Adelaide Strikers": {

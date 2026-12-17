@@ -29,23 +29,23 @@ Analysis only: no page yet. Code: `analysis.py` (win chance, swing, credit), `re
   inflated; everything here is from the corrected run.
 - Ties count as half a win (a super over is a coin flip); no-results, D/L and reduced-overs matches are left out.
 - No model is fitted: it is a weighted count of past results, with the number of past matches behind every figure kept
-  (median per look-up: Men's T20Is 921, IPL 159, WPL 206, Women's T20Is 531, Men's T20Is between full members 263, Women's T20Is between full members 195).
+  (median per look-up: Men's T20Is 924, IPL 159, WPL 206, Women's T20Is 532, Men's T20Is between full members 263, Women's T20Is between full members 196).
 
 **Why not "the nearest 25 matches"?** That was the first version (it is what the live notes do once per over). Ball by
 ball it was too jumpy: about a third of dot balls *raised* the batting side's chance, and a six in the 3rd over could move
 India from 24% to 51% in the sample match. Counting nearby states with smooth weights fixed that: dot balls now raise the
-batting side's chance on Men's T20Is 0.9%, IPL 7.1%, WPL 5.3%, Women's T20Is 1.9%, Men's T20Is between full members 5.6%, Women's T20Is between full members 3.2% of balls
+batting side's chance on Men's T20Is 0.9%, IPL 7.1%, WPL 5.3%, Women's T20Is 1.9%, Men's T20Is between full members 5.6%, Women's T20Is between full members 3.1% of balls
 (the rest is leftover look-up noise, highest in the IPL where the 3-year history is smallest).
 
 **History per competition.**
 | Scored | Look-up built from | Matches scored (2023-26) | Left out (thin) |
 |---|---|---|---|
-| Men's T20Is | t20i_m | 1876 | 5 |
+| Men's T20Is | t20i_m | 1892 | 5 |
 | IPL | ipl | 277 | 4 |
 | WPL | wpl, wbbl | 86 | 2 |
-| Women's T20Is | t20i_w | 1365 | 1 |
-| Men's T20Is between full members | t20i_m | 307 | 2 |
-| Women's T20Is between full members | t20i_w | 279 | 1 |
+| Women's T20Is | t20i_w | 1370 | 1 |
+| Men's T20Is between full members | t20i_m | 308 | 2 |
+| Women's T20Is between full members | t20i_w | 284 | 1 |
 
 - **WPL**: only 88 WPL matches exist, so a WPL-only look-up has nothing behind it in 2023 and too little after: it lost
   half the matches as thin. The WPL look-up uses past WPL **and WBBL** matches (women's franchise T20). This is the one
@@ -72,12 +72,12 @@ The not-credited buckets, 2023-26:
 
 | Competition | Run outs etc. (count) | Their swing (wins) | Byes, leg-byes, penalties (wins) |
 |---|---|---|---|
-| Men's T20Is | 1876 | -59.07 | +82.78 |
+| Men's T20Is | 1892 | -59.75 | +83.80 |
 | IPL | 185 | -5.37 | +11.98 |
 | WPL | 78 | -2.27 | +3.06 |
-| Women's T20Is | 2397 | -82.45 | +57.55 |
-| Men's T20Is between full members | 215 | -6.37 | +12.25 |
-| Women's T20Is between full members | 334 | -9.91 | +12.77 |
+| Women's T20Is | 2404 | -82.59 | +57.62 |
+| Men's T20Is between full members | 216 | -6.36 | +12.26 |
+| Women's T20Is between full members | 341 | -10.14 | +12.85 |
 
 ## 2. Calibration: when the look-up says 70%, do sides win about 70%?
 
@@ -86,19 +86,19 @@ Every ball in the scored matches, grouped by the win chance shown before it. "Ma
 
 | Look-up said | Men's T20Is | IPL | WPL | Women's T20Is | Men's T20Is between full members | Women's T20Is between full members |
 |---|---|---|---|---|---|---|
-| 0-9% | won 2% (said 4%; 1156 matches) | won 4% (said 6%; 132 matches) | won 8% (said 6%; 45 matches) | won 1% (said 4%; 860 matches) | won 3% (said 5%; 163 matches) | won 3% (said 6%; 171 matches) |
-| 10-19% | won 12% (said 15%; 1349 matches) | won 16% (said 15%; 184 matches) | won 18% (said 15%; 63 matches) | won 13% (said 15%; 942 matches) | won 14% (said 15%; 220 matches) | won 11% (said 14%; 211 matches) |
-| 20-29% | won 23% (said 25%; 1525 matches) | won 22% (said 25%; 228 matches) | won 29% (said 25%; 69 matches) | won 24% (said 25%; 992 matches) | won 26% (said 26%; 264 matches) | won 24% (said 25%; 215 matches) |
-| 30-39% | won 30% (said 35%; 1559 matches) | won 32% (said 35%; 245 matches) | won 40% (said 35%; 70 matches) | won 35% (said 35%; 1061 matches) | won 34% (said 35%; 269 matches) | won 31% (said 35%; 231 matches) |
-| 40-49% | won 45% (said 46%; 1876 matches) | won 43% (said 46%; 274 matches) | won 46% (said 46%; 86 matches) | won 44% (said 45%; 1170 matches) | won 45% (said 46%; 303 matches) | won 42% (said 46%; 279 matches) |
-| 50-59% | won 55% (said 55%; 1600 matches) | won 52% (said 54%; 261 matches) | won 47% (said 55%; 82 matches) | won 55% (said 54%; 1360 matches) | won 55% (said 55%; 295 matches) | won 53% (said 55%; 242 matches) |
-| 60-69% | won 68% (said 65%; 1449 matches) | won 64% (said 65%; 251 matches) | won 54% (said 65%; 76 matches) | won 63% (said 65%; 1104 matches) | won 65% (said 65%; 261 matches) | won 62% (said 65%; 221 matches) |
-| 70-79% | won 77% (said 75%; 1390 matches) | won 73% (said 75%; 248 matches) | won 73% (said 75%; 72 matches) | won 74% (said 75%; 1023 matches) | won 72% (said 75%; 262 matches) | won 75% (said 75%; 218 matches) |
-| 80-89% | won 86% (said 85%; 1162 matches) | won 84% (said 85%; 211 matches) | won 80% (said 85%; 67 matches) | won 87% (said 85%; 901 matches) | won 87% (said 84%; 216 matches) | won 88% (said 85%; 219 matches) |
-| 90-99% | won 98% (said 97%; 1047 matches) | won 98% (said 94%; 132 matches) | won 99% (said 96%; 51 matches) | won 97% (said 96%; 876 matches) | won 98% (said 95%; 140 matches) | won 98% (said 95%; 178 matches) |
+| 0-9% | won 2% (said 4%; 1166 matches) | won 4% (said 6%; 132 matches) | won 8% (said 6%; 45 matches) | won 1% (said 4%; 863 matches) | won 3% (said 5%; 163 matches) | won 3% (said 6%; 174 matches) |
+| 10-19% | won 12% (said 15%; 1360 matches) | won 16% (said 15%; 184 matches) | won 18% (said 15%; 63 matches) | won 13% (said 15%; 945 matches) | won 14% (said 15%; 220 matches) | won 10% (said 14%; 215 matches) |
+| 20-29% | won 23% (said 25%; 1539 matches) | won 22% (said 25%; 228 matches) | won 29% (said 25%; 69 matches) | won 24% (said 25%; 995 matches) | won 26% (said 26%; 265 matches) | won 24% (said 25%; 219 matches) |
+| 30-39% | won 30% (said 35%; 1574 matches) | won 32% (said 35%; 245 matches) | won 40% (said 35%; 70 matches) | won 35% (said 35%; 1065 matches) | won 34% (said 35%; 270 matches) | won 31% (said 35%; 236 matches) |
+| 40-49% | won 45% (said 46%; 1892 matches) | won 43% (said 46%; 274 matches) | won 46% (said 46%; 86 matches) | won 44% (said 45%; 1175 matches) | won 45% (said 46%; 304 matches) | won 42% (said 46%; 284 matches) |
+| 50-59% | won 55% (said 55%; 1613 matches) | won 52% (said 54%; 261 matches) | won 47% (said 55%; 82 matches) | won 55% (said 54%; 1365 matches) | won 55% (said 55%; 296 matches) | won 53% (said 55%; 247 matches) |
+| 60-69% | won 68% (said 65%; 1461 matches) | won 64% (said 65%; 251 matches) | won 54% (said 65%; 76 matches) | won 63% (said 65%; 1109 matches) | won 65% (said 65%; 262 matches) | won 63% (said 65%; 226 matches) |
+| 70-79% | won 77% (said 75%; 1404 matches) | won 73% (said 75%; 248 matches) | won 73% (said 75%; 72 matches) | won 74% (said 75%; 1028 matches) | won 72% (said 75%; 263 matches) | won 76% (said 75%; 223 matches) |
+| 80-89% | won 86% (said 85%; 1172 matches) | won 84% (said 85%; 211 matches) | won 80% (said 85%; 67 matches) | won 87% (said 85%; 906 matches) | won 87% (said 84%; 217 matches) | won 88% (said 85%; 223 matches) |
+| 90-99% | won 98% (said 97%; 1055 matches) | won 98% (said 94%; 132 matches) | won 99% (said 96%; 51 matches) | won 97% (said 96%; 879 matches) | won 98% (said 95%; 141 matches) | won 98% (said 95%; 180 matches) |
 
 Overall accuracy (Brier score, lower is better; a 50-50 guess scores about 0.25):
-Men's T20Is 0.1571 (coin flip 0.2471), IPL 0.1858 (coin flip 0.2481), WPL 0.1852 (coin flip 0.2469), Women's T20Is 0.1558 (coin flip 0.2488), Men's T20Is between full members 0.1766 (coin flip 0.2474), Women's T20Is between full members 0.1562 (coin flip 0.249).
+Men's T20Is 0.1575 (coin flip 0.2471), IPL 0.1858 (coin flip 0.2481), WPL 0.1852 (coin flip 0.2469), Women's T20Is 0.1558 (coin flip 0.2488), Men's T20Is between full members 0.1772 (coin flip 0.2474), Women's T20Is between full members 0.1554 (coin flip 0.2491).
 
 - **Men's and women's T20Is**: close to the line everywhere (within about 3 points), with the most matches behind them.
 - **IPL**: slightly over-confident for the side ahead (said 80-89%, won 84%).
@@ -123,14 +123,14 @@ the totals**: only a few players are clearly above or below zero.
 
 | Competition | Role | Qualify | Clearly positive | Clearly negative |
 |---|---|---|---|---|
-| Men's T20Is (full members) | batters | 119 | 8 | 12 |
-| Men's T20Is (full members) | bowlers | 90 | 5 | 7 |
+| Men's T20Is (full members) | batters | 119 | 9 | 12 |
+| Men's T20Is (full members) | bowlers | 91 | 6 | 7 |
 | IPL | batters | 100 | 10 | 5 |
 | IPL | bowlers | 84 | 1 | 11 |
 | WPL | batters | 48 | 7 | 4 |
 | WPL | bowlers | 42 | 0 | 8 |
-| Women's T20Is (full members) | batters | 100 | 13 | 15 |
-| Women's T20Is (full members) | bowlers | 87 | 4 | 8 |
+| Women's T20Is (full members) | batters | 103 | 13 | 17 |
+| Women's T20Is (full members) | bowlers | 88 | 4 | 8 |
 
 Men's and women's T20Is are shown **between full members** (the 12 teams the live notes use), because the all-teams lists
 are led by associate players in mismatched games. Full-member matches use their own look-up (past full-member matches
@@ -142,7 +142,7 @@ are in `outputs/tables.md`. Team = the team a player swung most balls for.
 
 Same win chances as the all-teams table; only matches where both sides are full members count.
 
-Matches scored: 307 of 309 (since 2023; 2 left out: too few similar past matches). Look-up history: t20i_m.
+Matches scored: 308 of 310 (since 2023; 2 left out: too few similar past matches). Look-up history: t20i_m.
 
 **Batters, 2023-26** (minimum 15 matches; 119 qualify). Best 10:
 
@@ -157,7 +157,7 @@ Matches scored: 307 of 309 (since 2023; 2 left out: too few similar past matches
 | 7 | Travis Head | Australia | 24 | +1.51 ± 1.18 | +0.063 ± 0.049 | 752 |
 | 8 | Finn Allen | New Zealand | 31 | +1.45 ± 0.99 | +0.047 ± 0.032 | 1115 |
 | 9 | Sahibzada Farhan | Pakistan | 34 | +1.40 ± 1.31 | +0.041 ± 0.039 | 1197 |
-| 10 | Suryakumar Yadav | India | 57 | +1.26 ± 2.00 | +0.022 ± 0.035 | 1624 |
+| 10 | Dewald Brevis | South Africa | 27 | +1.39 ± 1.36 | +0.052 ± 0.051 | 905 |
 
 
 Worst 10:
@@ -178,14 +178,14 @@ Worst 10:
 
 Rank agreement with runs (Spearman): 0.50.
 
-**Bowlers, 2023-26** (minimum 15 matches; 90 qualify). Best 10:
+**Bowlers, 2023-26** (minimum 15 matches; 91 qualify). Best 10:
 
 | # | Player | Team | Matches | Total swing (wins) | Per match | Wickets |
 |---|---|---|---|---|---|---|
 | 1 | Varun Chakravarthy | India | 35 | +2.18 ± 1.59 | +0.062 ± 0.045 | 65 |
 | 2 | Adil Rashid | England | 51 | +2.07 ± 1.52 | +0.041 ± 0.030 | 72 |
-| 3 | Jasprit Bumrah | India | 29 | +1.83 ± 1.33 | +0.063 ± 0.046 | 47 |
-| 4 | Mustafizur Rahman | Bangladesh | 30 | +1.63 ± 1.66 | +0.054 ± 0.055 | 39 |
+| 3 | Mustafizur Rahman | Bangladesh | 31 | +1.84 ± 1.69 | +0.059 ± 0.054 | 41 |
+| 4 | Jasprit Bumrah | India | 29 | +1.83 ± 1.33 | +0.063 ± 0.046 | 47 |
 | 5 | Wanindu Hasaranga | Sri Lanka | 39 | +1.54 ± 1.29 | +0.040 ± 0.033 | 70 |
 | 6 | Axar Patel | India | 59 | +1.49 ± 1.88 | +0.025 ± 0.032 | 67 |
 | 7 | Mahedi Hasan | Bangladesh | 28 | +1.49 ± 1.72 | +0.053 ± 0.062 | 45 |
@@ -206,8 +206,8 @@ Worst 10:
 | 6 | Dilshan Madushanka | Sri Lanka | 16 | -1.21 ± 0.98 | -0.076 ± 0.061 | 14 |
 | 7 | BJ McCarthy | Ireland | 15 | -1.18 ± 1.56 | -0.079 ± 0.104 | 17 |
 | 8 | C Campher | Ireland | 16 | -1.07 ± 0.64 | -0.067 ± 0.040 | 5 |
-| 9 | Lungi Ngidi | South Africa | 25 | -0.95 ± 1.57 | -0.038 ± 0.063 | 25 |
-| 10 | Haris Rauf | Pakistan | 29 | -0.92 ± 1.92 | -0.032 ± 0.066 | 52 |
+| 9 | Rishad Hossain | Bangladesh | 42 | -1.06 ± 1.78 | -0.025 ± 0.042 | 59 |
+| 10 | Lungi Ngidi | South Africa | 25 | -0.95 ± 1.57 | -0.038 ± 0.063 | 25 |
 
 
 Rank agreement with wickets (Spearman): 0.31.
@@ -360,13 +360,13 @@ Rank agreement with wickets (Spearman): 0.18.
 
 Same win chances as the all-teams table; only matches where both sides are full members count.
 
-Matches scored: 279 of 280 (since 2023; 1 left out: too few similar past matches). Look-up history: t20i_w.
+Matches scored: 284 of 285 (since 2023; 1 left out: too few similar past matches). Look-up history: t20i_w.
 
-**Batters, 2023-26** (minimum 15 matches; 100 qualify). Best 10:
+**Batters, 2023-26** (minimum 15 matches; 103 qualify). Best 10:
 
 | # | Player | Team | Matches | Total swing (wins) | Per match | Runs |
 |---|---|---|---|---|---|---|
-| 1 | Hayley Matthews | West Indies | 47 | +4.87 ± 2.56 | +0.104 ± 0.055 | 2034 |
+| 1 | Hayley Matthews | West Indies | 49 | +5.14 ± 2.60 | +0.105 ± 0.053 | 2108 |
 | 2 | Shafali Verma | India | 59 | +4.34 ± 2.13 | +0.074 ± 0.036 | 1850 |
 | 3 | Laura Wolvaardt | South Africa | 60 | +3.95 ± 2.20 | +0.066 ± 0.037 | 2188 |
 | 4 | Beth Mooney | Australia | 46 | +3.53 ± 2.05 | +0.077 ± 0.044 | 1688 |
@@ -374,39 +374,39 @@ Matches scored: 279 of 280 (since 2023; 1 left out: too few similar past matches
 | 6 | DN Wyatt | England | 43 | +2.75 ± 1.56 | +0.064 ± 0.036 | 1364 |
 | 7 | Alyssa Healy | Australia | 24 | +2.47 ± 1.38 | +0.103 ± 0.058 | 754 |
 | 8 | AC Jayangani | Sri Lanka | 49 | +2.16 ± 2.07 | +0.044 ± 0.042 | 1556 |
-| 9 | Muneeba Ali | Pakistan | 55 | +2.08 ± 1.85 | +0.038 ± 0.034 | 1341 |
-| 10 | Nat Sciver-Brunt | England | 33 | +2.08 ± 1.19 | +0.063 ± 0.036 | 1228 |
+| 9 | Nat Sciver-Brunt | England | 33 | +2.08 ± 1.19 | +0.063 ± 0.036 | 1228 |
+| 10 | Muneeba Ali | Pakistan | 58 | +1.96 ± 1.87 | +0.034 ± 0.032 | 1375 |
 
 
 Worst 10:
 
 | # | Player | Team | Matches | Total swing (wins) | Per match | Runs |
 |---|---|---|---|---|---|---|
-| 1 | Sobhana Mostary | Bangladesh | 40 | -2.18 ± 1.03 | -0.054 ± 0.026 | 724 |
+| 1 | Sobhana Mostary | Bangladesh | 42 | -2.19 ± 1.03 | -0.052 ± 0.025 | 746 |
 | 2 | Nadine de Klerk | South Africa | 41 | -1.88 ± 1.57 | -0.046 ± 0.038 | 587 |
-| 3 | Ritu Moni | Bangladesh | 32 | -1.70 ± 0.85 | -0.053 ± 0.027 | 268 |
-| 4 | Shorna Akter | Bangladesh | 41 | -1.69 ± 1.00 | -0.041 ± 0.024 | 501 |
+| 3 | Ritu Moni | Bangladesh | 34 | -1.72 ± 0.85 | -0.051 ± 0.025 | 284 |
+| 4 | Shorna Akter | Bangladesh | 42 | -1.70 ± 1.01 | -0.040 ± 0.024 | 515 |
 | 5 | Nida Dar | Pakistan | 31 | -1.57 ± 0.87 | -0.051 ± 0.028 | 488 |
-| 6 | Brooke Halliday | New Zealand | 34 | -1.46 ± 0.80 | -0.043 ± 0.024 | 530 |
-| 7 | Nigar Sultana | Bangladesh | 46 | -1.40 ± 2.23 | -0.030 ± 0.049 | 1101 |
-| 8 | Sidra Ameen | Pakistan | 31 | -1.12 ± 1.12 | -0.036 ± 0.036 | 608 |
-| 9 | Gull Feroza | Pakistan | 29 | -1.11 ± 0.75 | -0.038 ± 0.026 | 365 |
+| 6 | Nigar Sultana | Bangladesh | 48 | -1.49 ± 2.23 | -0.031 ± 0.047 | 1165 |
+| 7 | Brooke Halliday | New Zealand | 36 | -1.30 ± 0.87 | -0.036 ± 0.024 | 600 |
+| 8 | Gull Feroza | Pakistan | 30 | -1.24 ± 0.76 | -0.041 ± 0.025 | 367 |
+| 9 | Sidra Ameen | Pakistan | 33 | -1.18 ± 1.13 | -0.036 ± 0.034 | 677 |
 | 10 | Modester Mupachikwa | Zimbabwe | 16 | -1.06 ± 0.79 | -0.066 ± 0.050 | 223 |
 
 
-Rank agreement with runs (Spearman): 0.56.
+Rank agreement with runs (Spearman): 0.55.
 
-**Bowlers, 2023-26** (minimum 15 matches; 87 qualify). Best 10:
+**Bowlers, 2023-26** (minimum 15 matches; 88 qualify). Best 10:
 
 | # | Player | Team | Matches | Total swing (wins) | Per match | Wickets |
 |---|---|---|---|---|---|---|
 | 1 | Annabel Sutherland | Australia | 39 | +1.62 ± 1.35 | +0.042 ± 0.035 | 44 |
 | 2 | Linsey Smith | England | 24 | +1.58 ± 1.66 | +0.066 ± 0.069 | 21 |
-| 3 | Nashra Sandhu | Pakistan | 50 | +1.56 ± 2.13 | +0.031 ± 0.043 | 52 |
-| 4 | Rabeya Khan | Bangladesh | 39 | +1.34 ± 1.47 | +0.034 ± 0.038 | 35 |
-| 5 | Orla Prendergast | Ireland | 30 | +1.24 ± 1.89 | +0.041 ± 0.063 | 40 |
-| 6 | Deepti Sharma | India | 65 | +1.13 ± 2.15 | +0.017 ± 0.033 | 91 |
-| 7 | Suzie Bates | New Zealand | 16 | +1.08 ± 1.67 | +0.068 ± 0.104 | 7 |
+| 3 | Nashra Sandhu | Pakistan | 51 | +1.43 ± 2.15 | +0.028 ± 0.042 | 54 |
+| 4 | Orla Prendergast | Ireland | 30 | +1.24 ± 1.89 | +0.041 ± 0.063 | 40 |
+| 5 | Deepti Sharma | India | 65 | +1.13 ± 2.15 | +0.017 ± 0.033 | 91 |
+| 6 | Suzie Bates | New Zealand | 16 | +1.08 ± 1.67 | +0.068 ± 0.104 | 7 |
+| 7 | Rabeya Khan | Bangladesh | 41 | +1.07 ± 1.55 | +0.026 ± 0.038 | 37 |
 | 8 | Sophie Ecclestone | England | 43 | +1.04 ± 1.87 | +0.024 ± 0.043 | 64 |
 | 9 | Alana King | Australia | 15 | +0.86 ± 0.76 | +0.057 ± 0.050 | 17 |
 | 10 | Sarah Glenn | England | 27 | +0.84 ± 1.27 | +0.031 ± 0.047 | 41 |
@@ -416,19 +416,19 @@ Worst 10:
 
 | # | Player | Team | Matches | Total swing (wins) | Per match | Wickets |
 |---|---|---|---|---|---|---|
-| 1 | Nadine de Klerk | South Africa | 52 | -2.41 ± 2.30 | -0.046 ± 0.044 | 34 |
-| 2 | Fatima Sana | Pakistan | 41 | -1.74 ± 1.84 | -0.042 ± 0.045 | 51 |
+| 1 | Fatima Sana | Pakistan | 44 | -2.43 ± 2.02 | -0.055 ± 0.046 | 52 |
+| 2 | Nadine de Klerk | South Africa | 52 | -2.41 ± 2.30 | -0.046 ± 0.044 | 34 |
 | 3 | Arundhati Reddy | India | 28 | -1.60 ± 1.37 | -0.057 ± 0.049 | 30 |
 | 4 | Sophie Devine | New Zealand | 29 | -1.57 ± 0.95 | -0.054 ± 0.033 | 18 |
-| 5 | Chinelle Henry | West Indies | 33 | -1.55 ± 1.00 | -0.047 ± 0.030 | 21 |
-| 6 | Nomvelo Sibanda | Zimbabwe | 22 | -1.50 ± 0.54 | -0.068 ± 0.025 | 8 |
-| 7 | Rosemary Mair | New Zealand | 30 | -1.33 ± 1.26 | -0.044 ± 0.042 | 19 |
-| 8 | Ayabonga Khaka | South Africa | 42 | -1.27 ± 2.13 | -0.030 ± 0.051 | 40 |
+| 5 | Nomvelo Sibanda | Zimbabwe | 22 | -1.50 ± 0.54 | -0.068 ± 0.025 | 8 |
+| 6 | Chinelle Henry | West Indies | 36 | -1.27 ± 1.17 | -0.035 ± 0.033 | 25 |
+| 7 | Ayabonga Khaka | South Africa | 42 | -1.27 ± 2.13 | -0.030 ± 0.051 | 40 |
+| 8 | Rosemary Mair | New Zealand | 32 | -1.24 ± 1.28 | -0.039 ± 0.040 | 23 |
 | 9 | Diana Baig | Pakistan | 20 | -1.22 ± 1.26 | -0.061 ± 0.063 | 13 |
 | 10 | Shreyanka Patil | India | 22 | -1.12 ± 1.29 | -0.051 ± 0.059 | 32 |
 
 
-Rank agreement with wickets (Spearman): 0.31.
+Rank agreement with wickets (Spearman): 0.29.
 
 ## 5. Role-adjusted views
 
@@ -448,7 +448,7 @@ What the average ball is worth by role (2023-26, in hundredths of a win per ball
 | Men's T20Is between full members | +0.13 | -0.02 | -0.05 | -0.11 | -0.06 | -0.02 | -0.02 |
 | IPL | +0.14 | +0.04 | -0.01 | -0.14 | -0.09 | -0.06 | -0.03 |
 | WPL | +0.16 | +0.12 | +0.07 | +0.02 | -0.12 | -0.07 | -0.27 |
-| Women's T20Is between full members | +0.13 | -0.04 | -0.04 | -0.11 | -0.08 | -0.03 | -0.05 |
+| Women's T20Is between full members | +0.14 | -0.05 | -0.03 | -0.12 | -0.08 | -0.03 | -0.05 |
 
 **Players whose verdict changes** (2023-26, main competitions; all periods in `outputs/verdict_changes.csv`):
 
@@ -482,51 +482,51 @@ What the average ball is worth by role (2023-26, in hundredths of a win per ball
 | IPL | bowl | Jasprit Bumrah | mostly powerplay | +1.42 ± 1.70 | +1.95 ± 1.69 | within margin | clearly positive |
 | IPL | bowl | Mohammed Siraj | mostly powerplay | +1.11 ± 1.82 | +2.11 ± 1.83 | within margin | clearly positive |
 | IPL | bowl | Sunil Narine | mostly middle | +1.75 ± 1.88 | +2.44 ± 1.89 | within margin | clearly positive |
-| Men's T20Is between full members | bat | Ryan Burl | middle order | -1.32 ± 1.10 | -0.93 ± 1.09 | clearly negative | within margin |
+| Men's T20Is between full members | bat | Ryan Burl | middle order | -1.32 ± 1.10 | -0.95 ± 1.09 | clearly negative | within margin |
 | Men's T20Is between full members | bat | T Marumani | opener | -0.48 ± 0.68 | -0.91 ± 0.70 | within margin | clearly negative |
-| Men's T20Is between full members | bat | Axar Patel | finisher | -1.24 ± 1.17 | -0.80 ± 1.18 | clearly negative | within margin |
+| Men's T20Is between full members | bat | Axar Patel | finisher | -1.24 ± 1.17 | -0.81 ± 1.18 | clearly negative | within margin |
 | Men's T20Is between full members | bat | T Musekiwa | finisher | -0.88 ± 0.77 | -0.71 ± 0.76 | clearly negative | within margin |
 | Men's T20Is between full members | bat | Usman Khan | middle order | -0.84 ± 0.65 | -0.63 ± 0.69 | clearly negative | within margin |
 | Men's T20Is between full members | bat | C Campher | middle order | -0.72 ± 0.68 | -0.57 ± 0.68 | clearly negative | within margin |
 | Men's T20Is between full members | bat | Wanindu Hasaranga | finisher | -0.76 ± 0.61 | -0.53 ± 0.65 | clearly negative | within margin |
 | Men's T20Is between full members | bat | B Evans | finisher | -0.51 ± 0.40 | -0.34 ± 0.38 | clearly negative | within margin |
-| Men's T20Is between full members | bat | Sahibzada Farhan | opener | +1.40 ± 1.31 | +0.37 ± 1.12 | clearly positive | within margin |
+| Men's T20Is between full members | bat | Sahibzada Farhan | opener | +1.40 ± 1.31 | +0.36 ± 1.12 | clearly positive | within margin |
 | Men's T20Is between full members | bat | Yashasvi Jaiswal | opener | +0.86 ± 0.69 | +0.45 ± 0.56 | clearly positive | within margin |
-| Men's T20Is between full members | bat | Finn Allen | opener | +1.45 ± 0.99 | +0.70 ± 0.86 | clearly positive | within margin |
+| Men's T20Is between full members | bat | Finn Allen | opener | +1.45 ± 0.99 | +0.69 ± 0.86 | clearly positive | within margin |
 | Men's T20Is between full members | bat | Travis Head | opener | +1.51 ± 1.18 | +0.98 ± 1.08 | clearly positive | within margin |
-| Men's T20Is between full members | bat | Tim Seifert | opener | +1.95 ± 1.64 | +0.99 ± 1.46 | clearly positive | within margin |
+| Men's T20Is between full members | bat | Tim Seifert | opener | +1.95 ± 1.64 | +0.98 ± 1.45 | clearly positive | within margin |
 | Men's T20Is between full members | bat | Shivam Dube | finisher | +0.62 ± 0.90 | +1.05 ± 0.94 | within margin | clearly positive |
-| Men's T20Is between full members | bat | Dewald Brevis | middle order | +0.91 ± 1.05 | +1.12 ± 1.09 | within margin | clearly positive |
-| Men's T20Is between full members | bat | Philip Salt | opener | +2.69 ± 1.81 | +1.47 ± 1.60 | clearly positive | within margin |
-| Men's T20Is between full members | bat | Rovman Powell | middle order | +0.88 ± 1.48 | +1.56 ± 1.53 | within margin | clearly positive |
+| Men's T20Is between full members | bat | Philip Salt | opener | +2.69 ± 1.81 | +1.46 ± 1.60 | clearly positive | within margin |
+| Men's T20Is between full members | bat | Rovman Powell | middle order | +0.88 ± 1.48 | +1.55 ± 1.53 | within margin | clearly positive |
 | Men's T20Is between full members | bat | Mitch Marsh | opener | +3.08 ± 2.83 | +2.41 ± 2.71 | clearly positive | within margin |
-| Men's T20Is between full members | bowl | Shadab Khan | mostly middle | -1.26 ± 1.18 | -1.17 ± 1.18 | clearly negative | within margin |
+| Men's T20Is between full members | bowl | Shadab Khan | mostly middle | -1.26 ± 1.18 | -1.16 ± 1.18 | clearly negative | within margin |
 | Men's T20Is between full members | bowl | Aiden Markram | mostly middle | -0.71 ± 0.70 | -0.65 ± 0.69 | clearly negative | within margin |
 | Men's T20Is between full members | bowl | Mahedi Hasan | mostly middle | +1.49 ± 1.72 | +1.74 ± 1.73 | within margin | clearly positive |
-| Men's T20Is between full members | bowl | Mustafizur Rahman | mostly death | +1.63 ± 1.66 | +1.84 ± 1.65 | within margin | clearly positive |
-| Women's T20Is between full members | bat | RMVD Gunaratne | opener | -0.95 ± 1.07 | -1.58 ± 1.00 | within margin | clearly negative |
+| Women's T20Is between full members | bat | RMVD Gunaratne | opener | -0.95 ± 1.07 | -1.59 ± 1.00 | within margin | clearly negative |
 | Women's T20Is between full members | bat | Tazmin Brits | opener | +0.13 ± 1.44 | -1.49 ± 1.26 | within margin | clearly negative |
-| Women's T20Is between full members | bat | Nadine de Klerk | finisher | -1.88 ± 1.57 | -1.42 ± 1.60 | clearly negative | within margin |
+| Women's T20Is between full members | bat | Nadine de Klerk | finisher | -1.88 ± 1.57 | -1.41 ± 1.60 | clearly negative | within margin |
 | Women's T20Is between full members | bat | K Ndlovu | opener | -0.72 ± 0.91 | -1.30 ± 0.93 | within margin | clearly negative |
-| Women's T20Is between full members | bat | GWHM Perera | middle order | -0.71 ± 0.78 | -0.93 ± 0.77 | within margin | clearly negative |
-| Women's T20Is between full members | bat | GE Plimmer | opener | -0.31 ± 1.01 | -0.93 ± 0.85 | within margin | clearly negative |
-| Women's T20Is between full members | bat | Shawaal Zulfiqar | opener | -0.35 ± 0.80 | -0.89 ± 0.76 | within margin | clearly negative |
-| Women's T20Is between full members | bat | Shamima Sultana | opener | -0.48 ± 0.63 | -0.82 ± 0.66 | within margin | clearly negative |
-| Women's T20Is between full members | bat | AC Jayangani | opener | +2.16 ± 2.07 | +0.56 ± 1.90 | clearly positive | within margin |
-| Women's T20Is between full members | bat | Smriti Mandhana | opener | +3.07 ± 1.73 | +0.95 ± 1.50 | clearly positive | within margin |
+| Women's T20Is between full members | bat | GE Plimmer | opener | -0.38 ± 1.03 | -1.06 ± 0.87 | within margin | clearly negative |
+| Women's T20Is between full members | bat | GWHM Perera | middle order | -0.71 ± 0.78 | -0.94 ± 0.77 | within margin | clearly negative |
+| Women's T20Is between full members | bat | Shamima Sultana | opener | -0.48 ± 0.63 | -0.83 ± 0.66 | within margin | clearly negative |
+| Women's T20Is between full members | bat | Nahida Akter | finisher | -0.81 ± 0.63 | -0.61 ± 0.62 | clearly negative | within margin |
+| Women's T20Is between full members | bat | Tuba Hassan | finisher | -0.69 ± 0.66 | -0.42 ± 0.67 | clearly negative | within margin |
+| Women's T20Is between full members | bat | Jannillea Glasgow | finisher | -0.46 ± 0.41 | -0.23 ± 0.43 | clearly negative | within margin |
+| Women's T20Is between full members | bat | AC Jayangani | opener | +2.16 ± 2.07 | +0.55 ± 1.90 | clearly positive | within margin |
+| Women's T20Is between full members | bat | Smriti Mandhana | opener | +3.07 ± 1.73 | +0.94 ± 1.50 | clearly positive | within margin |
+| Women's T20Is between full members | bat | Muneeba Ali | opener | +1.96 ± 1.87 | +0.95 ± 1.71 | clearly positive | within margin |
 | Women's T20Is between full members | bat | SIR Dunkley | opener | +1.63 ± 1.31 | +0.97 ± 1.17 | clearly positive | within margin |
-| Women's T20Is between full members | bat | Muneeba Ali | opener | +2.08 ± 1.85 | +1.05 ± 1.69 | clearly positive | within margin |
-| Women's T20Is between full members | bat | Georgia Wareham | finisher | +0.99 ± 1.17 | +1.19 ± 1.19 | within margin | clearly positive |
-| Women's T20Is between full members | bat | Sophie Ecclestone | finisher | +1.27 ± 1.33 | +1.44 ± 1.32 | within margin | clearly positive |
-| Women's T20Is between full members | bat | Beth Mooney | opener | +3.53 ± 2.05 | +1.79 ± 1.84 | clearly positive | within margin |
-| Women's T20Is between full members | bat | Heather Knight | middle order | +1.53 ± 1.72 | +1.89 ± 1.75 | within margin | clearly positive |
-| Women's T20Is between full members | bat | Orla Prendergast | top order | +1.65 ± 1.70 | +2.04 ± 1.74 | within margin | clearly positive |
-| Women's T20Is between full members | bowl | Nadine de Klerk | mostly middle | -2.41 ± 2.30 | -2.01 ± 2.31 | clearly negative | within margin |
+| Women's T20Is between full members | bat | Georgia Wareham | finisher | +0.99 ± 1.17 | +1.21 ± 1.19 | within margin | clearly positive |
+| Women's T20Is between full members | bat | Sophie Ecclestone | finisher | +1.27 ± 1.33 | +1.45 ± 1.32 | within margin | clearly positive |
+| Women's T20Is between full members | bat | Beth Mooney | opener | +3.53 ± 2.05 | +1.78 ± 1.84 | clearly positive | within margin |
+| Women's T20Is between full members | bat | Heather Knight | middle order | +1.53 ± 1.72 | +1.83 ± 1.75 | within margin | clearly positive |
+| Women's T20Is between full members | bat | Orla Prendergast | top order | +1.65 ± 1.70 | +2.07 ± 1.74 | within margin | clearly positive |
+| Women's T20Is between full members | bowl | Nadine de Klerk | mostly middle | -2.41 ± 2.30 | -2.00 ± 2.31 | clearly negative | within margin |
+| Women's T20Is between full members | bowl | Fatima Sana | mostly powerplay | -2.43 ± 2.02 | -1.85 ± 2.02 | clearly negative | within margin |
 | Women's T20Is between full members | bowl | Arundhati Reddy | mostly middle | -1.60 ± 1.37 | -1.29 ± 1.37 | clearly negative | within margin |
-| Women's T20Is between full members | bowl | Rosemary Mair | mostly powerplay | -1.33 ± 1.26 | -0.93 ± 1.26 | clearly negative | within margin |
-| Women's T20Is between full members | bowl | Kranti Goud | mostly powerplay | -0.56 ± 0.53 | -0.31 ± 0.53 | clearly negative | within margin |
-| Women's T20Is between full members | bowl | Rabeya Khan | mostly middle | +1.34 ± 1.47 | +1.68 ± 1.48 | within margin | clearly positive |
-| Women's T20Is between full members | bowl | Linsey Smith | mostly powerplay | +1.58 ± 1.66 | +1.92 ± 1.67 | within margin | clearly positive |
+| Women's T20Is between full members | bowl | Chinelle Henry | mostly powerplay | -1.27 ± 1.17 | -0.86 ± 1.18 | clearly negative | within margin |
+| Women's T20Is between full members | bowl | Kranti Goud | mostly powerplay | -0.56 ± 0.53 | -0.32 ± 0.53 | clearly negative | within margin |
+| Women's T20Is between full members | bowl | Linsey Smith | mostly powerplay | +1.58 ± 1.66 | +1.91 ± 1.67 | within margin | clearly positive |
 | WPL | bat | Phoebe Litchfield | top order | -0.44 ± 0.69 | -0.76 ± 0.62 | within margin | clearly negative |
 | WPL | bat | Annabel Sutherland | middle order | -0.49 ± 0.50 | -0.57 ± 0.49 | within margin | clearly negative |
 | WPL | bat | Meg Lanning | opener | +1.92 ± 1.41 | +0.43 ± 1.27 | clearly positive | within margin |
@@ -554,15 +554,15 @@ Biggest gaps (2023-26):
 - Men's T20Is between full members: **Ish Sodhi** (New Zealand) is 23 of 119 on swing but 111 on runs (118 runs, +0.78 wins).
 - Men's T20Is between full members: **Akeal Hosein** (West Indies) is 30 of 119 on swing but 108 on runs (172 runs, +0.66 wins).
 - Men's T20Is between full members: **Richard Ngarava** (Zimbabwe) is 46 of 119 on swing but 118 on runs (59 runs, +0.28 wins).
-- Men's T20Is between full members: **Towhid Hridoy** (Bangladesh) is 101 of 119 on swing but 18 on runs (1146 runs, -0.55 wins).
-- Men's T20Is between full members: **Ryan Burl** (Zimbabwe) is 118 of 119 on swing but 37 on runs (788 runs, -1.32 wins).
+- Men's T20Is between full members: **Towhid Hridoy** (Bangladesh) is 98 of 119 on swing but 18 on runs (1170 runs, -0.50 wins).
+- Men's T20Is between full members: **Ryan Burl** (Zimbabwe) is 118 of 119 on swing but 38 on runs (788 runs, -1.32 wins).
 - Men's T20Is between full members: **Sikandar Raza** (Zimbabwe) is 104 of 119 on swing but 25 on runs (1055 runs, -0.70 wins).
-- Men's T20Is between full members: **Abhishek Sharma** (India) is 26 of 90 on swing but 83 on wickets (12 wickets, +0.17 wins).
-- Men's T20Is between full members: **Rachin Ravindra** (New Zealand) is 22 of 90 on swing but 78 on wickets (17 wickets, +0.29 wins).
-- Men's T20Is between full members: **Brian Bennett** (Zimbabwe) is 35 of 90 on swing but 89 on wickets (7 wickets, +0.06 wins).
-- Men's T20Is between full members: **Romario Shepherd** (West Indies) is 88 of 90 on swing but 11 on wickets (54 wickets, -1.39 wins).
-- Men's T20Is between full members: **Haris Rauf** (Pakistan) is 81 of 90 on swing but 13 on wickets (52 wickets, -0.92 wins).
-- Men's T20Is between full members: **Jason Holder** (West Indies) is 80 of 90 on swing but 17 on wickets (49 wickets, -0.91 wins).
+- Men's T20Is between full members: **Abhishek Sharma** (India) is 26 of 91 on swing but 85 on wickets (12 wickets, +0.17 wins).
+- Men's T20Is between full members: **Rachin Ravindra** (New Zealand) is 22 of 91 on swing but 78 on wickets (17 wickets, +0.29 wins).
+- Men's T20Is between full members: **Brian Bennett** (Zimbabwe) is 35 of 91 on swing but 90 on wickets (7 wickets, +0.06 wins).
+- Men's T20Is between full members: **Romario Shepherd** (West Indies) is 89 of 91 on swing but 11 on wickets (54 wickets, -1.39 wins).
+- Men's T20Is between full members: **Rishad Hossain** (Bangladesh) is 83 of 91 on swing but 7 on wickets (59 wickets, -1.06 wins).
+- Men's T20Is between full members: **Haris Rauf** (Pakistan) is 81 of 91 on swing but 13 on wickets (52 wickets, -0.92 wins).
 - IPL: **Ashutosh Sharma** (Delhi Capitals) is 20 of 100 on swing but 63 on runs (564 runs, +1.20 wins).
 - IPL: **Dinesh Karthik** (Royal Challengers Bengaluru) is 29 of 100 on swing but 71 on runs (466 runs, +0.64 wins).
 - IPL: **Sameer Rizvi** (Delhi Capitals) is 33 of 100 on swing but 75 on runs (424 runs, +0.53 wins).
@@ -587,18 +587,18 @@ Biggest gaps (2023-26):
 - WPL: **Nat Sciver-Brunt** (Mumbai Indians) is 40 of 42 on swing but 4 on wickets (40 wickets, -1.83 wins).
 - WPL: **Ashleigh Gardner** (Gujarat Giants) is 41 of 42 on swing but 9 on wickets (31 wickets, -1.83 wins).
 - WPL: **Deepti Sharma** (UP Warriorz) is 29 of 42 on swing but 7 on wickets (34 wickets, -0.66 wins).
-- Women's T20Is between full members: **Sophie Ecclestone** (England) is 18 of 100 on swing but 84 on runs (203 runs, +1.27 wins).
-- Women's T20Is between full members: **Sinalo Jafta** (South Africa) is 33 of 100 on swing but 99 on runs (114 runs, +0.51 wins).
-- Women's T20Is between full members: **EMKNH Senavirathna** (Sri Lanka) is 30 of 100 on swing but 94 on runs (135 runs, +0.66 wins).
-- Women's T20Is between full members: **Nigar Sultana** (Bangladesh) is 94 of 100 on swing but 19 on runs (1101 runs, -1.40 wins).
-- Women's T20Is between full members: **Sobhana Mostary** (Bangladesh) is 100 of 100 on swing but 32 on runs (724 runs, -2.18 wins).
-- Women's T20Is between full members: **Nadine de Klerk** (South Africa) is 99 of 100 on swing but 47 on runs (587 runs, -1.88 wins).
-- Women's T20Is between full members: **Suzie Bates** (New Zealand) is 7 of 87 on swing but 86 on wickets (7 wickets, +1.08 wins).
-- Women's T20Is between full members: **Shafali Verma** (India) is 19 of 87 on swing but 76 on wickets (11 wickets, +0.31 wins).
-- Women's T20Is between full members: **Ellyse Perry** (Australia) is 13 of 87 on swing but 68 on wickets (14 wickets, +0.62 wins).
-- Women's T20Is between full members: **Fatima Sana** (Pakistan) is 86 of 87 on swing but 13 on wickets (51 wickets, -1.74 wins).
-- Women's T20Is between full members: **Nadine de Klerk** (South Africa) is 87 of 87 on swing but 29 on wickets (34 wickets, -2.41 wins).
-- Women's T20Is between full members: **Ayabonga Khaka** (South Africa) is 80 of 87 on swing but 24 on wickets (40 wickets, -1.27 wins).
+- Women's T20Is between full members: **Sophie Ecclestone** (England) is 18 of 103 on swing but 87 on runs (203 runs, +1.27 wins).
+- Women's T20Is between full members: **Sinalo Jafta** (South Africa) is 34 of 103 on swing but 102 on runs (114 runs, +0.51 wins).
+- Women's T20Is between full members: **EMKNH Senavirathna** (Sri Lanka) is 31 of 103 on swing but 98 on runs (135 runs, +0.66 wins).
+- Women's T20Is between full members: **Nigar Sultana** (Bangladesh) is 98 of 103 on swing but 17 on runs (1165 runs, -1.49 wins).
+- Women's T20Is between full members: **Sobhana Mostary** (Bangladesh) is 103 of 103 on swing but 33 on runs (746 runs, -2.19 wins).
+- Women's T20Is between full members: **Sidra Ameen** (Pakistan) is 95 of 103 on swing but 38 on runs (677 runs, -1.18 wins).
+- Women's T20Is between full members: **Suzie Bates** (New Zealand) is 6 of 88 on swing but 87 on wickets (7 wickets, +1.08 wins).
+- Women's T20Is between full members: **Ellyse Perry** (Australia) is 14 of 88 on swing but 71 on wickets (14 wickets, +0.62 wins).
+- Women's T20Is between full members: **Shafali Verma** (India) is 20 of 88 on swing but 77 on wickets (11 wickets, +0.31 wins).
+- Women's T20Is between full members: **Fatima Sana** (Pakistan) is 88 of 88 on swing but 12 on wickets (52 wickets, -2.43 wins).
+- Women's T20Is between full members: **Ayabonga Khaka** (South Africa) is 82 of 88 on swing but 24 on wickets (40 wickets, -1.27 wins).
+- Women's T20Is between full members: **Nadine de Klerk** (South Africa) is 87 of 88 on swing but 31 on wickets (34 wickets, -2.41 wins).
 
 Patterns worth a storyline (to check on video before saying on air):
 - Some leading wicket-takers come out negative (Arshdeep Singh, Romario Shepherd, Haris Rauf, Natalie Sciver-Brunt,

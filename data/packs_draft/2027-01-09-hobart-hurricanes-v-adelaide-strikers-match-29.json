@@ -20,7 +20,7 @@
   "notes": null,
   "slug": "2027-01-09-hobart-hurricanes-v-adelaide-strikers-match-29"
  },
- "dataThrough": "2026-12-07",
+ "dataThrough": "2026-12-16",
  "scope": "in the BBL",
  "squads": {
   "Hobart Hurricanes": {
@@ -137,6 +137,13 @@
   ],
   "Adelaide Strikers": [
    {
+    "date": "2026-12-16",
+    "opp": "Sydney Thunder",
+    "res": "W",
+    "result": "Adelaide Strikers won by 18 runs",
+    "supplement": false
+   },
+   {
     "date": "2026-01-17",
     "opp": "Melbourne Renegades",
     "res": "W",
@@ -162,13 +169,6 @@
     "opp": "Hobart Hurricanes",
     "res": "L",
     "result": "Hobart Hurricanes won by 37 runs",
-    "supplement": false
-   },
-   {
-    "date": "2026-01-06",
-    "opp": "Sydney Thunder",
-    "res": "W",
-    "result": "Adelaide Strikers won by 6 runs",
     "supplement": false
    }
   ]
@@ -292,44 +292,44 @@
    "Adelaide Strikers": {
     "batting": {
      "death": {
-      "rr": 7.53,
-      "wkts": 18,
-      "balls": 161
+      "rr": 8.15,
+      "wkts": 17,
+      "balls": 159
      },
      "middle": {
-      "rr": 7.13,
+      "rr": 7.38,
       "wkts": 32,
-      "balls": 577
+      "balls": 583
      },
      "powerplay": {
-      "rr": 8.22,
-      "wkts": 14,
+      "rr": 8.45,
+      "wkts": 12,
       "balls": 240
      },
      "surge": {
-      "rr": 10.29,
-      "wkts": 11,
+      "rr": 10.74,
+      "wkts": 10,
       "balls": 119
      }
     },
     "bowling": {
      "death": {
-      "rr": 8.39,
-      "wkts": 18,
-      "balls": 166
+      "rr": 8.7,
+      "wkts": 20,
+      "balls": 178
      },
      "middle": {
-      "rr": 7.13,
-      "wkts": 35,
-      "balls": 618
+      "rr": 7.19,
+      "wkts": 33,
+      "balls": 606
      },
      "powerplay": {
-      "rr": 9.0,
-      "wkts": 11,
+      "rr": 9.57,
+      "wkts": 10,
       "balls": 240
      },
      "surge": {
-      "rr": 10.49,
+      "rr": 10.75,
       "wkts": 7,
       "balls": 115
      }
@@ -367,11 +367,11 @@
   "Adelaide Strikers": {
    "matches": 10,
    "pace": {
-    "runs": 426,
-    "balls": 347,
-    "outs": 25,
-    "sr": 122.77,
-    "avg": 17.04
+    "runs": 455,
+    "balls": 349,
+    "outs": 23,
+    "sr": 130.37,
+    "avg": 19.78
    },
    "spin": {
     "runs": 126,
@@ -381,11 +381,11 @@
     "avg": 21.0
    },
    "unknown": {
-    "runs": 787,
-    "balls": 639,
-    "outs": 41,
-    "sr": 123.16,
-    "avg": 19.2
+    "runs": 822,
+    "balls": 643,
+    "outs": 39,
+    "sr": 127.84,
+    "avg": 21.08
    }
   }
  },
@@ -642,18 +642,18 @@
     "player": "MW Short",
     "official": null,
     "data_since": "2014",
-    "matches": 93,
-    "runs": 2466,
-    "balls": 1738,
-    "outs": 85,
-    "sr": 141.89,
-    "wkts": 38,
-    "balls_bowled": 984,
-    "econ": 7.64,
+    "matches": 94,
+    "runs": 2544,
+    "balls": 1778,
+    "outs": 86,
+    "sr": 143.08,
+    "wkts": 39,
+    "balls_bowled": 1002,
+    "econ": 7.69,
     "last10": {
      "inns": 10,
-     "runs": 280,
-     "balls": 211
+     "runs": 343,
+     "balls": 240
     }
    },
    {
@@ -696,14 +696,14 @@
     "player": "L Pope",
     "official": null,
     "data_since": "2018",
-    "matches": 50,
+    "matches": 51,
     "runs": 14,
     "balls": 37,
     "outs": 7,
     "sr": 37.84,
-    "wkts": 62,
-    "balls_bowled": 984,
-    "econ": 8.38,
+    "wkts": 63,
+    "balls_bowled": 1002,
+    "econ": 8.4,
     "last10": {
      "inns": 10,
      "runs": 14,
@@ -714,54 +714,54 @@
     "player": "L Scott",
     "official": null,
     "data_since": "2020",
-    "matches": 18,
-    "runs": 410,
-    "balls": 300,
+    "matches": 19,
+    "runs": 445,
+    "balls": 327,
     "outs": 11,
-    "sr": 136.67,
+    "sr": 136.09,
     "wkts": 7,
     "balls_bowled": 139,
     "econ": 9.54,
     "last10": {
      "inns": 10,
-     "runs": 310,
-     "balls": 223
+     "runs": 294,
+     "balls": 218
     }
    },
    {
     "player": "BA Stokes",
     "official": null,
     "data_since": "2015",
-    "matches": 4,
-    "runs": 128,
-    "balls": 82,
-    "outs": 4,
-    "sr": 156.1,
+    "matches": 5,
+    "runs": 162,
+    "balls": 108,
+    "outs": 5,
+    "sr": 150.0,
     "wkts": 3,
-    "balls_bowled": 30,
-    "econ": 12.2,
+    "balls_bowled": 48,
+    "econ": 11.75,
     "last10": {
-     "inns": 4,
-     "runs": 128,
-     "balls": 82
+     "inns": 5,
+     "runs": 162,
+     "balls": 108
     }
    },
    {
     "player": "MS Chapman",
     "official": null,
-    "data_since": null,
-    "matches": 0,
-    "runs": 0,
-    "balls": 0,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 49,
+    "balls": 17,
     "outs": 0,
-    "sr": null,
+    "sr": 288.24,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
-     "inns": 0,
-     "runs": 0,
-     "balls": 0
+     "inns": 1,
+     "runs": 49,
+     "balls": 17
     }
    },
    {
@@ -793,6 +793,18 @@
  "facts": {
   "top": [
    {
+    "id": "ddd159c2bf79",
+    "kind": "type drought",
+    "text": "L Scott has faced 58 balls of pace in a row without being out to it, scoring 77 in the BBL (data since 2011).",
+    "sample": "105 balls v pace (known types only)",
+    "score": 1.5,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-06"
+   },
+   {
     "id": "ebae9ec1eac1",
     "kind": "fixture record",
     "text": "The highest total in Hobart Hurricanes v Adelaide Strikers matches in the BBL (data since 2011) is 230/3 by Adelaide Strikers (2023).",
@@ -817,7 +829,7 @@
     "period_from": "2011-12-28"
    }
   ],
-  "all_count": 3,
+  "all_count": 4,
   "dropped": []
  },
  "checks": [

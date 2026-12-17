@@ -8,8 +8,8 @@
 | team2_name                   = Bangladesh
 | from_date                    = 15 November
 | to_date                      = 13 December 2026
-| team1_captain                = [[Temba Bavuma]]{{efn|[[Aiden Markram]] captained South Africa in the 2nd Test.}} <small>(Tests)</small> <br />[[Keshav Maharaj]] <small>(ODIs)</small> <br />[[Bjorn Fortuin]] <small>(T20Is)</small>
-| team2_captain                = [[Najmul Hossain Shanto]] <small>(Tests)</small> [[Litton Das]] <small>(ODIs & T20Is)</small>
+| team1_captain                = [[Temba Bavuma]]{{efn|[[Aiden Markram]] captained South Africa in the 2nd Test.}} <small>(Tests)</small> <hr />[[Keshav Maharaj]] <small>(ODIs)</small> <hr />[[Bjorn Fortuin]] <small>(T20Is)</small>
+| team2_captain                = [[Najmul Hossain Shanto]] <small>(Tests)</small><hr /> [[Litton Das]] <small>(ODIs & T20Is)</small>
 | no_of_tests                  = 2
 | team1_tests_won              = 2
 | team2_tests_won              = 0
@@ -27,16 +27,16 @@
 | team2_ODIs_most_wickets      = [[Mustafizur Rahman]] (5)
 | player_of_ODI_series        = [[Tristan Stubbs]] (SA)
 | no_of_twenty20s              = 3
-| team1_twenty20s_won          = 
-| team2_twenty20s_won          = 
-| team1_twenty20s_most_runs    = 
-| team2_twenty20s_most_runs    = 
-| team1_twenty20s_most_wickets = 
-| team2_twenty20s_most_wickets = 
-| player_of_twenty20s_series   = 
+| team1_twenty20s_won          = 1
+| team2_twenty20s_won          = 0
+| team1_twenty20s_most_runs    = [[Dewald Brevis]] (125) 
+| team2_twenty20s_most_runs    = [[Tanzid Hasan]] (104)
+| team1_twenty20s_most_wickets = [[Nqobani Mokoena]] (3)
+| team2_twenty20s_most_wickets = [[Nasum Ahmed]] (3)
+| player_of_twenty20_series    =[[Dewald Brevis]] (SA)
 }}
 
-The [[Bangladesh national cricket team|Bangladesh cricket team]] is touring [[South Africa]] in November and December 2026 to play two [[Test cricket|Test matches]], three [[One Day International|One Day Internationals]] (ODI) and three [[Twenty20 International]] (T20I).<ref>{{cite web|url=https://www.icc-cricket.com/news/south-africa-unveil-schedule-for-key-wtc-series |title=South Africa unveil schedule for key WTC series home season |work=[[International Cricket Council]] |access-date=29 March 2026}}</ref><ref>{{cite web|url=https://www.cricinfo.com/story/early-season-cape-town-test-headlines-south-africa-s-2026-27-home-season-1525568 |title=Early-season Cape Town Test headlines SA's 2026-27 home season |work=[[Cricinfo]] |access-date=29 March 2026}}</ref><ref>{{cite web|url=https://cricket.co.za/csa-announces-unmissable-2026-27-home-season-for-the-proteas-men/ |title=CSA announces unmissable 2026/27 home season for the Proteas Men |work=[[Cricket South Africa]] |access-date=29 March 2026}}</ref> The Test series forms part of the [[2025–2027 World Test Championship|2025–27 WTC cycle]].<ref>{{cite web |title=Men's Future Tours Program |url=https://resources.pulse.icc-cricket.com/ICC/document/2022/08/17/9ecd5af8-4657-475f-ae1e-733b04f69750/Men-s-FTP-upto-2027.pdf |access-date=2 April 2025 |work=[[International Cricket Council]]}}</ref> In February 2026, the [[Cricket South Africa]] (CSA) confirmed the fixtures for the tour, as a part of the 2026 home international season.<ref>{{cite web|url=https://www.cricbuzz.com/cricket-news/137848/south-africa-announce-schedule-for-bumper-mens-home-summer-australia-bangladesh-england-sa-home-summer-sa-vs-aus-sa-vs-eng-sa-vs-ban-2026-cricbuzzcom |title=South Africa announce schedule for bumper men's home summer |work=[[Cricbuzz]] |access-date=29 March 2026}}</ref>
+The [[Bangladesh national cricket team|Bangladesh cricket team]] toured [[South Africa]] in November and December 2026 to play two [[Test cricket|Test matches]], three [[One Day International|One Day Internationals]] (ODI) and three [[Twenty20 International]] (T20I).<ref>{{cite web|url=https://www.icc-cricket.com/news/south-africa-unveil-schedule-for-key-wtc-series |title=South Africa unveil schedule for key WTC series home season |work=[[International Cricket Council]] |access-date=29 March 2026}}</ref><ref>{{cite web|url=https://www.cricinfo.com/story/early-season-cape-town-test-headlines-south-africa-s-2026-27-home-season-1525568 |title=Early-season Cape Town Test headlines SA's 2026-27 home season |work=[[Cricinfo]] |access-date=29 March 2026}}</ref><ref>{{cite web|url=https://cricket.co.za/csa-announces-unmissable-2026-27-home-season-for-the-proteas-men/ |title=CSA announces unmissable 2026/27 home season for the Proteas Men |work=[[Cricket South Africa]] |access-date=29 March 2026}}</ref> The Test series formed part of the [[2025–2027 World Test Championship|2025–27 WTC cycle]].<ref>{{cite web |title=Men's Future Tours Program |url=https://resources.pulse.icc-cricket.com/ICC/document/2022/08/17/9ecd5af8-4657-475f-ae1e-733b04f69750/Men-s-FTP-upto-2027.pdf |access-date=2 April 2025 |work=[[International Cricket Council]]}}</ref> In February 2026, the [[Cricket South Africa]] (CSA) confirmed the fixtures for the tour, as a part of the 2026 home international season.<ref>{{cite web|url=https://www.cricbuzz.com/cricket-news/137848/south-africa-announce-schedule-for-bumper-mens-home-summer-australia-bangladesh-england-sa-home-summer-sa-vs-aus-sa-vs-eng-sa-vs-ban-2026-cricbuzzcom |title=South Africa announce schedule for bumper men's home summer |work=[[Cricbuzz]] |access-date=29 March 2026}}</ref>
 
 ==Squads==
 {| class="wikitable" style="text-align:center;margin:auto" style=white-space:nowrap
@@ -71,7 +71,6 @@ The [[Bangladesh national cricket team|Bangladesh cricket team]] is touring [[So
 * [[Keshav Maharaj]] ([[Captain (cricket)|c]])
 * [[Dewald Brevis]]
 * [[Corbin Bosch]]
-* <s>[[Gerald Coetzee]]</s>
 * [[Quinton de Kock]]
 * [[Tony de Zorzi]]
 * [[Bjorn Fortuin]]
@@ -84,24 +83,25 @@ The [[Bangladesh national cricket team|Bangladesh cricket team]] is touring [[So
 * [[Sinethemba Qeshile]]
 * [[Tristan Stubbs]]
 * [[Tiaan van Vuuren]]
+* <s>[[Gerald Coetzee]]</s>
 |
 * [[Bjorn Fortuin]] ([[Captain (cricket)|c]])
 * [[JJ Basson]]
 * [[Dewald Brevis]]
 * [[Matthew Breetzke]]
 * [[Eathan Bosch]]
-* <s>[[Gerald Coetzee]]</s>
 * [[Connor Esterhuizen]]
 * [[Donovan Ferreira]]
 * [[Jordan Hermann]]
 * [[Duan Jansen]]
-* <s>[[Kwena Maphaka]]</s>
 * [[Nqobani Mokoena]]
 * [[Nqaba Peter]]
-* <s>[[Lhuan-dre Pretorius]]</s>
 * [[Sinethemba Qeshile]]
 * [[Tristan Stubbs]]
 * [[Prenelan Subrayen]]
+* <s>[[Gerald Coetzee]]</s>
+* <s>[[Kwena Maphaka]]</s>
+* <s>[[Lhuan-dre Pretorius]]</s>
 |
 * [[Najmul Hossain Shanto]] ([[Captain (cricket)|c]])
 * [[Mehidy Hasan Miraz]] ([[Captain (cricket)#Vice-captain|vc]])
@@ -110,7 +110,7 @@ The [[Bangladesh national cricket team|Bangladesh cricket team]] is touring [[So
 * [[Jaker Ali]] ([[Wicket-keeper|wk]])
 * [[Litton Das]] ([[Wicket-keeper|wk]])
 * [[Mominul Haque]]
-* [[Tanzid Hasan]]
+* [[Tanzid Hasan Tamim]]
 * [[Ebadot Hossain]]
 * [[Towhid Hridoy]]
 * [[Mahfijul Islam]]
@@ -127,7 +127,7 @@ The [[Bangladesh national cricket team|Bangladesh cricket team]] is touring [[So
 * [[Jaker Ali]] ([[Wicket-keeper|wk]])
 * [[Yasir Ali (Bangladeshi cricketer)|Yasir Ali]]
 * [[Parvez Hossain Emon]]
-* [[Tanzid Hasan]]
+* [[Tanzid Hasan Tamim]]
 * [[Rishad Hossain]]
 * [[Shoriful Islam]]
 * [[Tanvir Islam]]
@@ -143,7 +143,7 @@ The [[Bangladesh national cricket team|Bangladesh cricket team]] is touring [[So
 * [[Yasir Ali (Bangladeshi cricketer)|Yasir Ali]]
 * [[Parvez Hossain Emon]]
 * [[Mahedi Hasan]]
-* [[Tanzid Hasan]]
+* [[Tanzid Hasan Tamim]]
 * [[Saif Hassan]]
 * [[Shamim Hossain]]
 * [[Rishad Hossain]]
@@ -306,22 +306,21 @@ On 26 November, [[Gerald Coetzee]] and [[Kwena Maphaka]] were ruled out of the O
 | date = 10 December 2026
 | time = 18:00
 | night = Y
-| team1 = {{cr-rt|SA}}
-| team2 = {{cr|BAN}}
-| score1 = 
-| runs1 = 
-| wickets1 = 
-| score2 = 
-| runs2 = 
-| wickets2 = 
-| result = 
+| team1 = {{cr-rt|BAN}}
+| team2 = {{cr|SA}}
+| score1 = 208/4 (20 overs)
+| runs1 = [[Tanzid Hasan]] 100[[not out|*]] (58)
+| wickets1 = [[Nqobani Mokoena]] 2/39 (4 overs)
+| score2 = 214/3 (19.3 overs)
+| runs2 = [[Jordan Hermann]] 82 (42)
+| wickets2 = [[Mustafizur Rahman]] 1/27 (4 overs)
+| result = South Africa won by 7 wickets
 | report = [https://www.cricinfo.com/ci/engine/match/1525667.html Scorecard]
 | venue = [[De Beers Diamond Oval]], [[Kimberley, South Africa|Kimberley]]
 | umpires = [[Stephen Harris (umpire)|Stephen Harris]] (SA) and [[Bongani Jele]] (SA)
-| motm = 
-| toss = 
-| rain = 
-| notes = 
+| motm = [[Jordan Hermann]] (SA)
+| toss = South Africa won the toss and elected to field.
+| notes = [[Tanzid Hasan]] (Ban) scored his maiden [[Century (cricket)|century]] in T20Is, thus becoming only the second player from Bangladesh with [[List of cricketers with centuries in all international formats|centuries in all three formats]].<ref>{{Cite web |title=Tanzid joins Tamim in Bangladesh's three-format century club |url=https://www.dhakatribune.com/sport/cricket/427294/tanzid-joins-tamim-in-bangladesh-s-three-format |access-date=2026-12-10 |website=[[Dhaka Tribune]]}}</ref>
 }}
 
 ===2nd T20I===
@@ -331,42 +330,43 @@ On 26 November, [[Gerald Coetzee]] and [[Kwena Maphaka]] were ruled out of the O
 | daynight = 
 | team1 = {{cr-rt|SA}}
 | team2 = {{cr|BAN}}
-| score1 = 
-| runs1 = 
-| wickets1 = 
+| score1 = 215/4 (20 overs)
+| runs1 = [[Donovan Ferreira]] 100[[not out|*]] (50)
+| wickets1 = [[Nasum Ahmed]] 2/20 (4 overs)
 | score2 = 
 | runs2 = 
 | wickets2 = 
-| result = 
+| result = No result
 | report = [https://www.cricinfo.com/ci/engine/match/1525668.html Scorecard]
 | venue = [[Willowmoore Park]], [[Benoni, South Africa|Benoni]]
 | umpires = [[Stephen Harris (umpire)|Stephen Harris]] (SA) and [[Arno Jacobs]] (SA)
 | motm = 
-| toss = 
-| rain = 
-| notes = 
+| toss = Bangladesh won the toss and elected to field.
+| rain = No further play was possible due to rain.
+| notes = [[Dewald Brevis]] (SA) scored his 1,000th run in T20Is.
+* [[Donovan Ferreira]] (SA) scored his maiden [[Century (cricket)|century]] in T20Is.
 }}
 
 ===3rd T20I===
 {{Single-innings cricket match
 | date = 13 December 2026
-| time = 14:30
-| daynight = 
-| team1 = {{cr-rt|SA}}
-| team2 = {{cr|BAN}}
-| score1 = 
-| runs1 = 
-| wickets1 = 
+| time = 18:00
+| night = Y
+| team1 = {{cr-rt|BAN}}
+| team2 = {{cr|SA}}
+| score1 = 32/5 (5.1 overs)
+| runs1 = [[Parvez Hossain Emon]] 14 (11)
+| wickets1 = [[Tiaan van Vuuren]] 2/1 (1 over)
 | score2 = 
 | runs2 = 
 | wickets2 = 
-| result = 
+| result = No result
 | report = [https://www.cricinfo.com/ci/engine/match/1525669.html Scorecard]
 | venue = [[Centurion Park]], [[Centurion, South Africa|Centurion]]
 | umpires = [[Lubabalo Gcuma]] (SA) and [[Bongani Jele]] (SA)
 | motm = 
-| toss = 
-| rain = 
+| toss = South Africa won the toss and elected to field.
+| rain = No play was further possible due to rain.
 | notes = 
 }}
 
@@ -389,4 +389,3 @@ On 26 November, [[Gerald Coetzee]] and [[Kwena Maphaka]] were ruled out of the O
 [[Category:Bangladeshi cricket tours of South Africa]]
 [[Category:November 2026 sports events in South Africa|Bangladeshi]]
 [[Category:December 2026 sports events in South Africa|Bangladeshi]]
-[[Category:Current cricket tours]]

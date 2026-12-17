@@ -1,5 +1,5 @@
 {
- "dataThrough": "2026-11-02",
+ "dataThrough": "2026-12-16",
  "lastSeason": "2025/26",
  "recent": [
   "2023/24",
@@ -117,7 +117,7 @@
    "19": 8
   },
   "innings": 541,
-  "unrecordedPct": 4.4
+  "unrecordedPct": 4.5
  },
  "teams": [
   {
@@ -188,7 +188,7 @@
     "runsLast": 29.6,
     "startLast": 14.0
    },
-   "streak": "5 wins",
+   "streak": "6 wins",
    "titles": [
     "2013/14",
     "2014/15",
@@ -339,7 +339,7 @@
     "runsLast": 22.5,
     "startLast": 15.0
    },
-   "streak": "1 defeat",
+   "streak": "1 win",
    "titles": [
     "2011/12",
     "2019/20",
@@ -485,7 +485,7 @@
     "runsLast": 21.1,
     "startLast": 15.0
    },
-   "streak": "1 defeat",
+   "streak": "2 defeats",
    "titles": [
     "2012/13",
     "2023/24"
@@ -559,7 +559,7 @@
     "runsLast": 20.4,
     "startLast": 13.0
    },
-   "streak": "1 win",
+   "streak": "2 wins",
    "titles": [
     "2017/18"
    ]
@@ -632,7 +632,7 @@
     "runsLast": 20.7,
     "startLast": 16.0
    },
-   "streak": "4 defeats",
+   "streak": "5 defeats",
    "titles": [
     "2018/19"
    ]
@@ -705,7 +705,7 @@
     "runsLast": 23.0,
     "startLast": 14.0
    },
-   "streak": "1 defeat",
+   "streak": "2 defeats",
    "titles": [
     "2015/16"
    ]
@@ -2065,16 +2065,16 @@
     {
      "comp": "ILT20",
      "kind": "bat",
-     "runs": 157,
-     "sr": 141.0,
-     "balls": 111
+     "runs": 227,
+     "sr": 138.0,
+     "balls": 164
     },
     {
      "comp": "ILT20",
      "kind": "bowl",
-     "wkts": 2,
-     "econ": 9.4,
-     "balls": 114
+     "wkts": 14,
+     "econ": 8.2,
+     "balls": 306
     }
    ]
   },
@@ -2112,6 +2112,13 @@
      "runs": 349,
      "sr": 214.0,
      "balls": 163
+    },
+    {
+     "comp": "ILT20",
+     "kind": "bat",
+     "runs": 512,
+     "sr": 163.0,
+     "balls": 314
     },
     {
      "comp": "MLC",
@@ -2166,16 +2173,16 @@
     {
      "comp": "T20Is",
      "kind": "bat",
-     "runs": 88,
-     "sr": 105.0,
-     "balls": 84
+     "runs": 113,
+     "sr": 112.0,
+     "balls": 101
     },
     {
      "comp": "T20Is",
      "kind": "bowl",
-     "wkts": 31,
-     "econ": 7.8,
-     "balls": 413
+     "wkts": 41,
+     "econ": 8.3,
+     "balls": 503
     }
    ]
   },
@@ -2188,16 +2195,16 @@
     {
      "comp": "ILT20",
      "kind": "bat",
-     "runs": 120,
-     "sr": 146.0,
-     "balls": 82
+     "runs": 127,
+     "sr": 126.0,
+     "balls": 101
     },
     {
      "comp": "ILT20",
      "kind": "bowl",
-     "wkts": 15,
-     "econ": 8.4,
-     "balls": 268
+     "wkts": 28,
+     "econ": 8.6,
+     "balls": 424
     },
     {
      "comp": "CPL",
@@ -2231,9 +2238,9 @@
     {
      "comp": "ILT20",
      "kind": "bat",
-     "runs": 101,
-     "sr": 110.0,
-     "balls": 92
+     "runs": 407,
+     "sr": 139.0,
+     "balls": 293
     },
     {
      "comp": "CPL",
@@ -2267,9 +2274,9 @@
     {
      "comp": "ILT20",
      "kind": "bat",
-     "runs": 364,
-     "sr": 143.0,
-     "balls": 254
+     "runs": 532,
+     "sr": 134.0,
+     "balls": 398
     },
     {
      "comp": "CPL",
@@ -2286,6 +2293,13 @@
    "bbl16": "not in a current squad",
    "country": "Pakistan",
    "records": [
+    {
+     "comp": "ILT20",
+     "kind": "bat",
+     "runs": 225,
+     "sr": 124.0,
+     "balls": 182
+    },
     {
      "comp": "T20Is",
      "kind": "bat",
@@ -2304,9 +2318,9 @@
     {
      "comp": "ILT20",
      "kind": "bat",
-     "runs": 189,
-     "sr": 114.0,
-     "balls": 166
+     "runs": 304,
+     "sr": 115.0,
+     "balls": 264
     },
     {
      "comp": "CPL",
@@ -2392,9 +2406,9 @@
     {
      "comp": "ILT20",
      "kind": "bowl",
-     "wkts": 6,
-     "econ": 8.9,
-     "balls": 186
+     "wkts": 8,
+     "econ": 8.8,
+     "balls": 216
     },
     {
      "comp": "T20Is",
@@ -2465,9 +2479,16 @@
     {
      "comp": "ILT20",
      "kind": "bat",
-     "runs": 50,
-     "sr": 135.0,
-     "balls": 37
+     "runs": 81,
+     "sr": 133.0,
+     "balls": 61
+    },
+    {
+     "comp": "ILT20",
+     "kind": "bowl",
+     "wkts": 2,
+     "econ": 10.2,
+     "balls": 78
     },
     {
      "comp": "T20Is",
@@ -2495,8 +2516,8 @@
      "comp": "T20Is",
      "kind": "bowl",
      "wkts": 69,
-     "econ": 8.3,
-     "balls": 1081
+     "econ": 8.4,
+     "balls": 1129
     }
    ]
   },
@@ -2551,16 +2572,16 @@
     {
      "comp": "T20Is",
      "kind": "bat",
-     "runs": 484,
-     "sr": 137.0,
-     "balls": 354
+     "runs": 599,
+     "sr": 139.0,
+     "balls": 431
     },
     {
      "comp": "T20Is",
      "kind": "bowl",
-     "wkts": 24,
-     "econ": 9.9,
-     "balls": 490
+     "wkts": 31,
+     "econ": 9.4,
+     "balls": 596
     }
    ]
   },
@@ -2570,6 +2591,20 @@
    "bbl16": "not in a current squad",
    "country": "Pakistan",
    "records": [
+    {
+     "comp": "ILT20",
+     "kind": "bat",
+     "runs": 166,
+     "sr": 126.0,
+     "balls": 132
+    },
+    {
+     "comp": "ILT20",
+     "kind": "bowl",
+     "wkts": 14,
+     "econ": 7.8,
+     "balls": 276
+    },
     {
      "comp": "CPL",
      "kind": "bat",
@@ -2652,9 +2687,9 @@
     {
      "comp": "ILT20",
      "kind": "bowl",
-     "wkts": 4,
-     "econ": 8.1,
-     "balls": 102
+     "wkts": 14,
+     "econ": 7.3,
+     "balls": 294
     },
     {
      "comp": "CPL",
@@ -2786,10 +2821,10 @@
   },
   {
    "venue": "The Gabba, Brisbane",
-   "matches": 30,
-   "avg_first_inns": 174.1,
-   "bat_first_won": 15,
-   "results": 30,
+   "matches": 31,
+   "avg_first_inns": 175.8,
+   "bat_first_won": 16,
+   "results": 31,
    "highest": "258/2 Brisbane Heat",
    "highest_chase": "258 Brisbane Heat",
    "lowest_defended": "132 Brisbane Heat"
@@ -2806,11 +2841,11 @@
   },
   {
    "venue": "Manuka Oval, Canberra",
-   "matches": 23,
-   "avg_first_inns": 165.3,
-   "bat_first_won": 8,
-   "results": 23,
-   "highest": "219/7 Sydney Thunder",
+   "matches": 24,
+   "avg_first_inns": 167.7,
+   "bat_first_won": 9,
+   "results": 24,
+   "highest": "223/3 Adelaide Strikers",
    "highest_chase": "183 Sydney Thunder",
    "lowest_defended": "151 Brisbane Heat"
   },
@@ -2904,19 +2939,6 @@
     "runs_conceded": 173
    },
    {
-    "pid": "9b6e1b3f",
-    "name": "Jake Fraser-McGurk",
-    "team": "Melbourne Renegades",
-    "how": "name",
-    "matches": 1,
-    "runs": 0,
-    "balls": 5,
-    "outs": 1,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "runs_conceded": 0
-   },
-   {
     "pid": "4933f499",
     "name": "Jason Behrendorff",
     "team": "Melbourne Renegades",
@@ -2928,6 +2950,19 @@
     "wkts": 0,
     "balls_bowled": 18,
     "runs_conceded": 21
+   },
+   {
+    "pid": "9b6e1b3f",
+    "name": "Jake Fraser-McGurk",
+    "team": "Melbourne Renegades",
+    "how": "name",
+    "matches": 1,
+    "runs": 0,
+    "balls": 5,
+    "outs": 1,
+    "wkts": 0,
+    "balls_bowled": 0,
+    "runs_conceded": 0
    },
    {
     "pid": "3d8feaf8",
@@ -3005,6 +3040,14 @@
    "first": "2025-12-14",
    "last": "2026-01-25",
    "no_result": 1.0
+  },
+  {
+   "season": "2026/27",
+   "matches": 3,
+   "finals": 0,
+   "first": "2026-12-12",
+   "last": "2026-12-16",
+   "no_result": 0.0
   }
  ],
  "match1": "2026-12-12-melbourne-renegades-v-perth-scorchers-match-1",
@@ -3039,8 +3082,8 @@
  "span": "2023/24-2025/26",
  "fixtures": [
   {
-   "state": "upcoming",
-   "resultId": null,
+   "state": "result",
+   "resultId": 1545498,
    "series": "BBL|16",
    "venueFull": "MA Chidambaram Stadium",
    "date": "2026-12-12",
@@ -3055,8 +3098,8 @@
    "source": "https://www.cricket.com.au/matches/series/CA:4691/kfc-bbl-16"
   },
   {
-   "state": "upcoming",
-   "resultId": null,
+   "state": "result",
+   "resultId": 1545499,
    "series": "BBL|16",
    "venueFull": "Brisbane Cricket Ground",
    "date": "2026-12-15",
@@ -3071,8 +3114,8 @@
    "source": "https://www.cricket.com.au/matches/series/CA:4691/kfc-bbl-16"
   },
   {
-   "state": "upcoming",
-   "resultId": null,
+   "state": "result",
+   "resultId": 1545500,
    "series": "BBL|16",
    "venueFull": "Manuka Oval",
    "date": "2026-12-16",

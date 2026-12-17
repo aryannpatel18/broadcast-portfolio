@@ -149,6 +149,8 @@ def win_block(mid):
 _pidx = json.loads((SITE / "src" / "data" / "packs" / "index.json").read_text(encoding="utf-8"))
 PACKS = {x["resultId"]: x["slug"] for x in _pidx
          if x.get("resultId") and x.get("published") and (SITE / "src" / "data" / "packs" / f"{x['slug']}.json").exists()}
+# Win-chance figures are part of each page's hash, so a re-scored look-up rewrites the page (17 Dec 2026).
+WIN_HASH = {int(i): hashlib.md5((g.p_bat1.round(4).to_string() + str(TPS.get(int(i)))).encode()).hexdigest() for i, g in WL.groupby("match_id")}
 index = []
 written = 0
 for comp in sorted(M.comp.unique()):
@@ -167,7 +169,7 @@ for comp in sorted(M.comp.unique()):
         idx = {"id": mid, "date": f"{r.date:%Y-%m-%d}", "comp": comp, "compLabel": LABEL[comp], "teams": [r.team1, r.team2], "event": r.event,
                "matchNo": None if pd.isna(r.match_number) else str(r.match_number), "result": result_text(r), "venue": r.venue, "season": str(r.season)}
         index.append(idx)
-        h = hashlib.md5((VERSION + str(len(x)) + str(int(x.total_runs.sum())) + idx["result"] + str(mid in WL_IDS) + str(PACKS.get(mid))).encode()).hexdigest()
+        h = hashlib.md5((VERSION + str(len(x)) + str(int(x.total_runs.sum())) + idx["result"] + str(WIN_HASH.get(mid)) + str(PACKS.get(mid))).encode()).hexdigest()
         if man.get(str(mid)) == h and (OUT / f"{mid}.json").exists():
             continue
         page = {**idx, "format": fmt, "city": r.city, "toss": f"{r.toss_winner} won the toss and chose to {r.toss_decision}" if isinstance(r.toss_winner, str) else None,

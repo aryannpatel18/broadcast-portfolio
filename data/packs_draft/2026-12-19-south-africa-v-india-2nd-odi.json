@@ -20,16 +20,16 @@
   "notes": "CONFLICT: Cricinfo listing (via search) says Bloemfontein",
   "slug": "2026-12-19-south-africa-v-india-2nd-odi"
  },
- "dataThrough": "2026-12-07",
+ "dataThrough": "2026-12-16",
  "scope": "in ODIs",
  "squads": {
   "South Africa": {
-   "source": "players from the last 2 matches: 01 Apr 2026, 04 Apr 2026",
+   "source": "players from the last 2 matches: 04 Apr 2026, 16 Dec 2026",
    "n": 14
   },
   "India": {
-   "source": "players from the last 2 matches: 25 Oct 2026, 28 Oct 2026",
-   "n": 14
+   "source": "players from the last 2 matches: 28 Oct 2026, 16 Dec 2026",
+   "n": 15
   }
  },
  "dataGap": {
@@ -51,15 +51,22 @@
   }
  },
  "h2h": {
-  "matches": 24,
+  "matches": 25,
   "wins": {
    "South Africa": 9,
-   "India": 15
+   "India": 16
   },
   "supplement": 0,
   "other": 0,
   "since": "2017-02-15",
   "last5": [
+   {
+    "date": "2026-12-16",
+    "match_id": 1543893,
+    "venue": "Boland Park, Paarl",
+    "result": "India won by 80 runs",
+    "supplement": false
+   },
    {
     "date": "2025-11-02",
     "match_id": 1490443,
@@ -87,18 +94,18 @@
     "venue": "R Premadasa Stadium, Colombo",
     "result": "India won by 15 runs",
     "supplement": false
-   },
-   {
-    "date": "2024-06-23",
-    "match_id": 1434289,
-    "venue": "M Chinnaswamy Stadium, Bengaluru",
-    "result": "India won by 6 wickets",
-    "supplement": false
    }
   ]
  },
  "form": {
   "South Africa": [
+   {
+    "date": "2026-12-16",
+    "opp": "India",
+    "res": "L",
+    "result": "India won by 80 runs",
+    "supplement": false
+   },
    {
     "date": "2026-04-04",
     "opp": "New Zealand",
@@ -126,16 +133,16 @@
     "res": "L",
     "result": "Pakistan won by 119 runs",
     "supplement": false
-   },
-   {
-    "date": "2026-02-25",
-    "opp": "Pakistan",
-    "res": "W",
-    "result": "South Africa won by 16 runs",
-    "supplement": false
    }
   ],
   "India": [
+   {
+    "date": "2026-12-16",
+    "opp": "South Africa",
+    "res": "W",
+    "result": "India won by 80 runs",
+    "supplement": false
+   },
    {
     "date": "2026-10-28",
     "opp": "Zimbabwe",
@@ -163,18 +170,62 @@
     "res": "L",
     "result": "Australia won by 185 runs",
     "supplement": false
-   },
-   {
-    "date": "2026-02-27",
-    "opp": "Australia",
-    "res": "L",
-    "result": "Australia won by 5 wickets",
-    "supplement": false
    }
   ]
  },
  "series": {
-  "played": 0
+  "played": 1,
+  "supplement": 0,
+  "wins": {
+   "South Africa": 0,
+   "India": 1
+  },
+  "games": [
+   {
+    "date": "2026-12-16",
+    "result": "India won by 80 runs"
+   }
+  ],
+  "top_bat": [
+   {
+    "player": "H Kaur",
+    "team": "India",
+    "runs": 110,
+    "balls": 103
+   },
+   {
+    "player": "S Luus",
+    "team": "South Africa",
+    "runs": 55,
+    "balls": 62
+   },
+   {
+    "player": "JI Rodrigues",
+    "team": "India",
+    "runs": 48,
+    "balls": 45
+   }
+  ],
+  "top_bowl": [
+   {
+    "player": "N Shree Charani",
+    "team": "India",
+    "wkts": 3,
+    "runs": 27
+   },
+   {
+    "player": "M Kapp",
+    "team": "South Africa",
+    "wkts": 3,
+    "runs": 46
+   },
+   {
+    "player": "SG Satghare",
+    "team": "India",
+    "wkts": 3,
+    "runs": 52
+   }
+  ]
  },
  "captains": [
   {
@@ -206,35 +257,35 @@
    "South Africa": {
     "batting": {
      "death": {
-      "rr": 9.3,
-      "wkts": 19,
-      "balls": 316
+      "rr": 9.06,
+      "wkts": 17,
+      "balls": 312
      },
      "middle": {
-      "rr": 5.77,
-      "wkts": 40,
+      "rr": 5.71,
+      "wkts": 42,
       "balls": 1713
      },
      "powerplay": {
-      "rr": 5.63,
+      "rr": 5.59,
       "wkts": 12,
       "balls": 600
      }
     },
     "bowling": {
      "death": {
-      "rr": 7.76,
-      "wkts": 34,
-      "balls": 478
+      "rr": 7.83,
+      "wkts": 37,
+      "balls": 468
      },
      "middle": {
-      "rr": 5.6,
-      "wkts": 41,
+      "rr": 5.62,
+      "wkts": 40,
       "balls": 1793
      },
      "powerplay": {
-      "rr": 5.19,
-      "wkts": 12,
+      "rr": 5.09,
+      "wkts": 13,
       "balls": 600
      }
     },
@@ -243,35 +294,35 @@
    "India": {
     "batting": {
      "death": {
-      "rr": 7.36,
-      "wkts": 18,
-      "balls": 367
+      "rr": 7.04,
+      "wkts": 22,
+      "balls": 363
      },
      "middle": {
-      "rr": 5.75,
-      "wkts": 25,
+      "rr": 5.56,
+      "wkts": 27,
       "balls": 1405
      },
      "powerplay": {
-      "rr": 5.97,
-      "wkts": 10,
+      "rr": 6.11,
+      "wkts": 11,
       "balls": 592
      }
     },
     "bowling": {
      "death": {
-      "rr": 6.62,
+      "rr": 6.16,
       "wkts": 24,
-      "balls": 288
+      "balls": 293
      },
      "middle": {
-      "rr": 5.51,
-      "wkts": 46,
+      "rr": 5.36,
+      "wkts": 49,
       "balls": 1688
      },
      "powerplay": {
-      "rr": 5.2,
-      "wkts": 13,
+      "rr": 5.13,
+      "wkts": 12,
       "balls": 600
      }
     },
@@ -283,49 +334,49 @@
   "South Africa": {
    "matches": 10,
    "pace": {
-    "runs": 1260,
-    "balls": 1262,
-    "outs": 32,
-    "sr": 99.84,
-    "avg": 39.38
+    "runs": 1286,
+    "balls": 1298,
+    "outs": 33,
+    "sr": 99.08,
+    "avg": 38.97
    },
    "spin": {
-    "runs": 975,
-    "balls": 1082,
-    "outs": 36,
-    "sr": 90.11,
-    "avg": 27.08
+    "runs": 938,
+    "balls": 1030,
+    "outs": 32,
+    "sr": 91.07,
+    "avg": 29.31
    },
    "unknown": {
-    "runs": 321,
-    "balls": 298,
-    "outs": 1,
-    "sr": 107.72,
-    "avg": 321.0
+    "runs": 298,
+    "balls": 308,
+    "outs": 5,
+    "sr": 96.75,
+    "avg": 59.6
    }
   },
   "India": {
    "matches": 10,
    "pace": {
-    "runs": 840,
-    "balls": 914,
-    "outs": 20,
-    "sr": 91.9,
-    "avg": 42.0
+    "runs": 874,
+    "balls": 957,
+    "outs": 25,
+    "sr": 91.33,
+    "avg": 34.96
    },
    "spin": {
-    "runs": 598,
-    "balls": 711,
+    "runs": 611,
+    "balls": 723,
     "outs": 17,
-    "sr": 84.11,
-    "avg": 35.18
+    "sr": 84.51,
+    "avg": 35.94
    },
    "unknown": {
-    "runs": 812,
-    "balls": 744,
-    "outs": 11,
-    "sr": 109.14,
-    "avg": 73.82
+    "runs": 719,
+    "balls": 684,
+    "outs": 12,
+    "sr": 105.12,
+    "avg": 59.92
    }
   }
  },
@@ -343,46 +394,64 @@
    "batter": "S Mandhana",
    "bowler": "A Khaka",
    "team": "India",
-   "balls": 145,
-   "runs": 154,
+   "balls": 160,
+   "runs": 171,
    "outs": 1,
-   "sr": 106.21
+   "sr": 106.88
+  },
+  {
+   "batter": "S Mandhana",
+   "bowler": "M Kapp",
+   "team": "India",
+   "balls": 133,
+   "runs": 83,
+   "outs": 1,
+   "sr": 62.41
   },
   {
    "batter": "DB Sharma",
    "bowler": "A Khaka",
    "team": "India",
-   "balls": 126,
-   "runs": 74,
+   "balls": 129,
+   "runs": 75,
    "outs": 3,
-   "sr": 58.73
+   "sr": 58.14
   },
   {
    "batter": "S Luus",
    "bowler": "DB Sharma",
    "team": "South Africa",
-   "balls": 112,
-   "runs": 71,
+   "balls": 122,
+   "runs": 87,
    "outs": 1,
-   "sr": 63.39
+   "sr": 71.31
   },
   {
-   "batter": "S Mandhana",
-   "bowler": "M Klaas",
-   "team": "India",
-   "balls": 110,
-   "runs": 104,
-   "outs": 2,
-   "sr": 94.55
-  },
-  {
-   "batter": "S Mandhana",
-   "bowler": "N Mlaba",
-   "team": "India",
-   "balls": 96,
-   "runs": 75,
+   "batter": "M Kapp",
+   "bowler": "DB Sharma",
+   "team": "South Africa",
+   "balls": 118,
+   "runs": 102,
    "outs": 3,
-   "sr": 78.12
+   "sr": 86.44
+  },
+  {
+   "batter": "H Kaur",
+   "bowler": "A Khaka",
+   "team": "India",
+   "balls": 112,
+   "runs": 97,
+   "outs": 1,
+   "sr": 86.61
+  },
+  {
+   "batter": "DB Sharma",
+   "bowler": "M Kapp",
+   "team": "India",
+   "balls": 108,
+   "runs": 50,
+   "outs": 1,
+   "sr": 46.3
   },
   {
    "batter": "S Mandhana",
@@ -394,13 +463,31 @@
    "sr": 84.38
   },
   {
-   "batter": "H Kaur",
-   "bowler": "A Khaka",
+   "batter": "S Mandhana",
+   "bowler": "N Mlaba",
    "team": "India",
-   "balls": 95,
-   "runs": 81,
+   "balls": 96,
+   "runs": 75,
+   "outs": 3,
+   "sr": 78.12
+  },
+  {
+   "batter": "H Kaur",
+   "bowler": "N Mlaba",
+   "team": "India",
+   "balls": 88,
+   "runs": 104,
    "outs": 1,
-   "sr": 85.26
+   "sr": 118.18
+  },
+  {
+   "batter": "H Kaur",
+   "bowler": "M Kapp",
+   "team": "India",
+   "balls": 88,
+   "runs": 75,
+   "outs": 3,
+   "sr": 85.23
   },
   {
    "batter": "H Kaur",
@@ -413,113 +500,95 @@
   },
   {
    "batter": "H Kaur",
-   "bowler": "M Klaas",
+   "bowler": "N de Klerk",
    "team": "India",
-   "balls": 85,
-   "runs": 92,
-   "outs": 0,
-   "sr": 108.24
+   "balls": 79,
+   "runs": 90,
+   "outs": 1,
+   "sr": 113.92
   },
   {
    "batter": "Shafali Verma",
    "bowler": "A Khaka",
    "team": "India",
-   "balls": 74,
-   "runs": 56,
-   "outs": 1,
-   "sr": 75.68
-  },
-  {
-   "batter": "S Mandhana",
-   "bowler": "S Luus",
-   "team": "India",
-   "balls": 74,
-   "runs": 90,
-   "outs": 0,
-   "sr": 121.62
-  },
-  {
-   "batter": "H Kaur",
-   "bowler": "N Mlaba",
-   "team": "India",
-   "balls": 71,
-   "runs": 78,
-   "outs": 1,
-   "sr": 109.86
-  },
-  {
-   "batter": "DB Sharma",
-   "bowler": "M Klaas",
-   "team": "India",
-   "balls": 67,
-   "runs": 50,
-   "outs": 0,
-   "sr": 74.63
-  },
-  {
-   "batter": "H Kaur",
-   "bowler": "N de Klerk",
-   "team": "India",
-   "balls": 60,
-   "runs": 63,
-   "outs": 0,
-   "sr": 105.0
+   "balls": 79,
+   "runs": 65,
+   "outs": 2,
+   "sr": 82.28
   }
  ],
  "players": {
   "South Africa": [
    {
+    "player": "M Kapp",
+    "official": null,
+    "data_since": "2011",
+    "matches": 116,
+    "runs": 2597,
+    "balls": 2930,
+    "outs": 70,
+    "sr": 88.63,
+    "wkts": 144,
+    "balls_bowled": 5130,
+    "econ": 4.04,
+    "last10": {
+     "inns": 10,
+     "runs": 336,
+     "balls": 338
+    }
+   },
+   {
     "player": "L Wolvaardt",
     "official": null,
     "data_since": "2016",
-    "matches": 119,
-    "runs": 5384,
-    "balls": 6994,
-    "outs": 103,
-    "sr": 76.98,
+    "matches": 120,
+    "runs": 5392,
+    "balls": 7000,
+    "outs": 104,
+    "sr": 77.03,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 574,
-     "balls": 559
+     "runs": 481,
+     "balls": 467
     }
    },
    {
     "player": "S Luus",
     "official": null,
     "data_since": "2013",
-    "matches": 124,
-    "runs": 2945,
-    "balls": 4114,
-    "outs": 97,
-    "sr": 71.58,
-    "wkts": 89,
-    "balls_bowled": 3240,
-    "econ": 4.72,
+    "matches": 125,
+    "runs": 3000,
+    "balls": 4176,
+    "outs": 98,
+    "sr": 71.84,
+    "wkts": 90,
+    "balls_bowled": 3276,
+    "econ": 4.73,
     "last10": {
      "inns": 10,
-     "runs": 494,
-     "balls": 530
+     "runs": 524,
+     "balls": 561
     }
    },
    {
     "player": "A Khaka",
     "official": null,
     "data_since": "2014",
-    "matches": 104,
-    "runs": 146,
-    "balls": 313,
+    "matches": 105,
+    "runs": 156,
+    "balls": 334,
     "outs": 26,
-    "sr": 46.65,
-    "wkts": 137,
-    "balls_bowled": 4821,
-    "econ": 4.36,
+    "sr": 46.71,
+    "wkts": 138,
+    "balls_bowled": 4863,
+    "econ": 4.38,
     "last10": {
      "inns": 10,
-     "runs": 39,
-     "balls": 90
+     "runs": 48,
+     "balls": 106
     }
    },
    {
@@ -544,90 +613,72 @@
     "player": "N de Klerk",
     "official": null,
     "data_since": "2017",
-    "matches": 64,
-    "runs": 1058,
-    "balls": 1188,
-    "outs": 43,
-    "sr": 89.06,
-    "wkts": 74,
-    "balls_bowled": 2504,
-    "econ": 5.22,
+    "matches": 65,
+    "runs": 1062,
+    "balls": 1192,
+    "outs": 44,
+    "sr": 89.09,
+    "wkts": 76,
+    "balls_bowled": 2542,
+    "econ": 5.25,
     "last10": {
      "inns": 10,
-     "runs": 208,
-     "balls": 164
-    }
-   },
-   {
-    "player": "M Klaas",
-    "official": null,
-    "data_since": "2011",
-    "matches": 76,
-    "runs": 139,
-    "balls": 319,
-    "outs": 24,
-    "sr": 43.57,
-    "wkts": 80,
-    "balls_bowled": 3051,
-    "econ": 5.03,
-    "last10": {
-     "inns": 10,
-     "runs": 41,
-     "balls": 83
+     "runs": 171,
+     "balls": 152
     }
    },
    {
     "player": "T Brits",
     "official": null,
     "data_since": "2021",
-    "matches": 57,
-    "runs": 1838,
-    "balls": 2267,
-    "outs": 54,
-    "sr": 81.08,
+    "matches": 58,
+    "runs": 1853,
+    "balls": 2295,
+    "outs": 55,
+    "sr": 80.74,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 207,
-     "balls": 248
+     "runs": 199,
+     "balls": 241
     }
    },
    {
     "player": "N Mlaba",
     "official": null,
     "data_since": "2021",
-    "matches": 53,
-    "runs": 63,
-    "balls": 109,
-    "outs": 15,
-    "sr": 57.8,
+    "matches": 54,
+    "runs": 67,
+    "balls": 116,
+    "outs": 16,
+    "sr": 57.76,
     "wkts": 64,
-    "balls_bowled": 2573,
-    "econ": 4.93,
+    "balls_bowled": 2609,
+    "econ": 4.98,
     "last10": {
      "inns": 10,
-     "runs": 23,
-     "balls": 41
+     "runs": 19,
+     "balls": 42
     }
    },
    {
     "player": "A Dercksen",
     "official": null,
     "data_since": "2024",
-    "matches": 23,
+    "matches": 24,
     "runs": 751,
-    "balls": 820,
-    "outs": 21,
-    "sr": 91.59,
+    "balls": 823,
+    "outs": 22,
+    "sr": 91.25,
     "wkts": 14,
     "balls_bowled": 405,
     "econ": 6.37,
     "last10": {
      "inns": 10,
-     "runs": 349,
-     "balls": 415
+     "runs": 347,
+     "balls": 407
     }
    },
    {
@@ -652,36 +703,36 @@
     "player": "A Bosch",
     "official": null,
     "data_since": "2016",
-    "matches": 28,
-    "runs": 494,
-    "balls": 643,
-    "outs": 23,
-    "sr": 76.83,
+    "matches": 29,
+    "runs": 536,
+    "balls": 688,
+    "outs": 24,
+    "sr": 77.91,
     "wkts": 1,
-    "balls_bowled": 156,
-    "econ": 5.15,
+    "balls_bowled": 180,
+    "econ": 5.13,
     "last10": {
      "inns": 10,
-     "runs": 158,
-     "balls": 204
+     "runs": 181,
+     "balls": 213
     }
    },
    {
     "player": "S Jafta",
     "official": null,
     "data_since": "2016",
-    "matches": 36,
-    "runs": 452,
-    "balls": 630,
-    "outs": 28,
-    "sr": 71.75,
+    "matches": 37,
+    "runs": 461,
+    "balls": 647,
+    "outs": 29,
+    "sr": 71.25,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 208,
-     "balls": 204
+     "runs": 213,
+     "balls": 208
     }
    },
    {
@@ -703,21 +754,21 @@
     }
    },
    {
-    "player": "K Reyneke",
+    "player": "C Wyngaard",
     "official": null,
     "data_since": "2026",
-    "matches": 2,
-    "runs": 51,
-    "balls": 38,
-    "outs": 0,
-    "sr": 134.21,
+    "matches": 1,
+    "runs": 44,
+    "balls": 68,
+    "outs": 1,
+    "sr": 64.71,
     "wkts": 2,
-    "balls_bowled": 66,
-    "econ": 6.45,
+    "balls_bowled": 54,
+    "econ": 4.67,
     "last10": {
-     "inns": 2,
-     "runs": 51,
-     "balls": 38
+     "inns": 1,
+     "runs": 44,
+     "balls": 68
     }
    }
   ],
@@ -726,90 +777,108 @@
     "player": "DB Sharma",
     "official": null,
     "data_since": "2015",
-    "matches": 115,
-    "runs": 2493,
-    "balls": 3437,
-    "outs": 67,
-    "sr": 72.53,
+    "matches": 116,
+    "runs": 2525,
+    "balls": 3485,
+    "outs": 68,
+    "sr": 72.45,
     "wkts": 151,
-    "balls_bowled": 5729,
-    "econ": 4.57,
+    "balls_bowled": 5759,
+    "econ": 4.58,
     "last10": {
      "inns": 10,
-     "runs": 300,
-     "balls": 328
+     "runs": 307,
+     "balls": 343
     }
    },
    {
     "player": "S Mandhana",
     "official": null,
     "data_since": "2014",
-    "matches": 101,
-    "runs": 4760,
-    "balls": 5103,
-    "outs": 95,
-    "sr": 93.28,
+    "matches": 102,
+    "runs": 4800,
+    "balls": 5143,
+    "outs": 96,
+    "sr": 93.33,
     "wkts": 1,
     "balls_bowled": 36,
     "econ": 7.83,
     "last10": {
      "inns": 10,
-     "runs": 421,
-     "balls": 443
+     "runs": 373,
+     "balls": 389
     }
    },
    {
     "player": "H Kaur",
     "official": null,
     "data_since": "2009",
-    "matches": 110,
-    "runs": 3454,
-    "balls": 4149,
-    "outs": 86,
-    "sr": 83.25,
+    "matches": 111,
+    "runs": 3564,
+    "balls": 4252,
+    "outs": 87,
+    "sr": 83.82,
     "wkts": 20,
     "balls_bowled": 1175,
     "econ": 5.14,
     "last10": {
      "inns": 10,
-     "runs": 478,
-     "balls": 547
+     "runs": 579,
+     "balls": 626
+    }
+   },
+   {
+    "player": "JI Rodrigues",
+    "official": null,
+    "data_since": "2018",
+    "matches": 59,
+    "runs": 1816,
+    "balls": 2008,
+    "outs": 53,
+    "sr": 90.44,
+    "wkts": 5,
+    "balls_bowled": 38,
+    "econ": 2.05,
+    "last10": {
+     "inns": 10,
+     "runs": 401,
+     "balls": 390
     }
    },
    {
     "player": "Pratika Rawal",
     "official": null,
     "data_since": "2024",
-    "matches": 29,
+    "matches": 30,
     "runs": 1409,
-    "balls": 1663,
-    "outs": 26,
-    "sr": 84.73,
+    "balls": 1664,
+    "outs": 27,
+    "sr": 84.68,
     "wkts": 6,
     "balls_bowled": 209,
     "econ": 5.4,
     "last10": {
      "inns": 10,
-     "runs": 539,
-     "balls": 623
+     "runs": 502,
+     "balls": 568
     }
    },
    {
     "player": "RM Ghosh",
     "official": null,
     "data_since": "2021",
-    "matches": 53,
-    "runs": 1215,
-    "balls": 1188,
-    "outs": 43,
-    "sr": 102.27,
+    "matches": 54,
+    "runs": 1218,
+    "balls": 1196,
+    "outs": 44,
+    "sr": 101.84,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 268,
-     "balls": 236
+     "runs": 177,
+     "balls": 167
     }
    },
    {
@@ -834,54 +903,54 @@
     "player": "Shafali Verma",
     "official": null,
     "data_since": "2021",
-    "matches": 35,
-    "runs": 868,
-    "balls": 941,
-    "outs": 32,
-    "sr": 92.24,
-    "wkts": 4,
-    "balls_bowled": 258,
-    "econ": 4.88,
+    "matches": 36,
+    "runs": 899,
+    "balls": 977,
+    "outs": 33,
+    "sr": 92.02,
+    "wkts": 5,
+    "balls_bowled": 276,
+    "econ": 4.87,
     "last10": {
      "inns": 10,
-     "runs": 305,
-     "balls": 248
+     "runs": 311,
+     "balls": 245
     }
    },
    {
     "player": "N Shree Charani",
     "official": null,
     "data_since": "2025",
-    "matches": 23,
-    "runs": 22,
-    "balls": 34,
-    "outs": 6,
-    "sr": 64.71,
-    "wkts": 32,
-    "balls_bowled": 1196,
-    "econ": 5.47,
+    "matches": 24,
+    "runs": 26,
+    "balls": 37,
+    "outs": 7,
+    "sr": 70.27,
+    "wkts": 35,
+    "balls_bowled": 1250,
+    "econ": 5.37,
     "last10": {
-     "inns": 7,
-     "runs": 22,
-     "balls": 34
+     "inns": 8,
+     "runs": 26,
+     "balls": 37
     }
    },
    {
     "player": "K Goud",
     "official": null,
     "data_since": "2025",
-    "matches": 19,
-    "runs": 44,
-    "balls": 62,
+    "matches": 20,
+    "runs": 45,
+    "balls": 63,
     "outs": 5,
-    "sr": 70.97,
-    "wkts": 30,
-    "balls_bowled": 868,
-    "econ": 5.59,
+    "sr": 71.43,
+    "wkts": 31,
+    "balls_bowled": 922,
+    "econ": 5.55,
     "last10": {
-     "inns": 9,
-     "runs": 44,
-     "balls": 62
+     "inns": 10,
+     "runs": 45,
+     "balls": 63
     }
    },
    {
@@ -903,6 +972,24 @@
     }
    },
    {
+    "player": "SG Satghare",
+    "official": null,
+    "data_since": "2025",
+    "matches": 7,
+    "runs": 10,
+    "balls": 10,
+    "outs": 1,
+    "sr": 100.0,
+    "wkts": 9,
+    "balls_bowled": 330,
+    "econ": 4.29,
+    "last10": {
+     "inns": 3,
+     "runs": 10,
+     "balls": 10
+    }
+   },
+   {
     "player": "Vaishnavi Sharma",
     "official": null,
     "data_since": "2026",
@@ -921,39 +1008,21 @@
     }
    },
    {
-    "player": "SG Satghare",
+    "player": "P Rawat",
     "official": null,
-    "data_since": "2025",
-    "matches": 6,
-    "runs": 5,
-    "balls": 6,
-    "outs": 0,
-    "sr": 83.33,
-    "wkts": 6,
-    "balls_bowled": 270,
-    "econ": 4.09,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 1,
+    "balls": 2,
+    "outs": 1,
+    "sr": 50.0,
+    "wkts": 1,
+    "balls_bowled": 53,
+    "econ": 3.4,
     "last10": {
-     "inns": 2,
-     "runs": 5,
-     "balls": 6
-    }
-   },
-   {
-    "player": "TS Hasabnis",
-    "official": null,
-    "data_since": "2024",
-    "matches": 7,
-    "runs": 143,
-    "balls": 183,
-    "outs": 4,
-    "sr": 78.14,
-    "wkts": 0,
-    "balls_bowled": 0,
-    "econ": null,
-    "last10": {
-     "inns": 7,
-     "runs": 143,
-     "balls": 183
+     "inns": 1,
+     "runs": 1,
+     "balls": 2
     }
    },
    {
@@ -983,32 +1052,33 @@
   "missing": [
    "L Wolvaardt",
    "T Brits",
-   "A Bosch",
-   "S Luus",
-   "S Jafta",
-   "CL Tryon",
-   "N de Klerk",
-   "K Reyneke",
-   "A Khaka",
-   "M Klaas",
-   "N Mlaba",
    "A Dercksen",
+   "S Luus",
+   "A Bosch",
+   "S Jafta",
+   "N de Klerk",
+   "CL Tryon",
    "TS Sekhukhune",
+   "N Mlaba",
    "A Hlubi",
-   "Pratika Rawal",
-   "S Mandhana",
-   "Shafali Verma",
-   "H Kaur",
-   "TS Hasabnis",
-   "DB Sharma",
-   "RM Ghosh",
-   "SG Satghare",
-   "N Shree Charani",
-   "JN Kalita",
-   "Vaishnavi Sharma",
+   "M Kapp",
+   "C Wyngaard",
+   "A Khaka",
    "YH Bhatia",
+   "Pratika Rawal",
    "H Deol",
-   "K Goud"
+   "Shafali Verma",
+   "S Mandhana",
+   "H Kaur",
+   "DB Sharma",
+   "SG Satghare",
+   "Vaishnavi Sharma",
+   "K Goud",
+   "JN Kalita",
+   "JI Rodrigues",
+   "RM Ghosh",
+   "P Rawat",
+   "N Shree Charani"
   ]
  },
  "milestonesDropped": [],
@@ -1030,7 +1100,7 @@
     "id": "d5fb804e53ff",
     "kind": "fixture record",
     "text": "The highest total in South Africa v India matches in ODIs (data since 2007) is 337/9 by India (2025).",
-    "sample": "24 meetings",
+    "sample": "25 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
     "to_verify": true,
@@ -1042,7 +1112,7 @@
     "id": "6416eef900fb",
     "kind": "fixture record",
     "text": "The highest individual score in South Africa v India matches in ODIs (data since 2007) is 136 off 120 by S Mandhana (2024).",
-    "sample": "24 meetings",
+    "sample": "25 meetings",
     "score": 1.0,
     "scope": "in Cricsheet data",
     "to_verify": true,

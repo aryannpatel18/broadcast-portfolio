@@ -1,6 +1,6 @@
 # The Chennai file
 
-Data through 2026-12-07.
+Data through 2026-12-16.
 
 ## On-air lines
 
@@ -39,7 +39,7 @@ Squad players with no registry id (no data): {'Melbourne Renegades': 6, 'Perth S
 
 Chepauk spin since 2023: econ 7.9, dot 31.3% (3143 balls). Spinners who did well there (4): econ 6.9, dot 34.6%.
 
-- Melbourne Renegades: MG Bracewell econ 9.0 dot 30.5% (738 balls)
-- Perth Scorchers: C Connolly econ 7.5 dot 36.1% (582 balls)
+- Melbourne Renegades: MG Bracewell econ 9.0 dot 30.2% (756 balls)
+- Perth Scorchers: C Connolly econ 7.4 dot 37.0% (600 balls)
 
-Squad bowlers with no type (not counted above): [{'name': 'B Doggett', 'team': 'Melbourne Renegades', 'balls': 268}, {'name': 'BAD Manenti', 'team': 'Melbourne Renegades', 'balls': 465}, {'name': 'TS Rogers', 'team': 'Melbourne Renegades', 'balls': 662}, {'name': 'W Sutherland', 'team': 'Melbourne Renegades', 'balls': 726}, {'name': 'AC Agar', 'team': 'Perth Scorchers', 'balls': 732}, {'name': 'M Beardman', 'team': 'Perth Scorchers', 'balls': 270}, {'name': 'LR Morris', 'team': 'Perth Scorchers', 'balls': 494}, {'name': 'JS Paris', 'team': 'Perth Scorchers', 'balls': 512}, {'name': 'AJ Turner', 'team': 'Perth Scorchers', 'balls': 99}]
+Squad bowlers with no type (not counted above): [{'name': 'B Doggett', 'team': 'Melbourne Renegades', 'balls': 292}, {'name': 'BAD Manenti', 'team': 'Melbourne Renegades', 'balls': 471}, {'name': 'TS Rogers', 'team': 'Melbourne Renegades', 'balls': 683}, {'name': 'W Sutherland', 'team': 'Melbourne Renegades', 'balls': 726}, {'name': 'AC Agar', 'team': 'Perth Scorchers', 'balls': 750}, {'name': 'M Beardman', 'team': 'Perth Scorchers', 'balls': 270}, {'name': 'LR Morris', 'team': 'Perth Scorchers', 'balls': 518}, {'name': 'JS Paris', 'team': 'Perth Scorchers', 'balls': 512}, {'name': 'AJ Turner', 'team': 'Perth Scorchers', 'balls': 99}]

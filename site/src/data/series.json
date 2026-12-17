@@ -1,5 +1,5 @@
 {
- "dataThrough": "2026-12-07",
+ "dataThrough": "2026-12-16",
  "series": [
   {
    "key": "bgt",
@@ -53,7 +53,7 @@
       {
        "label": "Strike rate",
        "a": 40.0,
-       "b": 54.4
+       "b": 54.5
       },
       {
        "label": "Dot balls",
@@ -64,18 +64,18 @@
       {
        "label": "Balls per dismissal",
        "a": 100.8,
-       "b": 105.6
+       "b": 105.0
       }
      ],
      "verdict": "Ravindra Jadeja keeps Steve Smith quiet: strike rate 40 in this matchup, 54 against everyone else.",
      "edge": "bowler",
-     "restBalls": 19633,
-     "strength": 1.36,
+     "restBalls": 19745,
+     "strength": 1.362,
      "colors": [
       "#0A4DA2",
       "#00704A"
      ],
-     "sample": "806 balls in 14 matches, Test, since 2022. 'Everyone else' = the batter's other 19,633 balls in the same competitions."
+     "sample": "806 balls in 14 matches, Test, since 2022. 'Everyone else' = the batter's other 19,745 balls in the same competitions."
     },
     "template": "star",
     "title": "Ravindra Jadeja v Steve Smith",
@@ -123,17 +123,17 @@
      "to_verify": true
     },
     {
+     "text": "Mitchell Starc has bowled 1248 balls in a row without conceding a six in Tests (data since 2001).",
+     "sample": "21187 balls bowled",
+     "coverage": "unchecked",
+     "coverage_note": "no official match list checked for this team",
+     "to_verify": true
+    },
+    {
      "text": "Jasprit Bumrah has dismissed Pat Cummins 8 times in Tests (data since 2001), in 165 balls.",
      "sample": "165 balls",
      "coverage": "unchecked",
      "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
-     "to_verify": true
-    },
-    {
-     "text": "Mitchell Starc has bowled 1041 balls in a row without conceding a six in Tests (data since 2001).",
-     "sample": "20980 balls bowled",
-     "coverage": "unchecked",
-     "coverage_note": "no official match list checked for this team",
      "to_verify": true
     }
    ],
@@ -158,7 +158,7 @@
          {
           "label": "Strike rate",
           "a": 40.0,
-          "b": 54.4
+          "b": 54.5
          },
          {
           "label": "Dot balls",
@@ -169,18 +169,18 @@
          {
           "label": "Balls per dismissal",
           "a": 100.8,
-          "b": 105.6
+          "b": 105.0
          }
         ],
         "verdict": "Ravindra Jadeja keeps Steve Smith quiet: strike rate 40 in this matchup, 54 against everyone else.",
         "edge": "bowler",
-        "restBalls": 19633,
-        "strength": 1.36,
+        "restBalls": 19745,
+        "strength": 1.362,
         "colors": [
          "#0A4DA2",
          "#00704A"
         ],
-        "sample": "806 balls in 14 matches, Test, since 2022. 'Everyone else' = the batter's other 19,633 balls in the same competitions."
+        "sample": "806 balls in 14 matches, Test, since 2022. 'Everyone else' = the batter's other 19,745 balls in the same competitions."
        },
        "template": "star",
        "title": "Ravindra Jadeja v Steve Smith",
@@ -586,8 +586,8 @@
       "min": 60,
       "bowler": [
        "bgt-test-mu-jasprit-bumrah-travis-head",
-       "bgt-test-mu-mohammed-siraj-steve-smith",
-       "bgt-test-mu-ravindra-jadeja-steve-smith"
+       "bgt-test-mu-ravindra-jadeja-steve-smith",
+       "bgt-test-mu-mohammed-siraj-steve-smith"
       ],
       "batter": [],
       "cards": {
@@ -602,29 +602,29 @@
           {
            "label": "Strike rate",
            "a": 60.5,
-           "b": 69.7
+           "b": 69.6
           },
           {
            "label": "Dot balls",
            "a": 70.0,
-           "b": 65.7,
+           "b": 65.8,
            "unit": "%"
           },
           {
            "label": "Balls per dismissal",
            "a": 36.7,
-           "b": 63.4
+           "b": 62.7
           }
          ],
          "verdict": "Jasprit Bumrah has the edge: a dismissal every 37 balls against Travis Head; other bowlers need 63.",
          "edge": "bowler",
-         "restBalls": 6783,
-         "strength": 1.729,
+         "restBalls": 6834,
+         "strength": 1.71,
          "colors": [
           "#0A4DA2",
           "#00704A"
          ],
-         "sample": "220 balls in 9 matches, Test, since 2022. 'Everyone else' = the batter's other 6,783 balls in the same competitions."
+         "sample": "220 balls in 9 matches, Test, since 2022. 'Everyone else' = the batter's other 6,834 balls in the same competitions."
         },
         "template": "star",
         "title": "Jasprit Bumrah v Travis Head",
@@ -663,77 +663,6 @@
          "coverage": "not checked"
         }
        },
-       "bgt-test-mu-mohammed-siraj-steve-smith": {
-        "id": "bgt-test-mu-mohammed-siraj-steve-smith",
-        "h2h": {
-         "how": {
-          "caught": 4
-         },
-         "compare": [
-          {
-           "label": "Strike rate",
-           "a": 46.8,
-           "b": 53.9
-          },
-          {
-           "label": "Dot balls",
-           "a": 76.8,
-           "b": 71.6,
-           "unit": "%"
-          },
-          {
-           "label": "Balls per dismissal",
-           "a": 77.5,
-           "b": 105.9
-          }
-         ],
-         "verdict": "Mohammed Siraj has the edge: a dismissal every 78 balls against Steve Smith; other bowlers need 106.",
-         "edge": "bowler",
-         "restBalls": 20129,
-         "strength": 1.367,
-         "colors": [
-          "#0A4DA2",
-          "#00704A"
-         ],
-         "sample": "310 balls in 11 matches, Test, since 2022. 'Everyone else' = the batter's other 20,129 balls in the same competitions."
-        },
-        "template": "star",
-        "title": "Mohammed Siraj v Steve Smith",
-        "bowler": "Mohammed Siraj",
-        "batter": "Steve Smith",
-        "teams": [
-         "India",
-         "Australia"
-        ],
-        "flag": false,
-        "lines": {
-         "Tests": {
-          "balls": 310,
-          "runs": 145,
-          "outs": 4,
-          "sr": 46.77,
-          "dots": 76.8,
-          "since": 2022,
-          "comps": [
-           "Test"
-          ],
-          "matches": 11
-         }
-        },
-        "fact": {
-         "text": "Mohammed Siraj has dismissed Steve Smith 4 times in Tests (data since 2001), in 310 balls.",
-         "sample": "310 balls, 11 matches",
-         "coverage": "unchecked",
-         "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
-         "to_verify": false
-        },
-        "cov": "unchecked",
-        "covNote": "official match list checked only Oct 2025 to Aug 2026",
-        "footer": {
-         "sample": "310 balls, 11 matches",
-         "coverage": "not checked"
-        }
-       },
        "bgt-test-mu-ravindra-jadeja-steve-smith": {
         "id": "bgt-test-mu-ravindra-jadeja-steve-smith",
         "h2h": {
@@ -746,7 +675,7 @@
           {
            "label": "Strike rate",
            "a": 40.0,
-           "b": 54.4
+           "b": 54.5
           },
           {
            "label": "Dot balls",
@@ -757,18 +686,18 @@
           {
            "label": "Balls per dismissal",
            "a": 100.8,
-           "b": 105.6
+           "b": 105.0
           }
          ],
          "verdict": "Ravindra Jadeja keeps Steve Smith quiet: strike rate 40 in this matchup, 54 against everyone else.",
          "edge": "bowler",
-         "restBalls": 19633,
-         "strength": 1.36,
+         "restBalls": 19745,
+         "strength": 1.362,
          "colors": [
           "#0A4DA2",
           "#00704A"
          ],
-         "sample": "806 balls in 14 matches, Test, since 2022. 'Everyone else' = the batter's other 19,633 balls in the same competitions."
+         "sample": "806 balls in 14 matches, Test, since 2022. 'Everyone else' = the batter's other 19,745 balls in the same competitions."
         },
         "template": "star",
         "title": "Ravindra Jadeja v Steve Smith",
@@ -804,6 +733,77 @@
         "covNote": "official match list checked only Oct 2025 to Aug 2026",
         "footer": {
          "sample": "806 balls, 14 matches",
+         "coverage": "not checked"
+        }
+       },
+       "bgt-test-mu-mohammed-siraj-steve-smith": {
+        "id": "bgt-test-mu-mohammed-siraj-steve-smith",
+        "h2h": {
+         "how": {
+          "caught": 4
+         },
+         "compare": [
+          {
+           "label": "Strike rate",
+           "a": 46.8,
+           "b": 54.0
+          },
+          {
+           "label": "Dot balls",
+           "a": 76.8,
+           "b": 71.6,
+           "unit": "%"
+          },
+          {
+           "label": "Balls per dismissal",
+           "a": 77.5,
+           "b": 105.4
+          }
+         ],
+         "verdict": "Mohammed Siraj has the edge: a dismissal every 78 balls against Steve Smith; other bowlers need 105.",
+         "edge": "bowler",
+         "restBalls": 20241,
+         "strength": 1.36,
+         "colors": [
+          "#0A4DA2",
+          "#00704A"
+         ],
+         "sample": "310 balls in 11 matches, Test, since 2022. 'Everyone else' = the batter's other 20,241 balls in the same competitions."
+        },
+        "template": "star",
+        "title": "Mohammed Siraj v Steve Smith",
+        "bowler": "Mohammed Siraj",
+        "batter": "Steve Smith",
+        "teams": [
+         "India",
+         "Australia"
+        ],
+        "flag": false,
+        "lines": {
+         "Tests": {
+          "balls": 310,
+          "runs": 145,
+          "outs": 4,
+          "sr": 46.77,
+          "dots": 76.8,
+          "since": 2022,
+          "comps": [
+           "Test"
+          ],
+          "matches": 11
+         }
+        },
+        "fact": {
+         "text": "Mohammed Siraj has dismissed Steve Smith 4 times in Tests (data since 2001), in 310 balls.",
+         "sample": "310 balls, 11 matches",
+         "coverage": "unchecked",
+         "coverage_note": "official match list checked only Oct 2025 to Aug 2026",
+         "to_verify": false
+        },
+        "cov": "unchecked",
+        "covNote": "official match list checked only Oct 2025 to Aug 2026",
+        "footer": {
+         "sample": "310 balls, 11 matches",
          "coverage": "not checked"
         }
        }
@@ -1008,14 +1008,6 @@
          "date": "2026-10-09",
          "comp": "Test",
          "opp": "South Africa",
-         "wkts": 2,
-         "runs": 63,
-         "overs": "17"
-        },
-        {
-         "date": "2026-10-09",
-         "comp": "Test",
-         "opp": "South Africa",
          "wkts": 1,
          "runs": 33,
          "overs": "16"
@@ -1043,12 +1035,20 @@
          "wkts": 3,
          "runs": 65,
          "overs": "24"
+        },
+        {
+         "date": "2026-12-09",
+         "comp": "Test",
+         "opp": "New Zealand",
+         "wkts": 2,
+         "runs": 80,
+         "overs": "34"
         }
        ],
        "totals": {
         "wkts": 15,
-        "runs": 322,
-        "econ": 3.3
+        "runs": 339,
+        "econ": 2.96
        },
        "team": "Australia",
        "flag": false,
@@ -1058,7 +1058,7 @@
        "cov": "unchecked",
        "covNote": "no official match list checked for this team",
        "footer": {
-        "sample": "5 spells, 2026-10-09 to 2026-10-27",
+        "sample": "5 spells, 2026-10-09 to 2026-12-09",
         "coverage": "not checked"
        }
       },
@@ -1134,14 +1134,6 @@
          "date": "2026-10-09",
          "comp": "Test",
          "opp": "South Africa",
-         "wkts": 3,
-         "runs": 54,
-         "overs": "15"
-        },
-        {
-         "date": "2026-10-09",
-         "comp": "Test",
-         "opp": "South Africa",
          "wkts": 1,
          "runs": 34,
          "overs": "14"
@@ -1169,12 +1161,20 @@
          "wkts": 2,
          "runs": 71,
          "overs": "24.4"
+        },
+        {
+         "date": "2026-12-09",
+         "comp": "Test",
+         "opp": "New Zealand",
+         "wkts": 2,
+         "runs": 109,
+         "overs": "32"
         }
        ],
        "totals": {
-        "wkts": 6,
-        "runs": 328,
-        "econ": 3.36
+        "wkts": 5,
+        "runs": 383,
+        "econ": 3.34
        },
        "team": "Australia",
        "flag": false,
@@ -1184,7 +1184,7 @@
        "cov": "unchecked",
        "covNote": "no official match list checked for this team",
        "footer": {
-        "sample": "5 spells, 2026-10-09 to 2026-10-27",
+        "sample": "5 spells, 2026-10-09 to 2026-12-09",
         "coverage": "not checked"
        }
       }
@@ -1328,16 +1328,16 @@
    "comp": "odi_m",
    "start": "2026-12-13",
    "end": "2026-12-27",
-   "matches": 6,
-   "confirmed": 6,
-   "played": 0,
+   "matches": 4,
+   "confirmed": 4,
+   "played": 2,
    "next": {
-    "date": "2026-12-13",
+    "date": "2026-12-19",
     "team1": "India",
     "team2": "Sri Lanka",
-    "match": "1st ODI",
-    "venue": "ACA-VDCA Stadium, Visakhapatnam",
-    "slug": "2026-12-13-india-v-sri-lanka-1st-odi",
+    "match": "3rd ODI",
+    "venue": "Narendra Modi Stadium, Ahmedabad",
+    "slug": "2026-12-19-india-v-sri-lanka-3rd-odi",
     "hasPack": true,
     "competition": "odi_m"
    },
@@ -1367,68 +1367,69 @@
      "format": "T20I"
     }
    ],
-   "star": "slind-odi-mu-mohammed-siraj-kusal-mendis",
+   "star": "slind-odi-mu-dunith-wellalage-rohit-sharma",
    "starGraphic": {
-    "id": "slind-odi-mu-mohammed-siraj-kusal-mendis",
+    "id": "slind-odi-mu-dunith-wellalage-rohit-sharma",
     "h2h": {
      "how": {
-      "bowled": 3,
+      "bowled": 1,
+      "lbw": 1,
       "caught": 1
      },
      "compare": [
       {
        "label": "Strike rate",
-       "a": 35.9,
-       "b": 88.8
+       "a": 111.0,
+       "b": 93.2
       },
       {
        "label": "Dot balls",
-       "a": 76.6,
-       "b": 51.5,
+       "a": 50.5,
+       "b": 52.9,
        "unit": "%"
       },
       {
        "label": "Balls per dismissal",
-       "a": 16.0,
-       "b": 44.2
+       "a": 30.3,
+       "b": 55.7
       }
      ],
-     "verdict": "Mohammed Siraj has the edge: a dismissal every 16 balls against Kusal Mendis; other bowlers need 44.",
+     "verdict": "Dunith Wellalage has the edge: a dismissal every 30 balls against Rohit Sharma; other bowlers need 56.",
      "edge": "bowler",
-     "restBalls": 5393,
-     "strength": 2.763,
+     "restBalls": 12860,
+     "strength": 1.835,
      "colors": [
-      "#0A4DA2",
-      "#A67C00"
+      "#0B2F6B",
+      "#E8701A"
      ],
-     "sample": "64 balls in 9 matches, ODI, since 2022. 'Everyone else' = the batter's other 5,393 balls in the same competitions."
+     "sample": "91 balls in 7 matches, ODI, since 2022. 'Everyone else' = the batter's other 12,860 balls in the same competitions."
     },
     "template": "star",
-    "title": "Mohammed Siraj v Kusal Mendis",
-    "bowler": "Mohammed Siraj",
-    "batter": "Kusal Mendis",
+    "title": "Dunith Wellalage v Rohit Sharma",
+    "bowler": "Dunith Wellalage",
+    "batter": "Rohit Sharma",
     "teams": [
-     "India",
-     "Sri Lanka"
+     "Sri Lanka",
+     "India"
     ],
     "flag": false,
     "lines": {
      "ODIs": {
-      "balls": 64,
-      "runs": 23,
-      "outs": 4,
-      "sr": 35.94,
-      "dots": 76.6,
+      "balls": 91,
+      "runs": 101,
+      "outs": 3,
+      "sr": 110.99,
+      "dots": 50.5,
       "since": 2022,
       "comps": [
        "ODI"
       ],
-      "matches": 9
+      "matches": 7
      }
     },
     "fact": {
-     "text": "Mohammed Siraj has dismissed Kusal Mendis 4 times in ODIs (data since 2002), in 64 balls.",
-     "sample": "64 balls, 9 matches",
+     "text": "Dunith Wellalage has dismissed Rohit Sharma 3 times in ODIs (data since 2002), in 91 balls.",
+     "sample": "91 balls, 7 matches",
      "coverage": "unchecked",
      "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
      "to_verify": false
@@ -1436,30 +1437,30 @@
     "cov": "unchecked",
     "covNote": "official match list checked only Oct 2025 to Oct 2026",
     "footer": {
-     "sample": "64 balls, 9 matches",
+     "sample": "91 balls, 7 matches",
      "coverage": "not checked"
     }
    },
    "facts": [
     {
-     "text": "Dunith Wellalage needs 1 wicket for 50 ODI wickets.",
-     "sample": "49 now: official total to 2025-09-28 (https://en.wikipedia.org/wiki/Dunith_Wellalage) + 10 later matches in the data",
+     "text": "Janith Liyanage has faced 132 balls of spin in a row without being out to it, scoring 148 in ODIs (data since 2002).",
+     "sample": "546 balls v spin (known types only)",
      "coverage": "unchecked",
      "coverage_note": "no official match list checked for this team",
      "to_verify": true
     },
     {
-     "text": "Mohammed Siraj has dismissed Avishka Fernando 4 times in ODIs (data since 2002), in 56 balls.",
-     "sample": "56 balls",
+     "text": "Mohammed Siraj has dismissed Avishka Fernando 5 times in ODIs (data since 2002), in 71 balls.",
+     "sample": "71 balls",
      "coverage": "unchecked",
      "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
      "to_verify": true
     },
     {
-     "text": "The highest individual score in India v Sri Lanka matches in ODIs (data since 2002) is 264 off 173 by Rohit Sharma (2014).",
-     "sample": "90 meetings",
+     "text": "Kusal Mendis has faced 99 balls of pace in a row without being out to it, scoring 116 in ODIs (data since 2002).",
+     "sample": "2035 balls v pace (known types only)",
      "coverage": "unchecked",
-     "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
+     "coverage_note": "no official match list checked for this team",
      "to_verify": true
     }
    ],
@@ -1468,71 +1469,72 @@
      "comp": "odi_m",
      "label": "ODIs",
      "format": "ODI",
-     "nextDate": "2026-12-13",
+     "nextDate": "2026-12-19",
      "team1": "India",
      "team2": "Sri Lanka",
      "matchups": [
       {
-       "id": "slind-odi-mu-mohammed-siraj-kusal-mendis",
+       "id": "slind-odi-mu-dunith-wellalage-rohit-sharma",
        "h2h": {
         "how": {
-         "bowled": 3,
+         "bowled": 1,
+         "lbw": 1,
          "caught": 1
         },
         "compare": [
          {
           "label": "Strike rate",
-          "a": 35.9,
-          "b": 88.8
+          "a": 111.0,
+          "b": 93.2
          },
          {
           "label": "Dot balls",
-          "a": 76.6,
-          "b": 51.5,
+          "a": 50.5,
+          "b": 52.9,
           "unit": "%"
          },
          {
           "label": "Balls per dismissal",
-          "a": 16.0,
-          "b": 44.2
+          "a": 30.3,
+          "b": 55.7
          }
         ],
-        "verdict": "Mohammed Siraj has the edge: a dismissal every 16 balls against Kusal Mendis; other bowlers need 44.",
+        "verdict": "Dunith Wellalage has the edge: a dismissal every 30 balls against Rohit Sharma; other bowlers need 56.",
         "edge": "bowler",
-        "restBalls": 5393,
-        "strength": 2.763,
+        "restBalls": 12860,
+        "strength": 1.835,
         "colors": [
-         "#0A4DA2",
-         "#A67C00"
+         "#0B2F6B",
+         "#E8701A"
         ],
-        "sample": "64 balls in 9 matches, ODI, since 2022. 'Everyone else' = the batter's other 5,393 balls in the same competitions."
+        "sample": "91 balls in 7 matches, ODI, since 2022. 'Everyone else' = the batter's other 12,860 balls in the same competitions."
        },
        "template": "star",
-       "title": "Mohammed Siraj v Kusal Mendis",
-       "bowler": "Mohammed Siraj",
-       "batter": "Kusal Mendis",
+       "title": "Dunith Wellalage v Rohit Sharma",
+       "bowler": "Dunith Wellalage",
+       "batter": "Rohit Sharma",
        "teams": [
-        "India",
-        "Sri Lanka"
+        "Sri Lanka",
+        "India"
        ],
        "flag": false,
        "lines": {
         "ODIs": {
-         "balls": 64,
-         "runs": 23,
-         "outs": 4,
-         "sr": 35.94,
-         "dots": 76.6,
+         "balls": 91,
+         "runs": 101,
+         "outs": 3,
+         "sr": 110.99,
+         "dots": 50.5,
          "since": 2022,
          "comps": [
           "ODI"
          ],
-         "matches": 9
+         "matches": 7
         }
        },
        "fact": {
-        "text": "Mohammed Siraj has dismissed Kusal Mendis 4 times in ODIs (data since 2002), in 64 balls.",
-        "sample": "64 balls, 9 matches",
+        "text": "Dunith Wellalage has dismissed Rohit Sharma 3 times in ODIs (data since 2002), in 91 balls.",
+        "sample": "91 balls, 7 matches",
         "coverage": "unchecked",
         "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
         "to_verify": false
@@ -1540,7 +1542,78 @@
        "cov": "unchecked",
        "covNote": "official match list checked only Oct 2025 to Oct 2026",
        "footer": {
-        "sample": "64 balls, 9 matches",
+        "sample": "91 balls, 7 matches",
+        "coverage": "not checked"
+       }
+      },
+      {
+       "id": "slind-odi-mu-dushmantha-chameera-rohit-sharma",
+       "h2h": {
+        "how": {
+         "caught": 1
+        },
+        "compare": [
+         {
+          "label": "Strike rate",
+          "a": 119.2,
+          "b": 93.1
+         },
+         {
+          "label": "Dot balls",
+          "a": 53.4,
+          "b": 52.9,
+          "unit": "%"
+         },
+         {
+          "label": "Balls per dismissal",
+          "a": 73.0,
+          "b": 55.3
+         }
+        ],
+        "verdict": "Rohit Sharma has the edge: strike rate 119 against Dushmantha Chameera, 93 against everyone else, and 1 dismissal in 73 balls.",
+        "edge": "batter",
+        "restBalls": 12878,
+        "strength": 1.28,
+        "colors": [
+         "#0B2F6B",
+         "#E8701A"
+        ],
+        "sample": "73 balls in 4 matches, ODI, since 2022. 'Everyone else' = the batter's other 12,878 balls in the same competitions."
+       },
+       "template": "star",
+       "title": "Dushmantha Chameera v Rohit Sharma",
+       "bowler": "Dushmantha Chameera",
+       "batter": "Rohit Sharma",
+       "teams": [
+        "Sri Lanka",
+        "India"
+       ],
+       "flag": false,
+       "lines": {
+        "ODIs": {
+         "balls": 73,
+         "runs": 87,
+         "outs": 1,
+         "sr": 119.18,
+         "dots": 53.4,
+         "since": 2022,
+         "comps": [
+          "ODI"
+         ],
+         "matches": 4
+        }
+       },
+       "fact": {
+        "text": "Dushmantha Chameera has dismissed Rohit Sharma 1 time in ODIs (data since 2002), in 73 balls.",
+        "sample": "73 balls, 4 matches",
+        "coverage": "unchecked",
+        "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "official match list checked only Oct 2025 to Oct 2026",
+       "footer": {
+        "sample": "73 balls, 4 matches",
         "coverage": "not checked"
        }
       },
@@ -1548,36 +1621,36 @@
        "id": "slind-odi-mu-mohammed-siraj-avishka-fernando",
        "h2h": {
         "how": {
-         "caught": 3,
+         "caught": 4,
          "bowled": 1
         },
         "compare": [
          {
           "label": "Strike rate",
-          "a": 114.3,
-          "b": 87.7
+          "a": 119.7,
+          "b": 88.4
          },
          {
           "label": "Dot balls",
-          "a": 60.7,
-          "b": 54.4,
+          "a": 60.6,
+          "b": 54.3,
           "unit": "%"
          },
          {
           "label": "Balls per dismissal",
-          "a": 14.0,
-          "b": 36.7
+          "a": 14.2,
+          "b": 36.6
          }
         ],
         "verdict": "Mohammed Siraj has the edge: a dismissal every 14 balls against Avishka Fernando; other bowlers need 37.",
         "edge": "bowler",
-        "restBalls": 1762,
-        "strength": 2.622,
+        "restBalls": 1795,
+        "strength": 2.58,
         "colors": [
          "#0A4DA2",
          "#A67C00"
         ],
-        "sample": "56 balls in 6 matches, ODI, since 2022. 'Everyone else' = the batter's other 1,762 balls in the same competitions."
+        "sample": "71 balls in 7 matches, ODI, since 2022. 'Everyone else' = the batter's other 1,795 balls in the same competitions."
        },
        "template": "star",
        "title": "Mohammed Siraj v Avishka Fernando",
@@ -1590,11 +1663,83 @@
        "flag": false,
        "lines": {
         "ODIs": {
-         "balls": 56,
-         "runs": 64,
-         "outs": 4,
-         "sr": 114.29,
-         "dots": 60.7,
+         "balls": 71,
+         "runs": 85,
+         "outs": 5,
+         "sr": 119.72,
+         "dots": 60.6,
+         "since": 2022,
+         "comps": [
+          "ODI"
+         ],
+         "matches": 7
+        }
+       },
+       "fact": {
+        "text": "Mohammed Siraj has dismissed Avishka Fernando 5 times in ODIs (data since 2002), in 71 balls.",
+        "sample": "71 balls, 7 matches",
+        "coverage": "unchecked",
+        "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "official match list checked only Oct 2025 to Oct 2026",
+       "footer": {
+        "sample": "71 balls, 7 matches",
+        "coverage": "not checked"
+       }
+      },
+      {
+       "id": "slind-odi-mu-dunith-wellalage-virat-kohli",
+       "h2h": {
+        "how": {
+         "caught": 2,
+         "lbw": 1
+        },
+        "compare": [
+         {
+          "label": "Strike rate",
+          "a": 97.1,
+          "b": 94.7
+         },
+         {
+          "label": "Dot balls",
+          "a": 44.9,
+          "b": 44.7,
+          "unit": "%"
+         },
+         {
+          "label": "Balls per dismissal",
+          "a": 23.0,
+          "b": 64.8
+         }
+        ],
+        "verdict": "Dunith Wellalage has the edge: a dismissal every 23 balls against Virat Kohli; other bowlers need 65.",
+        "edge": "bowler",
+        "restBalls": 16000,
+        "strength": 2.816,
+        "colors": [
+         "#0B2F6B",
+         "#E8701A"
+        ],
+        "sample": "69 balls in 6 matches, ODI, since 2022. 'Everyone else' = the batter's other 16,000 balls in the same competitions."
+       },
+       "template": "star",
+       "title": "Dunith Wellalage v Virat Kohli",
+       "bowler": "Dunith Wellalage",
+       "batter": "Virat Kohli",
+       "teams": [
+        "Sri Lanka",
+        "India"
+       ],
+       "flag": false,
+       "lines": {
+        "ODIs": {
+         "balls": 69,
+         "runs": 67,
+         "outs": 3,
+         "sr": 97.1,
+         "dots": 44.9,
          "since": 2022,
          "comps": [
           "ODI"
@@ -1603,8 +1748,8 @@
         }
        },
        "fact": {
-        "text": "Mohammed Siraj has dismissed Avishka Fernando 4 times in ODIs (data since 2002), in 56 balls.",
-        "sample": "56 balls, 6 matches",
+        "text": "Dunith Wellalage has dismissed Virat Kohli 3 times in ODIs (data since 2002), in 69 balls.",
+        "sample": "69 balls, 6 matches",
         "coverage": "unchecked",
         "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
         "to_verify": false
@@ -1612,71 +1757,71 @@
        "cov": "unchecked",
        "covNote": "official match list checked only Oct 2025 to Oct 2026",
        "footer": {
-        "sample": "56 balls, 6 matches",
+        "sample": "69 balls, 6 matches",
         "coverage": "not checked"
        }
       },
       {
-       "id": "slind-odi-mu-dunith-wellalage-shubman-gill",
+       "id": "slind-odi-mu-mohammed-siraj-kusal-mendis",
        "h2h": {
         "how": {
-         "bowled": 1,
+         "bowled": 3,
          "caught": 1
         },
         "compare": [
          {
           "label": "Strike rate",
-          "a": 84.9,
-          "b": 101.3
+          "a": 36.4,
+          "b": 89.5
          },
          {
           "label": "Dot balls",
-          "a": 56.6,
-          "b": 49.7,
+          "a": 75.8,
+          "b": 51.4,
           "unit": "%"
          },
          {
           "label": "Balls per dismissal",
-          "a": 26.5,
-          "b": 61.1
+          "a": 16.5,
+          "b": 44.7
          }
         ],
-        "verdict": "Dunith Wellalage has the edge: a dismissal every 26 balls against Shubman Gill; other bowlers need 61.",
+        "verdict": "Mohammed Siraj has the edge: a dismissal every 16 balls against Kusal Mendis; other bowlers need 45.",
         "edge": "bowler",
-        "restBalls": 3422,
-        "strength": 2.306,
+        "restBalls": 5501,
+        "strength": 2.711,
         "colors": [
-         "#0B2F6B",
-         "#E8701A"
+         "#0A4DA2",
+         "#A67C00"
         ],
-        "sample": "53 balls in 5 matches, ODI, since 2022. 'Everyone else' = the batter's other 3,422 balls in the same competitions."
+        "sample": "66 balls in 10 matches, ODI, since 2022. 'Everyone else' = the batter's other 5,501 balls in the same competitions."
        },
        "template": "star",
-       "title": "Dunith Wellalage v Shubman Gill",
-       "bowler": "Dunith Wellalage",
-       "batter": "Shubman Gill",
+       "title": "Mohammed Siraj v Kusal Mendis",
+       "bowler": "Mohammed Siraj",
+       "batter": "Kusal Mendis",
        "teams": [
-        "Sri Lanka",
-        "India"
+        "India",
+        "Sri Lanka"
        ],
        "flag": false,
        "lines": {
         "ODIs": {
-         "balls": 53,
-         "runs": 45,
-         "outs": 2,
-         "sr": 84.91,
-         "dots": 56.6,
+         "balls": 66,
+         "runs": 24,
+         "outs": 4,
+         "sr": 36.36,
+         "dots": 75.8,
          "since": 2022,
          "comps": [
           "ODI"
          ],
-         "matches": 5
+         "matches": 10
         }
        },
        "fact": {
-        "text": "Dunith Wellalage has dismissed Shubman Gill 2 times in ODIs (data since 2002), in 53 balls.",
-        "sample": "53 balls, 5 matches",
+        "text": "Mohammed Siraj has dismissed Kusal Mendis 4 times in ODIs (data since 2002), in 66 balls.",
+        "sample": "66 balls, 10 matches",
         "coverage": "unchecked",
         "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
         "to_verify": false
@@ -1684,7 +1829,7 @@
        "cov": "unchecked",
        "covNote": "official match list checked only Oct 2025 to Oct 2026",
        "footer": {
-        "sample": "53 balls, 5 matches",
+        "sample": "66 balls, 10 matches",
         "coverage": "not checked"
        }
       },
@@ -1698,29 +1843,29 @@
          {
           "label": "Strike rate",
           "a": 61.2,
-          "b": 88.4
+          "b": 89.1
          },
          {
           "label": "Dot balls",
           "a": 61.2,
-          "b": 51.7,
+          "b": 51.6,
           "unit": "%"
          },
          {
           "label": "Balls per dismissal",
           "a": 49.0,
-          "b": 43.3
+          "b": 43.8
          }
         ],
-        "verdict": "Axar Patel keeps Kusal Mendis quiet: strike rate 61 in this matchup, 88 against everyone else.",
+        "verdict": "Axar Patel keeps Kusal Mendis quiet: strike rate 61 in this matchup, 89 against everyone else.",
         "edge": "bowler",
-        "restBalls": 5408,
-        "strength": 1.444,
+        "restBalls": 5518,
+        "strength": 1.456,
         "colors": [
          "#0A4DA2",
          "#A67C00"
         ],
-        "sample": "49 balls in 5 matches, ODI, since 2022. 'Everyone else' = the batter's other 5,408 balls in the same competitions."
+        "sample": "49 balls in 5 matches, ODI, since 2022. 'Everyone else' = the batter's other 5,518 balls in the same competitions."
        },
        "template": "star",
        "title": "Axar Patel v Kusal Mendis",
@@ -1758,154 +1903,92 @@
         "sample": "49 balls, 5 matches",
         "coverage": "not checked"
        }
-      },
-      {
-       "id": "slind-odi-mu-kuldeep-yadav-dunith-wellalage",
-       "h2h": {
-        "how": {
-         "caught": 1
-        },
-        "compare": [
-         {
-          "label": "Strike rate",
-          "a": 77.6,
-          "b": 85.6
-         },
-         {
-          "label": "Dot balls",
-          "a": 55.1,
-          "b": 51.9,
-          "unit": "%"
-         },
-         {
-          "label": "Balls per dismissal",
-          "a": 49.0,
-          "b": 22.8
-         }
-        ],
-        "verdict": "Even contest: 38 runs off 49 balls, 1 dismissal, strike rate 78 against 86 against everyone else.",
-        "edge": "even",
-        "restBalls": 501,
-        "strength": 0.0,
-        "colors": [
-         "#0A4DA2",
-         "#A67C00"
-        ],
-        "sample": "49 balls in 5 matches, ODI, since 2022. 'Everyone else' = the batter's other 501 balls in the same competitions."
-       },
-       "template": "star",
-       "title": "Kuldeep Yadav v Dunith Wellalage",
-       "bowler": "Kuldeep Yadav",
-       "batter": "Dunith Wellalage",
-       "teams": [
-        "India",
-        "Sri Lanka"
-       ],
-       "flag": false,
-       "lines": {
-        "ODIs": {
-         "balls": 49,
-         "runs": 38,
-         "outs": 1,
-         "sr": 77.55,
-         "dots": 55.1,
-         "since": 2022,
-         "comps": [
-          "ODI"
-         ],
-         "matches": 5
-        }
-       },
-       "fact": {
-        "text": "Kuldeep Yadav has dismissed Dunith Wellalage 1 time in ODIs (data since 2002), in 49 balls.",
-        "sample": "49 balls, 5 matches",
-        "coverage": "unchecked",
-        "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
-        "to_verify": false
-       },
-       "cov": "unchecked",
-       "covNote": "official match list checked only Oct 2025 to Oct 2026",
-       "footer": {
-        "sample": "49 balls, 5 matches",
-        "coverage": "not checked"
-       }
-      },
-      {
-       "id": "slind-odi-mu-axar-patel-avishka-fernando",
-       "h2h": {
-        "how": {},
-        "compare": [
-         {
-          "label": "Strike rate",
-          "a": 48.9,
-          "b": 89.5
-         },
-         {
-          "label": "Dot balls",
-          "a": 62.2,
-          "b": 54.4,
-          "unit": "%"
-         }
-        ],
-        "verdict": "Even contest: 22 runs off 45 balls, 0 dismissals, strike rate 49 against 90 against everyone else.",
-        "edge": "even",
-        "restBalls": 1773,
-        "strength": 0.0,
-        "colors": [
-         "#0A4DA2",
-         "#A67C00"
-        ],
-        "sample": "45 balls in 2 matches, ODI, since 2022. 'Everyone else' = the batter's other 1,773 balls in the same competitions."
-       },
-       "template": "star",
-       "title": "Axar Patel v Avishka Fernando",
-       "bowler": "Axar Patel",
-       "batter": "Avishka Fernando",
-       "teams": [
-        "India",
-        "Sri Lanka"
-       ],
-       "flag": false,
-       "lines": {
-        "ODIs": {
-         "balls": 45,
-         "runs": 22,
-         "outs": 0,
-         "sr": 48.89,
-         "dots": 62.2,
-         "since": 2022,
-         "comps": [
-          "ODI"
-         ],
-         "matches": 2
-        }
-       },
-       "fact": {
-        "text": "Axar Patel has never dismissed Avishka Fernando in ODIs (data since 2002): 22 runs off 45 balls.",
-        "sample": "45 balls, 2 matches",
-        "coverage": "unchecked",
-        "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
-        "to_verify": false
-       },
-       "cov": "unchecked",
-       "covNote": "official match list checked only Oct 2025 to Oct 2026",
-       "footer": {
-        "sample": "45 balls, 2 matches",
-        "coverage": "not checked"
-       }
       }
      ],
      "best": {
       "min": 40,
       "bowler": [
+       "slind-odi-mu-dunith-wellalage-virat-kohli",
        "slind-odi-mu-mohammed-siraj-kusal-mendis",
-       "slind-odi-mu-mohammed-siraj-avishka-fernando",
-       "slind-odi-mu-dunith-wellalage-shubman-gill"
+       "slind-odi-mu-mohammed-siraj-avishka-fernando"
       ],
       "batter": [
+       "slind-odi-mu-dushmantha-chameera-virat-kohli",
        "slind-odi-mu-dushmantha-chameera-rohit-sharma"
       ],
       "cards": {
+       "slind-odi-mu-dunith-wellalage-virat-kohli": {
+        "id": "slind-odi-mu-dunith-wellalage-virat-kohli",
+        "h2h": {
+         "how": {
+          "caught": 2,
+          "lbw": 1
+         },
+         "compare": [
+          {
+           "label": "Strike rate",
+           "a": 97.1,
+           "b": 94.7
+          },
+          {
+           "label": "Dot balls",
+           "a": 44.9,
+           "b": 44.7,
+           "unit": "%"
+          },
+          {
+           "label": "Balls per dismissal",
+           "a": 23.0,
+           "b": 64.8
+          }
+         ],
+         "verdict": "Dunith Wellalage has the edge: a dismissal every 23 balls against Virat Kohli; other bowlers need 65.",
+         "edge": "bowler",
+         "restBalls": 16000,
+         "strength": 2.816,
+         "colors": [
+          "#0B2F6B",
+          "#E8701A"
+         ],
+         "sample": "69 balls in 6 matches, ODI, since 2022. 'Everyone else' = the batter's other 16,000 balls in the same competitions."
+        },
+        "template": "star",
+        "title": "Dunith Wellalage v Virat Kohli",
+        "bowler": "Dunith Wellalage",
+        "batter": "Virat Kohli",
+        "teams": [
+         "Sri Lanka",
+         "India"
+        ],
+        "flag": false,
+        "lines": {
+         "ODIs": {
+          "balls": 69,
+          "runs": 67,
+          "outs": 3,
+          "sr": 97.1,
+          "dots": 44.9,
+          "since": 2022,
+          "comps": [
+           "ODI"
+          ],
+          "matches": 6
+         }
+        },
+        "fact": {
+         "text": "Dunith Wellalage has dismissed Virat Kohli 3 times in ODIs (data since 2002), in 69 balls.",
+         "sample": "69 balls, 6 matches",
+         "coverage": "unchecked",
+         "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
+         "to_verify": false
+        },
+        "cov": "unchecked",
+        "covNote": "official match list checked only Oct 2025 to Oct 2026",
+        "footer": {
+         "sample": "69 balls, 6 matches",
+         "coverage": "not checked"
+        }
+       },
        "slind-odi-mu-mohammed-siraj-kusal-mendis": {
         "id": "slind-odi-mu-mohammed-siraj-kusal-mendis",
         "h2h": {
@@ -1916,30 +1999,30 @@
          "compare": [
           {
            "label": "Strike rate",
-           "a": 35.9,
-           "b": 88.8
+           "a": 36.4,
+           "b": 89.5
           },
           {
            "label": "Dot balls",
-           "a": 76.6,
-           "b": 51.5,
+           "a": 75.8,
+           "b": 51.4,
            "unit": "%"
           },
           {
            "label": "Balls per dismissal",
-           "a": 16.0,
-           "b": 44.2
+           "a": 16.5,
+           "b": 44.7
           }
          ],
-         "verdict": "Mohammed Siraj has the edge: a dismissal every 16 balls against Kusal Mendis; other bowlers need 44.",
+         "verdict": "Mohammed Siraj has the edge: a dismissal every 16 balls against Kusal Mendis; other bowlers need 45.",
          "edge": "bowler",
-         "restBalls": 5393,
-         "strength": 2.763,
+         "restBalls": 5501,
+         "strength": 2.711,
          "colors": [
           "#0A4DA2",
           "#A67C00"
          ],
-         "sample": "64 balls in 9 matches, ODI, since 2022. 'Everyone else' = the batter's other 5,393 balls in the same competitions."
+         "sample": "66 balls in 10 matches, ODI, since 2022. 'Everyone else' = the batter's other 5,501 balls in the same competitions."
         },
         "template": "star",
         "title": "Mohammed Siraj v Kusal Mendis",
@@ -1952,21 +2035,21 @@
         "flag": false,
         "lines": {
          "ODIs": {
-          "balls": 64,
-          "runs": 23,
+          "balls": 66,
+          "runs": 24,
           "outs": 4,
-          "sr": 35.94,
-          "dots": 76.6,
+          "sr": 36.36,
+          "dots": 75.8,
           "since": 2022,
           "comps": [
            "ODI"
           ],
-          "matches": 9
+          "matches": 10
          }
         },
         "fact": {
-         "text": "Mohammed Siraj has dismissed Kusal Mendis 4 times in ODIs (data since 2002), in 64 balls.",
-         "sample": "64 balls, 9 matches",
+         "text": "Mohammed Siraj has dismissed Kusal Mendis 4 times in ODIs (data since 2002), in 66 balls.",
+         "sample": "66 balls, 10 matches",
          "coverage": "unchecked",
          "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
          "to_verify": false
@@ -1974,7 +2057,7 @@
         "cov": "unchecked",
         "covNote": "official match list checked only Oct 2025 to Oct 2026",
         "footer": {
-         "sample": "64 balls, 9 matches",
+         "sample": "66 balls, 10 matches",
          "coverage": "not checked"
         }
        },
@@ -1982,36 +2065,36 @@
         "id": "slind-odi-mu-mohammed-siraj-avishka-fernando",
         "h2h": {
          "how": {
-          "caught": 3,
+          "caught": 4,
           "bowled": 1
          },
          "compare": [
           {
            "label": "Strike rate",
-           "a": 114.3,
-           "b": 87.7
+           "a": 119.7,
+           "b": 88.4
           },
           {
            "label": "Dot balls",
-           "a": 60.7,
-           "b": 54.4,
+           "a": 60.6,
+           "b": 54.3,
            "unit": "%"
           },
           {
            "label": "Balls per dismissal",
-           "a": 14.0,
-           "b": 36.7
+           "a": 14.2,
+           "b": 36.6
           }
          ],
          "verdict": "Mohammed Siraj has the edge: a dismissal every 14 balls against Avishka Fernando; other bowlers need 37.",
          "edge": "bowler",
-         "restBalls": 1762,
-         "strength": 2.622,
+         "restBalls": 1795,
+         "strength": 2.58,
          "colors": [
           "#0A4DA2",
           "#A67C00"
          ],
-         "sample": "56 balls in 6 matches, ODI, since 2022. 'Everyone else' = the batter's other 1,762 balls in the same competitions."
+         "sample": "71 balls in 7 matches, ODI, since 2022. 'Everyone else' = the batter's other 1,795 balls in the same competitions."
         },
         "template": "star",
         "title": "Mohammed Siraj v Avishka Fernando",
@@ -2024,21 +2107,21 @@
         "flag": false,
         "lines": {
          "ODIs": {
-          "balls": 56,
-          "runs": 64,
-          "outs": 4,
-          "sr": 114.29,
-          "dots": 60.7,
+          "balls": 71,
+          "runs": 85,
+          "outs": 5,
+          "sr": 119.72,
+          "dots": 60.6,
           "since": 2022,
           "comps": [
            "ODI"
           ],
-          "matches": 6
+          "matches": 7
          }
         },
         "fact": {
-         "text": "Mohammed Siraj has dismissed Avishka Fernando 4 times in ODIs (data since 2002), in 56 balls.",
-         "sample": "56 balls, 6 matches",
+         "text": "Mohammed Siraj has dismissed Avishka Fernando 5 times in ODIs (data since 2002), in 71 balls.",
+         "sample": "71 balls, 7 matches",
          "coverage": "unchecked",
          "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
          "to_verify": false
@@ -2046,49 +2129,41 @@
         "cov": "unchecked",
         "covNote": "official match list checked only Oct 2025 to Oct 2026",
         "footer": {
-         "sample": "56 balls, 6 matches",
+         "sample": "71 balls, 7 matches",
          "coverage": "not checked"
         }
        },
-       "slind-odi-mu-dunith-wellalage-shubman-gill": {
-        "id": "slind-odi-mu-dunith-wellalage-shubman-gill",
+       "slind-odi-mu-dushmantha-chameera-virat-kohli": {
+        "id": "slind-odi-mu-dushmantha-chameera-virat-kohli",
         "h2h": {
-         "how": {
-          "bowled": 1,
-          "caught": 1
-         },
+         "how": {},
          "compare": [
           {
            "label": "Strike rate",
-           "a": 84.9,
-           "b": 101.3
+           "a": 153.7,
+           "b": 94.6
           },
           {
            "label": "Dot balls",
-           "a": 56.6,
-           "b": 49.7,
+           "a": 39.0,
+           "b": 44.7,
            "unit": "%"
-          },
-          {
-           "label": "Balls per dismissal",
-           "a": 26.5,
-           "b": 61.1
           }
          ],
-         "verdict": "Dunith Wellalage has the edge: a dismissal every 26 balls against Shubman Gill; other bowlers need 61.",
-         "edge": "bowler",
-         "restBalls": 3422,
-         "strength": 2.306,
+         "verdict": "Virat Kohli has the edge: strike rate 154 against Dushmantha Chameera, 95 against everyone else, and 0 dismissals in 41 balls.",
+         "edge": "batter",
+         "restBalls": 16028,
+         "strength": 1.625,
          "colors": [
           "#0B2F6B",
           "#E8701A"
          ],
-         "sample": "53 balls in 5 matches, ODI, since 2022. 'Everyone else' = the batter's other 3,422 balls in the same competitions."
+         "sample": "41 balls in 2 matches, ODI, since 2022. 'Everyone else' = the batter's other 16,028 balls in the same competitions."
         },
         "template": "star",
-        "title": "Dunith Wellalage v Shubman Gill",
-        "bowler": "Dunith Wellalage",
-        "batter": "Shubman Gill",
+        "title": "Dushmantha Chameera v Virat Kohli",
+        "bowler": "Dushmantha Chameera",
+        "batter": "Virat Kohli",
         "teams": [
          "Sri Lanka",
          "India"
@@ -2096,21 +2171,21 @@
         "flag": false,
         "lines": {
          "ODIs": {
-          "balls": 53,
-          "runs": 45,
-          "outs": 2,
-          "sr": 84.91,
-          "dots": 56.6,
+          "balls": 41,
+          "runs": 63,
+          "outs": 0,
+          "sr": 153.66,
+          "dots": 39.0,
           "since": 2022,
           "comps": [
            "ODI"
           ],
-          "matches": 5
+          "matches": 2
          }
         },
         "fact": {
-         "text": "Dunith Wellalage has dismissed Shubman Gill 2 times in ODIs (data since 2002), in 53 balls.",
-         "sample": "53 balls, 5 matches",
+         "text": "Dushmantha Chameera has never dismissed Virat Kohli in ODIs (data since 2002): 63 runs off 41 balls.",
+         "sample": "41 balls, 2 matches",
          "coverage": "unchecked",
          "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
          "to_verify": false
@@ -2118,36 +2193,43 @@
         "cov": "unchecked",
         "covNote": "official match list checked only Oct 2025 to Oct 2026",
         "footer": {
-         "sample": "53 balls, 5 matches",
+         "sample": "41 balls, 2 matches",
          "coverage": "not checked"
         }
        },
        "slind-odi-mu-dushmantha-chameera-rohit-sharma": {
         "id": "slind-odi-mu-dushmantha-chameera-rohit-sharma",
         "h2h": {
-         "how": {},
+         "how": {
+          "caught": 1
+         },
          "compare": [
           {
            "label": "Strike rate",
-           "a": 109.1,
-           "b": 92.6
+           "a": 119.2,
+           "b": 93.1
           },
           {
            "label": "Dot balls",
-           "a": 52.3,
-           "b": 53.0,
+           "a": 53.4,
+           "b": 52.9,
            "unit": "%"
+          },
+          {
+           "label": "Balls per dismissal",
+           "a": 73.0,
+           "b": 55.3
           }
          ],
-         "verdict": "Rohit Sharma has the edge: strike rate 109 against Dushmantha Chameera, 93 against everyone else, and 0 dismissals in 44 balls.",
+         "verdict": "Rohit Sharma has the edge: strike rate 119 against Dushmantha Chameera, 93 against everyone else, and 1 dismissal in 73 balls.",
          "edge": "batter",
-         "restBalls": 12677,
-         "strength": 1.178,
+         "restBalls": 12878,
+         "strength": 1.28,
          "colors": [
           "#0B2F6B",
           "#E8701A"
          ],
-         "sample": "44 balls in 2 matches, ODI, since 2022. 'Everyone else' = the batter's other 12,677 balls in the same competitions."
+         "sample": "73 balls in 4 matches, ODI, since 2022. 'Everyone else' = the batter's other 12,878 balls in the same competitions."
         },
         "template": "star",
         "title": "Dushmantha Chameera v Rohit Sharma",
@@ -2160,21 +2242,21 @@
         "flag": false,
         "lines": {
          "ODIs": {
-          "balls": 44,
-          "runs": 48,
-          "outs": 0,
-          "sr": 109.09,
-          "dots": 52.3,
+          "balls": 73,
+          "runs": 87,
+          "outs": 1,
+          "sr": 119.18,
+          "dots": 53.4,
           "since": 2022,
           "comps": [
            "ODI"
           ],
-          "matches": 2
+          "matches": 4
          }
         },
         "fact": {
-         "text": "Dushmantha Chameera has never dismissed Rohit Sharma in ODIs (data since 2002): 48 runs off 44 balls.",
-         "sample": "44 balls, 2 matches",
+         "text": "Dushmantha Chameera has dismissed Rohit Sharma 1 time in ODIs (data since 2002), in 73 balls.",
+         "sample": "73 balls, 4 matches",
          "coverage": "unchecked",
          "coverage_note": "official match list checked only Oct 2025 to Oct 2026",
          "to_verify": false
@@ -2182,7 +2264,7 @@
         "cov": "unchecked",
         "covNote": "official match list checked only Oct 2025 to Oct 2026",
         "footer": {
-         "sample": "44 balls, 2 matches",
+         "sample": "73 balls, 4 matches",
          "coverage": "not checked"
         }
        }
@@ -2194,22 +2276,6 @@
        "template": "form",
        "title": "Kusal Mendis: last 5 ODI innings",
        "items": [
-        {
-         "date": "2026-09-27",
-         "comp": "ODI",
-         "opp": "England",
-         "runs": 35,
-         "balls": 26,
-         "out": true
-        },
-        {
-         "date": "2026-10-18",
-         "comp": "ODI",
-         "opp": "Pakistan",
-         "runs": 18,
-         "balls": 34,
-         "out": true
-        },
         {
          "date": "2026-10-27",
          "comp": "ODI",
@@ -2233,12 +2299,28 @@
          "runs": 8,
          "balls": 12,
          "out": true
+        },
+        {
+         "date": "2026-12-13",
+         "comp": "ODI",
+         "opp": "India",
+         "runs": 123,
+         "balls": 95,
+         "out": true
+        },
+        {
+         "date": "2026-12-16",
+         "comp": "ODI",
+         "opp": "India",
+         "runs": 10,
+         "balls": 15,
+         "out": true
         }
        ],
        "totals": {
-        "runs": 158,
-        "balls": 149,
-        "sr": 106.04
+        "runs": 238,
+        "balls": 199,
+        "sr": 119.6
        },
        "team": "Sri Lanka",
        "flag": false,
@@ -2248,7 +2330,7 @@
        "cov": "unchecked",
        "covNote": "no official match list checked for this team",
        "footer": {
-        "sample": "5 innings, 2026-09-27 to 2026-10-31",
+        "sample": "5 innings, 2026-10-27 to 2026-12-16",
         "coverage": "not checked"
        }
       },
@@ -2257,22 +2339,6 @@
        "template": "form",
        "title": "Janith Liyanage: last 5 ODI innings",
        "items": [
-        {
-         "date": "2026-09-27",
-         "comp": "ODI",
-         "opp": "England",
-         "runs": 19,
-         "balls": 20,
-         "out": true
-        },
-        {
-         "date": "2026-10-18",
-         "comp": "ODI",
-         "opp": "Pakistan",
-         "runs": 60,
-         "balls": 74,
-         "out": true
-        },
         {
          "date": "2026-10-22",
          "comp": "ODI",
@@ -2296,12 +2362,28 @@
          "runs": 6,
          "balls": 9,
          "out": true
+        },
+        {
+         "date": "2026-12-13",
+         "comp": "ODI",
+         "opp": "India",
+         "runs": 23,
+         "balls": 18,
+         "out": false
+        },
+        {
+         "date": "2026-12-16",
+         "comp": "ODI",
+         "opp": "India",
+         "runs": 29,
+         "balls": 23,
+         "out": true
         }
        ],
        "totals": {
-        "runs": 173,
-        "balls": 147,
-        "sr": 117.69
+        "runs": 146,
+        "balls": 94,
+        "sr": 155.32
        },
        "team": "Sri Lanka",
        "flag": false,
@@ -2311,7 +2393,7 @@
        "cov": "unchecked",
        "covNote": "no official match list checked for this team",
        "footer": {
-        "sample": "5 innings, 2026-09-27 to 2026-10-31",
+        "sample": "5 innings, 2026-10-22 to 2026-12-16",
         "coverage": "not checked"
        }
       },
@@ -2320,22 +2402,6 @@
        "template": "spells",
        "title": "Asitha Fernando: last 5 ODI spells",
        "items": [
-        {
-         "date": "2026-10-18",
-         "comp": "ODI",
-         "opp": "Pakistan",
-         "wkts": 3,
-         "runs": 59,
-         "overs": "10"
-        },
-        {
-         "date": "2026-10-22",
-         "comp": "ODI",
-         "opp": "England",
-         "wkts": 1,
-         "runs": 68,
-         "overs": "10"
-        },
         {
          "date": "2026-10-27",
          "comp": "ODI",
@@ -2359,12 +2425,28 @@
          "wkts": 2,
          "runs": 72,
          "overs": "9"
+        },
+        {
+         "date": "2026-12-13",
+         "comp": "ODI",
+         "opp": "India",
+         "wkts": 4,
+         "runs": 72,
+         "overs": "9.5"
+        },
+        {
+         "date": "2026-12-16",
+         "comp": "ODI",
+         "opp": "India",
+         "wkts": 2,
+         "runs": 73,
+         "overs": "10"
         }
        ],
        "totals": {
-        "wkts": 9,
-        "runs": 296,
-        "econ": 6.58
+        "wkts": 11,
+        "runs": 314,
+        "econ": 7.0
        },
        "team": "Sri Lanka",
        "flag": false,
@@ -2374,7 +2456,7 @@
        "cov": "unchecked",
        "covNote": "no official match list checked for this team",
        "footer": {
-        "sample": "5 spells, 2026-10-18 to 2026-10-31",
+        "sample": "5 spells, 2026-10-27 to 2026-12-16",
         "coverage": "not checked"
        }
       }
@@ -2382,112 +2464,87 @@
      "opener": {
       "id": "slind-odi-opener",
       "template": "opener",
-      "title": "India v Sri Lanka, 1st ODI",
+      "title": "India v Sri Lanka, 3rd ODI",
       "teams": [
        "India",
        "Sri Lanka"
       ],
-      "date": "2026-12-13",
-      "venue": "ACA-VDCA Stadium, Visakhapatnam",
+      "date": "2026-12-19",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
       "format": "ODI",
       "h2h": {
-       "matches": 90,
+       "matches": 92,
        "wins": {
-        "India": 59,
-        "Sri Lanka": 25
+        "India": 60,
+        "Sri Lanka": 26
        },
        "other": 6,
        "since": "2003-03-10"
       },
       "last": {
-       "date": "2024-08-07",
-       "match_id": 1442992,
-       "venue": "R Premadasa Stadium, Colombo",
-       "result": "Sri Lanka won by 110 runs",
+       "date": "2026-12-16",
+       "match_id": 1529236,
+       "venue": "Chinnaswamy Stadium, Bengaluru",
+       "result": "India won by 96 runs",
        "supplement": false
       },
       "v": {
        "matched": true,
        "names": [
-        "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
-        "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam"
+        "Narendra Modi Stadium, Ahmedabad",
+        "Sardar Patel Stadium, Motera, Ahmedabad"
        ],
-       "matches": 11,
-       "first": "2005-04-05",
+       "matches": 21,
+       "first": "2005-04-12",
        "teams": {
         "India": {
-         "played": 11,
-         "won": 8
+         "played": 13,
+         "won": 7
         },
         "Sri Lanka": {
-         "played": 2,
-         "won": 0
+         "played": 4,
+         "won": 2
         }
        },
        "highest": {
-        "runs": 387,
-        "wkts": 5,
-        "team": "India",
-        "date": "2019-12-18"
+        "runs": 365,
+        "wkts": 2,
+        "team": "South Africa",
+        "date": "2010-02-27"
        },
-       "avg_first_innings": 276.4,
-       "n_first_innings": 11,
+       "avg_first_innings": 252.4,
+       "n_first_innings": 21,
        "par_recent": {
-        "avg": 193.5,
-        "n": 2,
+        "avg": 254.1,
+        "n": 8,
         "years": 5
        },
        "results": {
-        "bat_first_won": 3,
-        "chase_won": 7,
-        "n": 10
+        "bat_first_won": 9,
+        "chase_won": 12,
+        "n": 21
        },
        "toss": {
-        "chose_bat": 3,
-        "chose_field": 8,
-        "toss_winner_won": 9,
-        "n": 10
+        "chose_bat": 10,
+        "chose_field": 11,
+        "toss_winner_won": 10,
+        "n": 21
        },
        "highest_chase": {
-        "runs": 292,
-        "team": "India"
+        "runs": 319,
+        "team": "Pakistan"
        }
       },
-      "slug": "2026-12-13-india-v-sri-lanka-1st-odi",
+      "slug": "2026-12-19-india-v-sri-lanka-3rd-odi",
       "cov": "unchecked",
       "covNote": "official match list checked only Oct 2025 to Oct 2026",
       "footer": {
-       "sample": "90 meetings, 11 matches at the ground",
+       "sample": "92 meetings, 21 matches at the ground",
        "coverage": "not checked",
        "note": "India have played 1 since the data ends: results included, ground numbers may be out of date."
       }
      },
-     "milestones": {
-      "id": "slind-odi-milestones",
-      "template": "milestones",
-      "title": "India v Sri Lanka",
-      "fixture": "India v Sri Lanka, ODIs",
-      "items": [
-       {
-        "team": "Sri Lanka",
-        "player": "Dunith Wellalage",
-        "what": "50 ODI wickets",
-        "unit": "wickets",
-        "now": 49,
-        "needs": 1,
-        "basis": "official total to 2025-09-28 (https://en.wikipedia.org/wiki/Dunith_Wellalage) + 10 later matches in the data",
-        "as_of": "2025-09-28",
-        "to_verify": true
-       }
-      ],
-      "cov": "unchecked",
-      "covNote": "official totals plus later matches in the data",
-      "toVerify": true,
-      "footer": {
-       "sample": "official career totals + later matches in the data",
-       "coverage": "official totals · to verify"
-      }
-     }
+     "milestones": null
     },
     {
      "comp": "t20i_m",
@@ -3016,16 +3073,16 @@
    "comp": "bbl",
    "start": "2026-12-12",
    "end": "2027-01-26",
-   "matches": 44,
-   "confirmed": 13,
-   "played": 0,
+   "matches": 41,
+   "confirmed": 10,
+   "played": 3,
    "next": {
-    "date": "2026-12-12",
-    "team1": "Melbourne Renegades",
-    "team2": "Perth Scorchers",
-    "match": "Match 1",
-    "venue": "Chepauk, Chennai",
-    "slug": "2026-12-12-melbourne-renegades-v-perth-scorchers-match-1",
+    "date": "2026-12-17",
+    "team1": "Hobart Hurricanes",
+    "team2": "Brisbane Heat",
+    "match": "Match 4",
+    "venue": "Bellerive Oval, Hobart",
+    "slug": "2026-12-17-hobart-hurricanes-v-brisbane-heat-match-4",
     "hasPack": true,
     "competition": "bbl"
    },
@@ -3048,10 +3105,85 @@
      "comp": "bbl",
      "label": "BBL|16",
      "format": "T20",
-     "nextDate": "2026-12-12",
-     "team1": "Melbourne Renegades",
-     "team2": "Perth Scorchers",
+     "nextDate": "2026-12-17",
+     "team1": "Hobart Hurricanes",
+     "team2": "Brisbane Heat",
      "matchups": [
+      {
+       "id": "bbl-mu-chris-jordan-marcus-stoinis",
+       "h2h": {
+        "how": {
+         "caught": 2
+        },
+        "compare": [
+         {
+          "label": "Strike rate",
+          "a": 228.0,
+          "b": 137.2
+         },
+         {
+          "label": "Dot balls",
+          "a": 20.4,
+          "b": 36.2,
+          "unit": "%"
+         },
+         {
+          "label": "Balls per dismissal",
+          "a": 46.5,
+          "b": 22.2
+         }
+        ],
+        "verdict": "Marcus Stoinis has the edge: strike rate 228 against Chris Jordan, 137 against everyone else, out every 46 balls against 22.",
+        "edge": "batter",
+        "restBalls": 5406,
+        "strength": 1.662,
+        "colors": [
+         null,
+         null
+        ],
+        "sample": "93 balls in 14 matches, T20I/IPL/BBL/ILT20, since 2022. 'Everyone else' = the batter's other 5,406 balls in the same competitions."
+       },
+       "template": "star",
+       "title": "Chris Jordan v Marcus Stoinis",
+       "bowler": "Chris Jordan",
+       "batter": "Marcus Stoinis",
+       "teams": [
+        "Sydney Sixers",
+        "Melbourne Stars"
+       ],
+       "flag": false,
+       "lines": {
+        "All T20 in the data": {
+         "balls": 93,
+         "runs": 212,
+         "outs": 2,
+         "sr": 227.96,
+         "dots": 20.4,
+         "since": 2022,
+         "comps": [
+          "T20I",
+          "IPL",
+          "BBL",
+          "ILT20"
+         ],
+         "matches": 14
+        }
+       },
+       "fact": {
+        "text": "Chris Jordan has dismissed Marcus Stoinis 2 times in all T20 (data since 2005), in 93 balls.",
+        "sample": "93 balls, 14 matches",
+        "coverage": "unchecked",
+        "coverage_note": "league matches not audited",
+        "to_verify": false
+       },
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "93 balls, 14 matches",
+        "coverage": "not checked",
+        "note": "All T20 = T20I, IPL, BBL, ILT20. The Hundred left out (100-ball format)."
+       }
+      },
       {
        "id": "bbl-mu-chris-jordan-glenn-maxwell",
        "h2h": {
@@ -3283,29 +3415,29 @@
          {
           "label": "Strike rate",
           "a": 119.4,
-          "b": 134.1
+          "b": 135.4
          },
          {
           "label": "Dot balls",
           "a": 44.4,
-          "b": 34.4,
+          "b": 34.0,
           "unit": "%"
          },
          {
           "label": "Balls per dismissal",
           "a": 24.0,
-          "b": 19.5
+          "b": 19.9
          }
         ],
-        "verdict": "Even contest: 86 runs off 72 balls, 3 dismissals, strike rate 119 against 134 against everyone else.",
+        "verdict": "Even contest: 86 runs off 72 balls, 3 dismissals, strike rate 119 against 135 against everyone else.",
         "edge": "even",
-        "restBalls": 2179,
+        "restBalls": 2229,
         "strength": 0.0,
         "colors": [
          null,
          null
         ],
-        "sample": "72 balls in 11 matches, IPL/BBL, since 2022. 'Everyone else' = the batter's other 2,179 balls in the same competitions."
+        "sample": "72 balls in 11 matches, IPL/BBL, since 2022. 'Everyone else' = the batter's other 2,229 balls in the same competitions."
        },
        "template": "star",
        "title": "Daniel Sams v Josh Philippe",
@@ -3356,29 +3488,29 @@
          {
           "label": "Strike rate",
           "a": 169.4,
-          "b": 141.3
+          "b": 142.1
          },
          {
           "label": "Dot balls",
           "a": 26.4,
-          "b": 30.5,
+          "b": 30.4,
           "unit": "%"
          },
          {
           "label": "Balls per dismissal",
           "a": 18.0,
-          "b": 19.7
+          "b": 20.0
          }
         ],
-        "verdict": "Even contest: 122 runs off 72 balls, 4 dismissals, strike rate 169 against 141 against everyone else.",
+        "verdict": "Even contest: 122 runs off 72 balls, 4 dismissals, strike rate 169 against 142 against everyone else.",
         "edge": "even",
-        "restBalls": 1789,
+        "restBalls": 1824,
         "strength": 0.0,
         "colors": [
          null,
          null
         ],
-        "sample": "72 balls in 15 matches, BBL, since 2022. 'Everyone else' = the batter's other 1,789 balls in the same competitions."
+        "sample": "72 balls in 15 matches, BBL, since 2022. 'Everyone else' = the batter's other 1,824 balls in the same competitions."
        },
        "template": "star",
        "title": "Sean Abbott v Ashton Turner",
@@ -3417,93 +3549,19 @@
         "coverage": "not checked",
         "note": "All T20 = BBL. The Hundred left out (100-ball format)."
        }
-      },
-      {
-       "id": "bbl-mu-trent-boult-jonny-bairstow",
-       "h2h": {
-        "how": {
-         "caught": 2
-        },
-        "compare": [
-         {
-          "label": "Strike rate",
-          "a": 178.5,
-          "b": 140.8
-         },
-         {
-          "label": "Dot balls",
-          "a": 40.0,
-          "b": 38.6,
-          "unit": "%"
-         },
-         {
-          "label": "Balls per dismissal",
-          "a": 32.5,
-          "b": 22.8
-         }
-        ],
-        "verdict": "Jonny Bairstow has the edge: strike rate 178 against Trent Boult, 141 against everyone else, out every 32 balls against 23.",
-        "edge": "batter",
-        "restBalls": 2808,
-        "strength": 1.268,
-        "colors": [
-         null,
-         null
-        ],
-        "sample": "65 balls in 13 matches, T20I/IPL/SA20, since 2022. 'Everyone else' = the batter's other 2,808 balls in the same competitions."
-       },
-       "template": "star",
-       "title": "Trent Boult v Jonny Bairstow",
-       "bowler": "Trent Boult",
-       "batter": "Jonny Bairstow",
-       "teams": [
-        "Sydney Thunder",
-        "Melbourne Renegades"
-       ],
-       "flag": false,
-       "lines": {
-        "All T20 in the data": {
-         "balls": 65,
-         "runs": 116,
-         "outs": 2,
-         "sr": 178.46,
-         "dots": 40.0,
-         "since": 2022,
-         "comps": [
-          "T20I",
-          "IPL",
-          "SA20"
-         ],
-         "matches": 13
-        }
-       },
-       "fact": {
-        "text": "Trent Boult has dismissed Jonny Bairstow 2 times in all T20 (data since 2005), in 65 balls.",
-        "sample": "65 balls, 13 matches",
-        "coverage": "unchecked",
-        "coverage_note": "league matches not audited",
-        "to_verify": false
-       },
-       "cov": "unchecked",
-       "covNote": "league matches not audited",
-       "footer": {
-        "sample": "65 balls, 13 matches",
-        "coverage": "not checked",
-        "note": "All T20 = T20I, IPL, SA20. The Hundred left out (100-ball format)."
-       }
       }
      ],
      "best": {
       "min": 30,
       "bowler": [
        "bbl-mu-jason-behrendorff-josh-philippe",
-       "bbl-mu-ben-dwarshuis-marcus-stoinis",
-       "bbl-mu-peter-siddle-ben-mcdermott"
+       "bbl-mu-peter-siddle-ben-mcdermott",
+       "bbl-mu-adam-zampa-sam-billings"
       ],
       "batter": [
+       "bbl-mu-chris-jordan-marcus-stoinis",
        "bbl-mu-mitch-owen-matt-short",
-       "bbl-mu-lloyd-pope-ben-mcdermott",
-       "bbl-mu-jamie-overton-tim-david"
+       "bbl-mu-lloyd-pope-ben-mcdermott"
       ],
       "cards": {
        "bbl-mu-jason-behrendorff-josh-philippe": {
@@ -3517,29 +3575,29 @@
           {
            "label": "Strike rate",
            "a": 92.9,
-           "b": 134.7
+           "b": 135.9
           },
           {
            "label": "Dot balls",
            "a": 51.8,
-           "b": 34.3,
+           "b": 33.9,
            "unit": "%"
           },
           {
            "label": "Balls per dismissal",
            "a": 9.3,
-           "b": 20.1
+           "b": 20.6
           }
          ],
-         "verdict": "Jason Behrendorff has the edge: a dismissal every 9 balls against Josh Philippe; other bowlers need 20.",
+         "verdict": "Jason Behrendorff has the edge: a dismissal every 9 balls against Josh Philippe; other bowlers need 21.",
          "edge": "bowler",
-         "restBalls": 2195,
-         "strength": 2.158,
+         "restBalls": 2245,
+         "strength": 2.207,
          "colors": [
           null,
           null
          ],
-         "sample": "56 balls in 10 matches, BBL, since 2022. 'Everyone else' = the batter's other 2,195 balls in the same competitions."
+         "sample": "56 balls in 10 matches, BBL, since 2022. 'Everyone else' = the batter's other 2,245 balls in the same competitions."
         },
         "template": "star",
         "title": "Jason Behrendorff v Josh Philippe",
@@ -3575,78 +3633,6 @@
         "covNote": "league matches not audited",
         "footer": {
          "sample": "56 balls, 10 matches",
-         "coverage": "not checked",
-         "note": "All T20 = BBL. The Hundred left out (100-ball format)."
-        }
-       },
-       "bbl-mu-ben-dwarshuis-marcus-stoinis": {
-        "id": "bbl-mu-ben-dwarshuis-marcus-stoinis",
-        "h2h": {
-         "how": {
-          "caught": 5
-         },
-         "compare": [
-          {
-           "label": "Strike rate",
-           "a": 139.6,
-           "b": 138.7
-          },
-          {
-           "label": "Dot balls",
-           "a": 45.3,
-           "b": 35.8,
-           "unit": "%"
-          },
-          {
-           "label": "Balls per dismissal",
-           "a": 10.6,
-           "b": 22.7
-          }
-         ],
-         "verdict": "Ben Dwarshuis has the edge: a dismissal every 11 balls against Marcus Stoinis; other bowlers need 23.",
-         "edge": "bowler",
-         "restBalls": 5442,
-         "strength": 2.139,
-         "colors": [
-          null,
-          null
-         ],
-         "sample": "53 balls in 11 matches, BBL, since 2022. 'Everyone else' = the batter's other 5,442 balls in the same competitions."
-        },
-        "template": "star",
-        "title": "Ben Dwarshuis v Marcus Stoinis",
-        "bowler": "Ben Dwarshuis",
-        "batter": "Marcus Stoinis",
-        "teams": [
-         "Sydney Sixers",
-         "Melbourne Stars"
-        ],
-        "flag": false,
-        "lines": {
-         "All T20 in the data": {
-          "balls": 53,
-          "runs": 74,
-          "outs": 5,
-          "sr": 139.62,
-          "dots": 45.3,
-          "since": 2022,
-          "comps": [
-           "BBL"
-          ],
-          "matches": 11
-         }
-        },
-        "fact": {
-         "text": "Ben Dwarshuis has dismissed Marcus Stoinis 5 times in all T20 (data since 2005), in 53 balls.",
-         "sample": "53 balls, 11 matches",
-         "coverage": "unchecked",
-         "coverage_note": "league matches not audited",
-         "to_verify": false
-        },
-        "cov": "unchecked",
-        "covNote": "league matches not audited",
-        "footer": {
-         "sample": "53 balls, 11 matches",
          "coverage": "not checked",
          "note": "All T20 = BBL. The Hundred left out (100-ball format)."
         }
@@ -3724,6 +3710,157 @@
          "note": "All T20 = BBL. The Hundred left out (100-ball format)."
         }
        },
+       "bbl-mu-adam-zampa-sam-billings": {
+        "id": "bbl-mu-adam-zampa-sam-billings",
+        "h2h": {
+         "how": {
+          "caught": 3,
+          "lbw": 1
+         },
+         "compare": [
+          {
+           "label": "Strike rate",
+           "a": 106.1,
+           "b": 132.2
+          },
+          {
+           "label": "Dot balls",
+           "a": 24.5,
+           "b": 33.4,
+           "unit": "%"
+          },
+          {
+           "label": "Balls per dismissal",
+           "a": 12.2,
+           "b": 19.3
+          }
+         ],
+         "verdict": "Adam Zampa has the edge: a dismissal every 12 balls against Sam Billings; other bowlers need 19.",
+         "edge": "bowler",
+         "restBalls": 2657,
+         "strength": 1.572,
+         "colors": [
+          null,
+          null
+         ],
+         "sample": "49 balls in 9 matches, T20I/IPL/BBL/ILT20, since 2022. 'Everyone else' = the batter's other 2,657 balls in the same competitions."
+        },
+        "template": "star",
+        "title": "Adam Zampa v Sam Billings",
+        "bowler": "Adam Zampa",
+        "batter": "Sam Billings",
+        "teams": [
+         "Hobart Hurricanes",
+         "Sydney Thunder"
+        ],
+        "flag": false,
+        "lines": {
+         "All T20 in the data": {
+          "balls": 49,
+          "runs": 52,
+          "outs": 4,
+          "sr": 106.12,
+          "dots": 24.5,
+          "since": 2022,
+          "comps": [
+           "T20I",
+           "IPL",
+           "BBL",
+           "ILT20"
+          ],
+          "matches": 9
+         }
+        },
+        "fact": {
+         "text": "Adam Zampa has dismissed Sam Billings 4 times in all T20 (data since 2005), in 49 balls.",
+         "sample": "49 balls, 9 matches",
+         "coverage": "unchecked",
+         "coverage_note": "league matches not audited",
+         "to_verify": false
+        },
+        "cov": "unchecked",
+        "covNote": "league matches not audited",
+        "footer": {
+         "sample": "49 balls, 9 matches",
+         "coverage": "not checked",
+         "note": "All T20 = T20I, IPL, BBL, ILT20. The Hundred left out (100-ball format)."
+        }
+       },
+       "bbl-mu-chris-jordan-marcus-stoinis": {
+        "id": "bbl-mu-chris-jordan-marcus-stoinis",
+        "h2h": {
+         "how": {
+          "caught": 2
+         },
+         "compare": [
+          {
+           "label": "Strike rate",
+           "a": 228.0,
+           "b": 137.2
+          },
+          {
+           "label": "Dot balls",
+           "a": 20.4,
+           "b": 36.2,
+           "unit": "%"
+          },
+          {
+           "label": "Balls per dismissal",
+           "a": 46.5,
+           "b": 22.2
+          }
+         ],
+         "verdict": "Marcus Stoinis has the edge: strike rate 228 against Chris Jordan, 137 against everyone else, out every 46 balls against 22.",
+         "edge": "batter",
+         "restBalls": 5406,
+         "strength": 1.662,
+         "colors": [
+          null,
+          null
+         ],
+         "sample": "93 balls in 14 matches, T20I/IPL/BBL/ILT20, since 2022. 'Everyone else' = the batter's other 5,406 balls in the same competitions."
+        },
+        "template": "star",
+        "title": "Chris Jordan v Marcus Stoinis",
+        "bowler": "Chris Jordan",
+        "batter": "Marcus Stoinis",
+        "teams": [
+         "Sydney Sixers",
+         "Melbourne Stars"
+        ],
+        "flag": false,
+        "lines": {
+         "All T20 in the data": {
+          "balls": 93,
+          "runs": 212,
+          "outs": 2,
+          "sr": 227.96,
+          "dots": 20.4,
+          "since": 2022,
+          "comps": [
+           "T20I",
+           "IPL",
+           "BBL",
+           "ILT20"
+          ],
+          "matches": 14
+         }
+        },
+        "fact": {
+         "text": "Chris Jordan has dismissed Marcus Stoinis 2 times in all T20 (data since 2005), in 93 balls.",
+         "sample": "93 balls, 14 matches",
+         "coverage": "unchecked",
+         "coverage_note": "league matches not audited",
+         "to_verify": false
+        },
+        "cov": "unchecked",
+        "covNote": "league matches not audited",
+        "footer": {
+         "sample": "93 balls, 14 matches",
+         "coverage": "not checked",
+         "note": "All T20 = T20I, IPL, BBL, ILT20. The Hundred left out (100-ball format)."
+        }
+       },
        "bbl-mu-mitch-owen-matt-short": {
         "id": "bbl-mu-mitch-owen-matt-short",
         "h2h": {
@@ -3734,29 +3871,29 @@
           {
            "label": "Strike rate",
            "a": 225.5,
-           "b": 143.0
+           "b": 143.7
           },
           {
            "label": "Dot balls",
            "a": 21.8,
-           "b": 35.4,
+           "b": 35.3,
            "unit": "%"
           },
           {
            "label": "Balls per dismissal",
            "a": 55.0,
-           "b": 21.6
+           "b": 21.7
           }
          ],
-         "verdict": "Matt Short has the edge: strike rate 226 against Mitch Owen, 143 against everyone else, and 1 dismissal in 55 balls.",
+         "verdict": "Matt Short has the edge: strike rate 226 against Mitch Owen, 144 against everyone else, and 1 dismissal in 55 balls.",
          "edge": "batter",
-         "restBalls": 2888,
-         "strength": 1.577,
+         "restBalls": 2928,
+         "strength": 1.569,
          "colors": [
           null,
           null
          ],
-         "sample": "55 balls in 7 matches, BBL/MLC, since 2022. 'Everyone else' = the batter's other 2,888 balls in the same competitions."
+         "sample": "55 balls in 7 matches, BBL/MLC, since 2022. 'Everyone else' = the batter's other 2,928 balls in the same competitions."
         },
         "template": "star",
         "title": "Mitch Owen v Matt Short",
@@ -3868,81 +4005,6 @@
          "coverage": "not checked",
          "note": "All T20 = BBL. The Hundred left out (100-ball format)."
         }
-       },
-       "bbl-mu-jamie-overton-tim-david": {
-        "id": "bbl-mu-jamie-overton-tim-david",
-        "h2h": {
-         "how": {
-          "caught": 2
-         },
-         "compare": [
-          {
-           "label": "Strike rate",
-           "a": 173.8,
-           "b": 160.7
-          },
-          {
-           "label": "Dot balls",
-           "a": 44.3,
-           "b": 32.0,
-           "unit": "%"
-          },
-          {
-           "label": "Balls per dismissal",
-           "a": 30.5,
-           "b": 20.0
-          }
-         ],
-         "verdict": "Tim David has the edge: out every 30 balls against Jamie Overton, every 20 against everyone else.",
-         "edge": "batter",
-         "restBalls": 3367,
-         "strength": 1.522,
-         "colors": [
-          null,
-          null
-         ],
-         "sample": "61 balls in 11 matches, T20I/IPL/BBL/ILT20, since 2022. 'Everyone else' = the batter's other 3,367 balls in the same competitions."
-        },
-        "template": "star",
-        "title": "Jamie Overton v Tim David",
-        "bowler": "Jamie Overton",
-        "batter": "Tim David",
-        "teams": [
-         "Melbourne Stars",
-         "Hobart Hurricanes"
-        ],
-        "flag": false,
-        "lines": {
-         "All T20 in the data": {
-          "balls": 61,
-          "runs": 106,
-          "outs": 2,
-          "sr": 173.77,
-          "dots": 44.3,
-          "since": 2022,
-          "comps": [
-           "T20I",
-           "IPL",
-           "BBL",
-           "ILT20"
-          ],
-          "matches": 11
-         }
-        },
-        "fact": {
-         "text": "Jamie Overton has dismissed Tim David 2 times in all T20 (data since 2005), in 61 balls.",
-         "sample": "61 balls, 11 matches",
-         "coverage": "unchecked",
-         "coverage_note": "league matches not audited",
-         "to_verify": false
-        },
-        "cov": "unchecked",
-        "covNote": "league matches not audited",
-        "footer": {
-         "sample": "61 balls, 11 matches",
-         "coverage": "not checked",
-         "note": "All T20 = T20I, IPL, BBL, ILT20. The Hundred left out (100-ball format)."
-        }
        }
       }
      },
@@ -3952,14 +4014,6 @@
        "template": "form",
        "title": "Matt Short: last 5 T20 innings",
        "items": [
-        {
-         "date": "2026-07-08",
-         "comp": "MLC",
-         "opp": "MI New York",
-         "runs": 19,
-         "balls": 25,
-         "out": false
-        },
         {
          "date": "2026-07-10",
          "comp": "MLC",
@@ -3991,12 +4045,20 @@
          "runs": 121,
          "balls": 56,
          "out": false
+        },
+        {
+         "date": "2026-12-16",
+         "comp": "BBL",
+         "opp": "Sydney Thunder",
+         "runs": 78,
+         "balls": 40,
+         "out": true
         }
        ],
        "totals": {
-        "runs": 320,
-        "balls": 209,
-        "sr": 153.11
+        "runs": 379,
+        "balls": 224,
+        "sr": 169.2
        },
        "team": "Adelaide Strikers",
        "flag": false,
@@ -4006,7 +4068,7 @@
        "cov": "unchecked",
        "covNote": "league matches not audited",
        "footer": {
-        "sample": "5 innings, 2026-07-08 to 2026-07-16",
+        "sample": "5 innings, 2026-07-10 to 2026-12-16",
         "coverage": "not checked",
         "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
        },
@@ -4078,195 +4140,195 @@
        "lead": true
       },
       {
-       "id": "bbl-bbl-form-nathan-ellis",
+       "id": "bbl-bbl-form-adam-zampa",
        "template": "spells",
-       "title": "Nathan Ellis: last 5 T20 spells",
+       "title": "Adam Zampa: last 5 T20 spells",
        "items": [
-        {
-         "date": "2026-02-16",
-         "comp": "T20I",
-         "opp": "Sri Lanka",
-         "wkts": 0,
-         "runs": 32,
-         "overs": "3"
-        },
-        {
-         "date": "2026-02-20",
-         "comp": "T20I",
-         "opp": "Oman",
-         "wkts": 1,
-         "runs": 14,
-         "overs": "2"
-        },
-        {
-         "date": "2026-06-17",
-         "comp": "T20I",
-         "opp": "Bangladesh",
-         "wkts": 0,
-         "runs": 22,
-         "overs": "3"
-        },
-        {
-         "date": "2026-06-19",
-         "comp": "T20I",
-         "opp": "Bangladesh",
-         "wkts": 1,
-         "runs": 27,
-         "overs": "4"
-        },
         {
          "date": "2026-06-21",
          "comp": "T20I",
          "opp": "Bangladesh",
          "wkts": 2,
-         "runs": 21,
+         "runs": 22,
          "overs": "4"
-        }
-       ],
-       "totals": {
-        "wkts": 4,
-        "runs": 116,
-        "econ": 7.25
-       },
-       "team": "Hobart Hurricanes",
-       "flag": false,
-       "captain": false,
-       "player": "Nathan Ellis",
-       "color": "#6F2C91",
-       "cov": "unchecked",
-       "covNote": "league matches not audited",
-       "footer": {
-        "sample": "5 spells, 2026-02-16 to 2026-06-21",
-        "coverage": "not checked",
-        "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
-       },
-       "lead": true
-      },
-      {
-       "id": "bbl-bbl-form-jake-fraser-mcgurk",
-       "template": "form",
-       "title": "Jake Fraser-McGurk: last 5 T20 innings",
-       "items": [
-        {
-         "date": "2026-01-17",
-         "comp": "BBL",
-         "opp": "Adelaide Strikers",
-         "runs": 0,
-         "balls": 1,
-         "out": true
         },
         {
          "date": "2026-11-21",
          "comp": "T20I",
          "opp": "England",
-         "runs": 1,
-         "balls": 3,
-         "out": true
+         "wkts": 1,
+         "runs": 43,
+         "overs": "4"
         },
         {
          "date": "2026-11-24",
          "comp": "T20I",
          "opp": "England",
-         "runs": 27,
-         "balls": 13,
-         "out": true
-        },
-        {
-         "date": "2026-11-27",
-         "comp": "T20I",
-         "opp": "England",
-         "runs": 22,
-         "balls": 11,
-         "out": true
+         "wkts": 0,
+         "runs": 43,
+         "overs": "3"
         },
         {
          "date": "2026-11-29",
          "comp": "T20I",
          "opp": "England",
-         "runs": 0,
-         "balls": 2,
-         "out": true
+         "wkts": 1,
+         "runs": 27,
+         "overs": "4"
+        },
+        {
+         "date": "2026-12-02",
+         "comp": "T20I",
+         "opp": "England",
+         "wkts": 2,
+         "runs": 26,
+         "overs": "4"
         }
        ],
        "totals": {
-        "runs": 50,
-        "balls": 30,
-        "sr": 166.67
+        "wkts": 6,
+        "runs": 161,
+        "econ": 8.47
        },
-       "team": "Melbourne Renegades",
+       "team": "Hobart Hurricanes",
        "flag": false,
        "captain": false,
-       "player": "Jake Fraser-McGurk",
-       "color": "#E4002B",
+       "player": "Adam Zampa",
+       "color": "#6F2C91",
        "cov": "unchecked",
        "covNote": "league matches not audited",
        "footer": {
-        "sample": "5 innings, 2026-01-17 to 2026-11-29",
+        "sample": "5 spells, 2026-06-21 to 2026-12-02",
         "coverage": "not checked",
         "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
        },
        "lead": true
       },
       {
-       "id": "bbl-bbl-form-glenn-maxwell",
+       "id": "bbl-bbl-form-jonny-bairstow",
        "template": "form",
-       "title": "Glenn Maxwell: last 5 T20 innings",
+       "title": "Jonny Bairstow: last 5 T20 innings",
        "items": [
         {
-         "date": "2026-06-20",
-         "comp": "MLC",
-         "opp": "MI New York",
-         "runs": 7,
-         "balls": 9,
+         "date": "2026-01-18",
+         "comp": "SA20",
+         "opp": "MI Cape Town",
+         "runs": 10,
+         "balls": 7,
          "out": true
         },
         {
-         "date": "2026-06-25",
-         "comp": "MLC",
-         "opp": "Seattle Orcas",
+         "date": "2026-01-21",
+         "comp": "SA20",
+         "opp": "Pretoria Capitals",
+         "runs": 50,
+         "balls": 36,
+         "out": true
+        },
+        {
+         "date": "2026-01-23",
+         "comp": "SA20",
+         "opp": "Paarl Royals",
+         "runs": 5,
+         "balls": 3,
+         "out": true
+        },
+        {
+         "date": "2026-01-25",
+         "comp": "SA20",
+         "opp": "Pretoria Capitals",
          "runs": 0,
          "balls": 1,
          "out": true
         },
         {
-         "date": "2026-07-12",
-         "comp": "MLC",
-         "opp": "MI New York",
-         "runs": 12,
-         "balls": 5,
-         "out": false
-        },
-        {
-         "date": "2026-07-15",
-         "comp": "MLC",
-         "opp": "MI New York",
-         "runs": 7,
-         "balls": 2,
-         "out": false
-        },
-        {
-         "date": "2026-07-16",
-         "comp": "MLC",
-         "opp": "San Francisco Unicorns",
-         "runs": 13,
-         "balls": 10,
+         "date": "2026-12-12",
+         "comp": "BBL",
+         "opp": "Perth Scorchers",
+         "runs": 19,
+         "balls": 17,
          "out": true
         }
        ],
        "totals": {
-        "runs": 39,
-        "balls": 27,
-        "sr": 144.44
+        "runs": 84,
+        "balls": 64,
+        "sr": 131.25
+       },
+       "team": "Melbourne Renegades",
+       "flag": false,
+       "captain": false,
+       "player": "Jonny Bairstow",
+       "color": "#E4002B",
+       "cov": "unchecked",
+       "covNote": "league matches not audited",
+       "footer": {
+        "sample": "5 innings, 2026-01-18 to 2026-12-12",
+        "coverage": "not checked",
+        "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
+       },
+       "lead": true
+      },
+      {
+       "id": "bbl-bbl-form-marcus-stoinis",
+       "template": "form",
+       "title": "Marcus Stoinis: last 5 T20 innings",
+       "items": [
+        {
+         "date": "2026-11-27",
+         "comp": "ILT20",
+         "opp": "Sharjah Warriorz",
+         "runs": 23,
+         "balls": 13,
+         "out": true
+        },
+        {
+         "date": "2026-11-28",
+         "comp": "ILT20",
+         "opp": "Gulf Giants",
+         "runs": 47,
+         "balls": 27,
+         "out": true
+        },
+        {
+         "date": "2026-12-02",
+         "comp": "ILT20",
+         "opp": "MI Emirates",
+         "runs": 36,
+         "balls": 26,
+         "out": true
+        },
+        {
+         "date": "2026-12-06",
+         "comp": "ILT20",
+         "opp": "Desert Vipers",
+         "runs": 1,
+         "balls": 3,
+         "out": true
+        },
+        {
+         "date": "2026-12-08",
+         "comp": "ILT20",
+         "opp": "Sharjah Warriorz",
+         "runs": 10,
+         "balls": 4,
+         "out": true
+        }
+       ],
+       "totals": {
+        "runs": 117,
+        "balls": 73,
+        "sr": 160.27
        },
        "team": "Melbourne Stars",
        "flag": false,
        "captain": false,
-       "player": "Glenn Maxwell",
+       "player": "Marcus Stoinis",
        "color": "#00A651",
        "cov": "unchecked",
        "covNote": "league matches not audited",
        "footer": {
-        "sample": "5 innings, 2026-06-20 to 2026-07-16",
+        "sample": "5 innings, 2026-11-27 to 2026-12-08",
         "coverage": "not checked",
         "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
        },
@@ -4277,14 +4339,6 @@
        "template": "form",
        "title": "Mitch Marsh: last 5 T20 innings",
        "items": [
-        {
-         "date": "2026-11-21",
-         "comp": "T20I",
-         "opp": "England",
-         "runs": 37,
-         "balls": 32,
-         "out": true
-        },
         {
          "date": "2026-11-24",
          "comp": "T20I",
@@ -4316,12 +4370,20 @@
          "runs": 105,
          "balls": 58,
          "out": true
+        },
+        {
+         "date": "2026-12-12",
+         "comp": "BBL",
+         "opp": "Melbourne Renegades",
+         "runs": 15,
+         "balls": 6,
+         "out": true
         }
        ],
        "totals": {
-        "runs": 287,
-        "balls": 164,
-        "sr": 175.0
+        "runs": 265,
+        "balls": 138,
+        "sr": 192.03
        },
        "team": "Perth Scorchers",
        "flag": false,
@@ -4331,72 +4393,72 @@
        "cov": "unchecked",
        "covNote": "league matches not audited",
        "footer": {
-        "sample": "5 innings, 2026-11-21 to 2026-12-02",
+        "sample": "5 innings, 2026-11-24 to 2026-12-12",
         "coverage": "not checked",
         "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
        },
        "lead": true
       },
       {
-       "id": "bbl-bbl-form-ben-dwarshuis",
-       "template": "spells",
-       "title": "Ben Dwarshuis: last 5 T20 spells",
+       "id": "bbl-bbl-form-tim-seifert",
+       "template": "form",
+       "title": "Tim Seifert: last 5 T20 innings",
        "items": [
         {
-         "date": "2026-07-16",
-         "comp": "MLC",
-         "opp": "San Francisco Unicorns",
-         "wkts": 2,
-         "runs": 44,
-         "overs": "4"
+         "date": "2026-12-06",
+         "comp": "ILT20",
+         "opp": "MI Emirates",
+         "runs": 67,
+         "balls": 49,
+         "out": true
         },
         {
-         "date": "2026-07-18",
-         "comp": "MLC",
-         "opp": "Los Angeles Knight Riders",
-         "wkts": 3,
-         "runs": 31,
-         "overs": "4"
+         "date": "2026-12-08",
+         "comp": "ILT20",
+         "opp": "Dubai Capitals",
+         "runs": 35,
+         "balls": 20,
+         "out": true
         },
         {
-         "date": "2026-11-21",
-         "comp": "T20I",
-         "opp": "England",
-         "wkts": 1,
-         "runs": 23,
-         "overs": "2"
+         "date": "2026-12-09",
+         "comp": "ILT20",
+         "opp": "Abu Dhabi Knight Riders",
+         "runs": 5,
+         "balls": 6,
+         "out": true
         },
         {
-         "date": "2026-11-24",
-         "comp": "T20I",
-         "opp": "England",
-         "wkts": 1,
-         "runs": 19,
-         "overs": "2"
+         "date": "2026-12-11",
+         "comp": "ILT20",
+         "opp": "MI Emirates",
+         "runs": 56,
+         "balls": 37,
+         "out": true
         },
         {
-         "date": "2026-11-27",
-         "comp": "T20I",
-         "opp": "England",
-         "wkts": 0,
-         "runs": 15,
-         "overs": "0.5"
+         "date": "2026-12-15",
+         "comp": "BBL",
+         "opp": "Brisbane Heat",
+         "runs": 8,
+         "balls": 9,
+         "out": true
         }
        ],
        "totals": {
-        "wkts": 7,
-        "runs": 132,
-        "econ": 10.29
+        "runs": 171,
+        "balls": 121,
+        "sr": 141.32
        },
        "team": "Sydney Sixers",
        "flag": false,
        "captain": false,
-       "player": "Ben Dwarshuis",
+       "player": "Tim Seifert",
        "color": "#E6007E",
        "cov": "unchecked",
        "covNote": "league matches not audited",
        "footer": {
-        "sample": "5 spells, 2026-07-16 to 2026-11-27",
+        "sample": "5 innings, 2026-12-06 to 2026-12-15",
         "coverage": "not checked",
         "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
        },
@@ -4407,14 +4469,6 @@
        "template": "spells",
        "title": "Trent Boult: last 5 T20 spells",
        "items": [
-        {
-         "date": "2026-07-04",
-         "comp": "MLC",
-         "opp": "Los Angeles Knight Riders",
-         "wkts": 0,
-         "runs": 28,
-         "overs": "4"
-        },
         {
          "date": "2026-07-08",
          "comp": "MLC",
@@ -4446,12 +4500,20 @@
          "wkts": 0,
          "runs": 47,
          "overs": "4"
+        },
+        {
+         "date": "2026-12-16",
+         "comp": "BBL",
+         "opp": "Adelaide Strikers",
+         "wkts": 1,
+         "runs": 43,
+         "overs": "4"
         }
        ],
        "totals": {
-        "wkts": 2,
-        "runs": 178,
-        "econ": 9.37
+        "wkts": 3,
+        "runs": 193,
+        "econ": 10.16
        },
        "team": "Sydney Thunder",
        "flag": false,
@@ -4461,7 +4523,7 @@
        "cov": "unchecked",
        "covNote": "league matches not audited",
        "footer": {
-        "sample": "5 spells, 2026-07-04 to 2026-07-15",
+        "sample": "5 spells, 2026-07-08 to 2026-12-16",
         "coverage": "not checked",
         "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
        },
@@ -4471,36 +4533,81 @@
      "opener": {
       "id": "bbl-opener",
       "template": "opener",
-      "title": "Melbourne Renegades v Perth Scorchers, Match 1",
+      "title": "Hobart Hurricanes v Brisbane Heat, Match 4",
       "teams": [
-       "Melbourne Renegades",
-       "Perth Scorchers"
+       "Hobart Hurricanes",
+       "Brisbane Heat"
       ],
-      "date": "2026-12-12",
-      "venue": "Chepauk, Chennai",
+      "date": "2026-12-17",
+      "venue": "Bellerive Oval, Hobart",
       "format": "T20",
       "h2h": {
-       "matches": 24,
+       "matches": 23,
        "wins": {
-        "Melbourne Renegades": 6,
-        "Perth Scorchers": 17
+        "Hobart Hurricanes": 14,
+        "Brisbane Heat": 9
        },
-       "other": 1,
-       "since": "2011-12-22"
+       "other": 0,
+       "since": "2012-12-09"
       },
       "last": {
-       "date": "2026-01-15",
-       "match_id": 1493273,
-       "venue": "Marvel Stadium, Melbourne",
-       "result": "Perth Scorchers won by 50 runs",
+       "date": "2026-01-14",
+       "match_id": 1493272,
+       "venue": "Bellerive Oval, Hobart",
+       "result": "Brisbane Heat won by 3 runs",
        "supplement": false
       },
-      "v": null,
-      "slug": "2026-12-12-melbourne-renegades-v-perth-scorchers-match-1",
+      "v": {
+       "matched": true,
+       "names": [
+        "Bellerive Oval, Hobart"
+       ],
+       "matches": 70,
+       "first": "2011-12-21",
+       "teams": {
+        "Hobart Hurricanes": {
+         "played": 67,
+         "won": 41
+        },
+        "Brisbane Heat": {
+         "played": 8,
+         "won": 3
+        }
+       },
+       "highest": {
+        "runs": 229,
+        "wkts": 3,
+        "team": "Perth Scorchers",
+        "date": "2026-01-01"
+       },
+       "avg_first_innings": 166.3,
+       "n_first_innings": 70,
+       "par_recent": {
+        "avg": 164.3,
+        "n": 26,
+        "years": 5
+       },
+       "results": {
+        "bat_first_won": 35,
+        "chase_won": 34,
+        "n": 69
+       },
+       "toss": {
+        "chose_bat": 27,
+        "chose_field": 43,
+        "toss_winner_won": 39,
+        "n": 69
+       },
+       "highest_chase": {
+        "runs": 209,
+        "team": "Hobart Hurricanes"
+       }
+      },
+      "slug": "2026-12-17-hobart-hurricanes-v-brisbane-heat-match-4",
       "cov": "unchecked",
       "covNote": "coverage not audited for this competition",
       "footer": {
-       "sample": "24 meetings",
+       "sample": "23 meetings, 70 matches at the ground",
        "coverage": "not checked"
       }
      },
@@ -4510,15 +4617,9 @@
    "held": [
     "Haris Rauf (Adelaide Strikers): not in the current squad",
     "Mustafizur Rahman (Melbourne Renegades): not in the current squad",
-    "Steve Smith (Sydney Sixers): not in the current squad",
-    "Adam Zampa form: ILT20 matches since the data ends",
-    "Shai Hope form: ILT20 matches since the data ends",
-    "Tim David form: ILT20 matches since the data ends",
-    "Jonny Bairstow form: ILT20 matches since the data ends",
-    "Marcus Stoinis form: ILT20 matches since the data ends",
-    "Tim Seifert form: ILT20 matches since the data ends"
+    "Steve Smith (Sydney Sixers): not in the current squad"
    ],
-   "heldMatchups": 8,
+   "heldMatchups": 0,
    "flagged": [
     "Alex Carey (Adelaide Strikers)",
     "Matt Renshaw (Brisbane Heat)",
@@ -4663,12 +4764,12 @@
          {
           "label": "Strike rate",
           "a": 102.5,
-          "b": 116.3
+          "b": 116.5
          },
          {
           "label": "Dot balls",
           "a": 54.2,
-          "b": 45.9,
+          "b": 45.7,
           "unit": "%"
          },
          {
@@ -4679,13 +4780,13 @@
         ],
         "verdict": "Marizanne Kapp has the edge: a dismissal every 18 balls against Hayley Matthews; other bowlers need 25.",
         "edge": "bowler",
-        "restBalls": 5133,
-        "strength": 1.364,
+        "restBalls": 5187,
+        "strength": 1.365,
         "colors": [
          null,
          null
         ],
-        "sample": "201 balls in 31 matches, T20I/WPL/WBBL/WCPL, since 2022. 'Everyone else' = the batter's other 5,133 balls in the same competitions."
+        "sample": "201 balls in 31 matches, T20I/WPL/WBBL/WCPL, since 2022. 'Everyone else' = the batter's other 5,187 balls in the same competitions."
        },
        "template": "star",
        "title": "Marizanne Kapp v Hayley Matthews",
@@ -5480,22 +5581,6 @@
        "title": "Hayley Matthews: last 5 T20 innings",
        "items": [
         {
-         "date": "2026-11-20",
-         "comp": "WBBL",
-         "opp": "Adelaide Strikers",
-         "runs": 16,
-         "balls": 16,
-         "out": true
-        },
-        {
-         "date": "2026-11-22",
-         "comp": "WBBL",
-         "opp": "Melbourne Stars",
-         "runs": 8,
-         "balls": 9,
-         "out": false
-        },
-        {
          "date": "2026-11-25",
          "comp": "WBBL",
          "opp": "Brisbane Heat",
@@ -5518,12 +5603,28 @@
          "runs": 23,
          "balls": 22,
          "out": true
+        },
+        {
+         "date": "2026-12-10",
+         "comp": "T20I",
+         "opp": "Pakistan",
+         "runs": 6,
+         "balls": 6,
+         "out": true
+        },
+        {
+         "date": "2026-12-12",
+         "comp": "T20I",
+         "opp": "Pakistan",
+         "runs": 68,
+         "balls": 48,
+         "out": true
         }
        ],
        "totals": {
-        "runs": 75,
-        "balls": 67,
-        "sr": 111.94
+        "runs": 125,
+        "balls": 96,
+        "sr": 130.21
        },
        "team": "Mumbai Indians",
        "flag": false,
@@ -5533,7 +5634,7 @@
        "cov": "unchecked",
        "covNote": "league matches not audited",
        "footer": {
-        "sample": "5 innings, 2026-11-20 to 2026-12-01",
+        "sample": "5 innings, 2026-11-25 to 2026-12-12",
         "coverage": "not checked",
         "note": "All T20 in the data (T20Is + leagues); The Hundred left out."
        },

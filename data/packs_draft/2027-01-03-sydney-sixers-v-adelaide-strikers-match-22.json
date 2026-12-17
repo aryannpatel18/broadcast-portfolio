@@ -20,7 +20,7 @@
   "notes": null,
   "slug": "2027-01-03-sydney-sixers-v-adelaide-strikers-match-22"
  },
- "dataThrough": "2026-12-07",
+ "dataThrough": "2026-12-16",
  "scope": "in the BBL",
  "squads": {
   "Sydney Sixers": {
@@ -100,6 +100,13 @@
  "form": {
   "Sydney Sixers": [
    {
+    "date": "2026-12-15",
+    "opp": "Brisbane Heat",
+    "res": "W",
+    "result": "Sydney Sixers won by 56 runs",
+    "supplement": false
+   },
+   {
     "date": "2026-01-25",
     "opp": "Perth Scorchers",
     "res": "L",
@@ -126,16 +133,16 @@
     "res": "W",
     "result": "Sydney Sixers won by 5 wickets",
     "supplement": false
-   },
-   {
-    "date": "2026-01-16",
-    "opp": "Sydney Thunder",
-    "res": "W",
-    "result": "Sydney Sixers won by 5 wickets",
-    "supplement": false
    }
   ],
   "Adelaide Strikers": [
+   {
+    "date": "2026-12-16",
+    "opp": "Sydney Thunder",
+    "res": "W",
+    "result": "Adelaide Strikers won by 18 runs",
+    "supplement": false
+   },
    {
     "date": "2026-01-17",
     "opp": "Melbourne Renegades",
@@ -163,13 +170,6 @@
     "res": "L",
     "result": "Hobart Hurricanes won by 37 runs",
     "supplement": false
-   },
-   {
-    "date": "2026-01-06",
-    "opp": "Sydney Thunder",
-    "res": "W",
-    "result": "Adelaide Strikers won by 6 runs",
-    "supplement": false
    }
   ]
  },
@@ -193,7 +193,7 @@
   "names": [
    "Manuka Oval, Canberra"
   ],
-  "matches": 29,
+  "matches": 30,
   "first": "2015-01-28",
   "teams": {
    "Sydney Sixers": {
@@ -201,33 +201,33 @@
     "won": 3
    },
    "Adelaide Strikers": {
-    "played": 3,
-    "won": 1
+    "played": 4,
+    "won": 2
    }
   },
   "highest": {
-   "runs": 219,
-   "wkts": 7,
-   "team": "Sydney Thunder",
-   "date": "2020-12-29"
+   "runs": 223,
+   "wkts": 3,
+   "team": "Adelaide Strikers",
+   "date": "2026-12-16"
   },
-  "avg_first_innings": 166.1,
-  "n_first_innings": 29,
+  "avg_first_innings": 168.0,
+  "n_first_innings": 30,
   "par_recent": {
-   "avg": 164.9,
-   "n": 18,
+   "avg": 166.3,
+   "n": 10,
    "years": 5
   },
   "results": {
-   "bat_first_won": 11,
+   "bat_first_won": 12,
    "chase_won": 17,
-   "n": 28
+   "n": 29
   },
   "toss": {
    "chose_bat": 8,
-   "chose_field": 21,
+   "chose_field": 22,
    "toss_winner_won": 13,
-   "n": 28
+   "n": 29
   },
   "highest_chase": {
    "runs": 183,
@@ -245,45 +245,45 @@
    "Sydney Sixers": {
     "batting": {
      "death": {
-      "rr": 9.12,
-      "wkts": 12,
-      "balls": 121
+      "rr": 10.49,
+      "wkts": 9,
+      "balls": 127
      },
      "middle": {
-      "rr": 7.38,
-      "wkts": 25,
-      "balls": 570
+      "rr": 7.63,
+      "wkts": 24,
+      "balls": 564
      },
      "powerplay": {
-      "rr": 7.78,
+      "rr": 7.92,
       "wkts": 11,
       "balls": 240
      },
      "surge": {
-      "rr": 12.13,
-      "wkts": 15,
+      "rr": 13.45,
+      "wkts": 13,
       "balls": 95
      }
     },
     "bowling": {
      "death": {
-      "rr": 8.34,
-      "wkts": 23,
-      "balls": 151
+      "rr": 8.43,
+      "wkts": 25,
+      "balls": 158
      },
      "middle": {
-      "rr": 6.65,
-      "wkts": 29,
+      "rr": 6.63,
+      "wkts": 31,
       "balls": 570
      },
      "powerplay": {
-      "rr": 8.56,
+      "rr": 9.06,
       "wkts": 10,
       "balls": 216
      },
      "surge": {
-      "rr": 11.38,
-      "wkts": 7,
+      "rr": 11.12,
+      "wkts": 10,
       "balls": 96
      }
     },
@@ -292,44 +292,44 @@
    "Adelaide Strikers": {
     "batting": {
      "death": {
-      "rr": 7.53,
-      "wkts": 18,
-      "balls": 161
+      "rr": 8.15,
+      "wkts": 17,
+      "balls": 159
      },
      "middle": {
-      "rr": 7.13,
+      "rr": 7.38,
       "wkts": 32,
-      "balls": 577
+      "balls": 583
      },
      "powerplay": {
-      "rr": 8.22,
-      "wkts": 14,
+      "rr": 8.45,
+      "wkts": 12,
       "balls": 240
      },
      "surge": {
-      "rr": 10.29,
-      "wkts": 11,
+      "rr": 10.74,
+      "wkts": 10,
       "balls": 119
      }
     },
     "bowling": {
      "death": {
-      "rr": 8.39,
-      "wkts": 18,
-      "balls": 166
+      "rr": 8.7,
+      "wkts": 20,
+      "balls": 178
      },
      "middle": {
-      "rr": 7.13,
-      "wkts": 35,
-      "balls": 618
+      "rr": 7.19,
+      "wkts": 33,
+      "balls": 606
      },
      "powerplay": {
-      "rr": 9.0,
-      "wkts": 11,
+      "rr": 9.57,
+      "wkts": 10,
       "balls": 240
      },
      "surge": {
-      "rr": 10.49,
+      "rr": 10.75,
       "wkts": 7,
       "balls": 115
      }
@@ -343,35 +343,35 @@
   "Sydney Sixers": {
    "matches": 10,
    "pace": {
-    "runs": 357,
-    "balls": 305,
-    "outs": 23,
-    "sr": 117.05,
-    "avg": 15.52
+    "runs": 340,
+    "balls": 282,
+    "outs": 21,
+    "sr": 120.57,
+    "avg": 16.19
    },
    "spin": {
-    "runs": 85,
-    "balls": 72,
+    "runs": 67,
+    "balls": 60,
     "outs": 4,
-    "sr": 118.06,
-    "avg": 21.25
+    "sr": 111.67,
+    "avg": 16.75
    },
    "unknown": {
-    "runs": 878,
-    "balls": 653,
-    "outs": 32,
-    "sr": 134.46,
-    "avg": 27.44
+    "runs": 987,
+    "balls": 689,
+    "outs": 29,
+    "sr": 143.25,
+    "avg": 34.03
    }
   },
   "Adelaide Strikers": {
    "matches": 10,
    "pace": {
-    "runs": 426,
-    "balls": 347,
-    "outs": 25,
-    "sr": 122.77,
-    "avg": 17.04
+    "runs": 455,
+    "balls": 349,
+    "outs": 23,
+    "sr": 130.37,
+    "avg": 19.78
    },
    "spin": {
     "runs": 126,
@@ -381,11 +381,11 @@
     "avg": 21.0
    },
    "unknown": {
-    "runs": 787,
-    "balls": 639,
-    "outs": 41,
-    "sr": 123.16,
-    "avg": 19.2
+    "runs": 822,
+    "balls": 643,
+    "outs": 39,
+    "sr": 127.84,
+    "avg": 21.08
    }
   }
  },
@@ -442,14 +442,14 @@
     "player": "SA Abbott",
     "official": null,
     "data_since": "2011",
-    "matches": 129,
+    "matches": 130,
     "runs": 610,
     "balls": 534,
     "outs": 54,
     "sr": 114.23,
     "wkts": 185,
-    "balls_bowled": 2667,
-    "econ": 8.36,
+    "balls_bowled": 2679,
+    "econ": 8.41,
     "last10": {
      "inns": 10,
      "runs": 47,
@@ -460,36 +460,36 @@
     "player": "BJ Dwarshuis",
     "official": null,
     "data_since": "2014",
-    "matches": 126,
-    "runs": 642,
-    "balls": 454,
+    "matches": 127,
+    "runs": 647,
+    "balls": 458,
     "outs": 40,
-    "sr": 141.41,
-    "wkts": 164,
-    "balls_bowled": 2690,
+    "sr": 141.27,
+    "wkts": 166,
+    "balls_bowled": 2714,
     "econ": 8.1,
     "last10": {
      "inns": 10,
-     "runs": 86,
-     "balls": 67
+     "runs": 75,
+     "balls": 63
     }
    },
    {
     "player": "JR Philippe",
     "official": null,
     "data_since": "2017",
-    "matches": 110,
-    "runs": 2745,
-    "balls": 2002,
+    "matches": 111,
+    "runs": 2839,
+    "balls": 2052,
     "outs": 100,
-    "sr": 137.11,
+    "sr": 138.35,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 218,
-     "balls": 167
+     "runs": 216,
+     "balls": 160
     }
    },
    {
@@ -532,14 +532,14 @@
     "player": "JD Davies",
     "official": null,
     "data_since": "2023",
-    "matches": 21,
+    "matches": 22,
     "runs": 189,
     "balls": 121,
     "outs": 11,
     "sr": 156.2,
     "wkts": 15,
-    "balls_bowled": 270,
-    "econ": 6.98,
+    "balls_bowled": 282,
+    "econ": 6.85,
     "last10": {
      "inns": 10,
      "runs": 162,
@@ -550,18 +550,18 @@
     "player": "TL Seifert",
     "official": null,
     "data_since": "2024",
-    "matches": 20,
-    "runs": 485,
-    "balls": 355,
-    "outs": 19,
-    "sr": 136.62,
+    "matches": 21,
+    "runs": 493,
+    "balls": 364,
+    "outs": 20,
+    "sr": 135.44,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 285,
-     "balls": 192
+     "runs": 191,
+     "balls": 145
     }
    }
   ],
@@ -570,18 +570,18 @@
     "player": "MW Short",
     "official": null,
     "data_since": "2014",
-    "matches": 93,
-    "runs": 2466,
-    "balls": 1738,
-    "outs": 85,
-    "sr": 141.89,
-    "wkts": 38,
-    "balls_bowled": 984,
-    "econ": 7.64,
+    "matches": 94,
+    "runs": 2544,
+    "balls": 1778,
+    "outs": 86,
+    "sr": 143.08,
+    "wkts": 39,
+    "balls_bowled": 1002,
+    "econ": 7.69,
     "last10": {
      "inns": 10,
-     "runs": 280,
-     "balls": 211
+     "runs": 343,
+     "balls": 240
     }
    },
    {
@@ -624,14 +624,14 @@
     "player": "L Pope",
     "official": null,
     "data_since": "2018",
-    "matches": 50,
+    "matches": 51,
     "runs": 14,
     "balls": 37,
     "outs": 7,
     "sr": 37.84,
-    "wkts": 62,
-    "balls_bowled": 984,
-    "econ": 8.38,
+    "wkts": 63,
+    "balls_bowled": 1002,
+    "econ": 8.4,
     "last10": {
      "inns": 10,
      "runs": 14,
@@ -642,54 +642,54 @@
     "player": "L Scott",
     "official": null,
     "data_since": "2020",
-    "matches": 18,
-    "runs": 410,
-    "balls": 300,
+    "matches": 19,
+    "runs": 445,
+    "balls": 327,
     "outs": 11,
-    "sr": 136.67,
+    "sr": 136.09,
     "wkts": 7,
     "balls_bowled": 139,
     "econ": 9.54,
     "last10": {
      "inns": 10,
-     "runs": 310,
-     "balls": 223
+     "runs": 294,
+     "balls": 218
     }
    },
    {
     "player": "BA Stokes",
     "official": null,
     "data_since": "2015",
-    "matches": 4,
-    "runs": 128,
-    "balls": 82,
-    "outs": 4,
-    "sr": 156.1,
+    "matches": 5,
+    "runs": 162,
+    "balls": 108,
+    "outs": 5,
+    "sr": 150.0,
     "wkts": 3,
-    "balls_bowled": 30,
-    "econ": 12.2,
+    "balls_bowled": 48,
+    "econ": 11.75,
     "last10": {
-     "inns": 4,
-     "runs": 128,
-     "balls": 82
+     "inns": 5,
+     "runs": 162,
+     "balls": 108
     }
    },
    {
     "player": "MS Chapman",
     "official": null,
-    "data_since": null,
-    "matches": 0,
-    "runs": 0,
-    "balls": 0,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 49,
+    "balls": 17,
     "outs": 0,
-    "sr": null,
+    "sr": 288.24,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
-     "inns": 0,
-     "runs": 0,
-     "balls": 0
+     "inns": 1,
+     "runs": 49,
+     "balls": 17
     }
    },
    {
@@ -721,6 +721,30 @@
  "facts": {
   "top": [
    {
+    "id": "270128fb4679",
+    "kind": "type drought",
+    "text": "L Scott has faced 58 balls of pace in a row without being out to it, scoring 77 in the BBL (data since 2011).",
+    "sample": "105 balls v pace (known types only)",
+    "score": 1.5,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2026-01-06"
+   },
+   {
+    "id": "6e268ada0e96",
+    "kind": "player at venue",
+    "text": "MW Short averages 48.50 at Manuka Oval (5 innings), against 29.58 in all matches in the data since 2014 (92 innings).",
+    "sample": "5 innings here",
+    "score": 1.14,
+    "scope": "in Cricsheet data",
+    "to_verify": false,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2014-12-26"
+   },
+   {
     "id": "49b7a6df5956",
     "kind": "fixture record",
     "text": "The highest total in Sydney Sixers v Adelaide Strikers matches in the BBL (data since 2011) is 203/5 by Sydney Sixers (2023).",
@@ -745,7 +769,7 @@
     "period_from": "2012-01-10"
    }
   ],
-  "all_count": 3,
+  "all_count": 5,
   "dropped": []
  },
  "checks": [

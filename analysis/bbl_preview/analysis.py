@@ -25,6 +25,10 @@ gaps = set(pd.read_csv(ROOT / "data" / "processed" / "source_gaps.csv").match_id
 B = M[M.comp == "bbl"].copy()
 B["final"] = B.match_number.isna() & (B.season >= "2015/16")   # finals have no match number; seasons before 2015/16 have none at all
 seasons = sorted(B.season.unique())
+# "Last season" = the last FINISHED one: a season under way has no final yet, so it has no champion (BBL|16 from 12 Dec 2026).
+# Head-to-heads, current runs and venues below still use every match.
+if not B[B.season == seasons[-1]].final.any():
+    seasons = seasons[:-1]
 LAST = seasons[-1]
 RECENT = seasons[-3:]
 D = add_phase(deliveries("bbl"))
@@ -39,7 +43,7 @@ cov.to_csv(O / "coverage_by_season.csv")
 S["coverage"] = {s: {"matches": int(r.matches), "finals": int(r.finals)} for s, r in cov.iterrows() if s >= "2020/21"}
 
 # --------------------------------------------------------------------------- champions (last match of each season)
-champ = B.sort_values("date").groupby("season").tail(1)[["season", "date", "team1", "team2", "winner", "venue"]]
+champ = B[B.season.isin(seasons)].sort_values("date").groupby("season").tail(1)[["season", "date", "team1", "team2", "winner", "venue"]]
 champ.to_csv(O / "finals.csv", index=False)
 
 # --------------------------------------------------------------------------- 1. teams, last season
@@ -101,7 +105,7 @@ S["league_rpo"] = {ph: round(float(league.loc[ph, "rpo"]), 2) for ph in league.i
 S["champion"] = {"season": LAST, "team": champ[champ.season == LAST].winner.iloc[0], "date": str(champ[champ.season == LAST].date.iloc[0])[:10]}
 
 # --------------------------------------------------------------------------- 2. Power Surge study (2020/21 onwards)
-x = D[(D.season >= FIRST_SURGE_SEASON) & D.surge_recorded & ~D.match_id.isin(gaps)]
+x = D[(D.season >= FIRST_SURGE_SEASON) & (D.season <= LAST) & D.surge_recorded & ~D.match_id.isin(gaps)]
 ov = x.groupby(["match_id", "innings", "over"]).agg(runs=("total_runs", "sum"), w=("is_wicket", "sum"), ph=("bbl_phase", "first"),
                                                      team=("batting_team", "first"), season=("season", "first")).reset_index()
 start = ov[ov.ph == "surge"].groupby(["match_id", "innings"]).over.min().rename("s0")

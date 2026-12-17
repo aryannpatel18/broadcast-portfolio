@@ -7,6 +7,7 @@ Keys that hold the full ground name or a source are left alone, so the full name
 Every file gets "_display": true and is never processed twice.
 """
 import re
+import time
 from functools import lru_cache
 
 import pandas as pd
@@ -148,5 +149,13 @@ def apply_file(path):
     d = apply(d)
     d["_display"], d["_known"] = True, stamp()
     compact = path.parent.name in ("captains", "matches", "hubs", "players")  # per-page files loaded on demand: keep them small
-    path.write_text(json.dumps(d, ensure_ascii=False, **({"separators": (",", ":")} if compact else {"indent": 1})), encoding="utf-8")
+    text = json.dumps(d, ensure_ascii=False, **({"separators": (",", ":")} if compact else {"indent": 1}))
+    for attempt in range(6):      # Windows: a virus scan or file watcher can hold a just-written file for a moment
+        try:
+            path.write_text(text, encoding="utf-8")
+            break
+        except OSError:
+            if attempt == 5:
+                raise
+            time.sleep(0.5 * (attempt + 1))
     return True

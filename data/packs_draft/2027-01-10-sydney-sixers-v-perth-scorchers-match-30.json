@@ -20,7 +20,7 @@
   "notes": null,
   "slug": "2027-01-10-sydney-sixers-v-perth-scorchers-match-30"
  },
- "dataThrough": "2026-12-07",
+ "dataThrough": "2026-12-16",
  "scope": "in the BBL",
  "squads": {
   "Sydney Sixers": {
@@ -100,6 +100,13 @@
  "form": {
   "Sydney Sixers": [
    {
+    "date": "2026-12-15",
+    "opp": "Brisbane Heat",
+    "res": "W",
+    "result": "Sydney Sixers won by 56 runs",
+    "supplement": false
+   },
+   {
     "date": "2026-01-25",
     "opp": "Perth Scorchers",
     "res": "L",
@@ -126,16 +133,16 @@
     "res": "W",
     "result": "Sydney Sixers won by 5 wickets",
     "supplement": false
-   },
-   {
-    "date": "2026-01-16",
-    "opp": "Sydney Thunder",
-    "res": "W",
-    "result": "Sydney Sixers won by 5 wickets",
-    "supplement": false
    }
   ],
   "Perth Scorchers": [
+   {
+    "date": "2026-12-12",
+    "opp": "Melbourne Renegades",
+    "res": "W",
+    "result": "Perth Scorchers won by 4 wickets",
+    "supplement": false
+   },
    {
     "date": "2026-01-25",
     "opp": "Sydney Sixers",
@@ -162,13 +169,6 @@
     "opp": "Melbourne Renegades",
     "res": "W",
     "result": "Perth Scorchers won by 50 runs",
-    "supplement": false
-   },
-   {
-    "date": "2026-01-11",
-    "opp": "Adelaide Strikers",
-    "res": "W",
-    "result": "Perth Scorchers won by 32 runs",
     "supplement": false
    }
   ]
@@ -245,45 +245,45 @@
    "Sydney Sixers": {
     "batting": {
      "death": {
-      "rr": 9.12,
-      "wkts": 12,
-      "balls": 121
+      "rr": 10.49,
+      "wkts": 9,
+      "balls": 127
      },
      "middle": {
-      "rr": 7.38,
-      "wkts": 25,
-      "balls": 570
+      "rr": 7.63,
+      "wkts": 24,
+      "balls": 564
      },
      "powerplay": {
-      "rr": 7.78,
+      "rr": 7.92,
       "wkts": 11,
       "balls": 240
      },
      "surge": {
-      "rr": 12.13,
-      "wkts": 15,
+      "rr": 13.45,
+      "wkts": 13,
       "balls": 95
      }
     },
     "bowling": {
      "death": {
-      "rr": 8.34,
-      "wkts": 23,
-      "balls": 151
+      "rr": 8.43,
+      "wkts": 25,
+      "balls": 158
      },
      "middle": {
-      "rr": 6.65,
-      "wkts": 29,
+      "rr": 6.63,
+      "wkts": 31,
       "balls": 570
      },
      "powerplay": {
-      "rr": 8.56,
+      "rr": 9.06,
       "wkts": 10,
       "balls": 216
      },
      "surge": {
-      "rr": 11.38,
-      "wkts": 7,
+      "rr": 11.12,
+      "wkts": 10,
       "balls": 96
      }
     },
@@ -292,44 +292,44 @@
    "Perth Scorchers": {
     "batting": {
      "death": {
-      "rr": 9.07,
-      "wkts": 21,
-      "balls": 178
+      "rr": 9.75,
+      "wkts": 19,
+      "balls": 163
      },
      "middle": {
-      "rr": 8.06,
-      "wkts": 33,
-      "balls": 648
+      "rr": 8.38,
+      "wkts": 30,
+      "balls": 660
      },
      "powerplay": {
-      "rr": 8.82,
-      "wkts": 8,
+      "rr": 8.78,
+      "wkts": 11,
       "balls": 240
      },
      "surge": {
-      "rr": 14.62,
+      "rr": 14.43,
       "wkts": 3,
-      "balls": 96
+      "balls": 84
      }
     },
     "bowling": {
      "death": {
-      "rr": 8.39,
-      "wkts": 16,
-      "balls": 153
+      "rr": 8.5,
+      "wkts": 15,
+      "balls": 144
      },
      "middle": {
-      "rr": 7.12,
-      "wkts": 42,
-      "balls": 618
+      "rr": 7.43,
+      "wkts": 43,
+      "balls": 630
      },
      "powerplay": {
-      "rr": 8.4,
+      "rr": 8.15,
       "wkts": 13,
       "balls": 240
      },
      "surge": {
-      "rr": 8.5,
+      "rr": 7.65,
       "wkts": 15,
       "balls": 120
      }
@@ -343,49 +343,49 @@
   "Sydney Sixers": {
    "matches": 10,
    "pace": {
-    "runs": 357,
-    "balls": 305,
-    "outs": 23,
-    "sr": 117.05,
-    "avg": 15.52
+    "runs": 340,
+    "balls": 282,
+    "outs": 21,
+    "sr": 120.57,
+    "avg": 16.19
    },
    "spin": {
-    "runs": 85,
-    "balls": 72,
+    "runs": 67,
+    "balls": 60,
     "outs": 4,
-    "sr": 118.06,
-    "avg": 21.25
+    "sr": 111.67,
+    "avg": 16.75
    },
    "unknown": {
-    "runs": 878,
-    "balls": 653,
-    "outs": 32,
-    "sr": 134.46,
-    "avg": 27.44
+    "runs": 987,
+    "balls": 689,
+    "outs": 29,
+    "sr": 143.25,
+    "avg": 34.03
    }
   },
   "Perth Scorchers": {
    "matches": 10,
    "pace": {
-    "runs": 572,
-    "balls": 411,
-    "outs": 19,
-    "sr": 139.17,
-    "avg": 30.11
+    "runs": 490,
+    "balls": 339,
+    "outs": 16,
+    "sr": 144.54,
+    "avg": 30.62
    },
    "spin": {
-    "runs": 213,
-    "balls": 150,
-    "outs": 7,
-    "sr": 142.0,
-    "avg": 30.43
+    "runs": 192,
+    "balls": 132,
+    "outs": 3,
+    "sr": 145.45,
+    "avg": 64.0
    },
    "unknown": {
-    "runs": 865,
-    "balls": 602,
-    "outs": 35,
-    "sr": 143.69,
-    "avg": 24.71
+    "runs": 977,
+    "balls": 677,
+    "outs": 40,
+    "sr": 144.31,
+    "avg": 24.43
    }
   }
  },
@@ -478,14 +478,14 @@
     "player": "SA Abbott",
     "official": null,
     "data_since": "2011",
-    "matches": 129,
+    "matches": 130,
     "runs": 610,
     "balls": 534,
     "outs": 54,
     "sr": 114.23,
     "wkts": 185,
-    "balls_bowled": 2667,
-    "econ": 8.36,
+    "balls_bowled": 2679,
+    "econ": 8.41,
     "last10": {
      "inns": 10,
      "runs": 47,
@@ -496,36 +496,36 @@
     "player": "BJ Dwarshuis",
     "official": null,
     "data_since": "2014",
-    "matches": 126,
-    "runs": 642,
-    "balls": 454,
+    "matches": 127,
+    "runs": 647,
+    "balls": 458,
     "outs": 40,
-    "sr": 141.41,
-    "wkts": 164,
-    "balls_bowled": 2690,
+    "sr": 141.27,
+    "wkts": 166,
+    "balls_bowled": 2714,
     "econ": 8.1,
     "last10": {
      "inns": 10,
-     "runs": 86,
-     "balls": 67
+     "runs": 75,
+     "balls": 63
     }
    },
    {
     "player": "JR Philippe",
     "official": null,
     "data_since": "2017",
-    "matches": 110,
-    "runs": 2745,
-    "balls": 2002,
+    "matches": 111,
+    "runs": 2839,
+    "balls": 2052,
     "outs": 100,
-    "sr": 137.11,
+    "sr": 138.35,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 218,
-     "balls": 167
+     "runs": 216,
+     "balls": 160
     }
    },
    {
@@ -568,14 +568,14 @@
     "player": "JD Davies",
     "official": null,
     "data_since": "2023",
-    "matches": 21,
+    "matches": 22,
     "runs": 189,
     "balls": 121,
     "outs": 11,
     "sr": 156.2,
     "wkts": 15,
-    "balls_bowled": 270,
-    "econ": 6.98,
+    "balls_bowled": 282,
+    "econ": 6.85,
     "last10": {
      "inns": 10,
      "runs": 162,
@@ -586,18 +586,18 @@
     "player": "TL Seifert",
     "official": null,
     "data_since": "2024",
-    "matches": 20,
-    "runs": 485,
-    "balls": 355,
-    "outs": 19,
-    "sr": 136.62,
+    "matches": 21,
+    "runs": 493,
+    "balls": 364,
+    "outs": 20,
+    "sr": 135.44,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 285,
-     "balls": 192
+     "runs": 191,
+     "balls": 145
     }
    }
   ],
@@ -606,13 +606,13 @@
     "player": "JA Richardson",
     "official": null,
     "data_since": "2016",
-    "matches": 80,
+    "matches": 81,
     "runs": 316,
     "balls": 258,
     "outs": 20,
     "sr": 122.48,
-    "wkts": 113,
-    "balls_bowled": 1783,
+    "wkts": 114,
+    "balls_bowled": 1807,
     "econ": 7.88,
     "last10": {
      "inns": 10,
@@ -624,90 +624,90 @@
     "player": "AJ Turner",
     "official": null,
     "data_since": "2013",
-    "matches": 130,
-    "runs": 2485,
-    "balls": 1681,
+    "matches": 131,
+    "runs": 2548,
+    "balls": 1716,
     "outs": 88,
-    "sr": 147.83,
+    "sr": 148.48,
     "wkts": 18,
     "balls_bowled": 348,
     "econ": 7.45,
     "last10": {
      "inns": 10,
-     "runs": 215,
-     "balls": 119
+     "runs": 270,
+     "balls": 146
     }
    },
    {
     "player": "MR Marsh",
     "official": null,
     "data_since": "2011",
-    "matches": 81,
-    "runs": 2187,
-    "balls": 1614,
-    "outs": 61,
-    "sr": 135.5,
+    "matches": 82,
+    "runs": 2202,
+    "balls": 1620,
+    "outs": 62,
+    "sr": 135.93,
     "wkts": 25,
     "balls_bowled": 627,
     "econ": 8.9,
     "last10": {
      "inns": 10,
-     "runs": 357,
-     "balls": 260
+     "runs": 356,
+     "balls": 253
     }
    },
    {
     "player": "AC Agar",
     "official": null,
     "data_since": "2013",
-    "matches": 96,
-    "runs": 792,
-    "balls": 675,
-    "outs": 47,
-    "sr": 117.33,
-    "wkts": 73,
-    "balls_bowled": 1896,
-    "econ": 7.35,
+    "matches": 97,
+    "runs": 799,
+    "balls": 683,
+    "outs": 48,
+    "sr": 116.98,
+    "wkts": 75,
+    "balls_bowled": 1914,
+    "econ": 7.37,
     "last10": {
      "inns": 10,
-     "runs": 92,
-     "balls": 78
+     "runs": 99,
+     "balls": 83
     }
    },
    {
     "player": "AM Hardie",
     "official": null,
     "data_since": "2019",
-    "matches": 72,
-    "runs": 1499,
-    "balls": 1123,
-    "outs": 50,
-    "sr": 133.48,
+    "matches": 73,
+    "runs": 1532,
+    "balls": 1146,
+    "outs": 51,
+    "sr": 133.68,
     "wkts": 38,
-    "balls_bowled": 715,
-    "econ": 8.37,
+    "balls_bowled": 727,
+    "econ": 8.51,
     "last10": {
      "inns": 10,
-     "runs": 303,
-     "balls": 213
+     "runs": 327,
+     "balls": 226
     }
    },
    {
     "player": "C Connolly",
     "official": null,
     "data_since": "2023",
-    "matches": 36,
-    "runs": 786,
-    "balls": 572,
-    "outs": 26,
-    "sr": 137.41,
-    "wkts": 27,
-    "balls_bowled": 432,
-    "econ": 6.85,
+    "matches": 37,
+    "runs": 793,
+    "balls": 580,
+    "outs": 27,
+    "sr": 136.72,
+    "wkts": 28,
+    "balls_bowled": 450,
+    "econ": 6.83,
     "last10": {
      "inns": 10,
-     "runs": 73,
-     "balls": 82
+     "runs": 74,
+     "balls": 83
     }
    },
    {
@@ -732,14 +732,14 @@
     "player": "LR Morris",
     "official": null,
     "data_since": "2020",
-    "matches": 35,
+    "matches": 36,
     "runs": 3,
     "balls": 11,
     "outs": 3,
     "sr": 27.27,
-    "wkts": 40,
-    "balls_bowled": 665,
-    "econ": 8.28,
+    "wkts": 42,
+    "balls_bowled": 689,
+    "econ": 8.2,
     "last10": {
      "inns": 4,
      "runs": 3,
@@ -768,18 +768,18 @@
     "player": "Z Crawley",
     "official": null,
     "data_since": "2023",
-    "matches": 14,
-    "runs": 340,
-    "balls": 300,
-    "outs": 12,
-    "sr": 113.33,
+    "matches": 15,
+    "runs": 341,
+    "balls": 303,
+    "outs": 13,
+    "sr": 112.54,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 231,
-     "balls": 221
+     "runs": 213,
+     "balls": 205
     }
    }
   ]
@@ -793,16 +793,28 @@
  "facts": {
   "top": [
    {
-    "id": "99406c2e98d3",
+    "id": "e2d5d09eb318",
     "kind": "team streak",
-    "text": "Perth Scorchers have won their last 5 matches in the BBL (data since 2011).",
-    "sample": "175 matches",
-    "score": 1.51,
+    "text": "Perth Scorchers have won their last 6 matches in the BBL (data since 2011).",
+    "sample": "176 matches",
+    "score": 1.81,
     "scope": "in Cricsheet data",
     "to_verify": true,
     "coverage": "unchecked",
     "coverage_note": "coverage not audited for this competition",
     "period_from": "2026-01-11"
+   },
+   {
+    "id": "4233d9ef5441",
+    "kind": "chasing streak",
+    "text": "Perth Scorchers have won their last 5 completed chases in the BBL (data since 2011).",
+    "sample": "79 chases",
+    "score": 1.51,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-01-18"
    },
    {
     "id": "79ed09836d94",
@@ -829,7 +841,7 @@
     "period_from": "2012-01-18"
    }
   ],
-  "all_count": 4,
+  "all_count": 5,
   "dropped": []
  },
  "checks": [

@@ -20,7 +20,7 @@
   "notes": null,
   "slug": "2027-01-04-perth-scorchers-v-brisbane-heat-match-24"
  },
- "dataThrough": "2026-12-07",
+ "dataThrough": "2026-12-16",
  "scope": "in the BBL",
  "squads": {
   "Perth Scorchers": {
@@ -100,6 +100,13 @@
  "form": {
   "Perth Scorchers": [
    {
+    "date": "2026-12-12",
+    "opp": "Melbourne Renegades",
+    "res": "W",
+    "result": "Perth Scorchers won by 4 wickets",
+    "supplement": false
+   },
+   {
     "date": "2026-01-25",
     "opp": "Sydney Sixers",
     "res": "W",
@@ -126,16 +133,16 @@
     "res": "W",
     "result": "Perth Scorchers won by 50 runs",
     "supplement": false
-   },
-   {
-    "date": "2026-01-11",
-    "opp": "Adelaide Strikers",
-    "res": "W",
-    "result": "Perth Scorchers won by 32 runs",
-    "supplement": false
    }
   ],
   "Brisbane Heat": [
+   {
+    "date": "2026-12-15",
+    "opp": "Sydney Sixers",
+    "res": "L",
+    "result": "Sydney Sixers won by 56 runs",
+    "supplement": false
+   },
    {
     "date": "2026-01-18",
     "opp": "Sydney Sixers",
@@ -162,13 +169,6 @@
     "opp": "Sydney Sixers",
     "res": "L",
     "result": "Sydney Sixers won by 3 wickets",
-    "supplement": false
-   },
-   {
-    "date": "2026-01-02",
-    "opp": "Melbourne Stars",
-    "res": "W",
-    "result": "Brisbane Heat won by 4 wickets",
     "supplement": false
    }
   ]
@@ -245,44 +245,44 @@
    "Perth Scorchers": {
     "batting": {
      "death": {
-      "rr": 9.07,
-      "wkts": 21,
-      "balls": 178
+      "rr": 9.75,
+      "wkts": 19,
+      "balls": 163
      },
      "middle": {
-      "rr": 8.06,
-      "wkts": 33,
-      "balls": 648
+      "rr": 8.38,
+      "wkts": 30,
+      "balls": 660
      },
      "powerplay": {
-      "rr": 8.82,
-      "wkts": 8,
+      "rr": 8.78,
+      "wkts": 11,
       "balls": 240
      },
      "surge": {
-      "rr": 14.62,
+      "rr": 14.43,
       "wkts": 3,
-      "balls": 96
+      "balls": 84
      }
     },
     "bowling": {
      "death": {
-      "rr": 8.39,
-      "wkts": 16,
-      "balls": 153
+      "rr": 8.5,
+      "wkts": 15,
+      "balls": 144
      },
      "middle": {
-      "rr": 7.12,
-      "wkts": 42,
-      "balls": 618
+      "rr": 7.43,
+      "wkts": 43,
+      "balls": 630
      },
      "powerplay": {
-      "rr": 8.4,
+      "rr": 8.15,
       "wkts": 13,
       "balls": 240
      },
      "surge": {
-      "rr": 8.5,
+      "rr": 7.65,
       "wkts": 15,
       "balls": 120
      }
@@ -292,35 +292,35 @@
    "Brisbane Heat": {
     "batting": {
      "death": {
-      "rr": 9.45,
-      "wkts": 18,
-      "balls": 193
+      "rr": 8.56,
+      "wkts": 19,
+      "balls": 185
      },
      "middle": {
-      "rr": 8.49,
+      "rr": 8.38,
       "wkts": 29,
       "balls": 630
      },
      "powerplay": {
-      "rr": 8.75,
-      "wkts": 15,
+      "rr": 9.25,
+      "wkts": 14,
       "balls": 240
      },
      "surge": {
-      "rr": 10.75,
-      "wkts": 8,
+      "rr": 10.85,
+      "wkts": 10,
       "balls": 110
      }
     },
     "bowling": {
      "death": {
-      "rr": 10.17,
-      "wkts": 20,
+      "rr": 10.58,
+      "wkts": 19,
       "balls": 177
      },
      "middle": {
-      "rr": 8.65,
-      "wkts": 27,
+      "rr": 8.52,
+      "wkts": 26,
       "balls": 619
      },
      "powerplay": {
@@ -329,8 +329,8 @@
       "balls": 240
      },
      "surge": {
-      "rr": 13.02,
-      "wkts": 5,
+      "rr": 13.77,
+      "wkts": 6,
       "balls": 112
      }
     },
@@ -343,35 +343,35 @@
   "Perth Scorchers": {
    "matches": 10,
    "pace": {
-    "runs": 572,
-    "balls": 411,
-    "outs": 19,
-    "sr": 139.17,
-    "avg": 30.11
+    "runs": 490,
+    "balls": 339,
+    "outs": 16,
+    "sr": 144.54,
+    "avg": 30.62
    },
    "spin": {
-    "runs": 213,
-    "balls": 150,
-    "outs": 7,
-    "sr": 142.0,
-    "avg": 30.43
+    "runs": 192,
+    "balls": 132,
+    "outs": 3,
+    "sr": 145.45,
+    "avg": 64.0
    },
    "unknown": {
-    "runs": 865,
-    "balls": 602,
-    "outs": 35,
-    "sr": 143.69,
-    "avg": 24.71
+    "runs": 977,
+    "balls": 677,
+    "outs": 40,
+    "sr": 144.31,
+    "avg": 24.43
    }
   },
   "Brisbane Heat": {
    "matches": 10,
    "pace": {
-    "runs": 581,
-    "balls": 428,
-    "outs": 24,
-    "sr": 135.75,
-    "avg": 24.21
+    "runs": 608,
+    "balls": 450,
+    "outs": 27,
+    "sr": 135.11,
+    "avg": 22.52
    },
    "spin": {
     "runs": 116,
@@ -381,11 +381,11 @@
     "avg": 12.89
    },
    "unknown": {
-    "runs": 931,
-    "balls": 642,
-    "outs": 31,
-    "sr": 145.02,
-    "avg": 30.03
+    "runs": 881,
+    "balls": 611,
+    "outs": 29,
+    "sr": 144.19,
+    "avg": 30.38
    }
   }
  },
@@ -424,13 +424,13 @@
     "player": "JA Richardson",
     "official": null,
     "data_since": "2016",
-    "matches": 80,
+    "matches": 81,
     "runs": 316,
     "balls": 258,
     "outs": 20,
     "sr": 122.48,
-    "wkts": 113,
-    "balls_bowled": 1783,
+    "wkts": 114,
+    "balls_bowled": 1807,
     "econ": 7.88,
     "last10": {
      "inns": 10,
@@ -442,90 +442,90 @@
     "player": "AJ Turner",
     "official": null,
     "data_since": "2013",
-    "matches": 130,
-    "runs": 2485,
-    "balls": 1681,
+    "matches": 131,
+    "runs": 2548,
+    "balls": 1716,
     "outs": 88,
-    "sr": 147.83,
+    "sr": 148.48,
     "wkts": 18,
     "balls_bowled": 348,
     "econ": 7.45,
     "last10": {
      "inns": 10,
-     "runs": 215,
-     "balls": 119
+     "runs": 270,
+     "balls": 146
     }
    },
    {
     "player": "MR Marsh",
     "official": null,
     "data_since": "2011",
-    "matches": 81,
-    "runs": 2187,
-    "balls": 1614,
-    "outs": 61,
-    "sr": 135.5,
+    "matches": 82,
+    "runs": 2202,
+    "balls": 1620,
+    "outs": 62,
+    "sr": 135.93,
     "wkts": 25,
     "balls_bowled": 627,
     "econ": 8.9,
     "last10": {
      "inns": 10,
-     "runs": 357,
-     "balls": 260
+     "runs": 356,
+     "balls": 253
     }
    },
    {
     "player": "AC Agar",
     "official": null,
     "data_since": "2013",
-    "matches": 96,
-    "runs": 792,
-    "balls": 675,
-    "outs": 47,
-    "sr": 117.33,
-    "wkts": 73,
-    "balls_bowled": 1896,
-    "econ": 7.35,
+    "matches": 97,
+    "runs": 799,
+    "balls": 683,
+    "outs": 48,
+    "sr": 116.98,
+    "wkts": 75,
+    "balls_bowled": 1914,
+    "econ": 7.37,
     "last10": {
      "inns": 10,
-     "runs": 92,
-     "balls": 78
+     "runs": 99,
+     "balls": 83
     }
    },
    {
     "player": "AM Hardie",
     "official": null,
     "data_since": "2019",
-    "matches": 72,
-    "runs": 1499,
-    "balls": 1123,
-    "outs": 50,
-    "sr": 133.48,
+    "matches": 73,
+    "runs": 1532,
+    "balls": 1146,
+    "outs": 51,
+    "sr": 133.68,
     "wkts": 38,
-    "balls_bowled": 715,
-    "econ": 8.37,
+    "balls_bowled": 727,
+    "econ": 8.51,
     "last10": {
      "inns": 10,
-     "runs": 303,
-     "balls": 213
+     "runs": 327,
+     "balls": 226
     }
    },
    {
     "player": "C Connolly",
     "official": null,
     "data_since": "2023",
-    "matches": 36,
-    "runs": 786,
-    "balls": 572,
-    "outs": 26,
-    "sr": 137.41,
-    "wkts": 27,
-    "balls_bowled": 432,
-    "econ": 6.85,
+    "matches": 37,
+    "runs": 793,
+    "balls": 580,
+    "outs": 27,
+    "sr": 136.72,
+    "wkts": 28,
+    "balls_bowled": 450,
+    "econ": 6.83,
     "last10": {
      "inns": 10,
-     "runs": 73,
-     "balls": 82
+     "runs": 74,
+     "balls": 83
     }
    },
    {
@@ -550,14 +550,14 @@
     "player": "LR Morris",
     "official": null,
     "data_since": "2020",
-    "matches": 35,
+    "matches": 36,
     "runs": 3,
     "balls": 11,
     "outs": 3,
     "sr": 27.27,
-    "wkts": 40,
-    "balls_bowled": 665,
-    "econ": 8.28,
+    "wkts": 42,
+    "balls_bowled": 689,
+    "econ": 8.2,
     "last10": {
      "inns": 4,
      "runs": 3,
@@ -586,18 +586,18 @@
     "player": "Z Crawley",
     "official": null,
     "data_since": "2023",
-    "matches": 14,
-    "runs": 340,
-    "balls": 300,
-    "outs": 12,
-    "sr": 113.33,
+    "matches": 15,
+    "runs": 341,
+    "balls": 303,
+    "outs": 13,
+    "sr": 112.54,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 231,
-     "balls": 221
+     "runs": 213,
+     "balls": 205
     }
    }
   ],
@@ -678,18 +678,18 @@
     "player": "UT Khawaja",
     "official": null,
     "data_since": "2011",
-    "matches": 71,
-    "runs": 2123,
-    "balls": 1612,
-    "outs": 66,
-    "sr": 131.7,
+    "matches": 72,
+    "runs": 2140,
+    "balls": 1621,
+    "outs": 67,
+    "sr": 132.02,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 360,
-     "balls": 238
+     "runs": 353,
+     "balls": 229
     }
    },
    {
@@ -732,18 +732,18 @@
     "player": "M Bryant",
     "official": null,
     "data_since": "2018",
-    "matches": 81,
-    "runs": 1739,
-    "balls": 1233,
-    "outs": 73,
-    "sr": 141.04,
+    "matches": 82,
+    "runs": 1759,
+    "balls": 1243,
+    "outs": 74,
+    "sr": 141.51,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
      "inns": 10,
-     "runs": 222,
-     "balls": 146
+     "runs": 228,
+     "balls": 140
     }
    },
    {
@@ -768,72 +768,72 @@
     "player": "SH Johnson",
     "official": null,
     "data_since": "2023",
-    "matches": 28,
-    "runs": 48,
-    "balls": 38,
+    "matches": 29,
+    "runs": 53,
+    "balls": 41,
     "outs": 6,
-    "sr": 126.32,
-    "wkts": 41,
-    "balls_bowled": 626,
-    "econ": 7.55,
+    "sr": 129.27,
+    "wkts": 42,
+    "balls_bowled": 650,
+    "econ": 7.72,
     "last10": {
-     "inns": 8,
-     "runs": 48,
-     "balls": 38
+     "inns": 9,
+     "runs": 53,
+     "balls": 41
     }
    },
    {
     "player": "M Labuschagne",
     "official": null,
     "data_since": "2017",
-    "matches": 31,
-    "runs": 643,
-    "balls": 531,
-    "outs": 28,
-    "sr": 121.09,
+    "matches": 32,
+    "runs": 668,
+    "balls": 545,
+    "outs": 29,
+    "sr": 122.57,
     "wkts": 13,
-    "balls_bowled": 199,
-    "econ": 9.44,
+    "balls_bowled": 223,
+    "econ": 9.47,
     "last10": {
      "inns": 10,
-     "runs": 305,
-     "balls": 232
+     "runs": 302,
+     "balls": 221
     }
    },
    {
     "player": "NA McSweeney",
     "official": null,
     "data_since": "2020",
-    "matches": 32,
-    "runs": 830,
-    "balls": 694,
-    "outs": 28,
-    "sr": 119.6,
+    "matches": 33,
+    "runs": 837,
+    "balls": 704,
+    "outs": 29,
+    "sr": 118.89,
     "wkts": 5,
     "balls_bowled": 67,
     "econ": 7.88,
     "last10": {
      "inns": 10,
      "runs": 273,
-     "balls": 212
+     "balls": 213
     }
    },
    {
     "player": "BJ Jacobs",
     "official": null,
-    "data_since": null,
-    "matches": 0,
-    "runs": 0,
-    "balls": 0,
-    "outs": 0,
-    "sr": null,
+    "data_since": "2026",
+    "matches": 1,
+    "runs": 1,
+    "balls": 6,
+    "outs": 1,
+    "sr": 16.67,
     "wkts": 0,
     "balls_bowled": 0,
     "econ": null,
     "last10": {
-     "inns": 0,
-     "runs": 0,
-     "balls": 0
+     "inns": 1,
+     "runs": 1,
+     "balls": 6
     }
    },
    {
@@ -865,16 +865,28 @@
  "facts": {
   "top": [
    {
-    "id": "18be4b762c91",
+    "id": "526b104a6772",
     "kind": "team streak",
-    "text": "Perth Scorchers have won their last 5 matches in the BBL (data since 2011).",
-    "sample": "175 matches",
-    "score": 1.51,
+    "text": "Perth Scorchers have won their last 6 matches in the BBL (data since 2011).",
+    "sample": "176 matches",
+    "score": 1.81,
     "scope": "in Cricsheet data",
     "to_verify": true,
     "coverage": "unchecked",
     "coverage_note": "coverage not audited for this competition",
     "period_from": "2026-01-11"
+   },
+   {
+    "id": "bcaf5f094f90",
+    "kind": "chasing streak",
+    "text": "Perth Scorchers have won their last 5 completed chases in the BBL (data since 2011).",
+    "sample": "79 chases",
+    "score": 1.51,
+    "scope": "in Cricsheet data",
+    "to_verify": true,
+    "coverage": "unchecked",
+    "coverage_note": "coverage not audited for this competition",
+    "period_from": "2025-01-18"
    },
    {
     "id": "b994b798e752",
@@ -901,7 +913,7 @@
     "period_from": "2011-12-29"
    }
   ],
-  "all_count": 4,
+  "all_count": 5,
   "dropped": []
  },
  "checks": [

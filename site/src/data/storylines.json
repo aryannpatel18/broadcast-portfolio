@@ -1,5 +1,5 @@
 {
- "dataThrough": "2026-12-07",
+ "dataThrough": "2026-12-16",
  "audiences": {
   "australia": "Australia",
   "india": "India",
@@ -99,7 +99,7 @@
    "numbers": "runs an over 7.79 -> 11.16; wickets an over 0.189 -> 0.444",
    "sample": "541 complete surges, BBL 2020/21-2025/26; 570 overs in the first surge over",
    "coverage": "not checked",
-   "cov_note": "no surge recorded in 4.4% of innings",
+   "cov_note": "no surge recorded in 4.5% of innings",
    "why": "BBL|16 starts 14 Dec: every match has a surge, so it's a graphic you can use every night.",
    "surprise": 2,
    "relevance": 3,
@@ -115,9 +115,9 @@
    "page": "/analysis/swingers",
    "graphic": "SwingerCard (Match Swingers)",
    "headline": "Washington Sundar: 55th for wickets, 14th for winning matches",
-   "onair": "Washington Sundar doesn't top the wickets charts: he's 55th of 90 bowlers in Men's T20Is since 2023. But measure what his overs did to India's chances of winning and he jumps to 14th. He bowls the overs that hold a game.",
-   "numbers": "swing +0.91 wins ± 0.71 (role-adjusted, clearly positive); 25 wickets; 21 matches; rank 14 v 55 of 90",
-   "sample": "21 matches, 90 bowlers ranked, full members Men's T20Is 2023-26",
+   "onair": "Washington Sundar doesn't top the wickets charts: he's 55th of 91 bowlers in Men's T20Is since 2023. But measure what his overs did to India's chances of winning and he jumps to 14th. He bowls the overs that hold a game.",
+   "numbers": "swing +0.92 wins ± 0.71 (role-adjusted, clearly positive); 25 wickets; 21 matches; rank 14 v 55 of 91",
+   "sample": "21 matches, 91 bowlers ranked, full members Men's T20Is 2023-26",
    "coverage": "may be incomplete",
    "cov_note": "T20Is: Cricsheet withholds Afghanistan matches",
    "why": "India's home T20Is v Sri Lanka start 22 Dec: a reason to watch his overs, not his wickets column.",
@@ -185,8 +185,8 @@
     }
    ],
    "duel": {
-    "balls": 64,
-    "runs": 23,
+    "balls": 66,
+    "runs": 24,
     "outs": 4,
     "since": "2023",
     "format": "ODIs"
@@ -201,10 +201,10 @@
     "batter": "Kusal Mendis",
     "lines": {
      "ODIs": {
-      "balls": 64,
-      "runs": 23,
+      "balls": 66,
+      "runs": 24,
       "outs": 4,
-      "sr": 35.9,
+      "sr": 36.4,
       "dots": null,
       "comps": [
        "ODIs"
@@ -221,7 +221,7 @@
    "headline": "IPL spinners get the easier death overs: required rate 10.0 v 13.5",
    "onair": "When IPL captains hand a spinner a death over in a chase, the batting side needs about 10 an over. Give it to a fast bowler and it's 13.5. So a spinner's good death figures partly come from the easier moments.",
    "numbers": "median required rate 10.0 (spinners) v 13.5 (pace regulars); chase overs needing under 10: 49% v 33%",
-   "sample": "IPL 2023-26 death overs: spinners 451 (226 in chases), pace regulars 1322 (585 in chases)",
+   "sample": "IPL 2023-26 death overs: spinners 451 (226 in chases), pace regulars 1325 (586 in chases)",
    "coverage": "not checked",
    "cov_note": "league matches in the data (IPL coverage not audited)",
    "why": "Stops the commentary box praising a spinner's death economy without context; in men's T20Is there's no such gap.",
