@@ -1,0 +1,45 @@
+{
+ "bbl": {
+  "Adelaide Strikers": "#0072CE",
+  "Brisbane Heat": "#00A3AD",
+  "Hobart Hurricanes": "#6F2C91",
+  "Melbourne Renegades": "#E4002B",
+  "Melbourne Stars": "#00A651",
+  "Perth Scorchers": "#F26522",
+  "Sydney Sixers": "#E6007E",
+  "Sydney Thunder": "#8DC63F"
+ },
+ "wpl": {
+  "Delhi Capitals": "#17449B",
+  "Gujarat Giants": "#F26722",
+  "Mumbai Indians": "#004BA0",
+  "Royal Challengers Bengaluru": "#D1171B",
+  "UP Warriorz": "#7A2E8E"
+ },
+ "intl": {
+  "India": "#0A4DA2",
+  "Australia": "#00704A",
+  "England": "#0B2A6F",
+  "Pakistan": "#01411C",
+  "South Africa": "#006A3E",
+  "New Zealand": "#141414",
+  "Sri Lanka": "#0B2F6B",
+  "West Indies": "#7B0041",
+  "Bangladesh": "#006A4E",
+  "Afghanistan": "#0B4EA2",
+  "Ireland": "#00703C",
+  "Zimbabwe": "#B3121B"
+ },
+ "ipl": {
+  "Chennai Super Kings": "#8A6C00",
+  "Mumbai Indians": "#004BA0",
+  "Royal Challengers Bengaluru": "#C8102E",
+  "Kolkata Knight Riders": "#3A225D",
+  "Sunrisers Hyderabad": "#C0461A",
+  "Delhi Capitals": "#17449B",
+  "Punjab Kings": "#B5121B",
+  "Rajasthan Royals": "#C2186F",
+  "Gujarat Titans": "#1B2133",
+  "Lucknow Super Giants": "#004BB8"
+ }
+}

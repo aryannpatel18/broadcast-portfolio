@@ -8,6 +8,7 @@ import { useCrumb } from "../components/Crumbs.jsx";
 import { SectionHead, Table } from "../components/hub.jsx";
 import { LowerThird, StatTable } from "../components/stats.jsx";
 import { fmtDate, fmtRange } from "../lib/format.js";
+import { lineColours } from "../lib/teamLines.js";
 import { Caveat, Dot, Note } from "../components/Dot.jsx";
 
 const poss = (t) => (t.endsWith("s") ? `${t}'` : `${t}'s`);
@@ -17,14 +18,14 @@ const PH = { powerplay: "Powerplay", middle: "Middle", death: "Death" };
 const overTicks = (fmt, maxO) => (fmt === "ODI" ? [0, 10, 20, 30, 40, 50] : [0, 5, 10, 15, 20]).filter((t) => t <= Math.max(maxO, fmt === "ODI" ? 50 : 20));
 const niceStep = (max) => [10, 20, 25, 50, 100].find((s) => max / s <= 5) || 100;
 
-function Worm({ worm, fmt }) {
+function Worm({ worm, fmt, comp }) {
   const W = 760, H = 300, L = 76, R = 14, T = 14, B = 62;
   const full = fmt === "ODI" ? 50 : 20;
   const maxO = Math.max(full, ...worm.map((w) => w.runs.length));
   const top = Math.max(...worm.map((w) => w.runs[w.runs.length - 1] || 0));
   const step = niceStep(top), maxR = Math.ceil(top / step) * step || step;
   const x = (o) => L + (o / maxO) * (W - L - R), y = (r) => H - B - (r / maxR) * (H - T - B);
-  const col = ["var(--ink)", "var(--acc)"];
+  const col = lineColours(comp, worm[0].team, worm[1]?.team);   // each team's own colour; gold for the second when they would look alike
   const yt = Array.from({ length: maxR / step + 1 }, (_, i) => i * step);
   return (
     <figure>
@@ -141,7 +142,7 @@ export default function Match() {
           </div>))}
       </div>
 
-      {m.worm ? <><SectionHead id="worm" kicker="Worm" title="Runs, over by over" /><div className="mt-4 max-w-[820px]"><Worm worm={m.worm} fmt={m.format} /></div></> : null}
+      {m.worm ? <><SectionHead id="worm" kicker="Worm" title="Runs, over by over" /><div className="mt-4 max-w-[820px]"><Worm worm={m.worm} fmt={m.format} comp={m.comp} /></div></> : null}
 
       {m.win ? (
         <>
