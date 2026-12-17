@@ -80,7 +80,7 @@ export function ChapterJump({ chapters, current }) {
     <nav aria-label="Chapters" className="lg:hidden sticky top-[49px] z-30 -mx-5 md:-mx-8 mt-8 bg-studio border-y border-rule no-print">
       <details ref={ref} className="relative group">
         <summary className="list-none [&::-webkit-details-marker]:hidden cursor-pointer flex items-center gap-2 px-5 md:px-8 min-h-[44px] text-[14px]">
-          <span className="num text-live">{two(i + 1)}<span className="text-steel">/{two(chapters.length)}</span></span>
+          <span className="num text-key">{two(i + 1)}<span className="text-steel">/{two(chapters.length)}</span></span>
           <span className="font-bold truncate">{chapters[i].title}</span>
           <span className="ml-auto text-steel shrink-0">Chapters <span aria-hidden="true" className="inline-block group-open:rotate-180">▾</span></span>
         </summary>
@@ -100,7 +100,7 @@ export function ChapterJump({ chapters, current }) {
 export function Chapter({ n, id, title, children }) {
   return (
     <section id={id} aria-labelledby={`${id}-h`} className="scroll-mt-[104px] lg:scroll-mt-[72px] mt-14 md:mt-20 first:mt-10 lg:first:mt-0">
-      <div className="flex items-center gap-3 mb-3"><span className="big text-live text-[30px]">{two(n)}</span><span aria-hidden="true" className="flex-1 border-t border-rule" /></div>
+      <div className="flex items-center gap-3 mb-3"><span className="big text-key text-[30px]">{two(n)}</span><span aria-hidden="true" className="flex-1 border-t border-rule" /></div>
       <h2 id={`${id}-h`} className="sec-title m-0">{title}</h2>
       {children}
     </section>

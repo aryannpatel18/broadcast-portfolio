@@ -46,7 +46,7 @@ export function StatTable({ cols, rows, min = 0, stack = false, caption, classNa
             : <li key={r.id ?? j} className="st-card">
                 <div className="st-card-t">{r.cells[0]}</div>
                 <dl>{r.cells.slice(1).map((c, i) => (
-                  <div key={i}><dt className="label">{cols[i + 1].h}</dt><dd className={`${cols[i + 1].num ? "num" : ""}${(Array.isArray(r.key) && r.key.includes(i + 1)) ? " text-live" : ""}`}>{c}</dd></div>))}</dl>
+                  <div key={i}><dt className="label">{cols[i + 1].h}</dt><dd className={`${cols[i + 1].num ? "num" : ""}${(Array.isArray(r.key) && r.key.includes(i + 1)) ? " text-key" : ""}`}>{c}</dd></div>))}</dl>
               </li>)}
         </ul>) : null}
       <div className="st-scroll-box relative">
@@ -70,7 +70,7 @@ export function StatCard({ value, label, sample, accent = false, size = "md", cl
   const px = size === "lg" ? 72 : size === "sm" ? 44 : 60;     // desktop size; .fit caps it at 30% of the card's width
   return (
     <div className={`card card-pad fit h-full ${accent ? "card-key" : "card-data"} ${className}`}>
-      <div className={`big ${accent ? "text-live" : ""}`} style={{ "--big": `${px}px` }}>{value}</div>
+      <div className={`big ${accent ? "text-key" : ""}`} style={{ "--big": `${px}px` }}>{value}</div>
       <div className="label mt-2 !text-[color:var(--panel-ink)]">{label}</div>
       {sub ? <div className="text-[14px] mt-1">{sub}</div> : null}
       {sample ? <div className="text-[12px] text-steel mt-2">{sample}</div> : null}
@@ -94,12 +94,12 @@ export function CompareBars({ rows, max, signed = false, unit = "", title, legen
               <span className={`text-[13px] leading-tight ${r.key ? "font-bold" : ""}`}>{r.label}{r.note ? <span className="block text-[12px] text-steel font-normal">{r.note}</span> : null}</span>
               <span className={`relative h-6 ${signed ? "grid grid-cols-2" : "block"}`}>
                 {signed ? (<>
-                  <span className="relative block h-6 border-r border-hair">{r.v < 0 ? <span className="bar absolute right-0 top-1 h-4 rounded-l-[3px] origin-right" style={{ width: `${w}%`, background: r.key ? "var(--live)" : "var(--acc-2)" }} /> : null}</span>
-                  <span className="relative block h-6">{r.v >= 0 ? <span className="bar absolute left-0 top-1 h-4 rounded-r-[3px] origin-left" style={{ width: `${w}%`, background: r.key ? "var(--live)" : "var(--acc)" }} /> : null}</span>
+                  <span className="relative block h-6 border-r border-hair">{r.v < 0 ? <span className="bar absolute right-0 top-1 h-4 rounded-l-[3px] origin-right" style={{ width: `${w}%`, background: r.key ? "var(--key)" : "var(--acc-2)" }} /> : null}</span>
+                  <span className="relative block h-6">{r.v >= 0 ? <span className="bar absolute left-0 top-1 h-4 rounded-r-[3px] origin-left" style={{ width: `${w}%`, background: r.key ? "var(--key)" : "var(--acc)" }} /> : null}</span>
                   <span className={`num absolute top-1/2 -translate-y-1/2 text-[12px] ${r.v >= 0 ? "right-0" : "left-0"}`}>{r.text}{unit}</span>
                 </>) : (<>
                   <span className="absolute inset-y-1 left-0 right-12 bg-track rounded-r-[3px]" />
-                  <span className="bar absolute top-1 h-4 left-0 rounded-r-[3px] origin-left" style={{ width: `calc((100% - 3rem) * ${w / 100})`, background: r.key ? "var(--live)" : "var(--acc)" }} />
+                  <span className="bar absolute top-1 h-4 left-0 rounded-r-[3px] origin-left" style={{ width: `calc((100% - 3rem) * ${w / 100})`, background: r.key ? "var(--key)" : "var(--acc)" }} />
                   <span className="num absolute right-0 top-1/2 -translate-y-1/2 text-[13px] w-11 text-right">{r.text}{unit}</span>
                 </>)}
               </span>
@@ -122,12 +122,12 @@ export function GroupBars({ cats, series, max = 100, unit = "%", keyCat, classNa
       <ul className="space-y-3">
         {cats.map((c) => (
           <li key={c}>
-            <div className={`text-[13px] mb-1 ${c === keyCat ? "font-bold text-live" : ""}`}>{c}</div>
+            <div className={`text-[13px] mb-1 ${c === keyCat ? "font-bold text-key" : ""}`}>{c}</div>
             {series.map((s, i) => {
               const v = s.values[c];
               return (
                 <div key={s.name} className="grid grid-cols-[1fr_3.25rem] items-center gap-2 h-5" title={`${s.name}, ${c}: ${v}${unit}`}>
-                  <span className="relative h-3.5 bg-track rounded-r-[3px]"><span className="bar absolute inset-y-0 left-0 rounded-r-[3px] origin-left" style={{ width: `${(v / max) * 100}%`, background: c === keyCat && i === 0 ? "var(--live)" : tone[i] }} /></span>
+                  <span className="relative h-3.5 bg-track rounded-r-[3px]"><span className="bar absolute inset-y-0 left-0 rounded-r-[3px] origin-left" style={{ width: `${(v / max) * 100}%`, background: c === keyCat && i === 0 ? "var(--key)" : tone[i] }} /></span>
                   <span className="num text-[12px] text-right">{v}{unit}</span>
                 </div>);
             })}
@@ -246,7 +246,7 @@ export function useWinLine(id) {
 export function StoryArc({ kicker, title, question, chart, moment, onAir, to, linkLabel = "Read the full piece", className = "", id }) {
   return (
     <section id={id} className={`story ${className}`} aria-labelledby={id ? `${id}-h` : undefined}>
-      {kicker ? <div className="label !text-live">{kicker}</div> : null}
+      {kicker ? <div className="label !text-key">{kicker}</div> : null}
       {title ? <h2 id={id ? `${id}-h` : undefined} className="page-title max-w-[22ch]">{title}</h2> : null}
       <div className="grid grid-cols-12 gap-x-6 gap-y-6 mt-6">
         <div className="col-span-12 lg:col-span-4 space-y-6">
@@ -308,7 +308,7 @@ export function bigNumberOf(text) {
 export function FactCard({ big, headline, children, sample, flag, className = "" }) {
   return (
     <article className={`card card-pad card-key fit flex flex-col h-full ${className}`}>
-      {big ? <div className="big text-live" style={{ "--big": "72px" }}>{big}</div> : null}
+      {big ? <div className="big text-key" style={{ "--big": "72px" }}>{big}</div> : null}
       <h3 className="font-extrabold text-[19px] leading-tight mt-2">{headline}{flag}</h3>
       {children ? <div className="text-[15px] mt-2 text-steel leading-snug">{children}</div> : null}
       {sample ? <div className="text-[12px] text-steel mt-auto pt-3">{sample}</div> : null}
@@ -369,7 +369,7 @@ export function H2HCard({ m, className = "" }) {
       </div>
       <div className="grid grid-cols-4 gap-2 mt-6 text-center">
         {[["wickets", L.outs, true], ["balls", L.balls], ["runs", L.runs], ["strike rate", L.sr?.toFixed ? L.sr.toFixed(1) : L.sr]].map(([l, v, k]) => (
-          <div key={l} className={`fit py-3 px-1 ${k ? "bg-[color:var(--live)] text-[color:var(--on-live)]" : "bg-track"}`}>
+          <div key={l} className={`fit py-3 px-1 ${k ? "bg-[color:var(--key)] text-[color:var(--on-key)]" : "bg-track"}`}>
             <div className="big" style={{ "--big": "48px" }}>{v}</div>
             <div className={`label !text-[color:inherit] ${k ? "" : "opacity-80"}`}>{l}</div>
           </div>))}
@@ -383,7 +383,7 @@ export function H2HCard({ m, className = "" }) {
               return (
                 <li key={r.label} className="grid grid-cols-[2.75rem_1fr_5.5rem_1fr_2.75rem] sm:grid-cols-[3.25rem_1fr_7.5rem_1fr_3.25rem] items-center gap-2" title={`${r.label}: ${r.a}${r.unit || ""} v this bowler, ${r.b}${r.unit || ""} v everyone else`}>
                   <span className="num text-[13px] text-right">{r.a}{r.unit}</span>
-                  <span className="h-4 flex justify-end"><span className="bar origin-right h-4 rounded-l-[3px]" style={{ width: `${(r.a / mx) * 100}%`, background: "var(--live)" }} /></span>
+                  <span className="h-4 flex justify-end"><span className="bar origin-right h-4 rounded-l-[3px]" style={{ width: `${(r.a / mx) * 100}%`, background: "var(--key)" }} /></span>
                   <span className="text-[12px] font-semibold text-center leading-tight">{r.label}</span>
                   <span className="h-4 flex"><span className="bar origin-left h-4 rounded-r-[3px]" style={{ width: `${(r.b / mx) * 100}%`, background: "var(--acc-2)" }} /></span>
                   <span className="num text-[13px]">{r.b}{r.unit}</span>
@@ -395,11 +395,11 @@ export function H2HCard({ m, className = "" }) {
         <div className="mt-6">
           <div className="label mb-2">How {m.batterShort || "the batter"} gets out to {m.bowlerShort || "this bowler"}</div>
           <div className="flex h-6 overflow-hidden gap-[2px]" role="img" aria-label={Object.entries(m.how).map(([k, v]) => `${k} ${v}`).join(", ")}>
-            {Object.entries(m.how).map(([k, v], i) => <span key={k} className="h-full" style={{ flex: v, background: i === 0 ? "var(--live)" : i === 1 ? "var(--acc)" : "var(--acc-2)" }} title={`${k}: ${v}`} />)}
+            {Object.entries(m.how).map(([k, v], i) => <span key={k} className="h-full" style={{ flex: v, background: i === 0 ? "var(--key)" : i === 1 ? "var(--acc)" : "var(--acc-2)" }} title={`${k}: ${v}`} />)}
           </div>
           <div className="flex flex-wrap gap-x-4 gap-y-1 mt-2 text-[13px]">{Object.entries(m.how).map(([k, v]) => <span key={k}><span className="num">{v}</span> {k}</span>)}</div>
         </div>) : null}
-      {m.verdict ? <p className="mt-6 border-t border-hair pt-3 text-[15px]"><span className="label !text-live mr-2">On air</span>{m.verdict}</p> : null}
+      {m.verdict ? <p className="mt-6 border-t border-hair pt-3 text-[15px]"><span className="label !text-key mr-2">On air</span>{m.verdict}</p> : null}
       {m.sample ? <p className="text-[12px] text-steel mt-2">{m.sample}</p> : null}
     </article>
   );
@@ -440,14 +440,14 @@ export function BestMatchups({ best, className = "" }) {
 export function MomentCard({ m }) {
   return (
     <article className="card card-pad fit flex flex-col h-full">
-      <div className="label !text-live">{m.tag} · {m.date?.slice(0, 4)}</div>
+      <div className="label !text-key">{m.tag} · {m.date?.slice(0, 4)}</div>
       <div className="font-extrabold text-[20px] leading-tight mt-2">{m.player}</div>
       <h3 className="text-[16px] font-semibold leading-snug mt-1">{m.title}</h3>
       <div className="text-[13px] text-steel mt-1">{m.teams[0]} v {m.teams[1]} · {m.comp}</div>
       <MiniLine p={m.line.p} mark={m.line.mark} markEnd={m.line.markEnd} className="mt-4" />
       <div className="flex items-baseline gap-2 mt-3">
         <span className="big text-steel" style={{ "--big": "32px" }}>{m.before}%</span><span className="text-steel" aria-hidden="true">→</span>
-        <span className="big text-live" style={{ "--big": "32px" }}>{m.after}%</span>
+        <span className="big text-key" style={{ "--big": "32px" }}>{m.after}%</span>
       </div>
       <div className="text-[13px] mt-2">{m.battingTeam}&rsquo;s win chance · {m.situation}</div>
       <div className="text-[12px] text-steel mt-auto pt-3">{m.result}</div>

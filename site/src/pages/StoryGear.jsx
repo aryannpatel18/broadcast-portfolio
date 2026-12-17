@@ -36,7 +36,7 @@ const QUOTE = "When India get a platform, they don't push on from it the way the
 
 function Copy({ id }) {
   const paras = COPY[id];
-  if (!paras) return <p className="prose-serif my-5 border border-dashed border-[var(--hair)] p-4 text-steel"><b className="text-live">[{id}]</b> Placeholder: copy to come.</p>;
+  if (!paras) return <p className="prose-serif my-5 border border-dashed border-[var(--hair)] p-4 text-steel"><b className="text-key">[{id}]</b> Placeholder: copy to come.</p>;
   return <div className="prose-serif my-5 max-w-[65ch]">{paras.map((t, i) => <p key={i} className="mt-0 mb-4">{t}</p>)}</div>;
 }
 

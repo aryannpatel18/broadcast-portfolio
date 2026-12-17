@@ -35,7 +35,7 @@ function MobileSlide({ s, onOpen }) {
         <div className="text-[13px] text-steel mt-1">{x.teams[0]} v {x.teams[1]} · {fmtDate(x.date)}</div>
         <h3 className="font-extrabold text-[22px] leading-tight mt-3">{s.player}: {x.title}</h3>
         <div className="flex items-baseline gap-3 mt-4"><span className="big text-[44px] leading-none">{x.before}%</span><span className="text-steel">to</span>
-          <span className="big text-[44px] leading-none text-live">{x.after}%</span></div>
+          <span className="big text-[44px] leading-none text-key">{x.after}%</span></div>
         <div className="text-[13px] text-steel mt-1">{x.battingTeam} win chance</div>
         <WinLine p={p} mark={L.start} markEnd={L.end} split={L.inn2} team={x.battingTeam} height={170} className="mt-4" />
         <p className="text-[14px] mt-3">{x.situation}. {x.result}.</p>
@@ -48,7 +48,7 @@ function MobileSlide({ s, onOpen }) {
         <div className="eyebrow">Match Swingers · {s.comp}</div>
         <h3 className="font-extrabold text-[22px] leading-tight mt-3">{x.name}</h3>
         <div className="text-[13px] text-steel mt-1">{x.team} · {x.role} · {x.matches} matches, {s.period}</div>
-        <div className="big text-[56px] leading-none text-live mt-4">{x.adj >= 0 ? "+" : ""}{x.adj.toFixed(2)}</div>
+        <div className="big text-[56px] leading-none text-key mt-4">{x.adj >= 0 ? "+" : ""}{x.adj.toFixed(2)}</div>
         <div className="text-[13px] text-steel mt-1">wins added, role-adjusted (± {x.adjMargin.toFixed(2)}, {x.verdict})</div>
         <div className="grid grid-cols-2 gap-4 mt-4 text-[15px]">
           <div><span className="num font-bold text-[22px]">{x.rank}</span> <span className="text-steel">of {x.n} on match swing</span></div>
@@ -66,7 +66,7 @@ function MobileSlide({ s, onOpen }) {
         {s.h2h ? <div className="flex gap-8 mt-4">{[a, b].map((t) => <div key={t}><div className="big text-[44px] leading-none">{s.h2h.wins?.[t] ?? 0}</div>
           <div className="text-[13px] text-steel mt-1">{t} wins</div></div>)}</div> : null}
         {s.h2h ? <div className="text-[13px] text-steel mt-1">{s.h2h.matches} matches since {s.h2h.since?.slice(0, 4)}</div> : null}
-        <ul className="mt-4 space-y-2">{s.facts.map((f, i) => <li key={i} className="text-[14px] leading-snug border-t border-hair pt-2">{f.text}{f.check ? <span className="text-live"> · check before air</span> : null}</li>)}</ul>
+        <ul className="mt-4 space-y-2">{s.facts.map((f, i) => <li key={i} className="text-[14px] leading-snug border-t border-hair pt-2">{f.text}{f.check ? <span className="text-key"> · check before air</span> : null}</li>)}</ul>
       </article>);
   }
   return null;
@@ -152,7 +152,7 @@ export default function Showcase({ slides, dataThrough }) {
           <button type="button" className="strip-btn" onClick={() => go(i + 1)} aria-label="Next graphic">→</button>
         </div>
         <div className="flex items-center gap-3 min-w-0">
-          <span className="label !text-live whitespace-nowrap">{i + 1} / {n}</span>
+          <span className="label !text-key whitespace-nowrap">{i + 1} / {n}</span>
           <span className="font-semibold text-[15px]" aria-live="polite">{s.label}</span>
           {link ? <Link to={link[0]} className="text-[14px] underline underline-offset-4 whitespace-nowrap">{link[1]}</Link> : null}
         </div>

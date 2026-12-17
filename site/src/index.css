@@ -9,8 +9,10 @@
   --ink: #111318;
   --panel: #ffffff;       /* cards */
   --panel-ink: #111318;
-  --live: #c8102e;        /* accent: the one key number per story */
+  --live: #c8102e;        /* brand red: actions (Contact, buttons), the active menu item, "live", turning-point markers */
   --on-live: #ffffff;
+  --key: #111318;         /* the key number / key bar in data (was red; red is now kept for brand and actions) */
+  --on-key: #ffffff;
   --steel: #5e6470;       /* muted text */
   --rule: #d9dad6;        /* section rules */
   --rule-soft: #e4e4e0;
@@ -26,21 +28,25 @@
   color-scheme: light;
 }
 :root[data-theme="dark"] {
-  --studio: #07090f;
-  --ink: #f2f2ee;
-  --panel: #10141f;
-  --panel-ink: #f2f2ee;
-  --live: #e8b04b;
-  --on-live: #07090f;
-  --steel: #8a93a6;
-  --rule: #222838;
-  --rule-soft: #1a1f2c;
-  --hair: #222838;
-  --acc: #4c8dff;
-  --acc-2: #76819b;
-  --track: #1a2030;
+  /* "On-air" (Dec 2026 redesign, Pranjal Nahar): the site wears the same navy + broadcast gold as Aryan's on-air graphics.
+     This is the site's only look (index.html always sets data-theme="dark"); the light tokens above are kept for print. */
+  --studio: #0b1020;      /* page */
+  --ink: #f3f1ea;         /* text: warm white */
+  --panel: #121a2e;       /* cards */
+  --panel-ink: #f3f1ea;
+  --live: #f2b33d;        /* broadcast gold: brand + actions (Contact, buttons, active menu item, slider dots) */
+  --on-live: #0b1020;
+  --key: #f2b33d;         /* the key number / "this matchup" bar */
+  --on-key: #0b1020;
+  --steel: #8e97ab;       /* secondary text */
+  --rule: #24304a;
+  --rule-soft: #1a2338;
+  --hair: #1e2840;
+  --acc: #c9cfdb;         /* neutral data colour: comparison bars, positive values */
+  --acc-2: #5e6a84;       /* "everyone else" bars, negative values */
+  --track: #1c2540;
   --zebra: rgba(255, 255, 255, 0.025);
-  --hover: rgba(76, 141, 255, 0.09);
+  --hover: rgba(242, 179, 61, 0.08);
   --dot-ok: #3ecf7a;
   --dot-warn: #f0b429;
   --dot-no: #7c8597;
@@ -59,6 +65,7 @@
   --color-ink: var(--ink);
   --color-panel-ink: var(--panel-ink);
   --color-live: var(--live);
+  --color-key: var(--key);
   --color-steel: var(--steel);
   --color-rule: var(--rule);
   --color-hair: var(--hair);
@@ -95,7 +102,7 @@ h1.display, h2.display, .head { font-family: var(--font-head); font-weight: 800;
 /* Card: white (light) / #10141F (dark), hairline, 3px top colour bar. */
 .data-panel { background: var(--panel); color: var(--panel-ink); border: 1px solid var(--hair); border-top: 3px solid var(--acc); }
 .card { background: var(--panel); color: var(--panel-ink); border: 1px solid var(--hair); }
-.card-key { border-top: 3px solid var(--live); }
+.card-key { border-top: 3px solid var(--key); }
 .card-data { border-top: 3px solid var(--acc); }
 .border-hair { border-color: var(--hair); }
 .divide-hair > * + * { border-top: 1px solid var(--hair); }
@@ -104,7 +111,7 @@ h1.display, h2.display, .head { font-family: var(--font-head); font-weight: 800;
 .cov { font-family: var(--font-display); font-weight: 500; text-transform: uppercase; letter-spacing: .06em; font-size: 12px; line-height: 1;
   display: inline-block; padding: 3px 5px; border: 1px solid currentColor; vertical-align: middle; white-space: nowrap; }
 .cov-clear { color: var(--acc); }
-.cov-gap { color: var(--live); }
+.cov-gap { color: var(--dot-warn); }
 .cov-unchecked { opacity: .75; }
 
 /* On-air graphics (16:9 stage): always the studio look, whatever the page theme */
@@ -131,7 +138,7 @@ h1.display, h2.display, .head { font-family: var(--font-head); font-weight: 800;
 /* Printable notes sheet: A4, ink on paper, no site chrome */
 @media print {
   @page { size: A4; margin: 12mm; }
-  :root, :root[data-theme] { --studio: #fff; --panel: #fff; --ink: #000; --panel-ink: #000; --steel: #444; --rule: #bbb; --live: #c8102e; --on-live: #fff; }
+  :root, :root[data-theme] { --studio: #fff; --panel: #fff; --ink: #000; --panel-ink: #000; --steel: #444; --rule: #bbb; --live: #c8102e; --on-live: #fff; --key: #000; --on-key: #fff; }
   header, footer, nav, .no-print { display: none !important; }
   html, body { background: #fff !important; color: #000; }
   body { font-size: 11pt; }
@@ -164,7 +171,7 @@ h1.display, h2.display, .head { font-family: var(--font-head); font-weight: 800;
 .st tbody th { font-weight: 600; }
 .st .n { text-align: right; font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1; }
 .st td.n { font-weight: 500; }
-.st .k { color: var(--live); font-weight: 700; }
+.st .k { color: var(--key); font-weight: 800; }
 .st .stk { position: sticky; left: 0; z-index: 1; }
 .st tr.z > * { background-image: linear-gradient(var(--zebra), var(--zebra)); }
 .st tbody tr.r:hover > * { background-image: linear-gradient(var(--hover), var(--hover)); }
@@ -226,7 +233,7 @@ h1.display, h2.display, .head { font-family: var(--font-head); font-weight: 800;
 .strip-btn:disabled { opacity: .35; cursor: default; }
 
 /* Full-width on-air band: always dark (studio), whatever the theme */
-.onair-band { background: #07090f; color: #f2f2ee; --panel: #10141f; --panel-ink: #f2f2ee; --hair: #222838; --rule: #2a3247; --steel: #9aa3b5; --track: #1a2030; --live: #e8b04b; --on-live: #07090f; --acc: #4c8dff; --acc-2: #76819b; --ink: #f2f2ee; --studio: #07090f; }
+.onair-band { background: #07090f; color: #f2f2ee; --panel: #10141f; --panel-ink: #f2f2ee; --hair: #222838; --rule: #2a3247; --steel: #9aa3b5; --track: #1a2030; --live: #e8b04b; --on-live: #07090f; --key: #e8b04b; --on-key: #07090f; --acc: #4c8dff; --acc-2: #76819b; --ink: #f2f2ee; --studio: #07090f; }
 .bleed { width: 100vw; position: relative; left: 50%; margin-left: -50vw; }
 
 /* Contact band + sticky button */
@@ -242,12 +249,12 @@ h1.display, h2.display, .head { font-family: var(--font-head); font-weight: 800;
 @media print { .contact-pill, .contact-pop { display: none !important; } .pill-room { padding-bottom: 0; } }
 
 /* /type-test light panel, whatever the theme */
-.tt-light { background: #f7f7f5; color: #111318; --studio: #f7f7f5; --ink: #111318; --panel: #fff; --panel-ink: #111318; --live: #c8102e; --on-live: #fff; --steel: #5e6470; --rule: #d9dad6; --hair: #e4e4e0; --acc: #2459d6; --acc-2: #7b8496; --track: #ecedea; }
+.tt-light { background: #f7f7f5; color: #111318; --studio: #f7f7f5; --ink: #111318; --panel: #fff; --panel-ink: #111318; --live: #c8102e; --on-live: #fff; --key: #111318; --on-key: #fff; --steel: #5e6470; --rule: #d9dad6; --hair: #e4e4e0; --acc: #2459d6; --acc-2: #7b8496; --track: #ecedea; }
 html, body { overflow-x: clip; }
 /* Tailwind's --color-* resolve where declared: re-point them inside the scoped theme blocks */
-.onair-band, .tt-light { --color-studio: var(--studio); --color-panel: var(--panel); --color-ink: var(--ink); --color-panel-ink: var(--panel-ink); --color-live: var(--live); --color-steel: var(--steel); --color-rule: var(--rule); --color-hair: var(--hair); --color-acc: var(--acc); --color-track: var(--track); color: var(--ink); }
+.onair-band, .tt-light { --color-studio: var(--studio); --color-panel: var(--panel); --color-ink: var(--ink); --color-panel-ink: var(--panel-ink); --color-live: var(--live); --color-key: var(--key); --color-steel: var(--steel); --color-rule: var(--rule); --color-hair: var(--hair); --color-acc: var(--acc); --color-track: var(--track); color: var(--ink); }
 /* In dark mode the page is already studio-black: lift the on-air bands so they still read as bands */
-:root[data-theme="dark"] .onair-band { background: #0e1220; --panel: #161b2b; --track: #20273a; border-top: 1px solid #222838; border-bottom: 1px solid #222838; }
+:root[data-theme="dark"] .onair-band { background: #0f1628; --panel: #162036; --track: #20294a; border-top: 1px solid #24304a; border-bottom: 1px solid #24304a; }
 
 /* ===== Layout system (all pages) =====
    One container: 1200px of content, 32px sides on desktop, 20px on phones. Spacing scale: 4 8 12 16 24 32 48 64 96.
@@ -260,7 +267,10 @@ html, body { overflow-x: clip; }
 @media (min-width: 768px) { .sec { margin-top: 96px; } }
 .card-pad { padding: 20px; }
 @media (min-width: 768px) { .card-pad { padding: 24px; } }
-.eyebrow { font-family: var(--font-display); font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--live); }
+.eyebrow { font-family: var(--font-display); font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--key);
+  display: flex; align-items: center; gap: 8px; }
+span.eyebrow { display: inline-flex; }
+.eyebrow::before { content: ""; width: 14px; height: 2px; background: var(--live); flex: none; }
 .page-title { font-family: var(--font-head); font-weight: 800; letter-spacing: -0.025em; line-height: 1.04; margin-top: 8px;
   font-size: clamp(2.25rem, 1.5rem + 2.6vw, 3.75rem); max-width: 24ch; text-wrap: balance; }
 .page-intro { margin-top: 16px; font-size: 18px; line-height: 1.55; max-width: 65ch; }
@@ -277,15 +287,13 @@ p { max-width: 65ch; }
 .mu-card:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; }
 :root[data-theme="dark"] .mu-card:hover, :root[data-theme="dark"] .mu-card:focus-visible { box-shadow: 0 10px 28px rgb(0 0 0 / 0.55); }
 @media (prefers-reduced-motion: reduce) { .mu-card, .mu-card:hover { transition: none; transform: none; } }
-.mono-badge { width: 40px; height: 40px; border-radius: 999px; border: 2px solid; display: inline-flex; align-items: center; justify-content: center;
-  font-family: "Anton", "Inter Tight", sans-serif; font-size: 16px; letter-spacing: 0.02em; }
-.mu-v { display: flex; align-items: center; justify-content: center; width: 32px; background: #0b0d12; color: #fff;
-  font-family: "Anton", sans-serif; font-size: 18px; }
-.mu-chip { display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 10px; }
-.chip-bowl { background: var(--live); color: var(--on-live); }
-.chip-bat { background: var(--acc); color: #fff; }
-:root[data-theme="dark"] .chip-bat { color: #05070d; }
-.chip-even { background: var(--track); color: var(--panel-ink); }
+.mu-head { display: grid; grid-template-columns: 1fr auto 1fr; align-items: end; gap: 10px; padding: 18px 20px 0; }
+.mu-side { display: flex; flex-direction: column; justify-content: flex-end; gap: 6px; min-width: 0; min-height: 86px; padding-bottom: 12px; border-bottom: 4px solid var(--tc); }   /* room for a two-line name, so every card in a row lines up */
+.mu-role { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--steel); }
+.mu-name { font-family: var(--font-big); font-size: 24px; line-height: 1.02; text-transform: uppercase; letter-spacing: 0.01em; }
+.mu-v { font-family: var(--font-big); font-size: 18px; color: var(--steel); padding-bottom: 18px; }
+.mu-chip { display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--key); }   /* the verdict, in gold */
+.chip-even { color: var(--steel); }
 .mu-fmt { font-size: 12px; font-weight: 800; letter-spacing: 0.08em; padding: 2px 8px; border: 1px solid var(--rule); }
 .mu-modal { width: min(760px, calc(100vw - 32px)); max-height: calc(100dvh - 48px); padding: 0; border: 0; background: transparent; color: var(--ink); overflow: auto; }
 .mu-modal::backdrop { background: rgb(3 5 10 / 0.6); }
@@ -295,9 +303,9 @@ p { max-width: 65ch; }
 .showcase-track { transition: transform 380ms cubic-bezier(.2,.7,.2,1); }
 @media (prefers-reduced-motion: reduce) { .showcase-track { transition: none; } }
 .proof-strip { display: flex; flex-wrap: wrap; gap: 4px 24px; font-size: 14px; color: var(--ink); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 8px 0; }
-.showcase { max-width: min(100%, calc((100svh - 240px) * 16 / 9)); margin-inline: auto; }
+.showcase { max-width: min(100%, calc((100svh - 200px) * 16 / 9)); }   /* fits a laptop screen; left edge on the content grid */
 /* Home hero story slider (components/HeroStories.jsx): fills the first screen below the nav */
-.hero-stories { display: flex; flex-direction: column; justify-content: center; min-height: calc(85svh - 120px); padding-block: 0 8px; }
+.hero-stories { display: flex; flex-direction: column; padding-block: 0 8px; }   /* hugs its content: no empty band above the arrows */
 .hero-headline { font-family: var(--font-head); font-weight: 800; letter-spacing: -0.03em; line-height: 1.02; text-wrap: balance;
   font-size: clamp(2rem, 1.1rem + 3.2vw, 4.25rem); max-width: 22ch; }
 .hero-stat { font-size: clamp(40px, 2rem + 2.6vw, 84px); }
@@ -305,14 +313,14 @@ p { max-width: 65ch; }
 .contact-pill.pill-away { opacity: 0; pointer-events: none; }
 @media (prefers-reduced-motion: reduce) { .contact-pill { transition: none; } }
 /* Hero v3 (9 Dec 2026): team-colour wash, player tag, refined headline, compact tiles, chart as the star */
-.hero-slide { --tc-line: var(--tc); --tc-text: var(--tc); padding-block: 32px; height: 100%;
+.hero-slide { --tc-line: var(--tc); --tc-text: var(--tc); padding-block: 40px 20px; height: 100%;
   background: linear-gradient(180deg, color-mix(in srgb, var(--tc) 7%, transparent), transparent 85%); }
 :root[data-theme="dark"] .hero-slide { --tc-text: color-mix(in srgb, var(--tc) 45%, #fff); --tc-line: color-mix(in srgb, var(--tc) 55%, #fff);
-  background: radial-gradient(70% 60% at 20% 0%, color-mix(in srgb, var(--tc) 28%, transparent), transparent 70%); }
+  background: radial-gradient(70% 60% at 20% 0%, color-mix(in srgb, var(--tc) 14%, transparent), transparent 70%); }
 .hero-badge { width: 44px; height: 44px; border-radius: 999px; background: var(--tc); color: #fff; display: inline-flex; align-items: center;
   justify-content: center; font-family: var(--font-big); font-size: 18px; letter-spacing: 0.02em; flex-shrink: 0; }
 .hero-chip { display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; padding: 3px 8px;
-  background: var(--live); color: var(--on-live); }
+  background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px currentColor; }
 .hero-headline { font-family: var(--font-head); font-weight: 500; letter-spacing: -0.02em; line-height: 1.05; text-wrap: balance;
   font-size: 30px; }
 @media (min-width: 1024px) { .hero-headline { font-size: clamp(36px, 2.6vw, 44px); } }

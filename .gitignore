@@ -28,3 +28,6 @@ review/
 # Raw Cricsheet JSON for one-off analyses (downloaded, never committed)
 analysis/data/
 analysis/india-odi-batting/exports/
+
+# Redesign package (applied, never committed)
+aryan-site-redesign/

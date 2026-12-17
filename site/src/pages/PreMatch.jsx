@@ -12,7 +12,7 @@ function H2({ id, kicker, title, children }) {
   return (
     <div id={id} className="sec scroll-mt-20">
       <div className="rule2 mb-4" />
-      <div className="display text-[12px] text-live">{kicker}</div>
+      <div className="display text-[12px] text-key">{kicker}</div>
       <h2 className="head text-[1.8rem] md:text-[2.6rem] leading-tight mt-1">{title}</h2>
       {children ? <p className="text-[16px] mt-2 max-w-[65ch]">{children}</p> : null}
     </div>
@@ -47,7 +47,7 @@ export default function PreMatch() {
           const p = n.pack;
           return (
             <li key={n.key} className="col-span-12 md:col-span-6 border-t-2 border-ink pt-3">
-              <div className="display text-[12px] text-live">{n.label} · <span className="num">{fmtDate(p.date)}</span></div>
+              <div className="display text-[12px] text-key">{n.label} · <span className="num">{fmtDate(p.date)}</span></div>
               <Link to={`/matches/upcoming/${p.slug}`} className="display text-2xl leading-tight mt-1 block hover:text-live">{p.teams}</Link>
               <div className="text-[14px] text-steel">{p.match} · {p.venue}{p.venueFull && p.venueFull !== p.venue ? <Note label="Full ground name">{p.venueFull}</Note> : null}</div>
               <DataGap teams={p.teams.split(" v ")} comp={p.competition} className="mt-2" />

@@ -1,22 +1,9 @@
 // Broadcast face-off card for matchup lists (Home, /analysis/matchups, series sets on Graphics, packs).
-// Split header in the two teams' colours (data/team_colours.csv; role colours when a team has none), monogram badges (no photos),
+// Header = two TV-style name straps (role · team, the name in Anton, a team-colour bar under it; data/team_colours.csv),
 // one hero number, a mirrored bar for the key stat, the on-air verdict and a format badge. Click: the full H2HCard in a modal.
 // Every value comes from the matchup JSON (scripts/h2h_common.py via export_matchups.py / export_series.py).
 import { useEffect, useRef } from "react";
 import { H2HCard, h2hProps } from "./stats.jsx";
-
-const initials = (n = "") => {
-  const t = n.replace(/[^\p{L}\s'-]/gu, "").split(/\s+/).filter(Boolean);
-  return ((t[0]?.[0] || "") + (t.length > 1 ? t[t.length - 1][0] : "")).toUpperCase();
-};
-
-// readable text on a team colour: dark ink on light colours, white on dark ones (WCAG relative luminance)
-function onColour(hex) {
-  const m = /^#?([0-9a-f]{6})$/i.exec(hex || "");
-  if (!m) return "#fff";
-  const [r, g, b] = [0, 2, 4].map((i) => parseInt(m[1].slice(i, i + 2), 16) / 255).map((c) => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
-  return 0.2126 * r + 0.7152 * g + 0.0722 * b > 0.35 ? "#0b0d12" : "#fff";
-}
 
 function lineOf(g) {
   return g.line || Object.values(g.lines || {})[0] || {};
@@ -29,15 +16,13 @@ function keyRow(g) {
   return rows.find((r) => want.test(r.label)) || rows[0] || null;
 }
 
+// A name strap, as on TV: role and team in small caps, the name big, and the team colour as a bar under the name.
 function Side({ name, role, team, colour, right }) {
-  const ink = onColour(colour);
   return (
-    <div className={`flex flex-col gap-2 min-w-0 px-4 py-3 ${right ? "items-end text-right" : "items-start"}`}
-      style={{ background: colour || (right ? "var(--acc)" : "var(--live)"), color: colour ? ink : "var(--on-live)" }}>
-      <span className="mono-badge shrink-0" style={{ borderColor: "currentColor" }} aria-hidden="true">{initials(name)}</span>
-      <span className="block font-extrabold text-[15px] leading-tight">{name}</span>
-      <span className="block text-[12px] font-semibold uppercase tracking-[0.05em] leading-snug opacity-90">{role}{team ? <><br />{team}</> : null}</span>
-    </div>
+    <span className={`mu-side ${right ? "items-end text-right" : "items-start"}`} style={{ "--tc": colour || "var(--steel)" }}>
+      <span className="mu-role">{role}{team ? ` · ${team}` : ""}</span>
+      <span className="mu-name">{name}</span>
+    </span>
   );
 }
 
@@ -56,9 +41,9 @@ export default function MatchupCard({ g, onOpen }) {
   return (
     <button type="button" onClick={onOpen} className="mu-card text-left w-full h-full flex flex-col"
       aria-label={`${g.bowler} v ${g.batter}, ${g.format}: ${g.h2h?.verdict || ""} Open the full head to head.`}>
-      <span className="grid grid-cols-[1fr_auto_1fr] items-stretch">
+      <span className="mu-head">
         <Side name={g.bowler} role="Bowler" team={g.teams?.[0]} colour={g.colors?.[0]} />
-        <span className="mu-v">V</span>
+        <span className="mu-v" aria-hidden="true">v</span>
         <Side name={g.batter} role="Batter" team={g.teams?.[1]} colour={g.colors?.[1]} right />
       </span>
       <span className="flex-1 flex flex-col items-center text-center px-5 pt-5">
@@ -74,7 +59,7 @@ export default function MatchupCard({ g, onOpen }) {
           <span className="block text-[12px] font-semibold text-center">{k.label}</span>
           <span className="grid grid-cols-[3rem_1fr_1fr_3rem] items-center gap-2 mt-1">
             <span className="num text-[13px] text-right">{k.a}{k.unit}</span>
-            <span className="h-3 flex justify-end"><span className="h-3 rounded-l-[3px]" style={{ width: `${(k.a / mx) * 100}%`, background: "var(--live)" }} /></span>
+            <span className="h-3 flex justify-end"><span className="h-3 rounded-l-[3px]" style={{ width: `${(k.a / mx) * 100}%`, background: "var(--key)" }} /></span>
             <span className="h-3 flex"><span className="h-3 rounded-r-[3px]" style={{ width: `${(k.b / mx) * 100}%`, background: "var(--acc-2)" }} /></span>
             <span className="num text-[13px]">{k.b}{k.unit}</span>
           </span>

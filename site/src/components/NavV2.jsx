@@ -47,10 +47,10 @@ function Panel({ g, open, setOpen, current }) {
       </button>
       <div id={`mega-${g.id}`} ref={panel} hidden={!isOpen} className="absolute left-0 right-0 top-full z-50 bg-studio border-y border-rule">
         <div className="wrap py-5">
-          <div className="display text-[12px] text-live mb-3">{g.label}</div>
+          <div className="display text-[12px] text-key mb-3">{g.label}</div>
           <ul className="grid grid-cols-2 lg:grid-cols-4 gap-3">
             {list.map((p) => (
-              <li key={p.path || p.href}>
+              <li key={p.title}>
                 <MenuLink p={p} onClick={() => setOpen(null)} className="block card p-4 h-full hover:border-[var(--acc)] focus:outline focus:outline-2 focus:outline-[var(--acc)]">
                   <span className="font-bold text-[15px]">{p.title}</span><Tag t={p.tag} />
                   <span className="block text-[13px] leading-snug text-steel mt-1">{p.blurb}</span>
@@ -83,15 +83,16 @@ function MobileMenu({ onClose }) {
     <div ref={ref} role="dialog" aria-modal="true" aria-label="Site menu" className="fixed inset-0 z-[60] bg-studio text-ink overflow-y-auto px-4 pb-12">
       <div className="flex items-center justify-between py-4 border-b border-rule">
         <span className="head text-2xl">Aryan Patel</span>
-        <button onClick={onClose} className="display text-[13px] border border-current px-3 py-2">Close</button>
+        <span className="flex items-center gap-2">
+        <button onClick={onClose} className="display text-[13px] border border-current px-3 py-2">Close</button></span>
       </div>
       <div className="mt-4"><SearchBox wide onDone={onClose} /></div>
       {MENU.filter((g) => items(g).length).map((g) => (
         <section key={g.id} className="mt-6">
-          <h2 className="display text-[12px] text-live">{g.label}</h2>
+          <h2 className="display text-[12px] text-key">{g.label}</h2>
           <ul className="mt-2">
             {items(g).map((p) => (
-              <li key={p.path || p.href} className="border-t border-rule">
+              <li key={p.title} className="border-t border-rule">
                 <MenuLink p={p} onClick={onClose} className="block py-3">
                   <span className="font-bold text-[16px]">{p.title}</span><Tag t={p.tag} />
                   <span className="block text-[14px] text-steel leading-snug">{p.blurb}</span>
@@ -110,21 +111,9 @@ function SearchIcon() {
   return <svg aria-hidden="true" viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="8.5" cy="8.5" r="6" /><path d="M13 13l5 5" /></svg>;
 }
 
-export function ThemeToggle() {
-  const [theme, setTheme] = useState(() => document.documentElement.dataset.theme || "light");
-  useEffect(() => {
-    document.documentElement.dataset.theme = theme;
-    try { localStorage.setItem("theme", theme); } catch (e) { /* storage unavailable */ }
-  }, [theme]);
-  const label = `Switch to ${theme === "dark" ? "paper (light)" : "studio (dark)"} theme`;
-  return (
-    <button onClick={() => setTheme(theme === "dark" ? "light" : "dark")} className={ICON} aria-label={label} title={label}>
-      <svg aria-hidden="true" viewBox="0 0 20 20" width="16" height="16"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" strokeWidth="2" /><path d="M10 2.5a7.5 7.5 0 0 1 0 15z" fill="currentColor" /></svg>
-    </button>
-  );
-}
 
-// Slim bar (docs/declutter-brief.md 1): wordmark left, grouped menu centre, search icon + theme + Contact right.
+// Slim bar (docs/declutter-brief.md 1): wordmark left on every page, grouped menu centre, search + Contact right.
+// Phones: wordmark, search, Contact, Menu. No theme toggle: the site has one look (navy + gold, Dec 2026).
 export default function NavV2() {
   const [open, setOpen] = useState(null);
   const [menu, setMenu] = useState(false);
@@ -145,14 +134,14 @@ export default function NavV2() {
   return (
     <nav data-nav2 aria-label="Main" className="sticky top-0 z-40 bg-studio border-b border-rule">
       <div className="relative wrap h-12 flex items-center gap-4">
-        {pathname === "/" ? null : <Link to="/" className="head text-[1.35rem] leading-none whitespace-nowrap shrink-0">Aryan Patel</Link>}
+        {/* The name sits in the bar on every page, Home included, so a visitor always sees whose site this is. */}
+        <Link to="/" className="head text-[1.35rem] leading-none whitespace-nowrap shrink-0" aria-label="Aryan Patel, home">Aryan Patel</Link>
         <ul className="hidden lg:flex flex-1 justify-center items-stretch self-stretch gap-1">
           {MENU.filter((g) => items(g).length).map((g) => <Panel key={g.id} g={g} open={open} setOpen={setOpen} current={cur === g.id} />)}
         </ul>
         <div className="ml-auto lg:ml-0 flex items-center gap-1 shrink-0">
           <button className={ICON} aria-label="Search" aria-expanded={find} aria-controls="site-search" title="Search ( / )" onClick={() => setFind(!find)}><SearchIcon /></button>
-          <ThemeToggle />
-          <Link to="/contact" className="hidden sm:inline-block display text-[13px] bg-live text-[var(--on-live)] px-4 py-2 ml-2">Contact</Link>
+          <Link to="/contact" className="display text-[12px] sm:text-[13px] bg-live text-[var(--on-live)] px-3 sm:px-4 py-2 ml-1 sm:ml-2">Contact</Link>
           <button className="lg:hidden display text-[13px] py-3 pl-3 inline-flex items-center gap-2" aria-haspopup="dialog" aria-expanded={menu} onClick={() => setMenu(true)}>
             <span aria-hidden="true" className="inline-block w-4 border-t-2 border-b-2 border-current h-2.5 relative"><span className="absolute left-0 right-0 top-[2px] border-t-2 border-current" /></span>
             Menu

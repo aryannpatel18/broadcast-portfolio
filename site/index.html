@@ -2,6 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta name="theme-color" content="#0b1020" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Aryan Patel · On-air cricket numbers</title>
     <link rel="canonical" href="https://broadcast.aryananalyst.com/" />
@@ -10,7 +11,7 @@
     <meta property="og:type" content="website" />
     <meta name="description" content="Broadcast graphics, stat storylines and match notes built from ball-by-ball data." />
     <script>
-      try { const q = new URLSearchParams(location.search).get("theme"); const t = q || localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+      try { const q = new URLSearchParams(location.search).get("theme"); document.documentElement.dataset.theme = q || "dark";   /* one look: navy + gold (Dec 2026); ?theme=light only for checks */ } catch (e) {}
     </script>
   </head>
   <body>

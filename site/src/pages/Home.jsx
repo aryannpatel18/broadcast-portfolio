@@ -94,6 +94,9 @@ function Moments() {
   );
 }
 
+// Fixture cards fill the row whatever their count (2 cards used to sit in a 4-column grid with half the row empty).
+const COLS = { 1: "lg:grid-cols-1", 2: "lg:grid-cols-2", 3: "lg:grid-cols-3", 4: "lg:grid-cols-4" };
+
 function Upcoming() {
   const next = home.next.filter((p) => fixtureState(p) === "upcoming");
   if (!next.length && !home.others.length) return null;
@@ -103,7 +106,7 @@ function Upcoming() {
         <Link to="/matches/upcoming" className="btn btn-line">All fixtures</Link>
       </SectionHead>
       {next.length ? (
-        <ul className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 mt-8">
+        <ul className={`grid sm:grid-cols-2 ${COLS[Math.min(next.length, 4)]} gap-4 md:gap-6 mt-8`}>
           {next.map((p) => (
             <li key={p.slug} className="min-w-0">
               <Link to={`/matches/upcoming/${p.slug}`} className="card card-pad card-data flex flex-col h-full hover:border-[var(--acc)]">
@@ -134,7 +137,7 @@ function Upcoming() {
 
 export default function Home() {
   return (
-    <div className="wrap page">
+    <div className="wrap pt-2 md:pt-4">
       <Hero />
       <Proof />
       <Matchups />

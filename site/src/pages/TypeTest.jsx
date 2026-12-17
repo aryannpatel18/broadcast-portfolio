@@ -25,7 +25,7 @@ function Sample() {
   const star = S.h2h?.star;
   return (
     <div style={{ fontFamily: "var(--font-body)" }}>
-      <div className="label !text-live">{h.kicker}</div>
+      <div className="label !text-key">{h.kicker}</div>
       <h2 className="page-title max-w-[20ch]">{h.headline}</h2>
       <div className="grid sm:grid-cols-2 gap-4 mt-6">
         <StatCard value={h.big} label={h.bigLabel} accent />

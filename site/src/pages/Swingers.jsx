@@ -14,7 +14,7 @@ const sgn = (v, d = 2) => `${v >= 0 ? "+" : "−"}${Math.abs(v).toFixed(d)}`;
 const VCLASS = { "clearly positive": "cov-clear", "clearly negative": "cov-gap", "within margin": "cov-unchecked" };
 
 function Verdict({ v }) {
-  return <span className={`display text-[12px] ${v === "clearly positive" ? "text-live" : "text-steel"}`}>{v}</span>;
+  return <span className={`display text-[12px] ${v === "clearly positive" ? "text-key" : "text-steel"}`}>{v}</span>;
 }
 
 function Toggle({ options, value, onChange, label }) {
@@ -22,7 +22,7 @@ function Toggle({ options, value, onChange, label }) {
     <div role="group" aria-label={label} className="flex flex-wrap gap-1">
       {options.map(([k, lab]) => (
         <button key={k} onClick={() => onChange(k)} aria-pressed={value === k}
-          className={`display text-[12px] px-3 py-2 border ${value === k ? "bg-live border-transparent" : "border-rule hover:text-live"}`}>
+          className={`display text-[12px] px-3 py-2 border ${value === k ? "bg-[color:var(--ink)] text-[color:var(--studio)] border-transparent" : "border-rule hover:text-live"}`}>
           {lab}
         </button>
       ))}
@@ -44,8 +44,8 @@ function Calibration({ c }) {
         </g>
       ))}
       <line x1={x(0)} y1={y(0)} x2={x(100)} y2={y(100)} stroke="var(--steel)" strokeDasharray="3 4" />
-      <polyline fill="none" stroke="var(--live)" strokeWidth="2.5" points={c.calibration.map((b) => `${x(b.said)},${y(b.won)}`).join(" ")} />
-      {c.calibration.map((b) => <circle key={b.bin} cx={x(b.said)} cy={y(b.won)} r="4" fill="var(--live)"><title>{`Said ${b.said}%, won ${b.won}% (${b.matches} matches)`}</title></circle>)}
+      <polyline fill="none" stroke="var(--acc)" strokeWidth="2.5" points={c.calibration.map((b) => `${x(b.said)},${y(b.won)}`).join(" ")} />
+      {c.calibration.map((b) => <circle key={b.bin} cx={x(b.said)} cy={y(b.won)} r="4" fill="var(--acc)"><title>{`Said ${b.said}%, won ${b.won}% (${b.matches} matches)`}</title></circle>)}
       <text x={x(50)} y={H - 4} textAnchor="middle" fontSize="12" fill="var(--steel)">look-up said</text>
       <text x={10} y={y(50)} textAnchor="middle" fontSize="12" fill="var(--steel)" transform={`rotate(-90 10 ${y(50)})`}>sides won</text>
     </svg>
@@ -102,7 +102,7 @@ export default function Swingers() {
           <p className="mt-4 text-lg leading-relaxed">
             {L.name} ({L.team}, {L.roleKind === "bowl" ? `bowls ${L.role} overs` : `mostly ${L.role === "opener" ? "an opener" : L.role}`}) has {L.stat} {L.statName} in {L.matches} matches since {data.since}.
             Compared with other {L.roleKind === "bat" ? `${L.role}s` : "bowlers in the same phases"}, that {L.roleKind === "bat" ? "batting" : "bowling"} moved
-            the win chance by <span className="num text-live">{sgn(L.adj)}</span> wins (± {L.adjMargin.toFixed(2)}), beyond the error margin:
+            the win chance by <span className="num text-key">{sgn(L.adj)}</span> wins (± {L.adjMargin.toFixed(2)}), beyond the error margin:
             a {better ? "higher" : "lower"} place than the {L.statName} total gives. <Verdict v={L.verdict} />
           </p>
           <p className="text-sm text-steel mt-2">
@@ -114,7 +114,7 @@ export default function Swingers() {
           <div className="data-panel cut p-5">
             <div className="display text-xs opacity-70">{L.name} · {L.team} · {L.matches} matches</div>
             <div className="grid grid-cols-2 gap-4 mt-4">
-              <div><div className="big text-5xl text-live leading-none">{sgn(L.adj)}</div><div className="display text-[12px] opacity-60 mt-1">role-adjusted wins</div><div className="text-[12px] opacity-50">± {L.adjMargin.toFixed(2)} (95%)</div></div>
+              <div><div className="big text-5xl text-key leading-none">{sgn(L.adj)}</div><div className="display text-[12px] opacity-60 mt-1">role-adjusted wins</div><div className="text-[12px] opacity-50">± {L.adjMargin.toFixed(2)} (95%)</div></div>
               <div><div className="big text-5xl leading-none">{sgn(L.perMatch, 3)}</div><div className="display text-[12px] opacity-60 mt-1">per match</div></div>
             </div>
             <div className="mt-6 grid gap-2">
@@ -165,7 +165,7 @@ export default function Swingers() {
           </div>
         ) : <p className="mt-6 text-steel">No players qualify for this view.</p>}
         <div className="mt-6 border-t border-rule pt-3 text-sm">
-          <span className="display text-xs text-live">Team / not credited</span>{" "}
+          <span className="display text-xs text-key">Team / not credited</span>{" "}
           Run outs and other non-bowler dismissals ({c.bucket.not_credited_wickets_n}) moved the batting sides by <span className="num">{sgn(c.bucket.not_credited_wickets_wins)}</span> wins in all;
           byes, leg-byes and penalty runs by <span className="num">{sgn(c.bucket.byes_legbyes_penalty_wins)}</span>. Neither is credited to a player.
         </div>

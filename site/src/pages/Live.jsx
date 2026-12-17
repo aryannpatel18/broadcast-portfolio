@@ -22,7 +22,7 @@ function Worm({ overs, upto, meta }) {
   const par = (n, key) => [[0, 0], ...overs.filter((o) => o.innings === n && o.par[key].avg != null).map((o) => [o.over, o.par[key].avg])];
   const cur = overs[upto];
   const t1 = overs[0].team, t2 = overs.find((o) => o.innings === 2)?.team;
-  const c1 = meta.colours?.[t1] || "var(--ink)", c2 = meta.colours?.[t2] || "var(--live)";
+  const c1 = meta.colours?.[t1] || "var(--ink)", c2 = meta.colours?.[t2] || "var(--acc)";
   const target = overs.find((o) => o.innings === 2)?.target;
   return (
     <figure className="mt-2">
@@ -152,7 +152,7 @@ export default function Live() {
       {!data ? <p className="mt-10 text-steel">Loading the match…</p> : (() => {
         const { meta, overs } = data;
         const o = overs[Math.min(i, n - 1)];
-        const c2 = meta.colours?.[overs.find((x) => x.innings === 2)?.team] || "var(--live)";
+        const c2 = meta.colours?.[overs.find((x) => x.innings === 2)?.team] || "var(--acc)";
         return (
           <>
             <div className="mt-8 flex flex-wrap items-baseline justify-between gap-2">

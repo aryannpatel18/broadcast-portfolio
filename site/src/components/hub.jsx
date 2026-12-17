@@ -69,9 +69,9 @@ export function Hero({ kicker, title, sub, match1, colours, story, links }) {
         <h1 className="page-title anim-rise">{title}</h1>
         <p className="page-intro">{sub}</p>
         <div className="border-l-[3px] border-live pl-4 mt-8 max-w-[65ch]">
-          <div className="display text-xs text-live">{story.kicker}</div>
+          <div className="display text-xs text-key">{story.kicker}</div>
           <div className="mt-2 flex items-baseline gap-3 flex-wrap">
-            <span className="big text-[2.6rem] leading-none text-live">{story.big}</span>
+            <span className="big text-[2.6rem] leading-none text-key">{story.big}</span>
             <span className="text-[16px]"><FactText text={story.line} />{story.sample ? <Note label="Sample">{story.sample}</Note> : null}</span>
           </div>
         </div>
@@ -175,7 +175,7 @@ export function PlayerCard({ name, team, c, role, nums, verdict, pid }) {
         <div className="grid grid-cols-3 gap-2 mt-3">
           {nums.map(([v, l]) => <div key={l}><div className="num text-[18px] leading-none">{v}</div><div className="display text-[12px] text-steel mt-1">{l}</div></div>)}
         </div>
-        {verdict ? <div className={`text-[13px] mt-3 ${verdict.startsWith("clearly positive") ? "text-live" : "text-steel"}`}>{verdict[0].toUpperCase() + verdict.slice(1)}</div> : null}
+        {verdict ? <div className={`text-[13px] mt-3 ${verdict.startsWith("clearly positive") ? "text-key" : "text-steel"}`}>{verdict[0].toUpperCase() + verdict.slice(1)}</div> : null}
       </div>
     </div>
   );
@@ -210,7 +210,7 @@ export function TypeNote() {
 export function VenueCard({ v, tag, extra }) {
   return (
     <div className="border-t-2 border-ink pt-3 flex flex-col">
-      <div className="display text-[12px] text-live">{v.label}</div>
+      <div className="display text-[12px] text-key">{v.label}</div>
       <div className="head text-[20px] leading-tight mt-1">{v.venue}</div>
       <dl className="grid grid-cols-2 gap-x-4 gap-y-2 mt-3 text-[13px]">
         <div><dt className="text-steel display text-[12px]">Matches</dt><dd className="num text-[18px]">{v.matches}</dd></div>
@@ -241,7 +241,7 @@ export function StatStrip({ items }) {
     <div className="grid grid-cols-12 gap-3 mt-4">
       {items.map(([k, v]) => (
         <div key={k} className="col-span-12 sm:col-span-6 lg:col-span-4 border-t-2 border-ink pt-3">
-          <div className="display text-xs text-live">{k}</div>
+          <div className="display text-xs text-key">{k}</div>
           <div className="mt-1 text-[15px]">{v}</div>
         </div>))}
     </div>

@@ -62,7 +62,7 @@ function FormStrip({ items }) {
     <div className="flex gap-2 flex-wrap">
       {items.map((x, i) => (
         <span key={i} title={`${fmtDate(x.date)} v ${x.opp}: ${x.result}`}
-          className={`num w-8 h-8 grid place-items-center text-lg ${x.res === "W" ? "bg-live text-white" : "bg-panel text-panel-ink"}`}>
+          className={`num w-8 h-8 grid place-items-center text-lg ${x.res === "W" ? "bg-[color:var(--key)] text-[color:var(--on-key)]" : "bg-panel text-panel-ink"}`}>
           {x.res}
         </span>
       ))}
@@ -140,7 +140,7 @@ function PackBody({ p }) {
         <button onClick={() => window.print()} className="display text-sm border border-rule px-3 py-1 hover:text-live no-print">Print notes</button>
       </div>
       {/* Status shown once, here, in plain words (docs/declutter-brief.md 2) */}
-      <p className="display text-live text-lg mt-4">{fx.series}</p>
+      <p className="display text-key text-lg mt-4">{fx.series}</p>
       <h1 className="page-title">{t1} <span className="text-steel">v</span> {t2}, {fx.match_no}</h1>
       {/* Ground subheading (Aryan, 24 Nov 2026): short name + date; full name behind (i), printed open */}
       <p className="display text-xl md:text-2xl mt-3">

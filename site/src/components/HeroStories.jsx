@@ -84,7 +84,7 @@ export default function HeroStories({ stories }) {
             </div>))}
         </div>
       </div>
-      <div className="wrap hero-controls flex items-center gap-3 mt-6">
+      <div className="wrap hero-controls flex items-center gap-3 mt-2">
         <button type="button" className="strip-btn" onClick={() => go(i - 1)} aria-label="Previous story">←</button>
         <span className="flex items-center gap-1">
           {stories.map((s, k) => (

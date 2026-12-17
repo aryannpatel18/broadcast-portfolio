@@ -12,7 +12,7 @@ export function TurningLine({ x }) {
   return (
     <p className="mt-1 text-[17px]">
       <b>{x.title}</b>, {inn(x.innings)} innings ({x.phase}), {x.what}. {poss(x.battingTeam)} win chance <span className="num">{x.before}%</span> to{" "}
-      <span className="num text-live">{x.after}%</span> ({x.swing > 0 ? "+" : "−"}<span className="num">{Math.abs(x.swing).toFixed(0)}</span> pts; {x.situation}).{" "}
+      <span className="num text-key">{x.after}%</span> ({x.swing > 0 ? "+" : "−"}<span className="num">{Math.abs(x.swing).toFixed(0)}</span> pts; {x.situation}).{" "}
       {x.nextBalls ? <>{x.laterLabel}: <span className="num">{x.later}%</span>.</> : null}
     </p>
   );

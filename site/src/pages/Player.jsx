@@ -110,7 +110,7 @@ export default function Player() {
         <SectionHead id="swing" kicker="Match Swingers" title="Wins swung, role-adjusted" />
         <Table head={["Competition", "Period", "Role", "M", "Swing (wins)", "Verdict"]} right={[3]} min={620}
           rows={p.swing.map((s) => [COMP[s.comp] || s.comp, s.period, `${s.role === "bat" ? "batting" : "bowling"} · ${s.mainRole}`, s.matches, `${s.adj > 0 ? "+" : ""}${s.adj.toFixed(2)} ± ${s.margin.toFixed(2)}`,
-            <span className={s.verdict.startsWith("clearly positive") ? "text-live" : "text-steel"}>{s.verdict}</span>])} />
+            <span className={s.verdict.startsWith("clearly positive") ? "text-key" : "text-steel"}>{s.verdict}</span>])} />
         <Caveat className="mt-1">"Clearly" only beyond the 95% margin. WPL: indicative, 4 seasons, smaller sample than the IPL. <Link className="underline" to="/analysis/swingers">Method</Link></Caveat>
       </> : null}
       <Caveat className="mt-8">Cricsheet ball-by-ball. Cricsheet withholds Afghanistan matches and misses some older matches, so totals here can be lower than official records.</Caveat>

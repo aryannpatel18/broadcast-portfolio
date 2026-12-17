@@ -62,12 +62,12 @@ export default function Upcoming() {
 
       {!tab && nextUp.length > 0 && (
         <div className="mt-12">
-          <h2 className="display text-[13px] text-live">Next up in each tournament</h2>
-          <div className="mt-2 max-w-[860px]">{nextUp.map((r) => <FixtureRow key={r.slug} r={r} showSeries />)}</div>
+          <h2 className="display text-[13px] text-key">Next up in each tournament</h2>
+          <div className="mt-2 lg:columns-2 lg:gap-x-12">{nextUp.map((r) => <div key={r.slug} className="break-inside-avoid"><FixtureRow r={r} showSeries /></div>)}</div>
         </div>)}
 
       <div className="mt-12">
-        <h2 className="display text-[13px] text-live">{tab ? "Series" : "All series and tournaments"}</h2>
+        <h2 className="display text-[13px] text-key">{tab ? "Series" : "All series and tournaments"}</h2>
         <SeriesCards rows={rows} />
       </div>
 

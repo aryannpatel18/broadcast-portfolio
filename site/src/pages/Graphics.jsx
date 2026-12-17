@@ -28,7 +28,7 @@ function Card({ g, through, wide = false }) {
 function Group({ title, note, children }) {
   return (
     <div className="mt-12">
-      <h3 className="display text-[14px] text-live border-b border-rule pb-1">{title}{note ? <Note label={title}>{note}</Note> : null}</h3>
+      <h3 className="display text-[14px] text-key border-b border-rule pb-1">{title}{note ? <Note label={title}>{note}</Note> : null}</h3>
       <div className="grid md:grid-cols-2 gap-x-8 gap-y-12 mt-6">{children}</div>
     </div>
   );
@@ -51,7 +51,7 @@ function SeriesSet({ s }) {
         </Caveat>) : null}
       {s.starGraphic || s.facts.length ? (
         <div className="mt-12">
-          <h3 className="display text-[14px] text-live border-b border-rule pb-1">Next match: {s.next.team1} v {s.next.team2}</h3>
+          <h3 className="display text-[14px] text-key border-b border-rule pb-1">Next match: {s.next.team1} v {s.next.team2}</h3>
           {s.starGraphic ? <H2HCard className="mt-6" m={h2hProps(s.starGraphic)} /> : null}
           {s.facts.length ? (
             <Strip className="mt-12">
@@ -64,7 +64,7 @@ function SeriesSet({ s }) {
       {s.chennai ? <Group title="The Chennai file: Match 1 at Chepauk"><Card g={s.chennai} through={sets.dataThrough} wide /></Group> : null}
       {s.legs.map((l) => (
         <div key={l.comp}>
-          {l.best ? <div className="mt-12"><h3 className="display text-[14px] text-live border-b border-rule pb-1">Best matchups{s.legs.length > 1 ? ` · ${l.label}` : ""}</h3><BestMatchups best={l.best} className="mt-4" /></div> : null}
+          {l.best ? <div className="mt-12"><h3 className="display text-[14px] text-key border-b border-rule pb-1">Best matchups{s.legs.length > 1 ? ` · ${l.label}` : ""}</h3><BestMatchups best={l.best} className="mt-4" /></div> : null}
           {s.legs.length > 1 ? <h3 className="display text-2xl mt-12 border-t-2 border-ink pt-3">{l.label}</h3> : null}
           <Group title="Star matchups" note="Approved star players only; balls faced exclude wides, dismissals credited to the bowler. Ranked by balls; at most two cards a player.">
             {l.matchups.length ? l.matchups.map((g, i) => <Card key={g.id} g={g} through={sets.dataThrough} wide={i === 0} />)

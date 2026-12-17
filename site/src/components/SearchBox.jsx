@@ -34,7 +34,7 @@ export default function SearchBox({ autoFocus = false, onDone, wide = false, hot
         <div className="absolute right-0 top-full mt-1 z-[70] w-[min(92vw,420px)] bg-studio border border-rule shadow-none max-h-[70vh] overflow-y-auto">
           {!idx ? <p className="p-3 text-[13px] text-steel">Loading…</p> : !groups.length ? <p className="p-3 text-[13px] text-steel">No match for "{q}".</p> : groups.map(([g, l]) => (
             <div key={g} className="py-1">
-              <div className="display text-[12px] text-live px-3 pt-2">{g}</div>
+              <div className="display text-[12px] text-key px-3 pt-2">{g}</div>
               {l.map((x) => (
                 <Link key={x.t + (x.id || x.k || x.n)} to={hrefOf(x)} onClick={done} className="block px-3 py-2 hover:bg-[var(--rule-soft)] focus:bg-[var(--rule-soft)] focus:outline-none">
                   <span className="text-[14px]">{labelOf(x)}</span><span className="block text-[12px] text-steel">{subOf(x)}</span>

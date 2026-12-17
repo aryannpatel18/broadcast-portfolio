@@ -21,7 +21,7 @@ export default function Search({ players = false }) {
       {query && idx && !groups.length ? <p className="mt-8 text-steel">Nothing matches "{query}".</p> : null}
       {groups.map(([g, l]) => (
         <div key={g} className="mt-8">
-          <h2 className="display text-[13px] text-live">{g} ({l.length}{l.length === 40 ? "+" : ""})</h2>
+          <h2 className="display text-[13px] text-key">{g} ({l.length}{l.length === 40 ? "+" : ""})</h2>
           <ul className="mt-2 grid sm:grid-cols-2 lg:grid-cols-3 gap-x-6">
             {l.map((x) => (
               <li key={x.t + (x.id || x.k || x.n)} className="border-t border-rule">
@@ -31,7 +31,7 @@ export default function Search({ players = false }) {
         </div>))}
       {players && !query && idx ? (
         <div className="mt-12">
-          <h2 className="display text-[13px] text-live">Browse by team</h2>
+          <h2 className="display text-[13px] text-key">Browse by team</h2>
           <ul className="mt-2 flex flex-wrap gap-2">
             {[...new Set(idx.players.flatMap((p) => p.tm))].sort().map((t) => <li key={t}><Link className="border border-rule px-3 py-1 inline-block text-[13px] hover:text-live" to={`/players?q=${encodeURIComponent(t)}`}>{t}</Link></li>)}
           </ul>

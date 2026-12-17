@@ -18,7 +18,7 @@ const sgn = (v) => `${v > 0 ? "+" : v < 0 ? "−" : ""}${Math.abs(v).toFixed(1)}
 const ord = (n) => n + (["th", "st", "nd", "rd"][(n % 100 > 10 && n % 100 < 14) ? 0 : n % 10] || "th");
 const label = (m) => `${m.teams[0]} v ${m.teams[1]}`;
 
-function Verdict({ v }) { return <span className={`display text-[12px] ${v === "data's call" ? "text-live" : "text-steel"}`}>{VLAB[v]}</span>; }
+function Verdict({ v }) { return <span className={`display text-[12px] ${v === "data's call" ? "text-key" : "text-steel"}`}>{VLAB[v]}</span>; }
 
 function Card({ x, m }) {
   return (
@@ -70,7 +70,7 @@ export default function Captains() {
           <h2 className="head text-3xl md:text-5xl mt-2">{L.bowl} gave the {L.over === 20 ? "last" : ord(L.over)} over to {L.actual}; the data favoured {L.call}</h2>
           <p className="mt-4 text-lg leading-relaxed">
             {L.bat} {L.score}{L.need != null ? `, needing ${L.need} off ${L.balls}` : `, ${L.balls} balls left`}. Expected change in
-            {" "}{L.bowl}'s win chance: <span className="num">{sgn(L.actualExp)}</span> points with {L.actual}, <span className="num text-live">{sgn(L.callExp)}</span> with {L.call}
+            {" "}{L.bowl}'s win chance: <span className="num">{sgn(L.actualExp)}</span> points with {L.actual}, <span className="num text-key">{sgn(L.callExp)}</span> with {L.call}
             {" "}(gap {L.gap.toFixed(1)} ± {L.margin.toFixed(1)}). The over went {L.runs} runs, {L.wkts} wicket{L.wkts === 1 ? "" : "s"}. {L.result}.
           </p>
           <p className="text-sm text-steel mt-2">Why: {L.reason}</p>
@@ -132,10 +132,10 @@ export default function Captains() {
             <div className="flex flex-wrap gap-2 mt-3">
               {[1, 2].map((i) => (
                 <button key={i} onClick={() => setInn(i)} aria-pressed={inn === i}
-                  className={`display text-[12px] px-3 py-2 border ${inn === i ? "bg-live border-transparent" : "border-rule hover:text-live"}`}>{i === 1 ? "1st innings" : "2nd innings"}</button>
+                  className={`display text-[12px] px-3 py-2 border ${inn === i ? "bg-[color:var(--ink)] text-[color:var(--studio)] border-transparent" : "border-rule hover:text-live"}`}>{i === 1 ? "1st innings" : "2nd innings"}</button>
               ))}
               <button onClick={() => setOnlyCalls(!onlyCalls)} aria-pressed={onlyCalls}
-                className={`display text-[12px] px-3 py-2 border ${onlyCalls ? "bg-live border-transparent" : "border-rule hover:text-live"}`}>Only clear calls</button>
+                className={`display text-[12px] px-3 py-2 border ${onlyCalls ? "bg-[color:var(--ink)] text-[color:var(--studio)] border-transparent" : "border-rule hover:text-live"}`}>Only clear calls</button>
             </div>
             {!match ? <p className="mt-4 text-steel">Loading…</p> : (
               <ol className="mt-3 border-t border-rule">
@@ -159,7 +159,7 @@ export default function Captains() {
                         <StatTable className="mt-2 max-w-[560px]" dense caption={`Options for over ${o.over}`}
                           cols={[{ h: "Option" }, { h: "Expected (pts)", num: true }]}
                           rows={o.options.map((p) => ({ id: p.name, key: p.chosen ? [1] : undefined, cells: [
-                            <span>{p.name}{p.chosen ? " (chosen)" : ""}{p.unusual ? <span className="text-live text-[12px] ml-2 font-normal">unusual option worth considering</span> : p.outside ? <span className="text-steel text-[12px] ml-2 font-normal">outside usual role</span> : null}</span>,
+                            <span>{p.name}{p.chosen ? " (chosen)" : ""}{p.unusual ? <span className="text-key text-[12px] ml-2 font-normal">unusual option worth considering</span> : p.outside ? <span className="text-steel text-[12px] ml-2 font-normal">outside usual role</span> : null}</span>,
                             sgn(p.exp)] }))} />
                         <p className="text-xs text-steel mt-1">Gap {o.gap.toFixed(1)} ± {o.margin.toFixed(1)} points. Actual change in {o.bowl}'s win chance over this over: {o.actualSwing == null ? "–" : sgn(o.actualSwing)}. {NOTE}</p>
                         {o.verdict === "data's call" && <div className="mt-3"><Card x={o} m={m} /></div>}

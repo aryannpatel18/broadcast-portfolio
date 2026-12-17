@@ -51,7 +51,7 @@ function Row({ x, n, onPick }) {
   return (
     <li>
       <button className="text-left hover:text-live" onClick={() => onPick(x.id)}>
-        {n ? <span className="num text-steel text-sm mr-2">{n}</span> : null}<span className="num text-live">{pts(x)}</span>{" "}
+        {n ? <span className="num text-steel text-sm mr-2">{n}</span> : null}<span className="num text-key">{pts(x)}</span>{" "}
         <span className="font-semibold">{x.title}</span>{" "}
         <span className="text-steel text-sm">{label(x)}, {fmtDate(x.date)} · {x.before}% to {x.after}%, {x.later}% {x.laterLabel}{x.indicative ? " · indicative" : ""}</span>
       </button>

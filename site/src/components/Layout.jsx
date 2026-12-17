@@ -6,12 +6,12 @@ import { useEffect } from "react";
 import { SITE_URL } from "../lib/contact.js";
 import { Outlet, useLocation } from "react-router-dom";
 import NavV2 from "./NavV2.jsx";
-import ContactPill from "./ContactBand.jsx";
 import Crumbs, { CrumbProvider } from "./Crumbs.jsx";
 import meta from "../data/meta.json";
 import { fmtDate } from "../lib/format.js";
 
-// Slim bar on every page; on Home only a small name line above the showcase. Contact = a floating pill + popup on every page.
+// Slim bar on every page (name always in it); on Home a one-line tagline above the stories. Contact = the red button in the bar
+// (the floating pill was removed in the Dec 2026 redesign: it covered content on phones and doubled the bar button).
 
 export default function Layout() {
   const { pathname, hash } = useLocation();
@@ -38,8 +38,8 @@ export default function Layout() {
       {/* Declutter (docs/declutter-brief.md 1): slim bar everywhere; the masthead and ticker only on Home. */}
       <NavV2 />
       {home && (
-        <header className="wrap pt-6 md:pt-8">
-          <p className="label !text-[color:var(--ink)]">Aryan Patel · Cricket analyst · Broadcast stats &amp; graphics</p>
+        <header className="wrap pt-5 md:pt-6">
+          <p className="label">Cricket analyst · Broadcast stats &amp; graphics</p>
         </header>)}
       <CrumbProvider>
         {home ? null : <Crumbs />}
@@ -47,8 +47,7 @@ export default function Layout() {
           <Outlet />
         </main>
       </CrumbProvider>
-      <ContactPill />
-      <footer className="site-foot mt-16 pill-room" aria-label="Site footer">
+      <footer className="site-foot mt-16" aria-label="Site footer">
         <div className="wrap py-10 grid gap-10 md:grid-cols-12">
           <div className="md:col-span-3">
             <p className="font-bold text-[17px]">Aryan Patel, cricket analyst</p>
@@ -62,12 +61,12 @@ export default function Layout() {
               <a href={LINKEDIN} target="_blank" rel="noopener" className="font-bold text-[14px] border border-rule px-4 py-2">LinkedIn</a>
             </div>
           </div>
-          <nav className="md:col-span-5 grid grid-cols-2 sm:grid-cols-3 gap-x-6 gap-y-5" aria-label="Site map">
+          <nav className="md:col-span-5 grid grid-cols-2 sm:grid-cols-3 gap-x-6 gap-y-6" aria-label="Site map">
             {MENU.map((g) => (
               <div key={g.id}>
                 <p className="eyebrow">{g.label}</p>
                 <ul className="mt-1.5 space-y-1 text-[14px]">
-                  {g.items.filter((p) => !p.soon).map((p) => <li key={p.path || p.href}><MenuLink p={p} className="hover:underline">{p.title}</MenuLink></li>)}
+                  {g.items.filter((p) => !p.soon).map((p) => <li key={p.title}><MenuLink p={p} className="hover:underline">{p.title}</MenuLink></li>)}
                 </ul>
               </div>
             ))}

@@ -24,7 +24,7 @@ function Worm({ worm, fmt }) {
   const top = Math.max(...worm.map((w) => w.runs[w.runs.length - 1] || 0));
   const step = niceStep(top), maxR = Math.ceil(top / step) * step || step;
   const x = (o) => L + (o / maxO) * (W - L - R), y = (r) => H - B - (r / maxR) * (H - T - B);
-  const col = ["var(--ink)", "var(--live)"];
+  const col = ["var(--ink)", "var(--acc)"];
   const yt = Array.from({ length: maxR / step + 1 }, (_, i) => i * step);
   return (
     <figure>
